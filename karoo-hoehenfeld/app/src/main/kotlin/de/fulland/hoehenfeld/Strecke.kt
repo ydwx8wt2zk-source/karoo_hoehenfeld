@@ -1,7 +1,7 @@
 /*
  * Datei: Strecke.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 10:41
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 11:36
  */
 package de.fulland.hoehenfeld
 
@@ -11,6 +11,7 @@ import kotlin.math.cos
 import kotlin.math.hypot
 import kotlin.math.max
 import kotlin.math.min
+import kotlin.math.sin
 
 data class Kurve(val winkel: Double, val kreisel: Boolean)
 
@@ -69,6 +70,22 @@ class Strecke(private val punkte: List<Pair<Double, Double>>, laenge: Double?) {
 		return null
 	}
 
+	// Wind auf einem Stück der Route: Pfeilrichtung und Gegenwindanteil von -1 bis 1
+	fun wind(von: Double, bis: Double, herkunft: Double): Pair<Double, Double>? {
+		var laengs = 0.0
+		var quer = 0.0
+		var anzahl = 0
+		for (i in 0 until PROBEN) {
+			val richtung = richtung(von + (bis - von) * i / PROBEN, von + (bis - von) * (i + 1) / PROBEN) ?: continue
+			val winkel = Math.toRadians(herkunft + 180 - richtung)
+			laengs += cos(winkel)
+			quer += sin(winkel)
+			anzahl++
+		}
+		if (anzahl == 0) return null
+		return (Math.toDegrees(atan2(quer, laengs)) + 360) % 360 to -laengs / anzahl
+	}
+
 	private fun schritte(von: Double, bis: Double): List<Double> {
 		return generateSequence(max(von, 0.0)) { it + 5 }.takeWhile { it <= min(bis, laenge) }.toList()
 	}
@@ -96,6 +113,7 @@ class Strecke(private val punkte: List<Pair<Double, Double>>, laenge: Double?) {
 	companion object {
 		private const val SUCHE = 30.0
 		private const val ARM = 20.0
+		private const val PROBEN = 8
 		private const val VERSATZ = 10.0
 		private const val KREISEL_LAENGE = 90.0
 		private const val GRAD_METER = 111_195.0

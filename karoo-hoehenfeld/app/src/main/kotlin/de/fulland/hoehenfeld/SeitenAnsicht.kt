@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsicht.kt
- * Version: 1.7.0
- * Geändert: 19.12.2026 10:41
+ * Version: 1.8.0
+ * Geändert: 19.12.2026 11:36
  */
 package de.fulland.hoehenfeld
 
@@ -36,7 +36,7 @@ object SeitenAnsicht {
 		val wertGroesse: Float,
 	)
 
-	fun bauen(context: Context, breite: Int, hoehe: Int, werte: SeitenWerte, nacht: Boolean, pauseKlick: PendingIntent? = null, abbiegen: Abbiegehinweis? = null): RemoteViews {
+	fun bauen(context: Context, breite: Int, hoehe: Int, werte: SeitenWerte, nacht: Boolean, pauseKlick: PendingIntent? = null, abbiegen: Abbiegehinweis? = null, anstieg: Anstiegslage? = null, anstiegKlick: PendingIntent? = null): RemoteViews {
 		val faktor = min(breite / BASIS_BREITE, hoehe / BASIS_HOEHE)
 		val dichte = context.resources.displayMetrics.density
 		val normal = SeitenFarben.normal(nacht)
@@ -48,15 +48,25 @@ object SeitenAnsicht {
 		val kopfFarbe = SeitenFarben.wind(werte.gegenwind?.roundToInt()) ?: normal
 		views.setImageViewBitmap(R.id.windkopf, Windkopf.zeichnen(context, werte, kopfFarbe, breite.coerceAtLeast(1), kopfHoehe))
 
-		// Vor einer Kurve ersetzt der Hinweis Strecke und Schnitt
-		views.setViewVisibility(R.id.abbiegen, if (abbiegen == null) View.GONE else View.VISIBLE)
-		views.setViewVisibility(R.id.reihe_strecke, if (abbiegen == null) View.VISIBLE else View.GONE)
-		if (abbiegen != null) views.setImageViewBitmap(R.id.abbiegen, AbbiegeAnsicht.bild(context, breite, (hoehe * 148f / BASIS_HOEHE).roundToInt(), abbiegen))
+		// Im Anstieg und vor einer Kurve wird die Zeile mit Strecke und Schnitt ersetzt
+		val zeilenHoehe = (hoehe * 148f / BASIS_HOEHE).roundToInt()
+		val ersatz = when {
+			abbiegen != null -> AbbiegeAnsicht.bild(context, breite, zeilenHoehe, abbiegen)
+			anstieg != null -> AnstiegAnsicht.bild(context, breite, zeilenHoehe, anstieg, nacht)
+			else -> null
+		}
+		views.setViewVisibility(R.id.abbiegen, if (ersatz == null) View.GONE else View.VISIBLE)
+		views.setViewVisibility(R.id.reihe_strecke, if (ersatz == null) View.VISIBLE else View.GONE)
+		if (ersatz != null) views.setImageViewBitmap(R.id.abbiegen, ersatz)
+		if (anstiegKlick != null) {
+			views.setOnClickPendingIntent(R.id.abbiegen, anstiegKlick)
+			views.setOnClickPendingIntent(R.id.reihe_strecke, anstiegKlick)
+		}
 
 		// Titel und Symbol wechseln zwischen Trinken und Essen
 		val pause = werte.pause
 		views.setTextViewText(R.id.titel_pause, pause?.titel ?: "Trinken")
-		views.setImageViewResource(R.id.icon_pause, if (pause?.essen == true) R.drawable.ic_apple else R.drawable.ic_bottle)
+		views.setImageViewResource(R.id.icon_pause, if (pause?.essen != true) R.drawable.ic_bottle else if (pause.energie) R.drawable.ic_flame else R.drawable.ic_apple)
 
 		if (pauseKlick != null) views.setOnClickPendingIntent(R.id.zelle_pause, pauseKlick)
 

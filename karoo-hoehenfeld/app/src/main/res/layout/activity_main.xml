@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: activity_main.xml
-	Version: 1.3.0
-	Geändert: 19.12.2026 10:41
+	Version: 1.4.0
+	Geändert: 19.12.2026 11:36
 -->
 <ScrollView
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -90,6 +90,20 @@
 				android:text="+"
 				android:textSize="24sp" />
 		</LinearLayout>
+
+		<Switch
+			android:id="@+id/essen_energie"
+			android:layout_width="match_parent"
+			android:layout_height="56dp"
+			android:text="@string/essen_energie"
+			android:textSize="16sp" />
+
+		<Switch
+			android:id="@+id/abbiegeton"
+			android:layout_width="match_parent"
+			android:layout_height="56dp"
+			android:text="@string/abbiegeton"
+			android:textSize="16sp" />
 
 		<TextView
 			android:layout_width="wrap_content"

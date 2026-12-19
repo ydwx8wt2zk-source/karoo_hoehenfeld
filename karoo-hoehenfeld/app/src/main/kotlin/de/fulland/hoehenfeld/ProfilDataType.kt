@@ -1,7 +1,7 @@
 /*
  * Datei: ProfilDataType.kt
- * Version: 1.1.0
- * Geändert: 19.12.2026 10:41
+ * Version: 1.2.0
+ * Geändert: 19.12.2026 11:36
  */
 package de.fulland.hoehenfeld
 
@@ -73,7 +73,7 @@ class ProfilDataType(
 		val route = speicher.route ?: return null
 		val rest = speicher.rest
 		if (rest != null && !speicher.abseits) speicher.position = (route.laenge - rest).coerceIn(0.0, route.laenge)
-		return Profil.ausschnitt(route, speicher.position ?: 0.0, reichweite)
+		return Profil.ausschnitt(route, speicher.position ?: 0.0, reichweite)?.let { it.copy(wind = Abbiegen.windstreifen(it.start, it.km * 1000)) }
 	}
 
 	private fun abonnieren(speicher: Speicher): List<String> {

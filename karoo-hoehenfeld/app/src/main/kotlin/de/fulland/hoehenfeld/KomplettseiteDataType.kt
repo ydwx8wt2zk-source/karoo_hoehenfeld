@@ -1,7 +1,7 @@
 /*
  * Datei: KomplettseiteDataType.kt
- * Version: 1.7.0
- * Geändert: 19.12.2026 10:41
+ * Version: 1.8.0
+ * Geändert: 19.12.2026 11:36
  */
 package de.fulland.hoehenfeld
 
@@ -22,6 +22,8 @@ class KomplettseiteDataType(
 	private val karooSystem: KarooSystemService,
 	extension: String,
 ) : DataTypeImpl(extension, "komplettseite") {
+
+	private data class Stand(val werte: SeitenWerte, val nacht: Boolean, val abbiegen: Abbiegehinweis?, val anstieg: Anstiegslage?)
 
 	private class Speicher(start: SeitenWerte) {
 		@Volatile
@@ -47,10 +49,11 @@ class KomplettseiteDataType(
 		val consumer = if (config.preview) emptyList() else abonnieren(speicher)
 
 		val klick = if (config.preview) null else VerpflegungReceiver.klick(context)
+		val anstiegKlick = if (config.preview) null else AnstiegReceiver.klick(context)
 
 		// Der Karoo nimmt höchstens eine Aktualisierung pro Sekunde an
 		val executor = Executors.newSingleThreadScheduledExecutor()
-		var letzterStand: Triple<SeitenWerte, Boolean, Abbiegehinweis?>? = null
+		var letzterStand: Stand? = null
 		executor.scheduleWithFixedDelay({
 			try {
 				val werte = if (config.preview) {
@@ -65,10 +68,10 @@ class KomplettseiteDataType(
 						fahrzeit = null,
 					)
 				}
-				val stand = Triple(werte, istNacht(context), if (config.preview) null else Abbiegen.hinweis())
+				val stand = Stand(werte, istNacht(context), if (config.preview) null else Abbiegen.hinweis(), if (config.preview) null else Abbiegen.anstieg())
 				if (stand != letzterStand) {
 					emitter.updateView(
-						SeitenAnsicht.bauen(context, config.viewSize.first, config.viewSize.second, stand.first, stand.second, klick, stand.third),
+						SeitenAnsicht.bauen(context, config.viewSize.first, config.viewSize.second, stand.werte, stand.nacht, klick, stand.abbiegen, stand.anstieg, anstiegKlick),
 					)
 					letzterStand = stand
 				}

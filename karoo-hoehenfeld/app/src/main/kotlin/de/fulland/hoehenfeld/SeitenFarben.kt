@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenFarben.kt
- * Version: 1.8.0
- * Geändert: 19.12.2026 10:41
+ * Version: 1.9.0
+ * Geändert: 19.12.2026 11:36
  */
 package de.fulland.hoehenfeld
 
@@ -50,6 +50,13 @@ object SeitenFarben {
 		prozent < 8 -> GELB
 		prozent < 12 -> ORANGE
 		else -> ROT
+	}
+
+	fun windart(art: Windart): Farbe = when (art) {
+		Windart.RUECKEN -> GRUEN
+		Windart.SEITE -> Farbe(flach(), Color.BLACK)
+		Windart.GEGEN -> ORANGE
+		Windart.STARK -> ROT
 	}
 
 	// Flache Stücke im Höhenprofil

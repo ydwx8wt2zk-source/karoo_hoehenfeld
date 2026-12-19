@@ -1,7 +1,7 @@
 /*
  * Datei: HoehenfeldExtension.kt
- * Version: 1.11.0
- * Geändert: 19.12.2026 10:41
+ * Version: 1.12.0
+ * Geändert: 19.12.2026 11:36
  */
 package de.fulland.hoehenfeld
 
@@ -14,8 +14,10 @@ import io.hammerhead.karooext.models.PlayBeepPattern
 import io.hammerhead.karooext.models.RideState
 import io.hammerhead.karooext.models.StreamState
 
-class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.11.0") {
+class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.12.0") {
 	private val karooSystem by lazy { KarooSystemService(this) }
+
+	private val akkuwarnung by lazy { Akkuwarnung(karooSystem) }
 
 	@Volatile
 	private var faehrt = false
@@ -33,13 +35,17 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.11.0") {
 	override fun onCreate() {
 		super.onCreate()
 		karooSystem.connect()
-		Abbiegen.starten(karooSystem)
+		Abbiegen.starten(karooSystem) {
+			if (faehrt && Einstellungen.abbiegeton(this)) karooSystem.dispatch(ABBIEGETON)
+		}
 		Musik.starten(this, KarooNetz(karooSystem))
 		// Ohne laufende Fahrt beginnen die Timer wieder bei null
 		karooSystem.addConsumer { zustand: RideState ->
 			faehrt = zustand is RideState.Recording
+			akkuwarnung.fahrt(zustand)
 			if (zustand is RideState.Idle) Verpflegungsstand.neueFahrt(this)
 		}
+		karooSystem.wert(DataType.Type.CALORIES, DataType.Field.CALORIES) { Verpflegungsstand.kalorien = it }
 		// Läuft im Hintergrund, damit der Ton auf jeder Seite kommt
 		karooSystem.addConsumer(OnStreamState.StartStreaming(DataType.Type.ELAPSED_TIME)) { event: OnStreamState ->
 			val fahrzeit = (event.state as? StreamState.Streaming)?.dataPoint?.values?.get(DataType.Field.ELAPSED_TIME)
@@ -48,6 +54,7 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.11.0") {
 	}
 
 	override fun onDestroy() {
+		akkuwarnung.beenden()
 		Abbiegen.beenden()
 		Handy.trennen()
 		Musik.beenden()
@@ -56,6 +63,17 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.11.0") {
 	}
 
 	private companion object {
+		// Drei kurze, tiefere Töne
+		val ABBIEGETON = PlayBeepPattern(
+			listOf(
+				PlayBeepPattern.Tone(1400, 90),
+				PlayBeepPattern.Tone(null, 60),
+				PlayBeepPattern.Tone(1400, 90),
+				PlayBeepPattern.Tone(null, 60),
+				PlayBeepPattern.Tone(1400, 90),
+			),
+		)
+
 		// Zwei kurze, ansteigende Töne
 		val TON = PlayBeepPattern(
 			listOf(

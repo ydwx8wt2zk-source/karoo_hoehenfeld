@@ -1,11 +1,13 @@
 /*
  * Datei: Verpflegung.kt
- * Version: 1.1.0
- * Geändert: 19.12.2026 09:02
+ * Version: 1.2.0
+ * Geändert: 19.12.2026 11:36
  */
 package de.fulland.hoehenfeld
 
 import java.util.Locale
+import kotlin.math.ceil
+import kotlin.math.min
 
 // Nächster Zeitpunkt zum Essen oder Trinken, gerechnet nach reiner Fahrzeit
 data class Verpflegung(
@@ -14,6 +16,7 @@ data class Verpflegung(
 	val sekunden: Long,
 	val faellig: Boolean,
 	val quittiert: Boolean = false,
+	val energie: Boolean = false,
 ) {
 	val trinken: Boolean
 		get() = titel != ESSEN
@@ -30,18 +33,30 @@ data class Verpflegung(
 		private const val ESSEN = "Essen"
 		private const val BEIDES = "Beides"
 
+		// essEnergie sind die geschätzten Sekunden bis zur eingestellten Energie und gehen der Zeit vor.
 		// Intervall 0 schaltet die jeweilige Erinnerung ab, Startwerte in Sekunden Fahrzeit
-		fun naechste(fahrzeitMs: Double?, trinkMinuten: Int, essMinuten: Int, trinkStart: Long = 0, essStart: Long = 0): Verpflegung? {
+		fun naechste(fahrzeitMs: Double?, trinkMinuten: Int, essMinuten: Int, trinkStart: Long = 0, essStart: Long = 0, essEnergie: Long? = null): Verpflegung? {
 			val fahrzeit = fahrzeitMs?.takeIf { it.isFinite() && it >= 0 }?.let { (it / 1000).toLong() } ?: return null
 			val trinken = rest(fahrzeit, trinkMinuten, trinkStart)
-			val essen = rest(fahrzeit, essMinuten, essStart)
+			val essen = essEnergie ?: rest(fahrzeit, essMinuten, essStart)
 			val sekunden = listOfNotNull(trinken, essen).minOrNull() ?: return null
 			val titel = when {
-				trinken == essen -> BEIDES
+				trinken == essen && (essEnergie == null || essen == 0L) -> BEIDES
 				essen == sekunden -> ESSEN
 				else -> TRINKEN
 			}
-			return Verpflegung(titel, essen == sekunden, sekunden, sekunden == 0L)
+			return Verpflegung(titel, essen == sekunden, sekunden, sekunden == 0L, energie = essEnergie != null)
+		}
+
+		// Schätzt aus dem bisherigen Verbrauch die Zeit bis zur nächsten Mahlzeit, null ohne brauchbare Leistungswerte
+		fun energieRest(fahrzeitMs: Double?, kalorien: Double?, ziel: Int, essMinuten: Int, essStart: Long, essKalorien: Long): Long? {
+			val fahrzeit = fahrzeitMs?.takeIf { it.isFinite() && it >= 0 }?.let { (it / 1000).toLong() } ?: return null
+			if (kalorien == null || kalorien < 10 || fahrzeit < 120 || ziel <= 0 || essMinuten <= 0) return null
+			val verbraucht = if (essKalorien > kalorien) kalorien else kalorien - essKalorien
+			val rest = (ziel - verbraucht).coerceAtLeast(0.0)
+			val geschaetzt = ceil(rest * fahrzeit / kalorien / 10).toLong() * 10
+			// Beim langen Rollen oder nach Ausfall des Powermeters spätestens nach der doppelten Zeit
+			return min(geschaetzt, rest(fahrzeit, essMinuten * 2, essStart) ?: geschaetzt)
 		}
 
 		// 0 bedeutet fällig und bleibt stehen, bis der Timer zurückgesetzt wird

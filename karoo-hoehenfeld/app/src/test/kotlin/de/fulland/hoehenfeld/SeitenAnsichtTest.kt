@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
- * Version: 1.11.0
- * Geändert: 19.12.2026 10:41
+ * Version: 1.12.0
+ * Geändert: 19.12.2026 11:36
  */
 package de.fulland.hoehenfeld
 
@@ -232,6 +232,39 @@ class SeitenAnsichtTest {
 	}
 
 	@Test
+	fun essenNachEnergie() {
+		fun rest(sekunden: Int, kalorien: Double?, start: Long = 0, seit: Long = 0) = Verpflegung.energieRest(sekunden * 1000.0, kalorien, 500, 45, start, seit)
+		// 300 kcal in 30 min, noch 200 kcal
+		assertEquals(1_200L, rest(1_800, 300.0))
+		assertEquals(0L, rest(1_800, 520.0))
+		assertEquals(0L, rest(7_200, 1_300.0, 3_600, 700))
+		assertNull(rest(1_800, null))
+		assertNull(rest(60, 20.0))
+		// Beim Rollen spätestens nach 90 Minuten
+		assertEquals(600L, rest(4_800, 100.0))
+		val pause = Verpflegung.naechste(1_800_000.0, 15, 45, trinkStart = 1_700, essEnergie = 300)!!
+		assertEquals(listOf("Essen", "5:00"), listOf(pause.titel, pause.text))
+		assertEquals(true, pause.energie)
+		assertEquals("Trinken", Verpflegung.naechste(1_800_000.0, 15, 45, trinkStart = 900, essEnergie = 300)?.titel)
+
+		val context = RuntimeEnvironment.getApplication()
+		Verpflegungsstand.neueFahrt(context)
+		Verpflegungsstand.kalorien = 510.0
+		assertEquals(true, Verpflegungsstand.anzeige(context, 2_000_000.0, 100_000)?.faellig)
+		Verpflegungsstand.antippen(context, 100_000)
+		assertEquals(510L, Einstellungen.essKalorien(context))
+		Verpflegungsstand.kalorien = null
+		Verpflegungsstand.neueFahrt(context)
+		assertEquals(0L, Einstellungen.essKalorien(context))
+	}
+
+	@Test
+	fun akkuwarnung() {
+		assertNull(Akkuwarnung.text(GeraeteDataType.VORSCHAU.filter { it.stufe != Akkustufe.LEER }))
+		assertEquals("Pulsgurt", Akkuwarnung.text(GeraeteDataType.VORSCHAU))
+	}
+
+	@Test
 	fun timerAntippen() {
 		val context = RuntimeEnvironment.getApplication()
 		Verpflegungsstand.neueFahrt(context)
@@ -296,6 +329,15 @@ class SeitenAnsichtTest {
 		speichern("a7", MusikAnsicht.bauen(context, 480, 742, musik, 0, false, null, true, kreisel), 480, 742)
 		speichern("a8", MusikAnsicht.bauen(context, 480, 742, musik.copy(listeOffen = true), 0, true, null, true, fern), 480, 742)
 		speichern("a9", MusikAnsicht.bauen(context, 480, 742, MusikStand(), 0, false, null, true, fern), 480, 742)
+		val wind = listOf(10 to Windart.RUECKEN, 20 to Windart.RUECKEN, 340 to Windart.RUECKEN, 70 to Windart.SEITE, 90 to Windart.SEITE, 150 to Windart.GEGEN, 180 to Windart.STARK, 190 to Windart.STARK, 110 to Windart.SEITE, 30 to Windart.RUECKEN).map { Windstueck(it.first, it.second) }
+		speichern("b1", ProfilAnsicht.bauen(context, 480, 365, profil?.copy(wind = wind), false), 480, 365)
+		speichern("b2", ProfilAnsicht.bauen(context, 480, 212, profil?.copy(wind = wind), true), 480, 212)
+		speichern("b3", ProfilAnsicht.bauen(context, 480, 212, profil?.copy(wind = wind), false, abbiegen = fern), 480, 212)
+		val form = (0..Anstiegslage.PUNKTE).map { Profil.hoehe(ProfilDataType.BEISPIEL.punkte, 3_400.0 + 2_800.0 * it / Anstiegslage.PUNKTE) }
+		val lage = Anstiegslage(1_700, 115, 6.8, 520, 2_800.0, form, 47)
+		val essen = SeitenWerte.VORSCHAU.copy(pause = Verpflegung.naechste(1_500_000.0, 15, 45, trinkStart = 1_400, essEnergie = 380))
+		speichern("b4", SeitenAnsicht.bauen(context, 480, 726, essen, false, anstieg = lage), 480, 726)
+		speichern("b5", SeitenAnsicht.bauen(context, 480, 726, abfahrt, true, anstieg = lage.copy(sekunden = 4_980, stelle = 2, hoehenmeter = 1_240)), 480, 726)
 		speichern("a0", MusikAnsicht.bauen(context, 480, 742, musik, 0, false, null, true), 480, 742)
 	}
 

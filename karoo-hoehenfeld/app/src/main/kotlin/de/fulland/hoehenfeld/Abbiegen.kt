@@ -1,7 +1,7 @@
 /*
  * Datei: Abbiegen.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 10:41
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 11:36
  */
 package de.fulland.hoehenfeld
 
@@ -10,6 +10,7 @@ import io.hammerhead.karooext.models.DataType
 import io.hammerhead.karooext.models.OnNavigationState
 import kotlin.math.abs
 import kotlin.math.cos
+import kotlin.math.exp
 import kotlin.math.roundToInt
 
 // anteil läuft von 100 bei der ersten Anzeige bis 0 an der Kurve; wind und steigung gelten nach der Kurve
@@ -44,6 +45,26 @@ data class Abbiegehinweis(
 	}
 }
 
+enum class Windart { RUECKEN, SEITE, GEGEN, STARK }
+
+// grad ist die Pfeilrichtung, 0 zeigt nach oben und bedeutet Rückenwind
+data class Windstueck(val grad: Int, val art: Windart)
+
+// Laufender Anstieg, rest in Metern bis oben
+data class Anstiegslage(
+	val rest: Int,
+	val hoehenmeter: Int,
+	val steigung: Double,
+	val sekunden: Int?,
+	val laenge: Double,
+	val hoehen: List<Double>,
+	val stelle: Int,
+) {
+	companion object {
+		const val PUNKTE = 120
+	}
+}
+
 // Läuft im Hintergrund mit und liefert allen Seiten denselben Hinweis
 object Abbiegen {
 	private var karoo: KarooSystemService? = null
@@ -53,17 +74,21 @@ object Abbiegen {
 	private var rechner = Abbiegerechner()
 
 	@Synchronized
-	fun starten(karooSystem: KarooSystemService) {
+	fun starten(karooSystem: KarooSystemService, beiKurve: () -> Unit) {
 		beenden()
 		val neu = Abbiegerechner()
 		rechner = neu
 		karoo = karooSystem
 		consumer = listOf(
 			karooSystem.wert(DataType.Type.DISTANCE_TO_DESTINATION, DataType.Field.DISTANCE_TO_DESTINATION) { neu.rest = it },
-			karooSystem.wert(DataType.Type.DISTANCE_TO_NEXT_TURN, DataType.Field.DISTANCE_TO_NEXT_TURN) { neu.bisKurve = it },
-			karooSystem.wert(DataType.Type.SMOOTHED_3S_AVERAGE_SPEED, DataType.Field.SMOOTHED_3S_AVERAGE_SPEED) { neu.tempo = it },
+			karooSystem.wert(DataType.Type.DISTANCE_TO_NEXT_TURN, DataType.Field.DISTANCE_TO_NEXT_TURN) {
+				neu.bisKurve = it
+				if (neu.tonFaellig()) beiKurve()
+			},
+			karooSystem.wert(DataType.Type.SMOOTHED_3S_AVERAGE_SPEED, DataType.Field.SMOOTHED_3S_AVERAGE_SPEED) { neu.tempoMelden(it, System.currentTimeMillis()) },
 			karooSystem.headwind("headwind") { neu.windrichtung = it?.takeIf { grad -> grad >= 0 } },
 			karooSystem.headwind("windSpeed") { neu.wind = it },
+			karooSystem.headwind("windDirection") { neu.windherkunft = it?.takeIf { grad -> grad >= 0 } },
 			karooSystem.addConsumer { event: OnNavigationState -> neu.route(event.state) },
 		)
 	}
@@ -77,6 +102,12 @@ object Abbiegen {
 	}
 
 	fun hinweis(): Abbiegehinweis? = rechner.berechnen()
+
+	fun anstieg(): Anstiegslage? = rechner.anstieg()
+
+	fun windstreifen(start: Double, laenge: Double): List<Windstueck> = rechner.windstreifen(start, laenge)
+
+	fun anstiegUmschalten() = rechner.anstiegUmschalten()
 }
 
 class Abbiegerechner {
@@ -95,6 +126,16 @@ class Abbiegerechner {
 	@Volatile
 	var wind: Double? = null
 
+	// Himmelsrichtung, aus der der Wind kommt
+	@Volatile
+	var windherkunft: Double? = null
+
+	private var anstiege: List<Anstieg> = emptyList()
+	private var ausgeblendet: Double? = null
+	private var mittel: Double? = null
+	private var mittelZeit = 0L
+	private var letzterTon: Double? = null
+
 	private var strecke: Strecke? = null
 	private var hoehen: List<HoehenPunkt> = emptyList()
 	private var abseits = false
@@ -103,7 +144,9 @@ class Abbiegerechner {
 	private var letzte: Pair<Double, Kurve?>? = null
 
 	@Synchronized
-	fun route(strecke: Strecke?, hoehen: List<HoehenPunkt>, abseits: Boolean) {
+	fun route(strecke: Strecke?, hoehen: List<HoehenPunkt>, abseits: Boolean, anstiege: List<Anstieg> = emptyList()) {
+		this.anstiege = anstiege.sortedBy { it.start }
+		if (strecke == null) letzterTon = null
 		this.strecke = strecke
 		this.hoehen = hoehen
 		this.abseits = abseits
@@ -116,11 +159,13 @@ class Abbiegerechner {
 				Strecke.dekodieren(zustand.routePolyline, zustand.routeDistance, zustand.reversed),
 				zustand.routeElevationPolyline?.let { Profil.dekodieren(it) }.orEmpty(),
 				zustand.rejoinPolyline != null || zustand.rejoinDistance != null,
+				zustand.climbs.map { Anstieg(it.startDistance, it.length, it.grade, it.totalElevation) },
 			)
 			is OnNavigationState.NavigationState.NavigatingToDestination -> route(
 				Strecke.dekodieren(zustand.polyline, null),
 				zustand.elevationPolyline?.let { Profil.dekodieren(it) }.orEmpty(),
 				false,
+				zustand.climbs.map { Anstieg(it.startDistance, it.length, it.grade, it.totalElevation) },
 			)
 			else -> route(null, emptyList(), false)
 		}
@@ -141,12 +186,10 @@ class Abbiegerechner {
 		val bekannt = letzte?.takeIf { abs(it.first - stelle) < TOLERANZ } ?: (stelle to strecke.kurve(stelle)).also { letzte = it }
 		val kurve = bekannt.second ?: return null
 
-		// Windrichtung bezogen auf die Fahrtrichtung nach der Kurve
-		val jetzt = strecke.richtung(position - 10, position + 10)
 		val danach = strecke.richtung(stelle + 20, stelle + 150)
-		val windNach = if (windrichtung != null && jetzt != null && danach != null) windrichtung!! + jetzt - danach else null
+		val herkunft = herkunft(strecke, position)
 		val staerke = wind
-		val gegen = if (windNach != null && staerke != null) -cos(Math.toRadians(windNach)) * staerke else null
+		val gegen = if (herkunft != null && danach != null && staerke != null) cos(Math.toRadians(herkunft - danach)) * staerke else null
 		val windart = when {
 			gegen == null || staerke == null -> ""
 			abs(gegen) < staerke / 2 -> "Seite"
@@ -163,11 +206,97 @@ class Abbiegerechner {
 		return Abbiegehinweis(symbol(kurve.winkel), meter, anteil, sekunden, kurve.kreisel, false, gegen?.roundToInt(), windart, steigung)
 	}
 
+	// Fehlt die Himmelsrichtung, ergibt sie sich aus dem Windpfeil und der Richtung der Route
+	private fun herkunft(strecke: Strecke, position: Double): Double? {
+		windherkunft?.let { return it }
+		val pfeil = windrichtung ?: return null
+		return strecke.richtung(position - 10, position + 10)?.let { it + pfeil + 180 }
+	}
+
+	// Wahr, wenn eine echte Kurve nah genug ist, für jede Kurve nur einmal
+	@Synchronized
+	fun tonFaellig(): Boolean {
+		val hinweis = berechnen() ?: return false
+		if (hinweis.ziel || (hinweis.symbol == R.drawable.ic_arrow_up && !hinweis.kreisel)) return false
+		val entfernung = bisKurve ?: return false
+		if (entfernung > maxOf(TON_AB, (tempo ?: 0.0) * TON_SEKUNDEN)) return false
+		val stelle = letzte?.first ?: return false
+		if (letzterTon?.let { abs(it - stelle) < TOLERANZ } == true) return false
+		letzterTon = stelle
+		return true
+	}
+
+	// Gleitendes Tempo der letzten halben Minute für die Zeit bis zum Gipfel
+	@Synchronized
+	fun tempoMelden(wert: Double?, jetzt: Long) {
+		tempo = wert
+		if (wert == null) return
+		val alt = mittel
+		val vergangen = (jetzt - mittelZeit).coerceIn(0, 10_000) / 1000.0
+		mittel = if (alt == null) wert else alt + (wert - alt) * (1 - exp(-vergangen / 30))
+		mittelZeit = jetzt
+	}
+
+	@Synchronized
+	fun anstieg(): Anstiegslage? {
+		val (anstieg, position) = laufenderAnstieg() ?: return null
+		if (ausgeblendet == anstieg.start) return null
+		val rest = anstieg.ende - position
+		val hoehenmeter = (Profil.hoehe(hoehen, anstieg.ende) - Profil.hoehe(hoehen, position)).coerceAtLeast(0.0)
+		return Anstiegslage(
+			rest = (rest / 10).roundToInt() * 10,
+			hoehenmeter = hoehenmeter.roundToInt(),
+			steigung = (hoehenmeter / rest * 1000).roundToInt() / 10.0,
+			sekunden = mittel?.takeIf { it > 0.8 }?.let { (rest / it / 10).roundToInt() * 10 },
+			laenge = anstieg.laenge,
+			hoehen = (0..Anstiegslage.PUNKTE).map { Profil.hoehe(hoehen, anstieg.start + anstieg.laenge * it / Anstiegslage.PUNKTE) },
+			stelle = ((position - anstieg.start) / anstieg.laenge * Anstiegslage.PUNKTE).roundToInt().coerceIn(0, Anstiegslage.PUNKTE),
+		)
+	}
+
+	// Antippen zeigt wieder Strecke und Schnitt, gilt nur für den laufenden Anstieg
+	@Synchronized
+	fun anstiegUmschalten() {
+		val (anstieg, _) = laufenderAnstieg() ?: return
+		ausgeblendet = if (ausgeblendet == anstieg.start) null else anstieg.start
+	}
+
+	private fun laufenderAnstieg(): Pair<Anstieg, Double>? {
+		val strecke = strecke ?: return null
+		if (abseits || hoehen.size < 2) return null
+		val position = strecke.laenge - (rest ?: return null)
+		return anstiege.firstOrNull { it.laenge > 0 && position >= it.start && position < it.ende - ANSTIEG_REST }?.let { it to position }
+	}
+
+	@Synchronized
+	fun windstreifen(start: Double, laenge: Double): List<Windstueck> {
+		val strecke = strecke ?: return emptyList()
+		val staerke = wind?.takeIf { it >= WIND_AB } ?: return emptyList()
+		val position = rest?.let { strecke.laenge - it } ?: start
+		val herkunft = herkunft(strecke, position) ?: return emptyList()
+		return (0 until WIND_STUECKE).map { i ->
+			val (grad, anteil) = strecke.wind(start + laenge * i / WIND_STUECKE, start + laenge * (i + 1) / WIND_STUECKE, herkunft) ?: return emptyList()
+			val gegen = anteil * staerke
+			val art = when {
+				abs(anteil) < 0.5 -> Windart.SEITE
+				gegen < 0 -> Windart.RUECKEN
+				gegen >= 15 -> Windart.STARK
+				else -> Windart.GEGEN
+			}
+			Windstueck((grad / 10).roundToInt() * 10 % 360, art)
+		}
+	}
+
 	companion object {
 		const val ANZEIGEN_AB = 300.0
 		private const val STEIGUNG_AUF = 300.0
 		private const val TOLERANZ = 30.0
 		private const val ZIEL = 25.0
+		private const val TON_AB = 50.0
+		private const val TON_SEKUNDEN = 5.0
+		private const val ANSTIEG_REST = 20.0
+		private const val WIND_AB = 3.0
+		private const val WIND_STUECKE = 10
 
 		fun symbol(winkel: Double): Int = when {
 			abs(winkel) < 20 -> R.drawable.ic_arrow_up

@@ -1,7 +1,7 @@
 /*
  * Datei: Einstellungen.kt
- * Version: 1.2.0
- * Geändert: 19.12.2026 10:09
+ * Version: 1.3.0
+ * Geändert: 19.12.2026 11:36
  */
 package de.fulland.hoehenfeld
 
@@ -16,6 +16,10 @@ object Einstellungen {
 	private const val ESSEN = "ess_minuten"
 	private const val TRINK_START = "trink_start"
 	private const val ESS_START = "ess_start"
+	private const val ESS_ENERGIE = "ess_energie"
+	private const val ESS_ZIEL = "ess_ziel"
+	private const val ESS_KALORIEN = "ess_kalorien"
+	private const val ABBIEGETON = "abbiegeton"
 	private const val REICHWEITE = "profil_reichweite"
 
 	fun trinkMinuten(context: Context): Int = speicher(context).getInt(TRINKEN, 15)
@@ -30,8 +34,29 @@ object Einstellungen {
 
 	fun essStart(context: Context): Long = speicher(context).getLong(ESS_START, 0)
 
-	fun startSetzen(context: Context, trinkStart: Long, essStart: Long) {
-		speicher(context).edit().putLong(TRINK_START, trinkStart).putLong(ESS_START, essStart).apply()
+	// Kalorien beim letzten Essen
+	fun essKalorien(context: Context): Long = speicher(context).getLong(ESS_KALORIEN, 0)
+
+	fun startSetzen(context: Context, trinkStart: Long, essStart: Long, essKalorien: Long) {
+		speicher(context).edit().putLong(TRINK_START, trinkStart).putLong(ESS_START, essStart).putLong(ESS_KALORIEN, essKalorien).apply()
+	}
+
+	fun nachEnergie(context: Context): Boolean = speicher(context).getBoolean(ESS_ENERGIE, true)
+
+	fun nachEnergieSetzen(context: Context, an: Boolean) {
+		speicher(context).edit().putBoolean(ESS_ENERGIE, an).apply()
+	}
+
+	fun essZiel(context: Context): Int = speicher(context).getInt(ESS_ZIEL, 500)
+
+	fun essZielSetzen(context: Context, kalorien: Int) {
+		speicher(context).edit().putInt(ESS_ZIEL, kalorien.coerceIn(100, 2000)).apply()
+	}
+
+	fun abbiegeton(context: Context): Boolean = speicher(context).getBoolean(ABBIEGETON, true)
+
+	fun abbiegetonSetzen(context: Context, an: Boolean) {
+		speicher(context).edit().putBoolean(ABBIEGETON, an).apply()
 	}
 
 	fun reichweite(context: Context): Reichweite = Reichweite.entries.getOrElse(speicher(context).getInt(REICHWEITE, 1)) { Reichweite.KM10 }

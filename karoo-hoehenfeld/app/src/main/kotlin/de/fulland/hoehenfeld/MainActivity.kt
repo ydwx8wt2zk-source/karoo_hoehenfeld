@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.4.0
- * Geändert: 19.12.2026 10:41
+ * Version: 1.5.0
+ * Geändert: 19.12.2026 11:36
  */
 package de.fulland.hoehenfeld
 
@@ -12,6 +12,7 @@ import android.net.Uri
 import android.os.Bundle
 import android.view.View
 import android.widget.Button
+import android.widget.Switch
 import android.widget.TextView
 import io.hammerhead.karooext.KarooSystemService
 
@@ -24,8 +25,10 @@ class MainActivity : Activity() {
 
 		knopf(R.id.trinken_minus) { Einstellungen.trinkenSetzen(this, Einstellungen.trinkMinuten(this) - it) }
 		knopf(R.id.trinken_plus) { Einstellungen.trinkenSetzen(this, Einstellungen.trinkMinuten(this) + it) }
-		knopf(R.id.essen_minus) { Einstellungen.essenSetzen(this, Einstellungen.essMinuten(this) - it) }
-		knopf(R.id.essen_plus) { Einstellungen.essenSetzen(this, Einstellungen.essMinuten(this) + it) }
+		knopf(R.id.essen_minus) { essenAendern(-it) }
+		knopf(R.id.essen_plus) { essenAendern(it) }
+		schalter(R.id.essen_energie, Einstellungen.nachEnergie(this)) { Einstellungen.nachEnergieSetzen(this, it) }
+		schalter(R.id.abbiegeton, Einstellungen.abbiegeton(this)) { Einstellungen.abbiegetonSetzen(this, it) }
 		findViewById<Button>(R.id.spotify_knopf).setOnClickListener { spotify() }
 		findViewById<Button>(R.id.handy_knopf).setOnClickListener { handy() }
 		karooSystem.connect()
@@ -125,9 +128,28 @@ class MainActivity : Activity() {
 		}
 	}
 
+	// Nach Energie zählen Schritte von 50 kcal, lang gedrückt 250
+	private fun essenAendern(schritt: Int) {
+		if (Einstellungen.nachEnergie(this)) {
+			Einstellungen.essZielSetzen(this, Einstellungen.essZiel(this) + schritt * 50)
+		} else {
+			Einstellungen.essenSetzen(this, Einstellungen.essMinuten(this) + schritt)
+		}
+	}
+
+	private fun schalter(id: Int, an: Boolean, aktion: (Boolean) -> Unit) {
+		val schalter = findViewById<Switch>(id)
+		schalter.isChecked = an
+		schalter.setOnCheckedChangeListener { _, neu ->
+			aktion(neu)
+			anzeigen()
+		}
+	}
+
 	private fun anzeigen() {
 		minuten(R.id.trinken_wert, Einstellungen.trinkMinuten(this))
 		minuten(R.id.essen_wert, Einstellungen.essMinuten(this))
+		if (Einstellungen.nachEnergie(this)) findViewById<TextView>(R.id.essen_wert).text = getString(R.string.kalorien, Einstellungen.essZiel(this))
 		val angemeldet = SpotifyZugang.angemeldet(this)
 		spotifyStand(getString(if (angemeldet) R.string.spotify_an else R.string.spotify_aus))
 		val handy = Handy.eingerichtet(this)

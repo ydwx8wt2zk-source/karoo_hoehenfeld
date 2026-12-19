@@ -1,7 +1,7 @@
 /*
  * Datei: ProfilAnsicht.kt
- * Version: 1.2.0
- * Geändert: 19.12.2026 10:41
+ * Version: 1.3.0
+ * Geändert: 19.12.2026 11:36
  */
 package de.fulland.hoehenfeld
 
@@ -22,6 +22,7 @@ import kotlin.math.sqrt
 object ProfilAnsicht {
 	private const val BASIS_BREITE = 480f
 	private const val ZUSATZ_AB = 300f
+	private const val WIND_HOEHE = 38f
 	private const val MAX_PIXEL = 180_000f
 	private val TEILUNGEN = listOf(24, 20, 15, 12, 10, 8, 6, 5, 4, 3, 2, 1)
 	private val SCHRITTE = listOf(0.1, 0.2, 0.5, 1.0, 2.0, 5.0, 10.0, 20.0, 50.0, 100.0, 200.0, 500.0)
@@ -53,7 +54,10 @@ object ProfilAnsicht {
 
 		val zusatz = if (h / s >= ZUSATZ_AB) 86f * s else if (abbiegen != null) 74f * s else 0f
 		kopf(context, canvas, werte, farbe, b.toFloat(), s)
-		graph(canvas, werte, farbe, nacht, b.toFloat(), 34f * s, h - zusatz, s)
+		// Bleibt zu wenig Platz für den Graphen, fällt der Windstreifen weg
+		val wind = if (werte.wind.isNotEmpty() && h - zusatz - 34f * s - WIND_HOEHE * s >= 96f * s) WIND_HOEHE * s else 0f
+		graph(canvas, werte, farbe, nacht, b.toFloat(), 34f * s, h - zusatz - wind, s)
+		if (wind > 0) windstreifen(canvas, werte.wind, b.toFloat(), h - zusatz - wind, s)
 		if (abbiegen != null) {
 			AbbiegeAnsicht.malen(context, canvas, h - zusatz, b.toFloat(), h.toFloat(), abbiegen)
 			return bitmap
@@ -131,6 +135,17 @@ object ProfilAnsicht {
 			val weite = achse.measureText(beschriftung)
 			val mitte = (breite * km / werte.km).toFloat()
 			canvas.drawText(beschriftung, (mitte - weite / 2f).coerceIn(4f * s, breite - weite - 4f * s), unten - 7f * s, achse)
+		}
+	}
+
+	private fun windstreifen(canvas: Canvas, stuecke: List<Windstueck>, breite: Float, oben: Float, s: Float) {
+		val zelle = breite / stuecke.size
+		stuecke.forEachIndexed { index, stueck ->
+			val farbe = SeitenFarben.windart(stueck.art)
+			val links = index * zelle + if (index == 0) 0f else s
+			val rechts = (index + 1) * zelle - if (index == stuecke.lastIndex) 0f else s
+			canvas.drawRect(links, oben, rechts, oben + 34f * s, Paint().apply { color = farbe.hintergrund })
+			Windkopf.pfeil(canvas, farbe, (links + rechts) / 2f, oben + 17f * s, 30f * s, stueck.grad.toFloat())
 		}
 	}
 

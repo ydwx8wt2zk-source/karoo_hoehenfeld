@@ -1,7 +1,7 @@
 /*
  * Datei: AbbiegenTest.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 10:41
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 11:36
  */
 package de.fulland.hoehenfeld
 
@@ -91,6 +91,55 @@ class AbbiegenTest {
 		assertNull(rechner.berechnen())
 		assertEquals("Jetzt", rechner(route, 495.0, 5.0).berechnen()!!.entfernung)
 		assertTrue(rechner(route, 900.0, 100.0).berechnen()!!.ziel)
+	}
+
+	@Test
+	fun ton() {
+		val route = strecke(0.0 to 500.0, 90.0 to 500.0, 95.0 to 500.0)
+		val rechner = rechner(route, 400.0, 100.0)
+		rechner.tempo = 5.0
+		assertFalse(rechner.tonFaellig())
+		rechner.rest = route.laenge - 455
+		rechner.bisKurve = 45.0
+		assertTrue(rechner.tonFaellig())
+		rechner.rest = route.laenge - 470
+		rechner.bisKurve = 30.0
+		assertFalse(rechner.tonFaellig())
+		// Geradeaus bleibt still
+		assertFalse(rechner(route, 980.0, 20.0).tonFaellig())
+		// Schnell unterwegs kommt der Ton früher
+		assertTrue(rechner(route, 400.0, 100.0).apply { tempo = 22.0 }.tonFaellig())
+	}
+
+	@Test
+	fun anstiegUndWind() {
+		val route = strecke(0.0 to 500.0, 90.0 to 500.0, 180.0 to 1_000.0)
+		val rechner = rechner(route, 400.0, null)
+		val hoehen = listOf(HoehenPunkt(0.0, 100.0), HoehenPunkt(500.0, 100.0), HoehenPunkt(1_500.0, 180.0), HoehenPunkt(2_000.0, 180.0))
+		rechner.route(route, hoehen, false, listOf(Anstieg(500.0, 1_000.0, 8.0, 80.0)))
+		assertNull(rechner.anstieg())
+		rechner.rest = route.laenge - 750
+		rechner.tempoMelden(3.0, 1_000)
+		val lage = rechner.anstieg()!!
+		assertEquals(listOf(750, 60, 250, 30), listOf(lage.rest, lage.hoehenmeter, lage.sekunden, lage.stelle))
+		assertEquals(8.0, lage.steigung, 0.11)
+		rechner.anstiegUmschalten()
+		assertNull(rechner.anstieg())
+		rechner.anstiegUmschalten()
+		assertTrue(rechner.anstieg() != null)
+		rechner.rest = route.laenge - 1_490
+		assertNull(rechner.anstieg())
+
+		// Nordwind mit 20: erst Gegenwind, dann von links, dann Rückenwind
+		rechner.wind = 20.0
+		rechner.windherkunft = 0.0
+		val wind = rechner.windstreifen(0.0, 2_000.0)
+		assertEquals(10, wind.size)
+		assertEquals(Windstueck(180, Windart.STARK), wind[0])
+		assertEquals(Windstueck(90, Windart.SEITE), wind[3])
+		assertEquals(Windstueck(0, Windart.RUECKEN), wind[8])
+		rechner.wind = 2.0
+		assertTrue(rechner.windstreifen(0.0, 2_000.0).isEmpty())
 	}
 
 	@Test
