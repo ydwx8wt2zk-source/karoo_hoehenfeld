@@ -1,7 +1,7 @@
 /*
  * Datei: Regensperre.kt
  * Version: 1.0.0
- * Geändert: 19.12.2026 15:48
+ * Geändert: 19.12.2026 15:51
  */
 package de.fulland.hoehenfeld
 
@@ -80,6 +80,7 @@ class Sperransicht(context: Context, private val beiEntsperren: () -> Unit) : Vi
 	}
 	private val zu = context.getDrawable(R.drawable.ic_lock)?.mutate()
 	private val offen = context.getDrawable(R.drawable.ic_lock_open)?.mutate()
+	private val uhr = Handler(Looper.getMainLooper())
 	private val verstecken = Runnable {
 		schieber = false
 		loslassen()
@@ -99,13 +100,14 @@ class Sperransicht(context: Context, private val beiEntsperren: () -> Unit) : Vi
 		get() = width - 132f * mass
 
 	init {
-		post { zeigen() }
+		// Beim Sperren einmal zeigen, wie es wieder aufgeht
+		uhr.post { zeigen() }
 	}
 
 	private fun zeigen() {
 		schieber = true
-		removeCallbacks(verstecken)
-		postDelayed(verstecken, SICHTBAR_MS)
+		uhr.removeCallbacks(verstecken)
+		uhr.postDelayed(verstecken, SICHTBAR_MS)
 		invalidate()
 	}
 
@@ -147,7 +149,7 @@ class Sperransicht(context: Context, private val beiEntsperren: () -> Unit) : Vi
 				if (schieber && finger == KEINER && hypot(x - links, y - mitte) <= 70f * mass) {
 					finger = event.getPointerId(nummer)
 					griff = x
-					removeCallbacks(verstecken)
+					uhr.removeCallbacks(verstecken)
 				} else if (x >= width - 130f * mass && y <= 130f * mass && finger == KEINER) {
 					zeigen()
 				}
@@ -173,7 +175,7 @@ class Sperransicht(context: Context, private val beiEntsperren: () -> Unit) : Vi
 	}
 
 	override fun onDetachedFromWindow() {
-		removeCallbacks(verstecken)
+		uhr.removeCallbacksAndMessages(null)
 		super.onDetachedFromWindow()
 	}
 
