@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
  * Version: 1.19.0
- * Geändert: 19.12.2026 13:19
+ * Geändert: 19.12.2026 13:23
  */
 package de.fulland.hoehenfeld
 
@@ -312,34 +312,39 @@ class SeitenAnsichtTest {
 	@Test
 	fun verbindungen() {
 		val w = Verbindungswaechter()
+		// Nie verbunden ist aus, nicht getrennt
+		assertEquals(true, w.aus(Bereich.PULS, 0))
 		w.melden(Bereich.PULS, false, 0)
-		w.fahrt(laeuft = true, ende = false, jetzt = 0)
-		// Nie verbunden zählt nicht
-		assertEquals(false, w.verbunden(Bereich.PULS))
+		assertEquals(true, w.aus(Bereich.PULS, 60_000))
 		assertEquals(emptySet<Bereich>(), w.getrennt(60_000))
-		Bereich.entries.forEach { w.melden(it, true, 60_000) }
-		assertEquals(true, w.verbunden(Bereich.PULS))
-		w.melden(Bereich.PULS, false, 100_000)
-		assertEquals(false, w.verbunden(Bereich.PULS))
-		w.melden(Bereich.PULS, false, 108_000)
-		w.melden(Bereich.RADAR_LICHT, false, 100_000)
-		assertEquals(emptySet<Bereich>(), w.getrennt(104_000))
-		assertEquals(setOf(Bereich.RADAR_LICHT), w.getrennt(105_000))
-		assertEquals(listOf(Bereich.RADAR_LICHT), w.neuGetrennt(106_000))
-		assertEquals(listOf(Bereich.PULS), w.neuGetrennt(110_000))
-		assertEquals(emptyList<Bereich>(), w.neuGetrennt(111_000))
-		w.melden(Bereich.PULS, true, 112_000)
-		assertEquals(setOf(Bereich.RADAR_LICHT), w.getrennt(130_000))
-		// Powermeter schläft in der Pause ein und hat danach wieder 10 Sekunden Zeit
-		w.fahrt(laeuft = false, ende = false, jetzt = 140_000)
-		w.melden(Bereich.LEISTUNG, false, 150_000)
-		assertEquals(setOf(Bereich.RADAR_LICHT), w.getrennt(300_000))
-		w.fahrt(laeuft = true, ende = false, jetzt = 400_000)
-		assertEquals(setOf(Bereich.RADAR_LICHT), w.getrennt(409_000))
-		assertEquals(setOf(Bereich.RADAR_LICHT, Bereich.LEISTUNG), w.getrennt(410_000))
-		w.fahrt(laeuft = false, ende = true, jetzt = 500_000)
-		w.fahrt(laeuft = true, ende = false, jetzt = 510_000)
-		assertEquals(emptySet<Bereich>(), w.getrennt(600_000))
+		val alle = listOf(Bereich.SCHALTUNG, Bereich.LEISTUNG, Bereich.PULS, Bereich.RADAR_LICHT)
+		alle.forEach { w.melden(it, true, 60_000) }
+		assertEquals(false, w.aus(Bereich.PULS, 60_000))
+		w.fahrt(laeuft = true, ende = false, jetzt = 60_000)
+		w.melden(Bereich.PULS, false, 80_000)
+		w.melden(Bereich.PULS, false, 88_000)
+		w.melden(Bereich.RADAR_LICHT, false, 80_000)
+		assertEquals(emptySet<Bereich>(), w.getrennt(84_000))
+		assertEquals(setOf(Bereich.RADAR_LICHT), w.getrennt(85_000))
+		assertEquals(listOf(Bereich.RADAR_LICHT), w.neuGetrennt(86_000))
+		assertEquals(listOf(Bereich.PULS), w.neuGetrennt(90_000))
+		assertEquals(emptyList<Bereich>(), w.neuGetrennt(91_000))
+		// Ohne neue Meldung gilt der Puls nach 30 Sekunden als weg, Schaltung und Powermeter nicht
+		w.melden(Bereich.PULS, true, 100_000)
+		assertEquals(setOf(Bereich.RADAR_LICHT), w.getrennt(129_000))
+		assertEquals(setOf(Bereich.RADAR_LICHT, Bereich.PULS), w.getrennt(140_000))
+		w.melden(Bereich.PULS, true, 141_000)
+		// Im Stand wird die Schaltung markiert, der Hinweis kommt erst in Fahrt
+		w.fahrt(laeuft = false, ende = false, jetzt = 141_000)
+		w.melden(Bereich.SCHALTUNG, false, 141_000)
+		assertEquals(setOf(Bereich.SCHALTUNG, Bereich.RADAR_LICHT), w.getrennt(160_000))
+		assertEquals(emptyList<Bereich>(), w.neuGetrennt(160_000))
+		w.fahrt(laeuft = true, ende = false, jetzt = 161_000)
+		assertEquals(emptyList<Bereich>(), w.neuGetrennt(165_000))
+		assertEquals(listOf(Bereich.SCHALTUNG), w.neuGetrennt(171_000))
+		w.fahrt(laeuft = false, ende = true, jetzt = 171_000)
+		assertEquals(emptySet<Bereich>(), w.getrennt(172_000))
+		assertEquals(true, w.aus(Bereich.SCHALTUNG, 172_000))
 	}
 
 	@Test
@@ -424,7 +429,7 @@ class SeitenAnsichtTest {
 		val weg = setOf(Bereich.PULS, Bereich.RADAR_LICHT, Bereich.SCHALTUNG)
 		speichern("v1", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU.copy(puls = null, gang = null, getrennt = weg), false), 480, 726)
 		speichern("v2", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU.copy(watt = null, kadenz = null, getrennt = setOf(Bereich.LEISTUNG)), true), 480, 726)
-		speichern("v5", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU.copy(radarAkku = null, radarAus = true), false), 480, 726)
+		speichern("v5", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU.copy(puls = null, gang = null, aus = weg), false), 480, 726)
 		speichern("v3", KartenAnsicht.bauen(context, 480, 212, KartenWerte(SeitenWerte.VORSCHAU.copy(getrennt = weg), "12:05", "16:22", false), false), 480, 212)
 		val getrennteZeilen = GeraeteListe.sortieren(GeraeteDataType.VORSCHAU.map { if (it.bereich == Bereich.PULS || it.bereich == Bereich.RADAR_LICHT) it.copy(stufe = null, aktuell = false, text = SeitenAnsicht.GETRENNT, getrennt = true) else it })
 		geraeteBild("v4", getrennteZeilen, 85.0, false)

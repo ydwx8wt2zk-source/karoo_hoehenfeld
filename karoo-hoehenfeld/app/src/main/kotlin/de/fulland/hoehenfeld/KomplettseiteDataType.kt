@@ -1,7 +1,7 @@
 /*
  * Datei: KomplettseiteDataType.kt
  * Version: 1.11.0
- * Geändert: 19.12.2026 13:19
+ * Geändert: 19.12.2026 13:23
  */
 package de.fulland.hoehenfeld
 
@@ -63,9 +63,8 @@ class KomplettseiteDataType(
 					val jetzt = System.currentTimeMillis()
 					speicher.werte.copy(
 						axsTeile = AkkuTeile.mitSchaltwerk(AkkuTeile.axs(speicher.geraete, jetzt), speicher.schaltwerk),
-						// Ein alter Akkustand darf nicht aussehen, als wäre das Radar an
-						radarAkku = AkkuTeile.radar(speicher.geraete, jetzt).takeIf { Verbindungen.verbunden(Bereich.RADAR_LICHT) },
-						radarAus = !Verbindungen.verbunden(Bereich.RADAR_LICHT),
+						radarAkku = AkkuTeile.radar(speicher.geraete, jetzt),
+						aus = Verbindungen.aus(jetzt),
 						getrennt = Verbindungen.getrennt(jetzt),
 						pause = Verpflegungsstand.anzeige(context, speicher.werte.fahrzeit, jetzt),
 						// Nur die Anzeige zählt, sonst würde jede Sekunde neu gezeichnet

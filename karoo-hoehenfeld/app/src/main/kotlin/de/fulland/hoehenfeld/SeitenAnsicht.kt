@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsicht.kt
  * Version: 1.11.0
- * Geändert: 19.12.2026 13:19
+ * Geändert: 19.12.2026 13:23
  */
 package de.fulland.hoehenfeld
 
@@ -21,6 +21,7 @@ object SeitenAnsicht {
 	private const val BASIS_HOEHE = 726f
 	private const val KOPF_HOEHE = 200f
 	const val GETRENNT = "getrennt"
+	const val AUS = "aus"
 
 	// Getrennt-Symbol je Feld
 	private val WEG = mapOf(
@@ -91,29 +92,31 @@ object SeitenAnsicht {
 			views.setInt(symbol, "setColorFilter", normal.schrift)
 		}
 
-		val punkte = Gangpunkte.zeichnen(werte.gang, werte.gangMax, nacht, faktor)
+		val punkte = Gangpunkte.zeichnen(werte.gang.takeIf { Bereich.SCHALTUNG !in werte.getrennt && Bereich.SCHALTUNG !in werte.aus }, werte.gangMax, nacht, faktor)
 		views.setViewVisibility(R.id.punkte_gang, if (punkte == null) View.GONE else View.VISIBLE)
 		if (punkte != null) views.setImageViewBitmap(R.id.punkte_gang, punkte)
 
 		val alleZellen = zellen(context, werte, pause, akkus)
-		val getrennt = getrennteZellen(werte)
+		// Rot für Geräte, die in dieser Fahrt abgerissen sind, grau für nie verbundene
+		val getrennt = stilleZellen(werte, werte.getrennt)
+		val aus = stilleZellen(werte, werte.aus)
+		val rot = SeitenFarben.getrennt(nacht)
+		val grau = SeitenFarben.grau(nacht)
 		for ((flaeche, symbol) in WEG) {
-			views.setViewVisibility(symbol, if (flaeche in getrennt) View.VISIBLE else View.GONE)
-			views.setInt(symbol, "setColorFilter", SeitenFarben.getrennt(nacht))
+			views.setViewVisibility(symbol, if (flaeche in getrennt || flaeche in aus) View.VISIBLE else View.GONE)
+			views.setInt(symbol, "setColorFilter", if (flaeche in getrennt) rot else grau)
 		}
-		val radarAus = werte.radarAus && R.id.zelle_radar !in getrennt
-		if (R.id.zelle_radar in getrennt || radarAus) views.setImageViewResource(R.id.icon_radar, R.drawable.ic_access_point_off)
 
 		for (vorlage in alleZellen) {
-			val weg = vorlage.flaeche in getrennt
-			val zelle = if (weg) getrennt(vorlage, normal) else vorlage
+			val weg = vorlage.flaeche in getrennt || vorlage.flaeche in aus
+			val hinweisFarbe = if (vorlage.flaeche in getrennt) rot else grau
+			val zelle = if (weg) stille(vorlage, normal, if (vorlage.flaeche in getrennt) GETRENNT else AUS) else vorlage
 			// Das Symbol steht an der Stelle des Werts, darunter folgt das Wort
-			val grau = radarAus && zelle.flaeche == R.id.zelle_radar
-			val hinweisFarbe = if (grau) SeitenFarben.grau(nacht) else SeitenFarben.getrennt(nacht)
 			views.setViewVisibility(zelle.wert, if (weg && zelle.extra != null) View.GONE else View.VISIBLE)
+			if (weg && zelle.icon in akkus) views.setImageViewResource(zelle.icon, R.drawable.ic_access_point_off)
 			val farbe = zelle.farbe ?: normal
 			views.setInt(zelle.flaeche, "setBackgroundColor", farbe.hintergrund)
-			val symbolFarbe = if (zelle.icon in akkus) if (weg || grau) hinweisFarbe else SeitenFarben.akkuSymbol(akkus[zelle.icon], nacht) else farbe.schrift
+			val symbolFarbe = if (zelle.icon in akkus) if (weg) hinweisFarbe else SeitenFarben.akkuSymbol(akkus[zelle.icon], nacht) else farbe.schrift
 			views.setInt(zelle.icon, "setColorFilter", symbolFarbe)
 			views.setTextColor(zelle.titel, farbe.schrift)
 			val symbolBreite = (if (zelle.titelGroesse < 20f) 11f else 14f) * dichte
@@ -124,7 +127,7 @@ object SeitenAnsicht {
 				passendeGroesse(zelle.titelText, zelle.titelGroesse * faktor, titelBreite, Typeface.NORMAL),
 			)
 			views.setTextViewText(zelle.wert, zelle.text)
-			views.setTextColor(zelle.wert, if (weg || grau) hinweisFarbe else farbe.schrift)
+			views.setTextColor(zelle.wert, if (weg) hinweisFarbe else farbe.schrift)
 			views.setTextViewTextSize(
 				zelle.wert,
 				TypedValue.COMPLEX_UNIT_PX,
@@ -139,19 +142,22 @@ object SeitenAnsicht {
 		return views
 	}
 
-	private fun getrennteZellen(w: SeitenWerte): Set<Int> = mutableSetOf<Int>().apply {
-		if (Bereich.LEISTUNG in w.getrennt) {
+	private fun stilleZellen(w: SeitenWerte, bereiche: Set<Bereich>): Set<Int> = mutableSetOf<Int>().apply {
+		if (Bereich.LEISTUNG in bereiche) {
 			add(R.id.zelle_watt)
 			// Die Kadenz kann auch von einem eigenen Sensor kommen
 			if (w.kadenz == null) add(R.id.zelle_kadenz)
 		}
-		if (Bereich.PULS in w.getrennt) add(R.id.zelle_puls)
-		if (Bereich.SCHALTUNG in w.getrennt) add(R.id.zelle_gang)
-		if (Bereich.RADAR_LICHT in w.getrennt) add(R.id.zelle_radar)
+		if (Bereich.PULS in bereiche) add(R.id.zelle_puls)
+		if (Bereich.SCHALTUNG in bereiche) {
+			add(R.id.zelle_gang)
+			add(R.id.zelle_schaltwerk)
+		}
+		if (Bereich.RADAR_LICHT in bereiche) add(R.id.zelle_radar)
 	}
 
-	private fun getrennt(z: Zelle, normal: Farbe): Zelle {
-		return Zelle(z.flaeche, z.icon, z.titel, z.wert, z.extra, z.titelText, GETRENNT, GETRENNT, normal, z.breite, z.titelGroesse, min(z.wertGroesse, 18f))
+	private fun stille(z: Zelle, normal: Farbe, wort: String): Zelle {
+		return Zelle(z.flaeche, z.icon, z.titel, z.wert, z.extra, z.titelText, wort, wort, normal, z.breite, z.titelGroesse, min(z.wertGroesse, 18f))
 	}
 
 	private fun zellen(context: Context, w: SeitenWerte, pause: Verpflegung?, akkus: Map<Int, Akkustufe?>): List<Zelle> {
@@ -169,7 +175,7 @@ object SeitenAnsicht {
 			Zelle(R.id.zelle_pause, R.id.icon_pause, R.id.titel_pause, R.id.wert_pause, null, pause?.titel ?: "Trinken", pause?.text ?: Format.LEER, null, SeitenFarben.pause(pause), 108f, 17f, 46f),
 			Zelle(R.id.zelle_gang, R.id.icon_gang, R.id.titel_gang, R.id.wert_gang, null, context.getString(R.string.titel_gang), Format.ganz(w.gang?.takeIf { it > 0 }), null, null, 108f, 17f, 46f),
 			Zelle(R.id.zelle_schaltwerk, R.id.icon_schaltwerk, R.id.titel_schaltwerk, R.id.wert_schaltwerk, null, context.getString(R.string.titel_schaltwerk), axsText(w.axsSchwaechstes), null, null, 108f, 17f, 18f),
-			Zelle(R.id.zelle_radar, R.id.icon_radar, R.id.titel_radar, R.id.wert_radar, null, context.getString(R.string.titel_radar), if (w.radarAus) "aus" else akkus[R.id.icon_radar]?.text ?: Format.LEER, null, null, 108f, 17f, 18f),
+			Zelle(R.id.zelle_radar, R.id.icon_radar, R.id.titel_radar, R.id.wert_radar, null, context.getString(R.string.titel_radar), akkus[R.id.icon_radar]?.text ?: Format.LEER, null, null, 108f, 17f, 18f),
 		)
 	}
 

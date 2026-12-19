@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.9.0
- * Geändert: 19.12.2026 13:11
+ * Version: 1.10.0
+ * Geändert: 19.12.2026 13:23
  */
 package de.fulland.hoehenfeld
 
@@ -10,6 +10,8 @@ import android.content.ActivityNotFoundException
 import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
+import android.os.Handler
+import android.os.Looper
 import android.view.View
 import android.widget.Button
 import android.widget.Switch
@@ -20,6 +22,13 @@ import io.hammerhead.karooext.models.OnLocationChanged
 class MainActivity : Activity() {
 	private val karooSystem by lazy { KarooSystemService(this) }
 	private var ortung: String? = null
+	private val uhr = Handler(Looper.getMainLooper())
+	private val sensoren = object : Runnable {
+		override fun run() {
+			findViewById<TextView>(R.id.sensoren_stand).text = Verbindungen.bericht(System.currentTimeMillis())
+			uhr.postDelayed(this, 1_000)
+		}
+	}
 
 	override fun onCreate(savedInstanceState: Bundle?) {
 		super.onCreate(savedInstanceState)
@@ -48,7 +57,13 @@ class MainActivity : Activity() {
 
 	override fun onResume() {
 		super.onResume()
+		sensoren.run()
 		zuhauseAnzeigen()
+	}
+
+	override fun onPause() {
+		uhr.removeCallbacks(sensoren)
+		super.onPause()
 	}
 
 	override fun onDestroy() {

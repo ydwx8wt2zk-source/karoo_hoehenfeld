@@ -1,7 +1,7 @@
 /*
  * Datei: KartenAnsicht.kt
- * Version: 1.3.0
- * Geändert: 19.12.2026 13:11
+ * Version: 1.4.0
+ * Geändert: 19.12.2026 13:23
  */
 package de.fulland.hoehenfeld
 
@@ -69,13 +69,13 @@ object KartenAnsicht {
 		return bitmap
 	}
 
-	// Ohne Text ist das Gerät getrennt
-	private class Feld(val icon: Int, val titel: String, val text: String?, val farbe: Farbe?)
+	// Ohne Text kommen keine Daten, abgerissen färbt das Symbol rot
+	private class Feld(val icon: Int, val titel: String, val text: String?, val farbe: Farbe?, val abgerissen: Boolean = false)
 
 	private fun zusatzzeile(context: Context, canvas: Canvas, w: SeitenWerte, normal: Farbe, nacht: Boolean, oben: Float, breite: Float, hoehe: Float, s: Float) {
 		val felder = listOf(
-			if (Bereich.PULS in w.getrennt) Feld(R.drawable.ic_heart, "Puls", null, null) else Feld(R.drawable.ic_heart, "Puls", Format.ganz(w.puls), SeitenFarben.zone(w.puls?.roundToInt(), w.pulsZonen)),
-			if (Bereich.LEISTUNG in w.getrennt) Feld(R.drawable.ic_bolt, "Watt", null, null) else Feld(R.drawable.ic_bolt, "Watt", Format.ganz(w.watt), SeitenFarben.zone(w.watt?.roundToInt(), w.wattZonen)),
+			if (Bereich.PULS in w.getrennt || Bereich.PULS in w.aus) Feld(R.drawable.ic_heart, "Puls", null, null, Bereich.PULS in w.getrennt) else Feld(R.drawable.ic_heart, "Puls", Format.ganz(w.puls), SeitenFarben.zone(w.puls?.roundToInt(), w.pulsZonen)),
+			if (Bereich.LEISTUNG in w.getrennt || Bereich.LEISTUNG in w.aus) Feld(R.drawable.ic_bolt, "Watt", null, null, Bereich.LEISTUNG in w.getrennt) else Feld(R.drawable.ic_bolt, "Watt", Format.ganz(w.watt), SeitenFarben.zone(w.watt?.roundToInt(), w.wattZonen)),
 			Feld(R.drawable.ic_percentage, "Steigung", Format.dezimal(w.steigung), SeitenFarben.steigung(w.steigung)),
 			Feld(R.drawable.ic_flag, "Rest Hm", Format.ganz(w.restAnstieg), null),
 		)
@@ -100,8 +100,8 @@ object KartenAnsicht {
 			canvas.drawText(feld.titel, titelStart + 21f * s, mitteY - 19f * s, titel)
 
 			if (feld.text == null) {
-				val rot = Farbe(farbe.hintergrund, SeitenFarben.getrennt(nacht))
-				Windkopf.symbol(context, canvas, R.drawable.ic_access_point_off, rot, mitteX, mitteY + 10f * s, 42f * s)
+				val symbolFarbe = Farbe(farbe.hintergrund, if (feld.abgerissen) SeitenFarben.getrennt(nacht) else SeitenFarben.grau(nacht))
+				Windkopf.symbol(context, canvas, R.drawable.ic_access_point_off, symbolFarbe, mitteX, mitteY + 10f * s, 42f * s)
 				return@forEachIndexed
 			}
 			val wert = Windkopf.schrift(farbe, Typeface.BOLD)

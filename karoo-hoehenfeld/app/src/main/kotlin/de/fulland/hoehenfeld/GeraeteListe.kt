@@ -1,7 +1,7 @@
 /*
  * Datei: GeraeteListe.kt
  * Version: 1.5.0
- * Geändert: 19.12.2026 13:19
+ * Geändert: 19.12.2026 13:23
  */
 package de.fulland.hoehenfeld
 

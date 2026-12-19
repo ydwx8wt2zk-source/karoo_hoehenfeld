@@ -1,7 +1,7 @@
 /*
  * Datei: Verbindungen.kt
  * Version: 1.1.0
- * Geändert: 19.12.2026 13:19
+ * Geändert: 19.12.2026 13:23
  */
 package de.fulland.hoehenfeld
 
@@ -10,6 +10,7 @@ import io.hammerhead.karooext.models.DataType
 import io.hammerhead.karooext.models.OnStreamState
 import io.hammerhead.karooext.models.RideState
 import io.hammerhead.karooext.models.StreamState
+import java.util.concurrent.ConcurrentHashMap
 
 // Überwacht im Hintergrund, ob die Sensoren der laufenden Fahrt noch senden
 object Verbindungen {
@@ -22,6 +23,7 @@ object Verbindungen {
 	private var karoo: KarooSystemService? = null
 	private var consumer: List<String> = emptyList()
 	private val waechter = Verbindungswaechter()
+	private val zustaende = ConcurrentHashMap<Bereich, Pair<String, Long>>()
 
 	@Synchronized
 	fun starten(karooSystem: KarooSystemService) {
@@ -29,12 +31,9 @@ object Verbindungen {
 		karoo = karooSystem
 		consumer = TYPEN.map { (bereich, typ) ->
 			karooSystem.addConsumer(OnStreamState.StartStreaming(typ)) { event: OnStreamState ->
-				when (event.state) {
-					is StreamState.Streaming -> waechter.melden(bereich, true, System.currentTimeMillis())
-					is StreamState.Searching, is StreamState.NotAvailable -> waechter.melden(bereich, false, System.currentTimeMillis())
-					// Das Radar muss wirklich senden, sonst gilt es als aus
-					else -> if (bereich == Bereich.RADAR_LICHT) waechter.melden(bereich, false, System.currentTimeMillis())
-				}
+				val jetzt = System.currentTimeMillis()
+				waechter.melden(bereich, event.state is StreamState.Streaming, jetzt)
+				zustaende[bereich] = event.state.javaClass.simpleName to jetzt
 			}
 		}
 	}
@@ -50,7 +49,14 @@ object Verbindungen {
 
 	fun getrennt(jetzt: Long): Set<Bereich> = waechter.getrennt(jetzt)
 
-	fun verbunden(bereich: Bereich): Boolean = waechter.verbunden(bereich)
+	// Bereiche, die in dieser Fahrt noch gar nicht gesendet haben
+	fun aus(jetzt: Long): Set<Bereich> = TYPEN.keys.filter { waechter.aus(it, jetzt) }.toSet()
+
+	// Für die Fehlersuche in der App: was der Karoo zuletzt gemeldet hat
+	fun bericht(jetzt: Long): String = TYPEN.keys.joinToString("\n") { bereich ->
+		val (zustand, zeit) = zustaende[bereich] ?: return@joinToString "${name(bereich)}: keine Meldung"
+		"${name(bereich)}: $zustand, vor ${(jetzt - zeit) / 1000} s"
+	}
 
 	// Namen der Geräte, deren Abriss noch nicht gemeldet wurde
 	fun neuGetrennt(jetzt: Long): String? = waechter.neuGetrennt(jetzt).map(::name).takeIf { it.isNotEmpty() }?.joinToString(", ")
@@ -64,20 +70,24 @@ object Verbindungen {
 }
 
 class Verbindungswaechter {
-	// Wert ist null, solange Daten ankommen, sonst der Zeitpunkt des Abrisses
-	private val wegSeit = mutableMapOf<Bereich, Long?>()
+	private class Stand(var sendet: Boolean, var seit: Long, var zuletzt: Long, var jeVerbunden: Boolean)
+
+	private val staende = mutableMapOf<Bereich, Stand>()
 	private val gemeldet = mutableSetOf<Bereich>()
 	private var laeuft = false
 	private var laeuftSeit = 0L
 
-	// Nur Geräte, die schon einmal gesendet haben, können getrennt sein
 	@Synchronized
-	fun melden(bereich: Bereich, verbunden: Boolean, jetzt: Long) {
-		if (verbunden) {
-			wegSeit[bereich] = null
+	fun melden(bereich: Bereich, sendet: Boolean, jetzt: Long) {
+		val stand = staende.getOrPut(bereich) { Stand(sendet, jetzt, jetzt, sendet) }
+		if (stand.sendet != sendet) {
+			stand.sendet = sendet
+			stand.seit = jetzt
+		}
+		if (sendet) {
+			stand.zuletzt = jetzt
+			stand.jeVerbunden = true
 			gemeldet -= bereich
-		} else if (bereich in wegSeit && wegSeit[bereich] == null) {
-			wegSeit[bereich] = jetzt
 		}
 	}
 
@@ -87,33 +97,43 @@ class Verbindungswaechter {
 		this.laeuft = laeuft
 		if (ende) {
 			// Für die nächste Fahrt zählt nur, was jetzt noch verbunden ist
-			wegSeit.entries.removeAll { it.value != null }
+			staende.forEach { (bereich, stand) -> if (wegSeit(bereich, jetzt) != null) stand.jeVerbunden = false }
 			gemeldet.clear()
 		}
 	}
 
-	@Synchronized
-	fun getrennt(jetzt: Long): Set<Bereich> = wegSeit.filter { (bereich, seit) ->
-		if (seit == null) return@filter false
-		// Powermeter und Schaltung schlafen im Stand ein, das ist kein Abriss
-		val schlaeft = bereich == Bereich.LEISTUNG || bereich == Bereich.SCHALTUNG
-		if (schlaeft && !laeuft) return@filter false
-		val beginn = if (schlaeft) maxOf(seit, laeuftSeit) else seit
-		jetzt - beginn >= if (bereich == Bereich.RADAR_LICHT) RADAR_MS else GEDULD_MS
-	}.keys
+	// Zeitpunkt des Abrisses, null solange Daten kommen. Beim Puls zählt auch Funkstille, er sendet sonst ständig.
+	private fun wegSeit(bereich: Bereich, jetzt: Long): Long? {
+		val stand = staende[bereich] ?: return 0
+		if (!stand.sendet) return stand.seit
+		return stand.zuletzt.takeIf { bereich == Bereich.PULS && jetzt - it >= STILLE_MS }
+	}
 
 	@Synchronized
-	fun verbunden(bereich: Bereich): Boolean = bereich in wegSeit && wegSeit[bereich] == null
+	fun aus(bereich: Bereich, jetzt: Long): Boolean = staende[bereich]?.jeVerbunden != true && wegSeit(bereich, jetzt) != null
 
+	@Synchronized
+	fun getrennt(jetzt: Long): Set<Bereich> = staende.filter { (bereich, stand) ->
+		val seit = wegSeit(bereich, jetzt)
+		stand.jeVerbunden && seit != null && jetzt - seit >= geduld(bereich)
+	}.keys.toSet()
+
+	// Für den einmaligen Hinweis: Powermeter und Schaltung schlafen im Stand ein, das ist kein Abriss
 	@Synchronized
 	fun neuGetrennt(jetzt: Long): List<Bereich> {
-		val neu = getrennt(jetzt) - gemeldet
+		val neu = getrennt(jetzt).filter { bereich ->
+			val schlaeft = bereich == Bereich.LEISTUNG || bereich == Bereich.SCHALTUNG
+			bereich !in gemeldet && (!schlaeft || (laeuft && jetzt - laeuftSeit >= geduld(bereich)))
+		}
 		gemeldet += neu
 		return neu.sorted()
 	}
 
+	private fun geduld(bereich: Bereich): Long = if (bereich == Bereich.RADAR_LICHT) RADAR_MS else GEDULD_MS
+
 	private companion object {
 		const val GEDULD_MS = 10_000L
 		const val RADAR_MS = 5_000L
+		const val STILLE_MS = 30_000L
 	}
 }
