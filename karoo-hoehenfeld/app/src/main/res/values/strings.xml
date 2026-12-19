@@ -2,7 +2,7 @@
 <!--
 	Datei: strings.xml
 	Version: 1.26.0
-	Geändert: 19.12.2026 18:02
+	Geändert: 19.12.2026 18:05
 -->
 <resources>
 	<string name="app_name">KarooApp</string>
@@ -68,10 +68,10 @@
 	<string name="sekunden">%1$d Sekunden</string>
 	<string name="gruppe_titel">Mitfahrer-Nachrichten</string>
 	<string name="gruppe_name">Dein Name</string>
-	<string name="gruppe_code">Gruppencode, bei allen gleich</string>
+	<string name="gruppe_code">Gruppencode</string>
 	<string name="gruppe_neu">Neuen Code erzeugen</string>
 	<string name="gruppe_pruefen">Speichern und prüfen</string>
-	<string name="gruppe_aus">Name und Gruppencode eintragen. Jeder in der Gruppe braucht sein Handy mit Internet. Mit jeder Nachricht wird dein Standort an die Gruppe gesendet. Kein Ersatz für den Notruf.</string>
+	<string name="gruppe_aus">Name und Gruppencode eintragen, der Code ist bei allen gleich. Jeder in der Gruppe braucht sein Handy mit Internet. Mit jeder Nachricht wird dein Standort an die Gruppe gesendet. Kein Ersatz für den Notruf.</string>
 	<string name="gruppe_an">Eingerichtet. Die Nachrichten findest du im Schnellzugriff.</string>
 	<string name="gruppe_laeuft">Prüfe die Verbindung …</string>
 	<string name="sperre_titel">Regensperre</string>

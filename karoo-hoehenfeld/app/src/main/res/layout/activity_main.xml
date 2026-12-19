@@ -2,7 +2,7 @@
 <!--
 	Datei: activity_main.xml
 	Version: 1.17.0
-	Geändert: 19.12.2026 18:02
+	Geändert: 19.12.2026 18:05
 -->
 <LinearLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -29,6 +29,7 @@
 			android:layout_marginEnd="10dp"
 			android:contentDescription="@string/menu_zurueck"
 			android:src="@drawable/ic_arrow_left"
+			android:tint="@color/menu_schrift"
 			android:visibility="gone" />
 
 		<TextView
@@ -78,7 +79,8 @@
 						android:layout_width="26dp"
 						android:layout_height="26dp"
 						android:importantForAccessibility="no"
-						android:src="@drawable/ic_gauge" />
+						android:src="@drawable/ic_gauge"
+			android:tint="@color/menu_schrift" />
 
 					<LinearLayout
 						android:layout_width="0dp"
@@ -110,7 +112,8 @@
 						android:layout_width="20dp"
 						android:layout_height="20dp"
 						android:importantForAccessibility="no"
-						android:src="@drawable/ic_chevron_right" />
+						android:src="@drawable/ic_chevron_right"
+			android:tint="@color/menu_schrift" />
 				</LinearLayout>
 
 				<LinearLayout
@@ -128,7 +131,8 @@
 						android:layout_width="26dp"
 						android:layout_height="26dp"
 						android:importantForAccessibility="no"
-						android:src="@drawable/ic_bottle" />
+						android:src="@drawable/ic_bottle"
+			android:tint="@color/menu_schrift" />
 
 					<LinearLayout
 						android:layout_width="0dp"
@@ -160,7 +164,8 @@
 						android:layout_width="20dp"
 						android:layout_height="20dp"
 						android:importantForAccessibility="no"
-						android:src="@drawable/ic_chevron_right" />
+						android:src="@drawable/ic_chevron_right"
+			android:tint="@color/menu_schrift" />
 				</LinearLayout>
 
 				<LinearLayout
@@ -178,7 +183,8 @@
 						android:layout_width="26dp"
 						android:layout_height="26dp"
 						android:importantForAccessibility="no"
-						android:src="@drawable/ic_cloud_rain" />
+						android:src="@drawable/ic_cloud_rain"
+			android:tint="@color/menu_schrift" />
 
 					<LinearLayout
 						android:layout_width="0dp"
@@ -210,7 +216,8 @@
 						android:layout_width="20dp"
 						android:layout_height="20dp"
 						android:importantForAccessibility="no"
-						android:src="@drawable/ic_chevron_right" />
+						android:src="@drawable/ic_chevron_right"
+			android:tint="@color/menu_schrift" />
 				</LinearLayout>
 
 				<LinearLayout
@@ -228,7 +235,8 @@
 						android:layout_width="26dp"
 						android:layout_height="26dp"
 						android:importantForAccessibility="no"
-						android:src="@drawable/ic_bell" />
+						android:src="@drawable/ic_bell"
+			android:tint="@color/menu_schrift" />
 
 					<LinearLayout
 						android:layout_width="0dp"
@@ -260,7 +268,8 @@
 						android:layout_width="20dp"
 						android:layout_height="20dp"
 						android:importantForAccessibility="no"
-						android:src="@drawable/ic_chevron_right" />
+						android:src="@drawable/ic_chevron_right"
+			android:tint="@color/menu_schrift" />
 				</LinearLayout>
 
 				<LinearLayout
@@ -278,7 +287,8 @@
 						android:layout_width="26dp"
 						android:layout_height="26dp"
 						android:importantForAccessibility="no"
-						android:src="@drawable/ic_message_circle" />
+						android:src="@drawable/ic_message_circle"
+			android:tint="@color/menu_schrift" />
 
 					<LinearLayout
 						android:layout_width="0dp"
@@ -310,7 +320,8 @@
 						android:layout_width="20dp"
 						android:layout_height="20dp"
 						android:importantForAccessibility="no"
-						android:src="@drawable/ic_chevron_right" />
+						android:src="@drawable/ic_chevron_right"
+			android:tint="@color/menu_schrift" />
 				</LinearLayout>
 
 				<LinearLayout
@@ -328,7 +339,8 @@
 						android:layout_width="26dp"
 						android:layout_height="26dp"
 						android:importantForAccessibility="no"
-						android:src="@drawable/ic_music" />
+						android:src="@drawable/ic_music"
+			android:tint="@color/menu_schrift" />
 
 					<LinearLayout
 						android:layout_width="0dp"
@@ -360,7 +372,8 @@
 						android:layout_width="20dp"
 						android:layout_height="20dp"
 						android:importantForAccessibility="no"
-						android:src="@drawable/ic_chevron_right" />
+						android:src="@drawable/ic_chevron_right"
+			android:tint="@color/menu_schrift" />
 				</LinearLayout>
 
 				<LinearLayout
@@ -378,7 +391,8 @@
 						android:layout_width="26dp"
 						android:layout_height="26dp"
 						android:importantForAccessibility="no"
-						android:src="@drawable/ic_adjustments_horizontal" />
+						android:src="@drawable/ic_adjustments_horizontal"
+			android:tint="@color/menu_schrift" />
 
 					<LinearLayout
 						android:layout_width="0dp"
@@ -410,7 +424,8 @@
 						android:layout_width="20dp"
 						android:layout_height="20dp"
 						android:importantForAccessibility="no"
-						android:src="@drawable/ic_chevron_right" />
+						android:src="@drawable/ic_chevron_right"
+			android:tint="@color/menu_schrift" />
 				</LinearLayout>
 
 				<LinearLayout
@@ -428,7 +443,8 @@
 						android:layout_width="26dp"
 						android:layout_height="26dp"
 						android:importantForAccessibility="no"
-						android:src="@drawable/ic_access_point" />
+						android:src="@drawable/ic_access_point"
+			android:tint="@color/menu_schrift" />
 
 					<LinearLayout
 						android:layout_width="0dp"
@@ -460,7 +476,8 @@
 						android:layout_width="20dp"
 						android:layout_height="20dp"
 						android:importantForAccessibility="no"
-						android:src="@drawable/ic_chevron_right" />
+						android:src="@drawable/ic_chevron_right"
+			android:tint="@color/menu_schrift" />
 				</LinearLayout>
 
 				<LinearLayout
@@ -478,7 +495,8 @@
 						android:layout_width="26dp"
 						android:layout_height="26dp"
 						android:importantForAccessibility="no"
-						android:src="@drawable/ic_info_circle" />
+						android:src="@drawable/ic_info_circle"
+			android:tint="@color/menu_schrift" />
 
 					<LinearLayout
 						android:layout_width="0dp"
@@ -510,7 +528,8 @@
 						android:layout_width="20dp"
 						android:layout_height="20dp"
 						android:importantForAccessibility="no"
-						android:src="@drawable/ic_chevron_right" />
+						android:src="@drawable/ic_chevron_right"
+			android:tint="@color/menu_schrift" />
 				</LinearLayout>
 			</LinearLayout>
 

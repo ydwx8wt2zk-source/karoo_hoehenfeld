@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
  * Version: 1.18.0
- * Geändert: 19.12.2026 18:02
+ * Geändert: 19.12.2026 18:05
  */
 package de.fulland.hoehenfeld
 
@@ -99,11 +99,11 @@ class MainActivity : Activity() {
 		fun liste(vararg teile: String?): String = teile.filterNotNull().joinToString(", ").ifEmpty { "Alles aus" }
 		for (eintrag in Menuseite.entries) {
 			findViewById<TextView>(eintrag.stand).text = when (eintrag) {
-				Menuseite.HAUPTSEITE -> "${if (Einstellungen.rundinstrumente(this)) "Rundinstrumente" else "Klassisch"}, Watt über ${Einstellungen.wattSekunden(this)} s"
+				Menuseite.HAUPTSEITE -> "${if (Einstellungen.rundinstrumente(this)) "Rund" else "Klassisch"}, Watt über ${Einstellungen.wattSekunden(this)} s"
 				Menuseite.VERPFLEGUNG -> {
 					val trinken = Einstellungen.trinkMinuten(this)
 					val essen = if (Einstellungen.nachEnergie(this)) "${Einstellungen.essZiel(this)} kcal" else "${Einstellungen.essMinuten(this)} min"
-					"Trinken ${if (trinken == 0) "aus" else "$trinken min"}, Essen ${if (Einstellungen.essMinuten(this) == 0) "aus" else essen}"
+					"${if (trinken == 0) "Trinken aus" else "Alle $trinken min"}, ${if (Einstellungen.essMinuten(this) == 0) "Essen aus" else essen}"
 				}
 				Menuseite.WETTER -> liste(anAus(Einstellungen.wetterbericht(this), "Bericht"), anAus(Einstellungen.regenwarnung(this), "Regenwarnung"))
 				Menuseite.HINWEISE -> liste(anAus(Einstellungen.abbiegeton(this), "Abbiegen"), anAus(Einstellungen.bergwarnung(this), "Berg"), anAus(Einstellungen.trennhinweis(this), "Verbindung"))
