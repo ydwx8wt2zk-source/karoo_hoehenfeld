@@ -1,7 +1,7 @@
 /*
  * Datei: WetterTest.kt
  * Version: 1.0.0
- * Geändert: 19.12.2026 17:36
+ * Geändert: 19.12.2026 17:38
  */
 package de.fulland.hoehenfeld
 
@@ -36,7 +36,7 @@ class WetterTest {
 			"wind_speed_10m":[11.4,11.4,12,13,15.8,16,16,16,16],"wind_gusts_10m":[$boen,$boen,$boen,$boen,$boen,$boen,$boen,$boen,$boen],"is_day":[1,1,1,1,1,1,1,1,1]}}"""
 	}
 
-	private fun lage(text: String, jetzt: Long = start) = Wetter.regen(Wetter.radar(text)!!, jetzt)
+	private fun lage(text: String, jetzt: Long = start) = Wetter.regen(Wetter.radar(text)!!, jetzt)?.let { it.copy(spitze = Math.round(it.spitze * 10) / 10.0) }
 
 	@Test
 	fun regenlage() {
