@@ -1,7 +1,7 @@
 /*
  * Datei: AnstiegAnsicht.kt
  * Version: 1.1.0
- * Geändert: 19.12.2026 12:58
+ * Geändert: 19.12.2026 13:01
  */
 package de.fulland.hoehenfeld
 
@@ -43,8 +43,8 @@ object AnstiegAnsicht {
 			val start = mitte - (klein.measureText(titel) + 21f * s) / 2f
 			Windkopf.symbol(context, canvas, symbol, farbe, start + 9f * s, 15f * s, 18f * s)
 			canvas.drawText(titel, start + 21f * s, 21f * s, klein)
-			val fett = Windkopf.schrift(farbe, Typeface.BOLD).apply { textSize = 40f * s }
-			Windkopf.einpassen(fett, wert, zelle - 10f * s)
+			val fett = Windkopf.schrift(farbe, Typeface.BOLD).apply { textSize = 38f * s }
+			Windkopf.einpassen(fett, wert, zelle - 18f * s)
 			canvas.drawText(wert, mitte - fett.measureText(wert) / 2f, 62f * s, fett)
 		}
 		form(canvas, lage, farbe, b.toFloat(), 84f * s, h.toFloat(), s)
