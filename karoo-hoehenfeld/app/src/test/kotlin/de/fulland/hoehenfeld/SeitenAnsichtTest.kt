@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
- * Version: 1.25.0
- * Geändert: 19.12.2026 15:51
+ * Version: 1.26.0
+ * Geändert: 19.12.2026 15:59
  */
 package de.fulland.hoehenfeld
 
@@ -276,7 +276,7 @@ class SeitenAnsichtTest {
 		val context = RuntimeEnvironment.getApplication()
 		assertNull(Schnellzugriff.stand(context, 1_000))
 		Schnellzugriff.aktion(context, SchnellAktion.OEFFNEN, 1_000)
-		assertEquals(SchnellStand(false, false), Schnellzugriff.stand(context, 2_000))
+		assertEquals(SchnellStand(false, wlan = Wlan.lage(context), musikHinweis = Hinweis.ANMELDEN), Schnellzugriff.stand(context, 2_000))
 		assertNull(Schnellzugriff.stand(context, 16_500))
 		Schnellzugriff.aktion(context, SchnellAktion.OEFFNEN, 20_000)
 		Schnellzugriff.aktion(context, SchnellAktion.KARTE, 21_000)
@@ -425,8 +425,8 @@ class SeitenAnsichtTest {
 		val essen = SeitenWerte.VORSCHAU.copy(pause = Verpflegung.naechste(1_500_000.0, 15, 45, trinkStart = 1_400, essEnergie = 380))
 		speichern("b4", SeitenAnsicht.bauen(context, 480, 726, essen, false, anstieg = lage), 480, 726)
 		speichern("b5", SeitenAnsicht.bauen(context, 480, 726, abfahrt, true, anstieg = lage.copy(sekunden = 4_980, stelle = 2, hoehenmeter = 1_240)), 480, 726)
-		speichern("s1", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, false, schnell = SchnellStand(false, true, gruppe = true, sperrbar = true, licht = Lichtstand(Lichtlage.DA, "STEADY4", listOf("STEADY4"))), schnellKlicks = SchnellReceiver.klicks(context)), 480, 726)
-		speichern("s2", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, true, schnell = SchnellStand(true, false, licht = Lichtstand(Lichtlage.DA, "OFF", listOf("STEADY4")))), 480, 726)
+		speichern("s1", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, false, schnell = SchnellStand(true, gruppe = true, sperrbar = true, wlan = Wlanlage.AN, musikLaeuft = true, licht = Lichtstand(Lichtlage.DA, "STEADY4", listOf("STEADY4"))), schnellKlicks = SchnellReceiver.klicks(context)), 480, 726)
+		speichern("s2", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, true, schnell = SchnellStand(false, musikHinweis = Hinweis.ANMELDEN, licht = Lichtstand(Lichtlage.DA, "OFF", listOf("STEADY4")))), 480, 726)
 		val weg = setOf(Bereich.PULS, Bereich.RADAR_LICHT, Bereich.SCHALTUNG)
 		speichern("v1", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU.copy(puls = null, gang = null, getrennt = weg), false), 480, 726)
 		speichern("v2", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU.copy(watt = null, kadenz = null, getrennt = setOf(Bereich.LEISTUNG)), true), 480, 726)
@@ -436,10 +436,10 @@ class SeitenAnsichtTest {
 		val getrennteZeilen = GeraeteListe.sortieren(GeraeteDataType.VORSCHAU.map { if (it.bereich == Bereich.PULS || it.bereich == Bereich.RADAR_LICHT) it.copy(stufe = null, aktuell = false, text = SeitenAnsicht.GETRENNT, getrennt = true) else it })
 		geraeteBild("v4", getrennteZeilen, 85.0, false)
 		val varia = Lichtstand(Lichtlage.DA, "SLOW_FLASH", listOf("STEADY4", "STEADY5", "SLOW_FLASH", "FAST_FLASH"))
-		speichern("s5", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, false, schnell = SchnellStand(false, true, licht = varia, lichtseite = true), schnellKlicks = SchnellReceiver.klicks(context)), 480, 726)
-		speichern("s6", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, false, schnell = SchnellStand(false, true, licht = Lichtstand(Lichtlage.GETRENNT))), 480, 726)
-		speichern("s3", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, false, schnell = SchnellStand(false, true, gruppe = true, nachrichten = true), schnellKlicks = SchnellReceiver.klicks(context)), 480, 726)
-		speichern("s4", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, true, schnell = SchnellStand(false, true, gruppe = true, nachrichten = true, bestaetigen = true, ziel = "Peter")), 480, 726)
+		speichern("s5", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, false, schnell = SchnellStand(true, licht = varia, lichtseite = true), schnellKlicks = SchnellReceiver.klicks(context)), 480, 726)
+		speichern("s6", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, false, schnell = SchnellStand(true, licht = Lichtstand(Lichtlage.GETRENNT))), 480, 726)
+		speichern("s3", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, false, schnell = SchnellStand(true, gruppe = true, nachrichten = true), schnellKlicks = SchnellReceiver.klicks(context)), 480, 726)
+		speichern("s4", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, true, schnell = SchnellStand(true, gruppe = true, nachrichten = true, bestaetigen = true, ziel = "Peter")), 480, 726)
 		speichern("a0", MusikAnsicht.bauen(context, 480, 742, musik, 0, false), 480, 742)
 	}
 

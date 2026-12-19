@@ -1,7 +1,7 @@
 /*
  * Datei: Schnellzugriff.kt
- * Version: 1.4.0
- * Geändert: 19.12.2026 15:51
+ * Version: 1.5.0
+ * Geändert: 19.12.2026 15:59
  */
 package de.fulland.hoehenfeld
 
@@ -12,10 +12,7 @@ import android.content.Intent
 import io.hammerhead.karooext.KarooSystemService
 import io.hammerhead.karooext.models.KarooEffect
 import io.hammerhead.karooext.models.LaunchPinDrop
-import io.hammerhead.karooext.models.PauseRide
 import io.hammerhead.karooext.models.PerformHardwareAction
-import io.hammerhead.karooext.models.ResumeRide
-import io.hammerhead.karooext.models.RideState
 import io.hammerhead.karooext.models.ShowMapPage
 import io.hammerhead.karooext.models.Symbol
 import io.hammerhead.karooext.models.TurnScreenOff
@@ -24,7 +21,7 @@ enum class SchnellAktion {
 	OEFFNEN,
 	SCHLIESSEN,
 	SPERRE,
-	PAUSE,
+	WLAN,
 	KARTE,
 	HAUSE,
 	BILDSCHIRM,
@@ -43,22 +40,21 @@ enum class SchnellAktion {
 	LICHT_3,
 	LICHT_4,
 	LICHT_AUS,
+	MUSIK,
+	TITEL,
 }
 
 // nachrichten und lichtseite zeigen eine zweite Seite, bestaetigen wartet auf das zweite Antippen beim Sturz
-data class SchnellStand(val pausiert: Boolean, val zuhause: Boolean, val gruppe: Boolean = false, val nachrichten: Boolean = false, val bestaetigen: Boolean = false, val ziel: String? = null, val licht: Lichtstand = Lichtstand(Lichtlage.FEHLT), val lichtseite: Boolean = false, val sperrbar: Boolean = false)
+data class SchnellStand(val zuhause: Boolean, val gruppe: Boolean = false, val nachrichten: Boolean = false, val bestaetigen: Boolean = false, val ziel: String? = null, val licht: Lichtstand = Lichtstand(Lichtlage.FEHLT), val lichtseite: Boolean = false, val sperrbar: Boolean = false, val wlan: Wlanlage = Wlanlage.AUS, val musikLaeuft: Boolean = false, val musikHinweis: Hinweis? = null)
 
 // Tasten für den Karoo, erreichbar durch Antippen von Tempo und Wind
 object Schnellzugriff {
 	private const val OFFEN_MS = 15_000L
 	private const val STURZ_MS = 8_000L
-	private const val LICHT_MS = 5_000L
+	private const val KURZ_MS = 5_000L
 
 	@Volatile
 	private var karoo: KarooSystemService? = null
-
-	@Volatile
-	private var fahrt: RideState? = null
 
 	@Volatile
 	private var offenBis = 0L
@@ -72,6 +68,8 @@ object Schnellzugriff {
 	@Volatile
 	private var sturzBis = 0L
 
+	private val LICHTTASTEN = SchnellAktion.LICHT..SchnellAktion.LICHT_AUS
+
 	fun starten(karooSystem: KarooSystemService) {
 		karoo = karooSystem
 	}
@@ -80,14 +78,11 @@ object Schnellzugriff {
 		karoo = null
 	}
 
-	fun fahrt(zustand: RideState) {
-		fahrt = zustand
-	}
-
 	// Schließt sich von selbst, damit die Fahrdaten nicht lange verdeckt bleiben
 	fun stand(context: Context, jetzt: Long): SchnellStand? {
 		if (jetzt >= offenBis) return null
-		return SchnellStand((fahrt as? RideState.Paused)?.auto == false, Einstellungen.zuhause(context) != null, Gruppeneinstellung.eingerichtet(context), nachrichten, jetzt < sturzBis, Gruppe.treffpunkt(jetzt)?.name, Licht.stand(jetzt), lichtseite, Regensperre.erlaubt(context))
+		val musik = Musik.takt(sichtbar = true)
+		return SchnellStand(Einstellungen.zuhause(context) != null, Gruppeneinstellung.eingerichtet(context), nachrichten, jetzt < sturzBis, Gruppe.treffpunkt(jetzt)?.name, Licht.stand(jetzt), lichtseite, Regensperre.erlaubt(context), Wlan.lage(context), musik.wiedergabe?.laeuft == true, musik.hinweis)
 	}
 
 	private fun senden(effekt: KarooEffect) {
@@ -102,8 +97,9 @@ object Schnellzugriff {
 		val lichtwahl = aktion == SchnellAktion.LICHT && licht.lage == Lichtlage.DA && licht.modi.size > 1
 		offenBis = when {
 			aktion == SchnellAktion.OEFFNEN || nachfragen || seiteAuf || lichtwahl -> jetzt + OFFEN_MS
-			// Kurz offen lassen, damit zu sehen ist, ob das Licht geschaltet hat
-			aktion >= SchnellAktion.LICHT && licht.lage in listOf(Lichtlage.DA, Lichtlage.SUCHT) -> jetzt + LICHT_MS
+			// Kurz offen lassen, damit die Wirkung zu sehen ist
+			aktion in LICHTTASTEN && licht.lage in listOf(Lichtlage.DA, Lichtlage.SUCHT) -> jetzt + KURZ_MS
+			aktion == SchnellAktion.WLAN || aktion == SchnellAktion.MUSIK || aktion == SchnellAktion.TITEL -> jetzt + KURZ_MS
 			else -> 0
 		}
 		lichtseite = lichtwahl
@@ -113,11 +109,13 @@ object Schnellzugriff {
 		when (aktion) {
 			SchnellAktion.OEFFNEN, SchnellAktion.SCHLIESSEN -> Unit
 			SchnellAktion.SPERRE -> if (Regensperre.erlaubt(context)) Regensperre.sperren(context) else app(context)
-			SchnellAktion.PAUSE -> when ((fahrt as? RideState.Paused)?.auto) {
-				false -> senden(ResumeRide)
-				true -> Unit
-				null -> if (fahrt is RideState.Recording) senden(PauseRide)
+			SchnellAktion.WLAN -> if (!Wlan.umschalten(context, ::senden)) offenBis = 0
+			SchnellAktion.MUSIK -> when {
+				!SpotifyZugang.angemeldet(context) -> app(context)
+				Musik.takt(sichtbar = true).wiedergabe == null -> Musik.aktion(MusikAktion.HINWEIS)
+				else -> Musik.aktion(MusikAktion.START)
 			}
+			SchnellAktion.TITEL -> Musik.aktion(MusikAktion.WEITER)
 			SchnellAktion.KARTE -> senden(ShowMapPage(false))
 			SchnellAktion.HAUSE -> {
 				val ort = Einstellungen.zuhause(context)

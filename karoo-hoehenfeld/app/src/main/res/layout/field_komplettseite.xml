@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: field_komplettseite.xml
-	Version: 1.11.0
-	Geändert: 19.12.2026 15:51
+	Version: 1.12.0
+	Geändert: 19.12.2026 15:59
 -->
 <FrameLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -781,7 +781,7 @@
 			android:layout_width="match_parent"
 			android:layout_height="0dp"
 			android:layout_marginTop="1dp"
-			android:layout_weight="160"
+			android:layout_weight="138"
 			android:baselineAligned="false"
 			android:orientation="horizontal">
 
@@ -818,7 +818,7 @@
 			</LinearLayout>
 
 			<LinearLayout
-				android:id="@+id/schnell_pause"
+				android:id="@+id/schnell_wlan"
 				android:layout_width="0dp"
 				android:layout_height="match_parent"
 				android:layout_marginStart="1dp"
@@ -827,14 +827,14 @@
 				android:orientation="vertical">
 
 				<ImageView
-					android:id="@+id/schnell_pause_symbol"
+					android:id="@+id/schnell_wlan_symbol"
 					android:layout_width="34dp"
 					android:layout_height="34dp"
 					android:importantForAccessibility="no"
-					android:src="@drawable/ic_player_pause" />
+					android:src="@drawable/ic_wifi" />
 
 				<TextView
-					android:id="@+id/schnell_pause_text"
+					android:id="@+id/schnell_wlan_text"
 					android:layout_width="wrap_content"
 					android:layout_height="wrap_content"
 					android:layout_marginTop="3dp"
@@ -843,7 +843,7 @@
 					android:textStyle="bold" />
 
 				<TextView
-					android:id="@+id/schnell_pause_zusatz"
+					android:id="@+id/schnell_wlan_zusatz"
 					android:layout_width="wrap_content"
 					android:layout_height="wrap_content"
 					android:includeFontPadding="false"
@@ -855,7 +855,7 @@
 			android:layout_width="match_parent"
 			android:layout_height="0dp"
 			android:layout_marginTop="1dp"
-			android:layout_weight="160"
+			android:layout_weight="138"
 			android:baselineAligned="false"
 			android:orientation="horizontal">
 
@@ -929,7 +929,7 @@
 			android:layout_width="match_parent"
 			android:layout_height="0dp"
 			android:layout_marginTop="1dp"
-			android:layout_weight="160"
+			android:layout_weight="138"
 			android:baselineAligned="false"
 			android:orientation="horizontal">
 
@@ -1003,7 +1003,7 @@
 			android:layout_width="match_parent"
 			android:layout_height="0dp"
 			android:layout_marginTop="1dp"
-			android:layout_weight="160"
+			android:layout_weight="138"
 			android:baselineAligned="false"
 			android:orientation="horizontal">
 
@@ -1072,6 +1072,66 @@
 					android:layout_height="wrap_content"
 					android:includeFontPadding="false"
 					android:maxLines="1" />
+			</LinearLayout>
+		</LinearLayout>
+
+		<LinearLayout
+			android:layout_width="match_parent"
+			android:layout_height="0dp"
+			android:layout_marginTop="1dp"
+			android:layout_weight="84"
+			android:baselineAligned="false"
+			android:orientation="horizontal">
+
+			<LinearLayout
+				android:id="@+id/schnell_musik"
+				android:layout_width="0dp"
+				android:layout_height="match_parent"
+				android:layout_weight="1"
+				android:gravity="center"
+				android:orientation="horizontal">
+
+				<ImageView
+					android:id="@+id/schnell_musik_symbol"
+					android:layout_width="24dp"
+					android:layout_height="24dp"
+					android:importantForAccessibility="no"
+					android:src="@drawable/ic_player_pause" />
+
+				<TextView
+					android:id="@+id/schnell_musik_text"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:layout_marginStart="5dp"
+					android:includeFontPadding="false"
+					android:maxLines="1"
+					android:textStyle="bold" />
+			</LinearLayout>
+
+			<LinearLayout
+				android:id="@+id/schnell_titelweiter"
+				android:layout_width="0dp"
+				android:layout_height="match_parent"
+				android:layout_marginStart="1dp"
+				android:layout_weight="1"
+				android:gravity="center"
+				android:orientation="horizontal">
+
+				<ImageView
+					android:id="@+id/schnell_titelweiter_symbol"
+					android:layout_width="24dp"
+					android:layout_height="24dp"
+					android:importantForAccessibility="no"
+					android:src="@drawable/ic_player_skip_forward" />
+
+				<TextView
+					android:id="@+id/schnell_titelweiter_text"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:layout_marginStart="5dp"
+					android:includeFontPadding="false"
+					android:maxLines="1"
+					android:textStyle="bold" />
 			</LinearLayout>
 		</LinearLayout>
 	</LinearLayout>

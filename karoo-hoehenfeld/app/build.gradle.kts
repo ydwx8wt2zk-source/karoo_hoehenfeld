@@ -1,7 +1,7 @@
 /*
  * Datei: build.gradle.kts
- * Version: 1.22.0
- * Geändert: 19.12.2026 15:51
+ * Version: 1.23.0
+ * Geändert: 19.12.2026 15:59
  */
 plugins {
 	id("com.android.application")
@@ -17,9 +17,10 @@ android {
 	defaultConfig {
 		applicationId = "de.fulland.hoehenfeld"
 		minSdk = 23
-		targetSdk = 34
+		// Nur bis 28 darf die App das WLAN schalten
+		targetSdk = 28
 		versionCode = buildNumber
-		versionName = "1.22.$buildNumber"
+		versionName = "1.23.$buildNumber"
 	}
 
 	// Fester Schlüssel, damit Updates über die installierte App passen
@@ -42,6 +43,10 @@ android {
 	compileOptions {
 		sourceCompatibility = JavaVersion.VERSION_1_8
 		targetCompatibility = JavaVersion.VERSION_1_8
+	}
+
+	lint {
+		disable += "ExpiredTargetSdkVersion"
 	}
 
 	testOptions {

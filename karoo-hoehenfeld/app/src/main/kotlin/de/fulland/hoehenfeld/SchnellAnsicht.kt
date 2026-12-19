@@ -1,7 +1,7 @@
 /*
  * Datei: SchnellAnsicht.kt
- * Version: 1.4.0
- * Geändert: 19.12.2026 15:51
+ * Version: 1.5.0
+ * Geändert: 19.12.2026 15:59
  */
 package de.fulland.hoehenfeld
 
@@ -37,7 +37,8 @@ object SchnellAnsicht {
 		views.setTextColor(R.id.schnell_titel, normal.schrift)
 		views.setTextViewTextSize(R.id.schnell_titel, TypedValue.COMPLEX_UNIT_PX, 32f * faktor)
 		klicks?.get(SchnellAktion.SCHLIESSEN)?.let { views.setOnClickPendingIntent(R.id.schnell_zu, it) }
-		views.setImageViewResource(R.id.schnell_pause_symbol, if (stand.pausiert) R.drawable.ic_player_play else R.drawable.ic_player_pause)
+		views.setImageViewResource(R.id.schnell_wlan_symbol, if (stand.wlan == Wlanlage.AUS) R.drawable.ic_wifi_off else R.drawable.ic_wifi)
+		musik(views, stand, nacht, faktor, klicks)
 
 		views.setImageViewResource(R.id.schnell_licht_symbol, if (stand.licht.an) R.drawable.ic_bulb else R.drawable.ic_bulb_off)
 
@@ -115,6 +116,30 @@ object SchnellAnsicht {
 		Taste(SchnellAktion.LICHT_AUS, R.id.licht_aus, R.id.licht_aus_symbol, R.id.licht_aus_text, 0, ""),
 	)
 
+	// Schmale Zeile für Spotify, grau solange es nichts zu steuern gibt
+	private fun musik(views: RemoteViews, stand: SchnellStand, nacht: Boolean, faktor: Float, klicks: Map<SchnellAktion, PendingIntent>?) {
+		val normal = SeitenFarben.normal(nacht)
+		val grau = normal.copy(schrift = SeitenFarben.grau(nacht))
+		val name = when (stand.musikHinweis) {
+			Hinweis.ANMELDEN -> "Anmelden"
+			Hinweis.EMPFANG -> "Kein Empfang"
+			Hinweis.GERAET -> "Spotify schläft"
+			Hinweis.LADEN -> "Lädt …"
+			else -> if (stand.musikLaeuft) "Pause" else "Abspielen"
+		}
+		val startbar = stand.musikHinweis == null || stand.musikHinweis == Hinweis.NICHTS
+		views.setImageViewResource(R.id.schnell_musik_symbol, if (stand.musikLaeuft) R.drawable.ic_player_pause else R.drawable.ic_player_play)
+		zeile(views, R.id.schnell_musik, R.id.schnell_musik_symbol, R.id.schnell_musik_text, name, faktor, if (startbar) normal else grau, klicks?.get(SchnellAktion.MUSIK))
+		zeile(views, R.id.schnell_titelweiter, R.id.schnell_titelweiter_symbol, R.id.schnell_titelweiter_text, "Weiter", faktor, if (stand.musikHinweis == null) normal else grau, klicks?.get(SchnellAktion.TITEL))
+	}
+
+	private fun zeile(views: RemoteViews, flaeche: Int, symbol: Int, text: Int, name: String, faktor: Float, farbe: Farbe, klick: PendingIntent?) {
+		views.setInt(flaeche, "setBackgroundColor", farbe.hintergrund)
+		views.setInt(symbol, "setColorFilter", farbe.schrift)
+		text(views, text, name, 24f * faktor, farbe)
+		klick?.let { views.setOnClickPendingIntent(flaeche, it) }
+	}
+
 	private fun licht(licht: Lichtstand): String = when (licht.lage) {
 		Lichtlage.FEHLT -> "nicht gekoppelt"
 		Lichtlage.SUCHT -> "verbindet …"
@@ -135,7 +160,7 @@ object SchnellAnsicht {
 		}
 		return listOf(
 			Taste(SchnellAktion.CENTER, R.id.schnell_center, R.id.schnell_center_symbol, R.id.schnell_center_text, R.id.schnell_center_zusatz, "Control Center"),
-			Taste(SchnellAktion.PAUSE, R.id.schnell_pause, R.id.schnell_pause_symbol, R.id.schnell_pause_text, R.id.schnell_pause_zusatz, if (stand.pausiert) "Weiter" else "Pause", farbe = if (stand.pausiert) SeitenFarben.GRUEN else SeitenFarben.ORANGE),
+			Taste(SchnellAktion.WLAN, R.id.schnell_wlan, R.id.schnell_wlan_symbol, R.id.schnell_wlan_text, R.id.schnell_wlan_zusatz, "WLAN", stand.wlan.text, if (stand.wlan == Wlanlage.AN) SeitenFarben.BLAU else null),
 			Taste(SchnellAktion.KARTE, R.id.schnell_karte, R.id.schnell_karte_symbol, R.id.schnell_karte_text, R.id.schnell_karte_zusatz, "Karte"),
 			Taste(SchnellAktion.HAUSE, R.id.schnell_hause, R.id.schnell_hause_symbol, R.id.schnell_hause_text, R.id.schnell_hause_zusatz, "Nach Hause", if (stand.zuhause) "" else "nicht gesetzt"),
 			Taste(SchnellAktion.BILDSCHIRM, R.id.schnell_bildschirm, R.id.schnell_bildschirm_symbol, R.id.schnell_bildschirm_text, R.id.schnell_bildschirm_zusatz, "Bildschirm aus"),
