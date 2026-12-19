@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsicht.kt
  * Version: 1.10.0
- * Geändert: 19.12.2026 13:08
+ * Geändert: 19.12.2026 13:11
  */
 package de.fulland.hoehenfeld
 
@@ -22,12 +22,12 @@ object SeitenAnsicht {
 	private const val KOPF_HOEHE = 200f
 	const val GETRENNT = "getrennt"
 
-	// Symbole, die bei einer getrennten Verbindung wechseln
-	private val SYMBOLE = mapOf(
-		R.id.icon_watt to R.drawable.ic_bolt,
-		R.id.icon_kadenz to R.drawable.ic_rotate_clockwise,
-		R.id.icon_puls to R.drawable.ic_heart,
-		R.id.icon_gang to R.drawable.ic_settings,
+	// Getrennt-Symbol je Feld
+	private val WEG = mapOf(
+		R.id.zelle_watt to R.id.weg_watt,
+		R.id.zelle_kadenz to R.id.weg_kadenz,
+		R.id.zelle_puls to R.id.weg_puls,
+		R.id.zelle_gang to R.id.weg_gang,
 	)
 
 	private class Zelle(
@@ -97,17 +97,21 @@ object SeitenAnsicht {
 
 		val alleZellen = zellen(context, werte, pause, akkus)
 		val getrennt = getrennteZellen(werte)
-		for ((icon, bild) in SYMBOLE) {
-			val weg = getrennt.any { id -> alleZellen.any { it.flaeche == id && it.icon == icon } }
-			views.setImageViewResource(icon, if (weg) R.drawable.ic_access_point_off else bild)
+		for ((flaeche, symbol) in WEG) {
+			views.setViewVisibility(symbol, if (flaeche in getrennt) View.VISIBLE else View.GONE)
+			views.setInt(symbol, "setColorFilter", SeitenFarben.getrennt(nacht))
 		}
 		if (R.id.zelle_radar in getrennt) views.setImageViewResource(R.id.icon_radar, R.drawable.ic_access_point_off)
 
 		for (vorlage in alleZellen) {
-			val zelle = if (vorlage.flaeche in getrennt) getrennt(vorlage, normal, nacht) else vorlage
+			val weg = vorlage.flaeche in getrennt
+			val zelle = if (weg) getrennt(vorlage, normal) else vorlage
+			// Das Symbol steht an der Stelle des Werts, darunter folgt das Wort
+			val hinweisFarbe = SeitenFarben.getrennt(nacht)
+			views.setViewVisibility(zelle.wert, if (weg && zelle.extra != null) View.GONE else View.VISIBLE)
 			val farbe = zelle.farbe ?: normal
 			views.setInt(zelle.flaeche, "setBackgroundColor", farbe.hintergrund)
-			val symbolFarbe = if (zelle.icon in akkus && zelle.flaeche !in getrennt) SeitenFarben.akkuSymbol(akkus[zelle.icon], nacht) else farbe.schrift
+			val symbolFarbe = if (zelle.icon in akkus) if (weg) hinweisFarbe else SeitenFarben.akkuSymbol(akkus[zelle.icon], nacht) else farbe.schrift
 			views.setInt(zelle.icon, "setColorFilter", symbolFarbe)
 			views.setTextColor(zelle.titel, farbe.schrift)
 			val symbolBreite = (if (zelle.titelGroesse < 20f) 11f else 14f) * dichte
@@ -118,7 +122,7 @@ object SeitenAnsicht {
 				passendeGroesse(zelle.titelText, zelle.titelGroesse * faktor, titelBreite, Typeface.NORMAL),
 			)
 			views.setTextViewText(zelle.wert, zelle.text)
-			views.setTextColor(zelle.wert, farbe.schrift)
+			views.setTextColor(zelle.wert, if (weg) hinweisFarbe else farbe.schrift)
 			views.setTextViewTextSize(
 				zelle.wert,
 				TypedValue.COMPLEX_UNIT_PX,
@@ -126,7 +130,7 @@ object SeitenAnsicht {
 			)
 			if (zelle.extra != null) {
 				views.setTextViewText(zelle.extra, zelle.extraText)
-				views.setTextColor(zelle.extra, farbe.schrift)
+				views.setTextColor(zelle.extra, if (weg) hinweisFarbe else farbe.schrift)
 				views.setTextViewTextSize(zelle.extra, TypedValue.COMPLEX_UNIT_PX, 24f * faktor)
 			}
 		}
@@ -144,11 +148,8 @@ object SeitenAnsicht {
 		if (Bereich.RADAR_LICHT in w.getrennt) add(R.id.zelle_radar)
 	}
 
-	// Große Felder behalten den Strich, kleine zeigen nur das Wort
-	private fun getrennt(z: Zelle, normal: Farbe, nacht: Boolean): Zelle {
-		val farbe = Farbe(normal.hintergrund, SeitenFarben.getrennt(nacht))
-		val klein = z.extra == null
-		return Zelle(z.flaeche, z.icon, z.titel, z.wert, z.extra, z.titelText, if (klein) GETRENNT else Format.LEER, GETRENNT, farbe, z.breite, z.titelGroesse, if (klein) min(z.wertGroesse, 25f) else z.wertGroesse)
+	private fun getrennt(z: Zelle, normal: Farbe): Zelle {
+		return Zelle(z.flaeche, z.icon, z.titel, z.wert, z.extra, z.titelText, GETRENNT, GETRENNT, normal, z.breite, z.titelGroesse, min(z.wertGroesse, 18f))
 	}
 
 	private fun zellen(context: Context, w: SeitenWerte, pause: Verpflegung?, akkus: Map<Int, Akkustufe?>): List<Zelle> {

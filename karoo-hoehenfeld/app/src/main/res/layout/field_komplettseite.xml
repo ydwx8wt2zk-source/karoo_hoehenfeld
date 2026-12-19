@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: field_komplettseite.xml
-	Version: 1.6.0
-	Geändert: 19.12.2026 12:27
+	Version: 1.7.0
+	Geändert: 19.12.2026 13:11
 -->
 <FrameLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -188,6 +188,14 @@
 						android:textSize="10dp" />
 				</LinearLayout>
 
+				<ImageView
+					android:id="@+id/weg_watt"
+					android:layout_width="32dp"
+					android:layout_height="32dp"
+					android:importantForAccessibility="no"
+					android:src="@drawable/ic_access_point_off"
+					android:visibility="gone" />
+
 				<TextView
 					android:id="@+id/wert_watt"
 					android:layout_width="wrap_content"
@@ -239,6 +247,14 @@
 						android:textSize="10dp" />
 				</LinearLayout>
 
+				<ImageView
+					android:id="@+id/weg_kadenz"
+					android:layout_width="32dp"
+					android:layout_height="32dp"
+					android:importantForAccessibility="no"
+					android:src="@drawable/ic_access_point_off"
+					android:visibility="gone" />
+
 				<TextView
 					android:id="@+id/wert_kadenz"
 					android:layout_width="wrap_content"
@@ -289,6 +305,14 @@
 						android:text="@string/titel_puls"
 						android:textSize="10dp" />
 				</LinearLayout>
+
+				<ImageView
+					android:id="@+id/weg_puls"
+					android:layout_width="32dp"
+					android:layout_height="32dp"
+					android:importantForAccessibility="no"
+					android:src="@drawable/ic_access_point_off"
+					android:visibility="gone" />
 
 				<TextView
 					android:id="@+id/wert_puls"
@@ -574,6 +598,14 @@
 						android:textSize="10dp" />
 				</LinearLayout>
 
+				<ImageView
+					android:id="@+id/weg_gang"
+					android:layout_width="22dp"
+					android:layout_height="22dp"
+					android:importantForAccessibility="no"
+					android:src="@drawable/ic_access_point_off"
+					android:visibility="gone" />
+
 				<TextView
 					android:id="@+id/wert_gang"
 					android:layout_width="wrap_content"
@@ -759,7 +791,7 @@
 					android:layout_width="34dp"
 					android:layout_height="34dp"
 					android:importantForAccessibility="no"
-					android:src="@drawable/ic_flag" />
+					android:src="@drawable/ic_rotate_clockwise" />
 
 				<TextView
 					android:id="@+id/schnell_runde_text"

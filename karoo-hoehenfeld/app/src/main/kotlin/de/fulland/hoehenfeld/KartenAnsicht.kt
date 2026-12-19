@@ -1,7 +1,7 @@
 /*
  * Datei: KartenAnsicht.kt
  * Version: 1.3.0
- * Geändert: 19.12.2026 13:08
+ * Geändert: 19.12.2026 13:11
  */
 package de.fulland.hoehenfeld
 
@@ -69,13 +69,13 @@ object KartenAnsicht {
 		return bitmap
 	}
 
-	private data class Feld(val icon: Int, val titel: String, val text: String, val farbe: Farbe?)
+	// Ohne Text ist das Gerät getrennt
+	private class Feld(val icon: Int, val titel: String, val text: String?, val farbe: Farbe?)
 
 	private fun zusatzzeile(context: Context, canvas: Canvas, w: SeitenWerte, normal: Farbe, nacht: Boolean, oben: Float, breite: Float, hoehe: Float, s: Float) {
-		val weg = Feld(R.drawable.ic_access_point_off, "", SeitenAnsicht.GETRENNT, Farbe(normal.hintergrund, SeitenFarben.getrennt(nacht)))
 		val felder = listOf(
-			if (Bereich.PULS in w.getrennt) weg.copy(titel = "Puls") else Feld(R.drawable.ic_heart, "Puls", Format.ganz(w.puls), SeitenFarben.zone(w.puls?.roundToInt(), w.pulsZonen)),
-			if (Bereich.LEISTUNG in w.getrennt) weg.copy(titel = "Watt") else Feld(R.drawable.ic_bolt, "Watt", Format.ganz(w.watt), SeitenFarben.zone(w.watt?.roundToInt(), w.wattZonen)),
+			if (Bereich.PULS in w.getrennt) Feld(R.drawable.ic_heart, "Puls", null, null) else Feld(R.drawable.ic_heart, "Puls", Format.ganz(w.puls), SeitenFarben.zone(w.puls?.roundToInt(), w.pulsZonen)),
+			if (Bereich.LEISTUNG in w.getrennt) Feld(R.drawable.ic_bolt, "Watt", null, null) else Feld(R.drawable.ic_bolt, "Watt", Format.ganz(w.watt), SeitenFarben.zone(w.watt?.roundToInt(), w.wattZonen)),
 			Feld(R.drawable.ic_percentage, "Steigung", Format.dezimal(w.steigung), SeitenFarben.steigung(w.steigung)),
 			Feld(R.drawable.ic_flag, "Rest Hm", Format.ganz(w.restAnstieg), null),
 		)
@@ -99,6 +99,11 @@ object KartenAnsicht {
 			Windkopf.symbol(context, canvas, feld.icon, farbe, titelStart + 9f * s, mitteY - 25f * s, 18f * s)
 			canvas.drawText(feld.titel, titelStart + 21f * s, mitteY - 19f * s, titel)
 
+			if (feld.text == null) {
+				val rot = Farbe(farbe.hintergrund, SeitenFarben.getrennt(nacht))
+				Windkopf.symbol(context, canvas, R.drawable.ic_access_point_off, rot, mitteX, mitteY + 10f * s, 42f * s)
+				return@forEachIndexed
+			}
 			val wert = Windkopf.schrift(farbe, Typeface.BOLD)
 			wert.textSize = 46f * s
 			Windkopf.einpassen(wert, feld.text, rechts - links - 12f * s)
