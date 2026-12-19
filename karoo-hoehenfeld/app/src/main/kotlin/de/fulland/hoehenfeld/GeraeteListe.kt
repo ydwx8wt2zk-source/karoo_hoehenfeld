@@ -1,7 +1,7 @@
 /*
  * Datei: GeraeteListe.kt
- * Version: 1.1.0
- * Geändert: 19.12.2026 09:46
+ * Version: 1.2.0
+ * Geändert: 19.12.2026 11:49
  */
 package de.fulland.hoehenfeld
 
@@ -35,7 +35,7 @@ object GeraeteListe {
 
 	// Nur verbundene Geräte. Ohne Angabe zur Verbindung zählt die letzte Akkumeldung.
 	fun lesen(geraete: SavedDevices, jetzt: Long, schaltwerk: Akkustufe?, verbindungen: Map<Bereich, Verbindung> = emptyMap()): List<GeraeteZeile> {
-		val verbunden = geraete.devices.filter { it.enabled }.groupBy { bereich(it) }.flatMap { (bereich, liste) ->
+		val verbunden = nurAktuellesRad(geraete.devices.filter { it.enabled }).groupBy { bereich(it) }.flatMap { (bereich, liste) ->
 			val verbindung = verbindungen[bereich]?.takeIf { bereich != Bereich.RADAR_LICHT || liste.any(::istRadar) }
 			val sender = liste.filter { istQuelle(it, verbindung?.quelle) }
 			when {
@@ -55,7 +55,17 @@ object GeraeteListe {
 				teile.map { (name, detail) -> zeile(bereich, name, detail, zeit, jetzt, sicher) }
 			}
 		}
-		return sortieren(mitSchaltwerk(zeilen.filter { it.aktuell }, schaltwerk))
+		// Meldet ein Rad denselben Hebel mehrfach, bleibt eine Zeile
+		val einzeln = zeilen.filter { it.aktuell }.distinctBy { if (it.bereich == Bereich.SCHALTUNG) it.name else it }
+		return sortieren(mitSchaltwerk(einzeln, schaltwerk))
+	}
+
+	// Stehen mehrere Räder mit AXS in der Nähe, zählt nur das zuletzt gemeldete
+	private fun nurAktuellesRad(geraete: List<SavedDevices.SavedDevice>): List<SavedDevices.SavedDevice> {
+		val raeder = geraete.filter { bereich(it) == Bereich.SCHALTUNG && it.components.orEmpty().size > 1 }
+		if (raeder.size < 2) return geraete
+		val aktuell = raeder.maxByOrNull { rad -> rad.components.orEmpty().values.mapNotNull { it.lastBatteryUpdate }.maxOrNull() ?: rad.details.lastBatteryUpdate ?: 0L }
+		return geraete.filter { it === aktuell || it !in raeder }
 	}
 
 	// Schwächste Akkus zuerst, länger nicht gemeldete Geräte ans Ende

@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
  * Version: 1.14.0
- * Geändert: 19.12.2026 11:47
+ * Geändert: 19.12.2026 11:49
  */
 package de.fulland.hoehenfeld
 
@@ -196,6 +196,11 @@ class SeitenAnsichtTest {
 		val liste = GeraeteListe.lesen(gekoppelt, jetzt, Akkustufe.LEER)
 		assertEquals(listOf("Schaltwerk", "Hebel links", "Power 51689", "Pulsgurt", "Varia"), liste.map { it.name })
 		assertEquals(listOf("Leer", "Tief", "Voll", "OK", "OK"), liste.map { it.text })
+		// Ein zweites Rad, das kurz vorher in der Nähe war, taucht nicht auf
+		val zweiRaeder = SavedDevices(gekoppelt.devices + geraet("Rennrad", "TYPE_SHIFTING_REAR_GEAR_ID", detail(null, null), mapOf("RED CONTROLLER (L)" to detail(BatteryStatus.CRITICAL, jetzt - 5_000), "RED CONTROLLER (R)" to detail(BatteryStatus.NEW, jetzt - 5_000))))
+		assertEquals(liste.map { it.name to it.text }, GeraeteListe.lesen(zweiRaeder, jetzt, Akkustufe.LEER).map { it.name to it.text })
+		assertEquals("Hebel links", SeitenWerte(axsTeile = AkkuTeile.axs(AkkuTeile.lesen(zweiRaeder), jetzt)).axsSchwaechstes?.name)
+		assertEquals(Akkustufe.TIEF, SeitenWerte(axsTeile = AkkuTeile.axs(AkkuTeile.lesen(zweiRaeder), jetzt)).axsSchwaechstes?.stufe)
 		// Sendet der andere Powermeter, erscheint nur er; suchende Sensoren fallen weg
 		val genau = GeraeteListe.lesen(
 			gekoppelt,

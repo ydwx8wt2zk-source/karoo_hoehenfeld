@@ -1,7 +1,7 @@
 /*
  * Datei: Bedienhilfe.kt
  * Version: 1.0.0
- * Geändert: 19.12.2026 11:47
+ * Geändert: 19.12.2026 11:49
  */
 package de.fulland.hoehenfeld
 
@@ -16,7 +16,7 @@ import timber.log.Timber
 
 // schalten tippt das Gefundene an, sonst bleibt die passende Seite nur offen
 enum class Bedienziel(val titel: String, val muster: Regex, val schalten: Boolean) {
-	REGEN("Regensperre", Regex("rain|regen|touch ?lock|bildschirmsperre", RegexOption.IGNORE_CASE), true),
+	REGEN("Regensperre", Regex("\\brain|\\bregen|touch ?lock|bildschirmsperre", RegexOption.IGNORE_CASE), true),
 	LICHT("Varia-Licht", Regex("\\b(lights?|lichter|licht|varia|rtl ?\\d*)\\b", RegexOption.IGNORE_CASE), false),
 	;
 

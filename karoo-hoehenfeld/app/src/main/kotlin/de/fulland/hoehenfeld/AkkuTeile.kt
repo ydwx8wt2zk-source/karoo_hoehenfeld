@@ -1,7 +1,7 @@
 /*
  * Datei: AkkuTeile.kt
- * Version: 1.1.0
- * Geändert: 19.12.2026 10:09
+ * Version: 1.2.0
+ * Geändert: 19.12.2026 11:49
  */
 package de.fulland.hoehenfeld
 
@@ -38,7 +38,10 @@ object AkkuTeile {
 
 	// Alle Teile der Geräte, die sich zuletzt gemeldet haben
 	fun axs(geraete: List<AkkuGeraet>, jetzt: Long): List<AkkuTeil> {
-		return geraete.filter { !it.radar && aktuell(it, jetzt) }.flatMap { it.teile }.sortedWith(compareBy({ it.rang }, { it.name }))
+		// Stehen mehrere Räder in der Nähe, zählt je Bauteil die neueste Meldung
+		val neueste = geraete.filter { !it.radar && aktuell(it, jetzt) }.sortedByDescending { it.zeit }
+		val rad = neueste.firstOrNull { it.teile.size > 1 }
+		return neueste.filter { it.teile.size < 2 || it === rad }.flatMap { it.teile }.distinctBy { it.name }.sortedWith(compareBy({ it.rang }, { it.name }))
 	}
 
 	fun radar(geraete: List<AkkuGeraet>, jetzt: Long): Akkustufe? {
