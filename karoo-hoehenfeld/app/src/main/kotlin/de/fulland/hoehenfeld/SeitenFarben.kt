@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenFarben.kt
- * Version: 1.2.0
- * Geändert: 19.12.2026 08:13
+ * Version: 1.3.0
+ * Geändert: 19.12.2026 08:56
  */
 package de.fulland.hoehenfeld
 
@@ -58,6 +58,7 @@ object SeitenFarben {
 
 	fun pause(pause: Verpflegung?): Farbe? = when {
 		pause == null -> null
+		pause.quittiert -> GRUEN
 		pause.faellig -> ROT
 		pause.sekunden <= 120 -> ORANGE
 		else -> null

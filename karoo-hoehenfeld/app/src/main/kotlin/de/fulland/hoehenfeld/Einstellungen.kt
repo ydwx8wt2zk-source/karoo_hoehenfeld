@@ -1,7 +1,7 @@
 /*
  * Datei: Einstellungen.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 07:43
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 08:56
  */
 package de.fulland.hoehenfeld
 
@@ -13,6 +13,8 @@ object Einstellungen {
 	const val MAXIMUM = 120
 	private const val TRINKEN = "trink_minuten"
 	private const val ESSEN = "ess_minuten"
+	private const val TRINK_START = "trink_start"
+	private const val ESS_START = "ess_start"
 
 	fun trinkMinuten(context: Context): Int = speicher(context).getInt(TRINKEN, 15)
 
@@ -21,6 +23,14 @@ object Einstellungen {
 	fun trinkenSetzen(context: Context, minuten: Int) = setzen(context, TRINKEN, minuten)
 
 	fun essenSetzen(context: Context, minuten: Int) = setzen(context, ESSEN, minuten)
+
+	fun trinkStart(context: Context): Long = speicher(context).getLong(TRINK_START, 0)
+
+	fun essStart(context: Context): Long = speicher(context).getLong(ESS_START, 0)
+
+	fun startSetzen(context: Context, trinkStart: Long, essStart: Long) {
+		speicher(context).edit().putLong(TRINK_START, trinkStart).putLong(ESS_START, essStart).apply()
+	}
 
 	private fun setzen(context: Context, name: String, minuten: Int) {
 		speicher(context).edit().putInt(name, minuten.coerceIn(0, MAXIMUM)).apply()

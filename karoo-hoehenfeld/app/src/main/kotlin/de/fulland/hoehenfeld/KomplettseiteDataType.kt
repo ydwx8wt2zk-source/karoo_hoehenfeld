@@ -1,7 +1,7 @@
 /*
  * Datei: KomplettseiteDataType.kt
- * Version: 1.3.0
- * Geändert: 19.12.2026 08:46
+ * Version: 1.4.0
+ * Geändert: 19.12.2026 08:56
  */
 package de.fulland.hoehenfeld
 
@@ -50,6 +50,8 @@ class KomplettseiteDataType(
 		val speicher = Speicher(if (config.preview) SeitenWerte.VORSCHAU else SeitenWerte())
 		val consumer = if (config.preview) emptyList() else abonnieren(speicher)
 
+		val klick = if (config.preview) null else VerpflegungReceiver.klick(context)
+
 		// Der Karoo nimmt höchstens eine Aktualisierung pro Sekunde an
 		val executor = Executors.newSingleThreadScheduledExecutor()
 		var letzterStand: Pair<SeitenWerte, Boolean>? = null
@@ -62,14 +64,15 @@ class KomplettseiteDataType(
 					speicher.werte.copy(
 						axsTeile = AkkuTeile.mitSchaltwerk(AkkuTeile.axs(speicher.geraete, jetzt), speicher.schaltwerk),
 						radarAkku = AkkuTeile.radar(speicher.geraete, jetzt),
-						trinkMinuten = Einstellungen.trinkMinuten(context),
-						essMinuten = Einstellungen.essMinuten(context),
+						pause = Verpflegungsstand.anzeige(context, speicher.werte.fahrzeit, jetzt),
+						// Nur die Anzeige zählt, sonst würde jede Sekunde neu gezeichnet
+						fahrzeit = null,
 					)
 				}
 				val stand = werte to istNacht(context)
 				if (stand != letzterStand) {
 					emitter.updateView(
-						SeitenAnsicht.bauen(context, config.viewSize.first, config.viewSize.second, stand.first, stand.second),
+						SeitenAnsicht.bauen(context, config.viewSize.first, config.viewSize.second, stand.first, stand.second, klick),
 					)
 					letzterStand = stand
 				}

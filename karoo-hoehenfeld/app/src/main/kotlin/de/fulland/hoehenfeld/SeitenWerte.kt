@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenWerte.kt
- * Version: 1.3.0
- * Geändert: 19.12.2026 08:46
+ * Version: 1.4.0
+ * Geändert: 19.12.2026 08:56
  */
 package de.fulland.hoehenfeld
 
@@ -47,8 +47,7 @@ data class SeitenWerte(
 	val axsTeile: List<AkkuTeil> = emptyList(),
 	val radarAkku: Akkustufe? = null,
 	val fahrzeit: Double? = null,
-	val trinkMinuten: Int = 0,
-	val essMinuten: Int = 0,
+	val pause: Verpflegung? = null,
 	val pulsZonen: List<Int> = emptyList(),
 	val wattZonen: List<Int> = emptyList(),
 ) {
@@ -88,9 +87,7 @@ data class SeitenWerte(
 			gang = 8.0,
 			axsTeile = AxsDataType.VORSCHAU.filter { it.stufe <= Akkustufe.OK },
 			radarAkku = Akkustufe.VOLL,
-			fahrzeit = 5_639_000.0,
-			trinkMinuten = 15,
-			essMinuten = 45,
+			pause = Verpflegung.naechste(239_000.0, 15, 45),
 			pulsZonen = listOf(110, 128, 145, 162, 190),
 			wattZonen = listOf(140, 190, 230, 290, 340, 400, 2000),
 		)

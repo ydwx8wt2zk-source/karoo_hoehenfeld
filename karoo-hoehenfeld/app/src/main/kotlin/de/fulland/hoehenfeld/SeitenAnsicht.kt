@@ -1,10 +1,11 @@
 /*
  * Datei: SeitenAnsicht.kt
- * Version: 1.3.0
- * Geändert: 19.12.2026 08:46
+ * Version: 1.4.0
+ * Geändert: 19.12.2026 08:56
  */
 package de.fulland.hoehenfeld
 
+import android.app.PendingIntent
 import android.content.Context
 import android.graphics.Paint
 import android.graphics.Typeface
@@ -34,7 +35,7 @@ object SeitenAnsicht {
 		val wertGroesse: Float,
 	)
 
-	fun bauen(context: Context, breite: Int, hoehe: Int, werte: SeitenWerte, nacht: Boolean): RemoteViews {
+	fun bauen(context: Context, breite: Int, hoehe: Int, werte: SeitenWerte, nacht: Boolean, pauseKlick: PendingIntent? = null): RemoteViews {
 		val faktor = min(breite / BASIS_BREITE, hoehe / BASIS_HOEHE)
 		val dichte = context.resources.displayMetrics.density
 		val normal = SeitenFarben.normal(nacht)
@@ -47,9 +48,11 @@ object SeitenAnsicht {
 		views.setImageViewBitmap(R.id.windkopf, Windkopf.zeichnen(context, werte, kopfFarbe, breite.coerceAtLeast(1), kopfHoehe))
 
 		// Titel und Symbol wechseln zwischen Trinken und Essen
-		val pause = Verpflegung.naechste(werte.fahrzeit, werte.trinkMinuten, werte.essMinuten)
+		val pause = werte.pause
 		views.setTextViewText(R.id.titel_pause, pause?.titel ?: "Trinken")
 		views.setImageViewResource(R.id.icon_pause, if (pause?.essen == true) R.drawable.ic_apple else R.drawable.ic_bottle)
+
+		if (pauseKlick != null) views.setOnClickPendingIntent(R.id.zelle_pause, pauseKlick)
 
 		val akkus = mapOf(
 			R.id.icon_schaltwerk to werte.axsSchwaechstes?.stufe,
