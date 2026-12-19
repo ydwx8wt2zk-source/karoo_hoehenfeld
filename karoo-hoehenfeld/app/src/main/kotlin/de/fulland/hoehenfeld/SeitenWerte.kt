@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenWerte.kt
- * Version: 1.4.0
- * Geändert: 19.12.2026 09:02
+ * Version: 1.5.0
+ * Geändert: 19.12.2026 09:35
  */
 package de.fulland.hoehenfeld
 
@@ -41,6 +41,7 @@ data class SeitenWerte(
 	val anstieg: Double? = null,
 	val hoehe: Double? = null,
 	val steigung: Double? = null,
+	val restAnstieg: Double? = null,
 	val maximum: Double? = null,
 	val temperatur: Double? = null,
 	val gang: Double? = null,
@@ -82,6 +83,7 @@ data class SeitenWerte(
 			anstieg = 312.0,
 			hoehe = 148.0,
 			steigung = 0.8,
+			restAnstieg = 640.0,
 			maximum = 48.3 / 3.6,
 			temperatur = 19.0,
 			gang = 8.0,

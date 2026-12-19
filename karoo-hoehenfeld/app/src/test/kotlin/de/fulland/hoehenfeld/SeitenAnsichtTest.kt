@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
- * Version: 1.5.0
- * Geändert: 19.12.2026 09:16
+ * Version: 1.6.0
+ * Geändert: 19.12.2026 09:35
  */
 package de.fulland.hoehenfeld
 
@@ -49,10 +49,11 @@ class SeitenAnsichtTest {
 		bild("3_abfahrt_nacht", abfahrt, true)
 		bild("4_ohne_daten", SeitenWerte(), false)
 		bild("8_quittiert", SeitenWerte.VORSCHAU.copy(pause = Verpflegung("Trinken", false, 0, faellig = false, quittiert = true)), false)
-		kartenBild("k1", KartenDataType.VORSCHAU, 120, false)
-		kartenBild("k2", KartenWerte(anstieg, "23:48 +1", "16:22", true), 145, false)
-		kartenBild("k3", KartenWerte(abfahrt, "18:07", "16:22", true), 100, true)
-		kartenBild("k4", KartenWerte(SeitenWerte(), Format.LEER, Format.LEER, false), 120, false)
+		kartenBild("k0", KartenDataType.VORSCHAU, 120, false)
+		kartenBild("k1", KartenDataType.VORSCHAU, 212, false)
+		kartenBild("k2", KartenWerte(anstieg, "23:48 +1", "16:22", true), 206, false)
+		kartenBild("k3", KartenWerte(abfahrt, "18:07", "16:22", true), 212, true)
+		kartenBild("k4", KartenWerte(SeitenWerte(), Format.LEER, Format.LEER, false), 212, false)
 		axsBild("5_axs_halb", AxsDataType.VORSCHAU, 480, 363, false)
 		axsBild("6_axs_klein", AxsDataType.VORSCHAU, 480, 145, true)
 		axsBild("7_axs_leer", emptyList(), 480, 145, false)

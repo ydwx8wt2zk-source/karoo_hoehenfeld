@@ -1,7 +1,7 @@
 /*
  * Datei: KartenAnsicht.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 09:16
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 09:35
  */
 package de.fulland.hoehenfeld
 
@@ -18,11 +18,15 @@ import kotlin.math.sqrt
 
 data class KartenWerte(val seite: SeitenWerte, val ankunft: String, val sonnenuntergang: String, val ankunftImDunkeln: Boolean)
 
-// Flaches Feld für die Kartenseite: links Tempo und Wind, rechts Ankunft, Sonnenuntergang und Strecke
+// Feld für die Kartenseite: links Tempo und Wind, rechts Ankunft, Sonnenuntergang und Strecke.
+// Ist genug Höhe da, kommt darunter eine Zeile mit Puls, Watt, Steigung und restlichen Höhenmetern dazu.
 object KartenAnsicht {
 	private const val BASIS_BREITE = 480f
 	private const val BASIS_HOEHE = 120f
-	private const val MAX_PIXEL = 100_000f
+	private const val KOPF_HOEHE = 126f
+	private const val ZUSATZ_HOEHE = 212f
+	private const val ZUSATZ_AB = 0.36f
+	private const val MAX_PIXEL = 110_000f
 
 	fun bauen(context: Context, breite: Int, hoehe: Int, werte: KartenWerte, nacht: Boolean): RemoteViews {
 		return RemoteViews(context.packageName, R.layout.field_karte).apply {
@@ -39,19 +43,58 @@ object KartenAnsicht {
 		val canvas = Canvas(bitmap)
 		val normal = SeitenFarben.normal(nacht)
 		val wind = SeitenFarben.wind(werte.seite.gegenwind?.roundToInt()) ?: normal
-		val s = min(b / BASIS_BREITE, h / BASIS_HOEHE)
-		val oben = (h - BASIS_HOEHE * s) / 2f
+		val zusatz = hoehe.toFloat() / breite >= ZUSATZ_AB
+		val s = min(b / BASIS_BREITE, h / if (zusatz) ZUSATZ_HOEHE else BASIS_HOEHE)
+		val kopf = if (zusatz) h * KOPF_HOEHE / ZUSATZ_HOEHE else h.toFloat()
+		val oben = (kopf - BASIS_HOEHE * s) / 2f
 		val mitte = b / 2f
 
 		canvas.drawColor(normal.hintergrund)
 		val flaeche = Paint().apply { color = wind.hintergrund }
-		canvas.drawRect(0f, 0f, mitte, h.toFloat(), flaeche)
+		canvas.drawRect(0f, 0f, mitte, kopf, flaeche)
 		flaeche.color = SeitenFarben.linie(nacht)
-		canvas.drawRect(mitte - s, 0f, mitte + s, h.toFloat(), flaeche)
+		canvas.drawRect(mitte - s, 0f, mitte + s, kopf, flaeche)
 
 		links(context, canvas, werte.seite, wind, mitte, oben, s)
 		rechts(context, canvas, werte, normal, nacht, mitte, b.toFloat(), oben, s)
+		if (zusatz) zusatzzeile(context, canvas, werte.seite, normal, nacht, kopf, b.toFloat(), h.toFloat(), s)
 		return bitmap
+	}
+
+	private class Feld(val icon: Int, val titel: String, val text: String, val farbe: Farbe?)
+
+	private fun zusatzzeile(context: Context, canvas: Canvas, w: SeitenWerte, normal: Farbe, nacht: Boolean, oben: Float, breite: Float, hoehe: Float, s: Float) {
+		val felder = listOf(
+			Feld(R.drawable.ic_heart, "Puls", Format.ganz(w.puls), SeitenFarben.zone(w.puls?.roundToInt(), w.pulsZonen)),
+			Feld(R.drawable.ic_bolt, "Watt", Format.ganz(w.watt), SeitenFarben.zone(w.watt?.roundToInt(), w.wattZonen)),
+			Feld(R.drawable.ic_percentage, "Steigung", Format.dezimal(w.steigung), SeitenFarben.steigung(w.steigung)),
+			Feld(R.drawable.ic_flag, "Rest Hm", Format.ganz(w.restAnstieg), null),
+		)
+		val linie = Paint().apply { color = SeitenFarben.linie(nacht) }
+		canvas.drawRect(0f, oben, breite, hoehe, linie)
+
+		val start = oben + 2f * s
+		val mitteY = (start + hoehe) / 2f
+		val zellBreite = breite / felder.size
+		felder.forEachIndexed { index, feld ->
+			val farbe = feld.farbe ?: normal
+			val links = index * zellBreite + if (index == 0) 0f else s
+			val rechts = (index + 1) * zellBreite - if (index == felder.lastIndex) 0f else s
+			canvas.drawRect(links, start, rechts, hoehe, Paint().apply { color = farbe.hintergrund })
+
+			val mitteX = (links + rechts) / 2f
+			val titel = Windkopf.schrift(farbe, Typeface.NORMAL)
+			titel.textSize = 17f * s
+			Windkopf.einpassen(titel, feld.titel, rechts - links - 30f * s)
+			val titelStart = mitteX - (titel.measureText(feld.titel) + 21f * s) / 2f
+			Windkopf.symbol(context, canvas, feld.icon, farbe, titelStart + 9f * s, mitteY - 25f * s, 18f * s)
+			canvas.drawText(feld.titel, titelStart + 21f * s, mitteY - 19f * s, titel)
+
+			val wert = Windkopf.schrift(farbe, Typeface.BOLD)
+			wert.textSize = 46f * s
+			Windkopf.einpassen(wert, feld.text, rechts - links - 12f * s)
+			canvas.drawText(feld.text, mitteX - wert.measureText(feld.text) / 2f, mitteY + 25f * s, wert)
+		}
 	}
 
 	private fun links(context: Context, canvas: Canvas, werte: SeitenWerte, farbe: Farbe, mitte: Float, oben: Float, s: Float) {

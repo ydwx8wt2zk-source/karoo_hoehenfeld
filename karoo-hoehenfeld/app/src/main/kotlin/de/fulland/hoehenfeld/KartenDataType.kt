@@ -1,7 +1,7 @@
 /*
  * Datei: KartenDataType.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 09:16
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 09:35
  */
 package de.fulland.hoehenfeld
 
@@ -12,6 +12,7 @@ import io.hammerhead.karooext.internal.ViewEmitter
 import io.hammerhead.karooext.models.DataType
 import io.hammerhead.karooext.models.OnLocationChanged
 import io.hammerhead.karooext.models.UpdateGraphicConfig
+import io.hammerhead.karooext.models.UserProfile
 import io.hammerhead.karooext.models.ViewConfig
 import timber.log.Timber
 import java.util.concurrent.Executors
@@ -90,6 +91,18 @@ class KartenDataType(
 			karooSystem.headwind("headwind") { speicher.aendern { copy(windrichtung = it?.takeIf { grad -> grad >= 0 }) } },
 			karooSystem.headwind("headwindSpeed") { speicher.aendern { copy(gegenwind = it) } },
 			karooSystem.wert(DataType.Type.TEMPERATURE, DataType.Field.TEMPERATURE) { speicher.aendern { copy(temperatur = it) } },
+			karooSystem.wert(DataType.Type.HEART_RATE, DataType.Field.HEART_RATE) { speicher.aendern { copy(puls = it) } },
+			karooSystem.wert(DataType.Type.SMOOTHED_10S_AVERAGE_POWER, DataType.Field.SMOOTHED_10S_AVERAGE_POWER) { speicher.aendern { copy(watt = it) } },
+			karooSystem.wert(DataType.Type.ELEVATION_GRADE, DataType.Field.ELEVATION_GRADE) { speicher.aendern { copy(steigung = it) } },
+			karooSystem.wert(DataType.Type.ELEVATION_REMAINING, DataType.Field.ASCENT_REMAINING) { speicher.aendern { copy(restAnstieg = it) } },
+			karooSystem.addConsumer { profil: UserProfile ->
+				speicher.aendern {
+					copy(
+						pulsZonen = profil.heartRateZones.map { it.max },
+						wattZonen = profil.powerZones.map { it.max },
+					)
+				}
+			},
 			karooSystem.addConsumer { ort: OnLocationChanged -> speicher.ort = ort },
 		)
 	}
