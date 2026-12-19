@@ -1,11 +1,11 @@
 # Datei: build.yml
-# Version: 1.0.1
-# Geändert: 19.12.2026 07:11
+# Version: 1.1.0
+# Geändert: 19.12.2026 07:40
 name: APK bauen
 
 on:
   push:
-    branches: [ "main", "master" ]
+    branches: [ "main", "master", "komplettseite" ]
   workflow_dispatch:
 
 permissions:
@@ -35,11 +35,18 @@ jobs:
           GPR_USER: ${{ github.actor }}
           GPR_KEY: ${{ secrets.GITHUB_TOKEN }}
           BUILD_NUMBER: ${{ github.run_number }}
-        run: gradle assembleRelease --no-daemon
+        run: gradle testReleaseUnitTest assembleRelease --no-daemon
+
+      - name: Vorschaubilder sichern
+        uses: actions/upload-artifact@v4
+        with:
+          name: vorschau
+          path: karoo-hoehenfeld/app/build/vorschau
 
       - name: Release veröffentlichen
+        if: github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           cp app/build/outputs/apk/release/app-release.apk hoehenfeld.apk
-          gh release create "v1.0.${{ github.run_number }}" hoehenfeld.apk --target "${{ github.sha }}" --title "Höhenfeld 1.0.${{ github.run_number }}" --notes "Automatisch gebaut" --latest
+          gh release create "v1.1.${{ github.run_number }}" hoehenfeld.apk --target "${{ github.sha }}" --title "Höhenfeld 1.1.${{ github.run_number }}" --notes "Automatisch gebaut" --latest

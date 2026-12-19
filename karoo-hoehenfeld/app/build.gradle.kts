@@ -1,7 +1,7 @@
 /*
  * Datei: build.gradle.kts
- * Version: 1.0.0
- * Geändert: 19.12.2026 06:35
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 07:40
  */
 plugins {
 	id("com.android.application")
@@ -19,7 +19,7 @@ android {
 		minSdk = 23
 		targetSdk = 34
 		versionCode = buildNumber
-		versionName = "1.0.$buildNumber"
+		versionName = "1.1.$buildNumber"
 	}
 
 	// Fester Schlüssel, damit Updates über die installierte App passen
@@ -44,6 +44,10 @@ android {
 		targetCompatibility = JavaVersion.VERSION_1_8
 	}
 
+	testOptions {
+		unitTests.isIncludeAndroidResources = true
+	}
+
 	kotlinOptions {
 		jvmTarget = "1.8"
 	}
@@ -53,4 +57,7 @@ dependencies {
 	implementation("io.hammerhead:karoo-ext:1.1.9")
 	implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.6.3")
 	implementation("com.jakewharton.timber:timber:5.0.1")
+
+	testImplementation("junit:junit:4.13.2")
+	testImplementation("org.robolectric:robolectric:4.14.1")
 }

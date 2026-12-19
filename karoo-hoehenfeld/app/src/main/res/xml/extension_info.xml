@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: extension_info.xml
-	Version: 1.0.0
-	Geändert: 19.12.2026 06:35
+	Version: 1.1.0
+	Geändert: 19.12.2026 07:40
 -->
 <ExtensionInfo
 	displayName="@string/app_name"
@@ -15,4 +15,10 @@
 		graphical="true"
 		icon="@drawable/ic_mountain"
 		typeId="hoehe-kombi" />
+	<DataType
+		description="@string/seite_description"
+		displayName="@string/seite_name"
+		graphical="true"
+		icon="@drawable/ic_gauge"
+		typeId="komplettseite" />
 </ExtensionInfo>

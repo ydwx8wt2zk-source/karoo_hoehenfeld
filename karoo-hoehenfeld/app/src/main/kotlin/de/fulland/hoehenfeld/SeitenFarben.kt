@@ -1,0 +1,71 @@
+/*
+ * Datei: SeitenFarben.kt
+ * Version: 1.0.0
+ * Geändert: 19.12.2026 07:40
+ */
+package de.fulland.hoehenfeld
+
+import android.graphics.Color
+
+data class Farbe(val hintergrund: Int, val schrift: Int)
+
+object SeitenFarben {
+	private val GRUEN = Farbe(Color.rgb(0x15, 0x80, 0x3D), Color.WHITE)
+	private val GELB = Farbe(Color.rgb(0xFF, 0xD2, 0x1F), Color.BLACK)
+	private val ORANGE = Farbe(Color.rgb(0xF5, 0x8A, 0x07), Color.BLACK)
+	private val ROT = Farbe(Color.rgb(0xC6, 0x28, 0x28), Color.WHITE)
+	private val BLAU = Farbe(Color.rgb(0x1D, 0x5F, 0xBF), Color.WHITE)
+
+	fun normal(nacht: Boolean): Farbe {
+		return if (nacht) Farbe(Color.BLACK, Color.WHITE) else Farbe(Color.WHITE, Color.BLACK)
+	}
+
+	fun linie(nacht: Boolean): Int {
+		return if (nacht) Color.rgb(0x4A, 0x4A, 0x4A) else Color.rgb(0xBD, 0xBD, 0xBD)
+	}
+
+	// Positiv ist Gegenwind, negativ ist Rückenwind
+	fun wind(gegenwind: Int?): Farbe? = when {
+		gegenwind == null -> null
+		gegenwind <= -10 -> GRUEN
+		gegenwind >= 15 -> ROT
+		gegenwind >= 10 -> ORANGE
+		else -> null
+	}
+
+	fun steigung(prozent: Double?): Farbe? = when {
+		prozent == null -> null
+		prozent < -2 -> BLAU
+		prozent < 2 -> null
+		prozent < 5 -> GRUEN
+		prozent < 8 -> GELB
+		prozent < 12 -> ORANGE
+		else -> ROT
+	}
+
+	fun temperatur(grad: Int?): Farbe? = when {
+		grad == null -> null
+		grad < 5 -> BLAU
+		grad >= 28 -> ORANGE
+		else -> null
+	}
+
+	// obergrenzen enthält das Maximum jeder Zone, beginnend mit Zone 1
+	fun zone(wert: Int?, obergrenzen: List<Int>): Farbe? {
+		if (wert == null || wert <= 0 || obergrenzen.isEmpty()) return null
+		val index = obergrenzen.indexOfFirst { wert <= it }
+		return when (if (index < 0) obergrenzen.lastIndex else index) {
+			0 -> null
+			1 -> BLAU
+			2 -> GRUEN
+			3 -> ORANGE
+			else -> ROT
+		}
+	}
+
+	fun akku(stufe: Akkustufe?): Farbe? = when (stufe) {
+		Akkustufe.TIEF -> ORANGE
+		Akkustufe.LEER -> ROT
+		else -> null
+	}
+}

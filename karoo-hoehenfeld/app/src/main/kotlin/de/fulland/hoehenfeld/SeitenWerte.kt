@@ -1,0 +1,77 @@
+/*
+ * Datei: SeitenWerte.kt
+ * Version: 1.0.0
+ * Geändert: 19.12.2026 07:40
+ */
+package de.fulland.hoehenfeld
+
+enum class Akkustufe(val text: String) {
+	VOLL("Voll"),
+	GUT("Gut"),
+	OK("OK"),
+	TIEF("Tief"),
+	LEER("Leer"),
+	;
+
+	companion object {
+		// Reihenfolge entspricht BatteryStatus im Karoo-SDK
+		fun ausStatus(status: Double?): Akkustufe? {
+			return status?.takeIf { it.isFinite() }?.let { entries.getOrNull(it.toInt()) }
+		}
+	}
+}
+
+data class SeitenWerte(
+	val geschwindigkeit: Double? = null,
+	val schnitt: Double? = null,
+	val windrichtung: Double? = null,
+	val gegenwind: Double? = null,
+	val wind: Double? = null,
+	val boeen: Double? = null,
+	val strecke: Double? = null,
+	val restStrecke: Double? = null,
+	val watt: Double? = null,
+	val np: Double? = null,
+	val kadenz: Double? = null,
+	val schnittKadenz: Double? = null,
+	val puls: Double? = null,
+	val schnittPuls: Double? = null,
+	val anstieg: Double? = null,
+	val hoehe: Double? = null,
+	val steigung: Double? = null,
+	val restAnstieg: Double? = null,
+	val temperatur: Double? = null,
+	val gang: Double? = null,
+	val schaltwerkAkku: Double? = null,
+	val pulsZonen: List<Int> = emptyList(),
+	val wattZonen: List<Int> = emptyList(),
+) {
+	companion object {
+		// Beispielwerte für die Seitenbearbeitung auf dem Karoo
+		val VORSCHAU = SeitenWerte(
+			geschwindigkeit = 31.4 / 3.6,
+			schnitt = 27.2 / 3.6,
+			windrichtung = 12.0,
+			gegenwind = -12.0,
+			wind = 14.0,
+			boeen = 26.0,
+			strecke = 42_600.0,
+			restStrecke = 35_800.0,
+			watt = 182.0,
+			np = 195.0,
+			kadenz = 88.0,
+			schnittKadenz = 84.0,
+			puls = 134.0,
+			schnittPuls = 131.0,
+			anstieg = 312.0,
+			hoehe = 148.0,
+			steigung = 0.8,
+			restAnstieg = 640.0,
+			temperatur = 19.0,
+			gang = 8.0,
+			schaltwerkAkku = 1.0,
+			pulsZonen = listOf(110, 128, 145, 162, 190),
+			wattZonen = listOf(140, 190, 230, 290, 340, 400, 2000),
+		)
+	}
+}

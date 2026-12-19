@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: strings.xml
-	Version: 1.0.0
-	Geändert: 19.12.2026 06:35
+	Version: 1.1.0
+	Geändert: 19.12.2026 07:40
 -->
 <resources>
 	<string name="app_name">Höhenfeld</string>
@@ -12,4 +12,19 @@
 	<string name="label_elevation">Höhe</string>
 	<string name="label_grade">Steigung</string>
 	<string name="activity_info">Das Datenfeld ist installiert. Du findest es beim Bearbeiten einer Profilseite unter „Höhenfeld“.</string>
+	<string name="seite_name">Komplettseite</string>
+	<string name="seite_description">Ganze Seite mit Wind, Leistung, Puls, Höhe und Schaltung</string>
+	<string name="titel_strecke">Strecke</string>
+	<string name="titel_rest_km">Rest km</string>
+	<string name="titel_schnitt">Ø km/h</string>
+	<string name="titel_watt">Watt</string>
+	<string name="titel_kadenz">Kadenz</string>
+	<string name="titel_puls">Puls</string>
+	<string name="titel_anstieg">Anstieg</string>
+	<string name="titel_hoehe">Höhe</string>
+	<string name="titel_steigung">Steigung</string>
+	<string name="titel_rest_hm">Rest Hm</string>
+	<string name="titel_temperatur">Temp. °C</string>
+	<string name="titel_gang">Gang</string>
+	<string name="titel_schaltwerk">Schaltwerk</string>
 </resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Datei: ic_rotate_clockwise.xml
+	Version: 1.0.0
+	Geändert: 19.12.2026 07:40
+-->
+<!-- Tabler Icons: rotate-clockwise (MIT) -->
+<vector
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:width="24dp"
+	android:height="24dp"
+	android:viewportWidth="24"
+	android:viewportHeight="24">
+	<path
+		android:pathData="M4.05 11a8 8 0 1 1 .5 4m-.5 5v-5h5"
+		android:strokeWidth="2"
+		android:strokeColor="#FFFFFFFF"
+		android:strokeLineCap="round"
+		android:strokeLineJoin="round" />
+</vector>
