@@ -1,0 +1,45 @@
+# Datei: build.yml
+# Version: 1.0.1
+# Geändert: 19.12.2026 07:11
+name: APK bauen
+
+on:
+  push:
+    branches: [ "main", "master" ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  packages: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: karoo-hoehenfeld
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.9"
+
+      - name: APK erstellen
+        env:
+          GPR_USER: ${{ github.actor }}
+          GPR_KEY: ${{ secrets.GITHUB_TOKEN }}
+          BUILD_NUMBER: ${{ github.run_number }}
+        run: gradle assembleRelease --no-daemon
+
+      - name: Release veröffentlichen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp app/build/outputs/apk/release/app-release.apk hoehenfeld.apk
+          gh release create "v1.0.${{ github.run_number }}" hoehenfeld.apk --target "${{ github.sha }}" --title "Höhenfeld 1.0.${{ github.run_number }}" --notes "Automatisch gebaut" --latest
