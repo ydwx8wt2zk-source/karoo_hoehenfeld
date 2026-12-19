@@ -1,21 +1,19 @@
 /*
  * Datei: MusikAnsicht.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 10:09
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 10:21
  */
 package de.fulland.hoehenfeld
 
 import android.app.PendingIntent
 import android.content.Context
-import android.graphics.Typeface
 import android.util.TypedValue
 import android.view.View
 import android.widget.RemoteViews
 import java.util.Locale
 import kotlin.math.min
-import kotlin.math.roundToInt
 
-class MusikKlicks(val aktion: (MusikAktion) -> PendingIntent, val app: PendingIntent, val pause: PendingIntent)
+class MusikKlicks(val aktion: (MusikAktion) -> PendingIntent, val app: PendingIntent)
 
 // Musikseite mit Player, Playlists oder einem Hinweis
 object MusikAnsicht {
@@ -32,12 +30,12 @@ object MusikAnsicht {
 		Eintrag(R.id.eintrag_5, R.id.eintrag_5_titel, R.id.eintrag_5_text, R.id.eintrag_5_symbol),
 	)
 
-	fun bauen(context: Context, breite: Int, hoehe: Int, stand: MusikStand, jetzt: Long, werte: SeitenWerte, nacht: Boolean, klicks: MusikKlicks? = null): RemoteViews {
+	fun bauen(context: Context, breite: Int, hoehe: Int, stand: MusikStand, jetzt: Long, nacht: Boolean, klicks: MusikKlicks? = null): RemoteViews {
 		val views = RemoteViews(context.packageName, R.layout.field_musik)
 		// In niedrigen Feldern bleiben nur Titel und die drei großen Tasten
 		val niedrig = hoehe < breite
-		val faktor = min(breite / BASIS_BREITE, hoehe / (if (niedrig) 430f else BASIS_HOEHE))
 		val liste = stand.angemeldet && stand.listeOffen
+		val faktor = min(breite / BASIS_BREITE, hoehe / (if (niedrig && !liste) 400f else BASIS_HOEHE))
 		val hinweis = if (liste) null else stand.hinweis
 		val player = !liste && hinweis == null
 
@@ -45,13 +43,11 @@ object MusikAnsicht {
 		zeigen(views, R.id.musik_player, player)
 		zeigen(views, R.id.musik_hinweis, hinweis != null)
 		zeigen(views, R.id.musik_liste, liste)
-		zeigen(views, R.id.musik_werte, !liste && !niedrig)
 		zeigen(views, R.id.musik_schalter, !niedrig)
 
 		stand.wiedergabe?.let { player(views, stand, it, jetzt, nacht, faktor) }
 		hinweis?.let { hinweis(views, it, nacht, faktor) }
 		liste(views, stand, nacht, faktor)
-		werte(views, werte, nacht, faktor)
 		if (klicks != null) klicks(views, klicks, hinweis)
 		return views
 	}
@@ -61,13 +57,13 @@ object MusikAnsicht {
 		views.setInt(R.id.musik_info, "setBackgroundColor", normal.hintergrund)
 		views.setInt(R.id.musik_note_flaeche, "setBackgroundColor", SeitenFarben.bereich(nacht))
 		views.setInt(R.id.musik_note, "setColorFilter", normal.schrift)
-		text(views, R.id.musik_titel, w.titel, 36f * faktor, normal.schrift)
-		text(views, R.id.musik_interpret, w.interpret, 26f * faktor, normal.schrift)
-		text(views, R.id.musik_quelle, listOfNotNull(stand.quellenName, w.geraet.takeIf { it.isNotEmpty() }).joinToString(" · "), 18f * faktor, normal.schrift)
+		text(views, R.id.musik_titel, w.titel, 40f * faktor, normal.schrift)
+		text(views, R.id.musik_interpret, w.interpret, 30f * faktor, normal.schrift)
+		text(views, R.id.musik_quelle, listOfNotNull(stand.quellenName, w.geraet.takeIf { it.isNotEmpty() }).joinToString(" · "), 22f * faktor, normal.schrift)
 
 		val position = w.positionUm(jetzt)
-		text(views, R.id.musik_position, zeit(position), 20f * faktor, normal.schrift)
-		text(views, R.id.musik_dauer, zeit(w.dauer), 20f * faktor, normal.schrift)
+		text(views, R.id.musik_position, zeit(position), 22f * faktor, normal.schrift)
+		text(views, R.id.musik_dauer, zeit(w.dauer), 22f * faktor, normal.schrift)
 		views.setProgressBar(R.id.musik_balken, 1000, if (w.dauer > 0) (position * 1000 / w.dauer).toInt() else 0, false)
 
 		knopf(views, R.id.musik_zurueck, R.id.musik_zurueck_symbol, normal)
@@ -77,13 +73,13 @@ object MusikAnsicht {
 
 		val zufall = if (w.zufall) SeitenFarben.BLAU else normal
 		knopf(views, R.id.musik_zufall, R.id.musik_zufall_symbol, zufall)
-		text(views, R.id.musik_zufall_text, "Zufall", 18f * faktor, zufall.schrift)
+		text(views, R.id.musik_zufall_text, "Zufall", 21f * faktor, zufall.schrift)
 		val wiederholen = if (w.wiederholung == Wiederholung.AUS) normal else SeitenFarben.BLAU
 		knopf(views, R.id.musik_wiederholen, R.id.musik_wiederholen_symbol, wiederholen)
 		views.setImageViewResource(R.id.musik_wiederholen_symbol, if (w.wiederholung == Wiederholung.TITEL) R.drawable.ic_repeat_once else R.drawable.ic_repeat)
-		text(views, R.id.musik_wiederholen_text, if (w.wiederholung == Wiederholung.TITEL) "Ein Titel" else "Wiederholen", 18f * faktor, wiederholen.schrift)
+		text(views, R.id.musik_wiederholen_text, if (w.wiederholung == Wiederholung.TITEL) "Ein Titel" else "Wiederholen", 21f * faktor, wiederholen.schrift)
 		knopf(views, R.id.musik_playlists, R.id.musik_playlists_symbol, normal)
-		text(views, R.id.musik_playlists_text, "Playlists", 18f * faktor, normal.schrift)
+		text(views, R.id.musik_playlists_text, "Playlists", 21f * faktor, normal.schrift)
 	}
 
 	private fun hinweis(views: RemoteViews, hinweis: Hinweis, nacht: Boolean, faktor: Float) {
@@ -122,21 +118,6 @@ object MusikAnsicht {
 		knopf(views, R.id.liste_runter, R.id.liste_runter_symbol, if (stand.seite < stand.seiten - 1) normal else grau)
 	}
 
-	private fun werte(views: RemoteViews, w: SeitenWerte, nacht: Boolean, faktor: Float) {
-		val normal = SeitenFarben.normal(nacht)
-		fun zelle(flaeche: Int, symbol: Int, titel: Int, wert: Int, name: String, inhalt: String, farbe: Farbe?) {
-			val f = farbe ?: normal
-			knopf(views, flaeche, symbol, f)
-			text(views, titel, name, 18f * faktor, f.schrift)
-			text(views, wert, inhalt, SeitenAnsicht.passendeGroesse(inhalt, 48f * faktor, 108f * faktor, Typeface.BOLD), f.schrift)
-		}
-		zelle(R.id.m_tempo, R.id.m_tempo_symbol, R.id.m_tempo_titel, R.id.m_tempo_wert, "km/h", Format.dezimal(w.geschwindigkeit?.times(3.6)), null)
-		zelle(R.id.m_puls, R.id.m_puls_symbol, R.id.m_puls_titel, R.id.m_puls_wert, "Puls", Format.ganz(w.puls), SeitenFarben.zone(w.puls?.roundToInt(), w.pulsZonen))
-		zelle(R.id.m_watt, R.id.m_watt_symbol, R.id.m_watt_titel, R.id.m_watt_wert, "Watt", Format.ganz(w.watt), SeitenFarben.zone(w.watt?.roundToInt(), w.wattZonen))
-		views.setImageViewResource(R.id.m_pause_symbol, if (w.pause?.essen == true) R.drawable.ic_apple else R.drawable.ic_bottle)
-		zelle(R.id.m_pause, R.id.m_pause_symbol, R.id.m_pause_titel, R.id.m_pause_wert, w.pause?.titel ?: "Trinken", w.pause?.text ?: Format.LEER, SeitenFarben.pause(w.pause))
-	}
-
 	private fun klicks(views: RemoteViews, klicks: MusikKlicks, hinweis: Hinweis?) {
 		val tasten = mapOf(
 			R.id.musik_zurueck to MusikAktion.ZURUECK,
@@ -156,7 +137,6 @@ object MusikAnsicht {
 		)
 		for ((id, aktion) in tasten) views.setOnClickPendingIntent(id, klicks.aktion(aktion))
 		views.setOnClickPendingIntent(R.id.musik_hinweis, if (hinweis == Hinweis.ANMELDEN) klicks.app else klicks.aktion(MusikAktion.HINWEIS))
-		views.setOnClickPendingIntent(R.id.m_pause, klicks.pause)
 	}
 
 	private fun zeigen(views: RemoteViews, id: Int, sichtbar: Boolean) {

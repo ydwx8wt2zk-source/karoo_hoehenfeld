@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
- * Version: 1.9.0
- * Geändert: 19.12.2026 10:17
+ * Version: 1.10.0
+ * Geändert: 19.12.2026 10:21
  */
 package de.fulland.hoehenfeld
 
@@ -58,6 +58,7 @@ class SeitenAnsichtTest {
 		musikBild("m6", musik.copy(wiedergabe = musik.wiedergabe?.copy(titel = "Ein sehr langer Titel der nicht passt", laeuft = false, wiederholung = Wiederholung.TITEL)), true)
 		musikBild("m7", musik.copy(listeOffen = true, seite = 1), true)
 		musikBild("m8", musik, false, 365)
+		musikBild("m9", musik.copy(listeOffen = true), false, 365)
 		profilBild("p1", ProfilDataType.BEISPIEL, 1_000.0, Reichweite.KM5, 212, false)
 		profilBild("p2", ProfilDataType.BEISPIEL, 0.0, Reichweite.KM20, 212, false)
 		profilBild("p3", ProfilDataType.BEISPIEL, 0.0, Reichweite.REST, 365, false)
@@ -267,7 +268,7 @@ class SeitenAnsichtTest {
 
 	private fun musikBild(name: String, stand: MusikStand, nacht: Boolean, hoehe: Int = 742) {
 		val context = RuntimeEnvironment.getApplication()
-		speichern(name, MusikAnsicht.bauen(context, 480, hoehe, stand, 0, SeitenWerte.VORSCHAU, nacht, MusikReceiver.klicks(context)), 480, hoehe)
+		speichern(name, MusikAnsicht.bauen(context, 480, hoehe, stand, 0, nacht, MusikReceiver.klicks(context)), 480, hoehe)
 	}
 
 	private fun profilBild(name: String, route: Route?, position: Double, reichweite: Reichweite, hoehe: Int, nacht: Boolean) {

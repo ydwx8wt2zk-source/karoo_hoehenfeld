@@ -1,7 +1,7 @@
 /*
  * Datei: MusikDataType.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 10:09
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 10:21
  */
 package de.fulland.hoehenfeld
 
@@ -15,7 +15,6 @@ import io.hammerhead.karooext.internal.ViewEmitter
 import io.hammerhead.karooext.models.ActiveRidePage
 import io.hammerhead.karooext.models.DataType
 import io.hammerhead.karooext.models.UpdateGraphicConfig
-import io.hammerhead.karooext.models.UserProfile
 import io.hammerhead.karooext.models.ViewConfig
 import timber.log.Timber
 import java.util.concurrent.Executors
@@ -26,28 +25,19 @@ class MusikDataType(
 	extension: String,
 ) : DataTypeImpl(extension, "musik") {
 
-	private data class Stand(val musik: MusikStand, val sekunde: Long?, val werte: SeitenWerte, val nacht: Boolean)
+	private data class Stand(val musik: MusikStand, val sekunde: Long?, val nacht: Boolean)
 
 	private class Speicher {
-		@Volatile
-		var werte = SeitenWerte()
-			private set
-
 		// Spotify wird nur abgefragt, solange die Seite zu sehen ist
 		@Volatile
 		var sichtbar = true
-
-		@Synchronized
-		fun aendern(aenderung: SeitenWerte.() -> SeitenWerte) {
-			werte = werte.aenderung()
-		}
 	}
 
 	override fun startView(context: Context, config: ViewConfig, emitter: ViewEmitter) {
 		emitter.onNext(UpdateGraphicConfig(showHeader = false))
 
 		val speicher = Speicher()
-		val consumer = if (config.preview) emptyList() else abonnieren(speicher)
+		val consumer = if (config.preview) null else seiteBeobachten(speicher)
 		val klicks = if (config.preview) null else MusikReceiver.klicks(context)
 
 		val executor = Executors.newSingleThreadScheduledExecutor()
@@ -56,14 +46,9 @@ class MusikDataType(
 			try {
 				val jetzt = if (config.preview) 0L else System.currentTimeMillis()
 				val musik = if (config.preview) MusikStand.VORSCHAU else Musik.takt(speicher.sichtbar)
-				val werte = if (config.preview) {
-					SeitenWerte.VORSCHAU
-				} else {
-					speicher.werte.copy(pause = Verpflegungsstand.anzeige(context, speicher.werte.fahrzeit, jetzt), fahrzeit = null)
-				}
-				val stand = Stand(musik, musik.wiedergabe?.positionUm(jetzt)?.div(1000), werte, istNacht(context))
+				val stand = Stand(musik, musik.wiedergabe?.positionUm(jetzt)?.div(1000), istNacht(context))
 				if (stand != letzterStand && speicher.sichtbar) {
-					emitter.updateView(MusikAnsicht.bauen(context, config.viewSize.first, config.viewSize.second, musik, jetzt, werte, stand.nacht, klicks))
+					emitter.updateView(MusikAnsicht.bauen(context, config.viewSize.first, config.viewSize.second, musik, jetzt, stand.nacht, klicks))
 					letzterStand = stand
 				}
 			} catch (e: Exception) {
@@ -73,22 +58,13 @@ class MusikDataType(
 
 		emitter.setCancellable {
 			executor.shutdownNow()
-			consumer.forEach { karooSystem.removeConsumer(it) }
+			consumer?.let { karooSystem.removeConsumer(it) }
 		}
 	}
 
-	private fun abonnieren(speicher: Speicher): List<String> {
+	private fun seiteBeobachten(speicher: Speicher): String {
 		val typ = DataType.dataTypeId("hoehenfeld", "musik")
-		return listOf(
-			karooSystem.wert(DataType.Type.SMOOTHED_3S_AVERAGE_SPEED, DataType.Field.SMOOTHED_3S_AVERAGE_SPEED) { speicher.aendern { copy(geschwindigkeit = it) } },
-			karooSystem.wert(DataType.Type.SMOOTHED_10S_AVERAGE_POWER, DataType.Field.SMOOTHED_10S_AVERAGE_POWER) { speicher.aendern { copy(watt = it) } },
-			karooSystem.wert(DataType.Type.HEART_RATE, DataType.Field.HEART_RATE) { speicher.aendern { copy(puls = it) } },
-			karooSystem.wert(DataType.Type.ELAPSED_TIME, DataType.Field.ELAPSED_TIME) { speicher.aendern { copy(fahrzeit = it) } },
-			karooSystem.addConsumer { profil: UserProfile ->
-				speicher.aendern { copy(pulsZonen = profil.heartRateZones.map { it.max }, wattZonen = profil.powerZones.map { it.max }) }
-			},
-			karooSystem.addConsumer { seite: ActiveRidePage -> speicher.sichtbar = seite.page.elements.any { it.dataTypeId == typ } },
-		)
+		return karooSystem.addConsumer { seite: ActiveRidePage -> speicher.sichtbar = seite.page.elements.any { it.dataTypeId == typ } }
 	}
 }
 
@@ -108,7 +84,7 @@ class MusikReceiver : BroadcastReceiver() {
 				PendingIntent.getBroadcast(context, ERSTE_NUMMER + aktion.ordinal, Intent(context, MusikReceiver::class.java).putExtra(AKTION, aktion.ordinal), FLAGS)
 			}
 			val app = PendingIntent.getActivity(context, 2, Intent(context, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK), FLAGS)
-			return MusikKlicks(tasten::getValue, app, VerpflegungReceiver.klick(context))
+			return MusikKlicks(tasten::getValue, app)
 		}
 	}
 }

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: strings.xml
-	Version: 1.10.0
-	Geändert: 19.12.2026 10:09
+	Version: 1.11.0
+	Geändert: 19.12.2026 10:21
 -->
 <resources>
 	<string name="app_name">KarooApp</string>
@@ -37,7 +37,7 @@
 	<string name="profil_name">Höhenprofil</string>
 	<string name="profil_description">Profil der nächsten Kilometer, Antippen wechselt die Entfernung</string>
 	<string name="musik_name">Musik</string>
-	<string name="musik_description">Ganze Seite mit Spotify-Steuerung, Playlists, Tempo, Puls, Watt und Timer</string>
+	<string name="musik_description">Spotify steuern und Playlists starten</string>
 	<string name="musik_zurueck">Vorheriger Titel</string>
 	<string name="musik_weiter">Nächster Titel</string>
 	<string name="musik_schliessen">Zurück zum Player</string>
