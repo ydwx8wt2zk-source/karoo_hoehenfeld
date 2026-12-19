@@ -1,7 +1,7 @@
 /*
  * Datei: Windkopf.kt
- * Version: 1.3.0
- * Geändert: 19.12.2026 09:16
+ * Version: 1.4.0
+ * Geändert: 19.12.2026 17:52
  */
 package de.fulland.hoehenfeld
 
@@ -75,7 +75,7 @@ object Windkopf {
 		return bitmap
 	}
 
-	private fun windText(werte: SeitenWerte): String {
+	fun windText(werte: SeitenWerte): String {
 		val gegenwind = werte.gegenwind ?: return "Wind ${Format.LEER}"
 		val gerundet = gegenwind.roundToInt()
 		val vorzeichen = if (gerundet > 0) "−" else if (gerundet < 0) "+" else ""

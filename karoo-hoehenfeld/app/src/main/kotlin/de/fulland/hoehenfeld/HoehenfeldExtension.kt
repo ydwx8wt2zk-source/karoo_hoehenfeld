@@ -1,7 +1,7 @@
 /*
  * Datei: HoehenfeldExtension.kt
- * Version: 1.30.0
- * Geändert: 19.12.2026 17:38
+ * Version: 1.31.0
+ * Geändert: 19.12.2026 17:52
  */
 package de.fulland.hoehenfeld
 
@@ -17,7 +17,7 @@ import io.hammerhead.karooext.models.PlayBeepPattern
 import io.hammerhead.karooext.models.RideState
 import io.hammerhead.karooext.models.StreamState
 
-class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.29.0") {
+class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.30.0") {
 	private val karooSystem by lazy { KarooSystemService(this) }
 
 	private val akkuwarnung by lazy { Akkuwarnung(karooSystem) }
@@ -42,6 +42,7 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.29.0") {
 		karooSystem.connect()
 		Gruppe.starten(this, karooSystem)
 		Licht.starten(this, karooSystem)
+		Fahrtverlauf.starten(this, karooSystem)
 		Abbiegen.starten(karooSystem) {
 			if (faehrt && Einstellungen.abbiegeton(this)) karooSystem.dispatch(ABBIEGETON)
 		}
@@ -57,6 +58,7 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.29.0") {
 			Verbindungen.fahrt(zustand)
 			Gruppe.fahrt(zustand)
 			Licht.fahrt(zustand)
+			Fahrtverlauf.fahrt(zustand)
 			wetter.fahrt(zustand)
 			// Nach der Fahrt soll niemand vor einem gesperrten Bildschirm stehen
 			if (zustand is RideState.Idle) Regensperre.entsperren()
@@ -86,6 +88,7 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.29.0") {
 		Abbiegen.beenden()
 		Gruppe.beenden()
 		Licht.beenden()
+		Fahrtverlauf.beenden()
 		wetter.beenden()
 		Regensperre.entsperren()
 		Musik.beenden()

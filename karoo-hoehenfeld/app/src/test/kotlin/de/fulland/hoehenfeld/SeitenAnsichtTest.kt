@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
- * Version: 1.28.0
- * Geändert: 19.12.2026 16:59
+ * Version: 1.29.0
+ * Geändert: 19.12.2026 17:52
  */
 package de.fulland.hoehenfeld
 
@@ -430,6 +430,13 @@ class SeitenAnsichtTest {
 		val weg = setOf(Bereich.PULS, Bereich.RADAR_LICHT, Bereich.SCHALTUNG)
 		speichern("v1", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU.copy(puls = null, gang = null, getrennt = weg), false), 480, 726)
 		speichern("v2", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU.copy(watt = null, kadenz = null, getrennt = setOf(Bereich.LEISTUNG)), true), 480, 726)
+		val rund = Instrumente.VORSCHAU
+		fun rund(name: String, werte: SeitenWerte, nacht: Boolean, instrumente: Instrumente = rund, abbiegen: Abbiegehinweis? = null) = speichern(name, SeitenAnsicht.bauen(context, 480, 726, werte, nacht, abbiegen = abbiegen, schnellKlicks = SchnellReceiver.klicks(context), instrumente = instrumente), 480, 726)
+		rund("u1", SeitenWerte.VORSCHAU, false)
+		rund("u2", SeitenWerte.VORSCHAU.copy(steigung = 8.4, watt = 312.0, puls = 168.0, kadenz = 71.0, gegenwind = 9.0, windrichtung = 160.0, geschwindigkeit = 4.5, strecke = 142_600.0, restStrecke = 112_300.0, lichtAn = false), true)
+		rund("u3", SeitenWerte(), false, Instrumente())
+		rund("u4", SeitenWerte.VORSCHAU.copy(restStrecke = null, restAnstieg = null, steigung = -5.0, kadenz = null, getrennt = setOf(Bereich.LEISTUNG, Bereich.SCHALTUNG), aus = setOf(Bereich.PULS, Bereich.RADAR_LICHT)), false, rund.copy(hoehenbild = Hoehenbild(listOf(80, 82, 85, 90, 88), 1f)))
+		rund("u5", SeitenWerte.VORSCHAU, false, abbiegen = Abbiegehinweis(R.drawable.ic_flag, 120, 40, 14, ziel = true))
 		speichern("l1", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU.copy(lichtAn = false), true), 480, 726)
 		speichern("l2", GeraeteAnsicht.bauen(context, 480, 742, 85.0, GeraeteDataType.VORSCHAU, false, true), 480, 742)
 		speichern("l3", GeraeteAnsicht.bauen(context, 480, 742, 85.0, GeraeteDataType.VORSCHAU.take(4), true, false), 480, 742)

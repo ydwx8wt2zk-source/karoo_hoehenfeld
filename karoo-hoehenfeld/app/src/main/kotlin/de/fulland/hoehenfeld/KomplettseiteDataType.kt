@@ -1,7 +1,7 @@
 /*
  * Datei: KomplettseiteDataType.kt
- * Version: 1.13.0
- * Geändert: 19.12.2026 16:07
+ * Version: 1.14.0
+ * Geändert: 19.12.2026 17:52
  */
 package de.fulland.hoehenfeld
 
@@ -24,7 +24,7 @@ class KomplettseiteDataType(
 	extension: String,
 ) : DataTypeImpl(extension, "komplettseite") {
 
-	private data class Stand(val werte: SeitenWerte, val nacht: Boolean, val abbiegen: Abbiegehinweis?, val anstieg: Anstiegslage?, val schnell: SchnellStand?)
+	private data class Stand(val werte: SeitenWerte, val nacht: Boolean, val abbiegen: Abbiegehinweis?, val anstieg: Anstiegslage?, val schnell: SchnellStand?, val instrumente: Instrumente?)
 
 	private class Speicher(start: SeitenWerte) {
 		@Volatile
@@ -78,10 +78,15 @@ class KomplettseiteDataType(
 						fahrzeit = null,
 					)
 				}
-				val stand = Stand(werte, istNacht(context), if (config.preview) null else Abbiegen.hinweis(), if (config.preview) null else Abbiegen.anstieg(), if (config.preview) null else Schnellzugriff.stand(context, System.currentTimeMillis()))
+				val instrumente = when {
+					!Einstellungen.rundinstrumente(context) -> null
+					config.preview -> Instrumente.VORSCHAU
+					else -> Instrumente(Fahrtverlauf.zonenzeit(), Abbiegen.hoehenbild() ?: Fahrtverlauf.hoehenbild())
+				}
+				val stand = Stand(werte, istNacht(context), if (config.preview) null else Abbiegen.hinweis(), if (config.preview) null else Abbiegen.anstieg(), if (config.preview) null else Schnellzugriff.stand(context, System.currentTimeMillis()), instrumente)
 				if (stand != letzterStand) {
 					emitter.updateView(
-						SeitenAnsicht.bauen(context, config.viewSize.first, config.viewSize.second, stand.werte, stand.nacht, klick, stand.abbiegen, stand.anstieg, anstiegKlick, stand.schnell, schnellKlicks),
+						SeitenAnsicht.bauen(context, config.viewSize.first, config.viewSize.second, stand.werte, stand.nacht, klick, stand.abbiegen, stand.anstieg, anstiegKlick, stand.schnell, schnellKlicks, stand.instrumente),
 					)
 					letzterStand = stand
 				}
@@ -110,6 +115,7 @@ class KomplettseiteDataType(
 			karooSystem.wert(DataType.Type.ELEVATION_GAIN, DataType.Field.ELEVATION_GAIN) { speicher.aendern { copy(anstieg = it) } },
 			karooSystem.wert(DataType.Type.PRESSURE_ELEVATION_CORRECTION, DataType.Field.PRESSURE_ELEVATION) { speicher.aendern { copy(hoehe = it) } },
 			karooSystem.wert(DataType.Type.ELEVATION_GRADE, DataType.Field.ELEVATION_GRADE) { speicher.aendern { copy(steigung = it) } },
+			karooSystem.wert(DataType.Type.ELEVATION_REMAINING, DataType.Field.ASCENT_REMAINING) { speicher.aendern { copy(restAnstieg = it) } },
 			karooSystem.wert(DataType.Type.MAX_SPEED, DataType.Field.MAX_SPEED) { speicher.aendern { copy(maximum = it) } },
 			karooSystem.wert(DataType.Type.TEMPERATURE, DataType.Field.TEMPERATURE) { speicher.aendern { copy(temperatur = it) } },
 			karooSystem.daten(DataType.Type.SHIFTING_REAR_GEAR) { punkt ->

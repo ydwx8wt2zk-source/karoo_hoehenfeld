@@ -1,7 +1,7 @@
 /*
  * Datei: Abbiegen.kt
- * Version: 1.2.0
- * Geändert: 19.12.2026 13:01
+ * Version: 1.3.0
+ * Geändert: 19.12.2026 17:52
  */
 package de.fulland.hoehenfeld
 
@@ -108,6 +108,8 @@ object Abbiegen {
 	fun anstieg(): Anstiegslage? = rechner.anstieg()
 
 	fun restAnstieg(): Double? = rechner.restAnstieg()
+
+	fun hoehenbild(): Hoehenbild? = rechner.hoehenbild()
 
 	fun windstreifen(start: Double, laenge: Double): List<Windstueck> = rechner.windstreifen(start, laenge)
 
@@ -272,6 +274,18 @@ class Abbiegerechner {
 
 	@Synchronized
 	fun restAnstieg(): Double? = laufenderAnstieg()?.let { (anstieg, position) -> anstieg.ende - position }
+
+	// Route fünf Kilometer zurück und fünf voraus, in Schritten weitergerückt, damit nicht jede Sekunde neu gezeichnet wird
+	@Synchronized
+	fun hoehenbild(): Hoehenbild? {
+		val strecke = strecke ?: return null
+		if (hoehen.size < 2 || abseits) return null
+		val position = (strecke.laenge - (rest ?: return null)).coerceIn(0.0, strecke.laenge).let { (it / 100).roundToInt() * 100.0 }
+		val von = maxOf(0.0, position - 5_000)
+		val bis = minOf(strecke.laenge, position + 5_000)
+		if (bis - von < 500) return null
+		return Hoehenbild((0..30).map { Profil.hoehe(hoehen, von + (bis - von) * it / 30).roundToInt() }, ((position - von) / (bis - von)).toFloat())
+	}
 
 	private fun laufenderAnstieg(): Pair<Anstieg, Double>? {
 		val strecke = strecke ?: return null

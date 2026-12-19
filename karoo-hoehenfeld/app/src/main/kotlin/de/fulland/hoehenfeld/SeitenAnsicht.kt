@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsicht.kt
- * Version: 1.14.0
- * Geändert: 19.12.2026 16:07
+ * Version: 1.15.0
+ * Geändert: 19.12.2026 17:52
  */
 package de.fulland.hoehenfeld
 
@@ -45,7 +45,7 @@ object SeitenAnsicht {
 		val wertGroesse: Float,
 	)
 
-	fun bauen(context: Context, breite: Int, hoehe: Int, werte: SeitenWerte, nacht: Boolean, pauseKlick: PendingIntent? = null, abbiegen: Abbiegehinweis? = null, anstieg: Anstiegslage? = null, anstiegKlick: PendingIntent? = null, schnell: SchnellStand? = null, schnellKlicks: Map<SchnellAktion, PendingIntent>? = null): RemoteViews {
+	fun bauen(context: Context, breite: Int, hoehe: Int, werte: SeitenWerte, nacht: Boolean, pauseKlick: PendingIntent? = null, abbiegen: Abbiegehinweis? = null, anstieg: Anstiegslage? = null, anstiegKlick: PendingIntent? = null, schnell: SchnellStand? = null, schnellKlicks: Map<SchnellAktion, PendingIntent>? = null, instrumente: Instrumente? = null): RemoteViews {
 		val faktor = min(breite / BASIS_BREITE, hoehe / BASIS_HOEHE)
 		val dichte = context.resources.displayMetrics.density
 		val normal = SeitenFarben.normal(nacht)
@@ -53,6 +53,15 @@ object SeitenAnsicht {
 
 		views.setInt(R.id.seite, "setBackgroundColor", SeitenFarben.linie(nacht))
 		SchnellAnsicht.fuellen(views, schnell, nacht, faktor, schnellKlicks)
+		views.setViewVisibility(R.id.rund, if (instrumente != null && schnell == null) View.VISIBLE else View.GONE)
+		views.removeAllViews(R.id.rund)
+		if (instrumente != null) {
+			views.setViewVisibility(R.id.seite_inhalt, View.GONE)
+			if (schnell == null) {
+				views.addView(R.id.rund, InstrumentenAnsicht.bauen(context, breite, hoehe, werte, instrumente, nacht, abbiegen, anstieg, pauseKlick, anstiegKlick, schnellKlicks?.get(SchnellAktion.OEFFNEN)))
+			}
+			return views
+		}
 
 		val kopfHoehe = (hoehe * KOPF_HOEHE / BASIS_HOEHE).roundToInt().coerceAtLeast(1)
 		val kopfFarbe = SeitenFarben.wind(werte.gegenwind?.roundToInt()) ?: normal
@@ -196,7 +205,7 @@ object SeitenAnsicht {
 		)
 	}
 
-	private fun axsText(teil: AkkuTeil?): String = when {
+	fun axsText(teil: AkkuTeil?): String = when {
 		teil == null -> Format.LEER
 		teil.stufe <= Akkustufe.OK -> "Alle gut"
 		else -> teil.kurzname ?: teil.stufe.text

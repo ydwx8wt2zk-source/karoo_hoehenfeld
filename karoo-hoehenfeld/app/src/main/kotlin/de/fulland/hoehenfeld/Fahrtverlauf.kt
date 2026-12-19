@@ -1,0 +1,153 @@
+/*
+ * Datei: Fahrtverlauf.kt
+ * Version: 1.0.0
+ * Geändert: 19.12.2026 17:52
+ */
+package de.fulland.hoehenfeld
+
+import android.content.Context
+import io.hammerhead.karooext.KarooSystemService
+import io.hammerhead.karooext.models.DataType
+import io.hammerhead.karooext.models.RideState
+import io.hammerhead.karooext.models.UserProfile
+import java.util.concurrent.Executors
+import java.util.concurrent.ScheduledExecutorService
+import java.util.concurrent.TimeUnit
+import kotlin.math.abs
+
+// Höhen von links nach rechts, stelle ist die eigene Position von 0 bis 1
+data class Hoehenbild(val hoehen: List<Int>, val stelle: Float)
+
+// Zählt die Zeit in den Leistungszonen und merkt sich die gefahrenen Höhen, auch wenn die Seite gerade nicht zu sehen ist
+object Fahrtverlauf {
+	private const val ZEITEN = "zeiten"
+	private var karoo: KarooSystemService? = null
+	private var context: Context? = null
+	private var consumer: List<String> = emptyList()
+	private var arbeiter: ScheduledExecutorService? = null
+	private val zeiten = Zonenzeit()
+	private val hoehen = ArrayDeque<Int>()
+	private var letzteStrecke: Double? = null
+
+	@Volatile
+	private var watt: Double? = null
+
+	@Volatile
+	private var hoehe: Double? = null
+
+	@Volatile
+	private var zonen: List<Int> = emptyList()
+
+	@Volatile
+	private var faehrt = false
+
+	@Synchronized
+	fun starten(context: Context, karooSystem: KarooSystemService) {
+		beenden()
+		this.context = context.applicationContext
+		karoo = karooSystem
+		zeiten.lesen(speicher(context).getString(ZEITEN, null))
+		consumer = listOf(
+			karooSystem.wert(DataType.Type.SMOOTHED_3S_AVERAGE_POWER, DataType.Field.SMOOTHED_3S_AVERAGE_POWER) { watt = it },
+			karooSystem.wert(DataType.Type.PRESSURE_ELEVATION_CORRECTION, DataType.Field.PRESSURE_ELEVATION) { hoehe = it },
+			karooSystem.wert(DataType.Type.DISTANCE, DataType.Field.DISTANCE, ::strecke),
+			karooSystem.addConsumer { profil: UserProfile -> zonen = profil.powerZones.map { it.max } },
+		)
+		arbeiter = Executors.newSingleThreadScheduledExecutor().also { it.scheduleAtFixedRate({ takt() }, 1, 1, TimeUnit.SECONDS) }
+	}
+
+	@Synchronized
+	fun beenden() {
+		arbeiter?.shutdownNow()
+		arbeiter = null
+		consumer.forEach { karoo?.removeConsumer(it) }
+		consumer = emptyList()
+		karoo = null
+	}
+
+	@Synchronized
+	fun fahrt(zustand: RideState) {
+		faehrt = zustand is RideState.Recording
+		if (zustand is RideState.Idle) {
+			zeiten.loeschen()
+			hoehen.clear()
+			letzteStrecke = null
+		}
+		if (!faehrt) sichern()
+	}
+
+	fun zonenzeit(): List<Int> = zeiten.minuten()
+
+	// Letzte zehn Kilometer, die eigene Stelle ist der rechte Rand
+	@Synchronized
+	fun hoehenbild(): Hoehenbild? = hoehen.toList().takeIf { it.size >= 4 }?.let { Hoehenbild(it, 1f) }
+
+	private fun takt() {
+		if (!faehrt) return
+		if (zeiten.zaehlen(watt, zonen) % 30 == 0) sichern()
+	}
+
+	@Synchronized
+	private fun strecke(meter: Double?) {
+		val hier = hoehe?.toInt() ?: return
+		if (meter == null || !faehrt) return
+		val letzte = letzteStrecke
+		if (letzte != null && abs(meter - letzte) < ABSTAND) return
+		letzteStrecke = meter
+		hoehen += hier
+		while (hoehen.size > PUNKTE) hoehen.removeFirst()
+	}
+
+	private fun sichern() {
+		context?.let { speicher(it).edit().putString(ZEITEN, zeiten.text()).apply() }
+	}
+
+	private fun speicher(context: Context) = context.getSharedPreferences("verlauf", Context.MODE_PRIVATE)
+
+	private const val ABSTAND = 250.0
+	private const val PUNKTE = 40
+}
+
+class Zonenzeit {
+	private val sekunden = IntArray(7)
+	private var gezaehlt = 0
+
+	// Rollen ohne Treten zählt nicht mit
+	@Synchronized
+	fun zaehlen(watt: Double?, zonen: List<Int>): Int {
+		val zone = Zonen.lage(watt, zonen, 0.0)?.zone ?: return -1
+		if (watt == null || watt < 1) return -1
+		sekunden[zone.coerceAtMost(sekunden.lastIndex)]++
+		return ++gezaehlt
+	}
+
+	@Synchronized
+	fun minuten(): List<Int> = sekunden.map { (it + 30) / 60 }.let { liste -> liste.take(liste.indexOfLast { it > 0 } + 1) }
+
+	@Synchronized
+	fun loeschen() = sekunden.fill(0)
+
+	@Synchronized
+	fun text(): String = sekunden.joinToString(",")
+
+	@Synchronized
+	fun lesen(text: String?) {
+		val werte = text?.split(',')?.mapNotNull { it.toIntOrNull() } ?: return
+		if (werte.size == sekunden.size) werte.forEachIndexed { index, wert -> sekunden[index] = wert }
+	}
+}
+
+// Zone ab 0 und die Stelle darin von 0 bis 1
+data class Zonenlage(val zone: Int, val stelle: Float)
+
+object Zonen {
+	// unten ist der Wert, bei dem die Anzeige der ersten Zone beginnt
+	fun lage(wert: Double?, obergrenzen: List<Int>, unten: Double): Zonenlage? {
+		if (wert == null || !wert.isFinite() || obergrenzen.isEmpty()) return null
+		val zone = obergrenzen.indexOfFirst { wert <= it }.let { if (it < 0) obergrenzen.lastIndex else it }
+		val von = if (zone == 0) unten else obergrenzen[zone - 1].toDouble()
+		// Die höchste Zone ist nach oben offen
+		val bis = if (zone == obergrenzen.lastIndex && zone > 0) von * 1.25 else obergrenzen[zone].toDouble()
+		return Zonenlage(zone, if (bis <= von) 0f else ((wert - von) / (bis - von)).toFloat().coerceIn(0f, 1f))
+	}
+}

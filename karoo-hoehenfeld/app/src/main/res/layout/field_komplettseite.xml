@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: field_komplettseite.xml
-	Version: 1.14.0
-	Geändert: 19.12.2026 16:59
+	Version: 1.15.0
+	Geändert: 19.12.2026 17:52
 -->
 <FrameLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -739,6 +739,12 @@
 			</LinearLayout>
 		</LinearLayout>
 	</LinearLayout>
+
+	<FrameLayout
+		android:id="@+id/rund"
+		android:layout_width="match_parent"
+		android:layout_height="match_parent"
+		android:visibility="gone" />
 
 	<LinearLayout
 		android:id="@+id/schnell"

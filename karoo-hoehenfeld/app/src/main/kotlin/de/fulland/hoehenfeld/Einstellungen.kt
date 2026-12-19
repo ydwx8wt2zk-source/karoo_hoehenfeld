@@ -1,7 +1,7 @@
 /*
  * Datei: Einstellungen.kt
- * Version: 1.8.0
- * Geändert: 19.12.2026 17:38
+ * Version: 1.9.0
+ * Geändert: 19.12.2026 17:52
  */
 package de.fulland.hoehenfeld
 
@@ -22,6 +22,7 @@ object Einstellungen {
 	private const val ABBIEGETON = "abbiegeton"
 	private const val BERGWARNUNG = "bergwarnung"
 	private const val TRENNHINWEIS = "trennhinweis"
+	private const val RUNDINSTRUMENTE = "rundinstrumente"
 	private const val REGENWARNUNG = "regenwarnung"
 	private const val WETTERBERICHT = "wetterbericht"
 	private const val WATT_SEKUNDEN = "watt_sekunden"
@@ -64,6 +65,12 @@ object Einstellungen {
 
 	fun bergwarnungSetzen(context: Context, an: Boolean) {
 		speicher(context).edit().putBoolean(BERGWARNUNG, an).apply()
+	}
+
+	fun rundinstrumente(context: Context): Boolean = speicher(context).getBoolean(RUNDINSTRUMENTE, true)
+
+	fun rundinstrumenteSetzen(context: Context, an: Boolean) {
+		speicher(context).edit().putBoolean(RUNDINSTRUMENTE, an).apply()
 	}
 
 	fun regenwarnung(context: Context): Boolean = speicher(context).getBoolean(REGENWARNUNG, true)
