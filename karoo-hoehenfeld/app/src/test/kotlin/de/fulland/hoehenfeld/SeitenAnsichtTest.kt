@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
  * Version: 1.10.0
- * Geändert: 19.12.2026 10:21
+ * Geändert: 19.12.2026 10:24
  */
 package de.fulland.hoehenfeld
 
@@ -85,6 +85,19 @@ class SeitenAnsichtTest {
 		// Links steht die Pille, rechts daneben reicht kein Punkt bis oben
 		assertEquals(SeitenFarben.akkuSymbol(Akkustufe.VOLL, false), bild.getPixel(4, 4))
 		assertEquals(0, bild.getPixel(108, 4))
+	}
+
+	// Feld ist niedriger als beim Start gemeldet, weil ein Abbiegehinweis eingeblendet ist
+	@Test
+	fun mitAbbiegehinweis() {
+		val context = RuntimeEnvironment.getApplication()
+		for ((name, hoehe) in listOf("alt" to 742, "neu" to 638)) {
+			speichern("n1_$name", SeitenAnsicht.bauen(context, 480, hoehe, SeitenWerte.VORSCHAU, false), 480, 638)
+		}
+		for ((name, hoehe) in listOf("alt" to 365, "neu" to 314)) {
+			speichern("n2_$name", KartenAnsicht.bauen(context, 480, hoehe * 212 / 365, KartenDataType.VORSCHAU, false), 480, 182)
+			speichern("n3_$name", ProfilAnsicht.bauen(context, 480, hoehe, Profil.ausschnitt(ProfilDataType.BEISPIEL, 0.0, Reichweite.KM10), false), 480, 314)
+		}
 	}
 
 	@Test

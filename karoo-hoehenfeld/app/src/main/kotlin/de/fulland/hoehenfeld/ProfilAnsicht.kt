@@ -1,7 +1,7 @@
 /*
  * Datei: ProfilAnsicht.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 10:09
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 10:24
  */
 package de.fulland.hoehenfeld
 
@@ -79,7 +79,8 @@ object ProfilAnsicht {
 
 		val teile = TEILUNGEN.first { it == 1 || werte.km * 1000 / it >= 100 }
 		val proTeil = Profil.ABSCHNITTE / teile
-		val flaeche = Paint(Paint.ANTI_ALIAS_FLAG)
+		// Ohne Kantenglättung bleiben zwischen den Flächen keine hellen Streifen
+		val flaeche = Paint().apply { isAntiAlias = false }
 		for (teil in 0 until teile) {
 			val von = teil * proTeil
 			val bis = von + proTeil
@@ -87,7 +88,7 @@ object ProfilAnsicht {
 			val pfad = Path().apply {
 				moveTo(x(von), boden)
 				for (index in von..bis) lineTo(x(index), y(werte.hoehen[index]))
-				lineTo(x(bis) + s * 0.5f, boden)
+				lineTo(x(bis), boden)
 				close()
 			}
 			flaeche.color = SeitenFarben.steigung(steigung)?.hintergrund ?: SeitenFarben.flach()

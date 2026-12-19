@@ -1,7 +1,7 @@
 /*
  * Datei: MusikAnsicht.kt
  * Version: 1.1.0
- * Geändert: 19.12.2026 10:21
+ * Geändert: 19.12.2026 10:24
  */
 package de.fulland.hoehenfeld
 
