@@ -1,7 +1,7 @@
 /*
  * Datei: Handy.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 10:41
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 13:25
  */
 package de.fulland.hoehenfeld
 
@@ -143,16 +143,23 @@ object Handy {
 	// Sucht unter den bekannten Geräten das iPhone, melden kommt auf dem Hauptthread an
 	fun einrichten(context: Context, melden: (text: String, fertig: Boolean) -> Unit) {
 		trennen()
+		val adapter = verwaltung(context)?.adapter
+		if (adapter == null) {
+			melden("Der Karoo gibt Bluetooth nicht für Apps frei.", true)
+			return
+		}
+		melden("Bluetooth ist ${if (adapter.isEnabled) "an" else "aus"}.", false)
 		val geraete = try {
 			kandidaten(context)
 		} catch (e: Exception) {
-			Timber.w("Handy: ${e.message}")
-			emptyList()
-		}
-		if (geraete.isEmpty()) {
-			melden("Kein Handy gefunden. Bluetooth am iPhone einschalten und die Karoo-App öffnen.", true)
+			melden("Geräteliste nicht lesbar: ${e.message}", true)
 			return
 		}
+		if (geraete.isEmpty()) {
+			melden("Kein Bluetooth-Gerät sichtbar. Der Karoo zeigt Apps dein iPhone nicht.", true)
+			return
+		}
+		melden("${geraete.size} Geräte sichtbar, das iPhone wird gesucht.", false)
 		Suche(context.applicationContext, ArrayDeque(geraete), melden).weiter()
 	}
 
@@ -179,7 +186,10 @@ object Handy {
 		private var gatt: BluetoothGatt? = null
 		private var geraet: BluetoothDevice? = null
 		private var ungekoppelt: BluetoothDevice? = null
-		private val abbruch = Runnable { naechstes() }
+		private val abbruch = Runnable {
+			melden("Keine Antwort.", false)
+			naechstes()
+		}
 
 		fun weiter() {
 			val naechster = offen.poll()
@@ -188,9 +198,16 @@ object Handy {
 				ende()
 				return
 			}
-			melden("Prüfe ${naechster.name ?: naechster.address} …", false)
+			val art = if (naechster.bondState == BluetoothDevice.BOND_BONDED) "gekoppelt" else "nicht gekoppelt"
+			melden("Prüfe ${naechster.name ?: naechster.address} ($art) …", false)
 			uhr.postDelayed(abbruch, ZEITLIMIT)
-			gatt = naechster.connectGatt(context, false, this, BluetoothDevice.TRANSPORT_LE)
+			gatt = try {
+				naechster.connectGatt(context, false, this, BluetoothDevice.TRANSPORT_LE)
+			} catch (e: Exception) {
+				melden("Fehler: ${e.message}", false)
+				null
+			}
+			if (gatt == null) naechstes()
 		}
 
 		private fun naechstes() {
@@ -210,14 +227,17 @@ object Handy {
 			if (handy != null && handy.createBond()) {
 				melden("Bitte die Kopplung am iPhone bestätigen und danach noch einmal auf Verbinden tippen.", true)
 			} else {
-				melden("Kein Gerät gibt die Mediensteuerung frei. Die Tasten bleiben ausgeblendet.", true)
+				melden("Kein Gerät gibt die Mediensteuerung frei. Die Lautstärketasten bleiben ausgeblendet.", true)
 			}
 		}
 
 		override fun onConnectionStateChange(gatt: BluetoothGatt, status: Int, zustand: Int) {
 			uhr.post {
 				if (gatt !== this.gatt) return@post
-				if (zustand == BluetoothProfile.STATE_CONNECTED) gatt.discoverServices() else if (zustand == BluetoothProfile.STATE_DISCONNECTED) naechstes()
+				if (zustand == BluetoothProfile.STATE_CONNECTED) gatt.discoverServices() else if (zustand == BluetoothProfile.STATE_DISCONNECTED) {
+					melden("Verbindung abgelehnt (Code $status).", false)
+					naechstes()
+				}
 			}
 		}
 
@@ -230,6 +250,7 @@ object Handy {
 					// Apple zeigt die Mediensteuerung nur gekoppelten Geräten
 					val telefon = aktuell != null && (aktuell.name.orEmpty().contains("iphone", ignoreCase = true) || aktuell.bluetoothClass?.majorDeviceClass == BluetoothClass.Device.Major.PHONE)
 					if (telefon && aktuell?.bondState == BluetoothDevice.BOND_NONE) ungekoppelt = aktuell
+					melden("Verbunden, aber ohne Mediensteuerung (${gatt.services.size} Dienste).", false)
 					naechstes()
 					return@post
 				}
@@ -249,7 +270,7 @@ object Handy {
 		private fun gefunden(akku: Int?) {
 			val name = geraet?.name ?: "Handy"
 			schliessen()
-			melden("Verbunden mit $name. " + if (akku == null) "Den Akkustand gibt es nicht frei." else "Akku $akku %.", true)
+			melden("Geschafft! Verbunden mit $name, die Tasten stehen jetzt auf der Musikseite. " + if (akku == null) "Den Akkustand gibt es nicht frei." else "Akku $akku %.", true)
 		}
 	}
 

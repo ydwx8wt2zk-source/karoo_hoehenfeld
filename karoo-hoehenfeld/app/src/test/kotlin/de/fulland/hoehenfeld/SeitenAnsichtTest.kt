@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
  * Version: 1.19.0
- * Geändert: 19.12.2026 13:23
+ * Geändert: 19.12.2026 13:25
  */
 package de.fulland.hoehenfeld
 
@@ -341,6 +341,7 @@ class SeitenAnsichtTest {
 		assertEquals(emptyList<Bereich>(), w.neuGetrennt(160_000))
 		w.fahrt(laeuft = true, ende = false, jetzt = 161_000)
 		assertEquals(emptyList<Bereich>(), w.neuGetrennt(165_000))
+		w.melden(Bereich.PULS, true, 165_000)
 		assertEquals(listOf(Bereich.SCHALTUNG), w.neuGetrennt(171_000))
 		w.fahrt(laeuft = false, ende = true, jetzt = 171_000)
 		assertEquals(emptySet<Bereich>(), w.getrennt(172_000))

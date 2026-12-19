@@ -1,11 +1,12 @@
 /*
  * Datei: MainActivity.kt
  * Version: 1.10.0
- * Geändert: 19.12.2026 13:23
+ * Geändert: 19.12.2026 13:25
  */
 package de.fulland.hoehenfeld
 
 import android.app.Activity
+import android.app.AlertDialog
 import android.content.ActivityNotFoundException
 import android.content.Intent
 import android.net.Uri
@@ -14,10 +15,12 @@ import android.os.Handler
 import android.os.Looper
 import android.view.View
 import android.widget.Button
+import android.widget.ScrollView
 import android.widget.Switch
 import android.widget.TextView
 import io.hammerhead.karooext.KarooSystemService
 import io.hammerhead.karooext.models.OnLocationChanged
+import io.hammerhead.karooext.models.RequestBluetooth
 
 class MainActivity : Activity() {
 	private val karooSystem by lazy { KarooSystemService(this) }
@@ -101,21 +104,41 @@ class MainActivity : Activity() {
 
 	override fun onRequestPermissionsResult(requestCode: Int, permissions: Array<String>, grantResults: IntArray) {
 		super.onRequestPermissionsResult(requestCode, permissions, grantResults)
-		if (Handy.erlaubt(this)) handySuchen() else handyStand(getString(R.string.handy_verboten))
+		if (Handy.erlaubt(this)) handySuchen() else handyVerboten()
 	}
 
+	// Jeder Schritt erscheint in einem Fenster, damit klar ist, woran es hängt
 	private fun handySuchen() {
-		val knopf = findViewById<Button>(R.id.handy_knopf)
-		knopf.isEnabled = false
-		Handy.einrichten(this) { text, fertig ->
-			if (!isDestroyed) {
-				if (fertig) {
-					knopf.isEnabled = true
-					anzeigen()
-				}
-				handyStand(text)
-			}
+		val text = TextView(this).apply {
+			setPadding(40, 30, 40, 30)
+			textSize = 16f
+			setText(R.string.handy_sucht)
 		}
+		val fenster = AlertDialog.Builder(this)
+			.setTitle(R.string.handy_titel)
+			.setView(ScrollView(this).apply { addView(text) })
+			.setPositiveButton(R.string.schliessen, null)
+			.show()
+		fenster.setCanceledOnTouchOutside(false)
+		// Der Karoo schaltet Bluetooth für Apps erst auf Anfrage frei
+		karooSystem.dispatch(RequestBluetooth(HANDY))
+		uhr.postDelayed({
+			if (isDestroyed) return@postDelayed
+			Handy.einrichten(this) { zeile, fertig ->
+				if (!isDestroyed) {
+					text.append("\n$zeile")
+					if (fertig) {
+						anzeigen()
+						handyStand(zeile)
+					}
+				}
+			}
+		}, 2_000)
+	}
+
+	private fun handyVerboten() {
+		handyStand(getString(R.string.handy_verboten))
+		AlertDialog.Builder(this).setTitle(R.string.handy_titel).setMessage(R.string.handy_verboten).setPositiveButton(R.string.schliessen, null).show()
 	}
 
 	private fun handyStand(text: String) {
@@ -202,5 +225,9 @@ class MainActivity : Activity() {
 
 	private fun minuten(id: Int, wert: Int) {
 		findViewById<TextView>(id).text = if (wert == 0) getString(R.string.intervall_aus) else getString(R.string.intervall_minuten, wert)
+	}
+
+	private companion object {
+		const val HANDY = "handy"
 	}
 }

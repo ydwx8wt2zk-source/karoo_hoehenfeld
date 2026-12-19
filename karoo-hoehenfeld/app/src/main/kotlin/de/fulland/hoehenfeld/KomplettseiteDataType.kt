@@ -1,7 +1,7 @@
 /*
  * Datei: KomplettseiteDataType.kt
  * Version: 1.11.0
- * Geändert: 19.12.2026 13:23
+ * Geändert: 19.12.2026 13:25
  */
 package de.fulland.hoehenfeld
 

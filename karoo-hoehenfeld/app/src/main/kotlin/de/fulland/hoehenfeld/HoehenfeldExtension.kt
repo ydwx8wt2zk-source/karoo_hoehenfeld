@@ -1,7 +1,7 @@
 /*
  * Datei: HoehenfeldExtension.kt
- * Version: 1.15.0
- * Geändert: 19.12.2026 13:11
+ * Version: 1.16.0
+ * Geändert: 19.12.2026 13:25
  */
 package de.fulland.hoehenfeld
 
@@ -14,6 +14,7 @@ import io.hammerhead.karooext.models.FitEffect
 import io.hammerhead.karooext.models.InRideAlert
 import io.hammerhead.karooext.models.OnStreamState
 import io.hammerhead.karooext.models.PlayBeepPattern
+import io.hammerhead.karooext.models.RequestBluetooth
 import io.hammerhead.karooext.models.RideState
 import io.hammerhead.karooext.models.StreamState
 
@@ -38,7 +39,9 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.15.0") {
 
 	override fun onCreate() {
 		super.onCreate()
-		karooSystem.connect()
+		karooSystem.connect { verbunden ->
+			if (verbunden && Handy.eingerichtet(this)) karooSystem.dispatch(RequestBluetooth("handy"))
+		}
 		Abbiegen.starten(karooSystem) {
 			if (faehrt && Einstellungen.abbiegeton(this)) karooSystem.dispatch(ABBIEGETON)
 		}

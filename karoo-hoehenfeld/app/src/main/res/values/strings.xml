@@ -2,7 +2,7 @@
 <!--
 	Datei: strings.xml
 	Version: 1.18.0
-	Geändert: 19.12.2026 13:23
+	Geändert: 19.12.2026 13:25
 -->
 <resources>
 	<string name="app_name">KarooApp</string>
@@ -71,4 +71,6 @@
 	<string name="bergwarnung">Warnung bei zu viel Leistung am Berg</string>
 	<string name="trennhinweis">Eigener Hinweis bei Verbindungsabbruch</string>
 	<string name="sensoren_titel">Sensoren laut Karoo</string>
+	<string name="handy_sucht">Suche das iPhone, das kann eine Minute dauern …</string>
+	<string name="schliessen">Schließen</string>
 </resources>
