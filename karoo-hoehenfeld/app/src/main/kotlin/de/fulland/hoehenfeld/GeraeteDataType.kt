@@ -1,7 +1,7 @@
 /*
  * Datei: GeraeteDataType.kt
  * Version: 1.3.0
- * Geändert: 19.12.2026 16:04
+ * Geändert: 19.12.2026 16:07
  */
 package de.fulland.hoehenfeld
 

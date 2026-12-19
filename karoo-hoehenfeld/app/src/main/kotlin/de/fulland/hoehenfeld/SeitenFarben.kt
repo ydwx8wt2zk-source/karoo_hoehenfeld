@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenFarben.kt
  * Version: 1.12.0
- * Geändert: 19.12.2026 16:04
+ * Geändert: 19.12.2026 16:07
  */
 package de.fulland.hoehenfeld
 
@@ -27,9 +27,10 @@ object SeitenFarben {
 	// Hintergrund der Bereichstitel
 	fun bereich(nacht: Boolean): Int = if (nacht) Color.rgb(0x2A, 0x2A, 0x2A) else Color.rgb(0xE6, 0xE6, 0xE6)
 
-	// Schrift für veraltete Angaben
+	// Glühbirne des Rücklichts
 	fun licht(an: Boolean, nacht: Boolean): Int = if (!an) grau(nacht) else if (nacht) GELB.hintergrund else Color.rgb(0xC9, 0x8A, 0x00)
 
+	// Schrift für veraltete Angaben
 	fun grau(nacht: Boolean): Int = if (nacht) Color.rgb(0x8A, 0x8A, 0x8A) else Color.rgb(0x76, 0x76, 0x76)
 
 	// Nicht gewählte Gänge

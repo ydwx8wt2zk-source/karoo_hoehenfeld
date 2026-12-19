@@ -1,7 +1,7 @@
 /*
  * Datei: Licht.kt
  * Version: 1.1.0
- * Geändert: 19.12.2026 16:04
+ * Geändert: 19.12.2026 16:07
  */
 package de.fulland.hoehenfeld
 
@@ -15,7 +15,6 @@ import android.os.IBinder
 import android.os.Parcel
 import io.hammerhead.datamodels.timeseriesData.models.LightMode
 import io.hammerhead.karooext.KarooSystemService
-import io.hammerhead.karooext.models.InRideAlert
 import io.hammerhead.karooext.models.SavedDevices
 import timber.log.Timber
 import java.util.concurrent.ConcurrentHashMap
@@ -62,7 +61,6 @@ object Licht {
 	private const val PAKET = "io.hammerhead.sensorservice"
 	private const val HALTEN_S = 20L
 	private const val SUCHE_MS = 5_000L
-	private const val PRUEFEN_S = 4L
 	private const val NEUER_VERSUCH_MS = 60_000L
 	private val VARIA = Regex("varia|rtl|rearvue|rct", RegexOption.IGNORE_CASE)
 
@@ -154,31 +152,10 @@ object Licht {
 		}
 	}
 
+	// Ob es geklappt hat, zeigen die Taste und die Glühbirne, sobald das Licht den neuen Stand meldet
 	@Synchronized
 	fun schalten(modus: String) {
-		val arbeiter = arbeiter ?: return
-		arbeiter.execute {
-			val gesendet = dienst?.schalten(modus) == true
-			if (!gesendet) {
-				melden("Rücklicht reagiert nicht", "Bitte direkt am Licht schalten", R.color.hinweis_rot, R.color.hinweis_schrift)
-				return@execute
-			}
-			arbeiter.schedule({ pruefen(modus) }, PRUEFEN_S, TimeUnit.SECONDS)
-		}
-	}
-
-	// Meldet nur, was das Licht wirklich zurückgibt
-	private fun pruefen(modus: String) {
-		val stand = dienst?.staende?.values?.firstOrNull() ?: return
-		if (stand.modus != modus) {
-			melden("Rücklicht reagiert nicht", "Bitte direkt am Licht schalten", R.color.hinweis_rot, R.color.hinweis_schrift)
-		} else if (modus == Lichtstand.AUS && geraete.any { VARIA.containsMatchIn(it.name) }) {
-			melden("Rücklicht ist aus", "Radar warnt evtl. nicht vor Autos", R.color.warnung, R.color.warnung_schrift)
-		}
-	}
-
-	private fun melden(titel: String, text: String, farbe: Int, schrift: Int) {
-		karoo?.dispatch(InRideAlert("licht", R.drawable.ic_bulb_off, titel, text, 6_000, farbe, schrift))
+		arbeiter?.execute { dienst?.schalten(modus) }
 	}
 
 	@Synchronized
