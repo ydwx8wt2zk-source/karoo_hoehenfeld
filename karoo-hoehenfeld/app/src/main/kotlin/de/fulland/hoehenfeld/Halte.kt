@@ -1,7 +1,7 @@
 /*
  * Datei: Halte.kt
  * Version: 1.0.0
- * Geändert: 19.12.2026 19:39
+ * Geändert: 19.12.2026 19:42
  */
 package de.fulland.hoehenfeld
 
@@ -41,7 +41,7 @@ data class Halt(val ort: Haltort, val meter: Double, val lage: String, val richt
 enum class Haltelage(val text: String) {
 	ORTUNG("Warte auf GPS"),
 	SUCHE("Suche Halte …"),
-	EMPFANG("Keine Verbindung,\nneuer Versuch läuft"),
+	EMPFANG("Gerade keine Daten,\nneuer Versuch läuft"),
 	LEER("Nichts gefunden"),
 	KEINE_SORTE("Oben eine Sorte\nantippen"),
 }

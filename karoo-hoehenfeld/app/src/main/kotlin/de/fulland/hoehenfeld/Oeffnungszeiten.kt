@@ -1,7 +1,7 @@
 /*
  * Datei: Oeffnungszeiten.kt
  * Version: 1.0.0
- * Geändert: 19.12.2026 19:39
+ * Geändert: 19.12.2026 19:42
  */
 package de.fulland.hoehenfeld
 

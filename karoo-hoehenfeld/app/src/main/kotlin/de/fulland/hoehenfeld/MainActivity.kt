@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
  * Version: 1.19.0
- * Geändert: 19.12.2026 19:39
+ * Geändert: 19.12.2026 19:42
  */
 package de.fulland.hoehenfeld
 
@@ -110,7 +110,7 @@ class MainActivity : Activity() {
 					"${if (trinken == 0) "Trinken aus" else "Alle $trinken min"}, ${if (Einstellungen.essMinuten(this) == 0) "Essen aus" else essen}"
 				}
 				Menuseite.WETTER -> liste(anAus(Einstellungen.wetterbericht(this), "Bericht"), anAus(Einstellungen.regenwarnung(this), "Regenwarnung"))
-				Menuseite.HALTE -> "${getString(R.string.halte_meter, Einstellungen.halteAbstand(this))} abseits, ${getString(R.string.halte_kilometer, Einstellungen.halteUmkreis(this))} Umkreis"
+				Menuseite.HALTE -> "${getString(R.string.halte_meter, Einstellungen.halteAbstand(this))} abseits, ${getString(R.string.halte_kilometer, Einstellungen.halteUmkreis(this))} rund"
 				Menuseite.HINWEISE -> liste(anAus(Einstellungen.abbiegeton(this), "Abbiegen"), anAus(Einstellungen.bergwarnung(this), "Berg"), anAus(Einstellungen.trennhinweis(this), "Verbindung"))
 				Menuseite.GRUPPE -> if (Gruppeneinstellung.eingerichtet(this)) "${Gruppeneinstellung.name(this)}, Gruppe ${Gruppeneinstellung.code(this)}" else "Nicht eingerichtet"
 				Menuseite.SPOTIFY -> if (SpotifyZugang.angemeldet(this)) "Angemeldet" else "Nicht angemeldet"
