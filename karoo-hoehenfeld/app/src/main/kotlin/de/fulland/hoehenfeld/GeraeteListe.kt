@@ -1,7 +1,7 @@
 /*
  * Datei: GeraeteListe.kt
- * Version: 1.4.0
- * Geändert: 19.12.2026 13:11
+ * Version: 1.5.0
+ * Geändert: 19.12.2026 13:19
  */
 package de.fulland.hoehenfeld
 
@@ -34,13 +34,16 @@ object GeraeteListe {
 	private const val AKTUELL_MS = 12 * 60 * 60 * 1000L
 	private const val SCHALTWERK = "Schaltwerk"
 
+	// Das Rücklicht der Varia ist aus, wenn das Radar aus ist
+	private val VARIA = Regex("\\b(varia|rtl ?\\d*)\\b", RegexOption.IGNORE_CASE)
+
 	// Nur verbundene Geräte. Ohne Angabe zur Verbindung zählt die letzte Akkumeldung.
 	fun lesen(geraete: SavedDevices, jetzt: Long, schaltwerk: Akkustufe?, verbindungen: Map<Bereich, Verbindung> = emptyMap(), getrennt: Set<Bereich> = emptySet(), letzteQuellen: Map<Bereich, String> = emptyMap()): List<GeraeteZeile> {
 		val verbunden = nurAktuellesRad(geraete.devices.filter { it.enabled }).groupBy { bereich(it) }.flatMap { (bereich, liste) ->
 			val verbindung = verbindungen[bereich]?.takeIf { bereich != Bereich.RADAR_LICHT || liste.any(::istRadar) }
 			val sender = liste.filter { istQuelle(it, verbindung?.quelle) }
 			when {
-				verbindung?.aktiv == false -> if (bereich == Bereich.RADAR_LICHT) liste.filterNot(::istRadar).map { it to false } else emptyList()
+				verbindung?.aktiv == false -> if (bereich == Bereich.RADAR_LICHT) liste.filterNot { istRadar(it) || VARIA.containsMatchIn(it.name) }.map { it to false } else emptyList()
 				sender.isNotEmpty() -> sender.map { it to true }
 				else -> liste.map { it to false }
 			}

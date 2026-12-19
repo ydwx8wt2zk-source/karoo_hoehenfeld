@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
- * Version: 1.18.0
- * Geändert: 19.12.2026 13:11
+ * Version: 1.19.0
+ * Geändert: 19.12.2026 13:19
  */
 package de.fulland.hoehenfeld
 
@@ -201,6 +201,9 @@ class SeitenAnsichtTest {
 		assertEquals(liste.map { it.name to it.text }, GeraeteListe.lesen(zweiRaeder, jetzt, Akkustufe.LEER).map { it.name to it.text })
 		assertEquals("Hebel links", SeitenWerte(axsTeile = AkkuTeile.axs(AkkuTeile.lesen(zweiRaeder), jetzt)).axsSchwaechstes?.name)
 		assertEquals(Akkustufe.TIEF, SeitenWerte(axsTeile = AkkuTeile.axs(AkkuTeile.lesen(zweiRaeder), jetzt)).axsSchwaechstes?.stufe)
+		// Ausgeschaltetes Radar verschwindet samt seinem Licht, trotz frischem Akkustand
+		val mitLicht = SavedDevices(gekoppelt.devices + geraet("Varia RTL515", "TYPE_LIGHT_ID", detail(BatteryStatus.NEW, jetzt)) + geraet("Ion Light", "TYPE_LIGHT_ID", detail(BatteryStatus.NEW, jetzt)))
+		assertEquals(listOf("Ion Light"), GeraeteListe.lesen(mitLicht, jetzt, null, mapOf(Bereich.RADAR_LICHT to Verbindung(false, null))).filter { it.bereich == Bereich.RADAR_LICHT }.map { it.name })
 		// Abgerissene Geräte bleiben mit dem Namen der letzten Quelle stehen
 		val abgerissen = GeraeteListe.lesen(gekoppelt, jetzt, null, mapOf(Bereich.LEISTUNG to Verbindung(false, null), Bereich.PULS to Verbindung(false, null)), setOf(Bereich.LEISTUNG, Bereich.PULS), mapOf(Bereich.LEISTUNG to "ANT::Power 20928"))
 		assertEquals(listOf("Power 20928" to "getrennt", "Pulsgurt" to "getrennt"), abgerissen.filter { it.getrennt }.map { it.name to it.text })
@@ -312,9 +315,12 @@ class SeitenAnsichtTest {
 		w.melden(Bereich.PULS, false, 0)
 		w.fahrt(laeuft = true, ende = false, jetzt = 0)
 		// Nie verbunden zählt nicht
+		assertEquals(false, w.verbunden(Bereich.PULS))
 		assertEquals(emptySet<Bereich>(), w.getrennt(60_000))
 		Bereich.entries.forEach { w.melden(it, true, 60_000) }
+		assertEquals(true, w.verbunden(Bereich.PULS))
 		w.melden(Bereich.PULS, false, 100_000)
+		assertEquals(false, w.verbunden(Bereich.PULS))
 		w.melden(Bereich.PULS, false, 108_000)
 		w.melden(Bereich.RADAR_LICHT, false, 100_000)
 		assertEquals(emptySet<Bereich>(), w.getrennt(104_000))
@@ -418,6 +424,7 @@ class SeitenAnsichtTest {
 		val weg = setOf(Bereich.PULS, Bereich.RADAR_LICHT, Bereich.SCHALTUNG)
 		speichern("v1", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU.copy(puls = null, gang = null, getrennt = weg), false), 480, 726)
 		speichern("v2", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU.copy(watt = null, kadenz = null, getrennt = setOf(Bereich.LEISTUNG)), true), 480, 726)
+		speichern("v5", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU.copy(radarAkku = null, radarAus = true), false), 480, 726)
 		speichern("v3", KartenAnsicht.bauen(context, 480, 212, KartenWerte(SeitenWerte.VORSCHAU.copy(getrennt = weg), "12:05", "16:22", false), false), 480, 212)
 		val getrennteZeilen = GeraeteListe.sortieren(GeraeteDataType.VORSCHAU.map { if (it.bereich == Bereich.PULS || it.bereich == Bereich.RADAR_LICHT) it.copy(stufe = null, aktuell = false, text = SeitenAnsicht.GETRENNT, getrennt = true) else it })
 		geraeteBild("v4", getrennteZeilen, 85.0, false)

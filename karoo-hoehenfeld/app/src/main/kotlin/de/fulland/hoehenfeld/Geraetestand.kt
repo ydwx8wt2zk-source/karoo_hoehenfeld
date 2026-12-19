@@ -1,7 +1,7 @@
 /*
  * Datei: Geraetestand.kt
- * Version: 1.1.0
- * Geändert: 19.12.2026 13:11
+ * Version: 1.2.0
+ * Geändert: 19.12.2026 13:19
  */
 package de.fulland.hoehenfeld
 
@@ -32,6 +32,7 @@ class Geraetestand(private val karooSystem: KarooSystemService) {
 	// Für die Schaltung reicht es, wenn einer der beiden Datentypen ankommt
 	private fun jeBereich(): Map<Bereich, Verbindung> = TYPEN.mapNotNull { (bereich, typen) ->
 		val stand = typen.mapNotNull { verbindungen[it] }
+		if (stand.isEmpty() && bereich == Bereich.RADAR_LICHT) return@mapNotNull bereich to Verbindung(false, null)
 		if (stand.size < typen.size && stand.none { it.aktiv }) return@mapNotNull null
 		bereich to Verbindung(stand.any { it.aktiv }, stand.firstNotNullOfOrNull { it.quelle })
 	}.toMap()
@@ -44,7 +45,8 @@ class Geraetestand(private val karooSystem: KarooSystemService) {
 			karooSystem.addConsumer(OnStreamState.StartStreaming(typ)) { event: OnStreamState ->
 				val stand = event.state
 				(stand as? StreamState.Streaming)?.dataPoint?.sourceId?.let { letzteQuellen[bereich] = it }
-				val aktiv = stand !is StreamState.Searching && stand !is StreamState.NotAvailable
+				// Das Radar muss wirklich senden, bei den anderen reicht, dass der Karoo nicht sucht
+				val aktiv = if (bereich == Bereich.RADAR_LICHT) stand is StreamState.Streaming else stand !is StreamState.Searching && stand !is StreamState.NotAvailable
 				verbindungen[typ] = Verbindung(aktiv, (stand as? StreamState.Streaming)?.dataPoint?.sourceId ?: verbindungen[typ]?.quelle?.takeIf { aktiv })
 			}
 		}

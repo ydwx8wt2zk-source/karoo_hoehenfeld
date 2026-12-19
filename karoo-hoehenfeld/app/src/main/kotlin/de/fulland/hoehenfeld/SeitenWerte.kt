@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenWerte.kt
- * Version: 1.9.0
- * Geändert: 19.12.2026 13:11
+ * Version: 1.10.0
+ * Geändert: 19.12.2026 13:19
  */
 package de.fulland.hoehenfeld
 
@@ -54,6 +54,7 @@ data class SeitenWerte(
 	val pulsZonen: List<Int> = emptyList(),
 	val wattZonen: List<Int> = emptyList(),
 	val getrennt: Set<Bereich> = emptySet(),
+	val radarAus: Boolean = false,
 ) {
 	// Höhenmeter pro Kilometer, erst ab 1 km aussagekräftig
 	val climbIndex: Double?

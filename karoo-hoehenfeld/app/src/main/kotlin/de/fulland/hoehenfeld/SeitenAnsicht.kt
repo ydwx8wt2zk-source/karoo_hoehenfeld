@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsicht.kt
- * Version: 1.10.0
- * Geändert: 19.12.2026 13:11
+ * Version: 1.11.0
+ * Geändert: 19.12.2026 13:19
  */
 package de.fulland.hoehenfeld
 
@@ -101,17 +101,19 @@ object SeitenAnsicht {
 			views.setViewVisibility(symbol, if (flaeche in getrennt) View.VISIBLE else View.GONE)
 			views.setInt(symbol, "setColorFilter", SeitenFarben.getrennt(nacht))
 		}
-		if (R.id.zelle_radar in getrennt) views.setImageViewResource(R.id.icon_radar, R.drawable.ic_access_point_off)
+		val radarAus = werte.radarAus && R.id.zelle_radar !in getrennt
+		if (R.id.zelle_radar in getrennt || radarAus) views.setImageViewResource(R.id.icon_radar, R.drawable.ic_access_point_off)
 
 		for (vorlage in alleZellen) {
 			val weg = vorlage.flaeche in getrennt
 			val zelle = if (weg) getrennt(vorlage, normal) else vorlage
 			// Das Symbol steht an der Stelle des Werts, darunter folgt das Wort
-			val hinweisFarbe = SeitenFarben.getrennt(nacht)
+			val grau = radarAus && zelle.flaeche == R.id.zelle_radar
+			val hinweisFarbe = if (grau) SeitenFarben.grau(nacht) else SeitenFarben.getrennt(nacht)
 			views.setViewVisibility(zelle.wert, if (weg && zelle.extra != null) View.GONE else View.VISIBLE)
 			val farbe = zelle.farbe ?: normal
 			views.setInt(zelle.flaeche, "setBackgroundColor", farbe.hintergrund)
-			val symbolFarbe = if (zelle.icon in akkus) if (weg) hinweisFarbe else SeitenFarben.akkuSymbol(akkus[zelle.icon], nacht) else farbe.schrift
+			val symbolFarbe = if (zelle.icon in akkus) if (weg || grau) hinweisFarbe else SeitenFarben.akkuSymbol(akkus[zelle.icon], nacht) else farbe.schrift
 			views.setInt(zelle.icon, "setColorFilter", symbolFarbe)
 			views.setTextColor(zelle.titel, farbe.schrift)
 			val symbolBreite = (if (zelle.titelGroesse < 20f) 11f else 14f) * dichte
@@ -122,7 +124,7 @@ object SeitenAnsicht {
 				passendeGroesse(zelle.titelText, zelle.titelGroesse * faktor, titelBreite, Typeface.NORMAL),
 			)
 			views.setTextViewText(zelle.wert, zelle.text)
-			views.setTextColor(zelle.wert, if (weg) hinweisFarbe else farbe.schrift)
+			views.setTextColor(zelle.wert, if (weg || grau) hinweisFarbe else farbe.schrift)
 			views.setTextViewTextSize(
 				zelle.wert,
 				TypedValue.COMPLEX_UNIT_PX,
@@ -167,7 +169,7 @@ object SeitenAnsicht {
 			Zelle(R.id.zelle_pause, R.id.icon_pause, R.id.titel_pause, R.id.wert_pause, null, pause?.titel ?: "Trinken", pause?.text ?: Format.LEER, null, SeitenFarben.pause(pause), 108f, 17f, 46f),
 			Zelle(R.id.zelle_gang, R.id.icon_gang, R.id.titel_gang, R.id.wert_gang, null, context.getString(R.string.titel_gang), Format.ganz(w.gang?.takeIf { it > 0 }), null, null, 108f, 17f, 46f),
 			Zelle(R.id.zelle_schaltwerk, R.id.icon_schaltwerk, R.id.titel_schaltwerk, R.id.wert_schaltwerk, null, context.getString(R.string.titel_schaltwerk), axsText(w.axsSchwaechstes), null, null, 108f, 17f, 18f),
-			Zelle(R.id.zelle_radar, R.id.icon_radar, R.id.titel_radar, R.id.wert_radar, null, context.getString(R.string.titel_radar), akkus[R.id.icon_radar]?.text ?: Format.LEER, null, null, 108f, 17f, 18f),
+			Zelle(R.id.zelle_radar, R.id.icon_radar, R.id.titel_radar, R.id.wert_radar, null, context.getString(R.string.titel_radar), if (w.radarAus) "aus" else akkus[R.id.icon_radar]?.text ?: Format.LEER, null, null, 108f, 17f, 18f),
 		)
 	}
 
