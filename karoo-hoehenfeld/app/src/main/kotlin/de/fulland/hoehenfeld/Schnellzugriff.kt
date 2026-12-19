@@ -1,7 +1,7 @@
 /*
  * Datei: Schnellzugriff.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 11:49
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 12:27
  */
 package de.fulland.hoehenfeld
 
@@ -28,13 +28,11 @@ enum class SchnellAktion {
 	PAUSE,
 	KARTE,
 	HAUSE,
-	REGEN,
-	LICHT,
 	BILDSCHIRM,
 	CENTER,
 }
 
-data class SchnellStand(val pausiert: Boolean, val zuhause: Boolean, val hilfe: Boolean)
+data class SchnellStand(val pausiert: Boolean, val zuhause: Boolean)
 
 // Tasten für den Karoo, erreichbar durch Antippen von Tempo und Wind
 object Schnellzugriff {
@@ -64,10 +62,10 @@ object Schnellzugriff {
 	// Schließt sich von selbst, damit die Fahrdaten nicht lange verdeckt bleiben
 	fun stand(context: Context, jetzt: Long): SchnellStand? {
 		if (jetzt >= offenBis) return null
-		return SchnellStand((fahrt as? RideState.Paused)?.auto == false, Einstellungen.zuhause(context) != null, Bedienhilfe.aktiv)
+		return SchnellStand((fahrt as? RideState.Paused)?.auto == false, Einstellungen.zuhause(context) != null)
 	}
 
-	fun senden(effekt: KarooEffect) {
+	private fun senden(effekt: KarooEffect) {
 		karoo?.dispatch(effekt)
 	}
 
@@ -86,8 +84,6 @@ object Schnellzugriff {
 				val ort = Einstellungen.zuhause(context)
 				if (ort != null) senden(LaunchPinDrop(Symbol.POI("zuhause", ort.first, ort.second, name = "Zuhause"))) else app(context)
 			}
-			SchnellAktion.REGEN -> if (!Bedienhilfe.suchen(Bedienziel.REGEN)) senden(PerformHardwareAction.ControlCenterComboPress)
-			SchnellAktion.LICHT -> if (!Bedienhilfe.suchen(Bedienziel.LICHT)) senden(PerformHardwareAction.ControlCenterComboPress)
 			SchnellAktion.BILDSCHIRM -> senden(TurnScreenOff)
 			SchnellAktion.CENTER -> senden(PerformHardwareAction.ControlCenterComboPress)
 		}

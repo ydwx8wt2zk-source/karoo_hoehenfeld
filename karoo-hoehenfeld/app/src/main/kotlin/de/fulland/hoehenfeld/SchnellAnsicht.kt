@@ -1,7 +1,7 @@
 /*
  * Datei: SchnellAnsicht.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 11:49
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 12:27
  */
 package de.fulland.hoehenfeld
 
@@ -41,14 +41,11 @@ object SchnellAnsicht {
 	}
 
 	private fun tasten(stand: SchnellStand): List<Taste> {
-		val test = if (stand.hilfe) "Test" else "öffnet Control Center"
 		return listOf(
 			Taste(SchnellAktion.RUNDE, R.id.schnell_runde, R.id.schnell_runde_symbol, R.id.schnell_runde_text, R.id.schnell_runde_zusatz, "Runde"),
 			Taste(SchnellAktion.PAUSE, R.id.schnell_pause, R.id.schnell_pause_symbol, R.id.schnell_pause_text, R.id.schnell_pause_zusatz, if (stand.pausiert) "Weiter" else "Pause", farbe = if (stand.pausiert) SeitenFarben.GRUEN else SeitenFarben.ORANGE),
 			Taste(SchnellAktion.KARTE, R.id.schnell_karte, R.id.schnell_karte_symbol, R.id.schnell_karte_text, R.id.schnell_karte_zusatz, "Karte"),
 			Taste(SchnellAktion.HAUSE, R.id.schnell_hause, R.id.schnell_hause_symbol, R.id.schnell_hause_text, R.id.schnell_hause_zusatz, "Nach Hause", if (stand.zuhause) "" else "nicht gesetzt"),
-			Taste(SchnellAktion.REGEN, R.id.schnell_regen, R.id.schnell_regen_symbol, R.id.schnell_regen_text, R.id.schnell_regen_zusatz, "Regensperre", test, SeitenFarben.BLAU),
-			Taste(SchnellAktion.LICHT, R.id.schnell_licht, R.id.schnell_licht_symbol, R.id.schnell_licht_text, R.id.schnell_licht_zusatz, "Varia-Licht", test),
 			Taste(SchnellAktion.BILDSCHIRM, R.id.schnell_bildschirm, R.id.schnell_bildschirm_symbol, R.id.schnell_bildschirm_text, R.id.schnell_bildschirm_zusatz, "Bildschirm aus"),
 			Taste(SchnellAktion.CENTER, R.id.schnell_center, R.id.schnell_center_symbol, R.id.schnell_center_text, R.id.schnell_center_zusatz, "Control Center"),
 		)

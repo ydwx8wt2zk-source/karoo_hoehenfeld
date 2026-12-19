@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: field_komplettseite.xml
-	Version: 1.5.0
-	Geändert: 19.12.2026 11:49
+	Version: 1.6.0
+	Geändert: 19.12.2026 12:27
 -->
 <FrameLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -879,80 +879,6 @@
 
 				<TextView
 					android:id="@+id/schnell_hause_zusatz"
-					android:layout_width="wrap_content"
-					android:layout_height="wrap_content"
-					android:includeFontPadding="false"
-					android:maxLines="1" />
-			</LinearLayout>
-		</LinearLayout>
-
-		<LinearLayout
-			android:layout_width="match_parent"
-			android:layout_height="0dp"
-			android:layout_marginTop="1dp"
-			android:layout_weight="160"
-			android:baselineAligned="false"
-			android:orientation="horizontal">
-
-			<LinearLayout
-				android:id="@+id/schnell_regen"
-				android:layout_width="0dp"
-				android:layout_height="match_parent"
-				android:layout_weight="1"
-				android:gravity="center"
-				android:orientation="vertical">
-
-				<ImageView
-					android:id="@+id/schnell_regen_symbol"
-					android:layout_width="34dp"
-					android:layout_height="34dp"
-					android:importantForAccessibility="no"
-					android:src="@drawable/ic_droplet_off" />
-
-				<TextView
-					android:id="@+id/schnell_regen_text"
-					android:layout_width="wrap_content"
-					android:layout_height="wrap_content"
-					android:layout_marginTop="3dp"
-					android:includeFontPadding="false"
-					android:maxLines="1"
-					android:textStyle="bold" />
-
-				<TextView
-					android:id="@+id/schnell_regen_zusatz"
-					android:layout_width="wrap_content"
-					android:layout_height="wrap_content"
-					android:includeFontPadding="false"
-					android:maxLines="1" />
-			</LinearLayout>
-
-			<LinearLayout
-				android:id="@+id/schnell_licht"
-				android:layout_width="0dp"
-				android:layout_height="match_parent"
-				android:layout_marginStart="1dp"
-				android:layout_weight="1"
-				android:gravity="center"
-				android:orientation="vertical">
-
-				<ImageView
-					android:id="@+id/schnell_licht_symbol"
-					android:layout_width="34dp"
-					android:layout_height="34dp"
-					android:importantForAccessibility="no"
-					android:src="@drawable/ic_bulb" />
-
-				<TextView
-					android:id="@+id/schnell_licht_text"
-					android:layout_width="wrap_content"
-					android:layout_height="wrap_content"
-					android:layout_marginTop="3dp"
-					android:includeFontPadding="false"
-					android:maxLines="1"
-					android:textStyle="bold" />
-
-				<TextView
-					android:id="@+id/schnell_licht_zusatz"
 					android:layout_width="wrap_content"
 					android:layout_height="wrap_content"
 					android:includeFontPadding="false"

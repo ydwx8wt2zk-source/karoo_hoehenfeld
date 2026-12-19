@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: strings.xml
-	Version: 1.14.0
-	Geändert: 19.12.2026 11:49
+	Version: 1.15.0
+	Geändert: 19.12.2026 12:27
 -->
 <resources>
 	<string name="app_name">KarooApp</string>
@@ -63,13 +63,7 @@
 	<string name="abbiegeton">Ton vor dem Abbiegen</string>
 	<string name="schnell_titel">Schnellzugriff</string>
 	<string name="schnell_zu">Zurück zu den Fahrdaten</string>
-	<string name="hilfe_name">KarooApp Schnellzugriff</string>
-	<string name="hilfe_beschreibung">Öffnet für die Tasten Regensperre und Varia-Licht das Control Center und sucht dort den Schalter. Der Bildschirm wird nur in diesen Sekunden gelesen, nichts verlässt den Karoo.</string>
-	<string name="hilfe_titel">Schnellzugriff (Test)</string>
-	<string name="hilfe_aus">Bedienungshilfe ist aus. Regensperre und Varia-Licht öffnen nur das Control Center.</string>
-	<string name="hilfe_an">Bedienungshilfe ist an.</string>
-	<string name="hilfe_knopf">Bedienungshilfe öffnen</string>
-	<string name="hilfe_fehlt">Der Karoo öffnet diese Einstellung nicht.</string>
+	<string name="schnell_bereich">Schnellzugriff</string>
 	<string name="zuhause_knopf">Zuhause ist hier</string>
 	<string name="zuhause_aus">Zuhause ist noch nicht gesetzt.</string>
 	<string name="zuhause_an">Zuhause ist gesetzt.</string>

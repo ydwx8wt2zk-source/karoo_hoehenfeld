@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.6.0
- * Geändert: 19.12.2026 11:49
+ * Version: 1.7.0
+ * Geändert: 19.12.2026 12:27
  */
 package de.fulland.hoehenfeld
 
@@ -10,7 +10,6 @@ import android.content.ActivityNotFoundException
 import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
-import android.provider.Settings
 import android.view.View
 import android.widget.Button
 import android.widget.Switch
@@ -35,7 +34,6 @@ class MainActivity : Activity() {
 		findViewById<Button>(R.id.spotify_knopf).setOnClickListener { spotify() }
 		findViewById<Button>(R.id.handy_knopf).setOnClickListener { handy() }
 		findViewById<Button>(R.id.zuhause_knopf).setOnClickListener { zuhause() }
-		findViewById<Button>(R.id.hilfe_knopf).setOnClickListener { hilfe() }
 		karooSystem.connect()
 		anzeigen()
 		anmeldungPruefen(intent)
@@ -48,7 +46,7 @@ class MainActivity : Activity() {
 
 	override fun onResume() {
 		super.onResume()
-		hilfeAnzeigen()
+		zuhauseAnzeigen()
 	}
 
 	override fun onDestroy() {
@@ -64,23 +62,12 @@ class MainActivity : Activity() {
 				ortung?.let { karooSystem.removeConsumer(it) } ?: return@runOnUiThread
 				ortung = null
 				Einstellungen.zuhauseSetzen(this, ort.lat, ort.lng)
-				if (!isDestroyed) hilfeAnzeigen()
+				if (!isDestroyed) zuhauseAnzeigen()
 			}
 		}
 	}
 
-	private fun hilfe() {
-		try {
-			startActivity(Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS))
-		} catch (e: ActivityNotFoundException) {
-			findViewById<TextView>(R.id.hilfe_stand).setText(R.string.hilfe_fehlt)
-		}
-	}
-
-	// Der Bericht zeigt, was im Control Center gefunden wurde
-	private fun hilfeAnzeigen() {
-		val stand = getString(if (Bedienhilfe.aktiv) R.string.hilfe_an else R.string.hilfe_aus)
-		findViewById<TextView>(R.id.hilfe_stand).text = listOfNotNull(stand, Bedienhilfe.bericht(this)).joinToString("\n")
+	private fun zuhauseAnzeigen() {
 		if (ortung == null) findViewById<TextView>(R.id.zuhause_stand).setText(if (Einstellungen.zuhause(this) == null) R.string.zuhause_aus else R.string.zuhause_an)
 	}
 
