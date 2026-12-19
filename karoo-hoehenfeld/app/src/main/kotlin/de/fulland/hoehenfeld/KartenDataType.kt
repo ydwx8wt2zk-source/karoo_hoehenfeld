@@ -1,0 +1,89 @@
+/*
+ * Datei: KartenDataType.kt
+ * Version: 1.0.0
+ * Geändert: 19.12.2026 08:59
+ */
+package de.fulland.hoehenfeld
+
+import android.content.Context
+import io.hammerhead.karooext.KarooSystemService
+import io.hammerhead.karooext.extension.DataTypeImpl
+import io.hammerhead.karooext.internal.ViewEmitter
+import io.hammerhead.karooext.models.DataType
+import io.hammerhead.karooext.models.UpdateGraphicConfig
+import io.hammerhead.karooext.models.ViewConfig
+import timber.log.Timber
+import java.util.concurrent.Executors
+import java.util.concurrent.TimeUnit
+
+class KartenDataType(
+	private val karooSystem: KarooSystemService,
+	extension: String,
+) : DataTypeImpl(extension, "kartenfeld") {
+
+	private class Speicher {
+		@Volatile
+		var werte = SeitenWerte()
+			private set
+
+		// Zeit seit dem Start einschließlich Pausen
+		@Volatile
+		var gesamtzeit: Double? = null
+
+		@Synchronized
+		fun aendern(aenderung: SeitenWerte.() -> SeitenWerte) {
+			werte = werte.aenderung()
+		}
+	}
+
+	override fun startView(context: Context, config: ViewConfig, emitter: ViewEmitter) {
+		emitter.onNext(UpdateGraphicConfig(showHeader = false))
+
+		val speicher = Speicher()
+		val consumer = if (config.preview) emptyList() else abonnieren(speicher)
+
+		// Der Karoo nimmt höchstens eine Aktualisierung pro Sekunde an
+		val executor = Executors.newSingleThreadScheduledExecutor()
+		var letzterStand: Pair<KartenWerte, Boolean>? = null
+		executor.scheduleWithFixedDelay({
+			try {
+				val stand = (if (config.preview) VORSCHAU else aktuell(speicher)) to istNacht(context)
+				if (stand != letzterStand) {
+					emitter.updateView(KartenAnsicht.bauen(context, config.viewSize.first, config.viewSize.second, stand.first, stand.second))
+					letzterStand = stand
+				}
+			} catch (e: Exception) {
+				Timber.w("Kartenfeld: ${e.message}")
+			}
+		}, 0, 1000, TimeUnit.MILLISECONDS)
+
+		emitter.setCancellable {
+			executor.shutdownNow()
+			consumer.forEach { karooSystem.removeConsumer(it) }
+		}
+	}
+
+	private fun aktuell(speicher: Speicher): KartenWerte {
+		val werte = speicher.werte
+		return KartenWerte(werte, Ankunft.text(System.currentTimeMillis(), werte.strecke, werte.restStrecke, speicher.gesamtzeit))
+	}
+
+	private fun abonnieren(speicher: Speicher): List<String> {
+		return listOf(
+			karooSystem.wert(DataType.Type.SMOOTHED_3S_AVERAGE_SPEED, DataType.Field.SMOOTHED_3S_AVERAGE_SPEED) { speicher.aendern { copy(geschwindigkeit = it) } },
+			karooSystem.wert(DataType.Type.DISTANCE, DataType.Field.DISTANCE) { speicher.aendern { copy(strecke = it) } },
+			karooSystem.wert(DataType.Type.DISTANCE_TO_DESTINATION, DataType.Field.DISTANCE_TO_DESTINATION) { speicher.aendern { copy(restStrecke = it) } },
+			karooSystem.wert(DataType.Type.RIDE_TIME, DataType.Field.RIDE_TIME) { speicher.gesamtzeit = it },
+			// Headwind meldet Fehler als negative Richtung
+			karooSystem.headwind("headwind") { speicher.aendern { copy(windrichtung = it?.takeIf { grad -> grad >= 0 }) } },
+			karooSystem.headwind("headwindSpeed") { speicher.aendern { copy(gegenwind = it) } },
+			karooSystem.headwind("windSpeed") { speicher.aendern { copy(wind = it) } },
+			karooSystem.headwind("windGusts") { speicher.aendern { copy(boeen = it) } },
+		)
+	}
+
+	companion object {
+		// Beispielwerte für die Seitenbearbeitung auf dem Karoo
+		val VORSCHAU = KartenWerte(SeitenWerte.VORSCHAU, "12:05")
+	}
+}

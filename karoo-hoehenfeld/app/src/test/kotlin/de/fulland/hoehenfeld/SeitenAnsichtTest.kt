@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
  * Version: 1.4.0
- * Geändert: 19.12.2026 08:56
+ * Geändert: 19.12.2026 08:59
  */
 package de.fulland.hoehenfeld
 
@@ -24,6 +24,7 @@ import org.robolectric.annotation.Config
 import org.robolectric.annotation.GraphicsMode
 import java.io.File
 import java.util.Locale
+import java.util.TimeZone
 
 @RunWith(RobolectricTestRunner::class)
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
@@ -47,6 +48,10 @@ class SeitenAnsichtTest {
 		bild("3_abfahrt_nacht", abfahrt, true)
 		bild("4_ohne_daten", SeitenWerte(), false)
 		bild("8_quittiert", SeitenWerte.VORSCHAU.copy(pause = Verpflegung("Trinken", false, 0, faellig = false, quittiert = true)), false)
+		kartenBild("k1", KartenDataType.VORSCHAU, 120, false)
+		kartenBild("k2", KartenWerte(anstieg, "23:48 +1"), 145, false)
+		kartenBild("k3", KartenWerte(abfahrt, "9:07"), 100, true)
+		kartenBild("k4", KartenWerte(SeitenWerte(), Format.LEER), 120, false)
 		axsBild("5_axs_halb", AxsDataType.VORSCHAU, 480, 363, false)
 		axsBild("6_axs_klein", AxsDataType.VORSCHAU, 480, 145, true)
 		axsBild("7_axs_leer", emptyList(), 480, 145, false)
@@ -63,6 +68,17 @@ class SeitenAnsichtTest {
 		assertNull(SeitenWerte(strecke = 900.0, anstieg = 50.0).climbIndex)
 		assertEquals(0.0, SeitenWerte(strecke = 5000.0, anstieg = 0.0).climbIndex)
 		assertEquals("0.0", Format.dezimal(-0.04))
+	}
+
+	@Test
+	fun ankunft() {
+		val utc = TimeZone.getTimeZone("UTC")
+		val zehnUhr = 10 * 3_600_000L
+		// 40 km in 2 h mit Pausen, noch 30 km: 1:30 h
+		assertEquals("11:30", Ankunft.text(zehnUhr, 40_000.0, 30_000.0, 7_200_000.0, utc))
+		assertEquals("1:00 +1", Ankunft.text(zehnUhr, 40_000.0, 300_000.0, 7_200_000.0, utc))
+		assertEquals("–", Ankunft.text(zehnUhr, 500.0, 30_000.0, 7_200_000.0, utc))
+		assertEquals("–", Ankunft.text(zehnUhr, 40_000.0, null, 7_200_000.0, utc))
 	}
 
 	@Test
@@ -143,6 +159,11 @@ class SeitenAnsichtTest {
 	private fun bild(name: String, werte: SeitenWerte, nacht: Boolean) {
 		val context = RuntimeEnvironment.getApplication()
 		speichern(name, SeitenAnsicht.bauen(context, 480, 726, werte, nacht), 480, 726)
+	}
+
+	private fun kartenBild(name: String, werte: KartenWerte, hoehe: Int, nacht: Boolean) {
+		val context = RuntimeEnvironment.getApplication()
+		speichern(name, KartenAnsicht.bauen(context, 480, hoehe, werte, nacht), 480, hoehe)
 	}
 
 	private fun axsBild(name: String, teile: List<AkkuTeil>, breite: Int, hoehe: Int, nacht: Boolean) {

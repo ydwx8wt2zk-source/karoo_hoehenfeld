@@ -1,7 +1,7 @@
 /*
  * Datei: HoehenfeldExtension.kt
  * Version: 1.5.0
- * Geändert: 19.12.2026 08:56
+ * Geändert: 19.12.2026 08:59
  */
 package de.fulland.hoehenfeld
 
@@ -18,6 +18,7 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.5.0") {
 			HoehenKombiDataType(karooSystem, extension),
 			KomplettseiteDataType(karooSystem, extension),
 			AxsDataType(karooSystem, extension),
+			KartenDataType(karooSystem, extension),
 		)
 	}
 

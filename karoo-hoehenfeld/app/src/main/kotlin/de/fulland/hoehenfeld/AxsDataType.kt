@@ -1,12 +1,11 @@
 /*
  * Datei: AxsDataType.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 08:46
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 08:59
  */
 package de.fulland.hoehenfeld
 
 import android.content.Context
-import android.content.res.Configuration
 import io.hammerhead.karooext.KarooSystemService
 import io.hammerhead.karooext.extension.DataTypeImpl
 import io.hammerhead.karooext.internal.ViewEmitter
@@ -48,7 +47,7 @@ class AxsDataType(
 				} else {
 					AkkuTeile.mitSchaltwerk(AkkuTeile.axs(speicher.geraete, System.currentTimeMillis()), speicher.schaltwerk)
 				}
-				val nacht = context.resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK == Configuration.UI_MODE_NIGHT_YES
+				val nacht = istNacht(context)
 				val stand = teile to nacht
 				if (stand != letzterStand) {
 					emitter.updateView(AxsAnsicht.bauen(context, config.viewSize.first, config.viewSize.second, teile, nacht))

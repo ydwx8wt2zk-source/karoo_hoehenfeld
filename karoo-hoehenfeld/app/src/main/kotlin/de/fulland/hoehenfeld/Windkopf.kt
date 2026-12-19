@@ -1,7 +1,7 @@
 /*
  * Datei: Windkopf.kt
- * Version: 1.2.0
- * Geändert: 19.12.2026 08:13
+ * Version: 1.3.0
+ * Geändert: 19.12.2026 08:59
  */
 package de.fulland.hoehenfeld
 
@@ -88,19 +88,19 @@ object Windkopf {
 		return "$vorzeichen${abs(gerundet)} $art"
 	}
 
-	private fun schrift(farbe: Farbe, stil: Int): Paint {
+	fun schrift(farbe: Farbe, stil: Int): Paint {
 		return Paint(Paint.ANTI_ALIAS_FLAG).apply {
 			color = farbe.schrift
 			typeface = Typeface.create(Typeface.DEFAULT, stil)
 		}
 	}
 
-	private fun einpassen(paint: Paint, text: String, maxBreite: Float) {
+	fun einpassen(paint: Paint, text: String, maxBreite: Float) {
 		val gemessen = paint.measureText(text)
 		if (gemessen > maxBreite && maxBreite > 0) paint.textSize *= maxBreite / gemessen
 	}
 
-	private fun symbol(context: Context, canvas: Canvas, id: Int, farbe: Farbe, x: Float, y: Float, groesse: Float) {
+	fun symbol(context: Context, canvas: Canvas, id: Int, farbe: Farbe, x: Float, y: Float, groesse: Float) {
 		val bild = context.getDrawable(id)?.mutate() ?: return
 		val halb = groesse / 2f
 		bild.setTint(farbe.schrift)
@@ -109,7 +109,7 @@ object Windkopf {
 	}
 
 	// Form entspricht dem Tabler-Icon arrow-up
-	private fun pfeil(canvas: Canvas, farbe: Farbe, x: Float, y: Float, groesse: Float, grad: Float) {
+	fun pfeil(canvas: Canvas, farbe: Farbe, x: Float, y: Float, groesse: Float, grad: Float) {
 		val paint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
 			color = farbe.schrift
 			style = Paint.Style.STROKE

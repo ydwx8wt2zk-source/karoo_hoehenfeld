@@ -2,7 +2,7 @@
 <!--
 	Datei: strings.xml
 	Version: 1.5.0
-	Geändert: 19.12.2026 08:56
+	Geändert: 19.12.2026 08:59
 -->
 <resources>
 	<string name="app_name">Höhenfeld</string>
@@ -38,4 +38,6 @@
 	<string name="axs_name">AXS-Akkus</string>
 	<string name="axs_description">Alle AXS-Bauteile mit ihrem eigenen Akkustand</string>
 	<string name="axs_leer">Noch kein AXS-Akkustand</string>
+	<string name="karte_name">Kartenfeld</string>
+	<string name="karte_description">Tempo und Wind links, Ankunft mit Pausen, Strecke und Rest rechts</string>
 </resources>
