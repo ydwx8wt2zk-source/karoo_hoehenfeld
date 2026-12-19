@@ -1,7 +1,7 @@
 /*
  * Datei: Einstellungen.kt
  * Version: 1.9.0
- * Geändert: 19.12.2026 17:52
+ * Geändert: 19.12.2026 17:56
  */
 package de.fulland.hoehenfeld
 
@@ -25,6 +25,10 @@ object Einstellungen {
 	private const val RUNDINSTRUMENTE = "rundinstrumente"
 	private const val REGENWARNUNG = "regenwarnung"
 	private const val WETTERBERICHT = "wetterbericht"
+	private const val WETTERDAUER = "wetterdauer"
+
+	// Sekunden, 0 bleibt bis zum Antippen stehen
+	val WETTERDAUERN = listOf(5, 10, 15, 20, 30, 45, 60, 0)
 	private const val WATT_SEKUNDEN = "watt_sekunden"
 	val WATT_STUFEN = listOf(3, 10, 30)
 	private const val ZUHAUSE = "zuhause"
@@ -83,6 +87,13 @@ object Einstellungen {
 
 	fun wetterberichtSetzen(context: Context, an: Boolean) {
 		speicher(context).edit().putBoolean(WETTERBERICHT, an).apply()
+	}
+
+	fun wetterdauer(context: Context): Int = speicher(context).getInt(WETTERDAUER, 10).takeIf { it in WETTERDAUERN } ?: 10
+
+	fun wetterdauerAendern(context: Context, schritt: Int) {
+		val stelle = (WETTERDAUERN.indexOf(wetterdauer(context)) + schritt).coerceIn(0, WETTERDAUERN.lastIndex)
+		speicher(context).edit().putInt(WETTERDAUER, WETTERDAUERN[stelle]).apply()
 	}
 
 	// Aus, weil der Karoo selbst schon einen Hinweis zeigt

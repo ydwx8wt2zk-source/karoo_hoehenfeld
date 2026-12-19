@@ -1,0 +1,24 @@
+/*
+ * Datei: Menuseite.kt
+ * Version: 1.0.0
+ * Geändert: 19.12.2026 17:56
+ */
+package de.fulland.hoehenfeld
+
+// Bereiche der Einstellungen in der Reihenfolge des Menüs
+enum class Menuseite(val titel: Int, val zeile: Int, val stand: Int, val inhalt: Int) {
+	HAUPTSEITE(R.string.menu_hauptseite, R.id.menu_hauptseite, R.id.menu_hauptseite_stand, R.id.seite_hauptseite),
+	VERPFLEGUNG(R.string.menu_verpflegung, R.id.menu_verpflegung, R.id.menu_verpflegung_stand, R.id.seite_verpflegung),
+	WETTER(R.string.menu_wetter, R.id.menu_wetter, R.id.menu_wetter_stand, R.id.seite_wetter),
+	HINWEISE(R.string.menu_hinweise, R.id.menu_hinweise, R.id.menu_hinweise_stand, R.id.seite_hinweise),
+	GRUPPE(R.string.menu_gruppe, R.id.menu_gruppe, R.id.menu_gruppe_stand, R.id.seite_gruppe),
+	SPOTIFY(R.string.menu_spotify, R.id.menu_spotify, R.id.menu_spotify_stand, R.id.seite_spotify),
+	SCHNELL(R.string.menu_schnell, R.id.menu_schnell, R.id.menu_schnell_stand, R.id.seite_schnell),
+	SENSOREN(R.string.menu_sensoren, R.id.menu_sensoren, R.id.menu_sensoren_stand, R.id.seite_sensoren),
+	INFO(R.string.menu_info, R.id.menu_info, R.id.menu_info_stand, R.id.seite_info),
+	;
+
+	companion object {
+		const val SCHLUESSEL = "menuseite"
+	}
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Datei: menu_knopf_gedrueckt.xml
+	Version: 1.0.0
+	Geändert: 19.12.2026 17:56
+-->
+<shape
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:shape="rectangle">
+	<solid android:color="@color/menu_knopf_gedrueckt" />
+	<corners android:radius="8dp" />
+</shape>

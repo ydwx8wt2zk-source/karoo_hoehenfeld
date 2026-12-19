@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Datei: menu_flaeche_aktiv.xml
+	Version: 1.0.0
+	Geändert: 19.12.2026 17:56
+-->
+<shape
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:shape="rectangle">
+	<solid android:color="@color/menu_aktiv" />
+	<corners android:radius="8dp" />
+</shape>

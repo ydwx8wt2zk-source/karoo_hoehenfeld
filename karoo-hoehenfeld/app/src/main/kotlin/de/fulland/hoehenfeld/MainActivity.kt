@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
  * Version: 1.18.0
- * Geändert: 19.12.2026 17:52
+ * Geändert: 19.12.2026 17:56
  */
 package de.fulland.hoehenfeld
 
@@ -15,6 +15,7 @@ import android.os.Handler
 import android.os.Looper
 import android.provider.Settings
 import android.view.View
+import android.view.inputmethod.InputMethodManager
 import android.widget.Button
 import android.widget.EditText
 import android.widget.SeekBar
@@ -26,6 +27,7 @@ import io.hammerhead.karooext.models.OnLocationChanged
 class MainActivity : Activity() {
 	private val karooSystem by lazy { KarooSystemService(this) }
 	private var ortung: String? = null
+	private var seite: Menuseite? = null
 	private val uhr = Handler(Looper.getMainLooper())
 	private val sensoren = object : Runnable {
 		override fun run() {
@@ -37,6 +39,9 @@ class MainActivity : Activity() {
 	override fun onCreate(savedInstanceState: Bundle?) {
 		super.onCreate(savedInstanceState)
 		setContentView(R.layout.activity_main)
+		for (eintrag in Menuseite.entries) findViewById<View>(eintrag.zeile).setOnClickListener { oeffnen(eintrag) }
+		findViewById<View>(R.id.menu_kopf).setOnClickListener { if (seite != null) oeffnen(null) }
+		findViewById<TextView>(R.id.info_version).text = getString(R.string.info_version, packageManager.getPackageInfo(packageName, 0).versionName)
 
 		knopf(R.id.trinken_minus) { Einstellungen.trinkenSetzen(this, Einstellungen.trinkMinuten(this) - it) }
 		knopf(R.id.trinken_plus) { Einstellungen.trinkenSetzen(this, Einstellungen.trinkMinuten(this) + it) }
@@ -44,6 +49,8 @@ class MainActivity : Activity() {
 		knopf(R.id.essen_plus) { essenAendern(it) }
 		schalter(R.id.essen_energie, Einstellungen.nachEnergie(this)) { Einstellungen.nachEnergieSetzen(this, it) }
 		schalter(R.id.bergwarnung, Einstellungen.bergwarnung(this)) { Einstellungen.bergwarnungSetzen(this, it) }
+		knopf(R.id.wetterdauer_minus) { Einstellungen.wetterdauerAendern(this, -1) }
+		knopf(R.id.wetterdauer_plus) { Einstellungen.wetterdauerAendern(this, 1) }
 		wattSchieber()
 		schalter(R.id.rundinstrumente, Einstellungen.rundinstrumente(this)) { Einstellungen.rundinstrumenteSetzen(this, it) }
 		schalter(R.id.regenwarnung, Einstellungen.regenwarnung(this)) { Einstellungen.regenwarnungSetzen(this, it) }
@@ -56,11 +63,62 @@ class MainActivity : Activity() {
 		gruppe()
 		karooSystem.connect()
 		anzeigen()
+		oeffnen(gewuenscht(savedInstanceState?.getInt(Menuseite.SCHLUESSEL, -1) ?: intent.getIntExtra(Menuseite.SCHLUESSEL, -1)))
 		anmeldungPruefen(intent)
+	}
+
+	override fun onSaveInstanceState(outState: Bundle) {
+		super.onSaveInstanceState(outState)
+		outState.putInt(Menuseite.SCHLUESSEL, seite?.ordinal ?: -1)
+	}
+
+	@Deprecated("Reicht für den Karoo, die neue Variante braucht Android 13")
+	override fun onBackPressed() {
+		@Suppress("DEPRECATION")
+		if (seite == null) super.onBackPressed() else oeffnen(null)
+	}
+
+	private fun gewuenscht(nummer: Int): Menuseite? = Menuseite.entries.getOrNull(nummer)
+
+	// Ohne Seite erscheint das Menü
+	private fun oeffnen(neu: Menuseite?) {
+		seite = neu
+		findViewById<View>(R.id.seite_menu).visibility = if (neu == null) View.VISIBLE else View.GONE
+		for (eintrag in Menuseite.entries) findViewById<View>(eintrag.inhalt).visibility = if (eintrag == neu) View.VISIBLE else View.GONE
+		findViewById<View>(R.id.menu_zurueck).visibility = if (neu == null) View.GONE else View.VISIBLE
+		findViewById<TextView>(R.id.menu_titel).setText(neu?.titel ?: R.string.app_name)
+		findViewById<View>(R.id.menu_rolle).scrollTo(0, 0)
+		// Sonst bliebe die Tastatur der Mitfahrer-Seite stehen
+		currentFocus?.let { (getSystemService(INPUT_METHOD_SERVICE) as InputMethodManager).hideSoftInputFromWindow(it.windowToken, 0) }
+		zusammenfassen()
+	}
+
+	// Zweite Zeile im Menü, damit die wichtigsten Einstellungen ohne Öffnen zu sehen sind
+	private fun zusammenfassen() {
+		fun anAus(an: Boolean, name: String): String? = name.takeIf { an }
+		fun liste(vararg teile: String?): String = teile.filterNotNull().joinToString(", ").ifEmpty { "Alles aus" }
+		for (eintrag in Menuseite.entries) {
+			findViewById<TextView>(eintrag.stand).text = when (eintrag) {
+				Menuseite.HAUPTSEITE -> "${if (Einstellungen.rundinstrumente(this)) "Rundinstrumente" else "Klassisch"}, Watt über ${Einstellungen.wattSekunden(this)} s"
+				Menuseite.VERPFLEGUNG -> {
+					val trinken = Einstellungen.trinkMinuten(this)
+					val essen = if (Einstellungen.nachEnergie(this)) "${Einstellungen.essZiel(this)} kcal" else "${Einstellungen.essMinuten(this)} min"
+					"Trinken ${if (trinken == 0) "aus" else "$trinken min"}, Essen ${if (Einstellungen.essMinuten(this) == 0) "aus" else essen}"
+				}
+				Menuseite.WETTER -> liste(anAus(Einstellungen.wetterbericht(this), "Bericht"), anAus(Einstellungen.regenwarnung(this), "Regenwarnung"))
+				Menuseite.HINWEISE -> liste(anAus(Einstellungen.abbiegeton(this), "Abbiegen"), anAus(Einstellungen.bergwarnung(this), "Berg"), anAus(Einstellungen.trennhinweis(this), "Verbindung"))
+				Menuseite.GRUPPE -> if (Gruppeneinstellung.eingerichtet(this)) "${Gruppeneinstellung.name(this)}, Gruppe ${Gruppeneinstellung.code(this)}" else "Nicht eingerichtet"
+				Menuseite.SPOTIFY -> if (SpotifyZugang.angemeldet(this)) "Angemeldet" else "Nicht angemeldet"
+				Menuseite.SCHNELL -> "Zuhause ${if (Einstellungen.zuhause(this) == null) "fehlt" else "gesetzt"}, Regensperre ${if (Regensperre.erlaubt(this)) "erlaubt" else "nicht erlaubt"}"
+				Menuseite.SENSOREN -> "Verbindungen prüfen"
+				Menuseite.INFO -> "Version und Hilfe"
+			}
+		}
 	}
 
 	override fun onNewIntent(intent: Intent) {
 		super.onNewIntent(intent)
+		gewuenscht(intent.getIntExtra(Menuseite.SCHLUESSEL, -1))?.let(::oeffnen)
 		anmeldungPruefen(intent)
 	}
 
@@ -71,6 +129,7 @@ class MainActivity : Activity() {
 		val erlaubt = Regensperre.erlaubt(this)
 		findViewById<TextView>(R.id.sperre_stand).setText(if (erlaubt) R.string.sperre_an else R.string.sperre_aus)
 		findViewById<Button>(R.id.sperre_knopf).visibility = if (erlaubt) View.GONE else View.VISIBLE
+		zusammenfassen()
 	}
 
 	override fun onPause() {
@@ -149,6 +208,7 @@ class MainActivity : Activity() {
 	private fun anmeldungPruefen(intent: Intent?) {
 		val adresse = intent?.data ?: return
 		intent.data = null
+		oeffnen(Menuseite.SPOTIFY)
 		spotifyStand(getString(R.string.spotify_laeuft))
 		val netz = KarooNetz(karooSystem)
 		Thread {
@@ -221,9 +281,12 @@ class MainActivity : Activity() {
 		minuten(R.id.trinken_wert, Einstellungen.trinkMinuten(this))
 		minuten(R.id.essen_wert, Einstellungen.essMinuten(this))
 		if (Einstellungen.nachEnergie(this)) findViewById<TextView>(R.id.essen_wert).text = getString(R.string.kalorien, Einstellungen.essZiel(this))
+		val dauer = Einstellungen.wetterdauer(this)
+		findViewById<TextView>(R.id.wetterdauer_wert).text = if (dauer == 0) getString(R.string.wetterdauer_fest) else getString(R.string.sekunden, dauer)
 		val angemeldet = SpotifyZugang.angemeldet(this)
 		spotifyStand(getString(if (angemeldet) R.string.spotify_an else R.string.spotify_aus))
 		findViewById<Button>(R.id.spotify_knopf).setText(if (angemeldet) R.string.spotify_abmelden else R.string.spotify_anmelden)
+		zusammenfassen()
 	}
 
 	private fun minuten(id: Int, wert: Int) {

@@ -1,7 +1,7 @@
 /*
  * Datei: InstrumentenAnsicht.kt
  * Version: 1.0.0
- * Geändert: 19.12.2026 17:52
+ * Geändert: 19.12.2026 17:56
  */
 package de.fulland.hoehenfeld
 
@@ -392,8 +392,9 @@ object InstrumentenAnsicht {
 			setImageViewBitmap(
 				R.id.r_pause_bild,
 				bild(119f, 44f, farbe.hintergrund) {
-					// Läuft bis zur nächsten Pause leer, volle Breite entspricht 15 Minuten
-					if (pause != null && !pause.faellig && !pause.quittiert) balken(12f, 4f, 95f, 11f, pause.sekunden / 900f, SeitenFarben.BLAU.hintergrund)
+					// Läuft bis zur nächsten Pause leer
+					val minuten = if (pause?.trinken == true) Einstellungen.trinkMinuten(context) else Einstellungen.essMinuten(context)
+					if (pause != null && !pause.faellig && !pause.quittiert) balken(12f, 4f, 95f, 11f, pause.sekunden / (minuten.coerceAtLeast(1) * 60f), SeitenFarben.BLAU.hintergrund)
 					wort("${w.kalorien ?: Format.LEER} kcal", 59f, 36f, 17f, farbe.schrift, maxBreite = 110f)
 				},
 			)

@@ -2,300 +2,1063 @@
 <!--
 	Datei: activity_main.xml
 	Version: 1.17.0
-	Geändert: 19.12.2026 17:52
+	Geändert: 19.12.2026 17:56
 -->
-<ScrollView
+<LinearLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	android:layout_width="match_parent"
-	android:layout_height="match_parent">
+	android:layout_height="match_parent"
+	android:background="@color/menu_hintergrund"
+	android:focusable="true"
+	android:focusableInTouchMode="true"
+	android:orientation="vertical">
 
 	<LinearLayout
+		android:id="@+id/menu_kopf"
 		android:layout_width="match_parent"
-		android:layout_height="wrap_content"
-		android:orientation="vertical"
-		android:padding="16dp">
+		android:layout_height="52dp"
+		android:gravity="center_vertical"
+		android:orientation="horizontal"
+		android:paddingEnd="12dp"
+		android:paddingStart="12dp">
+
+		<ImageView
+			android:id="@+id/menu_zurueck"
+			android:layout_width="28dp"
+			android:layout_height="28dp"
+			android:layout_marginEnd="10dp"
+			android:contentDescription="@string/menu_zurueck"
+			android:src="@drawable/ic_arrow_left"
+			android:visibility="gone" />
 
 		<TextView
-			android:layout_width="wrap_content"
+			android:id="@+id/menu_titel"
+			android:layout_width="0dp"
 			android:layout_height="wrap_content"
-			android:layout_marginTop="12dp"
-			android:text="@string/trinken_titel"
-			android:textSize="16sp" />
-
-		<LinearLayout
-			android:layout_width="match_parent"
-			android:layout_height="wrap_content"
-			android:gravity="center_vertical"
-			android:orientation="horizontal">
-
-			<Button
-				android:id="@+id/trinken_minus"
-				android:layout_width="64dp"
-				android:layout_height="56dp"
-				android:contentDescription="@string/trinken_minus"
-				android:text="−"
-				android:textSize="24sp" />
-
-			<TextView
-				android:id="@+id/trinken_wert"
-				android:layout_width="0dp"
-				android:layout_height="wrap_content"
-				android:layout_weight="1"
-				android:gravity="center"
-				android:textSize="22sp" />
-
-			<Button
-				android:id="@+id/trinken_plus"
-				android:layout_width="64dp"
-				android:layout_height="56dp"
-				android:contentDescription="@string/trinken_plus"
-				android:text="+"
-				android:textSize="24sp" />
-		</LinearLayout>
-
-		<TextView
-			android:layout_width="wrap_content"
-			android:layout_height="wrap_content"
-			android:layout_marginTop="12dp"
-			android:text="@string/essen_titel"
-			android:textSize="16sp" />
-
-		<LinearLayout
-			android:layout_width="match_parent"
-			android:layout_height="wrap_content"
-			android:gravity="center_vertical"
-			android:orientation="horizontal">
-
-			<Button
-				android:id="@+id/essen_minus"
-				android:layout_width="64dp"
-				android:layout_height="56dp"
-				android:contentDescription="@string/essen_minus"
-				android:text="−"
-				android:textSize="24sp" />
-
-			<TextView
-				android:id="@+id/essen_wert"
-				android:layout_width="0dp"
-				android:layout_height="wrap_content"
-				android:layout_weight="1"
-				android:gravity="center"
-				android:textSize="22sp" />
-
-			<Button
-				android:id="@+id/essen_plus"
-				android:layout_width="64dp"
-				android:layout_height="56dp"
-				android:contentDescription="@string/essen_plus"
-				android:text="+"
-				android:textSize="24sp" />
-		</LinearLayout>
-
-		<Switch
-			android:id="@+id/essen_energie"
-			android:layout_width="match_parent"
-			android:layout_height="56dp"
-			android:text="@string/essen_energie"
-			android:textSize="16sp" />
-
-		<Switch
-			android:id="@+id/abbiegeton"
-			android:layout_width="match_parent"
-			android:layout_height="56dp"
-			android:text="@string/abbiegeton"
-			android:textSize="16sp" />
-
-		<Switch
-			android:id="@+id/bergwarnung"
-			android:layout_width="match_parent"
-			android:layout_height="56dp"
-			android:text="@string/bergwarnung"
-			android:textSize="16sp" />
-
-		<Switch
-			android:id="@+id/rundinstrumente"
-			android:layout_width="match_parent"
-			android:layout_height="56dp"
-			android:text="@string/rundinstrumente"
-			android:textSize="16sp" />
-
-		<Switch
-			android:id="@+id/regenwarnung"
-			android:layout_width="match_parent"
-			android:layout_height="56dp"
-			android:text="@string/regenwarnung"
-			android:textSize="16sp" />
-
-		<Switch
-			android:id="@+id/wetterbericht"
-			android:layout_width="match_parent"
-			android:layout_height="56dp"
-			android:text="@string/wetterbericht"
-			android:textSize="16sp" />
-
-		<TextView
-			android:layout_width="match_parent"
-			android:layout_height="wrap_content"
-			android:text="@string/wetter_quelle"
-			android:textSize="12sp" />
-
-		<Switch
-			android:id="@+id/trennhinweis"
-			android:layout_width="match_parent"
-			android:layout_height="56dp"
-			android:text="@string/trennhinweis"
-			android:textSize="16sp" />
-
-		<TextView
-			android:layout_width="wrap_content"
-			android:layout_height="wrap_content"
-			android:layout_marginTop="12dp"
-			android:text="@string/watt_titel"
-			android:textSize="16sp" />
-
-		<TextView
-			android:id="@+id/watt_wert"
-			android:layout_width="match_parent"
-			android:layout_height="wrap_content"
-			android:layout_marginTop="4dp"
-			android:gravity="center"
-			android:textSize="22sp" />
-
-		<SeekBar
-			android:id="@+id/watt_schieber"
-			android:layout_width="match_parent"
-			android:layout_height="56dp"
-			android:max="2" />
-
-		<TextView
-			android:layout_width="wrap_content"
-			android:layout_height="wrap_content"
-			android:layout_marginTop="12dp"
-			android:text="@string/spotify_titel"
-			android:textSize="16sp" />
-
-		<TextView
-			android:id="@+id/spotify_stand"
-			android:layout_width="match_parent"
-			android:layout_height="wrap_content"
-			android:layout_marginTop="4dp"
-			android:textSize="14sp" />
-
-		<Button
-			android:id="@+id/spotify_knopf"
-			android:layout_width="match_parent"
-			android:layout_height="56dp"
-			android:textSize="18sp" />
-
-		<TextView
-			android:layout_width="wrap_content"
-			android:layout_height="wrap_content"
-			android:layout_marginTop="12dp"
-			android:text="@string/gruppe_titel"
-			android:textSize="16sp" />
-
-		<TextView
-			android:id="@+id/gruppe_stand"
-			android:layout_width="match_parent"
-			android:layout_height="wrap_content"
-			android:layout_marginTop="4dp"
-			android:textSize="14sp" />
-
-		<EditText
-			android:id="@+id/gruppe_name"
-			android:layout_width="match_parent"
-			android:layout_height="56dp"
-			android:hint="@string/gruppe_name"
-			android:inputType="textPersonName"
-			android:maxLength="20"
+			android:layout_weight="1"
 			android:maxLines="1"
-			android:textSize="18sp" />
-
-		<EditText
-			android:id="@+id/gruppe_code"
-			android:layout_width="match_parent"
-			android:layout_height="56dp"
-			android:hint="@string/gruppe_code"
-			android:inputType="textCapCharacters|textNoSuggestions"
-			android:maxLength="12"
-			android:maxLines="1"
-			android:textSize="18sp" />
-
-		<Button
-			android:id="@+id/gruppe_neu"
-			android:layout_width="match_parent"
-			android:layout_height="56dp"
-			android:text="@string/gruppe_neu"
-			android:textSize="18sp" />
-
-		<Button
-			android:id="@+id/gruppe_pruefen"
-			android:layout_width="match_parent"
-			android:layout_height="56dp"
-			android:text="@string/gruppe_pruefen"
-			android:textSize="18sp" />
-
-		<TextView
-			android:layout_width="wrap_content"
-			android:layout_height="wrap_content"
-			android:layout_marginTop="12dp"
-			android:text="@string/schnell_bereich"
-			android:textSize="16sp" />
-
-		<TextView
-			android:id="@+id/zuhause_stand"
-			android:layout_width="match_parent"
-			android:layout_height="wrap_content"
-			android:layout_marginTop="4dp"
-			android:textSize="14sp" />
-
-		<Button
-			android:id="@+id/zuhause_knopf"
-			android:layout_width="match_parent"
-			android:layout_height="56dp"
-			android:text="@string/zuhause_knopf"
-			android:textSize="18sp" />
-
-		<TextView
-			android:layout_width="wrap_content"
-			android:layout_height="wrap_content"
-			android:layout_marginTop="12dp"
-			android:text="@string/sperre_titel"
-			android:textSize="16sp" />
-
-		<TextView
-			android:id="@+id/sperre_stand"
-			android:layout_width="match_parent"
-			android:layout_height="wrap_content"
-			android:layout_marginTop="4dp"
-			android:textSize="14sp" />
-
-		<Button
-			android:id="@+id/sperre_knopf"
-			android:layout_width="match_parent"
-			android:layout_height="56dp"
-			android:text="@string/sperre_knopf"
-			android:textSize="18sp" />
-
-		<TextView
-			android:layout_width="wrap_content"
-			android:layout_height="wrap_content"
-			android:layout_marginTop="12dp"
-			android:text="@string/sensoren_titel"
-			android:textSize="16sp" />
-
-		<TextView
-			android:id="@+id/sensoren_stand"
-			android:layout_width="match_parent"
-			android:layout_height="wrap_content"
-			android:layout_marginTop="4dp"
-			android:textSize="14sp" />
-
-		<TextView
-			android:layout_width="match_parent"
-			android:layout_height="wrap_content"
-			android:layout_marginTop="16dp"
-			android:text="@string/activity_info"
-			android:textSize="14sp" />
+			android:text="@string/app_name"
+			android:textColor="@color/menu_schrift"
+			android:textSize="20sp"
+			android:textStyle="bold" />
 	</LinearLayout>
-</ScrollView>
+
+	<ScrollView
+		android:id="@+id/menu_rolle"
+		android:layout_width="match_parent"
+		android:layout_height="0dp"
+		android:layout_weight="1">
+
+		<LinearLayout
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:orientation="vertical"
+			android:paddingBottom="24dp"
+			android:paddingEnd="10dp"
+			android:paddingStart="10dp">
+
+			<LinearLayout
+				android:id="@+id/seite_menu"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:orientation="vertical">
+
+				<LinearLayout
+					android:id="@+id/menu_hauptseite"
+					android:layout_width="match_parent"
+					android:layout_height="60dp"
+					android:layout_marginBottom="6dp"
+					android:background="@drawable/menu_zeile"
+					android:gravity="center_vertical"
+					android:orientation="horizontal"
+					android:paddingEnd="8dp"
+					android:paddingStart="12dp">
+
+					<ImageView
+						android:layout_width="26dp"
+						android:layout_height="26dp"
+						android:importantForAccessibility="no"
+						android:src="@drawable/ic_gauge" />
+
+					<LinearLayout
+						android:layout_width="0dp"
+						android:layout_height="wrap_content"
+						android:layout_marginStart="12dp"
+						android:layout_weight="1"
+						android:orientation="vertical">
+
+						<TextView
+							android:layout_width="match_parent"
+							android:layout_height="wrap_content"
+							android:maxLines="1"
+							android:text="@string/menu_hauptseite"
+							android:textColor="@color/menu_schrift"
+							android:textSize="16sp"
+							android:textStyle="bold" />
+
+						<TextView
+							android:id="@+id/menu_hauptseite_stand"
+							android:layout_width="match_parent"
+							android:layout_height="wrap_content"
+							android:ellipsize="end"
+							android:maxLines="1"
+							android:textColor="@color/menu_nebentext"
+							android:textSize="12sp" />
+					</LinearLayout>
+
+					<ImageView
+						android:layout_width="20dp"
+						android:layout_height="20dp"
+						android:importantForAccessibility="no"
+						android:src="@drawable/ic_chevron_right" />
+				</LinearLayout>
+
+				<LinearLayout
+					android:id="@+id/menu_verpflegung"
+					android:layout_width="match_parent"
+					android:layout_height="60dp"
+					android:layout_marginBottom="6dp"
+					android:background="@drawable/menu_zeile"
+					android:gravity="center_vertical"
+					android:orientation="horizontal"
+					android:paddingEnd="8dp"
+					android:paddingStart="12dp">
+
+					<ImageView
+						android:layout_width="26dp"
+						android:layout_height="26dp"
+						android:importantForAccessibility="no"
+						android:src="@drawable/ic_bottle" />
+
+					<LinearLayout
+						android:layout_width="0dp"
+						android:layout_height="wrap_content"
+						android:layout_marginStart="12dp"
+						android:layout_weight="1"
+						android:orientation="vertical">
+
+						<TextView
+							android:layout_width="match_parent"
+							android:layout_height="wrap_content"
+							android:maxLines="1"
+							android:text="@string/menu_verpflegung"
+							android:textColor="@color/menu_schrift"
+							android:textSize="16sp"
+							android:textStyle="bold" />
+
+						<TextView
+							android:id="@+id/menu_verpflegung_stand"
+							android:layout_width="match_parent"
+							android:layout_height="wrap_content"
+							android:ellipsize="end"
+							android:maxLines="1"
+							android:textColor="@color/menu_nebentext"
+							android:textSize="12sp" />
+					</LinearLayout>
+
+					<ImageView
+						android:layout_width="20dp"
+						android:layout_height="20dp"
+						android:importantForAccessibility="no"
+						android:src="@drawable/ic_chevron_right" />
+				</LinearLayout>
+
+				<LinearLayout
+					android:id="@+id/menu_wetter"
+					android:layout_width="match_parent"
+					android:layout_height="60dp"
+					android:layout_marginBottom="6dp"
+					android:background="@drawable/menu_zeile"
+					android:gravity="center_vertical"
+					android:orientation="horizontal"
+					android:paddingEnd="8dp"
+					android:paddingStart="12dp">
+
+					<ImageView
+						android:layout_width="26dp"
+						android:layout_height="26dp"
+						android:importantForAccessibility="no"
+						android:src="@drawable/ic_cloud_rain" />
+
+					<LinearLayout
+						android:layout_width="0dp"
+						android:layout_height="wrap_content"
+						android:layout_marginStart="12dp"
+						android:layout_weight="1"
+						android:orientation="vertical">
+
+						<TextView
+							android:layout_width="match_parent"
+							android:layout_height="wrap_content"
+							android:maxLines="1"
+							android:text="@string/menu_wetter"
+							android:textColor="@color/menu_schrift"
+							android:textSize="16sp"
+							android:textStyle="bold" />
+
+						<TextView
+							android:id="@+id/menu_wetter_stand"
+							android:layout_width="match_parent"
+							android:layout_height="wrap_content"
+							android:ellipsize="end"
+							android:maxLines="1"
+							android:textColor="@color/menu_nebentext"
+							android:textSize="12sp" />
+					</LinearLayout>
+
+					<ImageView
+						android:layout_width="20dp"
+						android:layout_height="20dp"
+						android:importantForAccessibility="no"
+						android:src="@drawable/ic_chevron_right" />
+				</LinearLayout>
+
+				<LinearLayout
+					android:id="@+id/menu_hinweise"
+					android:layout_width="match_parent"
+					android:layout_height="60dp"
+					android:layout_marginBottom="6dp"
+					android:background="@drawable/menu_zeile"
+					android:gravity="center_vertical"
+					android:orientation="horizontal"
+					android:paddingEnd="8dp"
+					android:paddingStart="12dp">
+
+					<ImageView
+						android:layout_width="26dp"
+						android:layout_height="26dp"
+						android:importantForAccessibility="no"
+						android:src="@drawable/ic_bell" />
+
+					<LinearLayout
+						android:layout_width="0dp"
+						android:layout_height="wrap_content"
+						android:layout_marginStart="12dp"
+						android:layout_weight="1"
+						android:orientation="vertical">
+
+						<TextView
+							android:layout_width="match_parent"
+							android:layout_height="wrap_content"
+							android:maxLines="1"
+							android:text="@string/menu_hinweise"
+							android:textColor="@color/menu_schrift"
+							android:textSize="16sp"
+							android:textStyle="bold" />
+
+						<TextView
+							android:id="@+id/menu_hinweise_stand"
+							android:layout_width="match_parent"
+							android:layout_height="wrap_content"
+							android:ellipsize="end"
+							android:maxLines="1"
+							android:textColor="@color/menu_nebentext"
+							android:textSize="12sp" />
+					</LinearLayout>
+
+					<ImageView
+						android:layout_width="20dp"
+						android:layout_height="20dp"
+						android:importantForAccessibility="no"
+						android:src="@drawable/ic_chevron_right" />
+				</LinearLayout>
+
+				<LinearLayout
+					android:id="@+id/menu_gruppe"
+					android:layout_width="match_parent"
+					android:layout_height="60dp"
+					android:layout_marginBottom="6dp"
+					android:background="@drawable/menu_zeile"
+					android:gravity="center_vertical"
+					android:orientation="horizontal"
+					android:paddingEnd="8dp"
+					android:paddingStart="12dp">
+
+					<ImageView
+						android:layout_width="26dp"
+						android:layout_height="26dp"
+						android:importantForAccessibility="no"
+						android:src="@drawable/ic_message_circle" />
+
+					<LinearLayout
+						android:layout_width="0dp"
+						android:layout_height="wrap_content"
+						android:layout_marginStart="12dp"
+						android:layout_weight="1"
+						android:orientation="vertical">
+
+						<TextView
+							android:layout_width="match_parent"
+							android:layout_height="wrap_content"
+							android:maxLines="1"
+							android:text="@string/menu_gruppe"
+							android:textColor="@color/menu_schrift"
+							android:textSize="16sp"
+							android:textStyle="bold" />
+
+						<TextView
+							android:id="@+id/menu_gruppe_stand"
+							android:layout_width="match_parent"
+							android:layout_height="wrap_content"
+							android:ellipsize="end"
+							android:maxLines="1"
+							android:textColor="@color/menu_nebentext"
+							android:textSize="12sp" />
+					</LinearLayout>
+
+					<ImageView
+						android:layout_width="20dp"
+						android:layout_height="20dp"
+						android:importantForAccessibility="no"
+						android:src="@drawable/ic_chevron_right" />
+				</LinearLayout>
+
+				<LinearLayout
+					android:id="@+id/menu_spotify"
+					android:layout_width="match_parent"
+					android:layout_height="60dp"
+					android:layout_marginBottom="6dp"
+					android:background="@drawable/menu_zeile"
+					android:gravity="center_vertical"
+					android:orientation="horizontal"
+					android:paddingEnd="8dp"
+					android:paddingStart="12dp">
+
+					<ImageView
+						android:layout_width="26dp"
+						android:layout_height="26dp"
+						android:importantForAccessibility="no"
+						android:src="@drawable/ic_music" />
+
+					<LinearLayout
+						android:layout_width="0dp"
+						android:layout_height="wrap_content"
+						android:layout_marginStart="12dp"
+						android:layout_weight="1"
+						android:orientation="vertical">
+
+						<TextView
+							android:layout_width="match_parent"
+							android:layout_height="wrap_content"
+							android:maxLines="1"
+							android:text="@string/menu_spotify"
+							android:textColor="@color/menu_schrift"
+							android:textSize="16sp"
+							android:textStyle="bold" />
+
+						<TextView
+							android:id="@+id/menu_spotify_stand"
+							android:layout_width="match_parent"
+							android:layout_height="wrap_content"
+							android:ellipsize="end"
+							android:maxLines="1"
+							android:textColor="@color/menu_nebentext"
+							android:textSize="12sp" />
+					</LinearLayout>
+
+					<ImageView
+						android:layout_width="20dp"
+						android:layout_height="20dp"
+						android:importantForAccessibility="no"
+						android:src="@drawable/ic_chevron_right" />
+				</LinearLayout>
+
+				<LinearLayout
+					android:id="@+id/menu_schnell"
+					android:layout_width="match_parent"
+					android:layout_height="60dp"
+					android:layout_marginBottom="6dp"
+					android:background="@drawable/menu_zeile"
+					android:gravity="center_vertical"
+					android:orientation="horizontal"
+					android:paddingEnd="8dp"
+					android:paddingStart="12dp">
+
+					<ImageView
+						android:layout_width="26dp"
+						android:layout_height="26dp"
+						android:importantForAccessibility="no"
+						android:src="@drawable/ic_adjustments_horizontal" />
+
+					<LinearLayout
+						android:layout_width="0dp"
+						android:layout_height="wrap_content"
+						android:layout_marginStart="12dp"
+						android:layout_weight="1"
+						android:orientation="vertical">
+
+						<TextView
+							android:layout_width="match_parent"
+							android:layout_height="wrap_content"
+							android:maxLines="1"
+							android:text="@string/menu_schnell"
+							android:textColor="@color/menu_schrift"
+							android:textSize="16sp"
+							android:textStyle="bold" />
+
+						<TextView
+							android:id="@+id/menu_schnell_stand"
+							android:layout_width="match_parent"
+							android:layout_height="wrap_content"
+							android:ellipsize="end"
+							android:maxLines="1"
+							android:textColor="@color/menu_nebentext"
+							android:textSize="12sp" />
+					</LinearLayout>
+
+					<ImageView
+						android:layout_width="20dp"
+						android:layout_height="20dp"
+						android:importantForAccessibility="no"
+						android:src="@drawable/ic_chevron_right" />
+				</LinearLayout>
+
+				<LinearLayout
+					android:id="@+id/menu_sensoren"
+					android:layout_width="match_parent"
+					android:layout_height="60dp"
+					android:layout_marginBottom="6dp"
+					android:background="@drawable/menu_zeile"
+					android:gravity="center_vertical"
+					android:orientation="horizontal"
+					android:paddingEnd="8dp"
+					android:paddingStart="12dp">
+
+					<ImageView
+						android:layout_width="26dp"
+						android:layout_height="26dp"
+						android:importantForAccessibility="no"
+						android:src="@drawable/ic_access_point" />
+
+					<LinearLayout
+						android:layout_width="0dp"
+						android:layout_height="wrap_content"
+						android:layout_marginStart="12dp"
+						android:layout_weight="1"
+						android:orientation="vertical">
+
+						<TextView
+							android:layout_width="match_parent"
+							android:layout_height="wrap_content"
+							android:maxLines="1"
+							android:text="@string/menu_sensoren"
+							android:textColor="@color/menu_schrift"
+							android:textSize="16sp"
+							android:textStyle="bold" />
+
+						<TextView
+							android:id="@+id/menu_sensoren_stand"
+							android:layout_width="match_parent"
+							android:layout_height="wrap_content"
+							android:ellipsize="end"
+							android:maxLines="1"
+							android:textColor="@color/menu_nebentext"
+							android:textSize="12sp" />
+					</LinearLayout>
+
+					<ImageView
+						android:layout_width="20dp"
+						android:layout_height="20dp"
+						android:importantForAccessibility="no"
+						android:src="@drawable/ic_chevron_right" />
+				</LinearLayout>
+
+				<LinearLayout
+					android:id="@+id/menu_info"
+					android:layout_width="match_parent"
+					android:layout_height="60dp"
+					android:layout_marginBottom="6dp"
+					android:background="@drawable/menu_zeile"
+					android:gravity="center_vertical"
+					android:orientation="horizontal"
+					android:paddingEnd="8dp"
+					android:paddingStart="12dp">
+
+					<ImageView
+						android:layout_width="26dp"
+						android:layout_height="26dp"
+						android:importantForAccessibility="no"
+						android:src="@drawable/ic_info_circle" />
+
+					<LinearLayout
+						android:layout_width="0dp"
+						android:layout_height="wrap_content"
+						android:layout_marginStart="12dp"
+						android:layout_weight="1"
+						android:orientation="vertical">
+
+						<TextView
+							android:layout_width="match_parent"
+							android:layout_height="wrap_content"
+							android:maxLines="1"
+							android:text="@string/menu_info"
+							android:textColor="@color/menu_schrift"
+							android:textSize="16sp"
+							android:textStyle="bold" />
+
+						<TextView
+							android:id="@+id/menu_info_stand"
+							android:layout_width="match_parent"
+							android:layout_height="wrap_content"
+							android:ellipsize="end"
+							android:maxLines="1"
+							android:textColor="@color/menu_nebentext"
+							android:textSize="12sp" />
+					</LinearLayout>
+
+					<ImageView
+						android:layout_width="20dp"
+						android:layout_height="20dp"
+						android:importantForAccessibility="no"
+						android:src="@drawable/ic_chevron_right" />
+				</LinearLayout>
+			</LinearLayout>
+
+			<LinearLayout
+				android:id="@+id/seite_hauptseite"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:orientation="vertical"
+				android:visibility="gone">
+
+				<Switch
+					android:id="@+id/rundinstrumente"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="6dp"
+					android:background="@drawable/menu_zeile"
+					android:minHeight="56dp"
+					android:paddingBottom="6dp"
+					android:paddingEnd="10dp"
+					android:paddingStart="12dp"
+					android:paddingTop="6dp"
+					android:text="@string/rundinstrumente"
+					android:textColor="@color/menu_schrift"
+					android:textSize="15sp" />
+
+				<TextView
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="4dp"
+					android:layout_marginTop="6dp"
+					android:text="@string/watt_titel"
+					android:textColor="@color/menu_schrift"
+					android:textSize="15sp"
+					android:textStyle="bold" />
+
+				<TextView
+					android:id="@+id/watt_wert"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:gravity="center"
+					android:textColor="@color/menu_schrift"
+					android:textSize="18sp"
+					android:textStyle="bold" />
+
+				<SeekBar
+					android:id="@+id/watt_schieber"
+					android:layout_width="match_parent"
+					android:layout_height="52dp"
+					android:layout_marginBottom="8dp"
+					android:max="2" />
+			</LinearLayout>
+
+			<LinearLayout
+				android:id="@+id/seite_verpflegung"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:orientation="vertical"
+				android:visibility="gone">
+
+				<TextView
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="4dp"
+					android:layout_marginTop="6dp"
+					android:text="@string/trinken_titel"
+					android:textColor="@color/menu_schrift"
+					android:textSize="15sp"
+					android:textStyle="bold" />
+
+				<LinearLayout
+					android:layout_width="match_parent"
+					android:layout_height="52dp"
+					android:layout_marginBottom="8dp"
+					android:background="@drawable/menu_flaeche"
+					android:gravity="center_vertical"
+					android:orientation="horizontal">
+
+					<Button
+						android:id="@+id/trinken_minus"
+						android:layout_width="56dp"
+						android:layout_height="match_parent"
+						android:background="@drawable/menu_knopf"
+						android:contentDescription="@string/trinken_minus"
+						android:text="−"
+						android:textColor="@color/menu_schrift"
+						android:textSize="24sp" />
+
+					<TextView
+						android:id="@+id/trinken_wert"
+						android:layout_width="0dp"
+						android:layout_height="wrap_content"
+						android:layout_weight="1"
+						android:gravity="center"
+						android:textColor="@color/menu_schrift"
+						android:textSize="18sp"
+						android:textStyle="bold" />
+
+					<Button
+						android:id="@+id/trinken_plus"
+						android:layout_width="56dp"
+						android:layout_height="match_parent"
+						android:background="@drawable/menu_knopf"
+						android:contentDescription="@string/trinken_plus"
+						android:text="+"
+						android:textColor="@color/menu_schrift"
+						android:textSize="24sp" />
+				</LinearLayout>
+
+				<TextView
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="4dp"
+					android:layout_marginTop="6dp"
+					android:text="@string/essen_titel"
+					android:textColor="@color/menu_schrift"
+					android:textSize="15sp"
+					android:textStyle="bold" />
+
+				<LinearLayout
+					android:layout_width="match_parent"
+					android:layout_height="52dp"
+					android:layout_marginBottom="8dp"
+					android:background="@drawable/menu_flaeche"
+					android:gravity="center_vertical"
+					android:orientation="horizontal">
+
+					<Button
+						android:id="@+id/essen_minus"
+						android:layout_width="56dp"
+						android:layout_height="match_parent"
+						android:background="@drawable/menu_knopf"
+						android:contentDescription="@string/essen_minus"
+						android:text="−"
+						android:textColor="@color/menu_schrift"
+						android:textSize="24sp" />
+
+					<TextView
+						android:id="@+id/essen_wert"
+						android:layout_width="0dp"
+						android:layout_height="wrap_content"
+						android:layout_weight="1"
+						android:gravity="center"
+						android:textColor="@color/menu_schrift"
+						android:textSize="18sp"
+						android:textStyle="bold" />
+
+					<Button
+						android:id="@+id/essen_plus"
+						android:layout_width="56dp"
+						android:layout_height="match_parent"
+						android:background="@drawable/menu_knopf"
+						android:contentDescription="@string/essen_plus"
+						android:text="+"
+						android:textColor="@color/menu_schrift"
+						android:textSize="24sp" />
+				</LinearLayout>
+
+				<Switch
+					android:id="@+id/essen_energie"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="6dp"
+					android:background="@drawable/menu_zeile"
+					android:minHeight="56dp"
+					android:paddingBottom="6dp"
+					android:paddingEnd="10dp"
+					android:paddingStart="12dp"
+					android:paddingTop="6dp"
+					android:text="@string/essen_energie"
+					android:textColor="@color/menu_schrift"
+					android:textSize="15sp" />
+
+				<TextView
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="10dp"
+					android:layout_marginTop="2dp"
+					android:text="@string/verpflegung_info"
+					android:textColor="@color/menu_nebentext"
+					android:textSize="13sp" />
+			</LinearLayout>
+
+			<LinearLayout
+				android:id="@+id/seite_wetter"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:orientation="vertical"
+				android:visibility="gone">
+
+				<Switch
+					android:id="@+id/wetterbericht"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="6dp"
+					android:background="@drawable/menu_zeile"
+					android:minHeight="56dp"
+					android:paddingBottom="6dp"
+					android:paddingEnd="10dp"
+					android:paddingStart="12dp"
+					android:paddingTop="6dp"
+					android:text="@string/wetterbericht"
+					android:textColor="@color/menu_schrift"
+					android:textSize="15sp" />
+
+				<Switch
+					android:id="@+id/regenwarnung"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="6dp"
+					android:background="@drawable/menu_zeile"
+					android:minHeight="56dp"
+					android:paddingBottom="6dp"
+					android:paddingEnd="10dp"
+					android:paddingStart="12dp"
+					android:paddingTop="6dp"
+					android:text="@string/regenwarnung"
+					android:textColor="@color/menu_schrift"
+					android:textSize="15sp" />
+
+				<TextView
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="4dp"
+					android:layout_marginTop="6dp"
+					android:text="@string/wetterdauer_titel"
+					android:textColor="@color/menu_schrift"
+					android:textSize="15sp"
+					android:textStyle="bold" />
+
+				<LinearLayout
+					android:layout_width="match_parent"
+					android:layout_height="52dp"
+					android:layout_marginBottom="8dp"
+					android:background="@drawable/menu_flaeche"
+					android:gravity="center_vertical"
+					android:orientation="horizontal">
+
+					<Button
+						android:id="@+id/wetterdauer_minus"
+						android:layout_width="56dp"
+						android:layout_height="match_parent"
+						android:background="@drawable/menu_knopf"
+						android:contentDescription="@string/wetterdauer_minus"
+						android:text="−"
+						android:textColor="@color/menu_schrift"
+						android:textSize="24sp" />
+
+					<TextView
+						android:id="@+id/wetterdauer_wert"
+						android:layout_width="0dp"
+						android:layout_height="wrap_content"
+						android:layout_weight="1"
+						android:gravity="center"
+						android:textColor="@color/menu_schrift"
+						android:textSize="18sp"
+						android:textStyle="bold" />
+
+					<Button
+						android:id="@+id/wetterdauer_plus"
+						android:layout_width="56dp"
+						android:layout_height="match_parent"
+						android:background="@drawable/menu_knopf"
+						android:contentDescription="@string/wetterdauer_plus"
+						android:text="+"
+						android:textColor="@color/menu_schrift"
+						android:textSize="24sp" />
+				</LinearLayout>
+
+				<TextView
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="10dp"
+					android:layout_marginTop="2dp"
+					android:text="@string/wetter_quelle"
+					android:textColor="@color/menu_nebentext"
+					android:textSize="12sp" />
+			</LinearLayout>
+
+			<LinearLayout
+				android:id="@+id/seite_hinweise"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:orientation="vertical"
+				android:visibility="gone">
+
+				<Switch
+					android:id="@+id/abbiegeton"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="6dp"
+					android:background="@drawable/menu_zeile"
+					android:minHeight="56dp"
+					android:paddingBottom="6dp"
+					android:paddingEnd="10dp"
+					android:paddingStart="12dp"
+					android:paddingTop="6dp"
+					android:text="@string/abbiegeton"
+					android:textColor="@color/menu_schrift"
+					android:textSize="15sp" />
+
+				<Switch
+					android:id="@+id/bergwarnung"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="6dp"
+					android:background="@drawable/menu_zeile"
+					android:minHeight="56dp"
+					android:paddingBottom="6dp"
+					android:paddingEnd="10dp"
+					android:paddingStart="12dp"
+					android:paddingTop="6dp"
+					android:text="@string/bergwarnung"
+					android:textColor="@color/menu_schrift"
+					android:textSize="15sp" />
+
+				<Switch
+					android:id="@+id/trennhinweis"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="6dp"
+					android:background="@drawable/menu_zeile"
+					android:minHeight="56dp"
+					android:paddingBottom="6dp"
+					android:paddingEnd="10dp"
+					android:paddingStart="12dp"
+					android:paddingTop="6dp"
+					android:text="@string/trennhinweis"
+					android:textColor="@color/menu_schrift"
+					android:textSize="15sp" />
+			</LinearLayout>
+
+			<LinearLayout
+				android:id="@+id/seite_gruppe"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:orientation="vertical"
+				android:visibility="gone">
+
+				<TextView
+					android:id="@+id/gruppe_stand"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="10dp"
+					android:layout_marginTop="2dp"
+					android:textColor="@color/menu_nebentext"
+					android:textSize="13sp" />
+
+				<EditText
+					android:id="@+id/gruppe_name"
+					android:layout_width="match_parent"
+					android:layout_height="52dp"
+					android:layout_marginBottom="8dp"
+					android:background="@drawable/menu_flaeche"
+					android:hint="@string/gruppe_name"
+					android:inputType="textPersonName"
+					android:maxLength="20"
+					android:maxLines="1"
+					android:paddingEnd="12dp"
+					android:paddingStart="12dp"
+					android:textColor="@color/menu_schrift"
+					android:textColorHint="@color/menu_nebentext"
+					android:textSize="17sp" />
+
+				<EditText
+					android:id="@+id/gruppe_code"
+					android:layout_width="match_parent"
+					android:layout_height="52dp"
+					android:layout_marginBottom="8dp"
+					android:background="@drawable/menu_flaeche"
+					android:hint="@string/gruppe_code"
+					android:inputType="textCapCharacters|textNoSuggestions"
+					android:maxLength="12"
+					android:maxLines="1"
+					android:paddingEnd="12dp"
+					android:paddingStart="12dp"
+					android:textColor="@color/menu_schrift"
+					android:textColorHint="@color/menu_nebentext"
+					android:textSize="17sp" />
+
+				<Button
+					android:id="@+id/gruppe_neu"
+					android:layout_width="match_parent"
+					android:layout_height="52dp"
+					android:layout_marginBottom="8dp"
+					android:background="@drawable/menu_knopf"
+					android:text="@string/gruppe_neu"
+					android:textAllCaps="false"
+					android:textColor="@color/menu_schrift"
+					android:textSize="16sp" />
+
+				<Button
+					android:id="@+id/gruppe_pruefen"
+					android:layout_width="match_parent"
+					android:layout_height="52dp"
+					android:layout_marginBottom="8dp"
+					android:background="@drawable/menu_knopf"
+					android:text="@string/gruppe_pruefen"
+					android:textAllCaps="false"
+					android:textColor="@color/menu_schrift"
+					android:textSize="16sp" />
+			</LinearLayout>
+
+			<LinearLayout
+				android:id="@+id/seite_spotify"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:orientation="vertical"
+				android:visibility="gone">
+
+				<TextView
+					android:id="@+id/spotify_stand"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="10dp"
+					android:layout_marginTop="2dp"
+					android:textColor="@color/menu_nebentext"
+					android:textSize="13sp" />
+
+				<Button
+					android:id="@+id/spotify_knopf"
+					android:layout_width="match_parent"
+					android:layout_height="52dp"
+					android:layout_marginBottom="8dp"
+					android:background="@drawable/menu_knopf"
+					android:textAllCaps="false"
+					android:textColor="@color/menu_schrift"
+					android:textSize="16sp" />
+			</LinearLayout>
+
+			<LinearLayout
+				android:id="@+id/seite_schnell"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:orientation="vertical"
+				android:visibility="gone">
+
+				<TextView
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="4dp"
+					android:layout_marginTop="6dp"
+					android:text="@string/zuhause_titel"
+					android:textColor="@color/menu_schrift"
+					android:textSize="15sp"
+					android:textStyle="bold" />
+
+				<TextView
+					android:id="@+id/zuhause_stand"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="10dp"
+					android:layout_marginTop="2dp"
+					android:textColor="@color/menu_nebentext"
+					android:textSize="13sp" />
+
+				<Button
+					android:id="@+id/zuhause_knopf"
+					android:layout_width="match_parent"
+					android:layout_height="52dp"
+					android:layout_marginBottom="8dp"
+					android:background="@drawable/menu_knopf"
+					android:text="@string/zuhause_knopf"
+					android:textAllCaps="false"
+					android:textColor="@color/menu_schrift"
+					android:textSize="16sp" />
+
+				<TextView
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="4dp"
+					android:layout_marginTop="6dp"
+					android:text="@string/sperre_titel"
+					android:textColor="@color/menu_schrift"
+					android:textSize="15sp"
+					android:textStyle="bold" />
+
+				<TextView
+					android:id="@+id/sperre_stand"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="10dp"
+					android:layout_marginTop="2dp"
+					android:textColor="@color/menu_nebentext"
+					android:textSize="13sp" />
+
+				<Button
+					android:id="@+id/sperre_knopf"
+					android:layout_width="match_parent"
+					android:layout_height="52dp"
+					android:layout_marginBottom="8dp"
+					android:background="@drawable/menu_knopf"
+					android:text="@string/sperre_knopf"
+					android:textAllCaps="false"
+					android:textColor="@color/menu_schrift"
+					android:textSize="16sp" />
+			</LinearLayout>
+
+			<LinearLayout
+				android:id="@+id/seite_sensoren"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:orientation="vertical"
+				android:visibility="gone">
+
+				<TextView
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="10dp"
+					android:layout_marginTop="2dp"
+					android:text="@string/sensoren_titel"
+					android:textColor="@color/menu_nebentext"
+					android:textSize="13sp" />
+
+				<TextView
+					android:id="@+id/sensoren_stand"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="10dp"
+					android:layout_marginTop="2dp"
+					android:textColor="@color/menu_nebentext"
+					android:textSize="15sp" />
+			</LinearLayout>
+
+			<LinearLayout
+				android:id="@+id/seite_info"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:orientation="vertical"
+				android:visibility="gone">
+
+				<TextView
+					android:id="@+id/info_version"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="10dp"
+					android:layout_marginTop="2dp"
+					android:textColor="@color/menu_nebentext"
+					android:textSize="15sp" />
+
+				<TextView
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="10dp"
+					android:layout_marginTop="2dp"
+					android:text="@string/activity_info"
+					android:textColor="@color/menu_nebentext"
+					android:textSize="14sp" />
+			</LinearLayout>
+		</LinearLayout>
+	</ScrollView>
+</LinearLayout>

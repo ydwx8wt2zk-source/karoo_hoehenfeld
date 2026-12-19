@@ -1,7 +1,7 @@
 /*
  * Datei: build.gradle.kts
  * Version: 1.30.0
- * Geändert: 19.12.2026 17:52
+ * Geändert: 19.12.2026 17:56
  */
 plugins {
 	id("com.android.application")

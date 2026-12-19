@@ -1,7 +1,7 @@
 /*
  * Datei: Schnellzugriff.kt
- * Version: 1.6.0
- * Geändert: 19.12.2026 16:59
+ * Version: 1.7.0
+ * Geändert: 19.12.2026 17:56
  */
 package de.fulland.hoehenfeld
 
@@ -96,10 +96,10 @@ object Schnellzugriff {
 		sturzBis = if (nachfragen) jetzt + STURZ_MS else 0
 		when (aktion) {
 			SchnellAktion.OEFFNEN, SchnellAktion.SCHLIESSEN -> Unit
-			SchnellAktion.SPERRE -> if (Regensperre.erlaubt(context)) Regensperre.sperren(context) else app(context)
+			SchnellAktion.SPERRE -> if (Regensperre.erlaubt(context)) Regensperre.sperren(context) else app(context, Menuseite.SCHNELL)
 			SchnellAktion.WLAN -> if (!Wlan.umschalten(context, ::senden)) offenBis = 0
 			SchnellAktion.MUSIK -> when {
-				!SpotifyZugang.angemeldet(context) -> app(context)
+				!SpotifyZugang.angemeldet(context) -> app(context, Menuseite.SPOTIFY)
 				Musik.takt(sichtbar = true).wiedergabe == null -> Musik.aktion(MusikAktion.HINWEIS)
 				else -> Musik.aktion(MusikAktion.START)
 			}
@@ -107,10 +107,10 @@ object Schnellzugriff {
 			SchnellAktion.KARTE -> senden(ShowMapPage(false))
 			SchnellAktion.HAUSE -> {
 				val ort = Einstellungen.zuhause(context)
-				if (ort != null) senden(LaunchPinDrop(Symbol.POI("zuhause", ort.first, ort.second, name = "Zuhause"))) else app(context)
+				if (ort != null) senden(LaunchPinDrop(Symbol.POI("zuhause", ort.first, ort.second, name = "Zuhause"))) else app(context, Menuseite.SCHNELL)
 			}
 			SchnellAktion.BILDSCHIRM -> senden(TurnScreenOff)
-			SchnellAktion.NACHRICHT -> if (!seiteAuf) app(context)
+			SchnellAktion.NACHRICHT -> if (!seiteAuf) app(context, Menuseite.GRUPPE)
 			SchnellAktion.ZIEL -> Gruppe.treffpunkt(jetzt)?.let { senden(LaunchPinDrop(Symbol.POI("mitfahrer", it.ort.lat, it.ort.lng, name = it.name))) }
 			SchnellAktion.VERLOREN -> Gruppe.senden(Nachricht.VERLOREN)
 			SchnellAktion.STURZ -> if (!nachfragen) Gruppe.senden(Nachricht.STURZ)
@@ -123,8 +123,9 @@ object Schnellzugriff {
 		}
 	}
 
-	private fun app(context: Context) {
-		context.startActivity(Intent(context, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+	// Führt gleich zu der Einstellung, die noch fehlt
+	private fun app(context: Context, seite: Menuseite) {
+		context.startActivity(Intent(context, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK).putExtra(Menuseite.SCHLUESSEL, seite.ordinal))
 	}
 }
 

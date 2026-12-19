@@ -2,11 +2,11 @@
 <!--
 	Datei: strings.xml
 	Version: 1.26.0
-	Geändert: 19.12.2026 17:52
+	Geändert: 19.12.2026 17:56
 -->
 <resources>
 	<string name="app_name">KarooApp</string>
-	<string name="activity_info">Die Zeiten zählen nach Fahrzeit ohne Pausen. Tippe auf der Komplettseite auf den Timer, um ihn neu zu starten. Langes Drücken auf Plus oder Minus ändert um 5 Minuten. Die Datenfelder findest du beim Bearbeiten einer Profilseite unter „KarooApp“.</string>
+	<string name="activity_info">Die Datenfelder findest du beim Bearbeiten einer Profilseite unter „KarooApp“. Den Schnellzugriff öffnest du auf der Hauptseite mit einem Tipp auf Tempo und Wind.</string>
 	<string name="seite_name">Komplettseite</string>
 	<string name="seite_description">Ganze Seite mit Wind, Leistung, Puls, Höhe und Schaltung</string>
 	<string name="titel_strecke">Strecke km</string>
@@ -62,7 +62,7 @@
 	<string name="zuhause_sucht">Warte auf GPS …</string>
 	<string name="bergwarnung">Warnung bei zu viel Leistung am Berg</string>
 	<string name="trennhinweis">Eigener Hinweis bei Verbindungsabbruch</string>
-	<string name="sensoren_titel">Sensoren laut Karoo</string>
+	<string name="sensoren_titel">Was der Karoo zuletzt von den Sensoren gemeldet hat:</string>
 	<string name="schliessen">Schließen</string>
 	<string name="watt_titel">Watt gemittelt über</string>
 	<string name="sekunden">%1$d Sekunden</string>
@@ -80,7 +80,24 @@
 	<string name="sperre_an">Erlaubt. Die Taste steht im Schnellzugriff. Zum Entsperren das Schloss oben rechts antippen und den Schieber nach rechts ziehen.</string>
 	<string name="sperre_fehlt">Der Karoo bietet diese Einstellung nicht an.</string>
 	<string name="regenwarnung">Regenwarnung</string>
-	<string name="wetterbericht">Wetter für die nächste Stunde, alle 30 Minuten</string>
+	<string name="wetterbericht">Wetterbericht alle 30 Minuten</string>
 	<string name="wetter_quelle">Wetterdaten: Deutscher Wetterdienst über Bright Sky, Open-Meteo.com (CC BY 4.0)</string>
-	<string name="rundinstrumente">Hauptseite mit Rundinstrumenten</string>
+	<string name="rundinstrumente">Rundinstrumente</string>
+	<string name="menu_hauptseite">Hauptseite</string>
+	<string name="menu_verpflegung">Essen und Trinken</string>
+	<string name="menu_wetter">Wetter</string>
+	<string name="menu_hinweise">Hinweise und Töne</string>
+	<string name="menu_gruppe">Mitfahrer</string>
+	<string name="menu_spotify">Spotify</string>
+	<string name="menu_schnell">Schnellzugriff</string>
+	<string name="menu_sensoren">Sensoren</string>
+	<string name="menu_info">Info</string>
+	<string name="menu_zurueck">Zurück zum Menü</string>
+	<string name="verpflegung_info">Die Zeiten zählen nach Fahrzeit ohne Pausen. Ein Tipp auf den Timer der Hauptseite startet ihn neu. Langes Drücken auf Plus oder Minus geht in Fünferschritten.</string>
+	<string name="wetterdauer_titel">Einblendung bleibt stehen</string>
+	<string name="wetterdauer_minus">Kürzer einblenden</string>
+	<string name="wetterdauer_plus">Länger einblenden</string>
+	<string name="wetterdauer_fest">bis zum Antippen</string>
+	<string name="zuhause_titel">Nach Hause</string>
+	<string name="info_version">KarooApp %1$s</string>
 </resources>
