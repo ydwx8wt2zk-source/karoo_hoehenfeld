@@ -1,16 +1,23 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.2.0
- * Geändert: 19.12.2026 09:02
+ * Version: 1.3.0
+ * Geändert: 19.12.2026 10:07
  */
 package de.fulland.hoehenfeld
 
 import android.app.Activity
+import android.content.ActivityNotFoundException
+import android.content.Intent
+import android.net.Uri
 import android.os.Bundle
 import android.view.View
+import android.widget.Button
 import android.widget.TextView
+import io.hammerhead.karooext.KarooSystemService
 
 class MainActivity : Activity() {
+	private val karooSystem by lazy { KarooSystemService(this) }
+
 	override fun onCreate(savedInstanceState: Bundle?) {
 		super.onCreate(savedInstanceState)
 		setContentView(R.layout.activity_main)
@@ -19,7 +26,54 @@ class MainActivity : Activity() {
 		knopf(R.id.trinken_plus) { Einstellungen.trinkenSetzen(this, Einstellungen.trinkMinuten(this) + it) }
 		knopf(R.id.essen_minus) { Einstellungen.essenSetzen(this, Einstellungen.essMinuten(this) - it) }
 		knopf(R.id.essen_plus) { Einstellungen.essenSetzen(this, Einstellungen.essMinuten(this) + it) }
+		findViewById<Button>(R.id.spotify_knopf).setOnClickListener { spotify() }
+		karooSystem.connect()
 		anzeigen()
+		anmeldungPruefen(intent)
+	}
+
+	override fun onNewIntent(intent: Intent) {
+		super.onNewIntent(intent)
+		anmeldungPruefen(intent)
+	}
+
+	override fun onDestroy() {
+		karooSystem.disconnect()
+		super.onDestroy()
+	}
+
+	private fun spotify() {
+		if (SpotifyZugang.angemeldet(this)) {
+			SpotifyZugang.abmelden(this)
+			anzeigen()
+			return
+		}
+		try {
+			startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(SpotifyZugang.anmeldeAdresse(this))))
+		} catch (e: ActivityNotFoundException) {
+			spotifyStand(getString(R.string.spotify_browser))
+		}
+	}
+
+	// Spotify kehrt nach der Anmeldung mit einem einmaligen Code hierher zurück
+	private fun anmeldungPruefen(intent: Intent?) {
+		val adresse = intent?.data ?: return
+		intent.data = null
+		spotifyStand(getString(R.string.spotify_laeuft))
+		val netz = KarooNetz(karooSystem)
+		Thread {
+			val fehler = SpotifyZugang.einloesen(applicationContext, netz, adresse.getQueryParameter("code"), adresse.getQueryParameter("state"))
+			runOnUiThread {
+				if (!isDestroyed) {
+					anzeigen()
+					if (fehler != null) spotifyStand(fehler)
+				}
+			}
+		}.start()
+	}
+
+	private fun spotifyStand(text: String) {
+		findViewById<TextView>(R.id.spotify_stand).text = text
 	}
 
 	// Tippen ändert um eine Minute, langes Drücken um fünf
@@ -39,6 +93,9 @@ class MainActivity : Activity() {
 	private fun anzeigen() {
 		minuten(R.id.trinken_wert, Einstellungen.trinkMinuten(this))
 		minuten(R.id.essen_wert, Einstellungen.essMinuten(this))
+		val angemeldet = SpotifyZugang.angemeldet(this)
+		spotifyStand(getString(if (angemeldet) R.string.spotify_an else R.string.spotify_aus))
+		findViewById<Button>(R.id.spotify_knopf).setText(if (angemeldet) R.string.spotify_abmelden else R.string.spotify_anmelden)
 	}
 
 	private fun minuten(id: Int, wert: Int) {

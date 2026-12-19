@@ -2,7 +2,7 @@
 <!--
 	Datei: strings.xml
 	Version: 1.10.0
-	Geändert: 19.12.2026 10:00
+	Geändert: 19.12.2026 10:07
 -->
 <resources>
 	<string name="app_name">KarooApp</string>
@@ -30,13 +30,24 @@
 	<string name="essen_plus">Essintervall verlängern</string>
 	<string name="intervall_minuten">%1$d min</string>
 	<string name="intervall_aus">Aus</string>
-	<string name="axs_name">AXS-Akkus</string>
-	<string name="axs_description">Alle AXS-Bauteile mit ihrem eigenen Akkustand</string>
-	<string name="axs_leer">Noch kein AXS-Akkustand</string>
 	<string name="karte_name">Kartenfeld</string>
 	<string name="karte_description">Tempo, Wind und Temperatur, Ankunft mit Pausen, Sonnenuntergang, Strecke, Rest, Puls, Watt und Steigung</string>
 	<string name="geraete_name">Geräte</string>
 	<string name="geraete_description">Alle verbundenen Geräte mit ihrem Akkustand</string>
 	<string name="profil_name">Höhenprofil</string>
 	<string name="profil_description">Profil der nächsten Kilometer, Antippen wechselt die Entfernung</string>
+	<string name="musik_name">Musik</string>
+	<string name="musik_description">Ganze Seite mit Spotify-Steuerung, Playlists, Tempo, Puls, Watt und Timer</string>
+	<string name="musik_zurueck">Vorheriger Titel</string>
+	<string name="musik_weiter">Nächster Titel</string>
+	<string name="musik_schliessen">Zurück zum Player</string>
+	<string name="musik_hoch">Vorherige Seite</string>
+	<string name="musik_runter">Nächste Seite</string>
+	<string name="spotify_titel">Spotify</string>
+	<string name="spotify_anmelden">Anmelden</string>
+	<string name="spotify_abmelden">Abmelden</string>
+	<string name="spotify_aus">Nicht angemeldet. Der Karoo muss dafür im WLAN sein.</string>
+	<string name="spotify_an">Angemeldet</string>
+	<string name="spotify_laeuft">Anmeldung läuft …</string>
+	<string name="spotify_browser">Auf dem Karoo wurde kein Browser gefunden.</string>
 </resources>

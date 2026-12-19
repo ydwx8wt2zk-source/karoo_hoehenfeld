@@ -2,7 +2,7 @@
 <!--
 	Datei: extension_info.xml
 	Version: 1.5.0
-	Geändert: 19.12.2026 10:00
+	Geändert: 19.12.2026 10:07
 -->
 <ExtensionInfo
 	displayName="@string/app_name"
@@ -15,12 +15,6 @@
 		graphical="true"
 		icon="@drawable/ic_gauge"
 		typeId="komplettseite" />
-	<DataType
-		description="@string/axs_description"
-		displayName="@string/axs_name"
-		graphical="true"
-		icon="@drawable/ic_settings_bolt"
-		typeId="axs-akkus" />
 	<DataType
 		description="@string/karte_description"
 		displayName="@string/karte_name"
@@ -39,4 +33,10 @@
 		graphical="true"
 		icon="@drawable/ic_chart_area_line"
 		typeId="hoehenprofil" />
+	<DataType
+		description="@string/musik_description"
+		displayName="@string/musik_name"
+		graphical="true"
+		icon="@drawable/ic_playlist"
+		typeId="musik" />
 </ExtensionInfo>

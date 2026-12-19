@@ -2,7 +2,7 @@
 <!--
 	Datei: AndroidManifest.xml
 	Version: 1.2.0
-	Geändert: 19.12.2026 10:00
+	Geändert: 19.12.2026 10:07
 -->
 <manifest
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -16,10 +16,19 @@
 
 		<activity
 			android:name=".MainActivity"
-			android:exported="true">
+			android:exported="true"
+			android:launchMode="singleTask">
 			<intent-filter>
 				<action android:name="android.intent.action.MAIN" />
 				<category android:name="android.intent.category.LAUNCHER" />
+			</intent-filter>
+			<intent-filter>
+				<action android:name="android.intent.action.VIEW" />
+				<category android:name="android.intent.category.DEFAULT" />
+				<category android:name="android.intent.category.BROWSABLE" />
+				<data
+					android:host="spotify"
+					android:scheme="karooapp" />
 			</intent-filter>
 		</activity>
 
@@ -29,6 +38,10 @@
 
 		<receiver
 			android:name=".ProfilReceiver"
+			android:exported="false" />
+
+		<receiver
+			android:name=".MusikReceiver"
 			android:exported="false" />
 
 		<service

@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenWerte.kt
- * Version: 1.5.0
- * Geändert: 19.12.2026 09:38
+ * Version: 1.6.0
+ * Geändert: 19.12.2026 10:07
  */
 package de.fulland.hoehenfeld
 
@@ -87,7 +87,7 @@ data class SeitenWerte(
 			maximum = 48.3 / 3.6,
 			temperatur = 19.0,
 			gang = 8.0,
-			axsTeile = AxsDataType.VORSCHAU.filter { it.stufe <= Akkustufe.OK },
+			axsTeile = AkkuTeile.vorschau(),
 			radarAkku = Akkustufe.VOLL,
 			pause = Verpflegung.naechste(239_000.0, 15, 45),
 			pulsZonen = listOf(110, 128, 145, 162, 190),

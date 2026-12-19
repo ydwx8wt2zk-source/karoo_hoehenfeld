@@ -1,7 +1,7 @@
 /*
  * Datei: AkkuTeile.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 08:46
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 10:07
  */
 package de.fulland.hoehenfeld
 
@@ -65,6 +65,13 @@ object AkkuTeile {
 			else -> AkkuTeil(name, null, 5, stufe)
 		}
 	}
+
+	// Beispielwerte für die Seitenbearbeitung auf dem Karoo
+	fun vorschau(): List<AkkuTeil> = listOf(
+		teil("RED RD XPLR MAX 46T", Akkustufe.GUT),
+		teil("RED CONTROLLER (L)", Akkustufe.VOLL),
+		teil("RED CONTROLLER (R)", Akkustufe.OK),
+	)
 
 	private fun aktuell(geraet: AkkuGeraet, jetzt: Long): Boolean = jetzt - geraet.zeit <= AKTUELL_MS
 

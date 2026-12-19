@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
  * Version: 1.8.0
- * Geändert: 19.12.2026 10:00
+ * Geändert: 19.12.2026 10:07
  */
 package de.fulland.hoehenfeld
 
@@ -49,6 +49,15 @@ class SeitenAnsichtTest {
 		bild("3_abfahrt_nacht", abfahrt, true)
 		bild("4_ohne_daten", SeitenWerte(), false)
 		bild("8_quittiert", SeitenWerte.VORSCHAU.copy(pause = Verpflegung("Trinken", false, 0, faellig = false, quittiert = true)), false)
+		val musik = MusikStand.VORSCHAU
+		musikBild("m1", musik, false)
+		musikBild("m2", musik.copy(listeOffen = true), false)
+		musikBild("m3", musik.copy(wiedergabe = null, letzte = "a"), false)
+		musikBild("m4", musik.copy(empfang = false), false)
+		musikBild("m5", MusikStand(), true)
+		musikBild("m6", musik.copy(wiedergabe = musik.wiedergabe?.copy(titel = "Ein sehr langer Titel der nicht passt", laeuft = false, wiederholung = Wiederholung.TITEL)), true)
+		musikBild("m7", musik.copy(listeOffen = true, seite = 1), true)
+		musikBild("m8", musik, false, 365)
 		profilBild("p1", ProfilDataType.BEISPIEL, 1_000.0, Reichweite.KM5, 212, false)
 		profilBild("p2", ProfilDataType.BEISPIEL, 0.0, Reichweite.KM20, 212, false)
 		profilBild("p3", ProfilDataType.BEISPIEL, 0.0, Reichweite.REST, 365, false)
@@ -64,9 +73,6 @@ class SeitenAnsichtTest {
 		kartenBild("k2", KartenWerte(anstieg, "23:48 +1", "16:22", true), 206, false)
 		kartenBild("k3", KartenWerte(abfahrt, "18:07", "16:22", true), 212, true)
 		kartenBild("k4", KartenWerte(SeitenWerte(), Format.LEER, Format.LEER, false), 212, false)
-		axsBild("5_axs_halb", AxsDataType.VORSCHAU, 480, 363, false)
-		axsBild("6_axs_klein", AxsDataType.VORSCHAU, 480, 145, true)
-		axsBild("7_axs_leer", emptyList(), 480, 145, false)
 	}
 
 	@Test
@@ -130,7 +136,8 @@ class SeitenAnsichtTest {
 
 	@Test
 	fun axsTeile() {
-		assertEquals(listOf("Schaltwerk", "Hebel links", "Hebel rechts", "Blip 5797", "Blip 5810", "Powermeter"), AxsDataType.VORSCHAU.map { it.name })
+		assertEquals(listOf("Schaltwerk", "Hebel links", "Hebel rechts"), AkkuTeile.vorschau().map { it.name })
+		assertEquals("Blip 5797", AkkuTeile.teil("WIRELESS BLIP 5797", Akkustufe.OK).name)
 		assertNull(AkkuTeile.teil("12345", Akkustufe.TIEF).kurzname)
 
 		fun detail(status: BatteryStatus?, zeit: Long?) = SavedDevices.SavedDevice.DeviceDetail(status, zeit, null, null)
@@ -247,6 +254,11 @@ class SeitenAnsichtTest {
 		speichern(name, SeitenAnsicht.bauen(context, 480, 726, werte, nacht), 480, 726)
 	}
 
+	private fun musikBild(name: String, stand: MusikStand, nacht: Boolean, hoehe: Int = 742) {
+		val context = RuntimeEnvironment.getApplication()
+		speichern(name, MusikAnsicht.bauen(context, 480, hoehe, stand, 0, SeitenWerte.VORSCHAU, nacht, MusikReceiver.klicks(context)), 480, hoehe)
+	}
+
 	private fun profilBild(name: String, route: Route?, position: Double, reichweite: Reichweite, hoehe: Int, nacht: Boolean) {
 		val context = RuntimeEnvironment.getApplication()
 		val werte = route?.let { Profil.ausschnitt(it, position, reichweite) }
@@ -261,11 +273,6 @@ class SeitenAnsichtTest {
 	private fun kartenBild(name: String, werte: KartenWerte, hoehe: Int, nacht: Boolean) {
 		val context = RuntimeEnvironment.getApplication()
 		speichern(name, KartenAnsicht.bauen(context, 480, hoehe, werte, nacht), 480, hoehe)
-	}
-
-	private fun axsBild(name: String, teile: List<AkkuTeil>, breite: Int, hoehe: Int, nacht: Boolean) {
-		val context = RuntimeEnvironment.getApplication()
-		speichern(name, AxsAnsicht.bauen(context, breite, hoehe, teile, nacht), breite, hoehe)
 	}
 
 	private fun speichern(name: String, views: RemoteViews, breite: Int, hoehe: Int) {

@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenFarben.kt
  * Version: 1.6.0
- * Geändert: 19.12.2026 10:00
+ * Geändert: 19.12.2026 10:07
  */
 package de.fulland.hoehenfeld
 
@@ -10,11 +10,11 @@ import android.graphics.Color
 data class Farbe(val hintergrund: Int, val schrift: Int)
 
 object SeitenFarben {
-	private val GRUEN = Farbe(Color.rgb(0x15, 0x80, 0x3D), Color.WHITE)
+	val GRUEN = Farbe(Color.rgb(0x15, 0x80, 0x3D), Color.WHITE)
 	private val GELB = Farbe(Color.rgb(0xFF, 0xD2, 0x1F), Color.BLACK)
-	private val ORANGE = Farbe(Color.rgb(0xF5, 0x8A, 0x07), Color.BLACK)
+	val ORANGE = Farbe(Color.rgb(0xF5, 0x8A, 0x07), Color.BLACK)
 	private val ROT = Farbe(Color.rgb(0xC6, 0x28, 0x28), Color.WHITE)
-	private val BLAU = Farbe(Color.rgb(0x1D, 0x5F, 0xBF), Color.WHITE)
+	val BLAU = Farbe(Color.rgb(0x1D, 0x5F, 0xBF), Color.WHITE)
 
 	fun normal(nacht: Boolean): Farbe {
 		return if (nacht) Farbe(Color.BLACK, Color.WHITE) else Farbe(Color.WHITE, Color.BLACK)

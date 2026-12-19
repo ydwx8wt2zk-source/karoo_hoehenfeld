@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsicht.kt
- * Version: 1.4.0
- * Geändert: 19.12.2026 09:02
+ * Version: 1.5.0
+ * Geändert: 19.12.2026 10:07
  */
 package de.fulland.hoehenfeld
 
@@ -119,7 +119,7 @@ object SeitenAnsicht {
 		else -> teil.kurzname ?: teil.stufe.text
 	}
 
-	private fun passendeGroesse(text: String, groesse: Float, maxBreite: Float, stil: Int): Float {
+	fun passendeGroesse(text: String, groesse: Float, maxBreite: Float, stil: Int): Float {
 		val paint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
 			typeface = Typeface.create(Typeface.DEFAULT, stil)
 			textSize = groesse
