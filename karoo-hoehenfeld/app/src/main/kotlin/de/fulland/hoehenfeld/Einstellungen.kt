@@ -1,7 +1,7 @@
 /*
  * Datei: Einstellungen.kt
  * Version: 1.10.0
- * Geändert: 19.12.2026 19:35
+ * Geändert: 19.12.2026 19:39
  */
 package de.fulland.hoehenfeld
 
@@ -33,6 +33,12 @@ object Einstellungen {
 	val WATT_STUFEN = listOf(3, 10, 30)
 	private const val ZUHAUSE = "zuhause"
 	private const val REICHWEITE = "profil_reichweite"
+	private const val HALTE_ABSTAND = "halte_abstand"
+	private const val HALTE_UMKREIS = "halte_umkreis"
+
+	// Meter abseits der Route und Kilometer um den eigenen Ort
+	val HALTE_ABSTAENDE = listOf(200, 400, 600, 1000, 1500, 2000, 3000)
+	val HALTE_UMKREISE = listOf(2, 3, 5, 8, 10, 15, 20)
 	private const val HALTE_AUS = "halte_aus"
 	private const val HALTE_BENUTZT = "halte_benutzt"
 
@@ -94,8 +100,7 @@ object Einstellungen {
 	fun wetterdauer(context: Context): Int = speicher(context).getInt(WETTERDAUER, 10).takeIf { it in WETTERDAUERN } ?: 10
 
 	fun wetterdauerAendern(context: Context, schritt: Int) {
-		val stelle = (WETTERDAUERN.indexOf(wetterdauer(context)) + schritt).coerceIn(0, WETTERDAUERN.lastIndex)
-		speicher(context).edit().putInt(WETTERDAUER, WETTERDAUERN[stelle]).apply()
+		stufe(context, WETTERDAUER, WETTERDAUERN, wetterdauer(context), schritt)
 	}
 
 	// Aus, weil der Karoo selbst schon einen Hinweis zeigt
@@ -130,6 +135,18 @@ object Einstellungen {
 
 	fun reichweiteSetzen(context: Context, reichweite: Reichweite) {
 		speicher(context).edit().putInt(REICHWEITE, reichweite.ordinal).apply()
+	}
+
+	fun halteAbstand(context: Context): Int = speicher(context).getInt(HALTE_ABSTAND, 600).takeIf { it in HALTE_ABSTAENDE } ?: 600
+
+	fun halteAbstandAendern(context: Context, schritt: Int) = stufe(context, HALTE_ABSTAND, HALTE_ABSTAENDE, halteAbstand(context), schritt)
+
+	fun halteUmkreis(context: Context): Int = speicher(context).getInt(HALTE_UMKREIS, 5).takeIf { it in HALTE_UMKREISE } ?: 5
+
+	fun halteUmkreisAendern(context: Context, schritt: Int) = stufe(context, HALTE_UMKREIS, HALTE_UMKREISE, halteUmkreis(context), schritt)
+
+	private fun stufe(context: Context, name: String, stufen: List<Int>, wert: Int, schritt: Int) {
+		speicher(context).edit().putInt(name, stufen[(stufen.indexOf(wert) + schritt).coerceIn(0, stufen.lastIndex)]).apply()
 	}
 
 	// Abgewählte Sorten auf der Seite „Nächster Halt“

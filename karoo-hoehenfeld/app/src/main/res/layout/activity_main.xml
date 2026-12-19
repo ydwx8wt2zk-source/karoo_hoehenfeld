@@ -2,7 +2,7 @@
 <!--
 	Datei: activity_main.xml
 	Version: 1.18.0
-	Geändert: 19.12.2026 19:35
+	Geändert: 19.12.2026 19:39
 -->
 <LinearLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -204,6 +204,58 @@
 
 						<TextView
 							android:id="@+id/menu_wetter_stand"
+							android:layout_width="match_parent"
+							android:layout_height="wrap_content"
+							android:ellipsize="end"
+							android:maxLines="1"
+							android:textColor="@color/menu_nebentext"
+							android:textSize="12sp" />
+					</LinearLayout>
+
+					<ImageView
+						android:layout_width="20dp"
+						android:layout_height="20dp"
+						android:importantForAccessibility="no"
+						android:src="@drawable/ic_chevron_right"
+			android:tint="@color/menu_schrift" />
+				</LinearLayout>
+
+				<LinearLayout
+					android:id="@+id/menu_halte"
+					android:layout_width="match_parent"
+					android:layout_height="60dp"
+					android:layout_marginBottom="6dp"
+					android:background="@drawable/menu_zeile"
+					android:gravity="center_vertical"
+					android:orientation="horizontal"
+					android:paddingEnd="8dp"
+					android:paddingStart="12dp">
+
+					<ImageView
+						android:layout_width="26dp"
+						android:layout_height="26dp"
+						android:importantForAccessibility="no"
+						android:src="@drawable/ic_coffee"
+			android:tint="@color/menu_schrift" />
+
+					<LinearLayout
+						android:layout_width="0dp"
+						android:layout_height="wrap_content"
+						android:layout_marginStart="12dp"
+						android:layout_weight="1"
+						android:orientation="vertical">
+
+						<TextView
+							android:layout_width="match_parent"
+							android:layout_height="wrap_content"
+							android:maxLines="1"
+							android:text="@string/menu_halte"
+							android:textColor="@color/menu_schrift"
+							android:textSize="16sp"
+							android:textStyle="bold" />
+
+						<TextView
+							android:id="@+id/menu_halte_stand"
 							android:layout_width="match_parent"
 							android:layout_height="wrap_content"
 							android:ellipsize="end"
@@ -809,6 +861,121 @@
 			</LinearLayout>
 
 			<LinearLayout
+				android:id="@+id/seite_halte"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:orientation="vertical"
+				android:visibility="gone">
+
+				<TextView
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="4dp"
+					android:layout_marginTop="6dp"
+					android:text="@string/halte_abstand_titel"
+					android:textColor="@color/menu_schrift"
+					android:textSize="15sp"
+					android:textStyle="bold" />
+
+				<LinearLayout
+					android:layout_width="match_parent"
+					android:layout_height="52dp"
+					android:layout_marginBottom="8dp"
+					android:background="@drawable/menu_flaeche"
+					android:gravity="center_vertical"
+					android:orientation="horizontal">
+
+					<Button
+						android:id="@+id/halte_abstand_minus"
+						android:layout_width="56dp"
+						android:layout_height="match_parent"
+						android:background="@drawable/menu_knopf"
+						android:contentDescription="@string/halte_abstand_minus"
+						android:text="−"
+						android:textColor="@color/menu_schrift"
+						android:textSize="24sp" />
+
+					<TextView
+						android:id="@+id/halte_abstand_wert"
+						android:layout_width="0dp"
+						android:layout_height="wrap_content"
+						android:layout_weight="1"
+						android:gravity="center"
+						android:textColor="@color/menu_schrift"
+						android:textSize="18sp"
+						android:textStyle="bold" />
+
+					<Button
+						android:id="@+id/halte_abstand_plus"
+						android:layout_width="56dp"
+						android:layout_height="match_parent"
+						android:background="@drawable/menu_knopf"
+						android:contentDescription="@string/halte_abstand_plus"
+						android:text="+"
+						android:textColor="@color/menu_schrift"
+						android:textSize="24sp" />
+				</LinearLayout>
+
+				<TextView
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="4dp"
+					android:layout_marginTop="6dp"
+					android:text="@string/halte_umkreis_titel"
+					android:textColor="@color/menu_schrift"
+					android:textSize="15sp"
+					android:textStyle="bold" />
+
+				<LinearLayout
+					android:layout_width="match_parent"
+					android:layout_height="52dp"
+					android:layout_marginBottom="8dp"
+					android:background="@drawable/menu_flaeche"
+					android:gravity="center_vertical"
+					android:orientation="horizontal">
+
+					<Button
+						android:id="@+id/halte_umkreis_minus"
+						android:layout_width="56dp"
+						android:layout_height="match_parent"
+						android:background="@drawable/menu_knopf"
+						android:contentDescription="@string/halte_umkreis_minus"
+						android:text="−"
+						android:textColor="@color/menu_schrift"
+						android:textSize="24sp" />
+
+					<TextView
+						android:id="@+id/halte_umkreis_wert"
+						android:layout_width="0dp"
+						android:layout_height="wrap_content"
+						android:layout_weight="1"
+						android:gravity="center"
+						android:textColor="@color/menu_schrift"
+						android:textSize="18sp"
+						android:textStyle="bold" />
+
+					<Button
+						android:id="@+id/halte_umkreis_plus"
+						android:layout_width="56dp"
+						android:layout_height="match_parent"
+						android:background="@drawable/menu_knopf"
+						android:contentDescription="@string/halte_umkreis_plus"
+						android:text="+"
+						android:textColor="@color/menu_schrift"
+						android:textSize="24sp" />
+				</LinearLayout>
+
+				<TextView
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="10dp"
+					android:layout_marginTop="2dp"
+					android:text="@string/halte_quelle"
+					android:textColor="@color/menu_nebentext"
+					android:textSize="12sp" />
+			</LinearLayout>
+
+			<LinearLayout
 				android:id="@+id/seite_hinweise"
 				android:layout_width="match_parent"
 				android:layout_height="wrap_content"
@@ -1077,15 +1244,6 @@
 					android:text="@string/activity_info"
 					android:textColor="@color/menu_nebentext"
 					android:textSize="14sp" />
-
-				<TextView
-					android:layout_width="match_parent"
-					android:layout_height="wrap_content"
-					android:layout_marginBottom="10dp"
-					android:layout_marginTop="2dp"
-					android:text="@string/halte_quelle"
-					android:textColor="@color/menu_nebentext"
-					android:textSize="12sp" />
 			</LinearLayout>
 		</LinearLayout>
 	</ScrollView>

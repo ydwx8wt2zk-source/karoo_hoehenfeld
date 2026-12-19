@@ -1,7 +1,7 @@
 /*
  * Datei: Strecke.kt
  * Version: 1.2.0
- * Geändert: 19.12.2026 19:35
+ * Geändert: 19.12.2026 19:39
  */
 package de.fulland.hoehenfeld
 

@@ -1,7 +1,7 @@
 /*
  * Datei: HalteTest.kt
  * Version: 1.0.0
- * Geändert: 19.12.2026 19:35
+ * Geändert: 19.12.2026 19:39
  */
 package de.fulland.hoehenfeld
 
@@ -16,6 +16,7 @@ import org.robolectric.annotation.Config
 import java.net.URLDecoder
 import java.util.Calendar
 import java.util.GregorianCalendar
+import kotlin.math.roundToInt
 
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [34])
@@ -78,7 +79,7 @@ class HalteTest {
 		assertEquals(listOf("Café am Markt", "Bäckerei", "WC", "Waldfriedhof", "Zu weit weg", "Backstube"), orte.map { it.name })
 		assertNull(Haltesuche.lesen("<?xml version=\"1.0\"?><html>rate_limited</html>"))
 		assertEquals(emptyList<Haltort>(), Haltesuche.lesen(""))
-		val voraus = Haltesuche.voraus(Haltesuche.anRoute(orte, strecke), 1_112.0, zeit(10))
+		val voraus = Haltesuche.voraus(Haltesuche.anRoute(orte, strecke, 600), 1_112.0, zeit(10))
 		assertEquals(listOf("Café am Markt", "Bäckerei", "WC", "Waldfriedhof", "Backstube"), voraus.map { it.ort.name })
 		assertEquals(1_112.0, voraus.first().meter, 5.0)
 		assertEquals("200 m abseits", voraus.first().lage)
@@ -88,7 +89,7 @@ class HalteTest {
 		assertEquals(listOf("Café am Markt", "WC", "Waldfriedhof", "Backstube"), Haltesuche.auswahl(voraus, Haltesorte.entries.toSet(), 4).map { it.ort.name })
 		assertEquals(listOf("Bäckerei", "Backstube"), Haltesuche.auswahl(voraus, setOf(Haltesorte.BAECKER), 5).map { it.ort.name })
 		// Vorbeigefahren
-		assertEquals("Bäckerei", Haltesuche.voraus(Haltesuche.anRoute(orte, strecke), 3_000.0, zeit(10)).first().ort.name)
+		assertEquals("Bäckerei", Haltesuche.voraus(Haltesuche.anRoute(orte, strecke, 600), 3_000.0, zeit(10)).first().ort.name)
 		val umkreis = Haltesuche.umkreis(orte, 51.82 to 8.39, 0.0, zeit(10)).first()
 		assertEquals(90, umkreis.richtung)
 		assertEquals(894.0, umkreis.meter, 5.0)
@@ -99,7 +100,7 @@ class HalteTest {
 	fun hinUndZurueck() {
 		val wende = Strecke(((0..10) + (9 downTo 0)).map { 51.8 + it / 100.0 to 8.4 }, null)
 		val passagen = wende.passagen(51.82 to 8.401, 500.0)
-		assertEquals(listOf(2_224, 20_015), passagen.map { it.stelle.toInt() })
+		assertEquals(listOf(2_224, 20_015), passagen.map { it.stelle.roundToInt() })
 	}
 
 	private class Testnetz(var antwort: Antwort) : Netz {
@@ -128,6 +129,21 @@ class HalteTest {
 		assertEquals(2, netz.anfragen.size)
 		assertTrue(laden.fertig(null, strecke, 5_000.0))
 		assertEquals(5, laden.anRoute(strecke).size)
+	}
+
+	@Test
+	fun andereReichweite() {
+		val netz = Testnetz(Antwort(200, antwort))
+		val laden = Halteladen(netz)
+		laden.laden(0, 51.8 to 8.4, null, 0.0)
+		laden.reichweite(600, 5_000.0)
+		assertTrue(laden.fertig(51.8 to 8.4, null, 0.0))
+		laden.reichweite(200, 10_000.0)
+		assertFalse(laden.fertig(51.8 to 8.4, null, 0.0))
+		laden.laden(20_000, 51.8 to 8.4, null, 0.0)
+		assertTrue("around:10000," in netz.anfragen.last().second)
+		laden.laden(40_000, null, strecke, 0.0)
+		assertTrue("around:200," in netz.anfragen.last().second)
 	}
 
 	@Test

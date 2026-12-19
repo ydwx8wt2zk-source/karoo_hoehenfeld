@@ -2,7 +2,7 @@
 <!--
 	Datei: strings.xml
 	Version: 1.27.0
-	Geändert: 19.12.2026 19:35
+	Geändert: 19.12.2026 19:39
 -->
 <resources>
 	<string name="app_name">KarooApp</string>
@@ -90,6 +90,15 @@
 	<string name="menu_hauptseite">Hauptseite</string>
 	<string name="menu_verpflegung">Essen und Trinken</string>
 	<string name="menu_wetter">Wetter</string>
+	<string name="menu_halte">Nächster Halt</string>
+	<string name="halte_abstand_titel">Mit Route: höchstens abseits</string>
+	<string name="halte_abstand_minus">Näher an der Route suchen</string>
+	<string name="halte_abstand_plus">Weiter abseits der Route suchen</string>
+	<string name="halte_umkreis_titel">Ohne Route: Umkreis</string>
+	<string name="halte_umkreis_minus">Umkreis verkleinern</string>
+	<string name="halte_umkreis_plus">Umkreis vergrößern</string>
+	<string name="halte_meter">%1$d m</string>
+	<string name="halte_kilometer">%1$d km</string>
 	<string name="menu_hinweise">Hinweise und Töne</string>
 	<string name="menu_gruppe">Mitfahrer</string>
 	<string name="menu_spotify">Spotify</string>

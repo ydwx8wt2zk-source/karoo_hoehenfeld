@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.18.0
- * Geändert: 19.12.2026 18:05
+ * Version: 1.19.0
+ * Geändert: 19.12.2026 19:39
  */
 package de.fulland.hoehenfeld
 
@@ -54,6 +54,10 @@ class MainActivity : Activity() {
 		wattSchieber()
 		schalter(R.id.rundinstrumente, Einstellungen.rundinstrumente(this)) { Einstellungen.rundinstrumenteSetzen(this, it) }
 		schalter(R.id.regenwarnung, Einstellungen.regenwarnung(this)) { Einstellungen.regenwarnungSetzen(this, it) }
+		knopf(R.id.halte_abstand_minus) { Einstellungen.halteAbstandAendern(this, -1) }
+		knopf(R.id.halte_abstand_plus) { Einstellungen.halteAbstandAendern(this, 1) }
+		knopf(R.id.halte_umkreis_minus) { Einstellungen.halteUmkreisAendern(this, -1) }
+		knopf(R.id.halte_umkreis_plus) { Einstellungen.halteUmkreisAendern(this, 1) }
 		schalter(R.id.wetterbericht, Einstellungen.wetterbericht(this)) { Einstellungen.wetterberichtSetzen(this, it) }
 		schalter(R.id.trennhinweis, Einstellungen.trennhinweis(this)) { Einstellungen.trennhinweisSetzen(this, it) }
 		schalter(R.id.abbiegeton, Einstellungen.abbiegeton(this)) { Einstellungen.abbiegetonSetzen(this, it) }
@@ -106,6 +110,7 @@ class MainActivity : Activity() {
 					"${if (trinken == 0) "Trinken aus" else "Alle $trinken min"}, ${if (Einstellungen.essMinuten(this) == 0) "Essen aus" else essen}"
 				}
 				Menuseite.WETTER -> liste(anAus(Einstellungen.wetterbericht(this), "Bericht"), anAus(Einstellungen.regenwarnung(this), "Regenwarnung"))
+				Menuseite.HALTE -> "${getString(R.string.halte_meter, Einstellungen.halteAbstand(this))} abseits, ${getString(R.string.halte_kilometer, Einstellungen.halteUmkreis(this))} Umkreis"
 				Menuseite.HINWEISE -> liste(anAus(Einstellungen.abbiegeton(this), "Abbiegen"), anAus(Einstellungen.bergwarnung(this), "Berg"), anAus(Einstellungen.trennhinweis(this), "Verbindung"))
 				Menuseite.GRUPPE -> if (Gruppeneinstellung.eingerichtet(this)) "${Gruppeneinstellung.name(this)}, Gruppe ${Gruppeneinstellung.code(this)}" else "Nicht eingerichtet"
 				Menuseite.SPOTIFY -> if (SpotifyZugang.angemeldet(this)) "Angemeldet" else "Nicht angemeldet"
@@ -281,6 +286,8 @@ class MainActivity : Activity() {
 		minuten(R.id.trinken_wert, Einstellungen.trinkMinuten(this))
 		minuten(R.id.essen_wert, Einstellungen.essMinuten(this))
 		if (Einstellungen.nachEnergie(this)) findViewById<TextView>(R.id.essen_wert).text = getString(R.string.kalorien, Einstellungen.essZiel(this))
+		findViewById<TextView>(R.id.halte_abstand_wert).text = getString(R.string.halte_meter, Einstellungen.halteAbstand(this))
+		findViewById<TextView>(R.id.halte_umkreis_wert).text = getString(R.string.halte_kilometer, Einstellungen.halteUmkreis(this))
 		val dauer = Einstellungen.wetterdauer(this)
 		findViewById<TextView>(R.id.wetterdauer_wert).text = if (dauer == 0) getString(R.string.wetterdauer_fest) else getString(R.string.sekunden, dauer)
 		val angemeldet = SpotifyZugang.angemeldet(this)

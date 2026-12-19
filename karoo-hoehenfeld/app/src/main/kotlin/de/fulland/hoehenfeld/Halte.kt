@@ -1,7 +1,7 @@
 /*
  * Datei: Halte.kt
  * Version: 1.0.0
- * Geändert: 19.12.2026 19:35
+ * Geändert: 19.12.2026 19:39
  */
 package de.fulland.hoehenfeld
 
@@ -51,17 +51,16 @@ data class Haltestand(val halte: List<Halt>, val lage: Haltelage?)
 // Abfrage der OpenStreetMap-Daten und Auswahl der nächsten Halte
 object Haltesuche {
 	const val GRENZE = 400
-	private const val KORRIDOR = 600
 	private const val SORTEN = "[amenity~\"^(cafe|ice_cream|drinking_water|toilets|grave_yard)$\"]"
 	private const val LAEDEN = "[shop~\"^(bakery|pastry|supermarket|convenience)$\"]"
 
-	// Darüber liegt ein Ort nicht mehr an der Route, Friedhöfe zählen ab ihrer Mitte
-	private const val ABSEITS = 1_000.0
+	// Große Flächen wie Friedhöfe und Märkte zählen ab ihrer Mitte
+	private const val ZUSCHLAG = 150.0
 
 	// Für die Frage, ob bei der Ankunft noch offen ist, 20 km/h
 	private const val METER_PRO_MINUTE = 333.0
 
-	fun abfrage(punkte: List<Pair<Double, Double>>, radius: Int = KORRIDOR): String {
+	fun abfrage(punkte: List<Pair<Double, Double>>, radius: Int): String {
 		val umkreis = "(around:$radius," + punkte.joinToString(",") { String.format(Locale.ROOT, "%.4f,%.4f", it.first, it.second) } + ")"
 		return "[out:csv(::type,::id,::lat,::lon,amenity,shop,landuse,access,name,opening_hours;false;\"|\")][timeout:20];" +
 			"(nwr$SORTEN$umkreis;nwr$LAEDEN$umkreis;nwr[landuse=cemetery]$umkreis;);out center $GRENZE;"
@@ -90,8 +89,8 @@ object Haltesuche {
 		}.toList()
 	}
 
-	fun anRoute(orte: Collection<Haltort>, strecke: Strecke): List<Pair<Haltort, List<Passage>>> {
-		return orte.map { it to strecke.passagen(it.stelle, ABSEITS) }.filter { it.second.isNotEmpty() }
+	fun anRoute(orte: Collection<Haltort>, strecke: Strecke, abstand: Int): List<Pair<Haltort, List<Passage>>> {
+		return orte.map { it to strecke.passagen(it.stelle, abstand + ZUSCHLAG) }.filter { it.second.isNotEmpty() }
 	}
 
 	fun voraus(orte: List<Pair<Haltort, List<Passage>>>, stelle: Double, jetzt: Calendar): List<Halt> = orte.mapNotNull { (ort, passagen) ->
@@ -135,7 +134,9 @@ class Halteladen(private val netz: Netz) {
 	private val gebiete = mutableListOf<Gebiet>()
 	private var naechste = 0L
 	private var stueck = STUECK
-	private var umkreis = UMKREIS
+	private var abstand = 600
+	private var umkreisZiel = 5_000.0
+	private var umkreis = umkreisZiel
 	private var server = 0
 	private var anfragen = 0
 	private var bekannt: Pair<Int, List<Pair<Haltort, List<Passage>>>>? = null
@@ -147,11 +148,23 @@ class Halteladen(private val netz: Netz) {
 	@Synchronized
 	fun orte(): List<Haltort> = orte.values.toList()
 
+	// Nach einer Änderung in den Einstellungen wird neu gesucht
+	@Synchronized
+	fun reichweite(abstandMeter: Int, umkreisMeter: Double) {
+		if (abstandMeter == abstand && umkreisMeter == umkreisZiel) return
+		abstand = abstandMeter
+		umkreisZiel = umkreisMeter
+		umkreis = umkreisMeter
+		stueck = STUECK
+		gebiete.clear()
+		bekannt = null
+	}
+
 	// Die Rechnung lohnt sich nur bei neuer Route oder neuen Halten
 	@Synchronized
 	fun anRoute(strecke: Strecke): List<Pair<Haltort, List<Passage>>> {
 		bekannt?.takeIf { it.first == strecke.kennung }?.let { return it.second }
-		return Haltesuche.anRoute(orte.values, strecke).also { bekannt = strecke.kennung to it }
+		return Haltesuche.anRoute(orte.values, strecke, abstand).also { bekannt = strecke.kennung to it }
 	}
 
 	@Synchronized
@@ -166,7 +179,7 @@ class Halteladen(private val netz: Netz) {
 	fun laden(jetzt: Long, hier: Pair<Double, Double>?, strecke: Strecke?, stelle: Double) {
 		if (jetzt < naechste || anfragen >= HOECHSTENS) return
 		val punkte = offen(hier, strecke, stelle) ?: return
-		val anfrage = if (strecke != null) Haltesuche.abfrage(punkte) else Haltesuche.abfrage(punkte, umkreis.toInt())
+		val anfrage = Haltesuche.abfrage(punkte, if (strecke != null) abstand else umkreis.toInt())
 		anfragen++
 		val antwort = netz.senden("POST", SERVER[server], KOPF, "data=" + URLEncoder.encode(anfrage, "UTF-8"))
 		val neue = antwort.takeIf { it.ok }?.let { Haltesuche.lesen(it.text) }
@@ -213,7 +226,6 @@ class Halteladen(private val netz: Netz) {
 		private const val ABSTAND = 400.0
 		private const val STUECK = 30_000.0
 		private const val STUECK_MIN = 4_000.0
-		private const val UMKREIS = 5_000.0
 		private const val UMKREIS_MIN = 1_300.0
 		private const val PAUSE_MS = 20_000L
 		private const val FEHLER_MS = 60_000L
@@ -292,6 +304,7 @@ object Halte {
 	private fun takt() {
 		try {
 			val (strecke, stelle) = route()
+			context?.let { laden?.reichweite(Einstellungen.halteAbstand(it), Einstellungen.halteUmkreis(it) * 1_000.0) }
 			laden?.laden(System.currentTimeMillis(), hier(), strecke, stelle)
 		} catch (e: Exception) {
 			Timber.w("Halte: ${e.message}")
@@ -314,7 +327,7 @@ object Halte {
 		val hier = hier()
 		if (strecke == null && hier == null) return Haltestand(emptyList(), Haltelage.ORTUNG)
 		val jetzt = Calendar.getInstance()
-		val alle = if (strecke != null) Haltesuche.voraus(laden.anRoute(strecke), stelle, jetzt) else Haltesuche.umkreis(laden.orte(), hier!!, ort?.orientation, jetzt).filter { it.meter <= 10_000 }
+		val alle = if (strecke != null) Haltesuche.voraus(laden.anRoute(strecke), stelle, jetzt) else Haltesuche.umkreis(laden.orte(), hier!!, ort?.orientation, jetzt).filter { it.meter <= Einstellungen.halteUmkreis(context) * 1_000 }
 		val halte = Haltesuche.auswahl(alle, sorten, anzahl)
 		val lage = when {
 			halte.isNotEmpty() -> null
