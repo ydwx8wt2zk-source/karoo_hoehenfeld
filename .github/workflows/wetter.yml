@@ -15,10 +15,10 @@ jobs:
     steps:
       - name: Wetterdienste abfragen
         run: |
-          for ort in "51.91 8.38" "44.17 5.28"; do
+          for ort in "51.91 8.38" "57.5 7.0" "44.17 5.28"; do
             set -- $ort
             echo "== $ort"
-            curl -sS -m 25 -o r.json -w '[%{http_code}] %{size_download} Bytes\n' "https://api.brightsky.dev/radar?lat=$1&lon=$2&distance=2000&format=plain"
+            curl -sS --compressed -H "Accept-Encoding: gzip" -m 25 -o r.json -w '[%{http_code}] %{size_download} Bytes\n' "https://api.brightsky.dev/radar?lat=$1&lon=$2&distance=2000&format=plain"
             head -c 900 r.json; echo
             python3 -c "import json;d=json.load(open('r.json'));r=d.get('radar',[]);print(len(r),[k for k in d],d.get('latlon_position'));print([(x['timestamp'],x['precipitation_5'][len(x['precipitation_5'])//2]) for x in r][:2]+[(x['timestamp'],) for x in r][-1:])"
             curl -sS -m 25 -w '\n[%{http_code}] %{size_download} Bytes\n' "https://api.open-meteo.com/v1/forecast?latitude=$1&longitude=$2&minutely_15=temperature_2m,precipitation,weather_code,wind_speed_10m,wind_gusts_10m,is_day&forecast_minutely_15=9&timeformat=unixtime&timezone=UTC"
