@@ -1,7 +1,7 @@
 /*
  * Datei: GeraeteListe.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 09:38
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 09:46
  */
 package de.fulland.hoehenfeld
 
@@ -26,24 +26,36 @@ data class GeraeteZeile(
 	val text: String,
 )
 
+// Zeigt, ob zu einem Bereich gerade Daten ankommen und von welchem Gerät
+data class Verbindung(val aktiv: Boolean, val quelle: String?)
+
 object GeraeteListe {
 	private const val AKTUELL_MS = 12 * 60 * 60 * 1000L
-	private const val STUNDE_MS = 60 * 60 * 1000L
 	private const val SCHALTWERK = "Schaltwerk"
 
-	fun lesen(geraete: SavedDevices, jetzt: Long, schaltwerk: Akkustufe?): List<GeraeteZeile> {
-		val zeilen = geraete.devices.filter { it.enabled }.flatMap { geraet ->
+	// Nur verbundene Geräte. Ohne Angabe zur Verbindung zählt die letzte Akkumeldung.
+	fun lesen(geraete: SavedDevices, jetzt: Long, schaltwerk: Akkustufe?, verbindungen: Map<Bereich, Verbindung> = emptyMap()): List<GeraeteZeile> {
+		val verbunden = geraete.devices.filter { it.enabled }.groupBy { bereich(it) }.flatMap { (bereich, liste) ->
+			val verbindung = verbindungen[bereich]?.takeIf { bereich != Bereich.RADAR_LICHT || liste.any(::istRadar) }
+			val sender = liste.filter { istQuelle(it, verbindung?.quelle) }
+			when {
+				verbindung?.aktiv == false -> if (bereich == Bereich.RADAR_LICHT) liste.filterNot(::istRadar).map { it to false } else emptyList()
+				sender.isNotEmpty() -> sender.map { it to true }
+				else -> liste.map { it to false }
+			}
+		}
+		val zeilen = verbunden.flatMap { (geraet, sicher) ->
 			val bereich = bereich(geraet)
 			val teile = geraet.components.orEmpty()
 			if (teile.isEmpty()) {
-				listOf(zeile(bereich, geraet.name, geraet.details, geraet.details.lastBatteryUpdate, jetzt))
+				listOf(zeile(bereich, geraet.name, geraet.details, geraet.details.lastBatteryUpdate, jetzt, sicher))
 			} else {
 				// Teile eines Rads zählen gemeinsam als aktuell
 				val zeit = (teile.values.mapNotNull { it.lastBatteryUpdate } + listOfNotNull(geraet.details.lastBatteryUpdate)).maxOrNull()
-				teile.map { (name, detail) -> zeile(bereich, name, detail, zeit, jetzt) }
+				teile.map { (name, detail) -> zeile(bereich, name, detail, zeit, jetzt, sicher) }
 			}
 		}
-		return sortieren(mitSchaltwerk(zeilen, schaltwerk))
+		return sortieren(mitSchaltwerk(zeilen.filter { it.aktuell }, schaltwerk))
 	}
 
 	// Schwächste Akkus zuerst, länger nicht gemeldete Geräte ans Ende
@@ -62,17 +74,11 @@ object GeraeteListe {
 		return zeilen.filterNot { it.name == SCHALTWERK && it.aktuell } + live
 	}
 
-	private fun zeile(bereich: Bereich, name: String, detail: SavedDevices.SavedDevice.DeviceDetail, zeit: Long?, jetzt: Long): GeraeteZeile {
+	private fun zeile(bereich: Bereich, name: String, detail: SavedDevices.SavedDevice.DeviceDetail, zeit: Long?, jetzt: Long, sicher: Boolean): GeraeteZeile {
 		val stufe = detail.lastBattery?.takeIf { it != BatteryStatus.INVALID }?.let { Akkustufe.ausStatus(it.ordinal.toDouble()) }
 		val alter = zeit?.let { jetzt - it }
-		val aktuell = stufe != null && alter != null && alter <= AKTUELL_MS
-		val text = when {
-			stufe == null -> "kein Stand"
-			aktuell -> stufe.text
-			alter == null -> "Stand alt"
-			alter < 48 * STUNDE_MS -> "vor ${alter / STUNDE_MS} Std."
-			else -> "vor ${alter / (24 * STUNDE_MS)} Tagen"
-		}
+		val aktuell = sicher || (stufe != null && alter != null && alter <= AKTUELL_MS)
+		val text = stufe?.text ?: "kein Stand"
 		val teil = AkkuTeile.teil(name, stufe ?: Akkustufe.OK)
 		val echterBereich = if (bereich == Bereich.SCHALTUNG && teil.kurzname == "Watt") Bereich.LEISTUNG else bereich
 		val anzeige = when (echterBereich) {
@@ -106,6 +112,14 @@ object GeraeteListe {
 			AkkuTeile.teil(geraet.name, Akkustufe.OK).kurzname != null -> Bereich.SCHALTUNG
 			else -> Bereich.WEITERE
 		}
+	}
+
+	private fun istRadar(geraet: SavedDevices.SavedDevice): Boolean = geraet.supportedDataTypes.any { "RADAR" in it }
+
+	// Die Kennung der Datenquelle kann die Gerätekennung ganz oder teilweise enthalten
+	private fun istQuelle(geraet: SavedDevices.SavedDevice, quelle: String?): Boolean {
+		if (quelle.isNullOrBlank() || geraet.id.isBlank()) return false
+		return quelle == geraet.id || geraet.id in quelle || quelle in geraet.id
 	}
 
 	private fun istLicht(name: String): Boolean = name.uppercase().split(Regex("[^A-Z]+")).any { it == "LIGHT" || it == "LICHT" }

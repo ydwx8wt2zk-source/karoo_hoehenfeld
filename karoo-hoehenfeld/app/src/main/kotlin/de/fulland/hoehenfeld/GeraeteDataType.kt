@@ -1,7 +1,7 @@
 /*
  * Datei: GeraeteDataType.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 09:38
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 09:46
  */
 package de.fulland.hoehenfeld
 
@@ -10,10 +10,13 @@ import io.hammerhead.karooext.KarooSystemService
 import io.hammerhead.karooext.extension.DataTypeImpl
 import io.hammerhead.karooext.internal.ViewEmitter
 import io.hammerhead.karooext.models.DataType
+import io.hammerhead.karooext.models.OnStreamState
 import io.hammerhead.karooext.models.SavedDevices
+import io.hammerhead.karooext.models.StreamState
 import io.hammerhead.karooext.models.UpdateGraphicConfig
 import io.hammerhead.karooext.models.ViewConfig
 import timber.log.Timber
+import java.util.concurrent.ConcurrentHashMap
 import java.util.concurrent.Executors
 import java.util.concurrent.TimeUnit
 
@@ -33,6 +36,15 @@ class GeraeteDataType(
 
 		@Volatile
 		var karoo: Double? = null
+
+		val verbindungen = ConcurrentHashMap<String, Verbindung>()
+
+		// Für die Schaltung reicht es, wenn einer der beiden Datentypen ankommt
+		fun jeBereich(): Map<Bereich, Verbindung> = TYPEN.mapNotNull { (bereich, typen) ->
+			val stand = typen.mapNotNull { verbindungen[it] }
+			if (stand.size < typen.size && stand.none { it.aktiv }) return@mapNotNull null
+			bereich to Verbindung(stand.any { it.aktiv }, stand.firstNotNullOfOrNull { it.quelle })
+		}.toMap()
 	}
 
 	override fun startView(context: Context, config: ViewConfig, emitter: ViewEmitter) {
@@ -49,7 +61,7 @@ class GeraeteDataType(
 				val stand = if (config.preview) {
 					Stand(85.0, VORSCHAU, nacht)
 				} else {
-					Stand(speicher.karoo, GeraeteListe.lesen(speicher.geraete, System.currentTimeMillis(), speicher.schaltwerk), nacht)
+					Stand(speicher.karoo, GeraeteListe.lesen(speicher.geraete, System.currentTimeMillis(), speicher.schaltwerk, speicher.jeBereich()), nacht)
 				}
 				if (stand != letzterStand) {
 					emitter.updateView(GeraeteAnsicht.bauen(context, config.viewSize.first, config.viewSize.second, stand.karoo, stand.geraete, nacht))
@@ -67,7 +79,14 @@ class GeraeteDataType(
 	}
 
 	private fun abonnieren(speicher: Speicher): List<String> {
-		return listOf(
+		val verbindungen = TYPEN.values.flatten().map { typ ->
+			karooSystem.addConsumer(OnStreamState.StartStreaming(typ)) { event: OnStreamState ->
+				val stand = event.state
+				val aktiv = stand !is StreamState.Searching && stand !is StreamState.NotAvailable
+				speicher.verbindungen[typ] = Verbindung(aktiv, (stand as? StreamState.Streaming)?.dataPoint?.sourceId ?: speicher.verbindungen[typ]?.quelle?.takeIf { aktiv })
+			}
+		}
+		return verbindungen + listOf(
 			karooSystem.addConsumer { geraete: SavedDevices -> speicher.geraete = geraete },
 			karooSystem.wert(DataType.Type.BATTERY_PERCENT, DataType.Field.BATTERY_PERCENT) { speicher.karoo = it },
 			karooSystem.daten(DataType.Type.SHIFTING_BATTERY) { punkt ->
@@ -77,6 +96,13 @@ class GeraeteDataType(
 	}
 
 	companion object {
+		private val TYPEN = mapOf(
+			Bereich.SCHALTUNG to listOf(DataType.Type.SHIFTING_REAR_GEAR, DataType.Type.SHIFTING_BATTERY),
+			Bereich.LEISTUNG to listOf(DataType.Type.POWER),
+			Bereich.PULS to listOf(DataType.Type.HEART_RATE),
+			Bereich.RADAR_LICHT to listOf(DataType.Type.RADAR),
+		)
+
 		// Beispielwerte für die Seitenbearbeitung auf dem Karoo
 		val VORSCHAU = GeraeteListe.sortieren(
 			listOf(
@@ -86,7 +112,6 @@ class GeraeteDataType(
 				GeraeteZeile(Bereich.SCHALTUNG, "Blip 5797", R.drawable.ic_circle_dot, Akkustufe.VOLL, true, "Voll"),
 				GeraeteZeile(Bereich.SCHALTUNG, "Blip 5810", R.drawable.ic_circle_dot, Akkustufe.OK, true, "OK"),
 				GeraeteZeile(Bereich.LEISTUNG, "Power 20928", R.drawable.ic_bolt, Akkustufe.TIEF, true, "Tief"),
-				GeraeteZeile(Bereich.LEISTUNG, "Power 51689", R.drawable.ic_bolt, Akkustufe.GUT, false, "vor 6 Tagen"),
 				GeraeteZeile(Bereich.PULS, "Pulsgurt", R.drawable.ic_heart, Akkustufe.LEER, true, "Leer"),
 				GeraeteZeile(Bereich.RADAR_LICHT, "Varia", R.drawable.ic_radar, Akkustufe.GUT, true, "Gut"),
 			),

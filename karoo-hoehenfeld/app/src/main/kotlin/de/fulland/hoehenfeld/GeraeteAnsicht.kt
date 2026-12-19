@@ -1,7 +1,7 @@
 /*
  * Datei: GeraeteAnsicht.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 09:38
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 09:46
  */
 package de.fulland.hoehenfeld
 
@@ -37,9 +37,15 @@ object GeraeteAnsicht {
 			inhalt.forEachIndexed { index, geraet -> views.addView(R.id.geraete, zeile(context, geraet, nacht, faktor, linie = index > 0)) }
 		}
 
+		if (zeilen.isEmpty()) {
+			val leer = GeraeteZeile(Bereich.WEITERE, "Kein Sensor verbunden", R.drawable.ic_access_point, null, false, "")
+			views.addView(R.id.geraete, zeile(context, leer, nacht, faktor, linie = true))
+		}
+
 		// Bei wenigen Geräten bleibt der Rest frei, statt die Zeilen zu strecken
 		val platz = hoehe / faktor - titelHoehe(zeilen)
-		repeat(((platz / ZEILE_MAX).toInt() - zeilen.size - 1).coerceAtLeast(0)) {
+		val belegt = zeilen.size.coerceAtLeast(1) + 1
+		repeat(((platz / ZEILE_MAX).toInt() - belegt).coerceAtLeast(0)) {
 			views.addView(R.id.geraete, RemoteViews(context.packageName, R.layout.row_leer))
 		}
 		return views
@@ -73,6 +79,7 @@ object GeraeteAnsicht {
 			setViewVisibility(R.id.geraet_linie, if (linie) View.VISIBLE else View.INVISIBLE)
 			setImageViewResource(R.id.geraet_symbol, geraet.symbol)
 			setInt(R.id.geraet_symbol, "setColorFilter", schrift)
+			setViewVisibility(R.id.geraet_akku, if (geraet.text.isEmpty()) View.GONE else View.VISIBLE)
 			setImageViewResource(R.id.geraet_akku, geraet.stufe?.symbol ?: R.drawable.ic_akku_0)
 			setInt(R.id.geraet_akku, "setColorFilter", if (geraet.aktuell) SeitenFarben.akkuSymbol(geraet.stufe, nacht) else schrift)
 			setTextViewText(R.id.geraet_name, geraet.name)

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: strings.xml
-	Version: 1.8.0
-	Geändert: 19.12.2026 09:38
+	Version: 1.9.0
+	Geändert: 19.12.2026 09:46
 -->
 <resources>
 	<string name="app_name">KarooApp</string>
@@ -36,5 +36,5 @@
 	<string name="karte_name">Kartenfeld</string>
 	<string name="karte_description">Tempo, Wind und Temperatur, Ankunft mit Pausen, Sonnenuntergang, Strecke, Rest, Puls, Watt und Steigung</string>
 	<string name="geraete_name">Geräte</string>
-	<string name="geraete_description">Alle gekoppelten Geräte mit ihrem Akkustand</string>
+	<string name="geraete_description">Alle verbundenen Geräte mit ihrem Akkustand</string>
 </resources>

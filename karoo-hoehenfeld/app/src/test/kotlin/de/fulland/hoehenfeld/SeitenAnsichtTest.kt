@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
- * Version: 1.6.0
- * Geändert: 19.12.2026 09:38
+ * Version: 1.7.0
+ * Geändert: 19.12.2026 09:46
  */
 package de.fulland.hoehenfeld
 
@@ -52,6 +52,7 @@ class SeitenAnsichtTest {
 		geraeteBild("g1", GeraeteDataType.VORSCHAU, 85.0, false)
 		geraeteBild("g2", GeraeteDataType.VORSCHAU.filter { it.bereich != Bereich.SCHALTUNG }, 12.0, true)
 		val viele = (1..14).map { GeraeteZeile(Bereich.WEITERE, "Sensor mit langem Namen $it", R.drawable.ic_access_point, null, false, "kein Stand") }
+		geraeteBild("g4", emptyList(), 64.0, false)
 		geraeteBild("g3", GeraeteListe.sortieren(GeraeteDataType.VORSCHAU + viele), 50.0, false)
 		kartenBild("k0", KartenDataType.VORSCHAU, 120, false)
 		kartenBild("k1", KartenDataType.VORSCHAU, 212, false)
@@ -121,23 +122,32 @@ class SeitenAnsichtTest {
 				),
 			),
 		)
-		val liste = GeraeteListe.lesen(
-			SavedDevices(
-				listOf(
-					geraet("Gravel", "TYPE_SHIFTING_REAR_GEAR_ID", detail(null, null), mapOf("RED CONTROLLER (L)" to detail(BatteryStatus.LOW, alt), "RED RD XPLR MAX 46T" to detail(BatteryStatus.GOOD, jetzt))),
-					geraet("Power 20928", "TYPE_POWER_ID", detail(BatteryStatus.CRITICAL, alt)),
-					geraet("Power 51689", "TYPE_POWER_ID", detail(BatteryStatus.NEW, jetzt)),
-					geraet("Varia", "TYPE_RADAR_ID", detail(BatteryStatus.OK, jetzt)),
-					geraet("HRM 123", "TYPE_HEART_RATE_ID", detail(BatteryStatus.OK, jetzt)),
-					geraet("Speed 9", "TYPE_SPEED_ID", detail(null, null)),
-				),
+		val gekoppelt = SavedDevices(
+			listOf(
+				geraet("Gravel", "TYPE_SHIFTING_REAR_GEAR_ID", detail(null, null), mapOf("RED CONTROLLER (L)" to detail(BatteryStatus.LOW, alt), "RED RD XPLR MAX 46T" to detail(BatteryStatus.GOOD, jetzt))),
+				geraet("Power 20928", "TYPE_POWER_ID", detail(BatteryStatus.CRITICAL, alt)),
+				geraet("Power 51689", "TYPE_POWER_ID", detail(BatteryStatus.NEW, jetzt)),
+				geraet("Varia", "TYPE_RADAR_ID", detail(BatteryStatus.OK, jetzt)),
+				geraet("HRM 123", "TYPE_HEART_RATE_ID", detail(BatteryStatus.OK, jetzt)),
+				geraet("Speed 9", "TYPE_SPEED_ID", detail(null, null)),
 			),
-			jetzt,
-			Akkustufe.LEER,
 		)
-		assertEquals(listOf("Schaltwerk", "Hebel links", "Power 51689", "Power 20928", "Pulsgurt", "Varia", "Speed 9"), liste.map { it.name })
-		assertEquals(listOf("Leer", "Tief", "Voll", "vor 13 Std.", "OK", "OK", "kein Stand"), liste.map { it.text })
-		assertEquals(listOf(Bereich.SCHALTUNG, Bereich.LEISTUNG, Bereich.PULS, Bereich.RADAR_LICHT, Bereich.WEITERE), liste.map { it.bereich }.distinct())
+		// Ohne Verbindungsangabe zählen nur kürzlich gemeldete Geräte
+		val liste = GeraeteListe.lesen(gekoppelt, jetzt, Akkustufe.LEER)
+		assertEquals(listOf("Schaltwerk", "Hebel links", "Power 51689", "Pulsgurt", "Varia"), liste.map { it.name })
+		assertEquals(listOf("Leer", "Tief", "Voll", "OK", "OK"), liste.map { it.text })
+		// Sendet der andere Powermeter, erscheint nur er; suchende Sensoren fallen weg
+		val genau = GeraeteListe.lesen(
+			gekoppelt,
+			jetzt,
+			null,
+			mapOf(
+				Bereich.LEISTUNG to Verbindung(true, "ANT::Power 20928"),
+				Bereich.PULS to Verbindung(false, null),
+				Bereich.RADAR_LICHT to Verbindung(true, null),
+			),
+		)
+		assertEquals(listOf("Hebel links", "Schaltwerk", "Power 20928", "Varia"), genau.map { it.name })
 		val teile = AkkuTeile.axs(geraete, jetzt)
 		assertEquals(listOf("Schaltwerk", "Hebel links", "Powermeter"), teile.map { it.name })
 		assertEquals("Hebel links", SeitenWerte(axsTeile = teile).axsSchwaechstes?.name)
