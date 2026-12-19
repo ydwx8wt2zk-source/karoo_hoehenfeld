@@ -2,7 +2,7 @@
 <!--
 	Datei: strings.xml
 	Version: 1.5.0
-	Geändert: 19.12.2026 08:56
+	Geändert: 19.12.2026 09:02
 -->
 <resources>
 	<string name="app_name">Höhenfeld</string>
@@ -11,7 +11,7 @@
 	<string name="label_ascent">Anstieg</string>
 	<string name="label_elevation">Höhe</string>
 	<string name="label_grade">Steigung</string>
-	<string name="activity_info">Die Zeiten zählen nach Fahrzeit ohne Pausen. Tippe auf der Komplettseite auf den Timer, um ihn neu zu starten. Die Datenfelder findest du beim Bearbeiten einer Profilseite unter „Höhenfeld“.</string>
+	<string name="activity_info">Die Zeiten zählen nach Fahrzeit ohne Pausen. Tippe auf der Komplettseite auf den Timer, um ihn neu zu starten. Langes Drücken auf Plus oder Minus ändert um 5 Minuten. Die Datenfelder findest du beim Bearbeiten einer Profilseite unter „Höhenfeld“.</string>
 	<string name="seite_name">Komplettseite</string>
 	<string name="seite_description">Ganze Seite mit Wind, Leistung, Puls, Höhe und Schaltung</string>
 	<string name="titel_strecke">Strecke km</string>

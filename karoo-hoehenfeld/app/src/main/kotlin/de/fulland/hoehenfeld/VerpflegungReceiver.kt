@@ -1,7 +1,7 @@
 /*
  * Datei: VerpflegungReceiver.kt
  * Version: 1.0.0
- * Geändert: 19.12.2026 08:56
+ * Geändert: 19.12.2026 09:02
  */
 package de.fulland.hoehenfeld
 

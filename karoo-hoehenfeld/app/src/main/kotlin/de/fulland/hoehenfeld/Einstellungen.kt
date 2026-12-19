@@ -1,7 +1,7 @@
 /*
  * Datei: Einstellungen.kt
  * Version: 1.1.0
- * Geändert: 19.12.2026 08:56
+ * Geändert: 19.12.2026 09:02
  */
 package de.fulland.hoehenfeld
 
@@ -9,7 +9,8 @@ import android.content.Context
 import android.content.SharedPreferences
 
 object Einstellungen {
-	const val SCHRITT = 5
+	const val SCHRITT = 1
+	const val SCHRITT_LANG = 5
 	const val MAXIMUM = 120
 	private const val TRINKEN = "trink_minuten"
 	private const val ESSEN = "ess_minuten"

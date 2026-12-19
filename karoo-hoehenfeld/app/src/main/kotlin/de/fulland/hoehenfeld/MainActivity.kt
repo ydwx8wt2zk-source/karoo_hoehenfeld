@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.1.0
- * Geändert: 19.12.2026 07:43
+ * Version: 1.2.0
+ * Geändert: 19.12.2026 09:02
  */
 package de.fulland.hoehenfeld
 
@@ -15,17 +15,24 @@ class MainActivity : Activity() {
 		super.onCreate(savedInstanceState)
 		setContentView(R.layout.activity_main)
 
-		knopf(R.id.trinken_minus) { Einstellungen.trinkenSetzen(this, Einstellungen.trinkMinuten(this) - Einstellungen.SCHRITT) }
-		knopf(R.id.trinken_plus) { Einstellungen.trinkenSetzen(this, Einstellungen.trinkMinuten(this) + Einstellungen.SCHRITT) }
-		knopf(R.id.essen_minus) { Einstellungen.essenSetzen(this, Einstellungen.essMinuten(this) - Einstellungen.SCHRITT) }
-		knopf(R.id.essen_plus) { Einstellungen.essenSetzen(this, Einstellungen.essMinuten(this) + Einstellungen.SCHRITT) }
+		knopf(R.id.trinken_minus) { Einstellungen.trinkenSetzen(this, Einstellungen.trinkMinuten(this) - it) }
+		knopf(R.id.trinken_plus) { Einstellungen.trinkenSetzen(this, Einstellungen.trinkMinuten(this) + it) }
+		knopf(R.id.essen_minus) { Einstellungen.essenSetzen(this, Einstellungen.essMinuten(this) - it) }
+		knopf(R.id.essen_plus) { Einstellungen.essenSetzen(this, Einstellungen.essMinuten(this) + it) }
 		anzeigen()
 	}
 
-	private fun knopf(id: Int, aktion: () -> Unit) {
-		findViewById<View>(id).setOnClickListener {
-			aktion()
+	// Tippen ändert um eine Minute, langes Drücken um fünf
+	private fun knopf(id: Int, aktion: (Int) -> Unit) {
+		val ansicht = findViewById<View>(id)
+		ansicht.setOnClickListener {
+			aktion(Einstellungen.SCHRITT)
 			anzeigen()
+		}
+		ansicht.setOnLongClickListener {
+			aktion(Einstellungen.SCHRITT_LANG)
+			anzeigen()
+			true
 		}
 	}
 

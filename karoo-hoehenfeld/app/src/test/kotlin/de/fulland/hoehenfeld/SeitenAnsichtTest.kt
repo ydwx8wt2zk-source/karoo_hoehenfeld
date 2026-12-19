@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
  * Version: 1.4.0
- * Geändert: 19.12.2026 08:56
+ * Geändert: 19.12.2026 09:02
  */
 package de.fulland.hoehenfeld
 
@@ -127,6 +127,19 @@ class SeitenAnsichtTest {
 		assertEquals(0L, Einstellungen.essStart(context))
 		Verpflegungsstand.neueFahrt(context)
 		assertEquals(0L, Einstellungen.trinkStart(context))
+	}
+
+	@Test
+	fun ton() {
+		val context = RuntimeEnvironment.getApplication()
+		Verpflegungsstand.neueFahrt(context)
+		fun ton(sekunde: Int) = Verpflegungsstand.tonFaellig(context, sekunde * 1000.0)
+		assertEquals(listOf(900, 930, 960, 990), (890..1000).filter { ton(it) })
+		// Nach dem Zurücksetzen Ruhe bis zum nächsten Termin
+		Verpflegungsstand.anzeige(context, 1_000_000.0, 0)
+		Verpflegungsstand.antippen(context, 10_000)
+		assertEquals(listOf(1_900, 1_930), (1_001..1_950).filter { ton(it) })
+		Verpflegungsstand.neueFahrt(context)
 	}
 
 	@Test

@@ -1,17 +1,24 @@
 /*
  * Datei: HoehenfeldExtension.kt
  * Version: 1.5.0
- * Geändert: 19.12.2026 08:56
+ * Geändert: 19.12.2026 09:02
  */
 package de.fulland.hoehenfeld
 
 import io.hammerhead.karooext.KarooSystemService
 import io.hammerhead.karooext.extension.DataTypeImpl
 import io.hammerhead.karooext.extension.KarooExtension
+import io.hammerhead.karooext.models.DataType
+import io.hammerhead.karooext.models.OnStreamState
+import io.hammerhead.karooext.models.PlayBeepPattern
 import io.hammerhead.karooext.models.RideState
+import io.hammerhead.karooext.models.StreamState
 
 class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.5.0") {
 	private val karooSystem by lazy { KarooSystemService(this) }
+
+	@Volatile
+	private var faehrt = false
 
 	override val types: List<DataTypeImpl> by lazy {
 		listOf(
@@ -26,12 +33,29 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.5.0") {
 		karooSystem.connect()
 		// Ohne laufende Fahrt beginnen die Timer wieder bei null
 		karooSystem.addConsumer { zustand: RideState ->
+			faehrt = zustand is RideState.Recording
 			if (zustand is RideState.Idle) Verpflegungsstand.neueFahrt(this)
+		}
+		// Läuft im Hintergrund, damit der Ton auf jeder Seite kommt
+		karooSystem.addConsumer(OnStreamState.StartStreaming(DataType.Type.ELAPSED_TIME)) { event: OnStreamState ->
+			val fahrzeit = (event.state as? StreamState.Streaming)?.dataPoint?.values?.get(DataType.Field.ELAPSED_TIME)
+			if (faehrt && Verpflegungsstand.tonFaellig(this, fahrzeit)) karooSystem.dispatch(TON)
 		}
 	}
 
 	override fun onDestroy() {
 		karooSystem.disconnect()
 		super.onDestroy()
+	}
+
+	private companion object {
+		// Zwei kurze, ansteigende Töne
+		val TON = PlayBeepPattern(
+			listOf(
+				PlayBeepPattern.Tone(2000, 200),
+				PlayBeepPattern.Tone(null, 100),
+				PlayBeepPattern.Tone(2600, 350),
+			),
+		)
 	}
 }
