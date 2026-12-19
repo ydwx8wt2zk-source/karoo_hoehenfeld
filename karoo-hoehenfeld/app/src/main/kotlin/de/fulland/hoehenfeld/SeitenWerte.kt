@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenWerte.kt
- * Version: 1.10.0
- * Geändert: 19.12.2026 13:25
+ * Version: 1.11.0
+ * Geändert: 19.12.2026 13:31
  */
 package de.fulland.hoehenfeld
 
@@ -55,6 +55,8 @@ data class SeitenWerte(
 	val wattZonen: List<Int> = emptyList(),
 	val getrennt: Set<Bereich> = emptySet(),
 	val aus: Set<Bereich> = emptySet(),
+	val kalorien: Int? = null,
+	val wattSekunden: Int = 10,
 ) {
 	// Höhenmeter pro Kilometer, erst ab 1 km aussagekräftig
 	val climbIndex: Double?
@@ -98,6 +100,7 @@ data class SeitenWerte(
 			temperatur = 19.0,
 			gang = 8.0,
 			gangMax = 13.0,
+			kalorien = 523,
 			axsTeile = AkkuTeile.vorschau(),
 			radarAkku = Akkustufe.VOLL,
 			pause = Verpflegung.naechste(239_000.0, 15, 45),

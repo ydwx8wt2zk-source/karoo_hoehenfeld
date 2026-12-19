@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: strings.xml
-	Version: 1.18.0
-	Geändert: 19.12.2026 13:25
+	Version: 1.19.0
+	Geändert: 19.12.2026 13:31
 -->
 <resources>
 	<string name="app_name">KarooApp</string>
@@ -11,7 +11,7 @@
 	<string name="seite_description">Ganze Seite mit Wind, Leistung, Puls, Höhe und Schaltung</string>
 	<string name="titel_strecke">Strecke km</string>
 	<string name="titel_schnitt">Ø km/h</string>
-	<string name="titel_watt">Watt / 10 Sek.</string>
+	<string name="titel_watt">Watt / %1$d Sek.</string>
 	<string name="titel_kadenz">Kadenz</string>
 	<string name="titel_puls">Puls</string>
 	<string name="titel_anstieg">Anstieg</string>
@@ -73,4 +73,6 @@
 	<string name="sensoren_titel">Sensoren laut Karoo</string>
 	<string name="handy_sucht">Suche das iPhone, das kann eine Minute dauern …</string>
 	<string name="schliessen">Schließen</string>
+	<string name="watt_titel">Watt gemittelt über</string>
+	<string name="sekunden">%1$d Sekunden</string>
 </resources>

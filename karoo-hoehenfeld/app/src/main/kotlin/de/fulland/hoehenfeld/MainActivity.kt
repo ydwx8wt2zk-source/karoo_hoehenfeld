@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.10.0
- * Geändert: 19.12.2026 13:25
+ * Version: 1.11.0
+ * Geändert: 19.12.2026 13:31
  */
 package de.fulland.hoehenfeld
 
@@ -16,6 +16,7 @@ import android.os.Looper
 import android.view.View
 import android.widget.Button
 import android.widget.ScrollView
+import android.widget.SeekBar
 import android.widget.Switch
 import android.widget.TextView
 import io.hammerhead.karooext.KarooSystemService
@@ -43,6 +44,7 @@ class MainActivity : Activity() {
 		knopf(R.id.essen_plus) { essenAendern(it) }
 		schalter(R.id.essen_energie, Einstellungen.nachEnergie(this)) { Einstellungen.nachEnergieSetzen(this, it) }
 		schalter(R.id.bergwarnung, Einstellungen.bergwarnung(this)) { Einstellungen.bergwarnungSetzen(this, it) }
+		wattSchieber()
 		schalter(R.id.trennhinweis, Einstellungen.trennhinweis(this)) { Einstellungen.trennhinweisSetzen(this, it) }
 		schalter(R.id.abbiegeton, Einstellungen.abbiegeton(this)) { Einstellungen.abbiegetonSetzen(this, it) }
 		findViewById<Button>(R.id.spotify_knopf).setOnClickListener { spotify() }
@@ -200,6 +202,25 @@ class MainActivity : Activity() {
 		} else {
 			Einstellungen.essenSetzen(this, Einstellungen.essMinuten(this) + schritt)
 		}
+	}
+
+	// Drei Stufen: 3, 10 und 30 Sekunden
+	private fun wattSchieber() {
+		val wert = findViewById<TextView>(R.id.watt_wert)
+		val schieber = findViewById<SeekBar>(R.id.watt_schieber)
+		schieber.progress = Einstellungen.WATT_STUFEN.indexOf(Einstellungen.wattSekunden(this))
+		wert.text = getString(R.string.sekunden, Einstellungen.wattSekunden(this))
+		schieber.setOnSeekBarChangeListener(object : SeekBar.OnSeekBarChangeListener {
+			override fun onProgressChanged(leiste: SeekBar, stufe: Int, vonHand: Boolean) {
+				val sekunden = Einstellungen.WATT_STUFEN[stufe.coerceIn(0, 2)]
+				Einstellungen.wattSekundenSetzen(this@MainActivity, sekunden)
+				wert.text = getString(R.string.sekunden, sekunden)
+			}
+
+			override fun onStartTrackingTouch(leiste: SeekBar) = Unit
+
+			override fun onStopTrackingTouch(leiste: SeekBar) = Unit
+		})
 	}
 
 	private fun schalter(id: Int, an: Boolean, aktion: (Boolean) -> Unit) {

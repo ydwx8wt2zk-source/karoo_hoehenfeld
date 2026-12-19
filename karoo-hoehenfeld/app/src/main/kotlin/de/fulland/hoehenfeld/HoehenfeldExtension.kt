@@ -1,7 +1,7 @@
 /*
  * Datei: HoehenfeldExtension.kt
- * Version: 1.16.0
- * Geändert: 19.12.2026 13:25
+ * Version: 1.17.0
+ * Geändert: 19.12.2026 13:31
  */
 package de.fulland.hoehenfeld
 
@@ -18,7 +18,7 @@ import io.hammerhead.karooext.models.RequestBluetooth
 import io.hammerhead.karooext.models.RideState
 import io.hammerhead.karooext.models.StreamState
 
-class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.15.0") {
+class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.16.0") {
 	private val karooSystem by lazy { KarooSystemService(this) }
 
 	private val akkuwarnung by lazy { Akkuwarnung(karooSystem) }

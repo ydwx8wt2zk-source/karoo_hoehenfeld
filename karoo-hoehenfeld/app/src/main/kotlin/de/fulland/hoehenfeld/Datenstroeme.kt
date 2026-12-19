@@ -1,7 +1,7 @@
 /*
  * Datei: Datenstroeme.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 09:16
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 13:31
  */
 package de.fulland.hoehenfeld
 
@@ -25,6 +25,13 @@ fun KarooSystemService.wert(typeId: String, fieldId: String, beiWert: (Double?) 
 		beiWert((punkt?.values?.get(fieldId) ?: punkt?.singleValue)?.takeIf { it.isFinite() })
 	}
 }
+
+// Leistung in allen einstellbaren Mittelungen, damit eine Änderung sofort gilt
+fun KarooSystemService.leistung(beiWert: (sekunden: Int, watt: Double?) -> Unit): List<String> = listOf(
+	wert(DataType.Type.SMOOTHED_3S_AVERAGE_POWER, DataType.Field.SMOOTHED_3S_AVERAGE_POWER) { beiWert(3, it) },
+	wert(DataType.Type.SMOOTHED_10S_AVERAGE_POWER, DataType.Field.SMOOTHED_10S_AVERAGE_POWER) { beiWert(10, it) },
+	wert(DataType.Type.SMOOTHED_30S_AVERAGE_POWER, DataType.Field.SMOOTHED_30S_AVERAGE_POWER) { beiWert(30, it) },
+)
 
 // Werte der Erweiterung Headwind
 fun KarooSystemService.headwind(typeId: String, beiWert: (Double?) -> Unit): String {

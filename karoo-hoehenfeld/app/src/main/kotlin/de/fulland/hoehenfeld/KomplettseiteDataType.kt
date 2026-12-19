@@ -1,7 +1,7 @@
 /*
  * Datei: KomplettseiteDataType.kt
- * Version: 1.11.0
- * Geändert: 19.12.2026 13:25
+ * Version: 1.12.0
+ * Geändert: 19.12.2026 13:31
  */
 package de.fulland.hoehenfeld
 
@@ -15,6 +15,7 @@ import io.hammerhead.karooext.models.UpdateGraphicConfig
 import io.hammerhead.karooext.models.UserProfile
 import io.hammerhead.karooext.models.ViewConfig
 import timber.log.Timber
+import java.util.concurrent.ConcurrentHashMap
 import java.util.concurrent.Executors
 import java.util.concurrent.TimeUnit
 
@@ -35,6 +36,8 @@ class KomplettseiteDataType(
 
 		@Volatile
 		var schaltwerk: Akkustufe? = null
+
+		val watt = ConcurrentHashMap<Int, Double>()
 
 		@Synchronized
 		fun aendern(aenderung: SeitenWerte.() -> SeitenWerte) {
@@ -65,6 +68,9 @@ class KomplettseiteDataType(
 						axsTeile = AkkuTeile.mitSchaltwerk(AkkuTeile.axs(speicher.geraete, jetzt), speicher.schaltwerk),
 						radarAkku = AkkuTeile.radar(speicher.geraete, jetzt),
 						aus = Verbindungen.aus(jetzt),
+						watt = speicher.watt[Einstellungen.wattSekunden(context)],
+						wattSekunden = Einstellungen.wattSekunden(context),
+						kalorien = Verpflegungsstand.kalorien?.toInt(),
 						getrennt = Verbindungen.getrennt(jetzt),
 						pause = Verpflegungsstand.anzeige(context, speicher.werte.fahrzeit, jetzt),
 						// Nur die Anzeige zählt, sonst würde jede Sekunde neu gezeichnet
@@ -90,12 +96,11 @@ class KomplettseiteDataType(
 	}
 
 	private fun abonnieren(speicher: Speicher): List<String> {
-		return listOf(
+		return karooSystem.leistung { sekunden, watt -> if (watt == null) speicher.watt.remove(sekunden) else speicher.watt[sekunden] = watt } + listOf(
 			karooSystem.wert(DataType.Type.SMOOTHED_3S_AVERAGE_SPEED, DataType.Field.SMOOTHED_3S_AVERAGE_SPEED) { speicher.aendern { copy(geschwindigkeit = it) } },
 			karooSystem.wert(DataType.Type.AVERAGE_SPEED, DataType.Field.AVERAGE_SPEED) { speicher.aendern { copy(schnitt = it) } },
 			karooSystem.wert(DataType.Type.DISTANCE, DataType.Field.DISTANCE) { speicher.aendern { copy(strecke = it) } },
 			karooSystem.wert(DataType.Type.DISTANCE_TO_DESTINATION, DataType.Field.DISTANCE_TO_DESTINATION) { speicher.aendern { copy(restStrecke = it) } },
-			karooSystem.wert(DataType.Type.SMOOTHED_10S_AVERAGE_POWER, DataType.Field.SMOOTHED_10S_AVERAGE_POWER) { speicher.aendern { copy(watt = it) } },
 			karooSystem.wert(DataType.Type.NORMALIZED_POWER, DataType.Field.NORMALIZED_POWER) { speicher.aendern { copy(np = it) } },
 			karooSystem.wert(DataType.Type.CADENCE, DataType.Field.CADENCE) { speicher.aendern { copy(kadenz = it) } },
 			karooSystem.wert(DataType.Type.AVERAGE_CADENCE, DataType.Field.AVERAGE_CADENCE) { speicher.aendern { copy(schnittKadenz = it) } },

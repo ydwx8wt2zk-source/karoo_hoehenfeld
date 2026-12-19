@@ -1,7 +1,7 @@
 /*
  * Datei: Einstellungen.kt
- * Version: 1.6.0
- * Geändert: 19.12.2026 13:11
+ * Version: 1.7.0
+ * Geändert: 19.12.2026 13:31
  */
 package de.fulland.hoehenfeld
 
@@ -22,6 +22,8 @@ object Einstellungen {
 	private const val ABBIEGETON = "abbiegeton"
 	private const val BERGWARNUNG = "bergwarnung"
 	private const val TRENNHINWEIS = "trennhinweis"
+	private const val WATT_SEKUNDEN = "watt_sekunden"
+	val WATT_STUFEN = listOf(3, 10, 30)
 	private const val ZUHAUSE = "zuhause"
 	private const val REICHWEITE = "profil_reichweite"
 
@@ -67,6 +69,12 @@ object Einstellungen {
 
 	fun trennhinweisSetzen(context: Context, an: Boolean) {
 		speicher(context).edit().putBoolean(TRENNHINWEIS, an).apply()
+	}
+
+	fun wattSekunden(context: Context): Int = speicher(context).getInt(WATT_SEKUNDEN, 10).takeIf { it in WATT_STUFEN } ?: 10
+
+	fun wattSekundenSetzen(context: Context, sekunden: Int) {
+		speicher(context).edit().putInt(WATT_SEKUNDEN, sekunden).apply()
 	}
 
 	fun zuhause(context: Context): Pair<Double, Double>? {

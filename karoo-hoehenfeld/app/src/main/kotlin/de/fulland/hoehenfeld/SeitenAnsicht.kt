@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsicht.kt
- * Version: 1.11.0
- * Geändert: 19.12.2026 13:25
+ * Version: 1.12.0
+ * Geändert: 19.12.2026 13:31
  */
 package de.fulland.hoehenfeld
 
@@ -92,6 +92,16 @@ object SeitenAnsicht {
 			views.setInt(symbol, "setColorFilter", normal.schrift)
 		}
 
+		views.setTextViewText(R.id.titel_watt, context.getString(R.string.titel_watt, werte.wattSekunden))
+
+		// Verbrauch der ganzen Fahrt unter dem Timer
+		views.setViewVisibility(R.id.kcal_pause, if (werte.kalorien == null) View.GONE else View.VISIBLE)
+		if (werte.kalorien != null) {
+			views.setTextViewText(R.id.kcal_pause, "${werte.kalorien} kcal")
+			views.setTextColor(R.id.kcal_pause, (SeitenFarben.pause(pause) ?: normal).schrift)
+			views.setTextViewTextSize(R.id.kcal_pause, TypedValue.COMPLEX_UNIT_PX, 18f * faktor)
+		}
+
 		val punkte = Gangpunkte.zeichnen(werte.gang.takeIf { Bereich.SCHALTUNG !in werte.getrennt && Bereich.SCHALTUNG !in werte.aus }, werte.gangMax, nacht, faktor)
 		views.setViewVisibility(R.id.punkte_gang, if (punkte == null) View.GONE else View.VISIBLE)
 		if (punkte != null) views.setImageViewBitmap(R.id.punkte_gang, punkte)
@@ -165,7 +175,7 @@ object SeitenAnsicht {
 		return listOf(
 			Zelle(R.id.zelle_strecke, R.id.icon_strecke, R.id.titel_strecke, R.id.wert_strecke, R.id.extra_strecke, context.getString(R.string.titel_strecke), Format.kilometer(w.strecke), "Rest ${Format.kilometer(w.restStrecke)}", null, 224f, 20f, 62f),
 			Zelle(R.id.zelle_schnitt, R.id.icon_schnitt, R.id.titel_schnitt, R.id.wert_schnitt, R.id.extra_schnitt, context.getString(R.string.titel_schnitt), Format.dezimal(w.schnitt?.times(3.6)), "Max ${Format.dezimal(w.maximum?.times(3.6))}", null, 224f, 20f, 62f),
-			Zelle(R.id.zelle_watt, R.id.icon_watt, R.id.titel_watt, R.id.wert_watt, R.id.extra_watt, context.getString(R.string.titel_watt), Format.ganz(w.watt), "NP ${Format.ganz(w.np)}", SeitenFarben.zone(w.watt?.roundToInt(), w.wattZonen), 144f, 20f, 62f),
+			Zelle(R.id.zelle_watt, R.id.icon_watt, R.id.titel_watt, R.id.wert_watt, R.id.extra_watt, context.getString(R.string.titel_watt, w.wattSekunden), Format.ganz(w.watt), "NP ${Format.ganz(w.np)}", SeitenFarben.zone(w.watt?.roundToInt(), w.wattZonen), 144f, 20f, 62f),
 			Zelle(R.id.zelle_kadenz, R.id.icon_kadenz, R.id.titel_kadenz, R.id.wert_kadenz, R.id.extra_kadenz, context.getString(R.string.titel_kadenz), Format.ganz(w.kadenz), "Ø ${Format.ganz(w.schnittKadenz)}", null, 144f, 20f, 62f),
 			Zelle(R.id.zelle_puls, R.id.icon_puls, R.id.titel_puls, R.id.wert_puls, R.id.extra_puls, context.getString(R.string.titel_puls), Format.ganz(w.puls), "Ø ${Format.ganz(w.schnittPuls)}", SeitenFarben.zone(w.puls?.roundToInt(), w.pulsZonen), 144f, 20f, 62f),
 			Zelle(R.id.zelle_anstieg, R.id.icon_anstieg, R.id.titel_anstieg, R.id.wert_anstieg, null, context.getString(R.string.titel_anstieg), Format.ganz(w.anstieg), null, null, 108f, 17f, 46f),
