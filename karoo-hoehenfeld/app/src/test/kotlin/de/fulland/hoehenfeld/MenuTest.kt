@@ -1,7 +1,7 @@
 /*
  * Datei: MenuTest.kt
  * Version: 1.0.0
- * Geändert: 19.12.2026 17:59
+ * Geändert: 19.12.2026 18:02
  */
 package de.fulland.hoehenfeld
 
@@ -13,11 +13,13 @@ import android.widget.TextView
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
+import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.Robolectric
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.RuntimeEnvironment
+import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
 import org.robolectric.annotation.GraphicsMode
 import java.io.File
@@ -26,6 +28,12 @@ import java.io.File
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
 @Config(sdk = [32], qualifiers = "de-rDE-w256dp-h427dp-300dpi")
 class MenuTest {
+	// Im Test gibt es keinen Dienst des Karoo, die Verbindung kommt nie zustande
+	@Before
+	fun ohneKaroo() {
+		shadowOf(RuntimeEnvironment.getApplication()).declareActionUnbindable("KarooSystem")
+	}
+
 	private fun speichern(name: String, ansicht: View) {
 		ansicht.measure(View.MeasureSpec.makeMeasureSpec(480, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(800, View.MeasureSpec.EXACTLY))
 		ansicht.layout(0, 0, 480, 800)
