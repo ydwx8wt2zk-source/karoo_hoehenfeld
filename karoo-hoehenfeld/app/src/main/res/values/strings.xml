@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: strings.xml
-	Version: 1.21.0
-	Geändert: 19.12.2026 14:02
+	Version: 1.22.0
+	Geändert: 19.12.2026 14:18
 -->
 <resources>
 	<string name="app_name">KarooApp</string>
@@ -74,8 +74,14 @@
 	<string name="gruppe_aus">Name und Gruppencode eintragen. Jeder in der Gruppe braucht sein Handy mit Internet. Mit jeder Nachricht wird dein Standort an die Gruppe gesendet. Kein Ersatz für den Notruf.</string>
 	<string name="gruppe_an">Eingerichtet. Die Nachrichten findest du im Schnellzugriff.</string>
 	<string name="gruppe_laeuft">Prüfe die Verbindung …</string>
-	<string name="medien_titel">Musik-Player des Karoo (Test)</string>
-	<string name="medien_info">Musik am iPhone starten, dann den Test antippen und das Ergebnis fotografieren.</string>
-	<string name="medien_knopf">Test starten</string>
-	<string name="medien_lauter">Lauter</string>
+	<string name="musik_leiser">Leiser</string>
+	<string name="musik_lauter">Lauter</string>
+	<string name="handy_titel">iPhone-Lautstärke</string>
+	<string name="handy_koppeln">iPhone koppeln</string>
+	<string name="handy_trennen">Kopplung entfernen</string>
+	<string name="handy_aus">Nicht gekoppelt. Musik am iPhone starten, dann hier koppeln.</string>
+	<string name="handy_an">Gekoppelt. Die Tasten stehen auf der Musikseite.</string>
+	<string name="handy_geloescht">Entfernt. Lösche den Karoo auch am iPhone unter Einstellungen → Bluetooth.</string>
+	<string name="handy_verboten">Ohne die Berechtigung „Geräte in der Nähe“ geht es nicht.</string>
+	<string name="handy_start">Einen Moment …</string>
 </resources>

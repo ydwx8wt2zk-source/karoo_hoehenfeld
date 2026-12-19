@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
- * Version: 1.21.0
- * Geändert: 19.12.2026 13:48
+ * Version: 1.22.0
+ * Geändert: 19.12.2026 14:18
  */
 package de.fulland.hoehenfeld
 
@@ -437,7 +437,8 @@ class SeitenAnsichtTest {
 		geraeteBild("v4", getrennteZeilen, 85.0, false)
 		speichern("s3", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, false, schnell = SchnellStand(false, true, gruppe = true, nachrichten = true), schnellKlicks = SchnellReceiver.klicks(context)), 480, 726)
 		speichern("s4", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, true, schnell = SchnellStand(false, true, gruppe = true, nachrichten = true, bestaetigen = true, ziel = "Peter")), 480, 726)
-		speichern("a0", MusikAnsicht.bauen(context, 480, 742, musik, 0, false), 480, 742)
+		speichern("a0", MusikAnsicht.bauen(context, 480, 742, musik, 0, false, laut = true), 480, 742)
+		speichern("a5", MusikAnsicht.bauen(context, 480, 742, musik, 0, true, laut = false), 480, 742)
 	}
 
 	private fun musikBild(name: String, stand: MusikStand, nacht: Boolean, hoehe: Int = 742) {

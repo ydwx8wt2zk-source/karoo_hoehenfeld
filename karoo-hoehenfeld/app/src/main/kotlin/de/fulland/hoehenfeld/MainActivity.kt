@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.13.0
- * Geändert: 19.12.2026 14:02
+ * Version: 1.14.0
+ * Geändert: 19.12.2026 14:18
  */
 package de.fulland.hoehenfeld
 
@@ -14,13 +14,16 @@ import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
 import android.view.View
+import android.view.WindowManager
 import android.widget.Button
 import android.widget.EditText
+import android.widget.ScrollView
 import android.widget.SeekBar
 import android.widget.Switch
 import android.widget.TextView
 import io.hammerhead.karooext.KarooSystemService
 import io.hammerhead.karooext.models.OnLocationChanged
+import io.hammerhead.karooext.models.RequestBluetooth
 
 class MainActivity : Activity() {
 	private val karooSystem by lazy { KarooSystemService(this) }
@@ -48,7 +51,7 @@ class MainActivity : Activity() {
 		schalter(R.id.abbiegeton, Einstellungen.abbiegeton(this)) { Einstellungen.abbiegetonSetzen(this, it) }
 		findViewById<Button>(R.id.spotify_knopf).setOnClickListener { spotify() }
 		findViewById<Button>(R.id.zuhause_knopf).setOnClickListener { zuhause() }
-		findViewById<Button>(R.id.medien_knopf).setOnClickListener { medientest() }
+		findViewById<Button>(R.id.handy_knopf).setOnClickListener { handy() }
 		gruppe()
 		karooSystem.connect()
 		anzeigen()
@@ -72,6 +75,7 @@ class MainActivity : Activity() {
 	}
 
 	override fun onDestroy() {
+		Handy.abbrechen()
 		karooSystem.disconnect()
 		super.onDestroy()
 	}
@@ -117,35 +121,58 @@ class MainActivity : Activity() {
 		}
 	}
 
-	private fun medientest() {
-		Thread {
-			val bericht = try {
-				Medientest.bericht(this)
-			} catch (e: RuntimeException) {
-				"Test fehlgeschlagen: ${e.message}"
+	private fun handy() {
+		when {
+			Handy.eingerichtet(this) -> {
+				Handy.entfernen(this)
+				anzeigen()
+				handyStand(getString(R.string.handy_geloescht))
 			}
-			runOnUiThread {
-				if (!isDestroyed) medienErgebnis(bericht)
-			}
-		}.start()
+			!Handy.erlaubt(this) -> requestPermissions(Handy.RECHTE, 1)
+			else -> handyKoppeln()
+		}
 	}
 
-	private fun medienErgebnis(text: String) {
-		val fenster = AlertDialog.Builder(this)
-			.setTitle(R.string.medien_titel)
-			.setMessage(text)
-			.setPositiveButton(R.string.schliessen, null)
-			.setNegativeButton(R.string.medien_lauter, null)
-			.show()
-		val inhalt = fenster.findViewById<TextView>(android.R.id.message)
-		inhalt?.textSize = 12f
-		// Das Fenster bleibt beim Antippen offen, damit mehrere Versuche möglich sind
-		fenster.getButton(AlertDialog.BUTTON_NEGATIVE).setOnClickListener {
-			Thread {
-				val ergebnis = Medientest.lauter(this)
-				runOnUiThread { inhalt?.text = "$ergebnis\n\n$text" }
-			}.start()
+	override fun onRequestPermissionsResult(requestCode: Int, permissions: Array<String>, grantResults: IntArray) {
+		super.onRequestPermissionsResult(requestCode, permissions, grantResults)
+		if (Handy.erlaubt(this)) handyKoppeln() else handyStand(getString(R.string.handy_verboten))
+	}
+
+	// Jeder Schritt erscheint in einem Fenster, damit klar ist, woran es hängt
+	private fun handyKoppeln() {
+		val text = TextView(this).apply {
+			setPadding(40, 20, 40, 20)
+			textSize = 15f
+			setText(R.string.handy_start)
 		}
+		val rolle = ScrollView(this).apply { addView(text) }
+		val fenster = AlertDialog.Builder(this)
+			.setTitle(R.string.handy_titel)
+			.setView(rolle)
+			.setPositiveButton(R.string.schliessen, null)
+			.setOnDismissListener { if (!isDestroyed) Handy.abbrechen() }
+			.show()
+		fenster.setCanceledOnTouchOutside(false)
+		window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
+		// Der Karoo schaltet Bluetooth für Apps erst auf Anfrage frei
+		karooSystem.dispatch(RequestBluetooth(Handy.KENNUNG))
+		uhr.postDelayed({
+			if (isDestroyed || !fenster.isShowing) return@postDelayed
+			Handy.koppeln(this) { zeile, fertig ->
+				if (!isDestroyed) {
+					text.append("\n\n$zeile")
+					rolle.post { rolle.fullScroll(View.FOCUS_DOWN) }
+					if (fertig) {
+						window.clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
+						anzeigen()
+					}
+				}
+			}
+		}, 2_000)
+	}
+
+	private fun handyStand(text: String) {
+		findViewById<TextView>(R.id.handy_stand).text = text
 	}
 
 	private fun spotify() {
@@ -240,6 +267,9 @@ class MainActivity : Activity() {
 		val angemeldet = SpotifyZugang.angemeldet(this)
 		spotifyStand(getString(if (angemeldet) R.string.spotify_an else R.string.spotify_aus))
 		findViewById<Button>(R.id.spotify_knopf).setText(if (angemeldet) R.string.spotify_abmelden else R.string.spotify_anmelden)
+		val handy = Handy.eingerichtet(this)
+		handyStand(getString(if (handy) R.string.handy_an else R.string.handy_aus))
+		findViewById<Button>(R.id.handy_knopf).setText(if (handy) R.string.handy_trennen else R.string.handy_koppeln)
 	}
 
 	private fun minuten(id: Int, wert: Int) {
