@@ -1,7 +1,7 @@
 /*
  * Datei: KomplettseiteDataType.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 07:43
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 08:01
  */
 package de.fulland.hoehenfeld
 
@@ -59,7 +59,7 @@ class KomplettseiteDataType(
 				val stand = werte to istNacht(context)
 				if (stand != letzterStand) {
 					emitter.updateView(
-						SeitenAnsicht.bauen(context.packageName, config.viewSize.first, config.viewSize.second, stand.first, stand.second),
+						SeitenAnsicht.bauen(context, config.viewSize.first, config.viewSize.second, stand.first, stand.second),
 					)
 					letzterStand = stand
 				}
@@ -80,7 +80,7 @@ class KomplettseiteDataType(
 			wert(DataType.Type.AVERAGE_SPEED, DataType.Field.AVERAGE_SPEED) { speicher.aendern { copy(schnitt = it) } },
 			wert(DataType.Type.DISTANCE, DataType.Field.DISTANCE) { speicher.aendern { copy(strecke = it) } },
 			wert(DataType.Type.DISTANCE_TO_DESTINATION, DataType.Field.DISTANCE_TO_DESTINATION) { speicher.aendern { copy(restStrecke = it) } },
-			wert(DataType.Type.SMOOTHED_3S_AVERAGE_POWER, DataType.Field.SMOOTHED_3S_AVERAGE_POWER) { speicher.aendern { copy(watt = it) } },
+			wert(DataType.Type.SMOOTHED_10S_AVERAGE_POWER, DataType.Field.SMOOTHED_10S_AVERAGE_POWER) { speicher.aendern { copy(watt = it) } },
 			wert(DataType.Type.NORMALIZED_POWER, DataType.Field.NORMALIZED_POWER) { speicher.aendern { copy(np = it) } },
 			wert(DataType.Type.CADENCE, DataType.Field.CADENCE) { speicher.aendern { copy(kadenz = it) } },
 			wert(DataType.Type.AVERAGE_CADENCE, DataType.Field.AVERAGE_CADENCE) { speicher.aendern { copy(schnittKadenz = it) } },
@@ -89,7 +89,7 @@ class KomplettseiteDataType(
 			wert(DataType.Type.ELEVATION_GAIN, DataType.Field.ELEVATION_GAIN) { speicher.aendern { copy(anstieg = it) } },
 			wert(DataType.Type.PRESSURE_ELEVATION_CORRECTION, DataType.Field.PRESSURE_ELEVATION) { speicher.aendern { copy(hoehe = it) } },
 			wert(DataType.Type.ELEVATION_GRADE, DataType.Field.ELEVATION_GRADE) { speicher.aendern { copy(steigung = it) } },
-			wert(DataType.Type.ELEVATION_REMAINING, DataType.Field.ASCENT_REMAINING) { speicher.aendern { copy(restAnstieg = it) } },
+			wert(DataType.Type.MAX_SPEED, DataType.Field.MAX_SPEED) { speicher.aendern { copy(maximum = it) } },
 			wert(DataType.Type.TEMPERATURE, DataType.Field.TEMPERATURE) { speicher.aendern { copy(temperatur = it) } },
 			wert(DataType.Type.SHIFTING_REAR_GEAR, DataType.Field.SHIFTING_REAR_GEAR) { speicher.aendern { copy(gang = it) } },
 			wert(DataType.Type.ELAPSED_TIME, DataType.Field.ELAPSED_TIME) { speicher.aendern { copy(fahrzeit = it) } },

@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenFarben.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 07:43
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 08:01
  */
 package de.fulland.hoehenfeld
 
@@ -70,9 +70,20 @@ object SeitenFarben {
 		else -> null
 	}
 
-	fun akku(stufe: Akkustufe?): Farbe? = when (stufe) {
-		Akkustufe.TIEF -> ORANGE
-		Akkustufe.LEER -> ROT
-		else -> null
+	// Höhenmeter pro Kilometer über die ganze Fahrt
+	fun climbIndex(wert: Double?): Farbe? = when {
+		wert == null || wert < 5 -> null
+		wert < 10 -> GRUEN
+		wert < 15 -> GELB
+		wert < 20 -> ORANGE
+		else -> ROT
+	}
+
+	// Nur das Symbol wird gefärbt, der Hintergrund bleibt normal
+	fun akkuSymbol(stufe: Akkustufe?, nacht: Boolean): Int = when (stufe) {
+		null -> normal(nacht).schrift
+		Akkustufe.TIEF -> if (nacht) Color.rgb(0xFF, 0x9A, 0x1F) else Color.rgb(0xE0, 0x70, 0x00)
+		Akkustufe.LEER -> if (nacht) Color.rgb(0xFF, 0x5A, 0x4F) else Color.rgb(0xC6, 0x28, 0x28)
+		else -> if (nacht) Color.rgb(0x35, 0xC4, 0x6A) else Color.rgb(0x15, 0x80, 0x3D)
 	}
 }

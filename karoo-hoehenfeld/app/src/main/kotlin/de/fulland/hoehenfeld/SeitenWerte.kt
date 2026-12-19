@@ -1,16 +1,18 @@
 /*
  * Datei: SeitenWerte.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 07:43
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 08:01
  */
 package de.fulland.hoehenfeld
 
-enum class Akkustufe(val text: String) {
-	VOLL("Voll"),
-	GUT("Gut"),
-	OK("OK"),
-	TIEF("Tief"),
-	LEER("Leer"),
+import kotlin.math.roundToLong
+
+enum class Akkustufe(val text: String, val symbol: Int) {
+	VOLL("Voll", R.drawable.ic_akku_4),
+	GUT("Gut", R.drawable.ic_akku_3),
+	OK("OK", R.drawable.ic_akku_2),
+	TIEF("Tief", R.drawable.ic_akku_1),
+	LEER("Leer", R.drawable.ic_akku_0),
 	;
 
 	companion object {
@@ -39,7 +41,7 @@ data class SeitenWerte(
 	val anstieg: Double? = null,
 	val hoehe: Double? = null,
 	val steigung: Double? = null,
-	val restAnstieg: Double? = null,
+	val maximum: Double? = null,
 	val temperatur: Double? = null,
 	val gang: Double? = null,
 	val schaltwerkAkku: Double? = null,
@@ -49,6 +51,13 @@ data class SeitenWerte(
 	val pulsZonen: List<Int> = emptyList(),
 	val wattZonen: List<Int> = emptyList(),
 ) {
+	// Höhenmeter pro Kilometer, erst ab 1 km aussagekräftig
+	val climbIndex: Double?
+		get() {
+			val meter = strecke?.takeIf { it >= 1000 } ?: return null
+			return anstieg?.let { (it / (meter / 1000) * 10).roundToLong() / 10.0 }
+		}
+
 	companion object {
 		// Beispielwerte für die Seitenbearbeitung auf dem Karoo
 		val VORSCHAU = SeitenWerte(
@@ -69,7 +78,7 @@ data class SeitenWerte(
 			anstieg = 312.0,
 			hoehe = 148.0,
 			steigung = 0.8,
-			restAnstieg = 640.0,
+			maximum = 48.3 / 3.6,
 			temperatur = 19.0,
 			gang = 8.0,
 			schaltwerkAkku = 1.0,

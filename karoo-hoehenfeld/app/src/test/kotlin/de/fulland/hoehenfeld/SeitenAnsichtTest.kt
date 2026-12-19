@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 07:43
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 08:01
  */
 package de.fulland.hoehenfeld
 
@@ -27,7 +27,7 @@ class SeitenAnsichtTest {
 	private val anstieg = SeitenWerte.VORSCHAU.copy(
 		geschwindigkeit = 14.2 / 3.6, windrichtung = 200.0, gegenwind = 18.0, wind = 21.0, boeen = 34.0,
 		strecke = 118_400.0, restStrecke = 117_100.0, watt = 285.0, puls = 168.0, anstieg = 1846.0, hoehe = 1612.0,
-		steigung = 8.4, restAnstieg = 2106.0, temperatur = 31.0, gang = 3.0, schaltwerkAkku = 3.0, fahrzeit = 8_030_000.0,
+		steigung = 8.4, temperatur = 31.0, gang = 3.0, schaltwerkAkku = 3.0, fahrzeit = 8_030_000.0,
 	)
 	private val abfahrt = SeitenWerte.VORSCHAU.copy(
 		geschwindigkeit = 102.3 / 3.6, windrichtung = 98.0, gegenwind = 1.0, wind = 9.0, boeen = 15.0,
@@ -50,7 +50,10 @@ class SeitenAnsichtTest {
 		assertEquals(SeitenFarben.zone(500, listOf(1, 2, 3, 4, 5)), SeitenFarben.wind(15))
 		assertEquals(Akkustufe.LEER, Akkustufe.ausStatus(4.0))
 		assertNull(Akkustufe.ausStatus(5.0))
-		assertEquals("0,0", Format.komma(-0.04))
+		assertEquals("7.3", Format.dezimal(SeitenWerte.VORSCHAU.climbIndex))
+		assertNull(SeitenWerte(strecke = 900.0, anstieg = 50.0).climbIndex)
+		assertEquals(0.0, SeitenWerte(strecke = 5000.0, anstieg = 0.0).climbIndex)
+		assertEquals("0.0", Format.dezimal(-0.04))
 	}
 
 	@Test
@@ -71,7 +74,7 @@ class SeitenAnsichtTest {
 	private fun bild(name: String, werte: SeitenWerte, nacht: Boolean) {
 		val context = RuntimeEnvironment.getApplication()
 		val eltern = FrameLayout(context)
-		val view = SeitenAnsicht.bauen(context.packageName, 480, 726, werte, nacht).apply(context, eltern)
+		val view = SeitenAnsicht.bauen(context, 480, 726, werte, nacht).apply(context, eltern)
 		eltern.addView(view)
 		eltern.measure(
 			View.MeasureSpec.makeMeasureSpec(480, View.MeasureSpec.EXACTLY),

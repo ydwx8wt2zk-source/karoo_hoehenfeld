@@ -1,7 +1,7 @@
 /*
  * Datei: HoehenKombiDataType.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 06:35
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 08:01
  */
 package de.fulland.hoehenfeld
 
@@ -124,7 +124,7 @@ class HoehenKombiDataType(
 
 	private fun formatGrade(value: Double?): String {
 		val rounded = value?.takeIf { it.isFinite() }?.let { (it * 10).roundToLong() / 10.0 } ?: return NO_VALUE
-		return String.format(Locale.getDefault(), "%.1f", rounded)
+		return String.format(Locale.ROOT, "%.1f", rounded)
 	}
 
 	private companion object {

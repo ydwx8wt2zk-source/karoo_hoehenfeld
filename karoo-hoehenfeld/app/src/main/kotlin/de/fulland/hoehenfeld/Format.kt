@@ -1,7 +1,7 @@
 /*
  * Datei: Format.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 07:43
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 08:01
  */
 package de.fulland.hoehenfeld
 
@@ -15,12 +15,12 @@ object Format {
 		return endlich(wert)?.roundToLong()?.toString()?.replace('-', '−') ?: LEER
 	}
 
-	fun komma(wert: Double?): String {
+	fun dezimal(wert: Double?): String {
 		val gerundet = endlich(wert)?.let { (it * 10).roundToLong() / 10.0 } ?: return LEER
-		return String.format(Locale.getDefault(), "%.1f", gerundet).replace('-', '−')
+		return String.format(Locale.ROOT, "%.1f", gerundet).replace('-', '−')
 	}
 
-	fun kilometer(meter: Double?): String = komma(meter?.div(1000))
+	fun kilometer(meter: Double?): String = dezimal(meter?.div(1000))
 
 	private fun endlich(wert: Double?): Double? = wert?.takeIf { it.isFinite() }
 }

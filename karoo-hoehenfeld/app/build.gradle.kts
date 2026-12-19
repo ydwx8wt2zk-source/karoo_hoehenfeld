@@ -1,7 +1,7 @@
 /*
  * Datei: build.gradle.kts
- * Version: 1.1.0
- * Geändert: 19.12.2026 07:43
+ * Version: 1.2.0
+ * Geändert: 19.12.2026 08:01
  */
 plugins {
 	id("com.android.application")
@@ -19,7 +19,7 @@ android {
 		minSdk = 23
 		targetSdk = 34
 		versionCode = buildNumber
-		versionName = "1.1.$buildNumber"
+		versionName = "1.2.$buildNumber"
 	}
 
 	// Fester Schlüssel, damit Updates über die installierte App passen

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: field_komplettseite.xml
-	Version: 1.0.0
-	Geändert: 19.12.2026 07:43
+	Version: 1.1.0
+	Geändert: 19.12.2026 08:01
 -->
 <LinearLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -24,7 +24,7 @@
 		android:layout_width="match_parent"
 		android:layout_height="0dp"
 		android:layout_marginTop="1dp"
-		android:layout_weight="124"
+		android:layout_weight="148"
 		android:baselineAligned="false"
 		android:orientation="horizontal">
 
@@ -69,49 +69,14 @@
 				android:maxLines="1"
 				android:textSize="28dp"
 				android:textStyle="bold" />
-		</LinearLayout>
-
-		<LinearLayout
-			android:id="@+id/zelle_rest_km"
-			android:layout_width="0dp"
-			android:layout_height="match_parent"
-			android:layout_marginStart="1dp"
-			android:layout_weight="1"
-			android:gravity="center"
-			android:orientation="vertical">
-
-			<LinearLayout
-				android:layout_width="wrap_content"
-				android:layout_height="wrap_content"
-				android:gravity="center"
-				android:orientation="horizontal">
-
-				<ImageView
-					android:id="@+id/icon_rest_km"
-					android:layout_width="12dp"
-					android:layout_height="12dp"
-					android:importantForAccessibility="no"
-					android:src="@drawable/ic_flag" />
-
-				<TextView
-					android:id="@+id/titel_rest_km"
-					android:layout_width="wrap_content"
-					android:layout_height="wrap_content"
-					android:layout_marginStart="2dp"
-					android:includeFontPadding="false"
-					android:maxLines="1"
-					android:text="@string/titel_rest_km"
-					android:textSize="10dp" />
-			</LinearLayout>
 
 			<TextView
-				android:id="@+id/wert_rest_km"
+				android:id="@+id/extra_strecke"
 				android:layout_width="wrap_content"
 				android:layout_height="wrap_content"
 				android:includeFontPadding="false"
 				android:maxLines="1"
-				android:textSize="28dp"
-				android:textStyle="bold" />
+				android:textSize="12dp" />
 		</LinearLayout>
 
 		<LinearLayout
@@ -155,6 +120,14 @@
 				android:maxLines="1"
 				android:textSize="28dp"
 				android:textStyle="bold" />
+
+			<TextView
+				android:id="@+id/extra_schnitt"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:includeFontPadding="false"
+				android:maxLines="1"
+				android:textSize="12dp" />
 		</LinearLayout>
 	</LinearLayout>
 
@@ -162,7 +135,7 @@
 		android:layout_width="match_parent"
 		android:layout_height="0dp"
 		android:layout_marginTop="1dp"
-		android:layout_weight="154"
+		android:layout_weight="148"
 		android:baselineAligned="false"
 		android:orientation="horizontal">
 
@@ -324,7 +297,7 @@
 		android:layout_width="match_parent"
 		android:layout_height="0dp"
 		android:layout_marginTop="1dp"
-		android:layout_weight="124"
+		android:layout_weight="115"
 		android:baselineAligned="false"
 		android:orientation="horizontal">
 
@@ -363,49 +336,6 @@
 
 			<TextView
 				android:id="@+id/wert_anstieg"
-				android:layout_width="wrap_content"
-				android:layout_height="wrap_content"
-				android:includeFontPadding="false"
-				android:maxLines="1"
-				android:textSize="28dp"
-				android:textStyle="bold" />
-		</LinearLayout>
-
-		<LinearLayout
-			android:id="@+id/zelle_rest_hm"
-			android:layout_width="0dp"
-			android:layout_height="match_parent"
-			android:layout_marginStart="1dp"
-			android:layout_weight="1"
-			android:gravity="center"
-			android:orientation="vertical">
-
-			<LinearLayout
-				android:layout_width="wrap_content"
-				android:layout_height="wrap_content"
-				android:gravity="center"
-				android:orientation="horizontal">
-
-				<ImageView
-					android:id="@+id/icon_rest_hm"
-					android:layout_width="9dp"
-					android:layout_height="9dp"
-					android:importantForAccessibility="no"
-					android:src="@drawable/ic_flag" />
-
-				<TextView
-					android:id="@+id/titel_rest_hm"
-					android:layout_width="wrap_content"
-					android:layout_height="wrap_content"
-					android:layout_marginStart="2dp"
-					android:includeFontPadding="false"
-					android:maxLines="1"
-					android:text="@string/titel_rest_hm"
-					android:textSize="10dp" />
-			</LinearLayout>
-
-			<TextView
-				android:id="@+id/wert_rest_hm"
 				android:layout_width="wrap_content"
 				android:layout_height="wrap_content"
 				android:includeFontPadding="false"
@@ -499,21 +429,107 @@
 				android:textSize="28dp"
 				android:textStyle="bold" />
 		</LinearLayout>
+
+		<LinearLayout
+			android:id="@+id/zelle_climb"
+			android:layout_width="0dp"
+			android:layout_height="match_parent"
+			android:layout_marginStart="1dp"
+			android:layout_weight="1"
+			android:gravity="center"
+			android:orientation="vertical">
+
+			<LinearLayout
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:gravity="center"
+				android:orientation="horizontal">
+
+				<ImageView
+					android:id="@+id/icon_climb"
+					android:layout_width="9dp"
+					android:layout_height="9dp"
+					android:importantForAccessibility="no"
+					android:src="@drawable/ic_stairs_up" />
+
+				<TextView
+					android:id="@+id/titel_climb"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:layout_marginStart="2dp"
+					android:includeFontPadding="false"
+					android:maxLines="1"
+					android:text="@string/titel_climb"
+					android:textSize="10dp" />
+			</LinearLayout>
+
+			<TextView
+				android:id="@+id/wert_climb"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:includeFontPadding="false"
+				android:maxLines="1"
+				android:textSize="28dp"
+				android:textStyle="bold" />
+		</LinearLayout>
 	</LinearLayout>
 
 	<LinearLayout
 		android:layout_width="match_parent"
 		android:layout_height="0dp"
 		android:layout_marginTop="1dp"
-		android:layout_weight="124"
+		android:layout_weight="115"
 		android:baselineAligned="false"
 		android:orientation="horizontal">
+
+		<LinearLayout
+			android:id="@+id/zelle_pause"
+			android:layout_width="0dp"
+			android:layout_height="match_parent"
+			android:layout_marginStart="0dp"
+			android:layout_weight="1"
+			android:gravity="center"
+			android:orientation="vertical">
+
+			<LinearLayout
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:gravity="center"
+				android:orientation="horizontal">
+
+				<ImageView
+					android:id="@+id/icon_pause"
+					android:layout_width="9dp"
+					android:layout_height="9dp"
+					android:importantForAccessibility="no"
+					android:src="@drawable/ic_bottle" />
+
+				<TextView
+					android:id="@+id/titel_pause"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:layout_marginStart="2dp"
+					android:includeFontPadding="false"
+					android:maxLines="1"
+					android:text="@string/titel_pause"
+					android:textSize="10dp" />
+			</LinearLayout>
+
+			<TextView
+				android:id="@+id/wert_pause"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:includeFontPadding="false"
+				android:maxLines="1"
+				android:textSize="28dp"
+				android:textStyle="bold" />
+		</LinearLayout>
 
 		<LinearLayout
 			android:id="@+id/zelle_temperatur"
 			android:layout_width="0dp"
 			android:layout_height="match_parent"
-			android:layout_marginStart="0dp"
+			android:layout_marginStart="1dp"
 			android:layout_weight="1"
 			android:gravity="center"
 			android:orientation="vertical">
@@ -604,29 +620,21 @@
 			android:gravity="center"
 			android:orientation="vertical">
 
-			<LinearLayout
+			<TextView
+				android:id="@+id/titel_schaltwerk"
 				android:layout_width="wrap_content"
 				android:layout_height="wrap_content"
-				android:gravity="center"
-				android:orientation="horizontal">
+				android:includeFontPadding="false"
+				android:maxLines="1"
+				android:text="@string/titel_schaltwerk"
+				android:textSize="9dp" />
 
-				<ImageView
-					android:id="@+id/icon_schaltwerk"
-					android:layout_width="9dp"
-					android:layout_height="9dp"
-					android:importantForAccessibility="no"
-					android:src="@drawable/ic_battery_2" />
-
-				<TextView
-					android:id="@+id/titel_schaltwerk"
-					android:layout_width="wrap_content"
-					android:layout_height="wrap_content"
-					android:layout_marginStart="2dp"
-					android:includeFontPadding="false"
-					android:maxLines="1"
-					android:text="@string/titel_schaltwerk"
-					android:textSize="10dp" />
-			</LinearLayout>
+			<ImageView
+				android:id="@+id/icon_schaltwerk"
+				android:layout_width="36dp"
+				android:layout_height="25dp"
+				android:importantForAccessibility="no"
+				android:src="@drawable/ic_akku_aus" />
 
 			<TextView
 				android:id="@+id/wert_schaltwerk"
@@ -634,51 +642,7 @@
 				android:layout_height="wrap_content"
 				android:includeFontPadding="false"
 				android:maxLines="1"
-				android:textSize="28dp"
-				android:textStyle="bold" />
-		</LinearLayout>
-
-		<LinearLayout
-			android:id="@+id/zelle_pause"
-			android:layout_width="0dp"
-			android:layout_height="match_parent"
-			android:layout_marginStart="1dp"
-			android:layout_weight="1"
-			android:gravity="center"
-			android:orientation="vertical">
-
-			<LinearLayout
-				android:layout_width="wrap_content"
-				android:layout_height="wrap_content"
-				android:gravity="center"
-				android:orientation="horizontal">
-
-				<ImageView
-					android:id="@+id/icon_pause"
-					android:layout_width="9dp"
-					android:layout_height="9dp"
-					android:importantForAccessibility="no"
-					android:src="@drawable/ic_bottle" />
-
-				<TextView
-					android:id="@+id/titel_pause"
-					android:layout_width="wrap_content"
-					android:layout_height="wrap_content"
-					android:layout_marginStart="2dp"
-					android:includeFontPadding="false"
-					android:maxLines="1"
-					android:text="@string/titel_pause"
-					android:textSize="10dp" />
-			</LinearLayout>
-
-			<TextView
-				android:id="@+id/wert_pause"
-				android:layout_width="wrap_content"
-				android:layout_height="wrap_content"
-				android:includeFontPadding="false"
-				android:maxLines="1"
-				android:textSize="28dp"
-				android:textStyle="bold" />
+				android:textSize="10dp" />
 		</LinearLayout>
 	</LinearLayout>
 </LinearLayout>

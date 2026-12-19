@@ -1,7 +1,7 @@
 /*
  * Datei: Windkopf.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 07:43
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 08:01
  */
 package de.fulland.hoehenfeld
 
@@ -29,7 +29,7 @@ object Windkopf {
 		val normal = schrift(farbe, Typeface.NORMAL)
 
 		// Geschwindigkeit
-		val tempo = Format.komma(werte.geschwindigkeit?.times(3.6))
+		val tempo = Format.dezimal(werte.geschwindigkeit?.times(3.6))
 		fett.textSize = 140f * s
 		einpassen(fett, tempo, breite - 170f * s)
 		canvas.drawText(tempo, rand, 122f * s, fett)
