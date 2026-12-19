@@ -1,7 +1,7 @@
 /*
  * Datei: Wetter.kt
- * Version: 1.1.0
- * Geändert: 19.12.2026 18:05
+ * Version: 1.2.0
+ * Geändert: 19.12.2026 18:53
  */
 package de.fulland.hoehenfeld
 
@@ -89,6 +89,13 @@ object Wetter {
 		null
 	}
 
+	// Stärke von 0 bis 3 für die nächsten zwölf mal fünf Minuten, null wenn es trocken bleibt
+	fun streifen(punkte: List<Regenpunkt>, jetzt: Long): List<Int>? = (0 until 12).map { kasten ->
+		val mitte = jetzt + kasten * 5 * MINUTE + 5 * MINUTE / 2
+		val menge = punkte.firstOrNull { mitte >= it.zeit && mitte < it.zeit + it.dauer }?.menge ?: 0.0
+		if (menge < NASS) 0 else if (menge < 2.5) 1 else if (menge < 10) 2 else 3
+	}.takeIf { stufen -> stufen.any { it > 0 } }
+
 	// Regen in der nächsten Stunde, kurze Pausen unter 15 Minuten zählen mit
 	fun regen(punkte: List<Regenpunkt>, jetzt: Long): Regenlage? {
 		val kommend = punkte.filter { it.zeit + it.dauer > jetzt }.sortedBy { it.zeit }
@@ -148,6 +155,8 @@ object Wetter {
 
 // Fragt die Dienste ab und entscheidet, welcher Hinweis fällig ist
 class Wetterdienst(private val netz: Netz) {
+	// Wird nach jeder gelungenen Abfrage aufgerufen
+	var neueDaten: (List<Regenpunkt>) -> Unit = {}
 	private var naechsteAbfrage = 0L
 	private var naechsterBericht = 0L
 
@@ -163,8 +172,8 @@ class Wetterdienst(private val netz: Netz) {
 		trocken = 0
 	}
 
-	fun pruefen(jetzt: Long, lat: Double, lng: Double, warnen: Boolean, berichten: Boolean): Wettermeldung? {
-		if (jetzt < naechsteAbfrage || !(warnen || berichten)) return null
+	fun pruefen(jetzt: Long, lat: Double, lng: Double, warnen: Boolean, berichten: Boolean, streifen: Boolean = false): Wettermeldung? {
+		if (jetzt < naechsteAbfrage || !(warnen || berichten || streifen)) return null
 		// Auf etwa einen Kilometer gerundet, genauer muss es kein Dienst wissen
 		val ort = String.format(Locale.ROOT, "%.2f", lat) to String.format(Locale.ROOT, "%.2f", lng)
 		val vorhersage = netz.senden("GET", vorhersageAdresse(ort), KOPF, null).takeIf { it.ok }?.let { Wetter.vorhersage(it.text, jetzt) }
@@ -174,6 +183,7 @@ class Wetterdienst(private val netz: Netz) {
 			naechsteAbfrage = jetzt + FEHLER_MS
 			return null
 		}
+		neueDaten(punkte)
 		val regen = Wetter.regen(punkte, jetzt)
 		naechsteAbfrage = jetzt + if (regen == null) ABSTAND_MS else ABSTAND_MS / 2
 		val warnung = regen.takeIf { neuerRegen(it, jetzt) }?.let(Wetter::warnung)
@@ -221,9 +231,28 @@ class Wetterdienst(private val netz: Netz) {
 	}
 }
 
+// Hält die letzte Regenabfrage für den Streifen auf der Hauptseite bereit
+object Regenstreifen {
+	private const val GUELTIG_MS = 30 * 60_000L
+
+	@Volatile
+	private var daten: Pair<Long, List<Regenpunkt>>? = null
+
+	fun merken(jetzt: Long, punkte: List<Regenpunkt>) {
+		daten = jetzt to punkte
+	}
+
+	fun loeschen() {
+		daten = null
+	}
+
+	// Ohne Empfang gilt die letzte Vorhersage noch eine halbe Stunde
+	fun stufen(jetzt: Long): List<Int>? = daten?.takeIf { jetzt - it.first < GUELTIG_MS }?.let { Wetter.streifen(it.second, jetzt) }
+}
+
 // Läuft während der Fahrt im Hintergrund und blendet die Hinweise auf jeder Seite ein
 class Wetterwaechter(private val context: Context, private val karoo: KarooSystemService) {
-	private val dienst = Wetterdienst(KarooNetz(karoo))
+	private val dienst = Wetterdienst(KarooNetz(karoo)).apply { neueDaten = { Regenstreifen.merken(System.currentTimeMillis(), it) } }
 	private var arbeiter: ScheduledExecutorService? = null
 	private var ortung: String? = null
 
@@ -248,12 +277,13 @@ class Wetterwaechter(private val context: Context, private val karoo: KarooSyste
 		arbeiter = null
 		ortung?.let { karoo.removeConsumer(it) }
 		ortung = null
+		Regenstreifen.loeschen()
 	}
 
 	private fun takt() {
 		try {
 			val (lat, lng) = ort ?: return
-			val meldung = dienst.pruefen(System.currentTimeMillis(), lat, lng, Einstellungen.regenwarnung(context), Einstellungen.wetterbericht(context)) ?: return
+			val meldung = dienst.pruefen(System.currentTimeMillis(), lat, lng, Einstellungen.regenwarnung(context), Einstellungen.wetterbericht(context), Einstellungen.rundinstrumente(context)) ?: return
 			val farbe = if (meldung.gefahr) R.color.warnung else if (meldung.regen) R.color.hinweis_trinken else R.color.hinweis_wetter
 			val dauer = Einstellungen.wetterdauer(context).takeIf { it > 0 }?.times(1_000L)
 			karoo.dispatch(InRideAlert("wetter", meldung.symbol, meldung.titel, meldung.text, dauer, farbe, if (meldung.gefahr) R.color.warnung_schrift else R.color.hinweis_schrift))

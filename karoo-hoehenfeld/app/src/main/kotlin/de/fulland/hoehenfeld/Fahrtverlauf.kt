@@ -1,7 +1,7 @@
 /*
  * Datei: Fahrtverlauf.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 18:05
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 18:53
  */
 package de.fulland.hoehenfeld
 
@@ -14,6 +14,7 @@ import java.util.concurrent.Executors
 import java.util.concurrent.ScheduledExecutorService
 import java.util.concurrent.TimeUnit
 import kotlin.math.abs
+import kotlin.math.roundToInt
 
 // Höhen von links nach rechts, stelle ist die eigene Position von 0 bis 1
 data class Hoehenbild(val hoehen: List<Int>, val stelle: Float)
@@ -28,9 +29,13 @@ object Fahrtverlauf {
 	private val zeiten = Zonenzeit()
 	private val hoehen = ArrayDeque<Int>()
 	private var letzteStrecke: Double? = null
+	private val tempo = Tempoverlauf()
 
 	@Volatile
 	private var watt: Double? = null
+
+	@Volatile
+	private var geschwindigkeit: Double? = null
 
 	@Volatile
 	private var hoehe: Double? = null
@@ -49,6 +54,7 @@ object Fahrtverlauf {
 		zeiten.lesen(speicher(context).getString(ZEITEN, null))
 		consumer = listOf(
 			karooSystem.wert(DataType.Type.SMOOTHED_3S_AVERAGE_POWER, DataType.Field.SMOOTHED_3S_AVERAGE_POWER) { watt = it },
+			karooSystem.wert(DataType.Type.SMOOTHED_3S_AVERAGE_SPEED, DataType.Field.SMOOTHED_3S_AVERAGE_SPEED) { geschwindigkeit = it },
 			karooSystem.wert(DataType.Type.PRESSURE_ELEVATION_CORRECTION, DataType.Field.PRESSURE_ELEVATION) { hoehe = it },
 			karooSystem.wert(DataType.Type.DISTANCE, DataType.Field.DISTANCE, ::strecke),
 			karooSystem.addConsumer { profil: UserProfile -> zonen = profil.powerZones.map { it.max } },
@@ -71,6 +77,7 @@ object Fahrtverlauf {
 		if (zustand is RideState.Idle) {
 			zeiten.loeschen()
 			hoehen.clear()
+			tempo.loeschen()
 			letzteStrecke = null
 		}
 		if (!faehrt) sichern()
@@ -78,12 +85,15 @@ object Fahrtverlauf {
 
 	fun zonenzeit(): List<Int> = zeiten.minuten()
 
+	fun tempo(): List<Int> = tempo.punkte()
+
 	// Letzte zehn Kilometer, die eigene Stelle ist der rechte Rand
 	@Synchronized
 	fun hoehenbild(): Hoehenbild? = hoehen.toList().takeIf { it.size >= 4 }?.let { Hoehenbild(it, 1f) }
 
 	private fun takt() {
 		if (!faehrt) return
+		geschwindigkeit?.let { tempo.zaehlen(it * 3.6) }
 		if (zeiten.zaehlen(watt, zonen) % 30 == 0) sichern()
 	}
 
@@ -106,6 +116,40 @@ object Fahrtverlauf {
 
 	private const val ABSTAND = 250.0
 	private const val PUNKTE = 40
+}
+
+// Tempo der letzten zehn Minuten in km/h, ein Punkt ist das Mittel aus 15 Sekunden. Pausen zählen nicht mit.
+class Tempoverlauf {
+	private val punkte = ArrayDeque<Int>()
+	private var summe = 0.0
+	private var anzahl = 0
+
+	// Einmal pro Sekunde aufrufen
+	@Synchronized
+	fun zaehlen(kmh: Double) {
+		if (!kmh.isFinite()) return
+		summe += kmh
+		if (++anzahl < SEKUNDEN) return
+		punkte += (summe / anzahl).roundToInt()
+		while (punkte.size > PUNKTE) punkte.removeFirst()
+		summe = 0.0
+		anzahl = 0
+	}
+
+	@Synchronized
+	fun punkte(): List<Int> = punkte.toList()
+
+	@Synchronized
+	fun loeschen() {
+		punkte.clear()
+		summe = 0.0
+		anzahl = 0
+	}
+
+	companion object {
+		const val PUNKTE = 40
+		private const val SEKUNDEN = 15
+	}
 }
 
 class Zonenzeit {

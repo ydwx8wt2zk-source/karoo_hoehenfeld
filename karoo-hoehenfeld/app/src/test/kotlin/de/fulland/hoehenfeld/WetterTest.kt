@@ -1,7 +1,7 @@
 /*
  * Datei: WetterTest.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 17:38
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 18:53
  */
 package de.fulland.hoehenfeld
 
@@ -49,6 +49,22 @@ class WetterTest {
 		assertNull(lage(radar(20..40, staerke = 2)))
 		assertEquals("Starker", lage(radar(20..40, staerke = 100))!!.staerke)
 		assertNull(Wetter.radar("""{"detail":"outside"}"""))
+	}
+
+	@Test
+	fun streifen() {
+		fun stufen(text: String, jetzt: Long = start) = Wetter.streifen(Wetter.radar(text)!!, jetzt)
+		assertNull(stufen(radar(null)))
+		assertNull(stufen(radar(70..100)))
+		assertEquals(listOf(0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0), stufen(radar(20..30)))
+		// Fünf Minuten später rückt alles ein Kästchen nach links
+		assertEquals(listOf(0, 0, 0, 2, 2, 2, 0, 0, 0, 0, 0, 0), stufen(radar(20..30, staerke = 50), start + 5 * minute))
+		assertEquals(3, stufen(radar(0..5, staerke = 100))!!.first())
+		Regenstreifen.merken(start, Wetter.radar(radar(20..60))!!)
+		assertEquals(12, Regenstreifen.stufen(start)!!.size)
+		assertNull(Regenstreifen.stufen(start + 31 * minute))
+		Regenstreifen.loeschen()
+		assertNull(Regenstreifen.stufen(start))
 	}
 
 	@Test

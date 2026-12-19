@@ -1,22 +1,28 @@
 /*
  * Datei: SeitenAnsichtTest.kt
- * Version: 1.30.0
- * Geändert: 19.12.2026 18:20
+ * Version: 1.31.0
+ * Geändert: 19.12.2026 18:53
  */
 package de.fulland.hoehenfeld
 
 import android.graphics.Bitmap
 import android.graphics.Canvas
-import android.widget.TextView
-import android.view.ViewGroup
-import android.graphics.Typeface
 import android.graphics.Rect
+import android.graphics.Typeface
+import android.graphics.drawable.BitmapDrawable
 import android.os.Looper
 import android.view.View
+import android.view.ViewGroup
 import android.widget.FrameLayout
+import android.widget.ImageView
 import android.widget.RemoteViews
+import android.widget.TextView
 import io.hammerhead.karooext.models.BatteryStatus
 import io.hammerhead.karooext.models.SavedDevices
+import java.io.File
+import java.text.SimpleDateFormat
+import java.util.Locale
+import java.util.TimeZone
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
@@ -27,10 +33,6 @@ import org.robolectric.RuntimeEnvironment
 import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
 import org.robolectric.annotation.GraphicsMode
-import java.io.File
-import java.text.SimpleDateFormat
-import java.util.Locale
-import java.util.TimeZone
 
 @RunWith(RobolectricTestRunner::class)
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
@@ -440,7 +442,10 @@ class SeitenAnsichtTest {
 		rund("u1", SeitenWerte.VORSCHAU, false)
 		rund("u2", SeitenWerte.VORSCHAU.copy(steigung = 8.4, watt = 312.0, puls = 168.0, kadenz = 71.0, gegenwind = 9.0, windrichtung = 160.0, geschwindigkeit = 4.5, strecke = 142_600.0, restStrecke = 112_300.0, lichtAn = false), true)
 		rund("u3", SeitenWerte(), false, Instrumente())
-		rund("u4", SeitenWerte.VORSCHAU.copy(restStrecke = null, restAnstieg = null, steigung = -5.0, kadenz = null, getrennt = setOf(Bereich.LEISTUNG, Bereich.SCHALTUNG), aus = setOf(Bereich.PULS, Bereich.RADAR_LICHT)), false, rund.copy(hoehenbild = Hoehenbild(listOf(80, 82, 85, 90, 88), 1f)))
+		rund("u4", SeitenWerte.VORSCHAU.copy(restStrecke = null, restAnstieg = null, steigung = -5.0, kadenz = null, getrennt = setOf(Bereich.LEISTUNG, Bereich.SCHALTUNG), aus = setOf(Bereich.PULS, Bereich.RADAR_LICHT)), false, rund.copy(hoehenbild = Hoehenbild(listOf(80, 82, 85, 90, 88), 1f), tempo = rund.tempo.take(12), regen = null))
+		rund("x1", SeitenWerte.VORSCHAU.copy(gegenwind = 1.0, wind = 4.0, boeen = 8.0, windrichtung = 95.0), false)
+		rund("x2", SeitenWerte.VORSCHAU, false, rund.copy(regen = null))
+		rund("x3", SeitenWerte.VORSCHAU.copy(gegenwind = 32.0, wind = 35.0, boeen = 62.0, windrichtung = 170.0, temperatur = -12.0, geschwindigkeit = 28.2), false)
 		rund("u5", SeitenWerte.VORSCHAU, false, abbiegen = Abbiegehinweis(R.drawable.ic_flag, 120, 40, 14, ziel = true))
 		speichern("l1", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU.copy(lichtAn = false), true), 480, 726)
 		speichern("l2", GeraeteAnsicht.bauen(context, 480, 742, 85.0, GeraeteDataType.VORSCHAU, false, true), 480, 742)
@@ -486,17 +491,27 @@ class SeitenAnsichtTest {
 	fun hoheSchrift() {
 		val context = RuntimeEnvironment.getApplication()
 		val schrift = Typeface.createFromFile(File("src/test/schrift/IBMPlexSans-Bold.ttf"))
-		val views = SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, false, instrumente = Instrumente.VORSCHAU)
-		val seite = speichern("u6", views, 480, 726, schrift)
-		for (id in listOf(R.id.r_tempo, R.id.r_strecke_wert, R.id.r_schnitt_wert, R.id.r_anstieg_wert, R.id.r_hoehe_wert, R.id.r_steigung_wert, R.id.r_climb_wert, R.id.r_pause_wert)) {
-			val text = seite.findViewById<TextView>(id)
-			val rahmen = text.parent as View
-			val ziffern = Rect().also { text.paint.getTextBounds("08", 0, 2, it) }
-			val grundlinie = text.top + text.baseline
-			assertTrue("${text.text} oben", grundlinie + ziffern.top >= 0)
-			assertTrue("${text.text} unten", grundlinie + ziffern.bottom <= rahmen.height)
-			assertTrue("${text.text} Textfeld", text.layout.height <= text.height)
+		for ((name, instrumente) in listOf("u6" to Instrumente.VORSCHAU, "x4" to Instrumente.VORSCHAU.copy(regen = null))) {
+			val views = SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, false, instrumente = instrumente)
+			val seite = speichern(name, views, 480, 726, schrift)
+			assertTrue("Bilder zu groß", bilder(seite) < 350_000)
+			for (id in listOf(R.id.r_tempo, R.id.r_strecke_wert, R.id.r_schnitt_wert, R.id.r_anstieg_wert, R.id.r_hoehe_wert, R.id.r_steigung_wert, R.id.r_climb_wert, R.id.r_pause_wert)) {
+				val text = seite.findViewById<TextView>(id)
+				val rahmen = text.parent as View
+				val ziffern = Rect().also { text.paint.getTextBounds("08", 0, 2, it) }
+				val grundlinie = text.top + text.baseline
+				assertTrue("${text.text} oben", grundlinie + ziffern.top >= 0)
+				assertTrue("${text.text} unten", grundlinie + ziffern.bottom <= rahmen.height)
+				assertTrue("${text.text} Textfeld", text.layout.height <= text.height)
+			}
 		}
+	}
+
+	// Speicher aller gezeichneten Bilder, sie gehen bei jeder Änderung zum Karoo
+	private fun bilder(view: View): Int = when (view) {
+		is ViewGroup -> (0 until view.childCount).sumOf { bilder(view.getChildAt(it)) }
+		is ImageView -> (view.drawable as? BitmapDrawable)?.bitmap?.byteCount ?: 0
+		else -> 0
 	}
 
 	private fun speichern(name: String, views: RemoteViews, breite: Int, hoehe: Int, schrift: Typeface? = null): View {

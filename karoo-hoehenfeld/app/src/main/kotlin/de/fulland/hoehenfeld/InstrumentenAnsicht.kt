@@ -1,7 +1,7 @@
 /*
  * Datei: InstrumentenAnsicht.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 18:05
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 18:53
  */
 package de.fulland.hoehenfeld
 
@@ -23,9 +23,11 @@ import kotlin.math.min
 import kotlin.math.roundToInt
 import kotlin.math.sin
 
-data class Instrumente(val zonenzeit: List<Int> = emptyList(), val hoehenbild: Hoehenbild? = null) {
+// tempo sind km/h der letzten zehn Minuten, regen ist die Stärke von 0 bis 3 für je fünf Minuten
+data class Instrumente(val zonenzeit: List<Int> = emptyList(), val hoehenbild: Hoehenbild? = null, val tempo: List<Int> = emptyList(), val regen: List<Int>? = null) {
 	companion object {
-		val VORSCHAU = Instrumente(listOf(12, 44, 36, 9, 3), Hoehenbild(listOf(120, 124, 131, 128, 135, 146, 142, 148, 155, 168, 160, 152, 157, 149, 140), 0.5f))
+		val VORSCHAU = Instrumente(listOf(12, 44, 36, 9, 3), Hoehenbild(listOf(120, 124, 131, 128, 135, 146, 142, 148, 155, 168, 160, 152, 157, 149, 140), 0.5f), TEMPO, listOf(0, 0, 0, 0, 0, 0, 1, 2, 3, 2, 1, 0))
+		private val TEMPO get() = listOf(24, 23, 22, 21, 23, 25, 26, 25, 25, 24, 23, 22, 24, 25, 27, 28, 27, 26, 27, 28, 30, 29, 29, 28, 27, 29, 30, 29, 30, 31, 32, 31, 31, 30, 29, 28, 30, 31, 29, 28)
 	}
 }
 
@@ -39,6 +41,11 @@ object InstrumentenAnsicht {
 	private const val KADENZ_BIS = 95f
 	private val ZONENFARBEN = listOf(Color.rgb(0x9A, 0x9A, 0x9A), SeitenFarben.BLAU.hintergrund, SeitenFarben.GRUEN.hintergrund, SeitenFarben.ORANGE.hintergrund, SeitenFarben.ROT.hintergrund, Color.rgb(0x8E, 0x1B, 0x4E), Color.rgb(0x6A, 0x1B, 0x9A))
 
+	private val REGEN = listOf(Color.rgb(0x9C, 0xC9, 0xFF), Color.rgb(0x3D, 0x8B, 0xFF), Color.rgb(0x12, 0x38, 0xB0))
+
+	// Auf Schwarz wäre das dunkelste Blau kaum zu sehen
+	private val REGEN_DUNKEL = listOf(Color.rgb(0xC4, 0xE0, 0xFF), Color.rgb(0x6A, 0xAB, 0xFF), Color.rgb(0x1F, 0x62, 0xFF))
+
 	// Alles, was beim Zeichnen immer gebraucht wird
 	private class Stil(val context: Context, val nacht: Boolean, val faktor: Float) {
 		val normal = SeitenFarben.normal(nacht)
@@ -47,8 +54,8 @@ object InstrumentenAnsicht {
 		val gruen = SeitenFarben.akkuSymbol(Akkustufe.VOLL, nacht)
 		val paint = Paint(Paint.ANTI_ALIAS_FLAG)
 
-		fun bild(breite: Float, hoehe: Float, hintergrund: Int = normal.hintergrund, malen: Canvas.() -> Unit): Bitmap {
-			val bitmap = Bitmap.createBitmap((breite * faktor).roundToInt().coerceAtLeast(1), (hoehe * faktor).roundToInt().coerceAtLeast(1), Bitmap.Config.RGB_565)
+		fun bild(breite: Float, hoehe: Float, hintergrund: Int = normal.hintergrund, art: Bitmap.Config = Bitmap.Config.RGB_565, schaerfe: Float = 1f, malen: Canvas.() -> Unit): Bitmap {
+			val bitmap = Bitmap.createBitmap((breite * faktor * schaerfe).roundToInt().coerceAtLeast(1), (hoehe * faktor * schaerfe).roundToInt().coerceAtLeast(1), art)
 			Canvas(bitmap).apply {
 				drawColor(hintergrund)
 				scale(bitmap.width / breite, bitmap.height / hoehe)
@@ -90,7 +97,7 @@ object InstrumentenAnsicht {
 		return RemoteViews(context.packageName, R.layout.field_rund).apply {
 			setInt(R.id.rund_seite, "setBackgroundColor", SeitenFarben.linie(nacht))
 			for (flaeche in FLAECHEN) setInt(flaeche, "setBackgroundColor", stil.normal.hintergrund)
-			kopf(stil, w)
+			kopf(stil, w, instrumente)
 
 			val zeile = (hoehe * 122f / BASIS_HOEHE).roundToInt()
 			val ersatz = when {
@@ -129,21 +136,22 @@ object InstrumentenAnsicht {
 		schrift(id, text, groesse, farbe, stil, fett = false)
 	}
 
-	private fun RemoteViews.kopf(stil: Stil, w: SeitenWerte) {
+	private fun RemoteViews.kopf(stil: Stil, w: SeitenWerte, instrumente: Instrumente) {
 		val farbe = SeitenFarben.wind(w.gegenwind?.roundToInt()) ?: stil.normal
 		setInt(R.id.r_kopf, "setBackgroundColor", farbe.hintergrund)
-		schrift(R.id.r_tempo, Format.dezimal(w.geschwindigkeit?.times(3.6)), 138f, farbe.schrift, stil, 318f)
+		schrift(R.id.r_tempo, Format.dezimal(w.geschwindigkeit?.times(3.6)), 126f, farbe.schrift, stil, 318f)
+		setImageViewBitmap(R.id.r_verlauf, tempoverlauf(stil, instrumente.tempo, farbe.schrift, if (instrumente.regen == null) 130f else 114f))
+		setViewVisibility(R.id.r_regen, if (instrumente.regen == null) View.GONE else View.VISIBLE)
+		instrumente.regen?.let { setImageViewBitmap(R.id.r_regen, regenstreifen(stil, it, farbe)) }
 		schrift(R.id.r_wind, Windkopf.windText(w), 30f, farbe.schrift, stil, 260f)
-		val wetter = listOfNotNull(
-			w.wind?.let { "Wind ${it.roundToInt()}" + (w.boeen?.let { boeen -> "/${boeen.roundToInt()}" } ?: "") },
-			w.temperatur?.let { "${Format.ganz(it)}°" },
-		).joinToString(" · ")
-		schrift(R.id.r_wetter, wetter, 21f, farbe.schrift, stil, 190f, fett = false)
+		val staerke = w.wind?.let { "${it.roundToInt()}" + (w.boeen?.let { boeen -> "/${boeen.roundToInt()}" } ?: "") }
+		wetter(R.id.r_staerke_icon, R.id.r_staerke, staerke, farbe, stil)
+		wetter(R.id.r_grad_icon, R.id.r_grad, w.temperatur?.let { "${Format.ganz(it)}°" }, farbe, stil)
 		// Pfeil im Kompassring, oben bedeutet Rückenwind
 		setImageViewBitmap(
 			R.id.r_ring,
 			with(stil) {
-				bild(112f, 112f, farbe.hintergrund) {
+				bild(112f, 112f, Color.TRANSPARENT, Bitmap.Config.ARGB_8888) {
 					paint.style = Paint.Style.STROKE
 					paint.color = farbe.schrift
 					paint.alpha = 0x73
@@ -161,6 +169,46 @@ object InstrumentenAnsicht {
 				}
 			},
 		)
+	}
+
+	private fun RemoteViews.wetter(icon: Int, id: Int, text: String?, farbe: Farbe, stil: Stil) {
+		val sichtbar = if (text == null) View.GONE else View.VISIBLE
+		setViewVisibility(icon, sichtbar)
+		setViewVisibility(id, sichtbar)
+		setInt(icon, "setColorFilter", farbe.schrift)
+		schrift(id, text.orEmpty(), 23f, farbe.schrift, stil, 80f, fett = false)
+	}
+
+	// Blasse Fläche hinter dem Tempo, rechts ist jetzt. Halbe Auflösung genügt und hält die Übertragung klein.
+	private fun tempoverlauf(stil: Stil, tempo: List<Int>, farbe: Int, boden: Float): Bitmap = stil.bild(480f, 130f, Color.TRANSPARENT, Bitmap.Config.ARGB_8888, 0.5f) {
+		if (tempo.size >= 2) {
+			val unten = tempo.min()
+			val spanne = maxOf(tempo.max() - unten, 8)
+			val schritt = 480f / (Tempoverlauf.PUNKTE - 1)
+			val links = 480f - (tempo.size - 1) * schritt
+			val form = Path().apply {
+				moveTo(links, boden)
+				tempo.forEachIndexed { index, wert -> lineTo(links + index * schritt, boden - 25f - 50f * (wert - unten) / spanne) }
+				lineTo(480f, boden)
+				close()
+			}
+			stil.paint.style = Paint.Style.FILL
+			stil.paint.color = farbe
+			stil.paint.alpha = if (farbe == Color.WHITE) 0x36 else 0x22
+			drawPath(form, stil.paint)
+			stil.paint.alpha = 0xFF
+		}
+	}
+
+	// Zwölf Kästchen für je fünf Minuten, je kräftiger das Blau, desto stärker der Regen
+	private fun regenstreifen(stil: Stil, regen: List<Int>, farbe: Farbe): Bitmap = with(stil) {
+		bild(444f, 20f, Color.TRANSPARENT, Bitmap.Config.ARGB_8888) {
+			Windkopf.symbol(context, this, R.drawable.ic_cloud_rain, Farbe(0, farbe.schrift), 10f, 10f, 20f)
+			val blau = if (farbe.hintergrund == Color.BLACK) REGEN_DUNKEL else REGEN
+			val leer = Color.argb(0x38, Color.red(farbe.schrift), Color.green(farbe.schrift), Color.blue(farbe.schrift))
+			val breite = 414f / regen.size
+			regen.forEachIndexed { index, stufe -> kasten(30f + index * breite, 3f, breite - 3f, 14f, if (stufe == 0) leer else blau[stufe - 1], 3f) }
+		}
 	}
 
 	private fun RemoteViews.strecke(stil: Stil, w: SeitenWerte) {
