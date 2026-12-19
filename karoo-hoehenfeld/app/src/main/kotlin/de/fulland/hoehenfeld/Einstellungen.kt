@@ -1,7 +1,7 @@
 /*
  * Datei: Einstellungen.kt
  * Version: 1.8.0
- * Geändert: 19.12.2026 17:33
+ * Geändert: 19.12.2026 17:36
  */
 package de.fulland.hoehenfeld
 
@@ -66,7 +66,6 @@ object Einstellungen {
 		speicher(context).edit().putBoolean(BERGWARNUNG, an).apply()
 	}
 
-	// Aus, weil der Karoo selbst schon einen Hinweis zeigt
 	fun regenwarnung(context: Context): Boolean = speicher(context).getBoolean(REGENWARNUNG, true)
 
 	fun regenwarnungSetzen(context: Context, an: Boolean) {
@@ -79,6 +78,7 @@ object Einstellungen {
 		speicher(context).edit().putBoolean(WETTERBERICHT, an).apply()
 	}
 
+	// Aus, weil der Karoo selbst schon einen Hinweis zeigt
 	fun trennhinweis(context: Context): Boolean = speicher(context).getBoolean(TRENNHINWEIS, false)
 
 	fun trennhinweisSetzen(context: Context, an: Boolean) {
