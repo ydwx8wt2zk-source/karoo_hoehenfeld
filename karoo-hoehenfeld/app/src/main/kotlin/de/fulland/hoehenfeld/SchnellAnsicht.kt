@@ -1,7 +1,7 @@
 /*
  * Datei: SchnellAnsicht.kt
- * Version: 1.5.0
- * Geändert: 19.12.2026 15:59
+ * Version: 1.6.0
+ * Geändert: 19.12.2026 16:18
  */
 package de.fulland.hoehenfeld
 
@@ -116,10 +116,9 @@ object SchnellAnsicht {
 		Taste(SchnellAktion.LICHT_AUS, R.id.licht_aus, R.id.licht_aus_symbol, R.id.licht_aus_text, 0, ""),
 	)
 
-	// Schmale Zeile für Spotify, grau solange es nichts zu steuern gibt
+	// Schmale Zeile für Spotify, grün solange es etwas zu steuern gibt
 	private fun musik(views: RemoteViews, stand: SchnellStand, nacht: Boolean, faktor: Float, klicks: Map<SchnellAktion, PendingIntent>?) {
-		val normal = SeitenFarben.normal(nacht)
-		val grau = normal.copy(schrift = SeitenFarben.grau(nacht))
+		val grau = SeitenFarben.normal(nacht).copy(schrift = SeitenFarben.grau(nacht))
 		val name = when (stand.musikHinweis) {
 			Hinweis.ANMELDEN -> "Anmelden"
 			Hinweis.EMPFANG -> "Kein Empfang"
@@ -129,8 +128,8 @@ object SchnellAnsicht {
 		}
 		val startbar = stand.musikHinweis == null || stand.musikHinweis == Hinweis.NICHTS
 		views.setImageViewResource(R.id.schnell_musik_symbol, if (stand.musikLaeuft) R.drawable.ic_player_pause else R.drawable.ic_player_play)
-		zeile(views, R.id.schnell_musik, R.id.schnell_musik_symbol, R.id.schnell_musik_text, name, faktor, if (startbar) normal else grau, klicks?.get(SchnellAktion.MUSIK))
-		zeile(views, R.id.schnell_titelweiter, R.id.schnell_titelweiter_symbol, R.id.schnell_titelweiter_text, "Weiter", faktor, if (stand.musikHinweis == null) normal else grau, klicks?.get(SchnellAktion.TITEL))
+		zeile(views, R.id.schnell_musik, R.id.schnell_musik_symbol, R.id.schnell_musik_text, name, faktor, if (startbar) SeitenFarben.GRUEN else grau, klicks?.get(SchnellAktion.MUSIK))
+		zeile(views, R.id.schnell_titelweiter, R.id.schnell_titelweiter_symbol, R.id.schnell_titelweiter_text, "Weiter", faktor, if (stand.musikHinweis == null) SeitenFarben.GRUEN else grau, klicks?.get(SchnellAktion.TITEL))
 	}
 
 	private fun zeile(views: RemoteViews, flaeche: Int, symbol: Int, text: Int, name: String, faktor: Float, farbe: Farbe, klick: PendingIntent?) {
