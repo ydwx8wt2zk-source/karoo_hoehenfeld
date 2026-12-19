@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenFarben.kt
- * Version: 1.3.0
- * Geändert: 19.12.2026 09:02
+ * Version: 1.4.0
+ * Geändert: 19.12.2026 09:16
  */
 package de.fulland.hoehenfeld
 
@@ -73,10 +73,13 @@ object SeitenFarben {
 		else -> ROT
 	}
 
+	// Für Schrift und Symbole auf normalem Hintergrund
+	fun warnung(nacht: Boolean): Int = if (nacht) Color.rgb(0xFF, 0x9A, 0x1F) else Color.rgb(0xE0, 0x70, 0x00)
+
 	// Nur das Symbol wird gefärbt, der Hintergrund bleibt normal
 	fun akkuSymbol(stufe: Akkustufe?, nacht: Boolean): Int = when (stufe) {
 		null -> normal(nacht).schrift
-		Akkustufe.TIEF -> if (nacht) Color.rgb(0xFF, 0x9A, 0x1F) else Color.rgb(0xE0, 0x70, 0x00)
+		Akkustufe.TIEF -> warnung(nacht)
 		Akkustufe.LEER -> if (nacht) Color.rgb(0xFF, 0x5A, 0x4F) else Color.rgb(0xC6, 0x28, 0x28)
 		else -> if (nacht) Color.rgb(0x35, 0xC4, 0x6A) else Color.rgb(0x15, 0x80, 0x3D)
 	}

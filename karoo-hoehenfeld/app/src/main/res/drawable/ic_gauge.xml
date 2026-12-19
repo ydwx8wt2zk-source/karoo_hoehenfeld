@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: ic_gauge.xml
-	Version: 1.0.0
-	Geändert: 19.12.2026 07:43
+	Version: 1.1.0
+	Geändert: 19.12.2026 09:16
 -->
 <!-- Tabler Icons: gauge (MIT) -->
 <vector
@@ -14,25 +14,25 @@
 	<path
 		android:pathData="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
 		android:strokeWidth="2"
-		android:strokeColor="#FFFFFFFF"
+		android:strokeColor="@color/field_muted"
 		android:strokeLineCap="round"
 		android:strokeLineJoin="round" />
 	<path
 		android:pathData="M11 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
 		android:strokeWidth="2"
-		android:strokeColor="#FFFFFFFF"
+		android:strokeColor="@color/field_muted"
 		android:strokeLineCap="round"
 		android:strokeLineJoin="round" />
 	<path
 		android:pathData="M13.41 10.59l2.59 -2.59"
 		android:strokeWidth="2"
-		android:strokeColor="#FFFFFFFF"
+		android:strokeColor="@color/field_muted"
 		android:strokeLineCap="round"
 		android:strokeLineJoin="round" />
 	<path
 		android:pathData="M7 12a5 5 0 0 1 5 -5"
 		android:strokeWidth="2"
-		android:strokeColor="#FFFFFFFF"
+		android:strokeColor="@color/field_muted"
 		android:strokeLineCap="round"
 		android:strokeLineJoin="round" />
 </vector>

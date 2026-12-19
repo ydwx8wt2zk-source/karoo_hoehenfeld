@@ -1,7 +1,7 @@
 /*
  * Datei: HoehenfeldExtension.kt
- * Version: 1.6.0
- * Geändert: 19.12.2026 09:12
+ * Version: 1.7.0
+ * Geändert: 19.12.2026 09:16
  */
 package de.fulland.hoehenfeld
 
@@ -14,7 +14,7 @@ import io.hammerhead.karooext.models.PlayBeepPattern
 import io.hammerhead.karooext.models.RideState
 import io.hammerhead.karooext.models.StreamState
 
-class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.6.0") {
+class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.7.0") {
 	private val karooSystem by lazy { KarooSystemService(this) }
 
 	@Volatile
@@ -22,9 +22,9 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.6.0") {
 
 	override val types: List<DataTypeImpl> by lazy {
 		listOf(
-			HoehenKombiDataType(karooSystem, extension),
 			KomplettseiteDataType(karooSystem, extension),
 			AxsDataType(karooSystem, extension),
+			KartenDataType(karooSystem, extension),
 		)
 	}
 

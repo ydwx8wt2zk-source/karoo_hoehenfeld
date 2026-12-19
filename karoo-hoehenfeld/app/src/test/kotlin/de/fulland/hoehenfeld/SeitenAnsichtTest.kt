@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
- * Version: 1.4.0
- * Geändert: 19.12.2026 09:02
+ * Version: 1.5.0
+ * Geändert: 19.12.2026 09:16
  */
 package de.fulland.hoehenfeld
 
@@ -23,7 +23,9 @@ import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
 import org.robolectric.annotation.GraphicsMode
 import java.io.File
+import java.text.SimpleDateFormat
 import java.util.Locale
+import java.util.TimeZone
 
 @RunWith(RobolectricTestRunner::class)
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
@@ -47,6 +49,10 @@ class SeitenAnsichtTest {
 		bild("3_abfahrt_nacht", abfahrt, true)
 		bild("4_ohne_daten", SeitenWerte(), false)
 		bild("8_quittiert", SeitenWerte.VORSCHAU.copy(pause = Verpflegung("Trinken", false, 0, faellig = false, quittiert = true)), false)
+		kartenBild("k1", KartenDataType.VORSCHAU, 120, false)
+		kartenBild("k2", KartenWerte(anstieg, "23:48 +1", "16:22", true), 145, false)
+		kartenBild("k3", KartenWerte(abfahrt, "18:07", "16:22", true), 100, true)
+		kartenBild("k4", KartenWerte(SeitenWerte(), Format.LEER, Format.LEER, false), 120, false)
 		axsBild("5_axs_halb", AxsDataType.VORSCHAU, 480, 363, false)
 		axsBild("6_axs_klein", AxsDataType.VORSCHAU, 480, 145, true)
 		axsBild("7_axs_leer", emptyList(), 480, 145, false)
@@ -63,6 +69,30 @@ class SeitenAnsichtTest {
 		assertNull(SeitenWerte(strecke = 900.0, anstieg = 50.0).climbIndex)
 		assertEquals(0.0, SeitenWerte(strecke = 5000.0, anstieg = 0.0).climbIndex)
 		assertEquals("0.0", Format.dezimal(-0.04))
+	}
+
+	@Test
+	fun ankunft() {
+		val utc = TimeZone.getTimeZone("UTC")
+		val zehnUhr = 10 * 3_600_000L
+		fun ankunft(strecke: Double, rest: Double?) = Ankunft.text(Ankunft.berechnen(zehnUhr, strecke, rest, 7_200_000.0), zehnUhr, utc)
+		// 40 km in 2 h mit Pausen, noch 30 km: 1:30 h
+		assertEquals("11:30", ankunft(40_000.0, 30_000.0))
+		assertEquals("1:00 +1", ankunft(40_000.0, 300_000.0))
+		assertEquals("–", ankunft(500.0, 30_000.0))
+		assertEquals("–", ankunft(40_000.0, null))
+	}
+
+	@Test
+	fun sonnenuntergang() {
+		// Referenzwerte für Gütersloh in UTC, 10 Minuten Spielraum
+		fun minuten(datum: String): Long {
+			val mittag = SimpleDateFormat("yyyy-MM-dd HH:mm", Locale.ROOT).apply { timeZone = TimeZone.getTimeZone("UTC") }.parse("$datum 11:00")!!.time
+			return (Sonnenuntergang.berechnen(mittag, 51.9, 8.38)!! - (mittag - 11 * 3_600_000L)) / 60_000
+		}
+		assertEquals(15.0 * 60 + 18, minuten("2026-12-19").toDouble(), 10.0)
+		assertEquals(19.0 * 60 + 49, minuten("2026-06-21").toDouble(), 10.0)
+		assertNull(Sonnenuntergang.berechnen(1_782_000_000_000L, 78.0, 15.0))
 	}
 
 	@Test
@@ -156,6 +186,11 @@ class SeitenAnsichtTest {
 	private fun bild(name: String, werte: SeitenWerte, nacht: Boolean) {
 		val context = RuntimeEnvironment.getApplication()
 		speichern(name, SeitenAnsicht.bauen(context, 480, 726, werte, nacht), 480, 726)
+	}
+
+	private fun kartenBild(name: String, werte: KartenWerte, hoehe: Int, nacht: Boolean) {
+		val context = RuntimeEnvironment.getApplication()
+		speichern(name, KartenAnsicht.bauen(context, 480, hoehe, werte, nacht), 480, hoehe)
 	}
 
 	private fun axsBild(name: String, teile: List<AkkuTeil>, breite: Int, hoehe: Int, nacht: Boolean) {

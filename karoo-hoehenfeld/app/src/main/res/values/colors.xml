@@ -1,11 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: colors.xml
-	Version: 1.0.0
-	Geändert: 19.12.2026 06:35
+	Version: 1.1.0
+	Geändert: 19.12.2026 09:16
 -->
 <resources>
-	<color name="field_text">#FF000000</color>
 	<color name="field_muted">#FF5A5A5A</color>
-	<color name="field_divider">#FFC4C4C4</color>
 </resources>
