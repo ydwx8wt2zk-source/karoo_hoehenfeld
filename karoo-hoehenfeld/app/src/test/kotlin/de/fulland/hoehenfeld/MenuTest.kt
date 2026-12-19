@@ -1,7 +1,7 @@
 /*
  * Datei: MenuTest.kt
- * Version: 1.1.0
- * Geändert: 19.12.2026 19:42
+ * Version: 1.2.0
+ * Geändert: 19.12.2026 20:28
  */
 package de.fulland.hoehenfeld
 
@@ -76,6 +76,24 @@ class MenuTest {
 		repeat(9) { app.findViewById<View>(R.id.halte_umkreis_minus).performClick() }
 		assertEquals("1000 m" to "2 km", text(R.id.halte_abstand_wert) to text(R.id.halte_umkreis_wert))
 		assertEquals(1000 to 2, Einstellungen.halteAbstand(app) to Einstellungen.halteUmkreis(app))
+	}
+
+	@Test
+	fun reifenziel() {
+		val ziel = Intent(RuntimeEnvironment.getApplication(), MainActivity::class.java).putExtra(Menuseite.SCHLUESSEL, Menuseite.REIFEN.ordinal)
+		val app = Robolectric.buildActivity(MainActivity::class.java, ziel).setup().get()
+		fun text(id: Int) = app.findViewById<TextView>(id).text.toString()
+		fun tippen(id: Int) = app.findViewById<View>(id).performClick()
+		assertEquals("wie im Karoo", text(R.id.reifen_vorn_wert))
+		tippen(R.id.reifen_vorn_minus)
+		assertEquals("wie im Karoo", text(R.id.reifen_vorn_wert))
+		tippen(R.id.reifen_vorn_plus)
+		tippen(R.id.reifen_vorn_plus)
+		assertEquals("4.6 bar" to "wie im Karoo", text(R.id.reifen_vorn_wert) to text(R.id.reifen_hinten_wert))
+		repeat(40) { tippen(R.id.reifen_vorn_minus) }
+		assertEquals("wie im Karoo", text(R.id.reifen_vorn_wert))
+		tippen(R.id.reifen_toleranz_plus)
+		assertEquals("± 0.4 bar", text(R.id.reifen_toleranz_wert))
 	}
 
 	@Test

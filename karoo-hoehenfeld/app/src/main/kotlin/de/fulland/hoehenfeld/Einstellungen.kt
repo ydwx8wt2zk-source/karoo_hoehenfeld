@@ -1,7 +1,7 @@
 /*
  * Datei: Einstellungen.kt
- * Version: 1.10.0
- * Geändert: 19.12.2026 19:42
+ * Version: 1.11.0
+ * Geändert: 19.12.2026 20:28
  */
 package de.fulland.hoehenfeld
 
@@ -33,6 +33,13 @@ object Einstellungen {
 	val WATT_STUFEN = listOf(3, 10, 30)
 	private const val ZUHAUSE = "zuhause"
 	private const val REICHWEITE = "profil_reichweite"
+	private const val REIFEN_ZIEL = "reifen_ziel_"
+	private const val REIFEN_TOLERANZ = "reifen_toleranz"
+	private const val REIFENWARNUNG = "reifenwarnung"
+
+	// Zehntel bar
+	private const val REIFEN_MIN = 10
+	private const val REIFEN_MAX = 100
 	private const val HALTE_ABSTAND = "halte_abstand"
 	private const val HALTE_UMKREIS = "halte_umkreis"
 
@@ -147,6 +154,28 @@ object Einstellungen {
 
 	private fun stufe(context: Context, name: String, stufen: List<Int>, wert: Int, schritt: Int) {
 		speicher(context).edit().putInt(name, stufen[(stufen.indexOf(wert) + schritt).coerceIn(0, stufen.lastIndex)]).apply()
+	}
+
+	// Zieldruck in Zehntel bar, null übernimmt den Wert aus den Sensordetails des Karoo
+	fun reifenZiel(context: Context, reifen: Reifen): Int? = speicher(context).getInt(REIFEN_ZIEL + reifen.name, 0).takeIf { it in REIFEN_MIN..REIFEN_MAX }
+
+	// Unter dem kleinsten Wert geht es zurück zur Einstellung des Karoo
+	fun reifenZielAendern(context: Context, reifen: Reifen, schritt: Int, startwert: Int) {
+		val alt = reifenZiel(context, reifen)
+		val neu = if (alt != null) alt + schritt else if (schritt > 0) startwert else return
+		speicher(context).edit().putInt(REIFEN_ZIEL + reifen.name, if (neu < REIFEN_MIN) 0 else neu.coerceAtMost(REIFEN_MAX)).apply()
+	}
+
+	fun reifenToleranz(context: Context): Int = speicher(context).getInt(REIFEN_TOLERANZ, 3).coerceIn(1, 10)
+
+	fun reifenToleranzAendern(context: Context, schritt: Int) {
+		speicher(context).edit().putInt(REIFEN_TOLERANZ, (reifenToleranz(context) + schritt).coerceIn(1, 10)).apply()
+	}
+
+	fun reifenwarnung(context: Context): Boolean = speicher(context).getBoolean(REIFENWARNUNG, true)
+
+	fun reifenwarnungSetzen(context: Context, an: Boolean) {
+		speicher(context).edit().putBoolean(REIFENWARNUNG, an).apply()
 	}
 
 	// Abgewählte Sorten auf der Seite „Nächster Halt“

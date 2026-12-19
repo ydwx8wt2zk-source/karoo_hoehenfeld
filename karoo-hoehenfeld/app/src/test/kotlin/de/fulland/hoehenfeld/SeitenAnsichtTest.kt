@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
- * Version: 1.33.0
- * Geändert: 19.12.2026 20:06
+ * Version: 1.34.0
+ * Geändert: 19.12.2026 20:28
  */
 package de.fulland.hoehenfeld
 
@@ -485,6 +485,21 @@ class SeitenAnsichtTest {
 		val context = RuntimeEnvironment.getApplication()
 		speichern(name, KartenAnsicht.bauen(context, 480, hoehe, werte, nacht), 480, hoehe)
 	}
+
+	@Test
+	fun reifen() {
+		val context = RuntimeEnvironment.getApplication()
+		val gut = ReifenDataType.VORSCHAU
+		val verlust = gut + (Reifen.VORN to Reifenstand(3.9, 4.6, 0.3, Drucklage.KRITISCH, "−0.4 in 20 Min.", Verlust(4, 20)))
+		val gemischt = mapOf(Reifen.VORN to Reifenstand(2.1, null, 0.3, Drucklage.OHNE_ZIEL, "Vorn"), Reifen.HINTEN to Reifenstand(null, 4.8, 0.3, Drucklage.KEIN_SIGNAL, "Hinten kein Signal"))
+		val niedrig = gut + (Reifen.HINTEN to Reifenstand(4.4, 4.8, 0.3, Drucklage.DANEBEN, "Hinten niedrig"))
+		for ((name, stand, nacht, groesse) in listOf(Probe("t1", gut, false, 480 to 365), Probe("t2", verlust, false, 480 to 290), Probe("t3", gemischt, true, 480 to 742), Probe("t4", niedrig, false, 480 to 180), Probe("t5", gemischt, true, 480 to 120), Probe("t6", verlust, false, 240 to 180))) {
+			val seite = speichern(name, ReifenAnsicht.bauen(context, groesse.first, groesse.second, stand, nacht), groesse.first, groesse.second)
+			assertTrue(name, bilder(seite) < 350_000)
+		}
+	}
+
+	private data class Probe(val name: String, val stand: Map<Reifen, Reifenstand>, val nacht: Boolean, val groesse: Pair<Int, Int>)
 
 	@Test
 	fun halte() {

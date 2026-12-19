@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.19.0
- * Geändert: 19.12.2026 19:42
+ * Version: 1.20.0
+ * Geändert: 19.12.2026 20:28
  */
 package de.fulland.hoehenfeld
 
@@ -54,6 +54,13 @@ class MainActivity : Activity() {
 		wattSchieber()
 		schalter(R.id.rundinstrumente, Einstellungen.rundinstrumente(this)) { Einstellungen.rundinstrumenteSetzen(this, it) }
 		schalter(R.id.regenwarnung, Einstellungen.regenwarnung(this)) { Einstellungen.regenwarnungSetzen(this, it) }
+		knopf(R.id.reifen_vorn_minus) { Einstellungen.reifenZielAendern(this, Reifen.VORN, -it, Reifendruck.startwert(Reifen.VORN)) }
+		knopf(R.id.reifen_vorn_plus) { Einstellungen.reifenZielAendern(this, Reifen.VORN, it, Reifendruck.startwert(Reifen.VORN)) }
+		knopf(R.id.reifen_hinten_minus) { Einstellungen.reifenZielAendern(this, Reifen.HINTEN, -it, Reifendruck.startwert(Reifen.HINTEN)) }
+		knopf(R.id.reifen_hinten_plus) { Einstellungen.reifenZielAendern(this, Reifen.HINTEN, it, Reifendruck.startwert(Reifen.HINTEN)) }
+		knopf(R.id.reifen_toleranz_minus) { Einstellungen.reifenToleranzAendern(this, -1) }
+		knopf(R.id.reifen_toleranz_plus) { Einstellungen.reifenToleranzAendern(this, 1) }
+		schalter(R.id.reifenwarnung, Einstellungen.reifenwarnung(this)) { Einstellungen.reifenwarnungSetzen(this, it) }
 		knopf(R.id.halte_abstand_minus) { Einstellungen.halteAbstandAendern(this, -1) }
 		knopf(R.id.halte_abstand_plus) { Einstellungen.halteAbstandAendern(this, 1) }
 		knopf(R.id.halte_umkreis_minus) { Einstellungen.halteUmkreisAendern(this, -1) }
@@ -111,6 +118,7 @@ class MainActivity : Activity() {
 				}
 				Menuseite.WETTER -> liste(anAus(Einstellungen.wetterbericht(this), "Bericht"), anAus(Einstellungen.regenwarnung(this), "Regenwarnung"))
 				Menuseite.HALTE -> "${getString(R.string.halte_meter, Einstellungen.halteAbstand(this))} abseits, ${getString(R.string.halte_kilometer, Einstellungen.halteUmkreis(this))} rund"
+				Menuseite.REIFEN -> "Vorn ${reifenziel(Reifen.VORN)}, hinten ${reifenziel(Reifen.HINTEN)}"
 				Menuseite.HINWEISE -> liste(anAus(Einstellungen.abbiegeton(this), "Abbiegen"), anAus(Einstellungen.bergwarnung(this), "Berg"), anAus(Einstellungen.trennhinweis(this), "Verbindung"))
 				Menuseite.GRUPPE -> if (Gruppeneinstellung.eingerichtet(this)) "${Gruppeneinstellung.name(this)}, Gruppe ${Gruppeneinstellung.code(this)}" else "Nicht eingerichtet"
 				Menuseite.SPOTIFY -> if (SpotifyZugang.angemeldet(this)) "Angemeldet" else "Nicht angemeldet"
@@ -232,6 +240,11 @@ class MainActivity : Activity() {
 	}
 
 	// Tippen ändert um eine Minute, langes Drücken um fünf
+	private fun reifenziel(reifen: Reifen): String {
+		val ziel = Einstellungen.reifenZiel(this, reifen) ?: return getString(R.string.reifen_vom_karoo)
+		return getString(R.string.reifen_bar, Format.dezimal(ziel / 10.0))
+	}
+
 	private fun knopf(id: Int, aktion: (Int) -> Unit) {
 		val ansicht = findViewById<View>(id)
 		ansicht.setOnClickListener {
@@ -286,6 +299,9 @@ class MainActivity : Activity() {
 		minuten(R.id.trinken_wert, Einstellungen.trinkMinuten(this))
 		minuten(R.id.essen_wert, Einstellungen.essMinuten(this))
 		if (Einstellungen.nachEnergie(this)) findViewById<TextView>(R.id.essen_wert).text = getString(R.string.kalorien, Einstellungen.essZiel(this))
+		findViewById<TextView>(R.id.reifen_vorn_wert).text = reifenziel(Reifen.VORN)
+		findViewById<TextView>(R.id.reifen_hinten_wert).text = reifenziel(Reifen.HINTEN)
+		findViewById<TextView>(R.id.reifen_toleranz_wert).text = getString(R.string.reifen_toleranz, Format.dezimal(Einstellungen.reifenToleranz(this) / 10.0))
 		findViewById<TextView>(R.id.halte_abstand_wert).text = getString(R.string.halte_meter, Einstellungen.halteAbstand(this))
 		findViewById<TextView>(R.id.halte_umkreis_wert).text = getString(R.string.halte_kilometer, Einstellungen.halteUmkreis(this))
 		val dauer = Einstellungen.wetterdauer(this)
