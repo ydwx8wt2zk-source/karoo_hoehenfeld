@@ -1,7 +1,7 @@
 /*
  * Datei: Musik.kt
- * Version: 1.3.0
- * Geändert: 19.12.2026 14:18
+ * Version: 1.4.0
+ * Geändert: 19.12.2026 14:29
  */
 package de.fulland.hoehenfeld
 
@@ -31,8 +31,6 @@ enum class MusikAktion {
 	EINTRAG_4,
 	EINTRAG_5,
 	HINWEIS,
-	LEISER,
-	LAUTER,
 }
 
 // Gemeinsamer Stand für das Datenfeld und das Antippen
@@ -125,7 +123,6 @@ class MusikSteuerung(
 			MusikAktion.SEITE_HOCH -> stand = stand.copy(seite = (stand.seite - 1).coerceAtLeast(0))
 			MusikAktion.SEITE_RUNTER -> stand = stand.copy(seite = (stand.seite + 1).coerceAtMost(stand.seiten - 1))
 			MusikAktion.HINWEIS -> hinweis(jetzt)
-			MusikAktion.LEISER, MusikAktion.LAUTER -> Unit
 			else -> stand.sichtbare.getOrNull(aktion.ordinal - MusikAktion.EINTRAG_1.ordinal)?.let { abspielen(it.adresse, jetzt) }
 		}
 	}

@@ -1,7 +1,7 @@
 /*
  * Datei: MusikDataType.kt
- * Version: 1.4.0
- * Geändert: 19.12.2026 14:18
+ * Version: 1.5.0
+ * Geändert: 19.12.2026 14:29
  */
 package de.fulland.hoehenfeld
 
@@ -25,7 +25,7 @@ class MusikDataType(
 	extension: String,
 ) : DataTypeImpl(extension, "musik") {
 
-	private data class Stand(val musik: MusikStand, val sekunde: Long?, val nacht: Boolean, val laut: Boolean?, val abbiegen: Abbiegehinweis?)
+	private data class Stand(val musik: MusikStand, val sekunde: Long?, val nacht: Boolean, val abbiegen: Abbiegehinweis?)
 
 	private class Speicher {
 		// Spotify wird nur abgefragt, solange die Seite zu sehen ist
@@ -46,10 +46,9 @@ class MusikDataType(
 			try {
 				val jetzt = if (config.preview) 0L else System.currentTimeMillis()
 				val musik = if (config.preview) MusikStand.VORSCHAU else Musik.takt(speicher.sichtbar)
-				val stand = Stand(musik, musik.wiedergabe?.positionUm(jetzt)?.div(1000), istNacht(context), if (config.preview || Handy.eingerichtet(context)) config.preview || Handy.bereit else null, if (config.preview) null else Abbiegen.hinweis())
-				if (stand.laut != null && !config.preview && speicher.sichtbar) Handy.bereithalten(context, jetzt)
+				val stand = Stand(musik, musik.wiedergabe?.positionUm(jetzt)?.div(1000), istNacht(context), if (config.preview) null else Abbiegen.hinweis())
 				if (stand != letzterStand && speicher.sichtbar) {
-					emitter.updateView(MusikAnsicht.bauen(context, config.viewSize.first, config.viewSize.second, musik, jetzt, stand.nacht, klicks, stand.abbiegen, stand.laut))
+					emitter.updateView(MusikAnsicht.bauen(context, config.viewSize.first, config.viewSize.second, musik, jetzt, stand.nacht, klicks, stand.abbiegen))
 					letzterStand = stand
 				}
 			} catch (e: Exception) {
@@ -72,11 +71,7 @@ class MusikDataType(
 // Nimmt das Antippen der Musikseite entgegen
 class MusikReceiver : BroadcastReceiver() {
 	override fun onReceive(context: Context, intent: Intent) {
-		when (val aktion = MusikAktion.entries.getOrNull(intent.getIntExtra(AKTION, -1))) {
-			null -> Unit
-			MusikAktion.LEISER, MusikAktion.LAUTER -> Handy.lautstaerke(context, aktion == MusikAktion.LAUTER)
-			else -> Musik.aktion(aktion)
-		}
+		MusikAktion.entries.getOrNull(intent.getIntExtra(AKTION, -1))?.let(Musik::aktion)
 	}
 
 	companion object {

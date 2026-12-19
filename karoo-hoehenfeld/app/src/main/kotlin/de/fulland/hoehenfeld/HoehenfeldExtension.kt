@@ -1,7 +1,7 @@
 /*
  * Datei: HoehenfeldExtension.kt
- * Version: 1.20.0
- * Geändert: 19.12.2026 14:18
+ * Version: 1.21.0
+ * Geändert: 19.12.2026 14:29
  */
 package de.fulland.hoehenfeld
 
@@ -14,11 +14,10 @@ import io.hammerhead.karooext.models.FitEffect
 import io.hammerhead.karooext.models.InRideAlert
 import io.hammerhead.karooext.models.OnStreamState
 import io.hammerhead.karooext.models.PlayBeepPattern
-import io.hammerhead.karooext.models.RequestBluetooth
 import io.hammerhead.karooext.models.RideState
 import io.hammerhead.karooext.models.StreamState
 
-class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.19.0") {
+class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.20.0") {
 	private val karooSystem by lazy { KarooSystemService(this) }
 
 	private val akkuwarnung by lazy { Akkuwarnung(karooSystem) }
@@ -39,9 +38,7 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.19.0") {
 
 	override fun onCreate() {
 		super.onCreate()
-		karooSystem.connect { verbunden ->
-			if (verbunden && Handy.eingerichtet(this)) karooSystem.dispatch(RequestBluetooth(Handy.KENNUNG))
-		}
+		karooSystem.connect()
 		Gruppe.starten(this, karooSystem)
 		Abbiegen.starten(karooSystem) {
 			if (faehrt && Einstellungen.abbiegeton(this)) karooSystem.dispatch(ABBIEGETON)
@@ -83,7 +80,6 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.19.0") {
 		Schnellzugriff.beenden()
 		Abbiegen.beenden()
 		Gruppe.beenden()
-		Handy.trennen()
 		Musik.beenden()
 		karooSystem.disconnect()
 		super.onDestroy()
