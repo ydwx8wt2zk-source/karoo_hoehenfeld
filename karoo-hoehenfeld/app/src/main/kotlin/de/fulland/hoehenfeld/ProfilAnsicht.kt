@@ -1,7 +1,7 @@
 /*
  * Datei: ProfilAnsicht.kt
  * Version: 1.2.0
- * Geändert: 19.12.2026 10:37
+ * Geändert: 19.12.2026 10:41
  */
 package de.fulland.hoehenfeld
 

@@ -1,7 +1,7 @@
 /*
  * Datei: AbbiegeAnsicht.kt
  * Version: 1.0.0
- * Geändert: 19.12.2026 10:37
+ * Geändert: 19.12.2026 10:41
  */
 package de.fulland.hoehenfeld
 
@@ -39,6 +39,21 @@ object AbbiegeAnsicht {
 		canvas.drawRect(0f, unten - balken, breite * hinweis.anteil.coerceIn(0, 100) / 100f, unten, paint)
 	}
 
+	// Für niedrige Felder: nur Pfeil und Entfernung in der rechten Hälfte
+	fun halb(context: Context, canvas: Canvas, links: Float, breite: Float, hoehe: Float, hinweis: Abbiegehinweis) {
+		val farbe = SeitenFarben.GELB
+		val s = min((breite - links) / 240f, hoehe / 120f)
+		canvas.drawRect(links, 0f, breite, hoehe, Paint().apply { color = farbe.hintergrund })
+		val mitte = hoehe / 2f
+		Windkopf.symbol(context, canvas, hinweis.symbol, farbe, links + 46f * s, mitte, 78f * s)
+		val fett = Windkopf.schrift(farbe, Typeface.BOLD).apply { textSize = 48f * s }
+		Windkopf.einpassen(fett, hinweis.entfernung, 138f * s)
+		canvas.drawText(hinweis.entfernung, links + 92f * s, mitte + 10f * s, fett)
+		val normal = Windkopf.schrift(farbe, Typeface.NORMAL).apply { textSize = 22f * s }
+		Windkopf.einpassen(normal, hinweis.zusatz, 138f * s)
+		canvas.drawText(hinweis.zusatz, links + 92f * s, mitte + 40f * s, normal)
+	}
+
 	private fun gross(context: Context, canvas: Canvas, mitte: Float, breite: Float, s: Float, farbe: Farbe, h: Abbiegehinweis) {
 		val y = mitte - 5f * s
 		Windkopf.symbol(context, canvas, h.symbol, farbe, 60f * s, y, 112f * s)
@@ -64,8 +79,8 @@ object AbbiegeAnsicht {
 		canvas.drawText(text, x + 40f * s, y, fett)
 		val start = x + 46f * s + fett.measureText(text)
 		val klein = Windkopf.schrift(farbe, Typeface.NORMAL).apply { textSize = 18f * s }
-		Windkopf.einpassen(klein, art, breite - start - 8f * s)
-		canvas.drawText(art, start, y, klein)
+		// Passt die Beschriftung nicht daneben, reicht das Symbol
+		if (klein.measureText(art) <= breite - start - 4f * s) canvas.drawText(art, start, y, klein)
 	}
 
 	private fun klein(context: Context, canvas: Canvas, mitte: Float, breite: Float, s: Float, farbe: Farbe, h: Abbiegehinweis) {

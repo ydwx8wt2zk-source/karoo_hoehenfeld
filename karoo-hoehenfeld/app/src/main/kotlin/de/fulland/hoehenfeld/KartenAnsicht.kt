@@ -1,7 +1,7 @@
 /*
  * Datei: KartenAnsicht.kt
  * Version: 1.2.0
- * Geändert: 19.12.2026 10:37
+ * Geändert: 19.12.2026 10:41
  */
 package de.fulland.hoehenfeld
 
@@ -58,7 +58,11 @@ object KartenAnsicht {
 		links(context, canvas, werte.seite, wind, mitte, oben, s)
 		rechts(context, canvas, werte, normal, nacht, mitte, b.toFloat(), oben, s)
 		if (abbiegen != null) {
-			AbbiegeAnsicht.malen(context, canvas, if (zusatz) kopf else h * 0.5f, b.toFloat(), h.toFloat(), abbiegen)
+			if (zusatz) {
+				AbbiegeAnsicht.malen(context, canvas, kopf, b.toFloat(), h.toFloat(), abbiegen)
+			} else {
+				AbbiegeAnsicht.halb(context, canvas, mitte, b.toFloat(), h.toFloat(), abbiegen)
+			}
 			return bitmap
 		}
 		if (zusatz) zusatzzeile(context, canvas, werte.seite, normal, nacht, kopf, b.toFloat(), h.toFloat(), s)

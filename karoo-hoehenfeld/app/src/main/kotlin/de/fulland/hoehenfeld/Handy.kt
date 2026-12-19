@@ -1,7 +1,7 @@
 /*
  * Datei: Handy.kt
  * Version: 1.0.0
- * Geändert: 19.12.2026 10:37
+ * Geändert: 19.12.2026 10:41
  */
 package de.fulland.hoehenfeld
 
@@ -35,11 +35,12 @@ object Handy {
 	private const val ADRESSE = "adresse"
 	private const val ZEITLIMIT = 15_000L
 	private const val RUHE = 60_000L
+	private const val GILT_MS = 5_000L
 	private const val NEUER_VERSUCH = 30_000L
 
 	private val uhr = Handler(Looper.getMainLooper())
 	private val trennenSpaeter = Runnable { trennen() }
-	private val wartend = ArrayDeque<Byte>()
+	private val wartend = ArrayDeque<Pair<Byte, Long>>()
 	private var verbindung: BluetoothGatt? = null
 	private var befehl: BluetoothGattCharacteristic? = null
 	private var schreibt = false
@@ -70,7 +71,7 @@ object Handy {
 
 	@Synchronized
 	fun lautstaerke(context: Context, lauter: Boolean) {
-		if (wartend.size < 8) wartend += if (lauter) LAUTER else LEISER
+		if (wartend.size < 8) wartend += (if (lauter) LAUTER else LEISER) to System.currentTimeMillis()
 		if (verbindung == null) verbinden(context) else senden()
 	}
 
@@ -105,7 +106,10 @@ object Handy {
 		val gatt = verbindung ?: return
 		val ziel = befehl ?: return
 		if (schreibt) return
-		val naechster = wartend.poll() ?: return
+		// Alte Eingaben verfallen, sonst würde es nach einem späten Verbindungsaufbau plötzlich laut
+		val jetzt = System.currentTimeMillis()
+		while (wartend.isNotEmpty() && jetzt - wartend.peek().second !in 0..GILT_MS) wartend.poll()
+		val naechster = wartend.poll()?.first ?: return
 		ziel.writeType = BluetoothGattCharacteristic.WRITE_TYPE_DEFAULT
 		ziel.value = byteArrayOf(naechster)
 		schreibt = gatt.writeCharacteristic(ziel)
