@@ -1,7 +1,7 @@
 /*
  * Datei: Einstellungen.kt
- * Version: 1.9.0
- * Geändert: 19.12.2026 18:05
+ * Version: 1.10.0
+ * Geändert: 19.12.2026 19:35
  */
 package de.fulland.hoehenfeld
 
@@ -33,6 +33,8 @@ object Einstellungen {
 	val WATT_STUFEN = listOf(3, 10, 30)
 	private const val ZUHAUSE = "zuhause"
 	private const val REICHWEITE = "profil_reichweite"
+	private const val HALTE_AUS = "halte_aus"
+	private const val HALTE_BENUTZT = "halte_benutzt"
 
 	fun trinkMinuten(context: Context): Int = speicher(context).getInt(TRINKEN, 15)
 
@@ -128,6 +130,24 @@ object Einstellungen {
 
 	fun reichweiteSetzen(context: Context, reichweite: Reichweite) {
 		speicher(context).edit().putInt(REICHWEITE, reichweite.ordinal).apply()
+	}
+
+	// Abgewählte Sorten auf der Seite „Nächster Halt“
+	fun haltesorten(context: Context): Set<Haltesorte> {
+		val aus = speicher(context).getStringSet(HALTE_AUS, null).orEmpty()
+		return Haltesorte.entries.filterTo(mutableSetOf()) { it.name !in aus }
+	}
+
+	fun haltesorteUmschalten(context: Context, sorte: Haltesorte) {
+		val aus = speicher(context).getStringSet(HALTE_AUS, null).orEmpty()
+		speicher(context).edit().putStringSet(HALTE_AUS, if (sorte.name in aus) aus - sorte.name else aus + sorte.name).apply()
+	}
+
+	// Wer die Seite nie öffnet, braucht unterwegs auch keine Abfragen
+	fun halteBenutzt(context: Context): Boolean = speicher(context).getBoolean(HALTE_BENUTZT, false)
+
+	fun halteBenutztSetzen(context: Context) {
+		speicher(context).edit().putBoolean(HALTE_BENUTZT, true).apply()
 	}
 
 	private fun setzen(context: Context, name: String, minuten: Int) {

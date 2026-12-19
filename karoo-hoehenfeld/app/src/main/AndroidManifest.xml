@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: AndroidManifest.xml
-	Version: 1.14.0
-	Geändert: 19.12.2026 18:05
+	Version: 1.15.0
+	Geändert: 19.12.2026 19:35
 -->
 <manifest
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -54,6 +54,10 @@
 
 		<receiver
 			android:name=".AnstiegReceiver"
+			android:exported="false" />
+
+		<receiver
+			android:name=".HalteReceiver"
 			android:exported="false" />
 
 		<receiver

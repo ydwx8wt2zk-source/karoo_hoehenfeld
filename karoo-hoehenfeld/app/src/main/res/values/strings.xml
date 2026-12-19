@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: strings.xml
-	Version: 1.26.0
-	Geändert: 19.12.2026 18:05
+	Version: 1.27.0
+	Geändert: 19.12.2026 19:35
 -->
 <resources>
 	<string name="app_name">KarooApp</string>
@@ -36,6 +36,10 @@
 	<string name="geraete_description">Alle verbundenen Geräte mit ihrem Akkustand</string>
 	<string name="profil_name">Höhenprofil</string>
 	<string name="profil_description">Profil der nächsten Kilometer, Antippen wechselt die Entfernung</string>
+	<string name="halte_name">Nächster Halt</string>
+	<string name="halte_description">Café, Bäcker, Wasser, WC und Supermarkt entlang der Route oder in der Nähe, Antippen öffnet die Navigation</string>
+	<string name="halt_km">km</string>
+	<string name="halte_quelle">Halte: © OpenStreetMap-Mitwirkende (ODbL), abgefragt über Overpass. Angaben und Öffnungszeiten können fehlen oder veraltet sein.</string>
 	<string name="musik_name">Musik</string>
 	<string name="musik_description">Spotify steuern und Playlists starten</string>
 	<string name="musik_zurueck">Vorheriger Titel</string>

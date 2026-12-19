@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
- * Version: 1.31.0
- * Geändert: 19.12.2026 18:59
+ * Version: 1.32.0
+ * Geändert: 19.12.2026 19:35
  */
 package de.fulland.hoehenfeld
 
@@ -484,6 +484,22 @@ class SeitenAnsichtTest {
 	private fun kartenBild(name: String, werte: KartenWerte, hoehe: Int, nacht: Boolean) {
 		val context = RuntimeEnvironment.getApplication()
 		speichern(name, KartenAnsicht.bauen(context, 480, hoehe, werte, nacht), 480, hoehe)
+	}
+
+	@Test
+	fun halte() {
+		val context = RuntimeEnvironment.getApplication()
+		val alle = Haltesorte.entries.toSet()
+		val vorschau = HalteDataType.VORSCHAU
+		val schrift = Typeface.createFromFile(File("src/test/schrift/IBMPlexSans-Bold.ttf"))
+		assertEquals(5, HalteAnsicht.zeilen(480, 726))
+		speichern("h1", HalteAnsicht.bauen(context, 480, 726, vorschau, alle, false, HalteReceiver.filter(context)) { HalteReceiver.ort(context, it) }, 480, 726)
+		val umkreis = vorschau.halte.mapIndexed { index, halt -> halt.copy(lage = "Luftlinie", richtung = index * 45) }.take(4)
+		speichern("h2", HalteAnsicht.bauen(context, 480, 726, Haltestand(umkreis, null), alle - Haltesorte.MARKT, true), 480, 726)
+		val lang = vorschau.halte.map { it.copy(ort = it.ort.copy(name = "Landbäckerei Musterhausen und Söhne"), meter = 123_400.0) }
+		speichern("h3", HalteAnsicht.bauen(context, 480, 726, Haltestand(lang, null), alle, false), 480, 726, schrift)
+		speichern("h4", HalteAnsicht.bauen(context, 480, 726, Haltestand(emptyList(), Haltelage.EMPFANG), alle, false), 480, 726)
+		speichern("h5", HalteAnsicht.bauen(context, 480, 240, Haltestand(vorschau.halte.take(HalteAnsicht.zeilen(480, 240)), null), alle, false), 480, 240)
 	}
 
 	// Die Schrift des Karoo ist höher als die des Tests, Zahlen dürfen trotzdem nicht abgeschnitten werden

@@ -1,7 +1,7 @@
 /*
  * Datei: Strecke.kt
- * Version: 1.1.0
- * Geändert: 19.12.2026 11:36
+ * Version: 1.2.0
+ * Geändert: 19.12.2026 19:35
  */
 package de.fulland.hoehenfeld
 
@@ -12,6 +12,8 @@ import kotlin.math.hypot
 import kotlin.math.max
 import kotlin.math.min
 import kotlin.math.sin
+
+data class Passage(val stelle: Double, val abstand: Double)
 
 data class Kurve(val winkel: Double, val kreisel: Boolean)
 
@@ -30,6 +32,39 @@ class Strecke(private val punkte: List<Pair<Double, Double>>, laenge: Double?) {
 
 	val laenge: Double
 		get() = meter.lastOrNull() ?: 0.0
+
+	// Erkennt dieselbe Route wieder, auch wenn der Karoo sie erneut meldet
+	val kennung: Int by lazy { punkte.hashCode() }
+
+	// Punkte der Route in festen Abständen, der letzte liegt genau auf bis
+	fun stuetzen(von: Double, bis: Double, abstand: Double): List<Pair<Double, Double>> {
+		val ende = min(bis, laenge)
+		return (generateSequence(max(von, 0.0)) { it + abstand }.takeWhile { it < ende } + ende).map(::punkt).toList()
+	}
+
+	// Alle Stellen, an denen die Route am Ort vorbeiführt, mit dem Abstand dort
+	fun passagen(ort: Pair<Double, Double>, radius: Double): List<Passage> {
+		val breite = cos(Math.toRadians(ort.first)) * GRAD_METER
+		val ergebnis = mutableListOf<Passage>()
+		var beste: Passage? = null
+		for (i in 1 until punkte.size) {
+			val ax = (punkte[i - 1].second - ort.second) * breite
+			val ay = (punkte[i - 1].first - ort.first) * GRAD_METER
+			val dx = (punkte[i].second - punkte[i - 1].second) * breite
+			val dy = (punkte[i].first - punkte[i - 1].first) * GRAD_METER
+			val quadrat = dx * dx + dy * dy
+			val anteil = if (quadrat <= 0) 0.0 else (-(ax * dx + ay * dy) / quadrat).coerceIn(0.0, 1.0)
+			val entfernung = hypot(ax + dx * anteil, ay + dy * anteil)
+			if (entfernung > radius) {
+				beste?.let { ergebnis += it }
+				beste = null
+			} else if (beste == null || entfernung < beste.abstand) {
+				beste = Passage(meter[i - 1] + (meter[i] - meter[i - 1]) * anteil, entfernung)
+			}
+		}
+		beste?.let { ergebnis += it }
+		return ergebnis
+	}
 
 	// Kompassrichtung zwischen zwei Stellen der Route
 	fun richtung(von: Double, bis: Double): Double? {
@@ -126,7 +161,7 @@ class Strecke(private val punkte: List<Pair<Double, Double>>, laenge: Double?) {
 		// Winkel zwischen -180 und 180 Grad
 		fun winkel(grad: Double): Double = ((grad + 180) % 360 + 360) % 360 - 180
 
-		private fun abstand(a: Pair<Double, Double>, b: Pair<Double, Double>): Double {
+		fun abstand(a: Pair<Double, Double>, b: Pair<Double, Double>): Double {
 			return hypot(b.first - a.first, (b.second - a.second) * cos(Math.toRadians(a.first))) * GRAD_METER
 		}
 	}

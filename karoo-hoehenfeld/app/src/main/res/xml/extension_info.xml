@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: extension_info.xml
-	Version: 1.6.0
-	Geändert: 19.12.2026 13:01
+	Version: 1.7.0
+	Geändert: 19.12.2026 19:35
 -->
 <ExtensionInfo
 	displayName="@string/app_name"
@@ -34,6 +34,12 @@
 		graphical="true"
 		icon="@drawable/ic_chart_area_line"
 		typeId="hoehenprofil" />
+	<DataType
+		description="@string/halte_description"
+		displayName="@string/halte_name"
+		graphical="true"
+		icon="@drawable/ic_coffee"
+		typeId="halte" />
 	<DataType
 		description="@string/musik_description"
 		displayName="@string/musik_name"

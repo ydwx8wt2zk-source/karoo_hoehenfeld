@@ -1,7 +1,7 @@
 /*
  * Datei: Abbiegen.kt
- * Version: 1.3.0
- * Geändert: 19.12.2026 18:05
+ * Version: 1.4.0
+ * Geändert: 19.12.2026 19:35
  */
 package de.fulland.hoehenfeld
 
@@ -111,6 +111,9 @@ object Abbiegen {
 
 	fun hoehenbild(): Hoehenbild? = rechner.hoehenbild()
 
+	// Route und die eigene Stelle darauf
+	fun strecke(): Pair<Strecke, Double?>? = rechner.strecke()
+
 	fun windstreifen(start: Double, laenge: Double): List<Windstueck> = rechner.windstreifen(start, laenge)
 
 	fun anstiegUmschalten() = rechner.anstiegUmschalten()
@@ -180,6 +183,9 @@ class Abbiegerechner {
 			else -> route(null, emptyList(), false)
 		}
 	}
+
+	@Synchronized
+	fun strecke(): Pair<Strecke, Double?>? = strecke?.let { it to rest?.let { rest -> (it.laenge - rest).coerceIn(0.0, it.laenge) } }
 
 	@Synchronized
 	fun berechnen(): Abbiegehinweis? {

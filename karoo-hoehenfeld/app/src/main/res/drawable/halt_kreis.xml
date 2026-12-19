@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Datei: halt_kreis.xml
+	Version: 1.0.0
+	Geändert: 19.12.2026 19:35
+-->
+<shape
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:shape="oval">
+	<solid android:color="#FFFFFFFF" />
+</shape>

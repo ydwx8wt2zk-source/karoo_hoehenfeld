@@ -1,7 +1,7 @@
 /*
  * Datei: HoehenfeldExtension.kt
- * Version: 1.33.0
- * Geändert: 19.12.2026 18:59
+ * Version: 1.34.0
+ * Geändert: 19.12.2026 19:35
  */
 package de.fulland.hoehenfeld
 
@@ -17,7 +17,7 @@ import io.hammerhead.karooext.models.PlayBeepPattern
 import io.hammerhead.karooext.models.RideState
 import io.hammerhead.karooext.models.StreamState
 
-class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.32.0") {
+class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.33.0") {
 	private val karooSystem by lazy { KarooSystemService(this) }
 
 	private val akkuwarnung by lazy { Akkuwarnung(karooSystem) }
@@ -33,6 +33,7 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.32.0") {
 			KartenDataType(karooSystem, extension),
 			GeraeteDataType(karooSystem, extension),
 			ProfilDataType(karooSystem, extension),
+			HalteDataType(karooSystem, extension),
 			MusikDataType(karooSystem, extension),
 		)
 	}
@@ -47,6 +48,7 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.32.0") {
 			if (faehrt && Einstellungen.abbiegeton(this)) karooSystem.dispatch(ABBIEGETON)
 		}
 		Schnellzugriff.starten(karooSystem)
+		Halte.starten(this, karooSystem)
 		bergwarnung.starten()
 		Verbindungen.starten(karooSystem)
 		Musik.starten(this, KarooNetz(karooSystem))
@@ -60,6 +62,7 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.32.0") {
 			Licht.fahrt(zustand)
 			Fahrtverlauf.fahrt(zustand)
 			wetter.fahrt(zustand)
+			Halte.fahrt(zustand)
 			// Nach der Fahrt soll niemand vor einem gesperrten Bildschirm stehen
 			if (zustand is RideState.Idle) Regensperre.entsperren()
 			if (zustand is RideState.Idle) Verpflegungsstand.neueFahrt(this)
@@ -90,6 +93,7 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.32.0") {
 		Licht.beenden()
 		Fahrtverlauf.beenden()
 		wetter.beenden()
+		Halte.beenden()
 		Regensperre.entsperren()
 		Musik.beenden()
 		karooSystem.disconnect()

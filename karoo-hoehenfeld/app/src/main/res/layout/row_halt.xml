@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Datei: row_halt.xml
+	Version: 1.0.0
+	Geändert: 19.12.2026 19:35
+-->
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:id="@+id/halt"
+	android:layout_width="match_parent"
+	android:layout_height="0dp"
+	android:layout_weight="1"
+	android:orientation="vertical">
+
+	<TextView
+		android:id="@+id/halt_linie"
+		android:layout_width="match_parent"
+		android:layout_height="1px" />
+
+	<LinearLayout
+		android:layout_width="match_parent"
+		android:layout_height="match_parent"
+		android:baselineAligned="false"
+		android:gravity="center_vertical"
+		android:orientation="horizontal"
+		android:paddingEnd="8dp"
+		android:paddingStart="6dp">
+
+		<FrameLayout
+			android:layout_width="32dp"
+			android:layout_height="32dp">
+
+			<ImageView
+				android:id="@+id/halt_kreis"
+				android:layout_width="match_parent"
+				android:layout_height="match_parent"
+				android:importantForAccessibility="no"
+				android:src="@drawable/halt_kreis" />
+
+			<ImageView
+				android:id="@+id/halt_symbol"
+				android:layout_width="19dp"
+				android:layout_height="19dp"
+				android:layout_gravity="center"
+				android:importantForAccessibility="no"
+				android:scaleType="fitCenter" />
+		</FrameLayout>
+
+		<LinearLayout
+			android:layout_width="0dp"
+			android:layout_height="match_parent"
+			android:layout_marginStart="7dp"
+			android:layout_weight="1"
+			android:orientation="vertical"
+			android:paddingBottom="3dp"
+			android:paddingTop="3dp">
+
+			<TextView
+				android:id="@+id/halt_name"
+				android:layout_width="match_parent"
+				android:layout_height="0dp"
+				android:layout_weight="44"
+				android:ellipsize="end"
+				android:gravity="center_vertical"
+				android:includeFontPadding="false"
+				android:maxLines="1"
+				android:textStyle="bold" />
+
+			<TextView
+				android:id="@+id/halt_lage"
+				android:layout_width="match_parent"
+				android:layout_height="0dp"
+				android:layout_weight="38"
+				android:ellipsize="end"
+				android:gravity="center_vertical"
+				android:includeFontPadding="false"
+				android:maxLines="1" />
+
+			<TextView
+				android:id="@+id/halt_zeit"
+				android:layout_width="match_parent"
+				android:layout_height="0dp"
+				android:layout_weight="38"
+				android:ellipsize="end"
+				android:gravity="center_vertical"
+				android:includeFontPadding="false"
+				android:maxLines="1" />
+		</LinearLayout>
+
+		<LinearLayout
+			android:layout_width="52dp"
+			android:layout_height="match_parent"
+			android:layout_marginStart="4dp"
+			android:orientation="vertical"
+			android:paddingBottom="7dp"
+			android:paddingTop="7dp">
+
+			<TextView
+				android:id="@+id/halt_km"
+				android:layout_width="match_parent"
+				android:layout_height="0dp"
+				android:layout_weight="62"
+				android:ellipsize="end"
+				android:gravity="center_vertical|end"
+				android:includeFontPadding="false"
+				android:maxLines="1"
+				android:textStyle="bold" />
+
+			<LinearLayout
+				android:layout_width="match_parent"
+				android:layout_height="0dp"
+				android:layout_weight="38"
+				android:gravity="center_vertical|end"
+				android:orientation="horizontal">
+
+				<ImageView
+					android:id="@+id/halt_pfeil"
+					android:layout_width="15dp"
+					android:layout_height="15dp"
+					android:layout_marginEnd="4dp"
+					android:importantForAccessibility="no"
+					android:scaleType="fitCenter" />
+
+				<TextView
+					android:id="@+id/halt_einheit"
+					android:layout_width="wrap_content"
+					android:layout_height="match_parent"
+					android:gravity="center_vertical"
+					android:includeFontPadding="false"
+					android:text="@string/halt_km" />
+			</LinearLayout>
+		</LinearLayout>
+	</LinearLayout>
+</LinearLayout>

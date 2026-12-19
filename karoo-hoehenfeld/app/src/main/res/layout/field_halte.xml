@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Datei: field_halte.xml
+	Version: 1.0.0
+	Geändert: 19.12.2026 19:35
+-->
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:id="@+id/halte"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:orientation="vertical">
+
+	<LinearLayout
+		android:id="@+id/h_filter"
+		android:layout_width="match_parent"
+		android:layout_height="35dp"
+		android:baselineAligned="false"
+		android:orientation="horizontal">
+
+		<FrameLayout
+			android:id="@+id/h_cafe"
+			android:layout_width="0dp"
+			android:layout_height="match_parent"
+			android:layout_margin="2dp"
+			android:layout_weight="1">
+
+			<ImageView
+				android:id="@+id/h_cafe_kachel"
+				android:layout_width="match_parent"
+				android:layout_height="match_parent"
+				android:importantForAccessibility="no"
+				android:scaleType="fitXY"
+				android:src="@drawable/halt_kachel" />
+
+			<ImageView
+				android:id="@+id/h_cafe_symbol"
+				android:layout_width="18dp"
+				android:layout_height="18dp"
+				android:layout_gravity="center"
+				android:importantForAccessibility="no"
+				android:scaleType="fitCenter" />
+		</FrameLayout>
+
+		<FrameLayout
+			android:id="@+id/h_baecker"
+			android:layout_width="0dp"
+			android:layout_height="match_parent"
+			android:layout_margin="2dp"
+			android:layout_weight="1">
+
+			<ImageView
+				android:id="@+id/h_baecker_kachel"
+				android:layout_width="match_parent"
+				android:layout_height="match_parent"
+				android:importantForAccessibility="no"
+				android:scaleType="fitXY"
+				android:src="@drawable/halt_kachel" />
+
+			<ImageView
+				android:id="@+id/h_baecker_symbol"
+				android:layout_width="18dp"
+				android:layout_height="18dp"
+				android:layout_gravity="center"
+				android:importantForAccessibility="no"
+				android:scaleType="fitCenter" />
+		</FrameLayout>
+
+		<FrameLayout
+			android:id="@+id/h_wasser"
+			android:layout_width="0dp"
+			android:layout_height="match_parent"
+			android:layout_margin="2dp"
+			android:layout_weight="1">
+
+			<ImageView
+				android:id="@+id/h_wasser_kachel"
+				android:layout_width="match_parent"
+				android:layout_height="match_parent"
+				android:importantForAccessibility="no"
+				android:scaleType="fitXY"
+				android:src="@drawable/halt_kachel" />
+
+			<ImageView
+				android:id="@+id/h_wasser_symbol"
+				android:layout_width="18dp"
+				android:layout_height="18dp"
+				android:layout_gravity="center"
+				android:importantForAccessibility="no"
+				android:scaleType="fitCenter" />
+		</FrameLayout>
+
+		<FrameLayout
+			android:id="@+id/h_wc"
+			android:layout_width="0dp"
+			android:layout_height="match_parent"
+			android:layout_margin="2dp"
+			android:layout_weight="1">
+
+			<ImageView
+				android:id="@+id/h_wc_kachel"
+				android:layout_width="match_parent"
+				android:layout_height="match_parent"
+				android:importantForAccessibility="no"
+				android:scaleType="fitXY"
+				android:src="@drawable/halt_kachel" />
+
+			<ImageView
+				android:id="@+id/h_wc_symbol"
+				android:layout_width="18dp"
+				android:layout_height="18dp"
+				android:layout_gravity="center"
+				android:importantForAccessibility="no"
+				android:scaleType="fitCenter" />
+		</FrameLayout>
+
+		<FrameLayout
+			android:id="@+id/h_markt"
+			android:layout_width="0dp"
+			android:layout_height="match_parent"
+			android:layout_margin="2dp"
+			android:layout_weight="1">
+
+			<ImageView
+				android:id="@+id/h_markt_kachel"
+				android:layout_width="match_parent"
+				android:layout_height="match_parent"
+				android:importantForAccessibility="no"
+				android:scaleType="fitXY"
+				android:src="@drawable/halt_kachel" />
+
+			<ImageView
+				android:id="@+id/h_markt_symbol"
+				android:layout_width="18dp"
+				android:layout_height="18dp"
+				android:layout_gravity="center"
+				android:importantForAccessibility="no"
+				android:scaleType="fitCenter" />
+		</FrameLayout>
+	</LinearLayout>
+
+	<TextView
+		android:id="@+id/h_meldung"
+		android:layout_width="match_parent"
+		android:layout_height="0dp"
+		android:layout_weight="1"
+		android:gravity="center"
+		android:paddingEnd="12dp"
+		android:paddingStart="12dp" />
+
+	<LinearLayout
+		android:id="@+id/h_liste"
+		android:layout_width="match_parent"
+		android:layout_height="0dp"
+		android:layout_weight="1"
+		android:orientation="vertical" />
+</LinearLayout>
