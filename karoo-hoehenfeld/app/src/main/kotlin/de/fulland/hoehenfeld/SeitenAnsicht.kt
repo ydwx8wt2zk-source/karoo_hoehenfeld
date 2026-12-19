@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsicht.kt
  * Version: 1.2.0
- * Geändert: 19.12.2026 08:11
+ * Geändert: 19.12.2026 08:13
  */
 package de.fulland.hoehenfeld
 
@@ -58,6 +58,9 @@ object SeitenAnsicht {
 		for ((icon, stufe) in akkus) {
 			views.setImageViewResource(icon, stufe?.symbol ?: R.drawable.ic_akku_0)
 		}
+		for (symbol in listOf(R.id.symbol_schaltwerk, R.id.symbol_radar)) {
+			views.setInt(symbol, "setColorFilter", normal.schrift)
+		}
 
 		for (zelle in zellen(context, werte, pause, akkus)) {
 			val farbe = zelle.farbe ?: normal
@@ -65,7 +68,7 @@ object SeitenAnsicht {
 			val symbolFarbe = if (zelle.icon in akkus) SeitenFarben.akkuSymbol(akkus[zelle.icon], nacht) else farbe.schrift
 			views.setInt(zelle.icon, "setColorFilter", symbolFarbe)
 			views.setTextColor(zelle.titel, farbe.schrift)
-			val symbolBreite = if (zelle.icon in akkus) 0f else (if (zelle.titelGroesse < 20f) 11f else 14f) * dichte
+			val symbolBreite = (if (zelle.titelGroesse < 20f) 11f else 14f) * dichte
 			val titelBreite = (zelle.breite + 6f) * breite / BASIS_BREITE - symbolBreite
 			views.setTextViewTextSize(
 				zelle.titel,

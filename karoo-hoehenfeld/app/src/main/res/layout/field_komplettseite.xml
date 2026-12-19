@@ -2,7 +2,7 @@
 <!--
 	Datei: field_komplettseite.xml
 	Version: 1.2.0
-	Geändert: 19.12.2026 08:11
+	Geändert: 19.12.2026 08:13
 -->
 <LinearLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -577,14 +577,29 @@
 			android:gravity="center"
 			android:orientation="vertical">
 
-			<TextView
-				android:id="@+id/titel_schaltwerk"
+			<LinearLayout
 				android:layout_width="wrap_content"
 				android:layout_height="wrap_content"
-				android:includeFontPadding="false"
-				android:maxLines="1"
-				android:text="@string/titel_schaltwerk"
-				android:textSize="9dp" />
+				android:gravity="center"
+				android:orientation="horizontal">
+
+				<ImageView
+					android:id="@+id/symbol_schaltwerk"
+					android:layout_width="9dp"
+					android:layout_height="9dp"
+					android:importantForAccessibility="no"
+					android:src="@drawable/ic_settings_bolt" />
+
+				<TextView
+					android:id="@+id/titel_schaltwerk"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:layout_marginStart="2dp"
+					android:includeFontPadding="false"
+					android:maxLines="1"
+					android:text="@string/titel_schaltwerk"
+					android:textSize="9dp" />
+			</LinearLayout>
 
 			<ImageView
 				android:id="@+id/icon_schaltwerk"
@@ -611,14 +626,29 @@
 			android:gravity="center"
 			android:orientation="vertical">
 
-			<TextView
-				android:id="@+id/titel_radar"
+			<LinearLayout
 				android:layout_width="wrap_content"
 				android:layout_height="wrap_content"
-				android:includeFontPadding="false"
-				android:maxLines="1"
-				android:text="@string/titel_radar"
-				android:textSize="9dp" />
+				android:gravity="center"
+				android:orientation="horizontal">
+
+				<ImageView
+					android:id="@+id/symbol_radar"
+					android:layout_width="9dp"
+					android:layout_height="9dp"
+					android:importantForAccessibility="no"
+					android:src="@drawable/ic_radar" />
+
+				<TextView
+					android:id="@+id/titel_radar"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:layout_marginStart="2dp"
+					android:includeFontPadding="false"
+					android:maxLines="1"
+					android:text="@string/titel_radar"
+					android:textSize="9dp" />
+			</LinearLayout>
 
 			<ImageView
 				android:id="@+id/icon_radar"
