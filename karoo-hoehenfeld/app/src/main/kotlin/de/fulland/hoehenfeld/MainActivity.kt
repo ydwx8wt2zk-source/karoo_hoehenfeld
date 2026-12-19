@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.3.0
- * Geändert: 19.12.2026 10:09
+ * Version: 1.4.0
+ * Geändert: 19.12.2026 10:37
  */
 package de.fulland.hoehenfeld
 
@@ -27,6 +27,7 @@ class MainActivity : Activity() {
 		knopf(R.id.essen_minus) { Einstellungen.essenSetzen(this, Einstellungen.essMinuten(this) - it) }
 		knopf(R.id.essen_plus) { Einstellungen.essenSetzen(this, Einstellungen.essMinuten(this) + it) }
 		findViewById<Button>(R.id.spotify_knopf).setOnClickListener { spotify() }
+		findViewById<Button>(R.id.handy_knopf).setOnClickListener { handy() }
 		karooSystem.connect()
 		anzeigen()
 		anmeldungPruefen(intent)
@@ -40,6 +41,40 @@ class MainActivity : Activity() {
 	override fun onDestroy() {
 		karooSystem.disconnect()
 		super.onDestroy()
+	}
+
+	private fun handy() {
+		when {
+			Handy.eingerichtet(this) -> {
+				Handy.entfernen(this)
+				anzeigen()
+			}
+			!Handy.erlaubt(this) -> requestPermissions(arrayOf(Handy.RECHT), 1)
+			else -> handySuchen()
+		}
+	}
+
+	override fun onRequestPermissionsResult(requestCode: Int, permissions: Array<String>, grantResults: IntArray) {
+		super.onRequestPermissionsResult(requestCode, permissions, grantResults)
+		if (Handy.erlaubt(this)) handySuchen() else handyStand(getString(R.string.handy_verboten))
+	}
+
+	private fun handySuchen() {
+		val knopf = findViewById<Button>(R.id.handy_knopf)
+		knopf.isEnabled = false
+		Handy.einrichten(this) { text, fertig ->
+			if (!isDestroyed) {
+				if (fertig) {
+					knopf.isEnabled = true
+					anzeigen()
+				}
+				handyStand(text)
+			}
+		}
+	}
+
+	private fun handyStand(text: String) {
+		findViewById<TextView>(R.id.handy_stand).text = text
 	}
 
 	private fun spotify() {
@@ -95,6 +130,9 @@ class MainActivity : Activity() {
 		minuten(R.id.essen_wert, Einstellungen.essMinuten(this))
 		val angemeldet = SpotifyZugang.angemeldet(this)
 		spotifyStand(getString(if (angemeldet) R.string.spotify_an else R.string.spotify_aus))
+		val handy = Handy.eingerichtet(this)
+		handyStand(getString(if (handy) R.string.handy_an else R.string.handy_aus))
+		findViewById<Button>(R.id.handy_knopf).setText(if (handy) R.string.handy_trennen else R.string.handy_verbinden)
 		findViewById<Button>(R.id.spotify_knopf).setText(if (angemeldet) R.string.spotify_abmelden else R.string.spotify_anmelden)
 	}
 

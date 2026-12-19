@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: field_musik.xml
-	Version: 1.1.0
-	Geändert: 19.12.2026 10:24
+	Version: 1.2.0
+	Geändert: 19.12.2026 10:37
 -->
 <LinearLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -11,12 +11,30 @@
 	android:layout_width="match_parent"
 	android:orientation="vertical">
 
+	<ImageView
+		android:id="@+id/hinweis_abbiegen"
+		android:layout_width="match_parent"
+		android:layout_height="0dp"
+		android:layout_weight="148"
+		android:importantForAccessibility="no"
+		android:scaleType="fitXY"
+		android:visibility="gone" />
+
 	<LinearLayout
 		android:id="@+id/musik_player"
 		android:layout_height="0dp"
 		android:layout_weight="556"
 		android:layout_width="match_parent"
 		android:orientation="vertical">
+
+		<ImageView
+			android:id="@+id/musik_abbiegen"
+			android:layout_width="match_parent"
+			android:layout_height="0dp"
+			android:layout_weight="200"
+			android:importantForAccessibility="no"
+			android:scaleType="fitXY"
+			android:visibility="gone" />
 
 		<LinearLayout
 			android:id="@+id/musik_info"
@@ -178,6 +196,50 @@
 					android:layout_height="40dp"
 					android:layout_width="40dp"
 					android:src="@drawable/ic_player_skip_forward" />
+			</LinearLayout>
+		</LinearLayout>
+
+		<LinearLayout
+			android:id="@+id/musik_laut"
+			android:layout_width="match_parent"
+			android:layout_height="0dp"
+			android:layout_marginTop="1dp"
+			android:layout_weight="104"
+			android:baselineAligned="false"
+			android:orientation="horizontal"
+			android:visibility="gone">
+
+			<LinearLayout
+				android:id="@+id/musik_leiser"
+				android:layout_width="0dp"
+				android:layout_height="match_parent"
+				android:layout_weight="1"
+				android:contentDescription="@string/musik_leiser"
+				android:gravity="center">
+
+				<ImageView
+					android:id="@+id/musik_leiser_symbol"
+					android:layout_width="36dp"
+					android:layout_height="36dp"
+					android:importantForAccessibility="no"
+					android:src="@drawable/ic_volume_2" />
+			</LinearLayout>
+
+			<LinearLayout
+				android:id="@+id/musik_lauter"
+				android:layout_width="0dp"
+				android:layout_height="match_parent"
+				android:layout_marginStart="1dp"
+				android:layout_weight="1"
+				android:contentDescription="@string/musik_lauter"
+				android:gravity="center">
+
+				<ImageView
+					android:id="@+id/musik_lauter_symbol"
+					android:layout_width="36dp"
+					android:layout_height="36dp"
+					android:importantForAccessibility="no"
+					android:src="@drawable/ic_volume" />
 			</LinearLayout>
 		</LinearLayout>
 
@@ -596,7 +658,18 @@
 				android:src="@drawable/ic_player_play" />
 		</LinearLayout>
 
+		<ImageView
+			android:id="@+id/liste_abbiegen"
+			android:layout_width="match_parent"
+			android:layout_height="0dp"
+			android:layout_marginTop="1dp"
+			android:layout_weight="104"
+			android:importantForAccessibility="no"
+			android:scaleType="fitXY"
+			android:visibility="gone" />
+
 		<LinearLayout
+			android:id="@+id/liste_fuss"
 			android:baselineAligned="false"
 			android:layout_height="0dp"
 			android:layout_marginTop="1dp"

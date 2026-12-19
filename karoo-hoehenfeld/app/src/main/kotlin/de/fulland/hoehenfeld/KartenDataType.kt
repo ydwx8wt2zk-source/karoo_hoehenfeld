@@ -1,7 +1,7 @@
 /*
  * Datei: KartenDataType.kt
- * Version: 1.1.0
- * Geändert: 19.12.2026 09:38
+ * Version: 1.2.0
+ * Geändert: 19.12.2026 10:37
  */
 package de.fulland.hoehenfeld
 
@@ -49,12 +49,12 @@ class KartenDataType(
 
 		// Der Karoo nimmt höchstens eine Aktualisierung pro Sekunde an
 		val executor = Executors.newSingleThreadScheduledExecutor()
-		var letzterStand: Pair<KartenWerte, Boolean>? = null
+		var letzterStand: Triple<KartenWerte, Boolean, Abbiegehinweis?>? = null
 		executor.scheduleWithFixedDelay({
 			try {
-				val stand = (if (config.preview) VORSCHAU else aktuell(speicher)) to istNacht(context)
+				val stand = Triple(if (config.preview) VORSCHAU else aktuell(speicher), istNacht(context), if (config.preview) null else Abbiegen.hinweis())
 				if (stand != letzterStand) {
-					emitter.updateView(KartenAnsicht.bauen(context, config.viewSize.first, config.viewSize.second, stand.first, stand.second))
+					emitter.updateView(KartenAnsicht.bauen(context, config.viewSize.first, config.viewSize.second, stand.first, stand.second, stand.third))
 					letzterStand = stand
 				}
 			} catch (e: Exception) {
@@ -88,8 +88,8 @@ class KartenDataType(
 			karooSystem.wert(DataType.Type.DISTANCE_TO_DESTINATION, DataType.Field.DISTANCE_TO_DESTINATION) { speicher.aendern { copy(restStrecke = it) } },
 			karooSystem.wert(DataType.Type.RIDE_TIME, DataType.Field.RIDE_TIME) { speicher.gesamtzeit = it },
 			// Headwind meldet Fehler als negative Richtung
-			karooSystem.headwind("headwind") { speicher.aendern { copy(windrichtung = it?.takeIf { grad -> grad >= 0 }) } },
-			karooSystem.headwind("headwindSpeed") { speicher.aendern { copy(gegenwind = it) } },
+			karooSystem.headwind("headwind") { speicher.aendern { copy(windrichtung = it?.takeIf { grad -> grad >= 0 }).mitGegenwind() } },
+			karooSystem.headwind("windSpeed") { speicher.aendern { copy(wind = it).mitGegenwind() } },
 			karooSystem.wert(DataType.Type.TEMPERATURE, DataType.Field.TEMPERATURE) { speicher.aendern { copy(temperatur = it) } },
 			karooSystem.wert(DataType.Type.HEART_RATE, DataType.Field.HEART_RATE) { speicher.aendern { copy(puls = it) } },
 			karooSystem.wert(DataType.Type.SMOOTHED_10S_AVERAGE_POWER, DataType.Field.SMOOTHED_10S_AVERAGE_POWER) { speicher.aendern { copy(watt = it) } },

@@ -1,7 +1,7 @@
 /*
  * Datei: KomplettseiteDataType.kt
- * Version: 1.6.0
- * Geändert: 19.12.2026 10:17
+ * Version: 1.7.0
+ * Geändert: 19.12.2026 10:37
  */
 package de.fulland.hoehenfeld
 
@@ -50,7 +50,7 @@ class KomplettseiteDataType(
 
 		// Der Karoo nimmt höchstens eine Aktualisierung pro Sekunde an
 		val executor = Executors.newSingleThreadScheduledExecutor()
-		var letzterStand: Pair<SeitenWerte, Boolean>? = null
+		var letzterStand: Triple<SeitenWerte, Boolean, Abbiegehinweis?>? = null
 		executor.scheduleWithFixedDelay({
 			try {
 				val werte = if (config.preview) {
@@ -65,10 +65,10 @@ class KomplettseiteDataType(
 						fahrzeit = null,
 					)
 				}
-				val stand = werte to istNacht(context)
+				val stand = Triple(werte, istNacht(context), if (config.preview) null else Abbiegen.hinweis())
 				if (stand != letzterStand) {
 					emitter.updateView(
-						SeitenAnsicht.bauen(context, config.viewSize.first, config.viewSize.second, stand.first, stand.second, klick),
+						SeitenAnsicht.bauen(context, config.viewSize.first, config.viewSize.second, stand.first, stand.second, klick, stand.third),
 					)
 					letzterStand = stand
 				}
@@ -111,9 +111,8 @@ class KomplettseiteDataType(
 				speicher.schaltwerk = Akkustufe.ausStatus(punkt?.values?.get(DataType.Field.SHIFTING_BATTERY_STATUS_REAR_DERAILLEUR))
 			},
 			// Headwind meldet Fehler als negative Richtung
-			karooSystem.headwind("headwind") { speicher.aendern { copy(windrichtung = it?.takeIf { grad -> grad >= 0 }) } },
-			karooSystem.headwind("headwindSpeed") { speicher.aendern { copy(gegenwind = it) } },
-			karooSystem.headwind("windSpeed") { speicher.aendern { copy(wind = it) } },
+			karooSystem.headwind("headwind") { speicher.aendern { copy(windrichtung = it?.takeIf { grad -> grad >= 0 }).mitGegenwind() } },
+			karooSystem.headwind("windSpeed") { speicher.aendern { copy(wind = it).mitGegenwind() } },
 			karooSystem.headwind("windGusts") { speicher.aendern { copy(boeen = it) } },
 			karooSystem.addConsumer { geraete: SavedDevices -> speicher.geraete = AkkuTeile.lesen(geraete) },
 			karooSystem.addConsumer { profil: UserProfile ->

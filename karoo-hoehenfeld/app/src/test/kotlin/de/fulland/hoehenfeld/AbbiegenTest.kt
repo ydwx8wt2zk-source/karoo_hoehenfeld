@@ -1,0 +1,103 @@
+/*
+ * Datei: AbbiegenTest.kt
+ * Version: 1.0.0
+ * Geändert: 19.12.2026 10:37
+ */
+package de.fulland.hoehenfeld
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+import kotlin.math.cos
+import kotlin.math.sin
+
+class AbbiegenTest {
+	// Baut eine Route aus Abschnitten: Richtung in Grad und Länge in Metern
+	private fun strecke(vararg teile: Pair<Double, Double>): Strecke {
+		var punkt = 51.9 to 8.4
+		val punkte = mutableListOf(punkt)
+		for ((grad, meter) in teile) {
+			val rad = Math.toRadians(grad)
+			punkt = (punkt.first + cos(rad) * meter / 111_195) to (punkt.second + sin(rad) * meter / 111_195 / cos(Math.toRadians(punkt.first)))
+			punkte += punkt
+		}
+		return Strecke(punkte, null)
+	}
+
+	// Kreisverkehr mit 12 m Radius: Einfahrt rechts, links herum, Ausfahrt rechts
+	private fun kreisel(herum: Int): Strecke {
+		val ring = (0..herum / 15).map { 60.0 - it * 15 to 3.14 }
+		val raus = ring.last().first + 60
+		return strecke(0.0 to 500.0, *ring.toTypedArray(), raus to 500.0)
+	}
+
+	private fun rechner(strecke: Strecke, position: Double, bisKurve: Double?) = Abbiegerechner().apply {
+		route(strecke, listOf(HoehenPunkt(0.0, 100.0), HoehenPunkt(500.0, 100.0), HoehenPunkt(1_000.0, 130.0)), false)
+		rest = strecke.laenge - position
+		this.bisKurve = bisKurve
+	}
+
+	@Test
+	fun richtungen() {
+		fun symbol(grad: Double, versatz: Double = 0.0) = Abbiegerechner.symbol(strecke(0.0 to 500.0, grad to 500.0).kurve(500.0 + versatz)!!.winkel)
+		assertEquals(R.drawable.ic_corner_up_right, symbol(90.0))
+		assertEquals(R.drawable.ic_corner_up_right, symbol(90.0, 20.0))
+		assertEquals(R.drawable.ic_corner_up_left, symbol(270.0, -20.0))
+		assertEquals(R.drawable.ic_arrow_bear_left, symbol(325.0))
+		assertEquals(R.drawable.ic_arrow_sharp_turn_right, symbol(140.0))
+		assertEquals(R.drawable.ic_arrow_back_up, symbol(178.0))
+		assertEquals(R.drawable.ic_arrow_up, symbol(5.0))
+		// Weite Kurve in mehreren Stücken
+		val weit = strecke(0.0 to 500.0, 22.0 to 8.0, 45.0 to 8.0, 67.0 to 8.0, 90.0 to 500.0)
+		assertEquals(90.0, weit.kurve(510.0)!!.winkel, 12.0)
+		assertFalse(weit.kurve(510.0)!!.kreisel)
+	}
+
+	@Test
+	fun kreisverkehr() {
+		val geradeaus = kreisel(120).kurve(500.0)!!
+		assertTrue(geradeaus.kreisel)
+		assertEquals(0.0, geradeaus.winkel, 15.0)
+		val links = kreisel(210).kurve(495.0)!!
+		assertTrue(links.kreisel)
+		assertEquals(-90.0, links.winkel, 20.0)
+		// Links abbiegen mit einer folgenden Kurve ist kein Kreisverkehr
+		assertFalse(strecke(0.0 to 500.0, 270.0 to 40.0, 300.0 to 500.0).kurve(500.0)!!.kreisel)
+	}
+
+	@Test
+	fun hinweis() {
+		val route = strecke(0.0 to 500.0, 90.0 to 500.0)
+		assertNull(rechner(route, 100.0, 400.0).berechnen())
+		assertNull(rechner(route, 100.0, null).berechnen())
+		val rechner = rechner(route, 250.0, 250.0)
+		rechner.tempo = 5.0
+		rechner.wind = 20.0
+		// Rückenwind vor der Kurve wird zu Seitenwind
+		rechner.windrichtung = 0.0
+		val quer = rechner.berechnen()!!
+		assertEquals(R.drawable.ic_corner_up_right, quer.symbol)
+		assertEquals(listOf("250 m", "in 50 Sek.", "Seite"), listOf(quer.entfernung, quer.zusatz, quer.windart))
+		assertEquals(6.0, quer.steigung!!, 0.1)
+		// Wind weht nach links, nach der Rechtskurve also von vorn
+		rechner.windrichtung = 270.0
+		assertEquals("−20", rechner.berechnen()!!.windText)
+		rechner.windrichtung = 90.0
+		assertEquals("+20", rechner.berechnen()!!.windText)
+
+		rechner.route(route, emptyList(), true)
+		assertNull(rechner.berechnen())
+		assertEquals("Jetzt", rechner(route, 495.0, 5.0).berechnen()!!.entfernung)
+		assertTrue(rechner(route, 900.0, 100.0).berechnen()!!.ziel)
+	}
+
+	@Test
+	fun gegenwind() {
+		val werte = SeitenWerte(windrichtung = 0.0, wind = 12.0)
+		assertEquals(-12.0, werte.mitGegenwind().gegenwind!!, 0.01)
+		assertEquals(12.0, werte.copy(windrichtung = 180.0).mitGegenwind().gegenwind!!, 0.01)
+		assertNull(werte.copy(windrichtung = null).mitGegenwind().gegenwind)
+	}
+}

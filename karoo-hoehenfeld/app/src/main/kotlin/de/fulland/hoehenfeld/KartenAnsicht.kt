@@ -1,7 +1,7 @@
 /*
  * Datei: KartenAnsicht.kt
- * Version: 1.1.0
- * Geändert: 19.12.2026 09:38
+ * Version: 1.2.0
+ * Geändert: 19.12.2026 10:37
  */
 package de.fulland.hoehenfeld
 
@@ -28,13 +28,13 @@ object KartenAnsicht {
 	private const val ZUSATZ_AB = 0.36f
 	private const val MAX_PIXEL = 110_000f
 
-	fun bauen(context: Context, breite: Int, hoehe: Int, werte: KartenWerte, nacht: Boolean): RemoteViews {
+	fun bauen(context: Context, breite: Int, hoehe: Int, werte: KartenWerte, nacht: Boolean, abbiegen: Abbiegehinweis? = null): RemoteViews {
 		return RemoteViews(context.packageName, R.layout.field_karte).apply {
-			setImageViewBitmap(R.id.karte, zeichnen(context, breite.coerceAtLeast(1), hoehe.coerceAtLeast(1), werte, nacht))
+			setImageViewBitmap(R.id.karte, zeichnen(context, breite.coerceAtLeast(1), hoehe.coerceAtLeast(1), werte, nacht, abbiegen))
 		}
 	}
 
-	private fun zeichnen(context: Context, breite: Int, hoehe: Int, werte: KartenWerte, nacht: Boolean): Bitmap {
+	private fun zeichnen(context: Context, breite: Int, hoehe: Int, werte: KartenWerte, nacht: Boolean, abbiegen: Abbiegehinweis?): Bitmap {
 		// Große Felder kleiner zeichnen, damit die Übertragung zum Karoo klein bleibt
 		val verkleinern = min(1f, sqrt(MAX_PIXEL / (breite.toFloat() * hoehe)))
 		val b = (breite * verkleinern).roundToInt().coerceAtLeast(1)
@@ -57,6 +57,10 @@ object KartenAnsicht {
 
 		links(context, canvas, werte.seite, wind, mitte, oben, s)
 		rechts(context, canvas, werte, normal, nacht, mitte, b.toFloat(), oben, s)
+		if (abbiegen != null) {
+			AbbiegeAnsicht.malen(context, canvas, if (zusatz) kopf else h * 0.5f, b.toFloat(), h.toFloat(), abbiegen)
+			return bitmap
+		}
 		if (zusatz) zusatzzeile(context, canvas, werte.seite, normal, nacht, kopf, b.toFloat(), h.toFloat(), s)
 		return bitmap
 	}

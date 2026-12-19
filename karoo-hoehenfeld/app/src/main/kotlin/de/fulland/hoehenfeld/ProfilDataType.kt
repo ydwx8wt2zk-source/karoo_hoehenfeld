@@ -1,7 +1,7 @@
 /*
  * Datei: ProfilDataType.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 10:09
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 10:37
  */
 package de.fulland.hoehenfeld
 
@@ -49,13 +49,13 @@ class ProfilDataType(
 		val klick = if (config.preview) null else ProfilReceiver.klick(context)
 
 		val executor = Executors.newSingleThreadScheduledExecutor()
-		var letzterStand: Pair<ProfilWerte?, Boolean>? = null
+		var letzterStand: Triple<ProfilWerte?, Boolean, Abbiegehinweis?>? = null
 		executor.scheduleWithFixedDelay({
 			try {
 				val werte = if (config.preview) VORSCHAU else aktuell(speicher, Einstellungen.reichweite(context))
-				val stand = werte to istNacht(context)
+				val stand = Triple(werte, istNacht(context), if (config.preview) null else Abbiegen.hinweis())
 				if (stand != letzterStand) {
-					emitter.updateView(ProfilAnsicht.bauen(context, config.viewSize.first, config.viewSize.second, werte, stand.second, klick))
+					emitter.updateView(ProfilAnsicht.bauen(context, config.viewSize.first, config.viewSize.second, werte, stand.second, klick, stand.third))
 					letzterStand = stand
 				}
 			} catch (e: Exception) {

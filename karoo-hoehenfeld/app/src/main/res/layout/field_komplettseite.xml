@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: field_komplettseite.xml
-	Version: 1.3.0
-	Geändert: 19.12.2026 10:17
+	Version: 1.4.0
+	Geändert: 19.12.2026 10:37
 -->
 <LinearLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -20,7 +20,18 @@
 		android:importantForAccessibility="no"
 		android:scaleType="fitXY" />
 
+	<ImageView
+		android:id="@+id/abbiegen"
+		android:layout_width="match_parent"
+		android:layout_height="0dp"
+		android:layout_marginTop="1dp"
+		android:layout_weight="148"
+		android:importantForAccessibility="no"
+		android:scaleType="fitXY"
+		android:visibility="gone" />
+
 	<LinearLayout
+		android:id="@+id/reihe_strecke"
 		android:layout_width="match_parent"
 		android:layout_height="0dp"
 		android:layout_marginTop="1dp"

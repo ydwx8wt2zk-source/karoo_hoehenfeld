@@ -1,7 +1,7 @@
 /*
  * Datei: MusikAnsicht.kt
- * Version: 1.1.0
- * Geändert: 19.12.2026 10:24
+ * Version: 1.2.0
+ * Geändert: 19.12.2026 10:37
  */
 package de.fulland.hoehenfeld
 
@@ -12,6 +12,7 @@ import android.view.View
 import android.widget.RemoteViews
 import java.util.Locale
 import kotlin.math.min
+import kotlin.math.roundToInt
 
 class MusikKlicks(val aktion: (MusikAktion) -> PendingIntent, val app: PendingIntent)
 
@@ -30,7 +31,7 @@ object MusikAnsicht {
 		Eintrag(R.id.eintrag_5, R.id.eintrag_5_titel, R.id.eintrag_5_text, R.id.eintrag_5_symbol),
 	)
 
-	fun bauen(context: Context, breite: Int, hoehe: Int, stand: MusikStand, jetzt: Long, nacht: Boolean, klicks: MusikKlicks? = null): RemoteViews {
+	fun bauen(context: Context, breite: Int, hoehe: Int, stand: MusikStand, jetzt: Long, nacht: Boolean, klicks: MusikKlicks? = null, laut: Boolean = false, abbiegen: Abbiegehinweis? = null): RemoteViews {
 		val views = RemoteViews(context.packageName, R.layout.field_musik)
 		// In niedrigen Feldern bleiben nur Titel und die drei großen Tasten
 		val niedrig = hoehe < breite
@@ -44,6 +45,24 @@ object MusikAnsicht {
 		zeigen(views, R.id.musik_hinweis, hinweis != null)
 		zeigen(views, R.id.musik_liste, liste)
 		zeigen(views, R.id.musik_schalter, !niedrig)
+		zeigen(views, R.id.musik_laut, laut && !niedrig)
+		knopf(views, R.id.musik_leiser, R.id.musik_leiser_symbol, SeitenFarben.normal(nacht))
+		knopf(views, R.id.musik_lauter, R.id.musik_lauter_symbol, SeitenFarben.normal(nacht))
+
+		// Der Abbiegehinweis ersetzt nur Flächen ohne Tasten, die man gerade trifft
+		zeigen(views, R.id.musik_info, abbiegen == null)
+		zeigen(views, R.id.musik_abbiegen, abbiegen != null)
+		zeigen(views, R.id.hinweis_abbiegen, abbiegen != null && hinweis != null)
+		zeigen(views, R.id.liste_fuss, abbiegen == null)
+		zeigen(views, R.id.liste_abbiegen, abbiegen != null)
+		if (abbiegen != null) {
+			val (ziel, anteil) = when {
+				liste -> R.id.liste_abbiegen to 104f / 734f
+				hinweis != null -> R.id.hinweis_abbiegen to 148f / 704f
+				else -> R.id.musik_abbiegen to 200f / (430f + (if (niedrig) 0f else 124f) + if (laut && !niedrig) 104f else 0f)
+			}
+			views.setImageViewBitmap(ziel, AbbiegeAnsicht.bild(context, breite, (hoehe * anteil).roundToInt(), abbiegen))
+		}
 
 		stand.wiedergabe?.let { player(views, stand, it, jetzt, nacht, faktor) }
 		hinweis?.let { hinweis(views, it, nacht, faktor) }
@@ -123,6 +142,8 @@ object MusikAnsicht {
 			R.id.musik_zurueck to MusikAktion.ZURUECK,
 			R.id.musik_start to MusikAktion.START,
 			R.id.musik_weiter to MusikAktion.WEITER,
+			R.id.musik_leiser to MusikAktion.LEISER,
+			R.id.musik_lauter to MusikAktion.LAUTER,
 			R.id.musik_zufall to MusikAktion.ZUFALL,
 			R.id.musik_wiederholen to MusikAktion.WIEDERHOLEN,
 			R.id.musik_playlists to MusikAktion.LISTE_AUF,

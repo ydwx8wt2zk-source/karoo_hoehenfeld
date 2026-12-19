@@ -1,7 +1,7 @@
 /*
  * Datei: HoehenfeldExtension.kt
- * Version: 1.10.0
- * Geändert: 19.12.2026 10:09
+ * Version: 1.11.0
+ * Geändert: 19.12.2026 10:37
  */
 package de.fulland.hoehenfeld
 
@@ -14,7 +14,7 @@ import io.hammerhead.karooext.models.PlayBeepPattern
 import io.hammerhead.karooext.models.RideState
 import io.hammerhead.karooext.models.StreamState
 
-class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.10.0") {
+class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.11.0") {
 	private val karooSystem by lazy { KarooSystemService(this) }
 
 	@Volatile
@@ -33,6 +33,7 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.10.0") {
 	override fun onCreate() {
 		super.onCreate()
 		karooSystem.connect()
+		Abbiegen.starten(karooSystem)
 		Musik.starten(this, KarooNetz(karooSystem))
 		// Ohne laufende Fahrt beginnen die Timer wieder bei null
 		karooSystem.addConsumer { zustand: RideState ->
@@ -47,6 +48,8 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.10.0") {
 	}
 
 	override fun onDestroy() {
+		Abbiegen.beenden()
+		Handy.trennen()
 		Musik.beenden()
 		karooSystem.disconnect()
 		super.onDestroy()

@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
- * Version: 1.10.0
- * Geändert: 19.12.2026 10:24
+ * Version: 1.11.0
+ * Geändert: 19.12.2026 10:37
  */
 package de.fulland.hoehenfeld
 
@@ -58,6 +58,7 @@ class SeitenAnsichtTest {
 		musikBild("m6", musik.copy(wiedergabe = musik.wiedergabe?.copy(titel = "Ein sehr langer Titel der nicht passt", laeuft = false, wiederholung = Wiederholung.TITEL)), true)
 		musikBild("m7", musik.copy(listeOffen = true, seite = 1), true)
 		musikBild("m8", musik, false, 365)
+		abbiegeBilder()
 		musikBild("m9", musik.copy(listeOffen = true), false, 365)
 		profilBild("p1", ProfilDataType.BEISPIEL, 1_000.0, Reichweite.KM5, 212, false)
 		profilBild("p2", ProfilDataType.BEISPIEL, 0.0, Reichweite.KM20, 212, false)
@@ -277,6 +278,25 @@ class SeitenAnsichtTest {
 	private fun bild(name: String, werte: SeitenWerte, nacht: Boolean) {
 		val context = RuntimeEnvironment.getApplication()
 		speichern(name, SeitenAnsicht.bauen(context, 480, 726, werte, nacht), 480, 726)
+	}
+
+	private fun abbiegeBilder() {
+		val context = RuntimeEnvironment.getApplication()
+		val fern = Abbiegehinweis.BEISPIEL
+		val nah = Abbiegehinweis(R.drawable.ic_arrow_sharp_turn_left, 40, 14, 5, gegenwind = -9, windart = "Rücken", steigung = 0.4)
+		val kreisel = Abbiegehinweis(R.drawable.ic_arrow_bear_right, 120, 40, 14, kreisel = true, gegenwind = 3, windart = "Seite", steigung = -11.2)
+		val musik = MusikStand.VORSCHAU
+		speichern("a1", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, false, abbiegen = fern), 480, 726)
+		speichern("a2", SeitenAnsicht.bauen(context, 480, 726, abfahrt, true, abbiegen = nah), 480, 726)
+		speichern("a3", KartenAnsicht.bauen(context, 480, 212, KartenDataType.VORSCHAU, false, fern), 480, 212)
+		speichern("a4", KartenAnsicht.bauen(context, 480, 120, KartenDataType.VORSCHAU, false, kreisel), 480, 120)
+		val profil = Profil.ausschnitt(ProfilDataType.BEISPIEL, 0.0, Reichweite.KM10)
+		speichern("a5", ProfilAnsicht.bauen(context, 480, 365, profil, false, abbiegen = kreisel), 480, 365)
+		speichern("a6", ProfilAnsicht.bauen(context, 480, 212, profil, true, abbiegen = Abbiegehinweis(R.drawable.ic_flag, 10, 4, 2, ziel = true)), 480, 212)
+		speichern("a7", MusikAnsicht.bauen(context, 480, 742, musik, 0, false, null, true, kreisel), 480, 742)
+		speichern("a8", MusikAnsicht.bauen(context, 480, 742, musik.copy(listeOffen = true), 0, true, null, true, fern), 480, 742)
+		speichern("a9", MusikAnsicht.bauen(context, 480, 742, MusikStand(), 0, false, null, true, fern), 480, 742)
+		speichern("a0", MusikAnsicht.bauen(context, 480, 742, musik, 0, false, null, true), 480, 742)
 	}
 
 	private fun musikBild(name: String, stand: MusikStand, nacht: Boolean, hoehe: Int = 742) {

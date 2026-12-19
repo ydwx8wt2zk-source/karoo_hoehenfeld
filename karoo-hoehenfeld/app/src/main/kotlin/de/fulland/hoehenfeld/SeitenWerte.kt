@@ -1,10 +1,11 @@
 /*
  * Datei: SeitenWerte.kt
- * Version: 1.7.0
- * Geändert: 19.12.2026 10:17
+ * Version: 1.8.0
+ * Geändert: 19.12.2026 10:37
  */
 package de.fulland.hoehenfeld
 
+import kotlin.math.cos
 import kotlin.math.roundToLong
 
 enum class Akkustufe(val text: String, val symbol: Int) {
@@ -63,6 +64,12 @@ data class SeitenWerte(
 	// Das Bauteil mit dem niedrigsten Akkustand
 	val axsSchwaechstes: AkkuTeil?
 		get() = axsTeile.maxByOrNull { it.stufe.ordinal }
+
+	// Aus Richtung und Stärke gerechnet, damit Pfeil und Zahl immer zusammenpassen
+	fun mitGegenwind(): SeitenWerte {
+		if (windrichtung == null || wind == null) return copy(gegenwind = null)
+		return copy(gegenwind = -cos(Math.toRadians(windrichtung)) * wind)
+	}
 
 	companion object {
 		// Beispielwerte für die Seitenbearbeitung auf dem Karoo

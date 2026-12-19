@@ -1,7 +1,7 @@
 /*
  * Datei: Profil.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 10:09
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 10:37
  */
 package de.fulland.hoehenfeld
 
@@ -39,28 +39,7 @@ object Profil {
 
 	// Google-Polyline mit einer Nachkommastelle, Paare aus Strecke und Höhe
 	fun dekodieren(text: String): List<HoehenPunkt> {
-		val punkte = mutableListOf<HoehenPunkt>()
-		var index = 0
-		var meter = 0L
-		var hoehe = 0L
-		fun wert(): Long {
-			var ergebnis = 0L
-			var bits = 0
-			while (index < text.length) {
-				val zeichen = text[index++].code - 63
-				ergebnis = ergebnis or ((zeichen and 0x1F).toLong() shl bits)
-				bits += 5
-				if (zeichen < 0x20) break
-			}
-			return if (ergebnis and 1L != 0L) (ergebnis shr 1).inv() else ergebnis shr 1
-		}
-		while (index < text.length) {
-			meter += wert()
-			if (index >= text.length) break
-			hoehe += wert()
-			punkte += HoehenPunkt(meter / 10.0, hoehe / 10.0)
-		}
-		return punkte.sortedBy { it.meter }
+		return Polylinie.paare(text).map { HoehenPunkt(it.first / 10.0, it.second / 10.0) }.sortedBy { it.meter }
 	}
 
 	fun ausschnitt(route: Route, position: Double, reichweite: Reichweite): ProfilWerte? {

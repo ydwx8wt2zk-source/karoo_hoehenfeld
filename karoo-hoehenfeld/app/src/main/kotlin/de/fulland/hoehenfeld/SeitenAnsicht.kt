@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsicht.kt
- * Version: 1.6.0
- * Geändert: 19.12.2026 10:17
+ * Version: 1.7.0
+ * Geändert: 19.12.2026 10:37
  */
 package de.fulland.hoehenfeld
 
@@ -36,7 +36,7 @@ object SeitenAnsicht {
 		val wertGroesse: Float,
 	)
 
-	fun bauen(context: Context, breite: Int, hoehe: Int, werte: SeitenWerte, nacht: Boolean, pauseKlick: PendingIntent? = null): RemoteViews {
+	fun bauen(context: Context, breite: Int, hoehe: Int, werte: SeitenWerte, nacht: Boolean, pauseKlick: PendingIntent? = null, abbiegen: Abbiegehinweis? = null): RemoteViews {
 		val faktor = min(breite / BASIS_BREITE, hoehe / BASIS_HOEHE)
 		val dichte = context.resources.displayMetrics.density
 		val normal = SeitenFarben.normal(nacht)
@@ -47,6 +47,11 @@ object SeitenAnsicht {
 		val kopfHoehe = (hoehe * KOPF_HOEHE / BASIS_HOEHE).roundToInt().coerceAtLeast(1)
 		val kopfFarbe = SeitenFarben.wind(werte.gegenwind?.roundToInt()) ?: normal
 		views.setImageViewBitmap(R.id.windkopf, Windkopf.zeichnen(context, werte, kopfFarbe, breite.coerceAtLeast(1), kopfHoehe))
+
+		// Vor einer Kurve ersetzt der Hinweis Strecke und Schnitt
+		views.setViewVisibility(R.id.abbiegen, if (abbiegen == null) View.GONE else View.VISIBLE)
+		views.setViewVisibility(R.id.reihe_strecke, if (abbiegen == null) View.VISIBLE else View.GONE)
+		if (abbiegen != null) views.setImageViewBitmap(R.id.abbiegen, AbbiegeAnsicht.bild(context, breite, (hoehe * 148f / BASIS_HOEHE).roundToInt(), abbiegen))
 
 		// Titel und Symbol wechseln zwischen Trinken und Essen
 		val pause = werte.pause
