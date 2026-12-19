@@ -1,0 +1,58 @@
+# Datei: halte.yml
+# Version: 1.0.0
+# Geändert: 19.12.2026 19:51
+name: Halte aktualisieren
+on:
+  push:
+    branches: [komplettseite]
+    paths: ['.github/workflows/halte.yml', '.github/halte/**']
+  schedule:
+    - cron: '17 2 * * 2'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: halte
+jobs:
+  land:
+    runs-on: ubuntu-latest
+    strategy:
+      max-parallel: 2
+      matrix:
+        land: [germany, netherlands, belgium, luxembourg, austria, switzerland, denmark, france/provence-alpes-cote-d-azur, france/alsace, italy/nord-est, spain/islas-baleares]
+    steps:
+      - name: Werkzeug einrichten
+        run: sudo apt-get update -qq && sudo apt-get install -yqq osmium-tool
+      - name: Karte laden und Orte heraussuchen
+        run: |
+          curl -fsSL --retry 5 --retry-delay 20 -o karte.osm.pbf "https://download.geofabrik.de/europe/${{ matrix.land }}-latest.osm.pbf"
+          osmium tags-filter karte.osm.pbf nwr/amenity=cafe,ice_cream,drinking_water,toilets,grave_yard nwr/shop=bakery,pastry,supermarket,convenience nwr/landuse=cemetery -o orte.osm.pbf
+          rm karte.osm.pbf
+          name=$(echo "${{ matrix.land }}" | tr '/' '-')
+          osmium export orte.osm.pbf -f geojsonseq --geometry-types=point,polygon -o "$name.geojsonseq"
+          echo "NAME=$name" >> "$GITHUB_ENV"
+          wc -l "$name.geojsonseq"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ env.NAME }}
+          path: '*.geojsonseq'
+          retention-days: 1
+  ablegen:
+    needs: land
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: orte
+          merge-multiple: true
+      - name: Aufteilen und ablegen
+        run: |
+          mkdir ablage
+          python3 .github/halte/kacheln.py ablage orte/*.geojsonseq
+          cd ablage
+          echo "Enthält Daten von OpenStreetMap, © OpenStreetMap-Mitwirkende, Open Database License (ODbL) 1.0, https://www.openstreetmap.org/copyright. Auszüge: Geofabrik." > LIZENZ.txt
+          du -sh .
+          git init -q -b halte
+          git add -A
+          git -c user.name="github-actions" -c user.email="github-actions@users.noreply.github.com" commit -qm "Halte vom $(date +%d.%m.%Y)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" halte
