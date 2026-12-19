@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
- * Version: 1.23.0
- * Geändert: 19.12.2026 14:29
+ * Version: 1.24.0
+ * Geändert: 19.12.2026 14:39
  */
 package de.fulland.hoehenfeld
 
@@ -425,8 +425,8 @@ class SeitenAnsichtTest {
 		val essen = SeitenWerte.VORSCHAU.copy(pause = Verpflegung.naechste(1_500_000.0, 15, 45, trinkStart = 1_400, essEnergie = 380))
 		speichern("b4", SeitenAnsicht.bauen(context, 480, 726, essen, false, anstieg = lage), 480, 726)
 		speichern("b5", SeitenAnsicht.bauen(context, 480, 726, abfahrt, true, anstieg = lage.copy(sekunden = 4_980, stelle = 2, hoehenmeter = 1_240)), 480, 726)
-		speichern("s1", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, false, schnell = SchnellStand(false, true, gruppe = true), schnellKlicks = SchnellReceiver.klicks(context)), 480, 726)
-		speichern("s2", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, true, schnell = SchnellStand(true, false)), 480, 726)
+		speichern("s1", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, false, schnell = SchnellStand(false, true, gruppe = true, licht = Lichtstand(Lichtlage.DA, "STEADY4", listOf("STEADY4"))), schnellKlicks = SchnellReceiver.klicks(context)), 480, 726)
+		speichern("s2", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, true, schnell = SchnellStand(true, false, licht = Lichtstand(Lichtlage.DA, "OFF", listOf("STEADY4")))), 480, 726)
 		val weg = setOf(Bereich.PULS, Bereich.RADAR_LICHT, Bereich.SCHALTUNG)
 		speichern("v1", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU.copy(puls = null, gang = null, getrennt = weg), false), 480, 726)
 		speichern("v2", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU.copy(watt = null, kadenz = null, getrennt = setOf(Bereich.LEISTUNG)), true), 480, 726)
@@ -435,6 +435,9 @@ class SeitenAnsichtTest {
 		speichern("v3", KartenAnsicht.bauen(context, 480, 212, KartenWerte(SeitenWerte.VORSCHAU.copy(getrennt = weg), "12:05", "16:22", false), false), 480, 212)
 		val getrennteZeilen = GeraeteListe.sortieren(GeraeteDataType.VORSCHAU.map { if (it.bereich == Bereich.PULS || it.bereich == Bereich.RADAR_LICHT) it.copy(stufe = null, aktuell = false, text = SeitenAnsicht.GETRENNT, getrennt = true) else it })
 		geraeteBild("v4", getrennteZeilen, 85.0, false)
+		val varia = Lichtstand(Lichtlage.DA, "SLOW_FLASH", listOf("STEADY4", "STEADY5", "SLOW_FLASH", "FAST_FLASH"))
+		speichern("s5", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, false, schnell = SchnellStand(false, true, licht = varia, lichtseite = true), schnellKlicks = SchnellReceiver.klicks(context)), 480, 726)
+		speichern("s6", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, false, schnell = SchnellStand(false, true, licht = Lichtstand(Lichtlage.GETRENNT))), 480, 726)
 		speichern("s3", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, false, schnell = SchnellStand(false, true, gruppe = true, nachrichten = true), schnellKlicks = SchnellReceiver.klicks(context)), 480, 726)
 		speichern("s4", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, true, schnell = SchnellStand(false, true, gruppe = true, nachrichten = true, bestaetigen = true, ziel = "Peter")), 480, 726)
 		speichern("a0", MusikAnsicht.bauen(context, 480, 742, musik, 0, false), 480, 742)

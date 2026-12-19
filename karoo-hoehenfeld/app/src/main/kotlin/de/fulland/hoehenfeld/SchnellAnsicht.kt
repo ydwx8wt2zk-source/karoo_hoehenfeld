@@ -1,7 +1,7 @@
 /*
  * Datei: SchnellAnsicht.kt
- * Version: 1.2.0
- * Geändert: 19.12.2026 13:48
+ * Version: 1.3.0
+ * Geändert: 19.12.2026 14:39
  */
 package de.fulland.hoehenfeld
 
@@ -16,13 +16,18 @@ object SchnellAnsicht {
 
 	fun fuellen(views: RemoteViews, stand: SchnellStand?, nacht: Boolean, faktor: Float, klicks: Map<SchnellAktion, PendingIntent>?) {
 		views.setViewVisibility(R.id.seite_inhalt, if (stand == null) View.VISIBLE else View.GONE)
-		views.setViewVisibility(R.id.schnell, if (stand != null && !stand.nachrichten) View.VISIBLE else View.GONE)
+		views.setViewVisibility(R.id.schnell, if (stand != null && !stand.nachrichten && !stand.lichtseite) View.VISIBLE else View.GONE)
 		views.setViewVisibility(R.id.nachricht, if (stand?.nachrichten == true) View.VISIBLE else View.GONE)
+		views.setViewVisibility(R.id.licht, if (stand?.lichtseite == true) View.VISIBLE else View.GONE)
 		klicks?.get(SchnellAktion.OEFFNEN)?.let { views.setOnClickPendingIntent(R.id.windkopf, it) }
 		if (stand == null) return
 
 		if (stand.nachrichten) {
 			nachrichten(views, stand, nacht, faktor, klicks)
+			return
+		}
+		if (stand.lichtseite) {
+			lichtwahl(views, stand.licht, nacht, faktor, klicks)
 			return
 		}
 		val normal = SeitenFarben.normal(nacht)
@@ -34,7 +39,9 @@ object SchnellAnsicht {
 		klicks?.get(SchnellAktion.SCHLIESSEN)?.let { views.setOnClickPendingIntent(R.id.schnell_zu, it) }
 		views.setImageViewResource(R.id.schnell_pause_symbol, if (stand.pausiert) R.drawable.ic_player_play else R.drawable.ic_player_pause)
 
-		for (taste in tasten(stand)) {
+		views.setImageViewResource(R.id.schnell_licht_symbol, if (stand.licht.an) R.drawable.ic_bulb else R.drawable.ic_bulb_off)
+
+		for (taste in tasten(stand, nacht)) {
 			val farbe = taste.farbe ?: normal
 			views.setInt(taste.flaeche, "setBackgroundColor", farbe.hintergrund)
 			views.setInt(taste.symbol, "setColorFilter", farbe.schrift)
@@ -77,14 +84,63 @@ object SchnellAnsicht {
 		Taste(SchnellAktion.GUT, R.id.nachricht_gut, R.id.nachricht_gut_symbol, R.id.nachricht_gut_text, 0, "Alles gut", farbe = SeitenFarben.GRUEN),
 	)
 
-	private fun tasten(stand: SchnellStand): List<Taste> {
+	private fun lichtwahl(views: RemoteViews, licht: Lichtstand, nacht: Boolean, faktor: Float, klicks: Map<SchnellAktion, PendingIntent>?) {
+		val normal = SeitenFarben.normal(nacht)
+		views.setInt(R.id.licht_zu, "setBackgroundColor", normal.hintergrund)
+		views.setInt(R.id.licht_zu_symbol, "setColorFilter", normal.schrift)
+		klicks?.get(SchnellAktion.SCHLIESSEN)?.let { views.setOnClickPendingIntent(R.id.licht_zu, it) }
+		views.setInt(R.id.licht_titel, "setBackgroundColor", normal.hintergrund)
+		text(views, R.id.licht_titel, "Rücklicht", 32f * faktor, normal)
+		views.setViewVisibility(R.id.licht_reihe_2, if (licht.modi.size > 2) View.VISIBLE else View.GONE)
+		LICHTTASTEN.forEachIndexed { platz, taste ->
+			val modus = if (taste.aktion == SchnellAktion.LICHT_AUS) Lichtstand.AUS else licht.modi.getOrNull(platz)
+			val farbe = if (modus != null && modus == licht.modus && modus != Lichtstand.AUS) SeitenFarben.GELB else normal
+			views.setInt(taste.flaeche, "setBackgroundColor", farbe.hintergrund)
+			views.setViewVisibility(taste.symbol, if (modus == null) View.GONE else View.VISIBLE)
+			views.setViewVisibility(taste.text, if (modus == null) View.GONE else View.VISIBLE)
+			if (modus == null) return@forEachIndexed
+			val anzeige = Lichtmodus.lesen(modus)
+			views.setImageViewResource(taste.symbol, anzeige.symbol)
+			views.setInt(taste.symbol, "setColorFilter", farbe.schrift)
+			text(views, taste.text, anzeige.name, 25f * faktor, farbe)
+			klicks?.get(taste.aktion)?.let { views.setOnClickPendingIntent(taste.flaeche, it) }
+		}
+	}
+
+	private val LICHTTASTEN = listOf(
+		Taste(SchnellAktion.LICHT_1, R.id.licht_1, R.id.licht_1_symbol, R.id.licht_1_text, 0, ""),
+		Taste(SchnellAktion.LICHT_2, R.id.licht_2, R.id.licht_2_symbol, R.id.licht_2_text, 0, ""),
+		Taste(SchnellAktion.LICHT_3, R.id.licht_3, R.id.licht_3_symbol, R.id.licht_3_text, 0, ""),
+		Taste(SchnellAktion.LICHT_4, R.id.licht_4, R.id.licht_4_symbol, R.id.licht_4_text, 0, ""),
+		Taste(SchnellAktion.LICHT_AUS, R.id.licht_aus, R.id.licht_aus_symbol, R.id.licht_aus_text, 0, ""),
+	)
+
+	private fun licht(licht: Lichtstand): String = when (licht.lage) {
+		Lichtlage.FEHLT -> "nicht gekoppelt"
+		Lichtlage.SUCHT -> "verbindet …"
+		Lichtlage.GETRENNT -> "getrennt"
+		Lichtlage.DEFEKT -> "geht nicht"
+		Lichtlage.DA -> when {
+			!licht.an -> "aus"
+			licht.modi.size > 1 -> Lichtmodus.lesen(licht.modus.orEmpty()).name
+			else -> "an"
+		}
+	}
+
+	private fun tasten(stand: SchnellStand, nacht: Boolean): List<Taste> {
+		val lichtfarbe = when {
+			stand.licht.an -> SeitenFarben.GELB
+			stand.licht.lage == Lichtlage.DA -> null
+			else -> SeitenFarben.normal(nacht).copy(schrift = SeitenFarben.grau(nacht))
+		}
 		return listOf(
 			Taste(SchnellAktion.RUNDE, R.id.schnell_runde, R.id.schnell_runde_symbol, R.id.schnell_runde_text, R.id.schnell_runde_zusatz, "Runde"),
 			Taste(SchnellAktion.PAUSE, R.id.schnell_pause, R.id.schnell_pause_symbol, R.id.schnell_pause_text, R.id.schnell_pause_zusatz, if (stand.pausiert) "Weiter" else "Pause", farbe = if (stand.pausiert) SeitenFarben.GRUEN else SeitenFarben.ORANGE),
 			Taste(SchnellAktion.KARTE, R.id.schnell_karte, R.id.schnell_karte_symbol, R.id.schnell_karte_text, R.id.schnell_karte_zusatz, "Karte"),
 			Taste(SchnellAktion.HAUSE, R.id.schnell_hause, R.id.schnell_hause_symbol, R.id.schnell_hause_text, R.id.schnell_hause_zusatz, "Nach Hause", if (stand.zuhause) "" else "nicht gesetzt"),
 			Taste(SchnellAktion.BILDSCHIRM, R.id.schnell_bildschirm, R.id.schnell_bildschirm_symbol, R.id.schnell_bildschirm_text, R.id.schnell_bildschirm_zusatz, "Bildschirm aus"),
-			Taste(SchnellAktion.NACHRICHT, R.id.schnell_nachricht, R.id.schnell_nachricht_symbol, R.id.schnell_nachricht_text, R.id.schnell_nachricht_zusatz, "Nachricht an die Gruppe", if (stand.gruppe) "" else "nicht eingerichtet", SeitenFarben.BLAU),
+			Taste(SchnellAktion.NACHRICHT, R.id.schnell_nachricht, R.id.schnell_nachricht_symbol, R.id.schnell_nachricht_text, R.id.schnell_nachricht_zusatz, "Nachricht", if (stand.gruppe) "" else "nicht eingerichtet", SeitenFarben.BLAU),
+			Taste(SchnellAktion.LICHT, R.id.schnell_licht, R.id.schnell_licht_symbol, R.id.schnell_licht_text, R.id.schnell_licht_zusatz, "Rücklicht", licht(stand.licht), lichtfarbe),
 			Taste(SchnellAktion.CENTER, R.id.schnell_center, R.id.schnell_center_symbol, R.id.schnell_center_text, R.id.schnell_center_zusatz, "Control Center"),
 		)
 	}

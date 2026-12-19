@@ -1,0 +1,121 @@
+/*
+ * Datei: LichtTest.kt
+ * Version: 1.0.0
+ * Geändert: 19.12.2026 14:39
+ */
+package de.fulland.hoehenfeld
+
+import android.os.Binder
+import android.os.IBinder
+import android.os.Parcel
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNotNull
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.robolectric.RobolectricTestRunner
+import org.robolectric.annotation.Config
+
+@RunWith(RobolectricTestRunner::class)
+@Config(sdk = [32])
+class LichtTest {
+	private fun meldung(modus: String, vararg modi: String): ByteArray {
+		val paket = Parcel.obtain()
+		paket.writeString(modus)
+		paket.writeString("TAILLIGHT")
+		paket.writeInt(modi.size)
+		modi.forEach(paket::writeString)
+		return paket.marshall().also { paket.recycle() }
+	}
+
+	// Verhält sich wie der Sensordienst des Karoo
+	private inner class Steuerung : Binder() {
+		var empfaenger: IBinder? = null
+		val rufe = mutableListOf<Pair<Int, String?>>()
+
+		init {
+			attachInterface(null, "io.hammerhead.sensorservice.LightCommandConnectionAIDL")
+		}
+
+		override fun onTransact(code: Int, data: Parcel, reply: Parcel?, flags: Int): Boolean {
+			data.enforceInterface("io.hammerhead.sensorservice.LightCommandConnectionAIDL")
+			data.readString()
+			assertEquals(1, data.readInt())
+			rufe += code to data.readString()
+			if (code == 1) {
+				data.readString()
+				data.readString()
+				data.readString()
+				repeat(5) { data.readInt() }
+				assertEquals(listOf("TYPE_BIKE_LIGHT_ID"), data.readArrayList(null))
+				assertEquals(0, data.readArrayList(null)?.size)
+				repeat(3) { assertEquals(1, data.readInt()) }
+				repeat(2) { assertNull(data.readString()) }
+				repeat(5) { assertEquals(-1, data.readInt()) }
+				assertNull(data.readString())
+				assertEquals(0, data.readInt())
+				assertEquals(0, data.createIntArray()?.size)
+				assertEquals(-1, data.readInt())
+				empfaenger = data.readStrongBinder()
+			}
+			reply?.writeNoException()
+			return true
+		}
+
+		fun melden(inhalt: ByteArray) {
+			val daten = Parcel.obtain()
+			val antwort = Parcel.obtain()
+			daten.writeInterfaceToken("io.hammerhead.aidlrx.IParcelableListener")
+			daten.writeString("1")
+			daten.writeString("LightParameters")
+			daten.writeByteArray(inhalt)
+			daten.writeInt(0)
+			assertTrue(empfaenger!!.transact(1, daten, antwort, 0))
+		}
+	}
+
+	private class Sensoren(private val nummer: Int, private val steuerung: Binder) : Binder() {
+		override fun onTransact(code: Int, data: Parcel, reply: Parcel?, flags: Int): Boolean {
+			if (code != nummer) return false
+			reply?.writeNoException()
+			reply?.writeStrongBinder(steuerung)
+			return true
+		}
+	}
+
+	@Test
+	fun schalten() {
+		val steuerung = Steuerung()
+		val dienst = Lichtdienst.oeffnen(Sensoren(18, steuerung))!!
+		assertFalse(dienst.schalten("OFF"))
+		assertTrue(dienst.beobachten("licht-1"))
+		assertTrue(dienst.staende.isEmpty())
+		steuerung.melden(meldung("STEADY4", "OFF", "STEADY4"))
+		val stand = dienst.staende.getValue("licht-1")
+		assertEquals(Lichtstand(Lichtlage.DA, "STEADY4", listOf("STEADY4")), stand)
+		assertTrue(stand.an)
+		assertTrue(dienst.schalten("OFF"))
+		assertEquals(listOf(1 to "licht-1", 3 to "licht-1"), steuerung.rufe)
+		steuerung.melden(meldung("OFF", "STEADY4"))
+		assertFalse(dienst.staende.getValue("licht-1").an)
+	}
+
+	@Test
+	fun andereSoftware() {
+		assertNotNull(Lichtdienst.oeffnen(Sensoren(17, Steuerung())))
+		// Unbekannte Nummer oder falscher Gesprächspartner: Taste bleibt ohne Wirkung
+		assertNull(Lichtdienst.oeffnen(Sensoren(25, Steuerung())))
+		assertNull(Lichtdienst.oeffnen(Sensoren(18, Binder())))
+		assertNull(Lichtdienst.lesen(ByteArray(0)))
+	}
+
+	@Test
+	fun ohneLicht() {
+		assertEquals(Lichtlage.FEHLT, Licht.stand(1_000).lage)
+		Licht.schalten("OFF")
+		assertEquals("Nachtblinken", Lichtmodus.lesen("SLOW_FLASH").name)
+		assertEquals("Custom mode 1", Lichtmodus.lesen("CUSTOM_MODE_1").name)
+	}
+}
