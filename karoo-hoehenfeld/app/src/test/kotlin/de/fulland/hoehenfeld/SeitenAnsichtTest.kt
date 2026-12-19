@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
- * Version: 1.8.0
- * Geändert: 19.12.2026 10:09
+ * Version: 1.9.0
+ * Geändert: 19.12.2026 10:15
  */
 package de.fulland.hoehenfeld
 
@@ -73,6 +73,17 @@ class SeitenAnsichtTest {
 		kartenBild("k2", KartenWerte(anstieg, "23:48 +1", "16:22", true), 206, false)
 		kartenBild("k3", KartenWerte(abfahrt, "18:07", "16:22", true), 212, true)
 		kartenBild("k4", KartenWerte(SeitenWerte(), Format.LEER, Format.LEER, false), 212, false)
+	}
+
+	@Test
+	fun gangpunkte() {
+		assertNull(Gangpunkte.zeichnen(null, 13.0, false, 1f))
+		assertNull(Gangpunkte.zeichnen(5.0, null, false, 1f))
+		assertNull(Gangpunkte.zeichnen(14.0, 13.0, false, 1f))
+		val bild = Gangpunkte.zeichnen(1.0, 13.0, false, 1f)!!
+		// Links steht die Pille, rechts daneben reicht kein Punkt bis oben
+		assertEquals(SeitenFarben.akkuSymbol(Akkustufe.VOLL, false), bild.getPixel(4, 4))
+		assertEquals(0, bild.getPixel(108, 4))
 	}
 
 	@Test

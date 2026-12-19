@@ -1,7 +1,7 @@
 /*
  * Datei: KomplettseiteDataType.kt
- * Version: 1.5.0
- * Geändert: 19.12.2026 09:16
+ * Version: 1.6.0
+ * Geändert: 19.12.2026 10:15
  */
 package de.fulland.hoehenfeld
 
@@ -100,7 +100,12 @@ class KomplettseiteDataType(
 			karooSystem.wert(DataType.Type.ELEVATION_GRADE, DataType.Field.ELEVATION_GRADE) { speicher.aendern { copy(steigung = it) } },
 			karooSystem.wert(DataType.Type.MAX_SPEED, DataType.Field.MAX_SPEED) { speicher.aendern { copy(maximum = it) } },
 			karooSystem.wert(DataType.Type.TEMPERATURE, DataType.Field.TEMPERATURE) { speicher.aendern { copy(temperatur = it) } },
-			karooSystem.wert(DataType.Type.SHIFTING_REAR_GEAR, DataType.Field.SHIFTING_REAR_GEAR) { speicher.aendern { copy(gang = it) } },
+			karooSystem.daten(DataType.Type.SHIFTING_REAR_GEAR) { punkt ->
+				val gang = (punkt?.values?.get(DataType.Field.SHIFTING_REAR_GEAR) ?: punkt?.singleValue)?.takeIf { it.isFinite() }
+				// Die Gangzahl fehlt in manchen Meldungen, die letzte bekannte gilt weiter
+				val gangMax = punkt?.values?.get(DataType.Field.SHIFTING_REAR_GEAR_MAX)?.takeIf { it.isFinite() }
+				speicher.aendern { copy(gang = gang, gangMax = gangMax ?: this.gangMax) }
+			},
 			karooSystem.wert(DataType.Type.ELAPSED_TIME, DataType.Field.ELAPSED_TIME) { speicher.aendern { copy(fahrzeit = it) } },
 			karooSystem.daten(DataType.Type.SHIFTING_BATTERY) { punkt ->
 				speicher.schaltwerk = Akkustufe.ausStatus(punkt?.values?.get(DataType.Field.SHIFTING_BATTERY_STATUS_REAR_DERAILLEUR))

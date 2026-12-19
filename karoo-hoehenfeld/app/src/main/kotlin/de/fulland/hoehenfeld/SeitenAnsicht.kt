@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsicht.kt
- * Version: 1.5.0
- * Geändert: 19.12.2026 10:09
+ * Version: 1.6.0
+ * Geändert: 19.12.2026 10:15
  */
 package de.fulland.hoehenfeld
 
@@ -10,6 +10,7 @@ import android.content.Context
 import android.graphics.Paint
 import android.graphics.Typeface
 import android.util.TypedValue
+import android.view.View
 import android.widget.RemoteViews
 import kotlin.math.min
 import kotlin.math.roundToInt
@@ -64,6 +65,10 @@ object SeitenAnsicht {
 		for (symbol in listOf(R.id.symbol_schaltwerk, R.id.symbol_radar)) {
 			views.setInt(symbol, "setColorFilter", normal.schrift)
 		}
+
+		val punkte = Gangpunkte.zeichnen(werte.gang, werte.gangMax, nacht, faktor)
+		views.setViewVisibility(R.id.punkte_gang, if (punkte == null) View.GONE else View.VISIBLE)
+		if (punkte != null) views.setImageViewBitmap(R.id.punkte_gang, punkte)
 
 		for (zelle in zellen(context, werte, pause, akkus)) {
 			val farbe = zelle.farbe ?: normal

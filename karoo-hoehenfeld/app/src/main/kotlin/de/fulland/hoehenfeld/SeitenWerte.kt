@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenWerte.kt
- * Version: 1.6.0
- * Geändert: 19.12.2026 10:09
+ * Version: 1.7.0
+ * Geändert: 19.12.2026 10:15
  */
 package de.fulland.hoehenfeld
 
@@ -45,6 +45,7 @@ data class SeitenWerte(
 	val maximum: Double? = null,
 	val temperatur: Double? = null,
 	val gang: Double? = null,
+	val gangMax: Double? = null,
 	val axsTeile: List<AkkuTeil> = emptyList(),
 	val radarAkku: Akkustufe? = null,
 	val fahrzeit: Double? = null,
@@ -87,6 +88,7 @@ data class SeitenWerte(
 			maximum = 48.3 / 3.6,
 			temperatur = 19.0,
 			gang = 8.0,
+			gangMax = 13.0,
 			axsTeile = AkkuTeile.vorschau(),
 			radarAkku = Akkustufe.VOLL,
 			pause = Verpflegung.naechste(239_000.0, 15, 45),
