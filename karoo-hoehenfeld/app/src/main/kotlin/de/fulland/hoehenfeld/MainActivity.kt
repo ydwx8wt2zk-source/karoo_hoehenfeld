@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.5.0
- * Geändert: 19.12.2026 11:36
+ * Version: 1.6.0
+ * Geändert: 19.12.2026 11:47
  */
 package de.fulland.hoehenfeld
 
@@ -10,14 +10,17 @@ import android.content.ActivityNotFoundException
 import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
+import android.provider.Settings
 import android.view.View
 import android.widget.Button
 import android.widget.Switch
 import android.widget.TextView
 import io.hammerhead.karooext.KarooSystemService
+import io.hammerhead.karooext.models.OnLocationChanged
 
 class MainActivity : Activity() {
 	private val karooSystem by lazy { KarooSystemService(this) }
+	private var ortung: String? = null
 
 	override fun onCreate(savedInstanceState: Bundle?) {
 		super.onCreate(savedInstanceState)
@@ -31,6 +34,8 @@ class MainActivity : Activity() {
 		schalter(R.id.abbiegeton, Einstellungen.abbiegeton(this)) { Einstellungen.abbiegetonSetzen(this, it) }
 		findViewById<Button>(R.id.spotify_knopf).setOnClickListener { spotify() }
 		findViewById<Button>(R.id.handy_knopf).setOnClickListener { handy() }
+		findViewById<Button>(R.id.zuhause_knopf).setOnClickListener { zuhause() }
+		findViewById<Button>(R.id.hilfe_knopf).setOnClickListener { hilfe() }
 		karooSystem.connect()
 		anzeigen()
 		anmeldungPruefen(intent)
@@ -41,9 +46,42 @@ class MainActivity : Activity() {
 		anmeldungPruefen(intent)
 	}
 
+	override fun onResume() {
+		super.onResume()
+		hilfeAnzeigen()
+	}
+
 	override fun onDestroy() {
 		karooSystem.disconnect()
 		super.onDestroy()
+	}
+
+	private fun zuhause() {
+		if (ortung != null) return
+		findViewById<TextView>(R.id.zuhause_stand).setText(R.string.zuhause_sucht)
+		ortung = karooSystem.addConsumer { ort: OnLocationChanged ->
+			runOnUiThread {
+				ortung?.let { karooSystem.removeConsumer(it) } ?: return@runOnUiThread
+				ortung = null
+				Einstellungen.zuhauseSetzen(this, ort.lat, ort.lng)
+				if (!isDestroyed) hilfeAnzeigen()
+			}
+		}
+	}
+
+	private fun hilfe() {
+		try {
+			startActivity(Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS))
+		} catch (e: ActivityNotFoundException) {
+			findViewById<TextView>(R.id.hilfe_stand).setText(R.string.hilfe_fehlt)
+		}
+	}
+
+	// Der Bericht zeigt, was im Control Center gefunden wurde
+	private fun hilfeAnzeigen() {
+		val stand = getString(if (Bedienhilfe.aktiv) R.string.hilfe_an else R.string.hilfe_aus)
+		findViewById<TextView>(R.id.hilfe_stand).text = listOfNotNull(stand, Bedienhilfe.bericht(this)).joinToString("\n")
+		if (ortung == null) findViewById<TextView>(R.id.zuhause_stand).setText(if (Einstellungen.zuhause(this) == null) R.string.zuhause_aus else R.string.zuhause_an)
 	}
 
 	private fun handy() {

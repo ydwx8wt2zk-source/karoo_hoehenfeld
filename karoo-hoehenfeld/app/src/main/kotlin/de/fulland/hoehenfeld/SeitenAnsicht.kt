@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsicht.kt
- * Version: 1.8.0
- * Geändert: 19.12.2026 11:36
+ * Version: 1.9.0
+ * Geändert: 19.12.2026 11:47
  */
 package de.fulland.hoehenfeld
 
@@ -36,13 +36,14 @@ object SeitenAnsicht {
 		val wertGroesse: Float,
 	)
 
-	fun bauen(context: Context, breite: Int, hoehe: Int, werte: SeitenWerte, nacht: Boolean, pauseKlick: PendingIntent? = null, abbiegen: Abbiegehinweis? = null, anstieg: Anstiegslage? = null, anstiegKlick: PendingIntent? = null): RemoteViews {
+	fun bauen(context: Context, breite: Int, hoehe: Int, werte: SeitenWerte, nacht: Boolean, pauseKlick: PendingIntent? = null, abbiegen: Abbiegehinweis? = null, anstieg: Anstiegslage? = null, anstiegKlick: PendingIntent? = null, schnell: SchnellStand? = null, schnellKlicks: Map<SchnellAktion, PendingIntent>? = null): RemoteViews {
 		val faktor = min(breite / BASIS_BREITE, hoehe / BASIS_HOEHE)
 		val dichte = context.resources.displayMetrics.density
 		val normal = SeitenFarben.normal(nacht)
 		val views = RemoteViews(context.packageName, R.layout.field_komplettseite)
 
 		views.setInt(R.id.seite, "setBackgroundColor", SeitenFarben.linie(nacht))
+		SchnellAnsicht.fuellen(views, schnell, nacht, faktor, schnellKlicks)
 
 		val kopfHoehe = (hoehe * KOPF_HOEHE / BASIS_HOEHE).roundToInt().coerceAtLeast(1)
 		val kopfFarbe = SeitenFarben.wind(werte.gegenwind?.roundToInt()) ?: normal

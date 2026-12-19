@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: activity_main.xml
-	Version: 1.4.0
-	Geändert: 19.12.2026 11:36
+	Version: 1.5.0
+	Geändert: 19.12.2026 11:47
 -->
 <ScrollView
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -143,6 +143,41 @@
 			android:id="@+id/handy_knopf"
 			android:layout_width="match_parent"
 			android:layout_height="56dp"
+			android:textSize="18sp" />
+
+		<TextView
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_marginTop="12dp"
+			android:text="@string/hilfe_titel"
+			android:textSize="16sp" />
+
+		<TextView
+			android:id="@+id/zuhause_stand"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_marginTop="4dp"
+			android:textSize="14sp" />
+
+		<Button
+			android:id="@+id/zuhause_knopf"
+			android:layout_width="match_parent"
+			android:layout_height="56dp"
+			android:text="@string/zuhause_knopf"
+			android:textSize="18sp" />
+
+		<TextView
+			android:id="@+id/hilfe_stand"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_marginTop="4dp"
+			android:textSize="14sp" />
+
+		<Button
+			android:id="@+id/hilfe_knopf"
+			android:layout_width="match_parent"
+			android:layout_height="56dp"
+			android:text="@string/hilfe_knopf"
 			android:textSize="18sp" />
 
 		<TextView

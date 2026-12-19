@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
- * Version: 1.13.0
- * Geändert: 19.12.2026 11:41
+ * Version: 1.14.0
+ * Geändert: 19.12.2026 11:47
  */
 package de.fulland.hoehenfeld
 
@@ -259,6 +259,23 @@ class SeitenAnsichtTest {
 	}
 
 	@Test
+	fun schnellzugriff() {
+		val context = RuntimeEnvironment.getApplication()
+		assertNull(Schnellzugriff.stand(context, 1_000))
+		Schnellzugriff.aktion(context, SchnellAktion.OEFFNEN, 1_000)
+		assertEquals(SchnellStand(false, false, false), Schnellzugriff.stand(context, 2_000))
+		assertNull(Schnellzugriff.stand(context, 16_500))
+		Schnellzugriff.aktion(context, SchnellAktion.OEFFNEN, 20_000)
+		Schnellzugriff.aktion(context, SchnellAktion.RUNDE, 21_000)
+		assertNull(Schnellzugriff.stand(context, 21_500))
+		Einstellungen.zuhauseSetzen(context, 51.9, 8.4)
+		assertEquals(51.9 to 8.4, Einstellungen.zuhause(context))
+
+		assertEquals(listOf("Rain Lock", "Regensperre"), listOf("Rain Lock", "Regensperre", "Brightness", "Training").filter(Bedienziel.REGEN::passt))
+		assertEquals(listOf("Varia RTL515", "Light mode", "Licht"), listOf("Varia RTL515", "Light mode", "Licht", "Highlight", "Night Mode", "Helligkeit").filter(Bedienziel.LICHT::passt))
+	}
+
+	@Test
 	fun akkuwarnung() {
 		assertNull(Akkuwarnung.text(GeraeteDataType.VORSCHAU.filter { it.stufe != Akkustufe.LEER }))
 		assertEquals("Pulsgurt", Akkuwarnung.text(GeraeteDataType.VORSCHAU))
@@ -335,6 +352,8 @@ class SeitenAnsichtTest {
 		val essen = SeitenWerte.VORSCHAU.copy(pause = Verpflegung.naechste(1_500_000.0, 15, 45, trinkStart = 1_400, essEnergie = 380))
 		speichern("b4", SeitenAnsicht.bauen(context, 480, 726, essen, false, anstieg = lage), 480, 726)
 		speichern("b5", SeitenAnsicht.bauen(context, 480, 726, abfahrt, true, anstieg = lage.copy(sekunden = 4_980, stelle = 2, hoehenmeter = 1_240)), 480, 726)
+		speichern("s1", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, false, schnell = SchnellStand(false, true, true), schnellKlicks = SchnellReceiver.klicks(context)), 480, 726)
+		speichern("s2", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, true, schnell = SchnellStand(true, false, false)), 480, 726)
 		speichern("a0", MusikAnsicht.bauen(context, 480, 742, musik, 0, false, null, true), 480, 742)
 	}
 

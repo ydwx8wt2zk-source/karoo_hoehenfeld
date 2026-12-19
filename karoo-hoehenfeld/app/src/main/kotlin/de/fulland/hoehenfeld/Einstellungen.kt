@@ -1,7 +1,7 @@
 /*
  * Datei: Einstellungen.kt
- * Version: 1.3.0
- * Geändert: 19.12.2026 11:36
+ * Version: 1.4.0
+ * Geändert: 19.12.2026 11:47
  */
 package de.fulland.hoehenfeld
 
@@ -20,6 +20,7 @@ object Einstellungen {
 	private const val ESS_ZIEL = "ess_ziel"
 	private const val ESS_KALORIEN = "ess_kalorien"
 	private const val ABBIEGETON = "abbiegeton"
+	private const val ZUHAUSE = "zuhause"
 	private const val REICHWEITE = "profil_reichweite"
 
 	fun trinkMinuten(context: Context): Int = speicher(context).getInt(TRINKEN, 15)
@@ -51,6 +52,15 @@ object Einstellungen {
 
 	fun essZielSetzen(context: Context, kalorien: Int) {
 		speicher(context).edit().putInt(ESS_ZIEL, kalorien.coerceIn(100, 2000)).apply()
+	}
+
+	fun zuhause(context: Context): Pair<Double, Double>? {
+		val teile = speicher(context).getString(ZUHAUSE, null)?.split(";")?.mapNotNull { it.toDoubleOrNull() } ?: return null
+		return if (teile.size == 2) teile[0] to teile[1] else null
+	}
+
+	fun zuhauseSetzen(context: Context, breite: Double, laenge: Double) {
+		speicher(context).edit().putString(ZUHAUSE, "$breite;$laenge").apply()
 	}
 
 	fun abbiegeton(context: Context): Boolean = speicher(context).getBoolean(ABBIEGETON, true)

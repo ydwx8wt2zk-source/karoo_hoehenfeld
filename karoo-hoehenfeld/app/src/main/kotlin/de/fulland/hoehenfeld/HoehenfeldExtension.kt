@@ -1,7 +1,7 @@
 /*
  * Datei: HoehenfeldExtension.kt
- * Version: 1.12.0
- * Geändert: 19.12.2026 11:36
+ * Version: 1.13.0
+ * Geändert: 19.12.2026 11:47
  */
 package de.fulland.hoehenfeld
 
@@ -14,7 +14,7 @@ import io.hammerhead.karooext.models.PlayBeepPattern
 import io.hammerhead.karooext.models.RideState
 import io.hammerhead.karooext.models.StreamState
 
-class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.12.0") {
+class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.13.0") {
 	private val karooSystem by lazy { KarooSystemService(this) }
 
 	private val akkuwarnung by lazy { Akkuwarnung(karooSystem) }
@@ -38,11 +38,13 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.12.0") {
 		Abbiegen.starten(karooSystem) {
 			if (faehrt && Einstellungen.abbiegeton(this)) karooSystem.dispatch(ABBIEGETON)
 		}
+		Schnellzugriff.starten(karooSystem)
 		Musik.starten(this, KarooNetz(karooSystem))
 		// Ohne laufende Fahrt beginnen die Timer wieder bei null
 		karooSystem.addConsumer { zustand: RideState ->
 			faehrt = zustand is RideState.Recording
 			akkuwarnung.fahrt(zustand)
+			Schnellzugriff.fahrt(zustand)
 			if (zustand is RideState.Idle) Verpflegungsstand.neueFahrt(this)
 		}
 		karooSystem.wert(DataType.Type.CALORIES, DataType.Field.CALORIES) { Verpflegungsstand.kalorien = it }
@@ -55,6 +57,7 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.12.0") {
 
 	override fun onDestroy() {
 		akkuwarnung.beenden()
+		Schnellzugriff.beenden()
 		Abbiegen.beenden()
 		Handy.trennen()
 		Musik.beenden()
