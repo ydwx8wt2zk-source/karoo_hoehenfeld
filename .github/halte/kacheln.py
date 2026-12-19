@@ -1,6 +1,6 @@
 # Datei: kacheln.py
 # Version: 1.0.0
-# Geändert: 19.12.2026 19:52
+# Geändert: 19.12.2026 19:56
 # Zerlegt die Orte aus OpenStreetMap in kleine Dateien, je 0,1 Grad Breite und 0,2 Grad Länge
 import json
 import math
