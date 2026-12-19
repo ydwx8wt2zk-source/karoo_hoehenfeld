@@ -1,7 +1,7 @@
 /*
  * Datei: Gruppendienst.kt
  * Version: 1.1.0
- * Geändert: 19.12.2026 16:51
+ * Geändert: 19.12.2026 16:54
  */
 package de.fulland.hoehenfeld
 
@@ -11,11 +11,6 @@ import org.json.JSONArray
 import org.json.JSONException
 import org.json.JSONObject
 import java.security.SecureRandom
-import kotlin.math.abs
-import kotlin.math.atan2
-import kotlin.math.cos
-import kotlin.math.hypot
-import kotlin.math.roundToInt
 
 enum class Nachricht(val art: String, val text: String, val symbol: Int) {
 	VERLOREN("verloren", "Hab dich verloren", R.drawable.ic_map_pin_question),
@@ -153,9 +148,8 @@ class Gruppendienst(private val context: Context, private val netz: Netz) {
 			if (ort != null && (nachricht == Nachricht.STURZ || nachricht == Nachricht.VERLOREN)) treffpunkt = Treffpunkt(name, ort, jetzt - alter * 1000)
 			// Wer neu dazukommt, soll nicht die ganze letzte Stunde nachlesen
 			if (ersterAbruf && nachricht != Nachricht.STURZ && alter > 300) return@forEach
-			val lage = listOfNotNull(ort?.let { Lage.text(eigenerOrt, it) }, if (alter >= 90) "vor ${(alter / 60.0).roundToInt()} Min." else null)
 			// Der Karoo kürzt die kleine Überschrift, deshalb steht die Nachricht im großen Text
-			meldungen += Gruppenmeldung("nachricht-${eintrag.optLong("id")}", nachricht.symbol, name, (listOf(nachricht.text) + lage).joinToString("\n"), nachricht)
+			meldungen += Gruppenmeldung("nachricht-${eintrag.optLong("id")}", nachricht.symbol, name, nachricht.text, nachricht)
 		}
 		Gruppeneinstellung.letzteSetzen(context, daten.optLong("letzte"))
 		return meldungen
@@ -172,26 +166,6 @@ class Gruppendienst(private val context: Context, private val netz: Netz) {
 	private companion object {
 		const val ADRESSE = "https://karoo.fulland.bike/"
 		const val WARTEN_MS = 10 * 60_000L
-	}
-}
-
-// Entfernung und Richtung aus Sicht des Fahrers
-object Lage {
-	fun text(eigen: Ort?, ziel: Ort): String? {
-		if (eigen == null) return null
-		val nord = (ziel.lat - eigen.lat) * 111_195
-		val ost = (ziel.lng - eigen.lng) * 111_195 * cos(Math.toRadians(eigen.lat))
-		val meter = hypot(nord, ost)
-		if (meter < 50) return "Ganz in deiner Nähe"
-		val entfernung = if (meter < 975) "${(meter / 50).roundToInt() * 50} m" else "${Format.dezimal(meter / 1000)} km"
-		val kurs = eigen.kurs ?: return "$entfernung entfernt"
-		val winkel = Strecke.winkel(Math.toDegrees(atan2(ost, nord)) - kurs)
-		return entfernung + when {
-			abs(winkel) <= 60 -> " vor dir"
-			abs(winkel) >= 120 -> " hinter dir"
-			winkel > 0 -> " rechts von dir"
-			else -> " links von dir"
-		}
 	}
 }
 

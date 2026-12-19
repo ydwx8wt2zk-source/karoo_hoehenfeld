@@ -1,7 +1,7 @@
 /*
  * Datei: GruppeTest.kt
  * Version: 1.1.0
- * Geändert: 19.12.2026 16:51
+ * Geändert: 19.12.2026 16:54
  */
 package de.fulland.hoehenfeld
 
@@ -70,7 +70,7 @@ class GruppeTest {
 		val meldungen = dienst.abgleichen(1_000_000)
 		// Alte Nachrichten fallen beim ersten Abruf weg, ein Sturz nicht
 		assertEquals(listOf("Peter", "Jana"), meldungen.map { it.titel })
-		assertEquals("Bin gestürzt\n1.2 km hinter dir\nvor 10 Min.", meldungen[0].text)
+		assertEquals("Bin gestürzt", meldungen[0].text)
 		assertEquals("Ich muss aufs Klo", meldungen[1].text)
 		assertEquals("Peter", dienst.treffpunkt?.name)
 		assertEquals(400_000L, dienst.treffpunkt?.zeit)
@@ -92,17 +92,6 @@ class GruppeTest {
 		assertEquals("Zu viele Nachrichten.", dienst.pruefen(800_000))
 		antwort = { antworten() }
 		assertEquals("Verbunden. Dabei: Jana", dienst.pruefen(800_000))
-	}
-
-	@Test
-	fun lage() {
-		val eigen = Ort(51.9, 8.38, 90.0)
-		assertNull(Lage.text(null, eigen))
-		assertEquals("Ganz in deiner Nähe", Lage.text(eigen, Ort(51.9002, 8.38)))
-		assertEquals("300 m links von dir", Lage.text(eigen, Ort(51.9027, 8.38)))
-		assertEquals("300 m rechts von dir", Lage.text(eigen, Ort(51.8973, 8.38)))
-		assertEquals("300 m vor dir", Lage.text(eigen, Ort(51.9, 8.3844)))
-		assertEquals("300 m entfernt", Lage.text(eigen.copy(kurs = null), Ort(51.9, 8.3844)))
 	}
 
 	@Test
