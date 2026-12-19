@@ -1,7 +1,7 @@
 /*
  * Datei: build.gradle.kts
  * Version: 1.30.0
- * Geändert: 19.12.2026 17:56
+ * Geändert: 19.12.2026 17:59
  */
 plugins {
 	id("com.android.application")
@@ -51,6 +51,7 @@ android {
 
 	testOptions {
 		unitTests.isIncludeAndroidResources = true
+		unitTests.all { it.testLogging.exceptionFormat = org.gradle.api.tasks.testing.logging.TestExceptionFormat.FULL }
 	}
 
 	kotlinOptions {
