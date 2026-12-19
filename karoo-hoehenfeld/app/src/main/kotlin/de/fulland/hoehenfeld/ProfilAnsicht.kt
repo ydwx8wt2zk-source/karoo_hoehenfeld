@@ -1,7 +1,7 @@
 /*
  * Datei: ProfilAnsicht.kt
- * Version: 1.3.0
- * Geändert: 19.12.2026 11:36
+ * Version: 1.4.0
+ * Geändert: 19.12.2026 11:41
  */
 package de.fulland.hoehenfeld
 
@@ -27,14 +27,14 @@ object ProfilAnsicht {
 	private val TEILUNGEN = listOf(24, 20, 15, 12, 10, 8, 6, 5, 4, 3, 2, 1)
 	private val SCHRITTE = listOf(0.1, 0.2, 0.5, 1.0, 2.0, 5.0, 10.0, 20.0, 50.0, 100.0, 200.0, 500.0)
 
-	fun bauen(context: Context, breite: Int, hoehe: Int, werte: ProfilWerte?, nacht: Boolean, klick: PendingIntent? = null, abbiegen: Abbiegehinweis? = null): RemoteViews {
+	fun bauen(context: Context, breite: Int, hoehe: Int, werte: ProfilWerte?, nacht: Boolean, klick: PendingIntent? = null): RemoteViews {
 		return RemoteViews(context.packageName, R.layout.field_karte).apply {
-			setImageViewBitmap(R.id.karte, zeichnen(context, breite.coerceAtLeast(1), hoehe.coerceAtLeast(1), werte, nacht, abbiegen))
+			setImageViewBitmap(R.id.karte, zeichnen(context, breite.coerceAtLeast(1), hoehe.coerceAtLeast(1), werte, nacht))
 			if (klick != null) setOnClickPendingIntent(R.id.karte, klick)
 		}
 	}
 
-	private fun zeichnen(context: Context, breite: Int, hoehe: Int, werte: ProfilWerte?, nacht: Boolean, abbiegen: Abbiegehinweis?): Bitmap {
+	private fun zeichnen(context: Context, breite: Int, hoehe: Int, werte: ProfilWerte?, nacht: Boolean): Bitmap {
 		// Große Felder kleiner zeichnen, damit die Übertragung zum Karoo klein bleibt
 		val verkleinern = min(1f, sqrt(MAX_PIXEL / (breite.toFloat() * hoehe)))
 		val b = (breite * verkleinern).roundToInt().coerceAtLeast(1)
@@ -52,16 +52,12 @@ object ProfilAnsicht {
 			return bitmap
 		}
 
-		val zusatz = if (h / s >= ZUSATZ_AB) 86f * s else if (abbiegen != null) 74f * s else 0f
+		val zusatz = if (h / s >= ZUSATZ_AB) 86f * s else 0f
 		kopf(context, canvas, werte, farbe, b.toFloat(), s)
 		// Bleibt zu wenig Platz für den Graphen, fällt der Windstreifen weg
 		val wind = if (werte.wind.isNotEmpty() && h - zusatz - 34f * s - WIND_HOEHE * s >= 96f * s) WIND_HOEHE * s else 0f
 		graph(canvas, werte, farbe, nacht, b.toFloat(), 34f * s, h - zusatz - wind, s)
 		if (wind > 0) windstreifen(canvas, werte.wind, b.toFloat(), h - zusatz - wind, s)
-		if (abbiegen != null) {
-			AbbiegeAnsicht.malen(context, canvas, h - zusatz, b.toFloat(), h.toFloat(), abbiegen)
-			return bitmap
-		}
 		if (zusatz > 0) zeile(context, canvas, werte.felder, farbe, nacht, b.toFloat(), h - zusatz, h.toFloat(), s)
 		return bitmap
 	}
