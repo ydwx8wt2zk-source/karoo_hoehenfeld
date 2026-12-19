@@ -2,7 +2,7 @@
 <!--
 	Datei: strings.xml
 	Version: 1.8.0
-	Geändert: 19.12.2026 09:35
+	Geändert: 19.12.2026 09:38
 -->
 <resources>
 	<string name="app_name">KarooApp</string>
@@ -35,4 +35,6 @@
 	<string name="axs_leer">Noch kein AXS-Akkustand</string>
 	<string name="karte_name">Kartenfeld</string>
 	<string name="karte_description">Tempo, Wind und Temperatur, Ankunft mit Pausen, Sonnenuntergang, Strecke, Rest, Puls, Watt und Steigung</string>
+	<string name="geraete_name">Geräte</string>
+	<string name="geraete_description">Alle gekoppelten Geräte mit ihrem Akkustand</string>
 </resources>

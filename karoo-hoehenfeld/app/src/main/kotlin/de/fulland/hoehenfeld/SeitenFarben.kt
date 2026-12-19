@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenFarben.kt
- * Version: 1.4.0
- * Geändert: 19.12.2026 09:16
+ * Version: 1.5.0
+ * Geändert: 19.12.2026 09:38
  */
 package de.fulland.hoehenfeld
 
@@ -23,6 +23,12 @@ object SeitenFarben {
 	fun linie(nacht: Boolean): Int {
 		return if (nacht) Color.rgb(0x4A, 0x4A, 0x4A) else Color.rgb(0xBD, 0xBD, 0xBD)
 	}
+
+	// Hintergrund der Bereichstitel
+	fun bereich(nacht: Boolean): Int = if (nacht) Color.rgb(0x2A, 0x2A, 0x2A) else Color.rgb(0xE6, 0xE6, 0xE6)
+
+	// Schrift für veraltete Angaben
+	fun grau(nacht: Boolean): Int = if (nacht) Color.rgb(0x8A, 0x8A, 0x8A) else Color.rgb(0x76, 0x76, 0x76)
 
 	// Positiv ist Gegenwind, negativ ist Rückenwind
 	fun wind(gegenwind: Int?): Farbe? = when {

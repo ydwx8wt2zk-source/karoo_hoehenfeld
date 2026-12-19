@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
  * Version: 1.6.0
- * Geändert: 19.12.2026 09:35
+ * Geändert: 19.12.2026 09:38
  */
 package de.fulland.hoehenfeld
 
@@ -49,6 +49,10 @@ class SeitenAnsichtTest {
 		bild("3_abfahrt_nacht", abfahrt, true)
 		bild("4_ohne_daten", SeitenWerte(), false)
 		bild("8_quittiert", SeitenWerte.VORSCHAU.copy(pause = Verpflegung("Trinken", false, 0, faellig = false, quittiert = true)), false)
+		geraeteBild("g1", GeraeteDataType.VORSCHAU, 85.0, false)
+		geraeteBild("g2", GeraeteDataType.VORSCHAU.filter { it.bereich != Bereich.SCHALTUNG }, 12.0, true)
+		val viele = (1..14).map { GeraeteZeile(Bereich.WEITERE, "Sensor mit langem Namen $it", R.drawable.ic_access_point, null, false, "kein Stand") }
+		geraeteBild("g3", GeraeteListe.sortieren(GeraeteDataType.VORSCHAU + viele), 50.0, false)
 		kartenBild("k0", KartenDataType.VORSCHAU, 120, false)
 		kartenBild("k1", KartenDataType.VORSCHAU, 212, false)
 		kartenBild("k2", KartenWerte(anstieg, "23:48 +1", "16:22", true), 206, false)
@@ -117,6 +121,23 @@ class SeitenAnsichtTest {
 				),
 			),
 		)
+		val liste = GeraeteListe.lesen(
+			SavedDevices(
+				listOf(
+					geraet("Gravel", "TYPE_SHIFTING_REAR_GEAR_ID", detail(null, null), mapOf("RED CONTROLLER (L)" to detail(BatteryStatus.LOW, alt), "RED RD XPLR MAX 46T" to detail(BatteryStatus.GOOD, jetzt))),
+					geraet("Power 20928", "TYPE_POWER_ID", detail(BatteryStatus.CRITICAL, alt)),
+					geraet("Power 51689", "TYPE_POWER_ID", detail(BatteryStatus.NEW, jetzt)),
+					geraet("Varia", "TYPE_RADAR_ID", detail(BatteryStatus.OK, jetzt)),
+					geraet("HRM 123", "TYPE_HEART_RATE_ID", detail(BatteryStatus.OK, jetzt)),
+					geraet("Speed 9", "TYPE_SPEED_ID", detail(null, null)),
+				),
+			),
+			jetzt,
+			Akkustufe.LEER,
+		)
+		assertEquals(listOf("Schaltwerk", "Hebel links", "Power 51689", "Power 20928", "Pulsgurt", "Varia", "Speed 9"), liste.map { it.name })
+		assertEquals(listOf("Leer", "Tief", "Voll", "vor 13 Std.", "OK", "OK", "kein Stand"), liste.map { it.text })
+		assertEquals(listOf(Bereich.SCHALTUNG, Bereich.LEISTUNG, Bereich.PULS, Bereich.RADAR_LICHT, Bereich.WEITERE), liste.map { it.bereich }.distinct())
 		val teile = AkkuTeile.axs(geraete, jetzt)
 		assertEquals(listOf("Schaltwerk", "Hebel links", "Powermeter"), teile.map { it.name })
 		assertEquals("Hebel links", SeitenWerte(axsTeile = teile).axsSchwaechstes?.name)
@@ -187,6 +208,11 @@ class SeitenAnsichtTest {
 	private fun bild(name: String, werte: SeitenWerte, nacht: Boolean) {
 		val context = RuntimeEnvironment.getApplication()
 		speichern(name, SeitenAnsicht.bauen(context, 480, 726, werte, nacht), 480, 726)
+	}
+
+	private fun geraeteBild(name: String, geraete: List<GeraeteZeile>, karoo: Double, nacht: Boolean) {
+		val context = RuntimeEnvironment.getApplication()
+		speichern(name, GeraeteAnsicht.bauen(context, 480, 742, karoo, geraete, nacht), 480, 742)
 	}
 
 	private fun kartenBild(name: String, werte: KartenWerte, hoehe: Int, nacht: Boolean) {

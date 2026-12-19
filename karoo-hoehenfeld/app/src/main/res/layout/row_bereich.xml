@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Datei: row_bereich.xml
+	Version: 1.0.0
+	Geändert: 19.12.2026 09:38
+-->
+<TextView
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:id="@+id/bereich"
+	android:layout_width="match_parent"
+	android:layout_height="wrap_content"
+	android:includeFontPadding="false"
+	android:maxLines="1"
+	android:paddingBottom="2dp"
+	android:paddingEnd="9dp"
+	android:paddingStart="9dp"
+	android:paddingTop="2dp"
+	android:textSize="10dp" />

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: extension_info.xml
-	Version: 1.3.0
-	Geändert: 19.12.2026 09:16
+	Version: 1.4.0
+	Geändert: 19.12.2026 09:38
 -->
 <ExtensionInfo
 	displayName="@string/app_name"
@@ -27,4 +27,10 @@
 		graphical="true"
 		icon="@drawable/ic_clock_pin"
 		typeId="kartenfeld" />
+	<DataType
+		description="@string/geraete_description"
+		displayName="@string/geraete_name"
+		graphical="true"
+		icon="@drawable/ic_devices"
+		typeId="geraete" />
 </ExtensionInfo>

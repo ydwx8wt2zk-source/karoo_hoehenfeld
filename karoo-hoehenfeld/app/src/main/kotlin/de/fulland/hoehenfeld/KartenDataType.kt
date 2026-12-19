@@ -1,7 +1,7 @@
 /*
  * Datei: KartenDataType.kt
  * Version: 1.1.0
- * Geändert: 19.12.2026 09:35
+ * Geändert: 19.12.2026 09:38
  */
 package de.fulland.hoehenfeld
 
