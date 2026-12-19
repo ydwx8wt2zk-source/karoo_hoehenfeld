@@ -1,7 +1,7 @@
 /*
  * Datei: HalteAnsicht.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 19:42
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 19:52
  */
 package de.fulland.hoehenfeld
 
@@ -56,7 +56,7 @@ object HalteAnsicht {
 			}
 			setViewVisibility(R.id.h_meldung, if (stand.lage != null) View.VISIBLE else View.GONE)
 			setViewVisibility(R.id.h_liste, if (stand.lage == null) View.VISIBLE else View.GONE)
-			stand.lage?.let { text(R.id.h_meldung, it.text, 34f * faktor, SeitenFarben.grau(nacht)) }
+			stand.lage?.let { text(R.id.h_meldung, it.text + stand.fehler?.let { fehler -> "\n(Fehler $fehler)" }.orEmpty(), 34f * faktor, SeitenFarben.grau(nacht)) }
 			removeAllViews(R.id.h_liste)
 			for (halt in stand.halte) addView(R.id.h_liste, zeile(context, halt, nacht, faktor, haltKlick(halt.ort)))
 			repeat((anzahl - stand.halte.size).coerceAtLeast(0)) { addView(R.id.h_liste, RemoteViews(context.packageName, R.layout.row_leer)) }

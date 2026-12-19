@@ -1,7 +1,7 @@
 /*
  * Datei: HalteTest.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 19:42
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 19:52
  */
 package de.fulland.hoehenfeld
 
@@ -13,7 +13,7 @@ import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
-import java.net.URLDecoder
+import java.nio.file.Files
 import java.util.Calendar
 import java.util.GregorianCalendar
 import kotlin.math.roundToInt
@@ -61,23 +61,20 @@ class HalteTest {
 	// Gerade nach Norden, ein Hundertstel Grad sind 1112 Meter
 	private val strecke = Strecke((0..40).map { 51.8 + it / 100.0 to 8.4 }, null)
 
-	private fun zeile(id: Int, lat: Double, lng: Double, amenity: String = "", shop: String = "", landuse: String = "", access: String = "", name: String = "", zeiten: String = "") = "node|$id|$lat|$lng|$amenity|$shop|$landuse|$access|$name|$zeiten"
-
-	private val antwort = listOf(
-		zeile(1, 51.82, 8.403, amenity = "cafe", name = "Café am Markt", zeiten = "Mo-Su 09:00-18:00"),
-		zeile(2, 51.85, 8.4, shop = "bakery", name = "Bäckerei", zeiten = "Mo-Fr 06:00-18:00"),
-		zeile(3, 51.86, 8.4, amenity = "toilets"),
-		zeile(4, 51.81, 8.4, amenity = "toilets", access = "customers"),
-		zeile(5, 51.87, 8.4005, landuse = "cemetery", name = "Waldfriedhof"),
-		zeile(6, 51.83, 8.5, shop = "supermarket", name = "Zu weit weg"),
-		zeile(7, 51.88, 8.4, shop = "bakery", name = "Backstube", zeiten = "24/7"),
-	).joinToString("\n")
+	private val antwort = """
+		C|51.82000|8.40300|Café am Markt|Mo-Su 09:00-18:00
+		B|51.85000|8.40000|Bäckerei|Mo-Fr 06:00-18:00
+		T|51.86000|8.40000||
+		X|51.81000|8.40000|Neue Art|
+		F|51.87000|8.40050|Waldfriedhof|
+		M|51.83000|8.50000|Zu weit weg|
+		B|51.88000|8.40000|Backstube|24/7
+	""".trimIndent()
 
 	@Test
 	fun auswertung() {
-		val orte = Haltesuche.lesen(antwort)!!
+		val orte = Haltesuche.lesen(antwort)
 		assertEquals(listOf("Café am Markt", "Bäckerei", "WC", "Waldfriedhof", "Zu weit weg", "Backstube"), orte.map { it.name })
-		assertNull(Haltesuche.lesen("<?xml version=\"1.0\"?><html>rate_limited</html>"))
 		assertEquals(emptyList<Haltort>(), Haltesuche.lesen(""))
 		val voraus = Haltesuche.voraus(Haltesuche.anRoute(orte, strecke, 600), 1_112.0, zeit(10))
 		assertEquals(listOf("Café am Markt", "Bäckerei", "WC", "Waldfriedhof", "Backstube"), voraus.map { it.ort.name })
@@ -103,83 +100,68 @@ class HalteTest {
 		assertEquals(listOf(2_224, 20_015), passagen.map { it.stelle.roundToInt() })
 	}
 
-	private class Testnetz(var antwort: Antwort) : Netz {
-		val anfragen = mutableListOf<Pair<String, String>>()
+	private class Testnetz(var antwort: (String) -> Antwort) : Netz {
+		val anfragen = mutableListOf<String>()
 
 		override fun senden(methode: String, adresse: String, kopf: Map<String, String>, inhalt: String?): Antwort {
-			anfragen += adresse to URLDecoder.decode(inhalt!!.removePrefix("data="), "UTF-8")
-			return antwort
+			anfragen += adresse.removePrefix(Halteladen.ADRESSE)
+			return antwort(anfragen.last())
 		}
 	}
 
 	@Test
-	fun ladenEntlangDerRoute() {
-		val netz = Testnetz(Antwort(200, antwort))
-		val laden = Halteladen(netz)
-		assertFalse(laden.fertig(null, strecke, 0.0))
-		laden.laden(0, null, strecke, 0.0)
-		assertTrue("around:600,51.8000,8.4000,51.8036,8.4000" in netz.anfragen.single().second)
-		assertTrue(netz.anfragen.single().second.length < 8_000)
-		laden.laden(5_000, null, strecke, 0.0)
+	fun kacheln() {
+		assertEquals("519/41.txt", Kachel.von(51.91, 8.38).name)
+		assertEquals("-1/-1.txt", Kachel.von(-0.05, -0.1).name)
+		assertEquals(listOf(Kachel(518, 42)), Kachel.rund(51.85 to 8.5, 2_000.0))
+		assertEquals(Kachel(518, 42), Kachel.rund(51.85 to 8.5, 20_000.0).first())
+		// Genau auf der Grenze zwischen zwei Spalten, von Süden nach Norden
+		assertEquals(listOf(517, 518, 519, 520, 521, 522), Halteladen.anRoute(strecke, 0.0, 600).map { it.breite }.distinct().sorted())
+		assertEquals(setOf(41, 42), Halteladen.anRoute(strecke, 0.0, 600).map { it.laenge }.toSet())
+		assertEquals(518, Halteladen.anRoute(strecke, 5_000.0, 600).first().breite)
+	}
+
+	@Test
+	fun laden() {
+		val ordner = Files.createTempDirectory("halte").toFile()
+		val netz = Testnetz { if (it == "518/42.txt") Antwort(200, antwort) else Antwort(404) }
+		val laden = Halteladen(netz, ordner)
+		val gebraucht = Kachel.rund(51.85 to 8.5, 10_000.0)
+		val jetzt = System.currentTimeMillis()
+		laden.laden(jetzt, gebraucht)
+		assertEquals("518/42.txt", netz.anfragen.first())
+		repeat(3) { laden.laden(jetzt, gebraucht) }
+		assertEquals(gebraucht.size, netz.anfragen.size)
+		assertEquals(emptyList<Kachel>(), laden.fehlend(gebraucht))
+		assertEquals(6, laden.orte().size)
+		assertEquals(5, laden.anRoute(strecke, 600).size)
+		assertNull(laden.fehler)
+		// Beim nächsten Start liegt alles schon auf dem Gerät
+		val ohneNetz = Testnetz { Antwort(0) }
+		val neu = Halteladen(ohneNetz, ordner)
+		neu.laden(jetzt, gebraucht.take(2))
+		assertEquals(6 to 0, neu.orte().size to ohneNetz.anfragen.size)
+		// Nach zwei Wochen wird erneuert, ohne Verbindung bleiben die alten Daten
+		val alt = Halteladen(ohneNetz, ordner)
+		alt.laden(jetzt + 15 * 24 * 3_600_000L, gebraucht.take(1))
+		assertEquals(6 to 1, alt.orte().size to ohneNetz.anfragen.size)
+		ordner.deleteRecursively()
+	}
+
+	@Test
+	fun ohneVerbindung() {
+		val netz = Testnetz { Antwort(0) }
+		val laden = Halteladen(netz, null)
+		val gebraucht = Kachel.rund(51.85 to 8.5, 10_000.0)
+		laden.laden(0, gebraucht)
+		laden.laden(20_000, gebraucht)
 		assertEquals(1, netz.anfragen.size)
-		// Die Route ist 44 Kilometer lang, das sind zwei Stücke
-		laden.laden(20_000, null, strecke, 100.0)
-		laden.laden(40_000, null, strecke, 200.0)
-		laden.laden(60_000, null, strecke, 5_000.0)
-		assertEquals(2, netz.anfragen.size)
-		assertTrue(laden.fertig(null, strecke, 5_000.0))
-		assertEquals(5, laden.anRoute(strecke).size)
-	}
-
-	@Test
-	fun andereReichweite() {
-		val netz = Testnetz(Antwort(200, antwort))
-		val laden = Halteladen(netz)
-		laden.laden(0, 51.8 to 8.4, null, 0.0)
-		laden.reichweite(600, 5_000.0)
-		assertTrue(laden.fertig(51.8 to 8.4, null, 0.0))
-		laden.reichweite(200, 10_000.0)
-		assertFalse(laden.fertig(51.8 to 8.4, null, 0.0))
-		laden.laden(20_000, 51.8 to 8.4, null, 0.0)
-		assertTrue("around:10000," in netz.anfragen.last().second)
-		laden.laden(40_000, null, strecke, 0.0)
-		assertTrue("around:200," in netz.anfragen.last().second)
-	}
-
-	@Test
-	fun ladenImUmkreis() {
-		val netz = Testnetz(Antwort(0))
-		val laden = Halteladen(netz)
-		laden.laden(0, null, null, 0.0)
-		assertEquals(0, netz.anfragen.size)
-		laden.laden(0, 51.8 to 8.4, null, 0.0)
-		assertTrue(laden.gescheitert)
-		laden.laden(30_000, 51.8 to 8.4, null, 0.0)
-		assertEquals(1, netz.anfragen.size)
-		// Überlastet, danach ist der andere Server dran
-		netz.antwort = Antwort(504, "<html>")
-		laden.laden(60_000, 51.8 to 8.4, null, 0.0)
-		netz.antwort = Antwort(200, antwort)
-		laden.laden(120_000, 51.8 to 8.4, null, 0.0)
-		assertFalse(laden.gescheitert)
-		assertEquals(netz.anfragen[0].first, netz.anfragen[1].first)
-		assertTrue(netz.anfragen[1].first != netz.anfragen[2].first)
-		assertTrue("around:5000,51.8000,8.4000)" in netz.anfragen[2].second)
-		// Erst nach gut zwei Kilometern wird neu gesucht
-		laden.laden(200_000, 51.815 to 8.4, null, 0.0)
-		assertEquals(3, netz.anfragen.size)
-		laden.laden(300_000, 51.83 to 8.4, null, 0.0)
-		assertEquals(4, netz.anfragen.size)
-	}
-
-	@Test
-	fun grosseStadt() {
-		val viele = (1..Haltesuche.GRENZE).joinToString("\n") { zeile(it, 51.8, 8.4, amenity = "cafe") }
-		val netz = Testnetz(Antwort(200, viele))
-		val laden = Halteladen(netz)
-		repeat(4) { laden.laden(it * 20_000L, null, strecke, 0.0) }
-		val laengen = netz.anfragen.map { it.second.length }
-		assertTrue(laengen[1] < laengen[0] && laengen[2] < laengen[1])
-		assertFalse(laden.fertig(null, strecke, 0.0))
+		assertEquals(0, laden.fehler)
+		netz.antwort = { Antwort(503) }
+		laden.laden(30_000, gebraucht)
+		assertEquals(503, laden.fehler)
+		netz.antwort = { Antwort(200, antwort) }
+		laden.laden(60_000, gebraucht)
+		assertNull(laden.fehler)
 	}
 }

@@ -1,7 +1,7 @@
 /*
  * Datei: Halte.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 19:42
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 19:52
  */
 package de.fulland.hoehenfeld
 
@@ -12,14 +12,16 @@ import io.hammerhead.karooext.models.OnLocationChanged
 import io.hammerhead.karooext.models.RideState
 import io.hammerhead.karooext.models.Symbol
 import timber.log.Timber
-import java.net.URLEncoder
+import java.io.File
+import java.io.IOException
 import java.util.Calendar
-import java.util.Locale
 import java.util.concurrent.Executors
 import java.util.concurrent.ScheduledExecutorService
 import java.util.concurrent.TimeUnit
+import kotlin.math.abs
 import kotlin.math.atan2
 import kotlin.math.cos
+import kotlin.math.floor
 import kotlin.math.roundToInt
 
 enum class Haltesorte(val titel: String, val symbol: Int) {
@@ -41,53 +43,40 @@ data class Halt(val ort: Haltort, val meter: Double, val lage: String, val richt
 enum class Haltelage(val text: String) {
 	ORTUNG("Warte auf GPS"),
 	SUCHE("Suche Halte …"),
-	EMPFANG("Gerade keine Daten,\nneuer Versuch läuft"),
+	EMPFANG("Keine Verbindung,\nneuer Versuch läuft"),
+	SERVER("Kartendaten gerade\nnicht erreichbar"),
 	LEER("Nichts gefunden"),
 	KEINE_SORTE("Oben eine Sorte\nantippen"),
 }
 
-data class Haltestand(val halte: List<Halt>, val lage: Haltelage?)
+// fehler ist die Antwort des Servers, damit sich die Ursache auf einem Foto erkennen lässt
+data class Haltestand(val halte: List<Halt>, val lage: Haltelage?, val fehler: Int? = null)
 
-// Abfrage der OpenStreetMap-Daten und Auswahl der nächsten Halte
+// Liest die OpenStreetMap-Daten und wählt die nächsten Halte aus
 object Haltesuche {
-	const val GRENZE = 400
-	private const val SORTEN = "[amenity~\"^(cafe|ice_cream|drinking_water|toilets|grave_yard)$\"]"
-	private const val LAEDEN = "[shop~\"^(bakery|pastry|supermarket|convenience)$\"]"
-
 	// Große Flächen wie Friedhöfe und Märkte zählen ab ihrer Mitte
 	private const val ZUSCHLAG = 150.0
 
 	// Für die Frage, ob bei der Ankunft noch offen ist, 20 km/h
 	private const val METER_PRO_MINUTE = 333.0
 
-	fun abfrage(punkte: List<Pair<Double, Double>>, radius: Int): String {
-		val umkreis = "(around:$radius," + punkte.joinToString(",") { String.format(Locale.ROOT, "%.4f,%.4f", it.first, it.second) } + ")"
-		return "[out:csv(::type,::id,::lat,::lon,amenity,shop,landuse,access,name,opening_hours;false;\"|\")][timeout:20];" +
-			"(nwr$SORTEN$umkreis;nwr$LAEDEN$umkreis;nwr[landuse=cemetery]$umkreis;);out center $GRENZE;"
-	}
-
-	// null bei einer Fehlermeldung statt Daten
-	fun lesen(text: String): List<Haltort>? {
-		if (text.trimStart().startsWith("<")) return null
-		return text.lineSequence().mapNotNull { zeile ->
-			val feld = zeile.trim('\r').split("|", limit = 10)
-			if (feld.size < 10) return@mapNotNull null
-			val lat = feld[2].toDoubleOrNull() ?: return@mapNotNull null
-			val lng = feld[3].toDoubleOrNull() ?: return@mapNotNull null
-			val friedhof = feld[4] == "grave_yard" || feld[6] == "cemetery"
-			val sorte = when {
-				feld[4] == "cafe" || feld[4] == "ice_cream" -> Haltesorte.CAFE
-				feld[5] == "bakery" || feld[5] == "pastry" -> Haltesorte.BAECKER
-				feld[4] == "toilets" -> Haltesorte.WC
-				feld[4] == "drinking_water" || friedhof -> Haltesorte.WASSER
-				feld[5].isNotEmpty() -> Haltesorte.MARKT
-				else -> return@mapNotNull null
-			}
-			val oeffentlich = sorte == Haltesorte.WC || sorte == Haltesorte.WASSER
-			if (oeffentlich && feld[7] in setOf("private", "no", "customers")) return@mapNotNull null
-			Haltort(feld[0].take(1) + feld[1], sorte, feld[8].trim().ifEmpty { if (friedhof) "Friedhof" else sorte.titel }, lat, lng, feld[9].trim(), friedhof)
-		}.toList()
-	}
+	// Eine Zeile je Ort: Art, Breite, Länge, Name und Öffnungszeiten. Aufbereitet von .github/halte/kacheln.py
+	fun lesen(text: String): List<Haltort> = text.lineSequence().mapNotNull { zeile ->
+		val feld = zeile.trim('\r').split("|", limit = 5)
+		if (feld.size < 5) return@mapNotNull null
+		val lat = feld[1].toDoubleOrNull() ?: return@mapNotNull null
+		val lng = feld[2].toDoubleOrNull() ?: return@mapNotNull null
+		val friedhof = feld[0] == "F"
+		val sorte = when (feld[0]) {
+			"C" -> Haltesorte.CAFE
+			"B" -> Haltesorte.BAECKER
+			"W", "F" -> Haltesorte.WASSER
+			"T" -> Haltesorte.WC
+			"M" -> Haltesorte.MARKT
+			else -> return@mapNotNull null
+		}
+		Haltort(zeile.substringBefore("|" + feld[3] + "|"), sorte, feld[3].ifEmpty { if (friedhof) "Friedhof" else sorte.titel }, lat, lng, feld[4], friedhof)
+	}.toList()
 
 	fun anRoute(orte: Collection<Haltort>, strecke: Strecke, abstand: Int): List<Pair<Haltort, List<Passage>>> {
 		return orte.map { it to strecke.passagen(it.stelle, abstand + ZUSCHLAG) }.filter { it.second.isNotEmpty() }
@@ -126,110 +115,102 @@ object Haltesuche {
 	}
 }
 
-// Holt die Halte Stück für Stück und merkt sich, welche Gegenden schon geladen sind
-class Halteladen(private val netz: Netz) {
-	private class Gebiet(val mitte: Pair<Double, Double>, val radius: Double)
+// Ein Stück Karte, 0,1 Grad hoch und 0,2 Grad breit
+data class Kachel(val breite: Int, val laenge: Int) {
+	val name: String
+		get() = "$breite/$laenge.txt"
 
-	private val orte = LinkedHashMap<String, Haltort>()
-	private val gebiete = mutableListOf<Gebiet>()
+	companion object {
+		fun von(lat: Double, lng: Double) = Kachel(floor(lat * 10).toInt(), floor(lng * 5).toInt())
+
+		// Alle Stücke, die ein Quadrat um den Ort berührt, das eigene zuerst
+		fun rund(ort: Pair<Double, Double>, meter: Double): List<Kachel> {
+			val hoch = meter / GRAD_METER
+			val quer = hoch / cos(Math.toRadians(ort.first))
+			val unten = von(ort.first - hoch, ort.second - quer)
+			val oben = von(ort.first + hoch, ort.second + quer)
+			val mitte = von(ort.first, ort.second)
+			return (unten.breite..oben.breite).flatMap { breite -> (unten.laenge..oben.laenge).map { Kachel(breite, it) } }
+				.sortedBy { abs(it.breite - mitte.breite) + abs(it.laenge - mitte.laenge) }
+		}
+
+		private const val GRAD_METER = 111_195.0
+	}
+}
+
+// Holt fehlende Kartenstücke und bewahrt sie auf dem Gerät auf
+class Halteladen(private val netz: Netz, private val ablage: File?) {
+	private val kacheln = HashMap<Kachel, List<Haltort>>()
 	private var naechste = 0L
-	private var stueck = STUECK
-	private var abstand = 600
-	private var umkreisZiel = 5_000.0
-	private var umkreis = umkreisZiel
-	private var server = 0
-	private var anfragen = 0
-	private var bekannt: Pair<Int, List<Pair<Haltort, List<Passage>>>>? = null
+	private var bekannt: Triple<Int, Int, List<Pair<Haltort, List<Passage>>>>? = null
 
+	// Antwort des letzten gescheiterten Versuchs, 0 ohne Verbindung
 	@Volatile
-	var gescheitert = false
+	var fehler: Int? = null
 		private set
 
 	@Synchronized
-	fun orte(): List<Haltort> = orte.values.toList()
+	fun orte(): List<Haltort> = kacheln.values.flatten()
 
-	// Nach einer Änderung in den Einstellungen wird neu gesucht
+	// Die Rechnung lohnt sich nur bei neuer Route, neuen Halten oder anderem Abstand
 	@Synchronized
-	fun reichweite(abstandMeter: Int, umkreisMeter: Double) {
-		if (abstandMeter == abstand && umkreisMeter == umkreisZiel) return
-		abstand = abstandMeter
-		umkreisZiel = umkreisMeter
-		umkreis = umkreisMeter
-		stueck = STUECK
-		gebiete.clear()
-		bekannt = null
-	}
-
-	// Die Rechnung lohnt sich nur bei neuer Route oder neuen Halten
-	@Synchronized
-	fun anRoute(strecke: Strecke): List<Pair<Haltort, List<Passage>>> {
-		bekannt?.takeIf { it.first == strecke.kennung }?.let { return it.second }
-		return Haltesuche.anRoute(orte.values, strecke, abstand).also { bekannt = strecke.kennung to it }
+	fun anRoute(strecke: Strecke, abstand: Int): List<Pair<Haltort, List<Passage>>> {
+		bekannt?.takeIf { it.first == strecke.kennung && it.second == abstand }?.let { return it.third }
+		return Haltesuche.anRoute(kacheln.values.flatten(), strecke, abstand).also { bekannt = Triple(strecke.kennung, abstand, it) }
 	}
 
 	@Synchronized
-	fun neueFahrt() {
-		anfragen = 0
-		naechste = 0
-	}
+	fun fehlend(gebraucht: List<Kachel>): List<Kachel> = gebraucht.filter { it !in kacheln }
 
-	fun fertig(hier: Pair<Double, Double>?, strecke: Strecke?, stelle: Double): Boolean = offen(hier, strecke, stelle) == null
-
-	// Höchstens eine Abfrage je Aufruf, blockiert bis zur Antwort
-	fun laden(jetzt: Long, hier: Pair<Double, Double>?, strecke: Strecke?, stelle: Double) {
-		if (jetzt < naechste || anfragen >= HOECHSTENS) return
-		val punkte = offen(hier, strecke, stelle) ?: return
-		val anfrage = Haltesuche.abfrage(punkte, if (strecke != null) abstand else umkreis.toInt())
-		anfragen++
-		val antwort = netz.senden("POST", SERVER[server], KOPF, "data=" + URLEncoder.encode(anfrage, "UTF-8"))
-		val neue = antwort.takeIf { it.ok }?.let { Haltesuche.lesen(it.text) }
-		if (neue == null) {
-			gescheitert = true
-			// Ohne Empfang liegt es nicht am Server
-			if (!antwort.keinEmpfang) server = (server + 1) % SERVER.size
-			naechste = jetzt + maxOf(FEHLER_MS, (antwort.warten ?: 0) * 1000)
-			return
-		}
-		gescheitert = false
-		naechste = jetzt + PAUSE_MS
-		synchronized(this) {
-			neue.forEach { orte[it.id] = it }
-			bekannt = null
-			val voll = neue.size >= Haltesuche.GRENZE
-			// In großen Städten kommen nicht alle Treffer an, dann in kleineren Stücken weiter
-			if (voll && strecke != null && stueck > STUECK_MIN) stueck /= 2
-			else if (voll && strecke == null && umkreis > UMKREIS_MIN) umkreis /= 2
-			else if (strecke != null) gebiete += punkte.map { Gebiet(it, ABSTAND) }
-			else gebiete += Gebiet(punkte.first(), umkreis / 2)
+	// Lädt einige Stücke nacheinander und blockiert bis zur Antwort
+	fun laden(jetzt: Long, gebraucht: List<Kachel>) {
+		if (jetzt < naechste) return
+		for (kachel in fehlend(gebraucht).take(JE_RUNDE)) {
+			val datei = ablage?.let { File(it, "${kachel.breite}_${kachel.laenge}.txt") }
+			val alt = datei?.takeIf { it.exists() }
+			var text = alt?.takeIf { jetzt - it.lastModified() < HALTBAR_MS }?.readText()
+			if (text == null) {
+				val antwort = netz.senden("GET", ADRESSE + kachel.name, KOPF, null)
+				text = when {
+					antwort.ok -> antwort.text
+					// Für dieses Stück gibt es keine Orte
+					antwort.status == 404 -> ""
+					else -> null
+				}
+				if (text != null) speichern(datei, text) else {
+					fehler = antwort.status.coerceAtLeast(0)
+					naechste = jetzt + FEHLER_MS
+					// Ältere Daten sind besser als keine
+					text = alt?.readText() ?: return
+				}
+			}
+			if (naechste <= jetzt) fehler = null
+			synchronized(this) {
+				kacheln[kachel] = Haltesuche.lesen(text)
+				bekannt = null
+			}
 		}
 	}
 
-	// Punkte des nächsten Stücks, das noch fehlt
-	@Synchronized
-	private fun offen(hier: Pair<Double, Double>?, strecke: Strecke?, stelle: Double): List<Pair<Double, Double>>? {
-		if (strecke == null) return hier?.takeIf { !geladen(it) }?.let { listOf(it) }
-		val punkte = strecke.stuetzen(stelle, strecke.laenge, ABSTAND)
-		val erster = punkte.indexOfFirst { !geladen(it) }
-		return if (erster < 0) null else punkte.subList(erster, minOf(erster + (stueck / ABSTAND).toInt() + 1, punkte.size))
+	private fun speichern(datei: File?, text: String) {
+		try {
+			datei?.parentFile?.mkdirs()
+			datei?.writeText(text)
+		} catch (e: IOException) {
+			Timber.w("Halte: ${e.message}")
+		}
 	}
-
-	private fun geladen(punkt: Pair<Double, Double>): Boolean = gebiete.any { Strecke.abstand(it.mitte, punkt) <= it.radius }
 
 	companion object {
-		private val SERVER = listOf("https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter")
-		private val KOPF = mapOf(
-			"Content-Type" to "application/x-www-form-urlencoded",
-			"Accept-Encoding" to "gzip",
-			// Die Betreiber möchten wissen, welche App fragt
-			"User-Agent" to "KarooApp (github.com/ydwx8wt2zk-source/karoo_hoehenfeld)",
-		)
-		private const val ABSTAND = 400.0
-		private const val STUECK = 30_000.0
-		private const val STUECK_MIN = 4_000.0
-		private const val UMKREIS_MIN = 1_300.0
-		private const val PAUSE_MS = 20_000L
-		private const val FEHLER_MS = 60_000L
-		private const val HOECHSTENS = 40
+		const val ADRESSE = "https://raw.githubusercontent.com/ydwx8wt2zk-source/karoo_hoehenfeld/halte/"
+		private val KOPF = mapOf("Accept-Encoding" to "gzip")
+		private const val JE_RUNDE = 6
+		private const val FEHLER_MS = 30_000L
+		private const val HALTBAR_MS = 14 * 24 * 3_600_000L
+		private const val SCHRITT = 1_000.0
+
+		// In der Reihenfolge, in der die Route sie erreicht
+		fun anRoute(strecke: Strecke, stelle: Double, abstand: Int): List<Kachel> = strecke.stuetzen(stelle, strecke.laenge, SCHRITT).flatMap { Kachel.rund(it, abstand + SCHRITT / 2) }.distinct()
 	}
 }
 
@@ -253,7 +234,7 @@ object Halte {
 		beenden()
 		this.context = context.applicationContext
 		karoo = karooSystem
-		laden = Halteladen(KarooNetz(karooSystem))
+		laden = Halteladen(KarooNetz(karooSystem), File(context.filesDir, "halte"))
 	}
 
 	@Synchronized
@@ -267,9 +248,7 @@ object Halte {
 
 	@Synchronized
 	fun fahrt(zustand: RideState) {
-		val neu = zustand !is RideState.Idle
-		if (neu && !faehrt) laden?.neueFahrt()
-		faehrt = neu
+		faehrt = zustand !is RideState.Idle
 		anpassen()
 	}
 
@@ -303,9 +282,8 @@ object Halte {
 
 	private fun takt() {
 		try {
-			val (strecke, stelle) = route()
-			context?.let { laden?.reichweite(Einstellungen.halteAbstand(it), Einstellungen.halteUmkreis(it) * 1_000.0) }
-			laden?.laden(System.currentTimeMillis(), hier(), strecke, stelle)
+			val laden = laden ?: return
+			laden.laden(System.currentTimeMillis(), gebraucht(context ?: return, hier()))
 		} catch (e: Exception) {
 			Timber.w("Halte: ${e.message}")
 		}
@@ -319,6 +297,12 @@ object Halte {
 		return strecke to (stelle ?: hier()?.let { strecke.passagen(it, 2_000.0).minByOrNull { passage -> passage.abstand }?.stelle } ?: 0.0)
 	}
 
+	private fun gebraucht(context: Context, hier: Pair<Double, Double>?): List<Kachel> {
+		val (strecke, stelle) = route()
+		if (strecke != null) return Halteladen.anRoute(strecke, stelle, Einstellungen.halteAbstand(context))
+		return if (hier == null) emptyList() else Kachel.rund(hier, Einstellungen.halteUmkreis(context) * 1_000.0)
+	}
+
 	fun stand(context: Context, anzahl: Int): Haltestand {
 		val laden = laden ?: return Haltestand(emptyList(), Haltelage.SUCHE)
 		val sorten = Einstellungen.haltesorten(context)
@@ -327,15 +311,16 @@ object Halte {
 		val hier = hier()
 		if (strecke == null && hier == null) return Haltestand(emptyList(), Haltelage.ORTUNG)
 		val jetzt = Calendar.getInstance()
-		val alle = if (strecke != null) Haltesuche.voraus(laden.anRoute(strecke), stelle, jetzt) else Haltesuche.umkreis(laden.orte(), hier!!, ort?.orientation, jetzt).filter { it.meter <= Einstellungen.halteUmkreis(context) * 1_000 }
+		val alle = if (strecke != null) Haltesuche.voraus(laden.anRoute(strecke, Einstellungen.halteAbstand(context)), stelle, jetzt) else Haltesuche.umkreis(laden.orte(), hier!!, ort?.orientation, jetzt).filter { it.meter <= Einstellungen.halteUmkreis(context) * 1_000 }
 		val halte = Haltesuche.auswahl(alle, sorten, anzahl)
 		val lage = when {
 			halte.isNotEmpty() -> null
-			laden.gescheitert -> Haltelage.EMPFANG
-			!laden.fertig(hier, strecke, stelle) -> Haltelage.SUCHE
-			else -> Haltelage.LEER
+			laden.fehlend(gebraucht(context, hier)).isEmpty() -> Haltelage.LEER
+			laden.fehler == null -> Haltelage.SUCHE
+			laden.fehler == 0 -> Haltelage.EMPFANG
+			else -> Haltelage.SERVER
 		}
-		return Haltestand(halte, lage)
+		return Haltestand(halte, lage, laden.fehler.takeIf { lage == Haltelage.SERVER })
 	}
 
 	// Der Karoo zeigt den Ort auf der Karte und fragt, ob er dorthin führen soll

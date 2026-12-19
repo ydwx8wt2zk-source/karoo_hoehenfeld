@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
- * Version: 1.32.0
- * Geändert: 19.12.2026 19:42
+ * Version: 1.33.0
+ * Geändert: 19.12.2026 19:52
  */
 package de.fulland.hoehenfeld
 
@@ -498,7 +498,7 @@ class SeitenAnsichtTest {
 		speichern("h2", HalteAnsicht.bauen(context, 480, 726, Haltestand(umkreis, null), alle - Haltesorte.MARKT, true), 480, 726)
 		val lang = vorschau.halte.map { it.copy(ort = it.ort.copy(name = "Landbäckerei Musterhausen und Söhne"), meter = 123_400.0) }
 		speichern("h3", HalteAnsicht.bauen(context, 480, 726, Haltestand(lang, null), alle, false), 480, 726, schrift)
-		speichern("h4", HalteAnsicht.bauen(context, 480, 726, Haltestand(emptyList(), Haltelage.EMPFANG), alle, false), 480, 726)
+		speichern("h4", HalteAnsicht.bauen(context, 480, 726, Haltestand(emptyList(), Haltelage.SERVER, 503), alle, false), 480, 726)
 		speichern("h5", HalteAnsicht.bauen(context, 480, 240, Haltestand(vorschau.halte.take(HalteAnsicht.zeilen(480, 240)), null), alle, false), 480, 240)
 	}
 
