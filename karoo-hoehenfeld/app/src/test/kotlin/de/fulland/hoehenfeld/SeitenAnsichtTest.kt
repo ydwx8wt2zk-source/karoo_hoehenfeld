@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
- * Version: 1.14.0
- * Geändert: 19.12.2026 11:49
+ * Version: 1.15.0
+ * Geändert: 19.12.2026 12:03
  */
 package de.fulland.hoehenfeld
 
@@ -195,7 +195,7 @@ class SeitenAnsichtTest {
 		// Ohne Verbindungsangabe zählen nur kürzlich gemeldete Geräte
 		val liste = GeraeteListe.lesen(gekoppelt, jetzt, Akkustufe.LEER)
 		assertEquals(listOf("Schaltwerk", "Hebel links", "Power 51689", "Pulsgurt", "Varia"), liste.map { it.name })
-		assertEquals(listOf("Leer", "Tief", "Voll", "OK", "OK"), liste.map { it.text })
+		assertEquals(listOf("Leer", "Tief", "Voll", "OK", "Tief"), liste.map { it.text })
 		// Ein zweites Rad, das kurz vorher in der Nähe war, taucht nicht auf
 		val zweiRaeder = SavedDevices(gekoppelt.devices + geraet("Rennrad", "TYPE_SHIFTING_REAR_GEAR_ID", detail(null, null), mapOf("RED CONTROLLER (L)" to detail(BatteryStatus.CRITICAL, jetzt - 5_000), "RED CONTROLLER (R)" to detail(BatteryStatus.NEW, jetzt - 5_000))))
 		assertEquals(liste.map { it.name to it.text }, GeraeteListe.lesen(zweiRaeder, jetzt, Akkustufe.LEER).map { it.name to it.text })
@@ -216,7 +216,8 @@ class SeitenAnsichtTest {
 		val teile = AkkuTeile.axs(geraete, jetzt)
 		assertEquals(listOf("Schaltwerk", "Hebel links", "Powermeter"), teile.map { it.name })
 		assertEquals("Hebel links", SeitenWerte(axsTeile = teile).axsSchwaechstes?.name)
-		assertEquals(Akkustufe.OK, AkkuTeile.radar(geraete, jetzt))
+		assertEquals(Akkustufe.TIEF, AkkuTeile.radar(geraete, jetzt))
+		assertEquals(listOf(Akkustufe.VOLL, Akkustufe.GUT, Akkustufe.TIEF, Akkustufe.LEER, Akkustufe.LEER), Akkustufe.entries.map(AkkuTeile::radarStufe))
 		assertEquals(Akkustufe.LEER, AkkuTeile.mitSchaltwerk(teile, Akkustufe.LEER).first().stufe)
 	}
 

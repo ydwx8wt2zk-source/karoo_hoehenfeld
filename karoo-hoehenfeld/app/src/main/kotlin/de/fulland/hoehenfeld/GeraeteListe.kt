@@ -1,7 +1,7 @@
 /*
  * Datei: GeraeteListe.kt
- * Version: 1.2.0
- * Geändert: 19.12.2026 11:49
+ * Version: 1.3.0
+ * Geändert: 19.12.2026 12:03
  */
 package de.fulland.hoehenfeld
 
@@ -57,7 +57,12 @@ object GeraeteListe {
 		}
 		// Meldet ein Rad denselben Hebel mehrfach, bleibt eine Zeile
 		val einzeln = zeilen.filter { it.aktuell }.distinctBy { if (it.bereich == Bereich.SCHALTUNG) it.name else it }
-		return sortieren(mitSchaltwerk(einzeln, schaltwerk))
+		val radare = geraete.devices.filter(::istRadar).map { it.name }
+		val streng = einzeln.map { zeile ->
+			val stufe = zeile.stufe?.takeIf { zeile.bereich == Bereich.RADAR_LICHT && zeile.name in radare }?.let(AkkuTeile::radarStufe)
+			if (stufe == null) zeile else zeile.copy(stufe = stufe, text = stufe.text)
+		}
+		return sortieren(mitSchaltwerk(streng, schaltwerk))
 	}
 
 	// Stehen mehrere Räder mit AXS in der Nähe, zählt nur das zuletzt gemeldete

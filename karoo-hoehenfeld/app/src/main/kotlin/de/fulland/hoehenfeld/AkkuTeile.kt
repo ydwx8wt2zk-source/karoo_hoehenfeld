@@ -1,7 +1,7 @@
 /*
  * Datei: AkkuTeile.kt
- * Version: 1.2.0
- * Geändert: 19.12.2026 11:49
+ * Version: 1.3.0
+ * Geändert: 19.12.2026 12:03
  */
 package de.fulland.hoehenfeld
 
@@ -45,7 +45,14 @@ object AkkuTeile {
 	}
 
 	fun radar(geraete: List<AkkuGeraet>, jetzt: Long): Akkustufe? {
-		return geraete.filter { it.radar && aktuell(it, jetzt) }.maxByOrNull { it.zeit }?.teile?.maxByOrNull { it.stufe.ordinal }?.stufe
+		return geraete.filter { it.radar && aktuell(it, jetzt) }.maxByOrNull { it.zeit }?.teile?.maxByOrNull { it.stufe.ordinal }?.stufe?.let(::radarStufe)
+	}
+
+	// Das Radar meldet noch OK, wenn der Karoo schon vor leerem Akku warnt, deshalb eine Stufe strenger
+	fun radarStufe(stufe: Akkustufe): Akkustufe = when (stufe) {
+		Akkustufe.OK -> Akkustufe.TIEF
+		Akkustufe.TIEF -> Akkustufe.LEER
+		else -> stufe
 	}
 
 	// Der laufend übertragene Stand des Schaltwerks geht vor
