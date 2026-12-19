@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
- * Version: 1.26.0
- * Geändert: 19.12.2026 15:59
+ * Version: 1.27.0
+ * Geändert: 19.12.2026 16:04
  */
 package de.fulland.hoehenfeld
 
@@ -430,6 +430,9 @@ class SeitenAnsichtTest {
 		val weg = setOf(Bereich.PULS, Bereich.RADAR_LICHT, Bereich.SCHALTUNG)
 		speichern("v1", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU.copy(puls = null, gang = null, getrennt = weg), false), 480, 726)
 		speichern("v2", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU.copy(watt = null, kadenz = null, getrennt = setOf(Bereich.LEISTUNG)), true), 480, 726)
+		speichern("l1", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU.copy(lichtAn = false), true), 480, 726)
+		speichern("l2", GeraeteAnsicht.bauen(context, 480, 742, 85.0, GeraeteDataType.VORSCHAU, false, true), 480, 742)
+		speichern("l3", GeraeteAnsicht.bauen(context, 480, 742, 85.0, GeraeteDataType.VORSCHAU.take(4), true, false), 480, 742)
 		speichern("v5", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU.copy(puls = null, gang = null, aus = weg), false), 480, 726)
 		speichern("w1", SeitenAnsicht.bauen(context, 480, 726, abfahrt.copy(wattSekunden = 30, kalorien = 2_847), true), 480, 726)
 		speichern("v3", KartenAnsicht.bauen(context, 480, 212, KartenWerte(SeitenWerte.VORSCHAU.copy(getrennt = weg), "12:05", "16:22", false), false), 480, 212)

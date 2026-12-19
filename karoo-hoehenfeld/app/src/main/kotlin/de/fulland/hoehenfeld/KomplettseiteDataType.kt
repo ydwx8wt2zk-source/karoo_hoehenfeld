@@ -1,7 +1,7 @@
 /*
  * Datei: KomplettseiteDataType.kt
- * Version: 1.12.0
- * Geändert: 19.12.2026 13:31
+ * Version: 1.13.0
+ * Geändert: 19.12.2026 16:04
  */
 package de.fulland.hoehenfeld
 
@@ -68,6 +68,7 @@ class KomplettseiteDataType(
 						axsTeile = AkkuTeile.mitSchaltwerk(AkkuTeile.axs(speicher.geraete, jetzt), speicher.schaltwerk),
 						radarAkku = AkkuTeile.radar(speicher.geraete, jetzt),
 						aus = Verbindungen.aus(jetzt),
+						lichtAn = Licht.anzeige(jetzt).takeIf { it.lage == Lichtlage.DA }?.an,
 						watt = speicher.watt[Einstellungen.wattSekunden(context)],
 						wattSekunden = Einstellungen.wattSekunden(context),
 						kalorien = Verpflegungsstand.kalorien?.toInt(),

@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsicht.kt
- * Version: 1.13.0
- * Geändert: 19.12.2026 14:02
+ * Version: 1.14.0
+ * Geändert: 19.12.2026 16:04
  */
 package de.fulland.hoehenfeld
 
@@ -21,7 +21,6 @@ object SeitenAnsicht {
 	private const val BASIS_HOEHE = 726f
 	private const val KOPF_HOEHE = 200f
 	const val GETRENNT = "getrennt"
-	const val AUS = "aus"
 
 	// Getrennt-Symbol je Feld
 	private val WEG = mapOf(
@@ -118,8 +117,8 @@ object SeitenAnsicht {
 		for (vorlage in alleZellen) {
 			val weg = vorlage.flaeche in getrennt || vorlage.flaeche in aus
 			val hinweisFarbe = if (vorlage.flaeche in getrennt) rot else grau
-			val zelle = if (weg) stille(vorlage, normal, if (vorlage.flaeche in getrennt) GETRENNT else AUS) else vorlage
-			// Das Symbol steht an der Stelle des Werts, darunter folgt das Wort
+			val zelle = if (weg) stille(vorlage, normal, if (vorlage.flaeche in getrennt) GETRENNT else "") else vorlage
+			// Das Symbol steht an der Stelle des Werts, bei einem Abriss folgt darunter das Wort
 			views.setViewVisibility(zelle.wert, if (weg && zelle.extra != null) View.GONE else View.VISIBLE)
 			if (weg && zelle.icon in akkus) views.setImageViewResource(zelle.icon, R.drawable.ic_access_point_off)
 			val farbe = zelle.farbe ?: normal
@@ -141,6 +140,16 @@ object SeitenAnsicht {
 				TypedValue.COMPLEX_UNIT_PX,
 				passendeGroesse(zelle.text, zelle.wertGroesse * faktor, zelle.breite * breite / BASIS_BREITE, Typeface.BOLD),
 			)
+			if (zelle.flaeche == R.id.zelle_radar) {
+				// Statt des Akkustands als Wort zeigt eine Glühbirne das Rücklicht
+				val an = werte.lichtAn.takeIf { !weg }
+				views.setViewVisibility(R.id.licht_radar, if (an == null) View.GONE else View.VISIBLE)
+				if (an != null) {
+					views.setViewVisibility(zelle.wert, View.GONE)
+					views.setImageViewResource(R.id.licht_radar, if (an) R.drawable.ic_bulb else R.drawable.ic_bulb_off)
+					views.setInt(R.id.licht_radar, "setColorFilter", SeitenFarben.licht(an, nacht))
+				}
+			}
 			if (zelle.extra != null) {
 				views.setTextViewText(zelle.extra, zelle.extraText)
 				views.setTextColor(zelle.extra, if (weg) hinweisFarbe else farbe.schrift)

@@ -1,7 +1,7 @@
 /*
  * Datei: GeraeteAnsicht.kt
- * Version: 1.2.0
- * Geändert: 19.12.2026 13:11
+ * Version: 1.3.0
+ * Geändert: 19.12.2026 16:04
  */
 package de.fulland.hoehenfeld
 
@@ -17,12 +17,14 @@ object GeraeteAnsicht {
 	private const val BASIS_BREITE = 480f
 	private const val BASIS_HOEHE = 742f
 	private const val TITEL_HOEHE = 32f
+	private const val LICHT_HOEHE = 54f
 	private const val ZEILE_MIN = 40f
 	private const val ZEILE_MAX = 72f
 
-	fun bauen(context: Context, breite: Int, hoehe: Int, karoo: Double?, geraete: List<GeraeteZeile>, nacht: Boolean): RemoteViews {
+	fun bauen(context: Context, breite: Int, hoehe: Int, karoo: Double?, geraete: List<GeraeteZeile>, nacht: Boolean, lichtAn: Boolean? = null): RemoteViews {
 		val faktor = min(breite / BASIS_BREITE, 1.2f * hoehe / BASIS_HOEHE)
-		val zeilen = kuerzen(geraete, hoehe / faktor)
+		val frei = hoehe / faktor - if (lichtAn == null) 0f else LICHT_HOEHE
+		val zeilen = kuerzen(geraete, frei)
 		val normal = SeitenFarben.normal(nacht)
 		val views = RemoteViews(context.packageName, R.layout.field_geraete)
 		views.setInt(R.id.geraete, "setBackgroundColor", normal.hintergrund)
@@ -43,12 +45,26 @@ object GeraeteAnsicht {
 		}
 
 		// Bei wenigen Geräten bleibt der Rest frei, statt die Zeilen zu strecken
-		val platz = hoehe / faktor - titelHoehe(zeilen)
+		val platz = frei - titelHoehe(zeilen)
 		val belegt = zeilen.size.coerceAtLeast(1) + 1
 		repeat(((platz / ZEILE_MAX).toInt() - belegt).coerceAtLeast(0)) {
 			views.addView(R.id.geraete, RemoteViews(context.packageName, R.layout.row_leer))
 		}
+		if (lichtAn != null) views.addView(R.id.geraete, licht(context, lichtAn, nacht, faktor))
 		return views
+	}
+
+	// Schmaler Streifen am unteren Rand, gelb bei eingeschaltetem Rücklicht
+	private fun licht(context: Context, an: Boolean, nacht: Boolean, faktor: Float): RemoteViews {
+		val farbe = if (an) SeitenFarben.GELB else Farbe(SeitenFarben.bereich(nacht), SeitenFarben.normal(nacht).schrift)
+		return RemoteViews(context.packageName, R.layout.row_licht).apply {
+			setInt(R.id.lichtstreifen, "setBackgroundColor", farbe.hintergrund)
+			setImageViewResource(R.id.lichtstreifen_symbol, if (an) R.drawable.ic_bulb else R.drawable.ic_bulb_off)
+			setInt(R.id.lichtstreifen_symbol, "setColorFilter", farbe.schrift)
+			setTextViewText(R.id.lichtstreifen_text, if (an) "Rücklicht an" else "Rücklicht aus")
+			setTextColor(R.id.lichtstreifen_text, farbe.schrift)
+			setTextViewTextSize(R.id.lichtstreifen_text, TypedValue.COMPLEX_UNIT_PX, 24f * faktor)
+		}
 	}
 
 	// Wird es zu eng, fallen zuerst die grauen Zeilen weg, danach die vollsten Akkus

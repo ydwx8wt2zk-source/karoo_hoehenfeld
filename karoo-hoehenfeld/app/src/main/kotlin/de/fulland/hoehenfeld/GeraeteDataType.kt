@@ -1,7 +1,7 @@
 /*
  * Datei: GeraeteDataType.kt
- * Version: 1.2.0
- * Geändert: 19.12.2026 11:36
+ * Version: 1.3.0
+ * Geändert: 19.12.2026 16:04
  */
 package de.fulland.hoehenfeld
 
@@ -20,7 +20,7 @@ class GeraeteDataType(
 	extension: String,
 ) : DataTypeImpl(extension, "geraete") {
 
-	private data class Stand(val karoo: Double?, val geraete: List<GeraeteZeile>, val nacht: Boolean)
+	private data class Stand(val karoo: Double?, val geraete: List<GeraeteZeile>, val nacht: Boolean, val lichtAn: Boolean?)
 
 	override fun startView(context: Context, config: ViewConfig, emitter: ViewEmitter) {
 		emitter.onNext(UpdateGraphicConfig(showHeader = false))
@@ -34,12 +34,13 @@ class GeraeteDataType(
 			try {
 				val nacht = istNacht(context)
 				val stand = if (config.preview) {
-					Stand(85.0, VORSCHAU, nacht)
+					Stand(85.0, VORSCHAU, nacht, true)
 				} else {
-					Stand(geraete.karoo, geraete.liste(System.currentTimeMillis()), nacht)
+					val jetzt = System.currentTimeMillis()
+					Stand(geraete.karoo, geraete.liste(jetzt), nacht, Licht.anzeige(jetzt).takeIf { it.lage == Lichtlage.DA }?.an)
 				}
 				if (stand != letzterStand) {
-					emitter.updateView(GeraeteAnsicht.bauen(context, config.viewSize.first, config.viewSize.second, stand.karoo, stand.geraete, nacht))
+					emitter.updateView(GeraeteAnsicht.bauen(context, config.viewSize.first, config.viewSize.second, stand.karoo, stand.geraete, nacht, stand.lichtAn))
 					letzterStand = stand
 				}
 			} catch (e: Exception) {

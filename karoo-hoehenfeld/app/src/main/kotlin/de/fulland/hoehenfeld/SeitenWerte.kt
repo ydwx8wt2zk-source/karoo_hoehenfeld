@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenWerte.kt
- * Version: 1.11.0
- * Geändert: 19.12.2026 13:31
+ * Version: 1.12.0
+ * Geändert: 19.12.2026 16:04
  */
 package de.fulland.hoehenfeld
 
@@ -55,6 +55,8 @@ data class SeitenWerte(
 	val wattZonen: List<Int> = emptyList(),
 	val getrennt: Set<Bereich> = emptySet(),
 	val aus: Set<Bereich> = emptySet(),
+	// null, solange das Rücklicht nichts meldet
+	val lichtAn: Boolean? = null,
 	val kalorien: Int? = null,
 	val wattSekunden: Int = 10,
 ) {
@@ -103,6 +105,7 @@ data class SeitenWerte(
 			kalorien = 523,
 			axsTeile = AkkuTeile.vorschau(),
 			radarAkku = Akkustufe.VOLL,
+			lichtAn = true,
 			pause = Verpflegung.naechste(239_000.0, 15, 45),
 			pulsZonen = listOf(110, 128, 145, 162, 190),
 			wattZonen = listOf(140, 190, 230, 290, 340, 400, 2000),

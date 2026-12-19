@@ -1,7 +1,7 @@
 /*
  * Datei: Licht.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 14:41
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 16:04
  */
 package de.fulland.hoehenfeld
 
@@ -57,12 +57,13 @@ data class Lichtmodus(val name: String, val symbol: Int) {
 }
 
 // Schaltet das Rücklicht über den Sensordienst des Karoo.
-// Der Zugang ist nicht offiziell und besteht nur, solange der Schnellzugriff offen ist, damit der Karoo sein Licht sonst selbst steuert.
+// Der Zugang ist nicht offiziell und besteht nur, solange eine Seite mit der Lichtanzeige zu sehen ist.
 object Licht {
 	private const val PAKET = "io.hammerhead.sensorservice"
 	private const val HALTEN_S = 20L
 	private const val SUCHE_MS = 5_000L
 	private const val PRUEFEN_S = 4L
+	private const val NEUER_VERSUCH_MS = 60_000L
 	private val VARIA = Regex("varia|rtl|rearvue|rct", RegexOption.IGNORE_CASE)
 
 	private var context: Context? = null
@@ -90,7 +91,12 @@ object Licht {
 		this.context = context.applicationContext
 		karoo = karooSystem
 		arbeiter = Executors.newSingleThreadScheduledExecutor()
-		abo = karooSystem.addConsumer { liste: SavedDevices -> geraete = lichter(liste) }
+		abo = karooSystem.addConsumer { liste: SavedDevices ->
+			val neu = lichter(liste)
+			// Nach einer neuen Kopplung muss die Verbindung neu aufgebaut werden
+			if (neu.map { it.id } != geraete.map { it.id }) freigeben()
+			geraete = neu
+		}
 	}
 
 	@Synchronized
@@ -109,14 +115,20 @@ object Licht {
 		return alle.filter { VARIA.containsMatchIn(it.name) }.ifEmpty { alle }
 	}
 
-	// Belegt die Lichtsteuerung, solange der Schnellzugriff gebraucht wird
+	// Wird jede Sekunde von den sichtbaren Seiten aufgerufen
+	fun anzeige(jetzt: Long): Lichtstand {
+		bereithalten(jetzt)
+		return stand(jetzt)
+	}
+
+	// Hält die Verbindung zur Lichtsteuerung, bis sie eine Weile nicht mehr gebraucht wird
 	@Synchronized
 	fun bereithalten(jetzt: Long) {
 		val context = context ?: return
 		if (geraete.isEmpty()) return
 		loesen?.cancel(false)
 		loesen = arbeiter?.schedule({ freigeben() }, HALTEN_S, TimeUnit.SECONDS)
-		if (gebunden) return
+		if (gebunden || (defekt && jetzt - seit in 0..NEUER_VERSUCH_MS)) return
 		seit = jetzt
 		defekt = false
 		gebunden = try {
