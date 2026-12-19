@@ -1,7 +1,7 @@
 /*
  * Datei: HalteAnsicht.kt
  * Version: 1.1.0
- * Geändert: 19.12.2026 19:56
+ * Geändert: 19.12.2026 20:06
  */
 package de.fulland.hoehenfeld
 

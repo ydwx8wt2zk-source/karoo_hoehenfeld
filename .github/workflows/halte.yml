@@ -1,6 +1,6 @@
 # Datei: halte.yml
 # Version: 1.0.0
-# Geändert: 19.12.2026 19:56
+# Geändert: 19.12.2026 20:06
 name: Halte aktualisieren
 on:
   push:
@@ -17,18 +17,24 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
-      max-parallel: 1
+      max-parallel: 2
       matrix:
-        land: [germany, netherlands, belgium, luxembourg, austria, switzerland, denmark, france/provence-alpes-cote-d-azur, france/alsace, italy/nord-est, spain/islas-baleares]
+        land: [germany, netherlands, belgium, luxembourg, austria, switzerland]
     steps:
       - name: Werkzeug einrichten
         run: sudo apt-get update -qq && sudo apt-get install -yqq osmium-tool
       - name: Karte laden und Orte heraussuchen
         run: |
-          curl -fsSL --retry 8 --retry-delay 30 --retry-all-errors -o karte.osm.pbf "https://download.geofabrik.de/europe/${{ matrix.land }}-latest.osm.pbf"
+          # Geofabrik nimmt Anfragen von GitHub nur teilweise an, deshalb zuerst der Spiegel in Frankreich
+          curl -fsSL --retry 4 --retry-delay 30 --retry-all-errors -o karte.osm.pbf "https://download.openstreetmap.fr/extracts/europe/${{ matrix.land }}-latest.osm.pbf" ||
+            curl -fsSL -o karte.osm.pbf "https://download.geofabrik.de/europe/${{ matrix.land }}-latest.osm.pbf"
+          ls -lh --time-style=+ karte.osm.pbf
           osmium tags-filter karte.osm.pbf nwr/amenity=cafe,ice_cream,drinking_water,toilets,grave_yard nwr/shop=bakery,pastry,supermarket,convenience nwr/landuse=cemetery -o orte.osm.pbf
           rm karte.osm.pbf
-          name=$(echo "${{ matrix.land }}" | tr '/' '-')
+          name="${{ matrix.land }}"
+          # Der jüngste Eintrag zeigt, wie frisch die Karte ist
+          neu=$(osmium fileinfo -e -g data.timestamp.last orte.osm.pbf); echo "Stand $neu"
+          [ "$(date -d "$neu" +%s)" -gt "$(date -d '-45 days' +%s)" ] || { echo "Karte zu alt"; exit 1; }
           osmium export orte.osm.pbf -f geojsonseq --geometry-types=point,polygon -o "$name.geojsonseq"
           echo "NAME=$name" >> "$GITHUB_ENV"
           wc -l "$name.geojsonseq"
@@ -51,7 +57,7 @@ jobs:
           mkdir ablage
           python3 .github/halte/kacheln.py ablage orte/*.geojsonseq
           cd ablage
-          echo "Enthält Daten von OpenStreetMap, © OpenStreetMap-Mitwirkende, Open Database License (ODbL) 1.0, https://www.openstreetmap.org/copyright. Auszüge: Geofabrik." > LIZENZ.txt
+          echo "Enthält Daten von OpenStreetMap, © OpenStreetMap-Mitwirkende, Open Database License (ODbL) 1.0, https://www.openstreetmap.org/copyright. Auszüge: OpenStreetMap Frankreich." > LIZENZ.txt
           du -sh .
           git init -q -b halte
           git add -A
