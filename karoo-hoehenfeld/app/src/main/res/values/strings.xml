@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Datei: strings.xml
+	Version: 1.0.0
+	Geändert: 19.12.2026 06:35
+-->
+<resources>
+	<string name="app_name">Höhenfeld</string>
+	<string name="field_name">Höhe kombiniert</string>
+	<string name="field_description">Höhenmeter, aktuelle Höhe und Steigung nebeneinander</string>
+	<string name="label_ascent">Anstieg</string>
+	<string name="label_elevation">Höhe</string>
+	<string name="label_grade">Steigung</string>
+	<string name="activity_info">Das Datenfeld ist installiert. Du findest es beim Bearbeiten einer Profilseite unter „Höhenfeld“.</string>
+</resources>

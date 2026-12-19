@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Datei: extension_info.xml
+	Version: 1.0.0
+	Geändert: 19.12.2026 06:35
+-->
+<ExtensionInfo
+	displayName="@string/app_name"
+	icon="@drawable/ic_mountain"
+	id="hoehenfeld"
+	scansDevices="false">
+	<DataType
+		description="@string/field_description"
+		displayName="@string/field_name"
+		graphical="true"
+		icon="@drawable/ic_mountain"
+		typeId="hoehe-kombi" />
+</ExtensionInfo>

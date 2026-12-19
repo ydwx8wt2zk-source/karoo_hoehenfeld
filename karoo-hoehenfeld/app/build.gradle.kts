@@ -1,0 +1,56 @@
+/*
+ * Datei: build.gradle.kts
+ * Version: 1.0.0
+ * Geändert: 19.12.2026 06:35
+ */
+plugins {
+	id("com.android.application")
+	id("org.jetbrains.kotlin.android")
+}
+
+val buildNumber = (System.getenv("BUILD_NUMBER") ?: "1").toInt()
+
+android {
+	namespace = "de.fulland.hoehenfeld"
+	compileSdk = 34
+
+	defaultConfig {
+		applicationId = "de.fulland.hoehenfeld"
+		minSdk = 23
+		targetSdk = 34
+		versionCode = buildNumber
+		versionName = "1.0.$buildNumber"
+	}
+
+	// Fester Schlüssel, damit Updates über die installierte App passen
+	signingConfigs {
+		create("release") {
+			storeFile = file("hoehenfeld.keystore")
+			storePassword = "hoehenfeld"
+			keyAlias = "hoehenfeld"
+			keyPassword = "hoehenfeld"
+		}
+	}
+
+	buildTypes {
+		release {
+			signingConfig = signingConfigs.getByName("release")
+			isMinifyEnabled = false
+		}
+	}
+
+	compileOptions {
+		sourceCompatibility = JavaVersion.VERSION_1_8
+		targetCompatibility = JavaVersion.VERSION_1_8
+	}
+
+	kotlinOptions {
+		jvmTarget = "1.8"
+	}
+}
+
+dependencies {
+	implementation("io.hammerhead:karoo-ext:1.1.9")
+	implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.6.3")
+	implementation("com.jakewharton.timber:timber:5.0.1")
+}
