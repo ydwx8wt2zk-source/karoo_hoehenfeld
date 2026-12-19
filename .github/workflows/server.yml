@@ -1,0 +1,27 @@
+# Datei: server.yml
+# Version: 1.0.0
+# Geändert: 19.12.2026 13:43
+name: Server prüfen
+on:
+  push:
+    branches: [komplettseite]
+    paths: ['.github/workflows/server.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Nachricht senden und empfangen
+        run: |
+          set -u
+          URL=https://karoo.fulland.bike/
+          getent hosts karoo.fulland.bike || echo "Kein DNS-Eintrag"
+          echo | openssl s_client -connect karoo.fulland.bike:443 -servername karoo.fulland.bike 2>/dev/null | openssl x509 -noout -subject -issuer -enddate -ext subjectAltName || true
+          CODE=TEST$RANDOM
+          p() { curl -sS -m 20 -w ' [%{http_code}]\n' -X POST "$URL" -H 'Content-Type: application/json' --data "$1"; }
+          curl -sS -m 20 -w ' [%{http_code}]\n' "$URL" || true
+          p "{\"code\":\"$CODE\",\"geraet\":\"aaaaaaaaaaaaaaaa\",\"name\":\"Test A\",\"aktion\":\"senden\",\"art\":\"gut\",\"lat\":51.9,\"lng\":8.38}"
+          p "{\"code\":\"$CODE\",\"geraet\":\"bbbbbbbbbbbbbbbb\",\"name\":\"Test B\"}"
+          for pfad in gruppe.php ../karoo-daten/ .htaccess; do curl -sS -m 20 -o /dev/null -w "$pfad [%{http_code}]\n" --path-as-is "$URL$pfad" || true; done
