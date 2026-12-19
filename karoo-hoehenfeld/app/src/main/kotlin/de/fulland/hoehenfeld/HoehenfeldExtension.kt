@@ -1,7 +1,7 @@
 /*
  * Datei: HoehenfeldExtension.kt
- * Version: 1.18.0
- * Geändert: 19.12.2026 13:48
+ * Version: 1.19.0
+ * Geändert: 19.12.2026 14:02
  */
 package de.fulland.hoehenfeld
 
@@ -17,7 +17,7 @@ import io.hammerhead.karooext.models.PlayBeepPattern
 import io.hammerhead.karooext.models.RideState
 import io.hammerhead.karooext.models.StreamState
 
-class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.17.0") {
+class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.18.0") {
 	private val karooSystem by lazy { KarooSystemService(this) }
 
 	private val akkuwarnung by lazy { Akkuwarnung(karooSystem) }
@@ -57,7 +57,8 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.17.0") {
 			Gruppe.fahrt(zustand)
 			if (zustand is RideState.Idle) Verpflegungsstand.neueFahrt(this)
 		}
-		karooSystem.wert(DataType.Type.CALORIES, DataType.Field.CALORIES) { Verpflegungsstand.kalorien = it }
+		karooSystem.wert(DataType.Type.CALORIES, DataType.Field.CALORIES, Verpflegungsstand::verbrauch)
+		karooSystem.wert(DataType.Type.ENERGY_OUTPUT, DataType.Field.ENERGY_OUTPUT, Verpflegungsstand::arbeit)
 		// Läuft im Hintergrund, damit der Ton auf jeder Seite kommt
 		karooSystem.addConsumer(OnStreamState.StartStreaming(DataType.Type.ELAPSED_TIME)) { event: OnStreamState ->
 			val fahrzeit = (event.state as? StreamState.Streaming)?.dataPoint?.values?.get(DataType.Field.ELAPSED_TIME)

@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.12.0
- * Geändert: 19.12.2026 13:48
+ * Version: 1.13.0
+ * Geändert: 19.12.2026 14:02
  */
 package de.fulland.hoehenfeld
 
@@ -48,6 +48,7 @@ class MainActivity : Activity() {
 		schalter(R.id.abbiegeton, Einstellungen.abbiegeton(this)) { Einstellungen.abbiegetonSetzen(this, it) }
 		findViewById<Button>(R.id.spotify_knopf).setOnClickListener { spotify() }
 		findViewById<Button>(R.id.zuhause_knopf).setOnClickListener { zuhause() }
+		findViewById<Button>(R.id.medien_knopf).setOnClickListener { medientest() }
 		gruppe()
 		karooSystem.connect()
 		anzeigen()
@@ -112,6 +113,37 @@ class MainActivity : Activity() {
 						AlertDialog.Builder(this).setTitle(R.string.gruppe_titel).setMessage(ergebnis).setPositiveButton(R.string.schliessen, null).show()
 					}
 				}
+			}.start()
+		}
+	}
+
+	private fun medientest() {
+		Thread {
+			val bericht = try {
+				Medientest.bericht(this)
+			} catch (e: RuntimeException) {
+				"Test fehlgeschlagen: ${e.message}"
+			}
+			runOnUiThread {
+				if (!isDestroyed) medienErgebnis(bericht)
+			}
+		}.start()
+	}
+
+	private fun medienErgebnis(text: String) {
+		val fenster = AlertDialog.Builder(this)
+			.setTitle(R.string.medien_titel)
+			.setMessage(text)
+			.setPositiveButton(R.string.schliessen, null)
+			.setNegativeButton(R.string.medien_lauter, null)
+			.show()
+		val inhalt = fenster.findViewById<TextView>(android.R.id.message)
+		inhalt?.textSize = 12f
+		// Das Fenster bleibt beim Antippen offen, damit mehrere Versuche möglich sind
+		fenster.getButton(AlertDialog.BUTTON_NEGATIVE).setOnClickListener {
+			Thread {
+				val ergebnis = Medientest.lauter(this)
+				runOnUiThread { inhalt?.text = "$ergebnis\n\n$text" }
 			}.start()
 		}
 	}

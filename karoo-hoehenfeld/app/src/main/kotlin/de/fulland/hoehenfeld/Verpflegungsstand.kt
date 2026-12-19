@@ -1,7 +1,7 @@
 /*
  * Datei: Verpflegungsstand.kt
- * Version: 1.2.0
- * Geändert: 19.12.2026 13:01
+ * Version: 1.3.0
+ * Geändert: 19.12.2026 14:02
  */
 package de.fulland.hoehenfeld
 
@@ -22,9 +22,24 @@ object Verpflegungsstand {
 	private var letzterTon: Long? = null
 	private var letzterHinweis: Pair<String, Long>? = null
 
-	// Verbrauch dieser Fahrt laut Powermeter
+	// Verbrauch dieser Fahrt, null solange der Karoo noch keinen Wert geliefert hat
 	@Volatile
 	var kalorien: Double? = null
+
+	@Volatile
+	private var direkt = false
+
+	// Aussetzer lassen den letzten Wert stehen
+	fun verbrauch(kcal: Double?) {
+		if (kcal == null) return
+		direkt = true
+		kalorien = kcal
+	}
+
+	// Geleistete Arbeit in kJ entspricht beim Radfahren ungefähr den verbrannten kcal
+	fun arbeit(kj: Double?) {
+		if (kj != null && !direkt) kalorien = kj
+	}
 
 	private fun naechste(context: Context, fahrzeitMs: Double?): Verpflegung? {
 		val essMinuten = Einstellungen.essMinuten(context)
@@ -108,6 +123,8 @@ object Verpflegungsstand {
 	fun neueFahrt(context: Context) {
 		Einstellungen.startSetzen(context, 0, 0, 0)
 		quittung = null
+		kalorien = null
+		direkt = false
 		letzterTon = null
 		letzterHinweis = null
 	}

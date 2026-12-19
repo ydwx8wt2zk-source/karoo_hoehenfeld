@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsicht.kt
- * Version: 1.12.0
- * Geändert: 19.12.2026 13:31
+ * Version: 1.13.0
+ * Geändert: 19.12.2026 14:02
  */
 package de.fulland.hoehenfeld
 
@@ -95,12 +95,10 @@ object SeitenAnsicht {
 		views.setTextViewText(R.id.titel_watt, context.getString(R.string.titel_watt, werte.wattSekunden))
 
 		// Verbrauch der ganzen Fahrt unter dem Timer
-		views.setViewVisibility(R.id.kcal_pause, if (werte.kalorien == null) View.GONE else View.VISIBLE)
-		if (werte.kalorien != null) {
-			views.setTextViewText(R.id.kcal_pause, "${werte.kalorien} kcal")
-			views.setTextColor(R.id.kcal_pause, (SeitenFarben.pause(pause) ?: normal).schrift)
-			views.setTextViewTextSize(R.id.kcal_pause, TypedValue.COMPLEX_UNIT_PX, 18f * faktor)
-		}
+		views.setViewVisibility(R.id.kcal_pause, View.VISIBLE)
+		views.setTextViewText(R.id.kcal_pause, "${werte.kalorien ?: "–"} kcal")
+		views.setTextColor(R.id.kcal_pause, (SeitenFarben.pause(pause) ?: normal).schrift)
+		views.setTextViewTextSize(R.id.kcal_pause, TypedValue.COMPLEX_UNIT_PX, 18f * faktor)
 
 		val punkte = Gangpunkte.zeichnen(werte.gang.takeIf { Bereich.SCHALTUNG !in werte.getrennt && Bereich.SCHALTUNG !in werte.aus }, werte.gangMax, nacht, faktor)
 		views.setViewVisibility(R.id.punkte_gang, if (punkte == null) View.GONE else View.VISIBLE)

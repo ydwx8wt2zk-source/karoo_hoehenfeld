@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: strings.xml
-	Version: 1.20.0
-	Geändert: 19.12.2026 13:48
+	Version: 1.21.0
+	Geändert: 19.12.2026 14:02
 -->
 <resources>
 	<string name="app_name">KarooApp</string>
@@ -74,4 +74,8 @@
 	<string name="gruppe_aus">Name und Gruppencode eintragen. Jeder in der Gruppe braucht sein Handy mit Internet. Mit jeder Nachricht wird dein Standort an die Gruppe gesendet. Kein Ersatz für den Notruf.</string>
 	<string name="gruppe_an">Eingerichtet. Die Nachrichten findest du im Schnellzugriff.</string>
 	<string name="gruppe_laeuft">Prüfe die Verbindung …</string>
+	<string name="medien_titel">Musik-Player des Karoo (Test)</string>
+	<string name="medien_info">Musik am iPhone starten, dann den Test antippen und das Ergebnis fotografieren.</string>
+	<string name="medien_knopf">Test starten</string>
+	<string name="medien_lauter">Lauter</string>
 </resources>
