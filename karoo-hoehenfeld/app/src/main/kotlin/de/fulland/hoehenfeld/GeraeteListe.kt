@@ -1,7 +1,7 @@
 /*
  * Datei: GeraeteListe.kt
- * Version: 1.3.0
- * Geändert: 19.12.2026 12:03
+ * Version: 1.4.0
+ * Geändert: 19.12.2026 13:08
  */
 package de.fulland.hoehenfeld
 
@@ -24,6 +24,7 @@ data class GeraeteZeile(
 	val stufe: Akkustufe?,
 	val aktuell: Boolean,
 	val text: String,
+	val getrennt: Boolean = false,
 )
 
 // Zeigt, ob zu einem Bereich gerade Daten ankommen und von welchem Gerät
@@ -34,7 +35,7 @@ object GeraeteListe {
 	private const val SCHALTWERK = "Schaltwerk"
 
 	// Nur verbundene Geräte. Ohne Angabe zur Verbindung zählt die letzte Akkumeldung.
-	fun lesen(geraete: SavedDevices, jetzt: Long, schaltwerk: Akkustufe?, verbindungen: Map<Bereich, Verbindung> = emptyMap()): List<GeraeteZeile> {
+	fun lesen(geraete: SavedDevices, jetzt: Long, schaltwerk: Akkustufe?, verbindungen: Map<Bereich, Verbindung> = emptyMap(), getrennt: Set<Bereich> = emptySet(), letzteQuellen: Map<Bereich, String> = emptyMap()): List<GeraeteZeile> {
 		val verbunden = nurAktuellesRad(geraete.devices.filter { it.enabled }).groupBy { bereich(it) }.flatMap { (bereich, liste) ->
 			val verbindung = verbindungen[bereich]?.takeIf { bereich != Bereich.RADAR_LICHT || liste.any(::istRadar) }
 			val sender = liste.filter { istQuelle(it, verbindung?.quelle) }
@@ -62,7 +63,22 @@ object GeraeteListe {
 			val stufe = zeile.stufe?.takeIf { zeile.bereich == Bereich.RADAR_LICHT && zeile.name in radare }?.let(AkkuTeile::radarStufe)
 			if (stufe == null) zeile else zeile.copy(stufe = stufe, text = stufe.text)
 		}
-		return sortieren(mitSchaltwerk(streng, schaltwerk))
+		val abgerissen = getrennt.map { abgerissen(geraete, it, letzteQuellen[it]) }
+		return sortieren(mitSchaltwerk(streng, schaltwerk).filterNot { zeile -> abgerissen.any { it.bereich == zeile.bereich && it.name == zeile.name } } + abgerissen)
+	}
+
+	// Zeile für ein Gerät, das in dieser Fahrt verbunden war und nicht mehr sendet
+	private fun abgerissen(geraete: SavedDevices, bereich: Bereich, quelle: String?): GeraeteZeile {
+		val geraet = geraete.devices.firstOrNull { bereich(it) == bereich && istQuelle(it, quelle) }
+		val name = if (bereich == Bereich.LEISTUNG || bereich == Bereich.RADAR_LICHT) geraet?.name else null
+		val symbol = when (bereich) {
+			Bereich.SCHALTUNG -> R.drawable.ic_settings_bolt
+			Bereich.LEISTUNG -> R.drawable.ic_bolt
+			Bereich.PULS -> R.drawable.ic_heart
+			Bereich.RADAR_LICHT -> R.drawable.ic_radar
+			Bereich.WEITERE -> R.drawable.ic_access_point
+		}
+		return GeraeteZeile(bereich, name ?: Verbindungen.name(bereich), symbol, null, false, SeitenAnsicht.GETRENNT, getrennt = true)
 	}
 
 	// Stehen mehrere Räder mit AXS in der Nähe, zählt nur das zuletzt gemeldete

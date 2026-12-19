@@ -1,7 +1,7 @@
 /*
  * Datei: KomplettseiteDataType.kt
- * Version: 1.9.0
- * Geändert: 19.12.2026 11:49
+ * Version: 1.10.0
+ * Geändert: 19.12.2026 13:08
  */
 package de.fulland.hoehenfeld
 
@@ -64,6 +64,7 @@ class KomplettseiteDataType(
 					speicher.werte.copy(
 						axsTeile = AkkuTeile.mitSchaltwerk(AkkuTeile.axs(speicher.geraete, jetzt), speicher.schaltwerk),
 						radarAkku = AkkuTeile.radar(speicher.geraete, jetzt),
+						getrennt = Verbindungen.getrennt(jetzt),
 						pause = Verpflegungsstand.anzeige(context, speicher.werte.fahrzeit, jetzt),
 						// Nur die Anzeige zählt, sonst würde jede Sekunde neu gezeichnet
 						fahrzeit = null,

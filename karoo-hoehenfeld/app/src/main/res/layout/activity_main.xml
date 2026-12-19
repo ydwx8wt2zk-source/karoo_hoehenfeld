@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: activity_main.xml
-	Version: 1.7.0
-	Geändert: 19.12.2026 13:01
+	Version: 1.8.0
+	Geändert: 19.12.2026 13:08
 -->
 <ScrollView
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -110,6 +110,13 @@
 			android:layout_width="match_parent"
 			android:layout_height="56dp"
 			android:text="@string/bergwarnung"
+			android:textSize="16sp" />
+
+		<Switch
+			android:id="@+id/trennhinweis"
+			android:layout_width="match_parent"
+			android:layout_height="56dp"
+			android:text="@string/trennhinweis"
 			android:textSize="16sp" />
 
 		<TextView

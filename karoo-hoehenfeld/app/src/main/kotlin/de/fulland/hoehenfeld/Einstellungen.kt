@@ -1,7 +1,7 @@
 /*
  * Datei: Einstellungen.kt
- * Version: 1.5.0
- * Geändert: 19.12.2026 13:01
+ * Version: 1.6.0
+ * Geändert: 19.12.2026 13:08
  */
 package de.fulland.hoehenfeld
 
@@ -21,6 +21,7 @@ object Einstellungen {
 	private const val ESS_KALORIEN = "ess_kalorien"
 	private const val ABBIEGETON = "abbiegeton"
 	private const val BERGWARNUNG = "bergwarnung"
+	private const val TRENNHINWEIS = "trennhinweis"
 	private const val ZUHAUSE = "zuhause"
 	private const val REICHWEITE = "profil_reichweite"
 
@@ -59,6 +60,13 @@ object Einstellungen {
 
 	fun bergwarnungSetzen(context: Context, an: Boolean) {
 		speicher(context).edit().putBoolean(BERGWARNUNG, an).apply()
+	}
+
+	// Aus, weil der Karoo selbst schon einen Hinweis zeigt
+	fun trennhinweis(context: Context): Boolean = speicher(context).getBoolean(TRENNHINWEIS, false)
+
+	fun trennhinweisSetzen(context: Context, an: Boolean) {
+		speicher(context).edit().putBoolean(TRENNHINWEIS, an).apply()
 	}
 
 	fun zuhause(context: Context): Pair<Double, Double>? {

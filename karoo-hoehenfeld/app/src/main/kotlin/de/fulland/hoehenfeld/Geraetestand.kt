@@ -1,7 +1,7 @@
 /*
  * Datei: Geraetestand.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 11:36
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 13:08
  */
 package de.fulland.hoehenfeld
 
@@ -27,6 +27,7 @@ class Geraetestand(private val karooSystem: KarooSystemService) {
 		private set
 
 	private val verbindungen = ConcurrentHashMap<String, Verbindung>()
+	private val letzteQuellen = ConcurrentHashMap<Bereich, String>()
 
 	// Für die Schaltung reicht es, wenn einer der beiden Datentypen ankommt
 	private fun jeBereich(): Map<Bereich, Verbindung> = TYPEN.mapNotNull { (bereich, typen) ->
@@ -35,13 +36,14 @@ class Geraetestand(private val karooSystem: KarooSystemService) {
 		bereich to Verbindung(stand.any { it.aktiv }, stand.firstNotNullOfOrNull { it.quelle })
 	}.toMap()
 
-	fun liste(jetzt: Long): List<GeraeteZeile> = GeraeteListe.lesen(geraete, jetzt, schaltwerk, jeBereich())
+	fun liste(jetzt: Long): List<GeraeteZeile> = GeraeteListe.lesen(geraete, jetzt, schaltwerk, jeBereich(), Verbindungen.getrennt(jetzt), letzteQuellen)
 
 	fun starten() {
 		beenden()
-		val anfragen = TYPEN.values.flatten().map { typ ->
+		val anfragen = TYPEN.flatMap { (bereich, typen) -> typen.map { bereich to it } }.map { (bereich, typ) ->
 			karooSystem.addConsumer(OnStreamState.StartStreaming(typ)) { event: OnStreamState ->
 				val stand = event.state
+				(stand as? StreamState.Streaming)?.dataPoint?.sourceId?.let { letzteQuellen[bereich] = it }
 				val aktiv = stand !is StreamState.Searching && stand !is StreamState.NotAvailable
 				verbindungen[typ] = Verbindung(aktiv, (stand as? StreamState.Streaming)?.dataPoint?.sourceId ?: verbindungen[typ]?.quelle?.takeIf { aktiv })
 			}

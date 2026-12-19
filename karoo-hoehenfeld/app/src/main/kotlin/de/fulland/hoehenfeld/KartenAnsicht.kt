@@ -1,7 +1,7 @@
 /*
  * Datei: KartenAnsicht.kt
- * Version: 1.2.0
- * Geändert: 19.12.2026 10:41
+ * Version: 1.3.0
+ * Geändert: 19.12.2026 13:08
  */
 package de.fulland.hoehenfeld
 
@@ -69,12 +69,13 @@ object KartenAnsicht {
 		return bitmap
 	}
 
-	private class Feld(val icon: Int, val titel: String, val text: String, val farbe: Farbe?)
+	private data class Feld(val icon: Int, val titel: String, val text: String, val farbe: Farbe?)
 
 	private fun zusatzzeile(context: Context, canvas: Canvas, w: SeitenWerte, normal: Farbe, nacht: Boolean, oben: Float, breite: Float, hoehe: Float, s: Float) {
+		val weg = Feld(R.drawable.ic_access_point_off, "", SeitenAnsicht.GETRENNT, Farbe(normal.hintergrund, SeitenFarben.getrennt(nacht)))
 		val felder = listOf(
-			Feld(R.drawable.ic_heart, "Puls", Format.ganz(w.puls), SeitenFarben.zone(w.puls?.roundToInt(), w.pulsZonen)),
-			Feld(R.drawable.ic_bolt, "Watt", Format.ganz(w.watt), SeitenFarben.zone(w.watt?.roundToInt(), w.wattZonen)),
+			if (Bereich.PULS in w.getrennt) weg.copy(titel = "Puls") else Feld(R.drawable.ic_heart, "Puls", Format.ganz(w.puls), SeitenFarben.zone(w.puls?.roundToInt(), w.pulsZonen)),
+			if (Bereich.LEISTUNG in w.getrennt) weg.copy(titel = "Watt") else Feld(R.drawable.ic_bolt, "Watt", Format.ganz(w.watt), SeitenFarben.zone(w.watt?.roundToInt(), w.wattZonen)),
 			Feld(R.drawable.ic_percentage, "Steigung", Format.dezimal(w.steigung), SeitenFarben.steigung(w.steigung)),
 			Feld(R.drawable.ic_flag, "Rest Hm", Format.ganz(w.restAnstieg), null),
 		)

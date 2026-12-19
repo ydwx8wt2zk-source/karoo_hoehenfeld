@@ -1,7 +1,7 @@
 /*
  * Datei: HoehenfeldExtension.kt
- * Version: 1.14.0
- * Geändert: 19.12.2026 13:01
+ * Version: 1.15.0
+ * Geändert: 19.12.2026 13:08
  */
 package de.fulland.hoehenfeld
 
@@ -17,7 +17,7 @@ import io.hammerhead.karooext.models.PlayBeepPattern
 import io.hammerhead.karooext.models.RideState
 import io.hammerhead.karooext.models.StreamState
 
-class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.14.0") {
+class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.15.0") {
 	private val karooSystem by lazy { KarooSystemService(this) }
 
 	private val akkuwarnung by lazy { Akkuwarnung(karooSystem) }
@@ -44,12 +44,14 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.14.0") {
 		}
 		Schnellzugriff.starten(karooSystem)
 		bergwarnung.starten()
+		Verbindungen.starten(karooSystem)
 		Musik.starten(this, KarooNetz(karooSystem))
 		// Ohne laufende Fahrt beginnen die Timer wieder bei null
 		karooSystem.addConsumer { zustand: RideState ->
 			faehrt = zustand is RideState.Recording
 			akkuwarnung.fahrt(zustand)
 			bergwarnung.fahrt(faehrt)
+			Verbindungen.fahrt(zustand)
 			Schnellzugriff.fahrt(zustand)
 			if (zustand is RideState.Idle) Verpflegungsstand.neueFahrt(this)
 		}
@@ -57,6 +59,10 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.14.0") {
 		// Läuft im Hintergrund, damit der Ton auf jeder Seite kommt
 		karooSystem.addConsumer(OnStreamState.StartStreaming(DataType.Type.ELAPSED_TIME)) { event: OnStreamState ->
 			val fahrzeit = (event.state as? StreamState.Streaming)?.dataPoint?.values?.get(DataType.Field.ELAPSED_TIME)
+			val verloren = if (faehrt) Verbindungen.neuGetrennt(System.currentTimeMillis()) else null
+			if (verloren != null && Einstellungen.trennhinweis(this)) {
+				karooSystem.dispatch(InRideAlert("getrennt", R.drawable.ic_access_point_off, "Verbindung weg", verloren, 8_000, R.color.hinweis_rot, R.color.hinweis_schrift))
+			}
 			if (faehrt && Verpflegungsstand.tonFaellig(this, fahrzeit)) {
 				karooSystem.dispatch(TON)
 				Verpflegungsstand.hinweisFaellig(this, fahrzeit)?.let { (pause, text) -> karooSystem.dispatch(hinweis(pause, text)) }
@@ -67,6 +73,7 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.14.0") {
 	override fun onDestroy() {
 		akkuwarnung.beenden()
 		bergwarnung.beenden()
+		Verbindungen.beenden()
 		Schnellzugriff.beenden()
 		Abbiegen.beenden()
 		Handy.trennen()

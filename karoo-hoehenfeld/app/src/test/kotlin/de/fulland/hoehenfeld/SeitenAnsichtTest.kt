@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
- * Version: 1.17.0
- * Geändert: 19.12.2026 13:01
+ * Version: 1.18.0
+ * Geändert: 19.12.2026 13:08
  */
 package de.fulland.hoehenfeld
 
@@ -201,6 +201,10 @@ class SeitenAnsichtTest {
 		assertEquals(liste.map { it.name to it.text }, GeraeteListe.lesen(zweiRaeder, jetzt, Akkustufe.LEER).map { it.name to it.text })
 		assertEquals("Hebel links", SeitenWerte(axsTeile = AkkuTeile.axs(AkkuTeile.lesen(zweiRaeder), jetzt)).axsSchwaechstes?.name)
 		assertEquals(Akkustufe.TIEF, SeitenWerte(axsTeile = AkkuTeile.axs(AkkuTeile.lesen(zweiRaeder), jetzt)).axsSchwaechstes?.stufe)
+		// Abgerissene Geräte bleiben mit dem Namen der letzten Quelle stehen
+		val abgerissen = GeraeteListe.lesen(gekoppelt, jetzt, null, mapOf(Bereich.LEISTUNG to Verbindung(false, null), Bereich.PULS to Verbindung(false, null)), setOf(Bereich.LEISTUNG, Bereich.PULS), mapOf(Bereich.LEISTUNG to "ANT::Power 20928"))
+		assertEquals(listOf("Power 20928" to "getrennt", "Pulsgurt" to "getrennt"), abgerissen.filter { it.getrennt }.map { it.name to it.text })
+		assertEquals(1, abgerissen.count { it.bereich == Bereich.PULS })
 		// Sendet der andere Powermeter, erscheint nur er; suchende Sensoren fallen weg
 		val genau = GeraeteListe.lesen(
 			gekoppelt,
@@ -303,6 +307,36 @@ class SeitenAnsichtTest {
 	}
 
 	@Test
+	fun verbindungen() {
+		val w = Verbindungswaechter()
+		w.melden(Bereich.PULS, false, 0)
+		w.fahrt(laeuft = true, ende = false, jetzt = 0)
+		// Nie verbunden zählt nicht
+		assertEquals(emptySet<Bereich>(), w.getrennt(60_000))
+		Bereich.entries.forEach { w.melden(it, true, 60_000) }
+		w.melden(Bereich.PULS, false, 100_000)
+		w.melden(Bereich.PULS, false, 108_000)
+		w.melden(Bereich.RADAR_LICHT, false, 100_000)
+		assertEquals(emptySet<Bereich>(), w.getrennt(104_000))
+		assertEquals(setOf(Bereich.RADAR_LICHT), w.getrennt(105_000))
+		assertEquals(listOf(Bereich.RADAR_LICHT), w.neuGetrennt(106_000))
+		assertEquals(listOf(Bereich.PULS), w.neuGetrennt(110_000))
+		assertEquals(emptyList<Bereich>(), w.neuGetrennt(111_000))
+		w.melden(Bereich.PULS, true, 112_000)
+		assertEquals(setOf(Bereich.RADAR_LICHT), w.getrennt(130_000))
+		// Powermeter schläft in der Pause ein und hat danach wieder 10 Sekunden Zeit
+		w.fahrt(laeuft = false, ende = false, jetzt = 140_000)
+		w.melden(Bereich.LEISTUNG, false, 150_000)
+		assertEquals(setOf(Bereich.RADAR_LICHT), w.getrennt(300_000))
+		w.fahrt(laeuft = true, ende = false, jetzt = 400_000)
+		assertEquals(setOf(Bereich.RADAR_LICHT), w.getrennt(409_000))
+		assertEquals(setOf(Bereich.RADAR_LICHT, Bereich.LEISTUNG), w.getrennt(410_000))
+		w.fahrt(laeuft = false, ende = true, jetzt = 500_000)
+		w.fahrt(laeuft = true, ende = false, jetzt = 510_000)
+		assertEquals(emptySet<Bereich>(), w.getrennt(600_000))
+	}
+
+	@Test
 	fun akkuwarnung() {
 		assertNull(Akkuwarnung.text(GeraeteDataType.VORSCHAU.filter { it.stufe != Akkustufe.LEER }))
 		assertEquals("Pulsgurt", Akkuwarnung.text(GeraeteDataType.VORSCHAU))
@@ -381,6 +415,12 @@ class SeitenAnsichtTest {
 		speichern("b5", SeitenAnsicht.bauen(context, 480, 726, abfahrt, true, anstieg = lage.copy(sekunden = 4_980, stelle = 2, hoehenmeter = 1_240)), 480, 726)
 		speichern("s1", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, false, schnell = SchnellStand(false, true), schnellKlicks = SchnellReceiver.klicks(context)), 480, 726)
 		speichern("s2", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, true, schnell = SchnellStand(true, false)), 480, 726)
+		val weg = setOf(Bereich.PULS, Bereich.RADAR_LICHT, Bereich.SCHALTUNG)
+		speichern("v1", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU.copy(puls = null, gang = null, getrennt = weg), false), 480, 726)
+		speichern("v2", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU.copy(watt = null, kadenz = null, getrennt = setOf(Bereich.LEISTUNG)), true), 480, 726)
+		speichern("v3", KartenAnsicht.bauen(context, 480, 212, KartenWerte(SeitenWerte.VORSCHAU.copy(getrennt = weg), "12:05", "16:22", false), false), 480, 212)
+		val getrennteZeilen = GeraeteListe.sortieren(GeraeteDataType.VORSCHAU.map { if (it.bereich == Bereich.PULS || it.bereich == Bereich.RADAR_LICHT) it.copy(stufe = null, aktuell = false, text = SeitenAnsicht.GETRENNT, getrennt = true) else it })
+		geraeteBild("v4", getrennteZeilen, 85.0, false)
 		speichern("a0", MusikAnsicht.bauen(context, 480, 742, musik, 0, false, null, true), 480, 742)
 	}
 

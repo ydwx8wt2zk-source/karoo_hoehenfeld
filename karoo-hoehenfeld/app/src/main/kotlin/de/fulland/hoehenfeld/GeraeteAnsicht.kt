@@ -1,7 +1,7 @@
 /*
  * Datei: GeraeteAnsicht.kt
- * Version: 1.1.0
- * Geändert: 19.12.2026 09:46
+ * Version: 1.2.0
+ * Geändert: 19.12.2026 13:08
  */
 package de.fulland.hoehenfeld
 
@@ -55,7 +55,7 @@ object GeraeteAnsicht {
 	private fun kuerzen(geraete: List<GeraeteZeile>, hoehe: Float): List<GeraeteZeile> {
 		var zeilen = geraete
 		while (zeilen.isNotEmpty() && titelHoehe(zeilen) + (zeilen.size + 1) * ZEILE_MIN > hoehe) {
-			val weg = zeilen.lastOrNull { it.stufe == null } ?: zeilen.lastOrNull { !it.aktuell } ?: zeilen.minByOrNull { it.stufe?.ordinal ?: 0 }
+			val weg = zeilen.lastOrNull { it.stufe == null && !it.getrennt } ?: zeilen.lastOrNull { !it.aktuell && !it.getrennt } ?: zeilen.minByOrNull { it.stufe?.ordinal ?: 0 }
 			zeilen = zeilen.filterNot { it === weg }
 		}
 		return zeilen
@@ -80,13 +80,13 @@ object GeraeteAnsicht {
 			setImageViewResource(R.id.geraet_symbol, geraet.symbol)
 			setInt(R.id.geraet_symbol, "setColorFilter", schrift)
 			setViewVisibility(R.id.geraet_akku, if (geraet.text.isEmpty()) View.GONE else View.VISIBLE)
-			setImageViewResource(R.id.geraet_akku, geraet.stufe?.symbol ?: R.drawable.ic_akku_0)
-			setInt(R.id.geraet_akku, "setColorFilter", if (geraet.aktuell) SeitenFarben.akkuSymbol(geraet.stufe, nacht) else schrift)
+			setImageViewResource(R.id.geraet_akku, if (geraet.getrennt) R.drawable.ic_access_point_off else geraet.stufe?.symbol ?: R.drawable.ic_akku_0)
+			setInt(R.id.geraet_akku, "setColorFilter", if (geraet.getrennt) SeitenFarben.getrennt(nacht) else if (geraet.aktuell) SeitenFarben.akkuSymbol(geraet.stufe, nacht) else schrift)
 			setTextViewText(R.id.geraet_name, geraet.name)
 			setTextColor(R.id.geraet_name, schrift)
 			setTextViewTextSize(R.id.geraet_name, TypedValue.COMPLEX_UNIT_PX, 28f * faktor)
 			setTextViewText(R.id.geraet_stand, geraet.text)
-			setTextColor(R.id.geraet_stand, schrift)
+			setTextColor(R.id.geraet_stand, if (geraet.getrennt) SeitenFarben.getrennt(nacht) else schrift)
 			setTextViewTextSize(R.id.geraet_stand, TypedValue.COMPLEX_UNIT_PX, 23f * faktor)
 		}
 	}

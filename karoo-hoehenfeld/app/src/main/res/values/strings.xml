@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: strings.xml
-	Version: 1.16.0
-	Geändert: 19.12.2026 13:01
+	Version: 1.17.0
+	Geändert: 19.12.2026 13:08
 -->
 <resources>
 	<string name="app_name">KarooApp</string>
@@ -69,4 +69,5 @@
 	<string name="zuhause_an">Zuhause ist gesetzt.</string>
 	<string name="zuhause_sucht">Warte auf GPS …</string>
 	<string name="bergwarnung">Warnung bei zu viel Leistung am Berg</string>
+	<string name="trennhinweis">Eigener Hinweis bei Verbindungsabbruch</string>
 </resources>
