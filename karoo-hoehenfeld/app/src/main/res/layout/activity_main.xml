@@ -1,14 +1,101 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: activity_main.xml
-	Version: 1.0.0
-	Geändert: 19.12.2026 06:35
+	Version: 1.1.0
+	Geändert: 19.12.2026 07:43
 -->
-<TextView
+<ScrollView
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	android:layout_width="match_parent"
-	android:layout_height="match_parent"
-	android:gravity="center"
-	android:padding="24dp"
-	android:text="@string/activity_info"
-	android:textSize="18sp" />
+	android:layout_height="match_parent">
+
+	<LinearLayout
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:orientation="vertical"
+		android:padding="16dp">
+
+		<TextView
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_marginTop="12dp"
+			android:text="@string/trinken_titel"
+			android:textSize="16sp" />
+
+		<LinearLayout
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:gravity="center_vertical"
+			android:orientation="horizontal">
+
+			<Button
+				android:id="@+id/trinken_minus"
+				android:layout_width="64dp"
+				android:layout_height="56dp"
+				android:contentDescription="@string/trinken_minus"
+				android:text="−"
+				android:textSize="24sp" />
+
+			<TextView
+				android:id="@+id/trinken_wert"
+				android:layout_width="0dp"
+				android:layout_height="wrap_content"
+				android:layout_weight="1"
+				android:gravity="center"
+				android:textSize="22sp" />
+
+			<Button
+				android:id="@+id/trinken_plus"
+				android:layout_width="64dp"
+				android:layout_height="56dp"
+				android:contentDescription="@string/trinken_plus"
+				android:text="+"
+				android:textSize="24sp" />
+		</LinearLayout>
+
+		<TextView
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_marginTop="12dp"
+			android:text="@string/essen_titel"
+			android:textSize="16sp" />
+
+		<LinearLayout
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:gravity="center_vertical"
+			android:orientation="horizontal">
+
+			<Button
+				android:id="@+id/essen_minus"
+				android:layout_width="64dp"
+				android:layout_height="56dp"
+				android:contentDescription="@string/essen_minus"
+				android:text="−"
+				android:textSize="24sp" />
+
+			<TextView
+				android:id="@+id/essen_wert"
+				android:layout_width="0dp"
+				android:layout_height="wrap_content"
+				android:layout_weight="1"
+				android:gravity="center"
+				android:textSize="22sp" />
+
+			<Button
+				android:id="@+id/essen_plus"
+				android:layout_width="64dp"
+				android:layout_height="56dp"
+				android:contentDescription="@string/essen_plus"
+				android:text="+"
+				android:textSize="24sp" />
+		</LinearLayout>
+
+		<TextView
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_marginTop="16dp"
+			android:text="@string/activity_info"
+			android:textSize="14sp" />
+	</LinearLayout>
+</ScrollView>

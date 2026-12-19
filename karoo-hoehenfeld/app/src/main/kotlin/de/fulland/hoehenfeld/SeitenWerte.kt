@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenWerte.kt
  * Version: 1.0.0
- * Geändert: 19.12.2026 07:40
+ * Geändert: 19.12.2026 07:43
  */
 package de.fulland.hoehenfeld
 
@@ -43,6 +43,9 @@ data class SeitenWerte(
 	val temperatur: Double? = null,
 	val gang: Double? = null,
 	val schaltwerkAkku: Double? = null,
+	val fahrzeit: Double? = null,
+	val trinkMinuten: Int = 0,
+	val essMinuten: Int = 0,
 	val pulsZonen: List<Int> = emptyList(),
 	val wattZonen: List<Int> = emptyList(),
 ) {
@@ -70,6 +73,9 @@ data class SeitenWerte(
 			temperatur = 19.0,
 			gang = 8.0,
 			schaltwerkAkku = 1.0,
+			fahrzeit = 5_639_000.0,
+			trinkMinuten = 15,
+			essMinuten = 45,
 			pulsZonen = listOf(110, 128, 145, 162, 190),
 			wattZonen = listOf(140, 190, 230, 290, 340, 400, 2000),
 		)

@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
  * Version: 1.0.0
- * Geändert: 19.12.2026 07:40
+ * Geändert: 19.12.2026 07:43
  */
 package de.fulland.hoehenfeld
 
@@ -27,11 +27,11 @@ class SeitenAnsichtTest {
 	private val anstieg = SeitenWerte.VORSCHAU.copy(
 		geschwindigkeit = 14.2 / 3.6, windrichtung = 200.0, gegenwind = 18.0, wind = 21.0, boeen = 34.0,
 		strecke = 118_400.0, restStrecke = 117_100.0, watt = 285.0, puls = 168.0, anstieg = 1846.0, hoehe = 1612.0,
-		steigung = 8.4, restAnstieg = 2106.0, temperatur = 31.0, gang = 3.0, schaltwerkAkku = 3.0,
+		steigung = 8.4, restAnstieg = 2106.0, temperatur = 31.0, gang = 3.0, schaltwerkAkku = 3.0, fahrzeit = 8_030_000.0,
 	)
 	private val abfahrt = SeitenWerte.VORSCHAU.copy(
 		geschwindigkeit = 102.3 / 3.6, windrichtung = 98.0, gegenwind = 1.0, wind = 9.0, boeen = 15.0,
-		watt = 0.0, kadenz = 0.0, puls = 121.0, steigung = -16.2, temperatur = -3.0, gang = 12.0, schaltwerkAkku = 4.0,
+		watt = 0.0, kadenz = 0.0, puls = 121.0, steigung = -16.2, temperatur = -3.0, gang = 12.0, schaltwerkAkku = 4.0, fahrzeit = 8_110_000.0,
 	)
 
 	@Test
@@ -51,6 +51,21 @@ class SeitenAnsichtTest {
 		assertEquals(Akkustufe.LEER, Akkustufe.ausStatus(4.0))
 		assertNull(Akkustufe.ausStatus(5.0))
 		assertEquals("0,0", Format.komma(-0.04))
+	}
+
+	@Test
+	fun verpflegung() {
+		val start = Verpflegung.naechste(0.0, 15, 45)
+		assertEquals("15:00", start?.text)
+		assertEquals(false, start?.essen)
+		assertEquals("Jetzt", Verpflegung.naechste(900_000.0, 15, 45)?.text)
+		assertEquals("14:00", Verpflegung.naechste(960_000.0, 15, 45)?.text)
+		// Bei gleichem Zeitpunkt steht beides im Titel
+		assertEquals("Beides", Verpflegung.naechste(2_650_000.0, 15, 45)?.titel)
+		assertEquals("Beides", Verpflegung.naechste(2_700_000.0, 15, 45)?.titel)
+		assertEquals("Essen", Verpflegung.naechste(0.0, 0, 45)?.titel)
+		assertNull(Verpflegung.naechste(0.0, 0, 0))
+		assertNull(Verpflegung.naechste(null, 15, 45))
 	}
 
 	private fun bild(name: String, werte: SeitenWerte, nacht: Boolean) {

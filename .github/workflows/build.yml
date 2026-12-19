@@ -1,6 +1,6 @@
 # Datei: build.yml
 # Version: 1.1.0
-# Geändert: 19.12.2026 07:40
+# Geändert: 19.12.2026 07:43
 name: APK bauen
 
 on:
@@ -42,6 +42,17 @@ jobs:
         with:
           name: vorschau
           path: karoo-hoehenfeld/app/build/vorschau
+
+      - name: Vorschaubilder als Zweig ablegen
+        if: github.ref == 'refs/heads/komplettseite'
+        run: |
+          cd app/build/vorschau
+          git init -q -b vorschau
+          git add .
+          git -c user.name=build -c user.email=build@localhost commit -qm "Vorschau"
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" vorschau
+        env:
+          GH_TOKEN: ${{ github.token }}
 
       - name: Release veröffentlichen
         if: github.ref == 'refs/heads/main'

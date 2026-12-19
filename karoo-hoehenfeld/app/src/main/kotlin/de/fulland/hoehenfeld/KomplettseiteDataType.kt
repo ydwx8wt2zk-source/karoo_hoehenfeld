@@ -1,7 +1,7 @@
 /*
  * Datei: KomplettseiteDataType.kt
  * Version: 1.0.0
- * Geändert: 19.12.2026 07:40
+ * Geändert: 19.12.2026 07:43
  */
 package de.fulland.hoehenfeld
 
@@ -48,7 +48,15 @@ class KomplettseiteDataType(
 		var letzterStand: Pair<SeitenWerte, Boolean>? = null
 		executor.scheduleWithFixedDelay({
 			try {
-				val stand = speicher.werte to istNacht(context)
+				val werte = if (config.preview) {
+					speicher.werte
+				} else {
+					speicher.werte.copy(
+						trinkMinuten = Einstellungen.trinkMinuten(context),
+						essMinuten = Einstellungen.essMinuten(context),
+					)
+				}
+				val stand = werte to istNacht(context)
 				if (stand != letzterStand) {
 					emitter.updateView(
 						SeitenAnsicht.bauen(context.packageName, config.viewSize.first, config.viewSize.second, stand.first, stand.second),
@@ -84,6 +92,7 @@ class KomplettseiteDataType(
 			wert(DataType.Type.ELEVATION_REMAINING, DataType.Field.ASCENT_REMAINING) { speicher.aendern { copy(restAnstieg = it) } },
 			wert(DataType.Type.TEMPERATURE, DataType.Field.TEMPERATURE) { speicher.aendern { copy(temperatur = it) } },
 			wert(DataType.Type.SHIFTING_REAR_GEAR, DataType.Field.SHIFTING_REAR_GEAR) { speicher.aendern { copy(gang = it) } },
+			wert(DataType.Type.ELAPSED_TIME, DataType.Field.ELAPSED_TIME) { speicher.aendern { copy(fahrzeit = it) } },
 			daten(DataType.Type.SHIFTING_BATTERY) { punkt ->
 				val status = punkt?.values?.let {
 					it[DataType.Field.SHIFTING_BATTERY_STATUS_REAR_DERAILLEUR] ?: it[DataType.Field.SHIFTING_BATTERY_STATUS]
