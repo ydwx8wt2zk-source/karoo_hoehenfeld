@@ -1,7 +1,7 @@
 /*
  * Datei: Licht.kt
- * Version: 1.3.0
- * Geändert: 19.12.2026 17:15
+ * Version: 1.4.0
+ * Geändert: 19.12.2026 18:18
  */
 package de.fulland.hoehenfeld
 
@@ -37,7 +37,7 @@ enum class Lichtlage {
 }
 
 // modi enthält nur die Leuchtarten, ausgeschaltet werden kann jedes Licht
-data class Lichtstand(val lage: Lichtlage, val modus: String? = null, val modi: List<String> = emptyList(), val stufe: Lichtstufe = Lichtstufe.AUTO) {
+data class Lichtstand(val lage: Lichtlage, val modus: String? = null, val modi: List<String> = emptyList(), val stufe: Lichtstufe = Lichtstufe.AUTO, val grund: String? = null) {
 	// Dauerlicht, sonst die erste Leuchtart des Lichts
 	val leuchten: String?
 		get() = modi.firstOrNull { it == "STEADY4" } ?: modi.firstOrNull()
@@ -86,6 +86,10 @@ object Licht {
 
 	@Volatile
 	private var ort: Pair<Double, Double>? = null
+
+	// Warum das Licht bei Auto gerade dauerhaft an ist
+	@Volatile
+	private var grund: String? = null
 	private var geschaltet = 0L
 
 	@Volatile
@@ -155,6 +159,7 @@ object Licht {
 			val stand = dienst?.staende?.values?.firstOrNull() ?: return
 			// Von Sonnenuntergang bis Sonnenaufgang bleibt das Licht an, ebenso solange der Standort fehlt
 			val dunkel = ort?.let { Sonnenuntergang.istDunkel(jetzt, it.first, it.second) } ?: true
+			grund = if (!dunkel) null else if (ort == null) "ohne GPS" else "dunkel"
 			val an = automatik.sollAn(jetzt, dunkel)
 			if (stand.an == an || jetzt - geschaltet in 0..WIEDERHOLEN_MS) return
 			geschaltet = jetzt
@@ -208,7 +213,7 @@ object Licht {
 		if (!gebunden) defekt = true
 	}
 
-	fun stand(jetzt: Long): Lichtstand = lesen(jetzt).copy(stufe = stufe)
+	fun stand(jetzt: Long): Lichtstand = lesen(jetzt).copy(stufe = stufe, grund = grund.takeIf { faehrt && stufe == Lichtstufe.AUTO })
 
 	private fun lesen(jetzt: Long): Lichtstand {
 		val lichter = geraete

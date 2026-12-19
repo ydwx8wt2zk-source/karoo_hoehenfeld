@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: field_rund.xml
-	Version: 1.0.0
-	Geändert: 19.12.2026 18:05
+	Version: 1.1.0
+	Geändert: 19.12.2026 18:18
 -->
+<!-- Die Zahlenfelder sind höher als ihr Rahmen, damit auch hohe Schriften mittig stehen und nicht abgeschnitten werden -->
 <LinearLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	android:id="@+id/rund_seite"
@@ -29,15 +30,21 @@
 			android:gravity="center_vertical"
 			android:orientation="horizontal">
 
-			<TextView
-				android:id="@+id/r_tempo"
+			<FrameLayout
 				android:layout_width="0dp"
 				android:layout_height="match_parent"
-				android:layout_weight="1"
-				android:gravity="center_vertical"
-				android:includeFontPadding="false"
-				android:maxLines="1"
-				android:textStyle="bold" />
+				android:layout_weight="1">
+
+				<TextView
+					android:id="@+id/r_tempo"
+					android:layout_width="match_parent"
+					android:layout_height="120dp"
+					android:layout_gravity="center"
+					android:gravity="center_vertical"
+					android:includeFontPadding="false"
+					android:maxLines="1"
+					android:textStyle="bold" />
+			</FrameLayout>
 
 			<ImageView
 				android:id="@+id/r_ring"
@@ -122,15 +129,21 @@
 					android:maxLines="1" />
 			</LinearLayout>
 
-			<TextView
-				android:id="@+id/r_strecke_wert"
+			<FrameLayout
 				android:layout_width="match_parent"
 				android:layout_height="0dp"
-				android:layout_weight="56"
-				android:gravity="center"
-				android:includeFontPadding="false"
-				android:maxLines="1"
-				android:textStyle="bold" />
+				android:layout_weight="56">
+
+				<TextView
+					android:id="@+id/r_strecke_wert"
+					android:layout_width="match_parent"
+					android:layout_height="60dp"
+					android:layout_gravity="center"
+					android:gravity="center"
+					android:includeFontPadding="false"
+					android:maxLines="1"
+					android:textStyle="bold" />
+			</FrameLayout>
 
 			<ImageView
 				android:id="@+id/r_strecke_bild"
@@ -172,15 +185,21 @@
 					android:maxLines="1" />
 			</LinearLayout>
 
-			<TextView
-				android:id="@+id/r_schnitt_wert"
+			<FrameLayout
 				android:layout_width="match_parent"
 				android:layout_height="0dp"
-				android:layout_weight="56"
-				android:gravity="center"
-				android:includeFontPadding="false"
-				android:maxLines="1"
-				android:textStyle="bold" />
+				android:layout_weight="56">
+
+				<TextView
+					android:id="@+id/r_schnitt_wert"
+					android:layout_width="match_parent"
+					android:layout_height="60dp"
+					android:layout_gravity="center"
+					android:gravity="center"
+					android:includeFontPadding="false"
+					android:maxLines="1"
+					android:textStyle="bold" />
+			</FrameLayout>
 
 			<ImageView
 				android:id="@+id/r_schnitt_bild"
@@ -367,15 +386,21 @@
 					android:maxLines="1" />
 			</LinearLayout>
 
-			<TextView
-				android:id="@+id/r_anstieg_wert"
+			<FrameLayout
 				android:layout_width="match_parent"
 				android:layout_height="0dp"
-				android:layout_weight="46"
-				android:gravity="center"
-				android:includeFontPadding="false"
-				android:maxLines="1"
-				android:textStyle="bold" />
+				android:layout_weight="46">
+
+				<TextView
+					android:id="@+id/r_anstieg_wert"
+					android:layout_width="match_parent"
+					android:layout_height="50dp"
+					android:layout_gravity="center"
+					android:gravity="center"
+					android:includeFontPadding="false"
+					android:maxLines="1"
+					android:textStyle="bold" />
+			</FrameLayout>
 
 			<ImageView
 				android:id="@+id/r_anstieg_bild"
@@ -417,15 +442,21 @@
 					android:maxLines="1" />
 			</LinearLayout>
 
-			<TextView
-				android:id="@+id/r_hoehe_wert"
+			<FrameLayout
 				android:layout_width="match_parent"
 				android:layout_height="0dp"
-				android:layout_weight="46"
-				android:gravity="center"
-				android:includeFontPadding="false"
-				android:maxLines="1"
-				android:textStyle="bold" />
+				android:layout_weight="46">
+
+				<TextView
+					android:id="@+id/r_hoehe_wert"
+					android:layout_width="match_parent"
+					android:layout_height="50dp"
+					android:layout_gravity="center"
+					android:gravity="center"
+					android:includeFontPadding="false"
+					android:maxLines="1"
+					android:textStyle="bold" />
+			</FrameLayout>
 
 			<ImageView
 				android:id="@+id/r_hoehe_bild"
@@ -467,15 +498,21 @@
 					android:maxLines="1" />
 			</LinearLayout>
 
-			<TextView
-				android:id="@+id/r_steigung_wert"
+			<FrameLayout
 				android:layout_width="match_parent"
 				android:layout_height="0dp"
-				android:layout_weight="46"
-				android:gravity="center"
-				android:includeFontPadding="false"
-				android:maxLines="1"
-				android:textStyle="bold" />
+				android:layout_weight="46">
+
+				<TextView
+					android:id="@+id/r_steigung_wert"
+					android:layout_width="match_parent"
+					android:layout_height="50dp"
+					android:layout_gravity="center"
+					android:gravity="center"
+					android:includeFontPadding="false"
+					android:maxLines="1"
+					android:textStyle="bold" />
+			</FrameLayout>
 
 			<ImageView
 				android:id="@+id/r_steigung_bild"
@@ -517,15 +554,21 @@
 					android:maxLines="1" />
 			</LinearLayout>
 
-			<TextView
-				android:id="@+id/r_climb_wert"
+			<FrameLayout
 				android:layout_width="match_parent"
 				android:layout_height="0dp"
-				android:layout_weight="46"
-				android:gravity="center"
-				android:includeFontPadding="false"
-				android:maxLines="1"
-				android:textStyle="bold" />
+				android:layout_weight="46">
+
+				<TextView
+					android:id="@+id/r_climb_wert"
+					android:layout_width="match_parent"
+					android:layout_height="50dp"
+					android:layout_gravity="center"
+					android:gravity="center"
+					android:includeFontPadding="false"
+					android:maxLines="1"
+					android:textStyle="bold" />
+			</FrameLayout>
 
 			<ImageView
 				android:id="@+id/r_climb_bild"
@@ -575,15 +618,21 @@
 					android:maxLines="1" />
 			</LinearLayout>
 
-			<TextView
-				android:id="@+id/r_pause_wert"
+			<FrameLayout
 				android:layout_width="match_parent"
 				android:layout_height="0dp"
-				android:layout_weight="40"
-				android:gravity="center"
-				android:includeFontPadding="false"
-				android:maxLines="1"
-				android:textStyle="bold" />
+				android:layout_weight="40">
+
+				<TextView
+					android:id="@+id/r_pause_wert"
+					android:layout_width="match_parent"
+					android:layout_height="50dp"
+					android:layout_gravity="center"
+					android:gravity="center"
+					android:includeFontPadding="false"
+					android:maxLines="1"
+					android:textStyle="bold" />
+			</FrameLayout>
 
 			<ImageView
 				android:id="@+id/r_pause_bild"

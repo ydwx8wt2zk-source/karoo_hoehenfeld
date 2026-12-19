@@ -1,12 +1,16 @@
 /*
  * Datei: SeitenAnsichtTest.kt
- * Version: 1.29.0
- * Geändert: 19.12.2026 18:05
+ * Version: 1.30.0
+ * Geändert: 19.12.2026 18:18
  */
 package de.fulland.hoehenfeld
 
 import android.graphics.Bitmap
 import android.graphics.Canvas
+import android.widget.TextView
+import android.view.ViewGroup
+import android.graphics.Typeface
+import android.graphics.Rect
 import android.os.Looper
 import android.view.View
 import android.widget.FrameLayout
@@ -15,6 +19,7 @@ import io.hammerhead.karooext.models.BatteryStatus
 import io.hammerhead.karooext.models.SavedDevices
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
@@ -446,7 +451,7 @@ class SeitenAnsichtTest {
 		val getrennteZeilen = GeraeteListe.sortieren(GeraeteDataType.VORSCHAU.map { if (it.bereich == Bereich.PULS || it.bereich == Bereich.RADAR_LICHT) it.copy(stufe = null, aktuell = false, text = SeitenAnsicht.GETRENNT, getrennt = true) else it })
 		geraeteBild("v4", getrennteZeilen, 85.0, false)
 		val varia = Lichtstand(Lichtlage.DA, "OFF", listOf("STEADY4"), Lichtstufe.AUTO)
-		speichern("s5", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, false, schnell = SchnellStand(true, gruppe = true, sperrbar = true, wlan = Wlanlage.AN, musikLaeuft = true, licht = varia)), 480, 726)
+		speichern("s5", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, false, schnell = SchnellStand(true, gruppe = true, sperrbar = true, wlan = Wlanlage.AN, musikLaeuft = true, licht = varia.copy(modus = "STEADY4", grund = "dunkel"))), 480, 726)
 		speichern("s7", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, false, schnell = SchnellStand(true, gruppe = true, sperrbar = true, wlan = Wlanlage.AN, musikLaeuft = true, licht = varia.copy(modus = "STEADY4", stufe = Lichtstufe.AN))), 480, 726)
 		speichern("s8", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, false, schnell = SchnellStand(true, gruppe = true, sperrbar = true, wlan = Wlanlage.AN, musikLaeuft = true, licht = varia.copy(stufe = Lichtstufe.AUS))), 480, 726)
 		speichern("s6", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, false, schnell = SchnellStand(true, licht = Lichtstand(Lichtlage.GETRENNT))), 480, 726)
@@ -476,11 +481,30 @@ class SeitenAnsichtTest {
 		speichern(name, KartenAnsicht.bauen(context, 480, hoehe, werte, nacht), 480, hoehe)
 	}
 
-	private fun speichern(name: String, views: RemoteViews, breite: Int, hoehe: Int) {
+	// Die Schrift des Karoo ist höher als die des Tests, Zahlen dürfen trotzdem nicht abgeschnitten werden
+	@Test
+	fun hoheSchrift() {
+		val context = RuntimeEnvironment.getApplication()
+		val schrift = Typeface.createFromFile(File("src/test/schrift/IBMPlexSans-Bold.ttf"))
+		val views = SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, false, instrumente = Instrumente.VORSCHAU)
+		val seite = speichern("u6", views, 480, 726, schrift)
+		for (id in listOf(R.id.r_tempo, R.id.r_strecke_wert, R.id.r_schnitt_wert, R.id.r_anstieg_wert, R.id.r_hoehe_wert, R.id.r_steigung_wert, R.id.r_climb_wert, R.id.r_pause_wert)) {
+			val text = seite.findViewById<TextView>(id)
+			val rahmen = text.parent as View
+			val ziffern = Rect().also { text.paint.getTextBounds("08", 0, 2, it) }
+			val grundlinie = text.top + text.baseline
+			assertTrue("${text.text} oben", grundlinie + ziffern.top >= 0)
+			assertTrue("${text.text} unten", grundlinie + ziffern.bottom <= rahmen.height)
+			assertTrue("${text.text} Textfeld", text.layout.height <= text.height)
+		}
+	}
+
+	private fun speichern(name: String, views: RemoteViews, breite: Int, hoehe: Int, schrift: Typeface? = null): View {
 		val context = RuntimeEnvironment.getApplication()
 		val eltern = FrameLayout(context)
 		val view = views.apply(context, eltern)
 		eltern.addView(view)
+		if (schrift != null) texte(eltern).forEach { it.typeface = schrift }
 		eltern.measure(
 			View.MeasureSpec.makeMeasureSpec(breite, View.MeasureSpec.EXACTLY),
 			View.MeasureSpec.makeMeasureSpec(hoehe, View.MeasureSpec.EXACTLY),
@@ -491,5 +515,12 @@ class SeitenAnsichtTest {
 		val datei = File("build/vorschau/$name.png")
 		datei.parentFile?.mkdirs()
 		datei.outputStream().use { bitmap.compress(Bitmap.CompressFormat.PNG, 100, it) }
+		return eltern
+	}
+
+	private fun texte(view: View): List<TextView> = when (view) {
+		is TextView -> listOf(view)
+		is ViewGroup -> (0 until view.childCount).flatMap { texte(view.getChildAt(it)) }
+		else -> emptyList()
 	}
 }

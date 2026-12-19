@@ -1,7 +1,7 @@
 /*
  * Datei: SchnellAnsicht.kt
- * Version: 1.7.0
- * Geändert: 19.12.2026 16:59
+ * Version: 1.8.0
+ * Geändert: 19.12.2026 18:18
  */
 package de.fulland.hoehenfeld
 
@@ -109,7 +109,7 @@ object SchnellAnsicht {
 		Lichtlage.GETRENNT -> "getrennt"
 		Lichtlage.DEFEKT -> "geht nicht"
 		Lichtlage.DA -> when (licht.stufe) {
-			Lichtstufe.AUTO -> if (licht.an) "Auto · an" else "Auto · aus"
+			Lichtstufe.AUTO -> if (licht.an) "Auto · ${licht.grund ?: "an"}" else "Auto · aus"
 			Lichtstufe.AN -> if (licht.an) "immer an" else "schaltet …"
 			Lichtstufe.AUS -> if (licht.an) "schaltet …" else "immer aus"
 		}
