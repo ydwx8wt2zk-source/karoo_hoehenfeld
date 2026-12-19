@@ -1,11 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: colors.xml
-	Version: 1.2.0
-	Geändert: 19.12.2026 11:36
+	Version: 1.3.0
+	Geändert: 19.12.2026 12:58
 -->
 <resources>
 	<color name="field_muted">#FF5A5A5A</color>
 	<color name="warnung">#F58A07</color>
 	<color name="warnung_schrift">#000000</color>
+	<color name="hinweis_trinken">#1D5FBF</color>
+	<color name="hinweis_essen">#15803D</color>
+	<color name="hinweis_rot">#C62828</color>
+	<color name="hinweis_schrift">#FFFFFF</color>
 </resources>

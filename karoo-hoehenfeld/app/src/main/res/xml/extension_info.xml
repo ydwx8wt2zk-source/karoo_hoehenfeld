@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: extension_info.xml
-	Version: 1.5.0
-	Geändert: 19.12.2026 10:09
+	Version: 1.6.0
+	Geändert: 19.12.2026 12:58
 -->
 <ExtensionInfo
 	displayName="@string/app_name"
+	fitFile="true"
 	icon="@drawable/ic_mountain"
 	id="hoehenfeld"
 	scansDevices="false">

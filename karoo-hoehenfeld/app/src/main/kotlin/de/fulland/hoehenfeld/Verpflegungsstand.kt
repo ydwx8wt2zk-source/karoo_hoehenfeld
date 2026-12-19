@@ -1,7 +1,7 @@
 /*
  * Datei: Verpflegungsstand.kt
- * Version: 1.1.0
- * Geändert: 19.12.2026 11:36
+ * Version: 1.2.0
+ * Geändert: 19.12.2026 12:58
  */
 package de.fulland.hoehenfeld
 
@@ -12,6 +12,7 @@ object Verpflegungsstand {
 	private const val ENTPRELLEN_MS = 700L
 	private const val QUITTUNG_MS = 4000L
 	private const val TON_ABSTAND = 30L
+	private const val HINWEIS_ABSTAND = 300L
 
 	private class Quittung(val titel: String, val essen: Boolean, val zeit: Long, val trinkStart: Long, val essStart: Long, val essKalorien: Long, val energie: Boolean)
 
@@ -19,6 +20,7 @@ object Verpflegungsstand {
 	private var angezeigt: Verpflegung? = null
 	private var fahrzeit: Long? = null
 	private var letzterTon: Long? = null
+	private var letzterHinweis: Pair<String, Long>? = null
 
 	// Verbrauch dieser Fahrt laut Powermeter
 	@Volatile
@@ -50,6 +52,7 @@ object Verpflegungsstand {
 		val faellig = naechste(context, fahrzeitMs)?.faellig == true
 		if (!faellig || fahrzeitMs == null) {
 			letzterTon = null
+			letzterHinweis = null
 			return false
 		}
 		val sekunde = (fahrzeitMs / 1000).toLong()
@@ -57,6 +60,24 @@ object Verpflegungsstand {
 		if (vorher != null && sekunde - vorher in 0 until TON_ABSTAND) return false
 		letzterTon = sekunde
 		return true
+	}
+
+	// Text für den eingeblendeten Hinweis, beim Fälligwerden und danach alle 5 Minuten
+	@Synchronized
+	fun hinweisFaellig(context: Context, fahrzeitMs: Double?): Pair<Verpflegung, String>? {
+		val pause = naechste(context, fahrzeitMs)?.takeIf { it.faellig } ?: return null
+		val sekunde = (fahrzeitMs ?: return null).toLong() / 1000
+		val vorher = letzterHinweis
+		if (vorher != null && vorher.first == pause.titel && sekunde - vorher.second in 0 until HINWEIS_ABSTAND) return null
+		letzterHinweis = pause.titel to sekunde
+		fun minuten(start: Long): Long = (if (start > sekunde) sekunde else sekunde - start) / 60
+		val text = when {
+			pause.trinken && pause.essen -> "Beides ist fällig"
+			pause.trinken -> "Seit ${minuten(Einstellungen.trinkStart(context))} Minuten nichts getrunken"
+			pause.energie -> "${((kalorien ?: 0.0) - Einstellungen.essKalorien(context)).coerceAtLeast(0.0).toLong() / 10 * 10} kcal verbraucht"
+			else -> "Seit ${minuten(Einstellungen.essStart(context))} Minuten nichts gegessen"
+		}
+		return pause to text
 	}
 
 	// Setzt den angezeigten Timer zurück, ein zweites Antippen macht das rückgängig
@@ -88,5 +109,6 @@ object Verpflegungsstand {
 		Einstellungen.startSetzen(context, 0, 0, 0)
 		quittung = null
 		letzterTon = null
+		letzterHinweis = null
 	}
 }

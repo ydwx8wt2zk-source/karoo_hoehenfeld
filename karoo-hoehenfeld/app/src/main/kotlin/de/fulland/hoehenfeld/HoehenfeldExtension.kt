@@ -1,23 +1,27 @@
 /*
  * Datei: HoehenfeldExtension.kt
- * Version: 1.13.0
- * Geändert: 19.12.2026 11:49
+ * Version: 1.14.0
+ * Geändert: 19.12.2026 12:58
  */
 package de.fulland.hoehenfeld
 
 import io.hammerhead.karooext.KarooSystemService
 import io.hammerhead.karooext.extension.DataTypeImpl
 import io.hammerhead.karooext.extension.KarooExtension
+import io.hammerhead.karooext.internal.Emitter
 import io.hammerhead.karooext.models.DataType
+import io.hammerhead.karooext.models.FitEffect
+import io.hammerhead.karooext.models.InRideAlert
 import io.hammerhead.karooext.models.OnStreamState
 import io.hammerhead.karooext.models.PlayBeepPattern
 import io.hammerhead.karooext.models.RideState
 import io.hammerhead.karooext.models.StreamState
 
-class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.13.0") {
+class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.14.0") {
 	private val karooSystem by lazy { KarooSystemService(this) }
 
 	private val akkuwarnung by lazy { Akkuwarnung(karooSystem) }
+	private val bergwarnung by lazy { Bergwarnung(this, karooSystem) }
 
 	@Volatile
 	private var faehrt = false
@@ -39,11 +43,13 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.13.0") {
 			if (faehrt && Einstellungen.abbiegeton(this)) karooSystem.dispatch(ABBIEGETON)
 		}
 		Schnellzugriff.starten(karooSystem)
+		bergwarnung.starten()
 		Musik.starten(this, KarooNetz(karooSystem))
 		// Ohne laufende Fahrt beginnen die Timer wieder bei null
 		karooSystem.addConsumer { zustand: RideState ->
 			faehrt = zustand is RideState.Recording
 			akkuwarnung.fahrt(zustand)
+			bergwarnung.fahrt(faehrt)
 			Schnellzugriff.fahrt(zustand)
 			if (zustand is RideState.Idle) Verpflegungsstand.neueFahrt(this)
 		}
@@ -51,18 +57,34 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.13.0") {
 		// Läuft im Hintergrund, damit der Ton auf jeder Seite kommt
 		karooSystem.addConsumer(OnStreamState.StartStreaming(DataType.Type.ELAPSED_TIME)) { event: OnStreamState ->
 			val fahrzeit = (event.state as? StreamState.Streaming)?.dataPoint?.values?.get(DataType.Field.ELAPSED_TIME)
-			if (faehrt && Verpflegungsstand.tonFaellig(this, fahrzeit)) karooSystem.dispatch(TON)
+			if (faehrt && Verpflegungsstand.tonFaellig(this, fahrzeit)) {
+				karooSystem.dispatch(TON)
+				Verpflegungsstand.hinweisFaellig(this, fahrzeit)?.let { (pause, text) -> karooSystem.dispatch(hinweis(pause, text)) }
+			}
 		}
 	}
 
 	override fun onDestroy() {
 		akkuwarnung.beenden()
+		bergwarnung.beenden()
 		Schnellzugriff.beenden()
 		Abbiegen.beenden()
 		Handy.trennen()
 		Musik.beenden()
 		karooSystem.disconnect()
 		super.onDestroy()
+	}
+
+	override fun startFit(emitter: Emitter<FitEffect>) = Fahrtdatei(karooSystem).starten(emitter)
+
+	private fun hinweis(pause: Verpflegung, text: String): InRideAlert {
+		val (titel, symbol, farbe) = when {
+			pause.trinken && pause.essen -> Triple("Essen und Trinken", R.drawable.ic_bottle, R.color.warnung)
+			pause.trinken -> Triple("Trinken", R.drawable.ic_bottle, R.color.hinweis_trinken)
+			else -> Triple("Essen", R.drawable.ic_apple, R.color.hinweis_essen)
+		}
+		val schrift = if (farbe == R.color.warnung) R.color.warnung_schrift else R.color.hinweis_schrift
+		return InRideAlert("verpflegung", symbol, titel, text, 8_000, farbe, schrift)
 	}
 
 	private companion object {

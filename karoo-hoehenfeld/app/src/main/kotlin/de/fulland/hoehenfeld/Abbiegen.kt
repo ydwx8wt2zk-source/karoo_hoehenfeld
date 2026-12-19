@@ -1,7 +1,7 @@
 /*
  * Datei: Abbiegen.kt
- * Version: 1.1.0
- * Geändert: 19.12.2026 11:36
+ * Version: 1.2.0
+ * Geändert: 19.12.2026 12:58
  */
 package de.fulland.hoehenfeld
 
@@ -59,6 +59,7 @@ data class Anstiegslage(
 	val laenge: Double,
 	val hoehen: List<Double>,
 	val stelle: Int,
+	val vam: Int? = null,
 ) {
 	companion object {
 		const val PUNKTE = 120
@@ -88,6 +89,7 @@ object Abbiegen {
 			karooSystem.wert(DataType.Type.SMOOTHED_3S_AVERAGE_SPEED, DataType.Field.SMOOTHED_3S_AVERAGE_SPEED) { neu.tempoMelden(it, System.currentTimeMillis()) },
 			karooSystem.headwind("headwind") { neu.windrichtung = it?.takeIf { grad -> grad >= 0 } },
 			karooSystem.headwind("windSpeed") { neu.wind = it },
+			karooSystem.wert(DataType.Type.AVERAGE_VERTICAL_SPEED_30S, DataType.Field.VERTICAL_SPEED) { neu.vam = it },
 			karooSystem.headwind("windDirection") { neu.windherkunft = it?.takeIf { grad -> grad >= 0 } },
 			karooSystem.addConsumer { event: OnNavigationState -> neu.route(event.state) },
 		)
@@ -104,6 +106,8 @@ object Abbiegen {
 	fun hinweis(): Abbiegehinweis? = rechner.berechnen()
 
 	fun anstieg(): Anstiegslage? = rechner.anstieg()
+
+	fun restAnstieg(): Double? = rechner.restAnstieg()
 
 	fun windstreifen(start: Double, laenge: Double): List<Windstueck> = rechner.windstreifen(start, laenge)
 
@@ -129,6 +133,10 @@ class Abbiegerechner {
 	// Himmelsrichtung, aus der der Wind kommt
 	@Volatile
 	var windherkunft: Double? = null
+
+	// Höhenmeter pro Stunde, Schnitt der letzten 30 Sekunden
+	@Volatile
+	var vam: Double? = null
 
 	private var anstiege: List<Anstieg> = emptyList()
 	private var ausgeblendet: Double? = null
@@ -251,6 +259,7 @@ class Abbiegerechner {
 			laenge = anstieg.laenge,
 			hoehen = (0..Anstiegslage.PUNKTE).map { Profil.hoehe(hoehen, anstieg.start + anstieg.laenge * it / Anstiegslage.PUNKTE) },
 			stelle = ((position - anstieg.start) / anstieg.laenge * Anstiegslage.PUNKTE).roundToInt().coerceIn(0, Anstiegslage.PUNKTE),
+			vam = vam?.takeIf { it > 0 }?.let { (it / 10).roundToInt() * 10 },
 		)
 	}
 
@@ -260,6 +269,9 @@ class Abbiegerechner {
 		val (anstieg, _) = laufenderAnstieg() ?: return
 		ausgeblendet = if (ausgeblendet == anstieg.start) null else anstieg.start
 	}
+
+	@Synchronized
+	fun restAnstieg(): Double? = laufenderAnstieg()?.let { (anstieg, position) -> anstieg.ende - position }
 
 	private fun laufenderAnstieg(): Pair<Anstieg, Double>? {
 		val strecke = strecke ?: return null

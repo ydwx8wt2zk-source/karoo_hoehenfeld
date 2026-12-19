@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
- * Version: 1.16.0
- * Geändert: 19.12.2026 12:27
+ * Version: 1.17.0
+ * Geändert: 19.12.2026 12:58
  */
 package de.fulland.hoehenfeld
 
@@ -279,6 +279,30 @@ class SeitenAnsichtTest {
 	}
 
 	@Test
+	fun verpflegungshinweis() {
+		val context = RuntimeEnvironment.getApplication()
+		Verpflegungsstand.neueFahrt(context)
+		fun hinweis(sekunde: Int) = if (Verpflegungsstand.tonFaellig(context, sekunde * 1000.0)) Verpflegungsstand.hinweisFaellig(context, sekunde * 1000.0)?.second else null
+		assertEquals(listOf(900 to "Seit 15 Minuten nichts getrunken", 1_200 to "Seit 20 Minuten nichts getrunken"), (890..1_300).mapNotNull { s -> hinweis(s)?.let { s to it } })
+		// Wird dazu das Essen fällig, kommt der Hinweis sofort neu
+		Verpflegungsstand.kalorien = 523.0
+		assertEquals("Beides ist fällig", (1_301..1_335).firstNotNullOfOrNull { hinweis(it) })
+		Einstellungen.startSetzen(context, 1_340, 0, 0)
+		assertEquals("520 kcal verbraucht", (1_341..1_375).firstNotNullOfOrNull { hinweis(it) })
+		Verpflegungsstand.kalorien = null
+		Verpflegungsstand.neueFahrt(context)
+	}
+
+	@Test
+	fun bergbelastung() {
+		fun warnungen(watt: Double, amBerg: Boolean, schwelle: Int = 270) = Belastung().let { b -> (0..900).filter { b.melden(watt, schwelle, amBerg, 1_000_000L + it * 1000L) } }
+		assertEquals(listOf(180, 480, 780), warnungen(300.0, true))
+		assertEquals(emptyList<Int>(), warnungen(300.0, false))
+		assertEquals(emptyList<Int>(), warnungen(275.0, true))
+		assertEquals(emptyList<Int>(), warnungen(300.0, true, 0))
+	}
+
+	@Test
 	fun akkuwarnung() {
 		assertNull(Akkuwarnung.text(GeraeteDataType.VORSCHAU.filter { it.stufe != Akkustufe.LEER }))
 		assertEquals("Pulsgurt", Akkuwarnung.text(GeraeteDataType.VORSCHAU))
@@ -351,7 +375,7 @@ class SeitenAnsichtTest {
 		speichern("b1", ProfilAnsicht.bauen(context, 480, 365, profil?.copy(wind = wind), false), 480, 365)
 		speichern("b2", ProfilAnsicht.bauen(context, 480, 212, profil?.copy(wind = wind), true), 480, 212)
 		val form = (0..Anstiegslage.PUNKTE).map { Profil.hoehe(ProfilDataType.BEISPIEL.punkte, 3_400.0 + 2_800.0 * it / Anstiegslage.PUNKTE) }
-		val lage = Anstiegslage(1_700, 115, 6.8, 520, 2_800.0, form, 47)
+		val lage = Anstiegslage(1_700, 115, 6.8, 520, 2_800.0, form, 47, 1_020)
 		val essen = SeitenWerte.VORSCHAU.copy(pause = Verpflegung.naechste(1_500_000.0, 15, 45, trinkStart = 1_400, essEnergie = 380))
 		speichern("b4", SeitenAnsicht.bauen(context, 480, 726, essen, false, anstieg = lage), 480, 726)
 		speichern("b5", SeitenAnsicht.bauen(context, 480, 726, abfahrt, true, anstieg = lage.copy(sekunden = 4_980, stelle = 2, hoehenmeter = 1_240)), 480, 726)

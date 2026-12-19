@@ -1,7 +1,7 @@
 /*
  * Datei: Einstellungen.kt
- * Version: 1.4.0
- * Geändert: 19.12.2026 11:49
+ * Version: 1.5.0
+ * Geändert: 19.12.2026 12:58
  */
 package de.fulland.hoehenfeld
 
@@ -20,6 +20,7 @@ object Einstellungen {
 	private const val ESS_ZIEL = "ess_ziel"
 	private const val ESS_KALORIEN = "ess_kalorien"
 	private const val ABBIEGETON = "abbiegeton"
+	private const val BERGWARNUNG = "bergwarnung"
 	private const val ZUHAUSE = "zuhause"
 	private const val REICHWEITE = "profil_reichweite"
 
@@ -52,6 +53,12 @@ object Einstellungen {
 
 	fun essZielSetzen(context: Context, kalorien: Int) {
 		speicher(context).edit().putInt(ESS_ZIEL, kalorien.coerceIn(100, 2000)).apply()
+	}
+
+	fun bergwarnung(context: Context): Boolean = speicher(context).getBoolean(BERGWARNUNG, true)
+
+	fun bergwarnungSetzen(context: Context, an: Boolean) {
+		speicher(context).edit().putBoolean(BERGWARNUNG, an).apply()
 	}
 
 	fun zuhause(context: Context): Pair<Double, Double>? {

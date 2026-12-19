@@ -1,7 +1,7 @@
 /*
  * Datei: AnstiegAnsicht.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 11:36
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 12:58
  */
 package de.fulland.hoehenfeld
 
@@ -15,7 +15,7 @@ import java.util.Locale
 import kotlin.math.max
 import kotlin.math.min
 
-// Zeile für den laufenden Anstieg: vier Werte und darunter die Form mit der eigenen Stelle
+// Zeile für den laufenden Anstieg: fünf Werte und darunter die Form mit der eigenen Stelle
 object AnstiegAnsicht {
 	private const val STUECKE = 12
 
@@ -33,6 +33,7 @@ object AnstiegAnsicht {
 			Triple(R.drawable.ic_mountain, "bis oben", Format.kilometer(lage.rest.toDouble())),
 			Triple(R.drawable.ic_trending_up, "Hm", lage.hoehenmeter.toString()),
 			Triple(R.drawable.ic_percentage, "Ø Rest", Format.dezimal(lage.steigung)),
+			Triple(R.drawable.ic_activity, "VAM", lage.vam?.toString() ?: Format.LEER),
 			Triple(R.drawable.ic_clock, if (stunden) "Stunden" else "Minuten", zeit(lage.sekunden)),
 		)
 		val zelle = b / felder.size.toFloat()
@@ -42,8 +43,8 @@ object AnstiegAnsicht {
 			val start = mitte - (klein.measureText(titel) + 21f * s) / 2f
 			Windkopf.symbol(context, canvas, symbol, farbe, start + 9f * s, 15f * s, 18f * s)
 			canvas.drawText(titel, start + 21f * s, 21f * s, klein)
-			val fett = Windkopf.schrift(farbe, Typeface.BOLD).apply { textSize = 42f * s }
-			Windkopf.einpassen(fett, wert, zelle - 12f * s)
+			val fett = Windkopf.schrift(farbe, Typeface.BOLD).apply { textSize = 40f * s }
+			Windkopf.einpassen(fett, wert, zelle - 10f * s)
 			canvas.drawText(wert, mitte - fett.measureText(wert) / 2f, 62f * s, fett)
 		}
 		form(canvas, lage, farbe, b.toFloat(), 84f * s, h.toFloat(), s)
