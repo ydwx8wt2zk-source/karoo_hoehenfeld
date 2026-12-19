@@ -1,6 +1,6 @@
 # Datei: server.yml
 # Version: 1.0.0
-# Geändert: 19.12.2026 13:43
+# Geändert: 19.12.2026 13:48
 name: Server prüfen
 on:
   push:

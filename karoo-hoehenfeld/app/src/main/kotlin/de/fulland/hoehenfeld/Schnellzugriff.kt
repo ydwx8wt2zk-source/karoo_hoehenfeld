@@ -1,7 +1,7 @@
 /*
  * Datei: Schnellzugriff.kt
- * Version: 1.1.0
- * Geändert: 19.12.2026 12:27
+ * Version: 1.2.0
+ * Geändert: 19.12.2026 13:48
  */
 package de.fulland.hoehenfeld
 
@@ -30,13 +30,23 @@ enum class SchnellAktion {
 	HAUSE,
 	BILDSCHIRM,
 	CENTER,
+	NACHRICHT,
+	ZIEL,
+	VERLOREN,
+	STURZ,
+	LANGSAMER,
+	HUNGER,
+	KLO,
+	GUT,
 }
 
-data class SchnellStand(val pausiert: Boolean, val zuhause: Boolean)
+// nachrichten zeigt die zweite Seite, bestaetigen wartet auf das zweite Antippen beim Sturz
+data class SchnellStand(val pausiert: Boolean, val zuhause: Boolean, val gruppe: Boolean = false, val nachrichten: Boolean = false, val bestaetigen: Boolean = false, val ziel: String? = null)
 
 // Tasten für den Karoo, erreichbar durch Antippen von Tempo und Wind
 object Schnellzugriff {
 	private const val OFFEN_MS = 15_000L
+	private const val STURZ_MS = 8_000L
 
 	@Volatile
 	private var karoo: KarooSystemService? = null
@@ -46,6 +56,12 @@ object Schnellzugriff {
 
 	@Volatile
 	private var offenBis = 0L
+
+	@Volatile
+	private var nachrichten = false
+
+	@Volatile
+	private var sturzBis = 0L
 
 	fun starten(karooSystem: KarooSystemService) {
 		karoo = karooSystem
@@ -62,7 +78,7 @@ object Schnellzugriff {
 	// Schließt sich von selbst, damit die Fahrdaten nicht lange verdeckt bleiben
 	fun stand(context: Context, jetzt: Long): SchnellStand? {
 		if (jetzt >= offenBis) return null
-		return SchnellStand((fahrt as? RideState.Paused)?.auto == false, Einstellungen.zuhause(context) != null)
+		return SchnellStand((fahrt as? RideState.Paused)?.auto == false, Einstellungen.zuhause(context) != null, Gruppeneinstellung.eingerichtet(context), nachrichten, jetzt < sturzBis, Gruppe.treffpunkt(jetzt)?.name)
 	}
 
 	private fun senden(effekt: KarooEffect) {
@@ -70,7 +86,12 @@ object Schnellzugriff {
 	}
 
 	fun aktion(context: Context, aktion: SchnellAktion, jetzt: Long) {
-		offenBis = if (aktion == SchnellAktion.OEFFNEN) jetzt + OFFEN_MS else 0
+		// Ein Sturz wird erst beim zweiten Antippen gesendet
+		val nachfragen = aktion == SchnellAktion.STURZ && jetzt >= sturzBis
+		val seiteAuf = aktion == SchnellAktion.NACHRICHT && Gruppeneinstellung.eingerichtet(context)
+		offenBis = if (aktion == SchnellAktion.OEFFNEN || nachfragen || seiteAuf) jetzt + OFFEN_MS else 0
+		nachrichten = nachfragen || seiteAuf
+		sturzBis = if (nachfragen) jetzt + STURZ_MS else 0
 		when (aktion) {
 			SchnellAktion.OEFFNEN, SchnellAktion.SCHLIESSEN -> Unit
 			SchnellAktion.RUNDE -> senden(MarkLap)
@@ -85,6 +106,14 @@ object Schnellzugriff {
 				if (ort != null) senden(LaunchPinDrop(Symbol.POI("zuhause", ort.first, ort.second, name = "Zuhause"))) else app(context)
 			}
 			SchnellAktion.BILDSCHIRM -> senden(TurnScreenOff)
+			SchnellAktion.NACHRICHT -> if (!seiteAuf) app(context)
+			SchnellAktion.ZIEL -> Gruppe.treffpunkt(jetzt)?.let { senden(LaunchPinDrop(Symbol.POI("mitfahrer", it.ort.lat, it.ort.lng, name = it.name))) }
+			SchnellAktion.VERLOREN -> Gruppe.senden(Nachricht.VERLOREN)
+			SchnellAktion.STURZ -> if (!nachfragen) Gruppe.senden(Nachricht.STURZ)
+			SchnellAktion.LANGSAMER -> Gruppe.senden(Nachricht.LANGSAMER)
+			SchnellAktion.HUNGER -> Gruppe.senden(Nachricht.HUNGER)
+			SchnellAktion.KLO -> Gruppe.senden(Nachricht.KLO)
+			SchnellAktion.GUT -> Gruppe.senden(Nachricht.GUT)
 			SchnellAktion.CENTER -> senden(PerformHardwareAction.ControlCenterComboPress)
 		}
 	}

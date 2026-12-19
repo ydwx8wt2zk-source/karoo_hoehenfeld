@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: strings.xml
-	Version: 1.19.0
-	Geändert: 19.12.2026 13:31
+	Version: 1.20.0
+	Geändert: 19.12.2026 13:48
 -->
 <resources>
 	<string name="app_name">KarooApp</string>
@@ -50,14 +50,6 @@
 	<string name="spotify_an">Angemeldet</string>
 	<string name="spotify_laeuft">Anmeldung läuft …</string>
 	<string name="spotify_browser">Auf dem Karoo wurde kein Browser gefunden.</string>
-	<string name="musik_leiser">Leiser</string>
-	<string name="musik_lauter">Lauter</string>
-	<string name="handy_titel">iPhone-Lautstärke (Test)</string>
-	<string name="handy_verbinden">Verbinden</string>
-	<string name="handy_trennen">Entfernen</string>
-	<string name="handy_aus">Nicht eingerichtet. Das iPhone muss in der Nähe und mit dem Karoo verbunden sein.</string>
-	<string name="handy_an">Eingerichtet. Die Tasten stehen auf der Musikseite.</string>
-	<string name="handy_verboten">Ohne die Bluetooth-Berechtigung geht es nicht.</string>
 	<string name="essen_energie">Essen nach Energie (Powermeter)</string>
 	<string name="kalorien">%1$d kcal</string>
 	<string name="abbiegeton">Ton vor dem Abbiegen</string>
@@ -71,8 +63,15 @@
 	<string name="bergwarnung">Warnung bei zu viel Leistung am Berg</string>
 	<string name="trennhinweis">Eigener Hinweis bei Verbindungsabbruch</string>
 	<string name="sensoren_titel">Sensoren laut Karoo</string>
-	<string name="handy_sucht">Suche das iPhone, das kann eine Minute dauern …</string>
 	<string name="schliessen">Schließen</string>
 	<string name="watt_titel">Watt gemittelt über</string>
 	<string name="sekunden">%1$d Sekunden</string>
+	<string name="gruppe_titel">Mitfahrer-Nachrichten</string>
+	<string name="gruppe_name">Dein Name</string>
+	<string name="gruppe_code">Gruppencode, bei allen gleich</string>
+	<string name="gruppe_neu">Neuen Code erzeugen</string>
+	<string name="gruppe_pruefen">Speichern und prüfen</string>
+	<string name="gruppe_aus">Name und Gruppencode eintragen. Jeder in der Gruppe braucht sein Handy mit Internet. Mit jeder Nachricht wird dein Standort an die Gruppe gesendet. Kein Ersatz für den Notruf.</string>
+	<string name="gruppe_an">Eingerichtet. Die Nachrichten findest du im Schnellzugriff.</string>
+	<string name="gruppe_laeuft">Prüfe die Verbindung …</string>
 </resources>

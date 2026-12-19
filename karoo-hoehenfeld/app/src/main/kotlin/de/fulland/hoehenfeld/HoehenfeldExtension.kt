@@ -1,7 +1,7 @@
 /*
  * Datei: HoehenfeldExtension.kt
- * Version: 1.17.0
- * Geändert: 19.12.2026 13:31
+ * Version: 1.18.0
+ * Geändert: 19.12.2026 13:48
  */
 package de.fulland.hoehenfeld
 
@@ -14,11 +14,10 @@ import io.hammerhead.karooext.models.FitEffect
 import io.hammerhead.karooext.models.InRideAlert
 import io.hammerhead.karooext.models.OnStreamState
 import io.hammerhead.karooext.models.PlayBeepPattern
-import io.hammerhead.karooext.models.RequestBluetooth
 import io.hammerhead.karooext.models.RideState
 import io.hammerhead.karooext.models.StreamState
 
-class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.16.0") {
+class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.17.0") {
 	private val karooSystem by lazy { KarooSystemService(this) }
 
 	private val akkuwarnung by lazy { Akkuwarnung(karooSystem) }
@@ -39,9 +38,8 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.16.0") {
 
 	override fun onCreate() {
 		super.onCreate()
-		karooSystem.connect { verbunden ->
-			if (verbunden && Handy.eingerichtet(this)) karooSystem.dispatch(RequestBluetooth("handy"))
-		}
+		karooSystem.connect()
+		Gruppe.starten(this, karooSystem)
 		Abbiegen.starten(karooSystem) {
 			if (faehrt && Einstellungen.abbiegeton(this)) karooSystem.dispatch(ABBIEGETON)
 		}
@@ -56,6 +54,7 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.16.0") {
 			bergwarnung.fahrt(faehrt)
 			Verbindungen.fahrt(zustand)
 			Schnellzugriff.fahrt(zustand)
+			Gruppe.fahrt(zustand)
 			if (zustand is RideState.Idle) Verpflegungsstand.neueFahrt(this)
 		}
 		karooSystem.wert(DataType.Type.CALORIES, DataType.Field.CALORIES) { Verpflegungsstand.kalorien = it }
@@ -79,7 +78,7 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.16.0") {
 		Verbindungen.beenden()
 		Schnellzugriff.beenden()
 		Abbiegen.beenden()
-		Handy.trennen()
+		Gruppe.beenden()
 		Musik.beenden()
 		karooSystem.disconnect()
 		super.onDestroy()

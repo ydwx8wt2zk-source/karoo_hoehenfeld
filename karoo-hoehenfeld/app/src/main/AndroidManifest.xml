@@ -1,24 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: AndroidManifest.xml
-	Version: 1.6.0
-	Geändert: 19.12.2026 12:27
+	Version: 1.7.0
+	Geändert: 19.12.2026 13:48
 -->
 <manifest
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:tools="http://schemas.android.com/tools">
-
-	<uses-permission
-		android:name="android.permission.BLUETOOTH"
-		android:maxSdkVersion="30" />
-	<uses-permission
-		android:name="android.permission.BLUETOOTH_ADMIN"
-		android:maxSdkVersion="30" />
-	<uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
-
-	<uses-feature
-		android:name="android.hardware.bluetooth_le"
-		android:required="false" />
 
 	<application
 		android:allowBackup="false"

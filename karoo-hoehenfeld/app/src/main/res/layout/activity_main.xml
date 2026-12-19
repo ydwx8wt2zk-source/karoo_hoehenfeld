@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: activity_main.xml
-	Version: 1.10.0
-	Geändert: 19.12.2026 13:31
+	Version: 1.11.0
+	Geändert: 19.12.2026 13:48
 -->
 <ScrollView
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -164,20 +164,48 @@
 			android:layout_width="wrap_content"
 			android:layout_height="wrap_content"
 			android:layout_marginTop="12dp"
-			android:text="@string/handy_titel"
+			android:text="@string/gruppe_titel"
 			android:textSize="16sp" />
 
 		<TextView
-			android:id="@+id/handy_stand"
+			android:id="@+id/gruppe_stand"
 			android:layout_width="match_parent"
 			android:layout_height="wrap_content"
 			android:layout_marginTop="4dp"
 			android:textSize="14sp" />
 
-		<Button
-			android:id="@+id/handy_knopf"
+		<EditText
+			android:id="@+id/gruppe_name"
 			android:layout_width="match_parent"
 			android:layout_height="56dp"
+			android:hint="@string/gruppe_name"
+			android:inputType="textPersonName"
+			android:maxLength="20"
+			android:maxLines="1"
+			android:textSize="18sp" />
+
+		<EditText
+			android:id="@+id/gruppe_code"
+			android:layout_width="match_parent"
+			android:layout_height="56dp"
+			android:hint="@string/gruppe_code"
+			android:inputType="textCapCharacters|textNoSuggestions"
+			android:maxLength="12"
+			android:maxLines="1"
+			android:textSize="18sp" />
+
+		<Button
+			android:id="@+id/gruppe_neu"
+			android:layout_width="match_parent"
+			android:layout_height="56dp"
+			android:text="@string/gruppe_neu"
+			android:textSize="18sp" />
+
+		<Button
+			android:id="@+id/gruppe_pruefen"
+			android:layout_width="match_parent"
+			android:layout_height="56dp"
+			android:text="@string/gruppe_pruefen"
 			android:textSize="18sp" />
 
 		<TextView

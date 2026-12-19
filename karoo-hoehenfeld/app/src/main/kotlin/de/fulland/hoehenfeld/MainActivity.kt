@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.11.0
- * Geändert: 19.12.2026 13:31
+ * Version: 1.12.0
+ * Geändert: 19.12.2026 13:48
  */
 package de.fulland.hoehenfeld
 
@@ -15,13 +15,12 @@ import android.os.Handler
 import android.os.Looper
 import android.view.View
 import android.widget.Button
-import android.widget.ScrollView
+import android.widget.EditText
 import android.widget.SeekBar
 import android.widget.Switch
 import android.widget.TextView
 import io.hammerhead.karooext.KarooSystemService
 import io.hammerhead.karooext.models.OnLocationChanged
-import io.hammerhead.karooext.models.RequestBluetooth
 
 class MainActivity : Activity() {
 	private val karooSystem by lazy { KarooSystemService(this) }
@@ -48,8 +47,8 @@ class MainActivity : Activity() {
 		schalter(R.id.trennhinweis, Einstellungen.trennhinweis(this)) { Einstellungen.trennhinweisSetzen(this, it) }
 		schalter(R.id.abbiegeton, Einstellungen.abbiegeton(this)) { Einstellungen.abbiegetonSetzen(this, it) }
 		findViewById<Button>(R.id.spotify_knopf).setOnClickListener { spotify() }
-		findViewById<Button>(R.id.handy_knopf).setOnClickListener { handy() }
 		findViewById<Button>(R.id.zuhause_knopf).setOnClickListener { zuhause() }
+		gruppe()
 		karooSystem.connect()
 		anzeigen()
 		anmeldungPruefen(intent)
@@ -93,58 +92,28 @@ class MainActivity : Activity() {
 		if (ortung == null) findViewById<TextView>(R.id.zuhause_stand).setText(if (Einstellungen.zuhause(this) == null) R.string.zuhause_aus else R.string.zuhause_an)
 	}
 
-	private fun handy() {
-		when {
-			Handy.eingerichtet(this) -> {
-				Handy.entfernen(this)
-				anzeigen()
-			}
-			!Handy.erlaubt(this) -> requestPermissions(arrayOf(Handy.RECHT), 1)
-			else -> handySuchen()
-		}
-	}
-
-	override fun onRequestPermissionsResult(requestCode: Int, permissions: Array<String>, grantResults: IntArray) {
-		super.onRequestPermissionsResult(requestCode, permissions, grantResults)
-		if (Handy.erlaubt(this)) handySuchen() else handyVerboten()
-	}
-
-	// Jeder Schritt erscheint in einem Fenster, damit klar ist, woran es hängt
-	private fun handySuchen() {
-		val text = TextView(this).apply {
-			setPadding(40, 30, 40, 30)
-			textSize = 16f
-			setText(R.string.handy_sucht)
-		}
-		val fenster = AlertDialog.Builder(this)
-			.setTitle(R.string.handy_titel)
-			.setView(ScrollView(this).apply { addView(text) })
-			.setPositiveButton(R.string.schliessen, null)
-			.show()
-		fenster.setCanceledOnTouchOutside(false)
-		// Der Karoo schaltet Bluetooth für Apps erst auf Anfrage frei
-		karooSystem.dispatch(RequestBluetooth(HANDY))
-		uhr.postDelayed({
-			if (isDestroyed) return@postDelayed
-			Handy.einrichten(this) { zeile, fertig ->
-				if (!isDestroyed) {
-					text.append("\n$zeile")
-					if (fertig) {
-						anzeigen()
-						handyStand(zeile)
+	private fun gruppe() {
+		val name = findViewById<EditText>(R.id.gruppe_name)
+		val code = findViewById<EditText>(R.id.gruppe_code)
+		val stand = findViewById<TextView>(R.id.gruppe_stand)
+		name.setText(Gruppeneinstellung.name(this))
+		code.setText(Gruppeneinstellung.code(this))
+		stand.setText(if (Gruppeneinstellung.eingerichtet(this)) R.string.gruppe_an else R.string.gruppe_aus)
+		findViewById<Button>(R.id.gruppe_neu).setOnClickListener { code.setText(Gruppeneinstellung.neuerCode()) }
+		findViewById<Button>(R.id.gruppe_pruefen).setOnClickListener {
+			Gruppeneinstellung.setzen(this, name.text.toString(), code.text.toString())
+			stand.setText(R.string.gruppe_laeuft)
+			val dienst = Gruppendienst(applicationContext, KarooNetz(karooSystem))
+			Thread {
+				val ergebnis = dienst.pruefen(System.currentTimeMillis())
+				runOnUiThread {
+					if (!isDestroyed) {
+						stand.text = ergebnis
+						AlertDialog.Builder(this).setTitle(R.string.gruppe_titel).setMessage(ergebnis).setPositiveButton(R.string.schliessen, null).show()
 					}
 				}
-			}
-		}, 2_000)
-	}
-
-	private fun handyVerboten() {
-		handyStand(getString(R.string.handy_verboten))
-		AlertDialog.Builder(this).setTitle(R.string.handy_titel).setMessage(R.string.handy_verboten).setPositiveButton(R.string.schliessen, null).show()
-	}
-
-	private fun handyStand(text: String) {
-		findViewById<TextView>(R.id.handy_stand).text = text
+			}.start()
+		}
 	}
 
 	private fun spotify() {
@@ -238,17 +207,10 @@ class MainActivity : Activity() {
 		if (Einstellungen.nachEnergie(this)) findViewById<TextView>(R.id.essen_wert).text = getString(R.string.kalorien, Einstellungen.essZiel(this))
 		val angemeldet = SpotifyZugang.angemeldet(this)
 		spotifyStand(getString(if (angemeldet) R.string.spotify_an else R.string.spotify_aus))
-		val handy = Handy.eingerichtet(this)
-		handyStand(getString(if (handy) R.string.handy_an else R.string.handy_aus))
-		findViewById<Button>(R.id.handy_knopf).setText(if (handy) R.string.handy_trennen else R.string.handy_verbinden)
 		findViewById<Button>(R.id.spotify_knopf).setText(if (angemeldet) R.string.spotify_abmelden else R.string.spotify_anmelden)
 	}
 
 	private fun minuten(id: Int, wert: Int) {
 		findViewById<TextView>(id).text = if (wert == 0) getString(R.string.intervall_aus) else getString(R.string.intervall_minuten, wert)
-	}
-
-	private companion object {
-		const val HANDY = "handy"
 	}
 }

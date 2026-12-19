@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
- * Version: 1.20.0
- * Geändert: 19.12.2026 13:31
+ * Version: 1.21.0
+ * Geändert: 19.12.2026 13:48
  */
 package de.fulland.hoehenfeld
 
@@ -414,9 +414,9 @@ class SeitenAnsichtTest {
 		speichern("a3", KartenAnsicht.bauen(context, 480, 212, KartenDataType.VORSCHAU, false, fern), 480, 212)
 		speichern("a4", KartenAnsicht.bauen(context, 480, 120, KartenDataType.VORSCHAU, false, kreisel), 480, 120)
 		val profil = Profil.ausschnitt(ProfilDataType.BEISPIEL, 0.0, Reichweite.KM10)
-		speichern("a7", MusikAnsicht.bauen(context, 480, 742, musik, 0, false, null, true, kreisel), 480, 742)
-		speichern("a8", MusikAnsicht.bauen(context, 480, 742, musik.copy(listeOffen = true), 0, true, null, true, fern), 480, 742)
-		speichern("a9", MusikAnsicht.bauen(context, 480, 742, MusikStand(), 0, false, null, true, fern), 480, 742)
+		speichern("a7", MusikAnsicht.bauen(context, 480, 742, musik, 0, false, null, kreisel), 480, 742)
+		speichern("a8", MusikAnsicht.bauen(context, 480, 742, musik.copy(listeOffen = true), 0, true, null, fern), 480, 742)
+		speichern("a9", MusikAnsicht.bauen(context, 480, 742, MusikStand(), 0, false, null, fern), 480, 742)
 		val wind = listOf(10 to Windart.RUECKEN, 20 to Windart.RUECKEN, 340 to Windart.RUECKEN, 70 to Windart.SEITE, 90 to Windart.SEITE, 150 to Windart.GEGEN, 180 to Windart.STARK, 190 to Windart.STARK, 110 to Windart.SEITE, 30 to Windart.RUECKEN).map { Windstueck(it.first, it.second) }
 		speichern("b1", ProfilAnsicht.bauen(context, 480, 365, profil?.copy(wind = wind), false), 480, 365)
 		speichern("b2", ProfilAnsicht.bauen(context, 480, 212, profil?.copy(wind = wind), true), 480, 212)
@@ -425,7 +425,7 @@ class SeitenAnsichtTest {
 		val essen = SeitenWerte.VORSCHAU.copy(pause = Verpflegung.naechste(1_500_000.0, 15, 45, trinkStart = 1_400, essEnergie = 380))
 		speichern("b4", SeitenAnsicht.bauen(context, 480, 726, essen, false, anstieg = lage), 480, 726)
 		speichern("b5", SeitenAnsicht.bauen(context, 480, 726, abfahrt, true, anstieg = lage.copy(sekunden = 4_980, stelle = 2, hoehenmeter = 1_240)), 480, 726)
-		speichern("s1", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, false, schnell = SchnellStand(false, true), schnellKlicks = SchnellReceiver.klicks(context)), 480, 726)
+		speichern("s1", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, false, schnell = SchnellStand(false, true, gruppe = true), schnellKlicks = SchnellReceiver.klicks(context)), 480, 726)
 		speichern("s2", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, true, schnell = SchnellStand(true, false)), 480, 726)
 		val weg = setOf(Bereich.PULS, Bereich.RADAR_LICHT, Bereich.SCHALTUNG)
 		speichern("v1", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU.copy(puls = null, gang = null, getrennt = weg), false), 480, 726)
@@ -435,7 +435,9 @@ class SeitenAnsichtTest {
 		speichern("v3", KartenAnsicht.bauen(context, 480, 212, KartenWerte(SeitenWerte.VORSCHAU.copy(getrennt = weg), "12:05", "16:22", false), false), 480, 212)
 		val getrennteZeilen = GeraeteListe.sortieren(GeraeteDataType.VORSCHAU.map { if (it.bereich == Bereich.PULS || it.bereich == Bereich.RADAR_LICHT) it.copy(stufe = null, aktuell = false, text = SeitenAnsicht.GETRENNT, getrennt = true) else it })
 		geraeteBild("v4", getrennteZeilen, 85.0, false)
-		speichern("a0", MusikAnsicht.bauen(context, 480, 742, musik, 0, false, null, true), 480, 742)
+		speichern("s3", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, false, schnell = SchnellStand(false, true, gruppe = true, nachrichten = true), schnellKlicks = SchnellReceiver.klicks(context)), 480, 726)
+		speichern("s4", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, true, schnell = SchnellStand(false, true, gruppe = true, nachrichten = true, bestaetigen = true, ziel = "Peter")), 480, 726)
+		speichern("a0", MusikAnsicht.bauen(context, 480, 742, musik, 0, false), 480, 742)
 	}
 
 	private fun musikBild(name: String, stand: MusikStand, nacht: Boolean, hoehe: Int = 742) {
