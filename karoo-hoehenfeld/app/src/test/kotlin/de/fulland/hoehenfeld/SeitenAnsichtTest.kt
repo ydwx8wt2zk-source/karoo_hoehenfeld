@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
- * Version: 1.7.0
- * Geändert: 19.12.2026 09:46
+ * Version: 1.8.0
+ * Geändert: 19.12.2026 10:00
  */
 package de.fulland.hoehenfeld
 
@@ -49,6 +49,11 @@ class SeitenAnsichtTest {
 		bild("3_abfahrt_nacht", abfahrt, true)
 		bild("4_ohne_daten", SeitenWerte(), false)
 		bild("8_quittiert", SeitenWerte.VORSCHAU.copy(pause = Verpflegung("Trinken", false, 0, faellig = false, quittiert = true)), false)
+		profilBild("p1", ProfilDataType.BEISPIEL, 1_000.0, Reichweite.KM5, 212, false)
+		profilBild("p2", ProfilDataType.BEISPIEL, 0.0, Reichweite.KM20, 212, false)
+		profilBild("p3", ProfilDataType.BEISPIEL, 0.0, Reichweite.REST, 365, false)
+		profilBild("p4", ProfilDataType.BEISPIEL, 4_500.0, Reichweite.KM10, 365, true)
+		profilBild("p5", null, 0.0, Reichweite.KM10, 212, false)
 		geraeteBild("g1", GeraeteDataType.VORSCHAU, 85.0, false)
 		geraeteBild("g2", GeraeteDataType.VORSCHAU.filter { it.bereich != Bereich.SCHALTUNG }, 12.0, true)
 		val viele = (1..14).map { GeraeteZeile(Bereich.WEITERE, "Sensor mit langem Namen $it", R.drawable.ic_access_point, null, false, "kein Stand") }
@@ -75,6 +80,28 @@ class SeitenAnsichtTest {
 		assertNull(SeitenWerte(strecke = 900.0, anstieg = 50.0).climbIndex)
 		assertEquals(0.0, SeitenWerte(strecke = 5000.0, anstieg = 0.0).climbIndex)
 		assertEquals("0.0", Format.dezimal(-0.04))
+	}
+
+	@Test
+	fun hoehenprofil() {
+		// Referenzbeispiel aus der Google-Dokumentation, hier mit einer Nachkommastelle gelesen
+		val punkte = Profil.dekodieren("_p~iF~ps|U_ulLnnqC_mqNvxq`@")
+		assertEquals(3, punkte.size)
+		assertEquals(385_000.0, punkte[0].meter, 0.01)
+		assertEquals(-1_202_000.0, punkte[0].hoehe, 0.01)
+
+		val route = Route(listOf(HoehenPunkt(0.0, 100.0), HoehenPunkt(5_000.0, 100.0), HoehenPunkt(7_000.0, 200.0), HoehenPunkt(12_000.0, 150.0)), 12_000.0, listOf(Anstieg(5_000.0, 2_000.0, 5.0, 100.0)))
+		val start = Profil.ausschnitt(route, 0.0, Reichweite.KM10)!!
+		assertEquals("10 km", start.titel)
+		assertEquals(100, start.hoehenmeter)
+		assertEquals(listOf("5.0", "2.0", "5.0"), start.felder.map { it.text })
+		val imAnstieg = Profil.ausschnitt(route, 6_000.0, Reichweite.KM20)!!
+		assertEquals(6.0, imAnstieg.km, 0.1)
+		assertEquals(listOf("1.0", "50", "5.0"), imAnstieg.felder.map { it.text })
+		assertEquals("Rest 4.0 km", Profil.ausschnitt(route, 8_000.0, Reichweite.REST)!!.titel)
+		assertEquals("–", Profil.ausschnitt(route, 8_000.0, Reichweite.REST)!!.felder[0].text)
+		assertNull(Profil.ausschnitt(route, 12_000.0, Reichweite.REST))
+		assertEquals(Reichweite.KM5, Reichweite.REST.naechste())
 	}
 
 	@Test
@@ -218,6 +245,12 @@ class SeitenAnsichtTest {
 	private fun bild(name: String, werte: SeitenWerte, nacht: Boolean) {
 		val context = RuntimeEnvironment.getApplication()
 		speichern(name, SeitenAnsicht.bauen(context, 480, 726, werte, nacht), 480, 726)
+	}
+
+	private fun profilBild(name: String, route: Route?, position: Double, reichweite: Reichweite, hoehe: Int, nacht: Boolean) {
+		val context = RuntimeEnvironment.getApplication()
+		val werte = route?.let { Profil.ausschnitt(it, position, reichweite) }
+		speichern(name, ProfilAnsicht.bauen(context, 480, hoehe, werte, nacht), 480, hoehe)
 	}
 
 	private fun geraeteBild(name: String, geraete: List<GeraeteZeile>, karoo: Double, nacht: Boolean) {

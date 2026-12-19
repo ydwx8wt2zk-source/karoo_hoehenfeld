@@ -1,7 +1,7 @@
 /*
  * Datei: Einstellungen.kt
- * Version: 1.1.0
- * Geändert: 19.12.2026 09:02
+ * Version: 1.2.0
+ * Geändert: 19.12.2026 10:00
  */
 package de.fulland.hoehenfeld
 
@@ -16,6 +16,7 @@ object Einstellungen {
 	private const val ESSEN = "ess_minuten"
 	private const val TRINK_START = "trink_start"
 	private const val ESS_START = "ess_start"
+	private const val REICHWEITE = "profil_reichweite"
 
 	fun trinkMinuten(context: Context): Int = speicher(context).getInt(TRINKEN, 15)
 
@@ -31,6 +32,12 @@ object Einstellungen {
 
 	fun startSetzen(context: Context, trinkStart: Long, essStart: Long) {
 		speicher(context).edit().putLong(TRINK_START, trinkStart).putLong(ESS_START, essStart).apply()
+	}
+
+	fun reichweite(context: Context): Reichweite = Reichweite.entries.getOrElse(speicher(context).getInt(REICHWEITE, 1)) { Reichweite.KM10 }
+
+	fun reichweiteSetzen(context: Context, reichweite: Reichweite) {
+		speicher(context).edit().putInt(REICHWEITE, reichweite.ordinal).apply()
 	}
 
 	private fun setzen(context: Context, name: String, minuten: Int) {

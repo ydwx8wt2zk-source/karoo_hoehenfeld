@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: AndroidManifest.xml
-	Version: 1.1.0
-	Geändert: 19.12.2026 09:02
+	Version: 1.2.0
+	Geändert: 19.12.2026 10:00
 -->
 <manifest
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -25,6 +25,10 @@
 
 		<receiver
 			android:name=".VerpflegungReceiver"
+			android:exported="false" />
+
+		<receiver
+			android:name=".ProfilReceiver"
 			android:exported="false" />
 
 		<service

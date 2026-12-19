@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenFarben.kt
- * Version: 1.5.0
- * Geändert: 19.12.2026 09:38
+ * Version: 1.6.0
+ * Geändert: 19.12.2026 10:00
  */
 package de.fulland.hoehenfeld
 
@@ -48,6 +48,9 @@ object SeitenFarben {
 		prozent < 12 -> ORANGE
 		else -> ROT
 	}
+
+	// Flache Stücke im Höhenprofil
+	fun flach(): Int = Color.rgb(0x9A, 0x9A, 0x9A)
 
 	// obergrenzen enthält das Maximum jeder Zone, beginnend mit Zone 1
 	fun zone(wert: Int?, obergrenzen: List<Int>): Farbe? {

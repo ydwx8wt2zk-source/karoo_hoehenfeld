@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: extension_info.xml
-	Version: 1.4.0
-	Geändert: 19.12.2026 09:38
+	Version: 1.5.0
+	Geändert: 19.12.2026 10:00
 -->
 <ExtensionInfo
 	displayName="@string/app_name"
@@ -33,4 +33,10 @@
 		graphical="true"
 		icon="@drawable/ic_devices"
 		typeId="geraete" />
+	<DataType
+		description="@string/profil_description"
+		displayName="@string/profil_name"
+		graphical="true"
+		icon="@drawable/ic_chart_area_line"
+		typeId="hoehenprofil" />
 </ExtensionInfo>
