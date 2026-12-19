@@ -1,6 +1,6 @@
 # Datei: build.yml
 # Version: 1.31.0
-# Geändert: 19.12.2026 18:18
+# Geändert: 19.12.2026 18:20
 name: APK bauen
 
 on:
@@ -29,6 +29,12 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: "8.9"
+
+      # Die Testwerkzeuge kommen sonst bei jedem Lauf neu von Maven, das lehnt zu viele Abrufe ab
+      - uses: actions/cache@v4
+        with:
+          path: ~/.m2/repository
+          key: robolectric-4.14.1
 
       - name: APK erstellen
         env:
