@@ -1,6 +1,6 @@
 # Datei: build.yml
 # Version: 1.21.0
-# Geändert: 19.12.2026 14:39
+# Geändert: 19.12.2026 14:41
 name: APK bauen
 
 on:

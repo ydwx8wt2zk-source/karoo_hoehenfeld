@@ -1,7 +1,7 @@
 /*
  * Datei: Licht.kt
  * Version: 1.0.0
- * Geändert: 19.12.2026 14:39
+ * Geändert: 19.12.2026 14:41
  */
 package de.fulland.hoehenfeld
 
@@ -134,8 +134,8 @@ object Licht {
 		return when {
 			lichter.isEmpty() -> Lichtstand(Lichtlage.FEHLT)
 			defekt -> Lichtstand(Lichtlage.DEFEKT)
-			// Radar und Rücklicht stecken im selben Gehäuse
-			lichter.all { VARIA.containsMatchIn(it.name) } && (Bereich.RADAR_LICHT in Verbindungen.aus(jetzt) || Bereich.RADAR_LICHT in Verbindungen.getrennt(jetzt)) -> Lichtstand(Lichtlage.GETRENNT)
+			// Radar und Rücklicht stecken im selben Gehäuse. Bei ausgeschaltetem Licht darf das Radar schweigen, sonst ließe es sich nicht wieder einschalten.
+			gemeldet?.an != false && lichter.all { VARIA.containsMatchIn(it.name) } && (Bereich.RADAR_LICHT in Verbindungen.aus(jetzt) || Bereich.RADAR_LICHT in Verbindungen.getrennt(jetzt)) -> Lichtstand(Lichtlage.GETRENNT)
 			gemeldet != null -> gemeldet
 			jetzt - seit < SUCHE_MS -> Lichtstand(Lichtlage.SUCHT)
 			else -> Lichtstand(Lichtlage.GETRENNT)
