@@ -1,7 +1,7 @@
 /*
  * Datei: Einstellungen.kt
- * Version: 1.7.0
- * Geändert: 19.12.2026 13:31
+ * Version: 1.8.0
+ * Geändert: 19.12.2026 17:33
  */
 package de.fulland.hoehenfeld
 
@@ -22,6 +22,8 @@ object Einstellungen {
 	private const val ABBIEGETON = "abbiegeton"
 	private const val BERGWARNUNG = "bergwarnung"
 	private const val TRENNHINWEIS = "trennhinweis"
+	private const val REGENWARNUNG = "regenwarnung"
+	private const val WETTERBERICHT = "wetterbericht"
 	private const val WATT_SEKUNDEN = "watt_sekunden"
 	val WATT_STUFEN = listOf(3, 10, 30)
 	private const val ZUHAUSE = "zuhause"
@@ -65,6 +67,18 @@ object Einstellungen {
 	}
 
 	// Aus, weil der Karoo selbst schon einen Hinweis zeigt
+	fun regenwarnung(context: Context): Boolean = speicher(context).getBoolean(REGENWARNUNG, true)
+
+	fun regenwarnungSetzen(context: Context, an: Boolean) {
+		speicher(context).edit().putBoolean(REGENWARNUNG, an).apply()
+	}
+
+	fun wetterbericht(context: Context): Boolean = speicher(context).getBoolean(WETTERBERICHT, true)
+
+	fun wetterberichtSetzen(context: Context, an: Boolean) {
+		speicher(context).edit().putBoolean(WETTERBERICHT, an).apply()
+	}
+
 	fun trennhinweis(context: Context): Boolean = speicher(context).getBoolean(TRENNHINWEIS, false)
 
 	fun trennhinweisSetzen(context: Context, an: Boolean) {

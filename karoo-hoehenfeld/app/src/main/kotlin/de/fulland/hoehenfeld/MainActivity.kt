@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.16.0
- * Geändert: 19.12.2026 15:51
+ * Version: 1.17.0
+ * Geändert: 19.12.2026 17:33
  */
 package de.fulland.hoehenfeld
 
@@ -45,6 +45,8 @@ class MainActivity : Activity() {
 		schalter(R.id.essen_energie, Einstellungen.nachEnergie(this)) { Einstellungen.nachEnergieSetzen(this, it) }
 		schalter(R.id.bergwarnung, Einstellungen.bergwarnung(this)) { Einstellungen.bergwarnungSetzen(this, it) }
 		wattSchieber()
+		schalter(R.id.regenwarnung, Einstellungen.regenwarnung(this)) { Einstellungen.regenwarnungSetzen(this, it) }
+		schalter(R.id.wetterbericht, Einstellungen.wetterbericht(this)) { Einstellungen.wetterberichtSetzen(this, it) }
 		schalter(R.id.trennhinweis, Einstellungen.trennhinweis(this)) { Einstellungen.trennhinweisSetzen(this, it) }
 		schalter(R.id.abbiegeton, Einstellungen.abbiegeton(this)) { Einstellungen.abbiegetonSetzen(this, it) }
 		findViewById<Button>(R.id.spotify_knopf).setOnClickListener { spotify() }
