@@ -1,7 +1,7 @@
 /*
  * Datei: GruppeTest.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 13:48
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 16:51
  */
 package de.fulland.hoehenfeld
 
@@ -69,8 +69,9 @@ class GruppeTest {
 		}
 		val meldungen = dienst.abgleichen(1_000_000)
 		// Alte Nachrichten fallen beim ersten Abruf weg, ein Sturz nicht
-		assertEquals(listOf("Peter: Bin gestürzt", "Jana: Ich muss aufs Klo"), meldungen.map { it.titel })
-		assertEquals("1.2 km hinter dir · vor 10 Min.", meldungen[0].text)
+		assertEquals(listOf("Peter", "Jana"), meldungen.map { it.titel })
+		assertEquals("Bin gestürzt\n1.2 km hinter dir\nvor 10 Min.", meldungen[0].text)
+		assertEquals("Ich muss aufs Klo", meldungen[1].text)
 		assertEquals("Peter", dienst.treffpunkt?.name)
 		assertEquals(400_000L, dienst.treffpunkt?.zeit)
 	}

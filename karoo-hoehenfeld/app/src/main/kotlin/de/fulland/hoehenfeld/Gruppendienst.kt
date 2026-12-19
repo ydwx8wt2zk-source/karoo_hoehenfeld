@@ -1,7 +1,7 @@
 /*
  * Datei: Gruppendienst.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 13:48
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 16:51
  */
 package de.fulland.hoehenfeld
 
@@ -154,7 +154,8 @@ class Gruppendienst(private val context: Context, private val netz: Netz) {
 			// Wer neu dazukommt, soll nicht die ganze letzte Stunde nachlesen
 			if (ersterAbruf && nachricht != Nachricht.STURZ && alter > 300) return@forEach
 			val lage = listOfNotNull(ort?.let { Lage.text(eigenerOrt, it) }, if (alter >= 90) "vor ${(alter / 60.0).roundToInt()} Min." else null)
-			meldungen += Gruppenmeldung("nachricht-${eintrag.optLong("id")}", nachricht.symbol, "$name: ${nachricht.text}", lage.joinToString(" · ").ifEmpty { "Nachricht aus deiner Gruppe" }, nachricht)
+			// Der Karoo kürzt die kleine Überschrift, deshalb steht die Nachricht im großen Text
+			meldungen += Gruppenmeldung("nachricht-${eintrag.optLong("id")}", nachricht.symbol, name, (listOf(nachricht.text) + lage).joinToString("\n"), nachricht)
 		}
 		Gruppeneinstellung.letzteSetzen(context, daten.optLong("letzte"))
 		return meldungen
