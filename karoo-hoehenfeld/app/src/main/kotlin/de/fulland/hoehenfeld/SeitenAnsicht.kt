@@ -52,7 +52,7 @@ object SeitenAnsicht {
 		views.setImageViewResource(R.id.icon_pause, if (pause?.essen == true) R.drawable.ic_apple else R.drawable.ic_bottle)
 
 		val akku = Akkustufe.ausStatus(werte.schaltwerkAkku)
-		views.setImageViewResource(R.id.icon_schaltwerk, akku?.symbol ?: R.drawable.ic_akku_aus)
+		views.setImageViewResource(R.id.icon_schaltwerk, akku?.symbol ?: R.drawable.ic_akku_0)
 
 		for (zelle in zellen(context, werte, pause, akku)) {
 			val farbe = zelle.farbe ?: normal
