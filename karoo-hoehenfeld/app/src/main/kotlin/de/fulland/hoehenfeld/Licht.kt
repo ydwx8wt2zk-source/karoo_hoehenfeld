@@ -1,7 +1,7 @@
 /*
  * Datei: Licht.kt
- * Version: 1.1.0
- * Geändert: 19.12.2026 16:07
+ * Version: 1.2.0
+ * Geändert: 19.12.2026 16:59
  */
 package de.fulland.hoehenfeld
 
@@ -15,7 +15,11 @@ import android.os.IBinder
 import android.os.Parcel
 import io.hammerhead.datamodels.timeseriesData.models.LightMode
 import io.hammerhead.karooext.KarooSystemService
+import io.hammerhead.karooext.models.DataType
+import io.hammerhead.karooext.models.OnStreamState
+import io.hammerhead.karooext.models.RideState
 import io.hammerhead.karooext.models.SavedDevices
+import io.hammerhead.karooext.models.StreamState
 import timber.log.Timber
 import java.util.concurrent.ConcurrentHashMap
 import java.util.concurrent.Executors
@@ -32,7 +36,11 @@ enum class Lichtlage {
 }
 
 // modi enthält nur die Leuchtarten, ausgeschaltet werden kann jedes Licht
-data class Lichtstand(val lage: Lichtlage, val modus: String? = null, val modi: List<String> = emptyList()) {
+data class Lichtstand(val lage: Lichtlage, val modus: String? = null, val modi: List<String> = emptyList(), val stufe: Lichtstufe = Lichtstufe.AUTO) {
+	// Dauerlicht, sonst die erste Leuchtart des Lichts
+	val leuchten: String?
+		get() = modi.firstOrNull { it == "STEADY4" } ?: modi.firstOrNull()
+
 	val an: Boolean
 		get() = lage == Lichtlage.DA && modus != null && modus != AUS
 
@@ -41,32 +49,21 @@ data class Lichtstand(val lage: Lichtlage, val modus: String? = null, val modi: 
 	}
 }
 
-data class Lichtmodus(val name: String, val symbol: Int) {
-	companion object {
-		fun lesen(modus: String): Lichtmodus = when (modus) {
-			Lichtstand.AUS -> Lichtmodus("Aus", R.drawable.ic_bulb_off)
-			"STEADY4" -> Lichtmodus("Dauerlicht", R.drawable.ic_bulb)
-			"STEADY5" -> Lichtmodus("Gruppe", R.drawable.ic_users_group)
-			"SLOW_FLASH" -> Lichtmodus("Nachtblinken", R.drawable.ic_moon)
-			"FAST_FLASH" -> Lichtmodus("Tagblinken", R.drawable.ic_sun)
-			"AUTO" -> Lichtmodus("Auto", R.drawable.ic_bulb)
-			else -> Lichtmodus(modus.lowercase().replace('_', ' ').replaceFirstChar { it.uppercase() }, R.drawable.ic_bulb)
-		}
-	}
-}
-
 // Schaltet das Rücklicht über den Sensordienst des Karoo.
-// Der Zugang ist nicht offiziell und besteht nur, solange eine Seite mit der Lichtanzeige zu sehen ist.
+// Der Zugang ist nicht offiziell und besteht nur, solange eine Seite das Licht anzeigt oder die Automatik läuft.
 object Licht {
 	private const val PAKET = "io.hammerhead.sensorservice"
 	private const val HALTEN_S = 20L
 	private const val SUCHE_MS = 5_000L
 	private const val NEUER_VERSUCH_MS = 60_000L
+	private const val WIEDERHOLEN_MS = 5_000L
+	private const val STUFE = "stufe"
+	private val ZIELE = (1..8).map { "FIELD_RADAR_TARGET_${it}_RANGE_ID" }
 	private val VARIA = Regex("varia|rtl|rearvue|rct", RegexOption.IGNORE_CASE)
 
 	private var context: Context? = null
 	private var karoo: KarooSystemService? = null
-	private var abo: String? = null
+	private var abos: List<String> = emptyList()
 	private var arbeiter: ScheduledExecutorService? = null
 	private var loesen: ScheduledFuture<*>? = null
 	private var gebunden = false
@@ -83,24 +80,81 @@ object Licht {
 	@Volatile
 	private var defekt = false
 
+	private val automatik = Lichtautomatik()
+	private var geschaltet = 0L
+
+	@Volatile
+	private var stufe = Lichtstufe.AUTO
+
+	@Volatile
+	private var faehrt = false
+
 	@Synchronized
 	fun starten(context: Context, karooSystem: KarooSystemService) {
 		beenden()
 		this.context = context.applicationContext
 		karoo = karooSystem
 		arbeiter = Executors.newSingleThreadScheduledExecutor()
-		abo = karooSystem.addConsumer { liste: SavedDevices ->
+		stufe = Lichtstufe.entries.getOrElse(speicher(context).getInt(STUFE, 0)) { Lichtstufe.AUTO }
+		val geraeteAbo = karooSystem.addConsumer { liste: SavedDevices ->
 			val neu = lichter(liste)
 			// Nach einer neuen Kopplung muss die Verbindung neu aufgebaut werden
 			if (neu.map { it.id } != geraete.map { it.id }) freigeben()
 			geraete = neu
 		}
+		val radarAbo = karooSystem.addConsumer(OnStreamState.StartStreaming(DataType.Type.RADAR)) { event: OnStreamState ->
+			val werte = (event.state as? StreamState.Streaming)?.dataPoint?.values
+			val auto = werte != null && ((werte[DataType.Field.RADAR_THREAT_LEVEL] ?: 0.0) > 0 || ZIELE.any { (werte[it] ?: 0.0) > 0 })
+			automatik.radar(werte != null, auto, System.currentTimeMillis())
+		}
+		abos = listOf(geraeteAbo, radarAbo)
+		arbeiter?.scheduleWithFixedDelay({ takt(System.currentTimeMillis()) }, 1, 1, TimeUnit.SECONDS)
+	}
+
+	// Jede neue Fahrt beginnt mit der Automatik
+	fun fahrt(zustand: RideState) {
+		val neu = zustand !is RideState.Idle
+		if (neu && !faehrt) automatik.start(System.currentTimeMillis())
+		if (!neu) setzen(Lichtstufe.AUTO)
+		faehrt = neu
+	}
+
+	// Auto, An, Aus und wieder von vorn
+	fun weiter(jetzt: Long) {
+		val stand = stand(jetzt).takeIf { it.lage == Lichtlage.DA } ?: return
+		val neu = stufe.naechste()
+		setzen(neu)
+		when (neu) {
+			Lichtstufe.AUTO -> automatik.start(jetzt)
+			Lichtstufe.AN -> stand.leuchten?.let(::schalten)
+			Lichtstufe.AUS -> schalten(Lichtstand.AUS)
+		}
+	}
+
+	private fun setzen(neu: Lichtstufe) {
+		stufe = neu
+		context?.let { speicher(it).edit().putInt(STUFE, neu.ordinal).apply() }
+	}
+
+	private fun takt(jetzt: Long) {
+		try {
+			if (!faehrt || stufe != Lichtstufe.AUTO) return
+			bereithalten(jetzt)
+			val stand = dienst?.staende?.values?.firstOrNull() ?: return
+			val an = automatik.sollAn(jetzt)
+			if (stand.an == an || jetzt - geschaltet in 0..WIEDERHOLEN_MS) return
+			geschaltet = jetzt
+			dienst?.schalten(if (an) stand.leuchten ?: return else Lichtstand.AUS)
+		} catch (e: RuntimeException) {
+			Timber.w("Licht: ${e.message}")
+		}
 	}
 
 	@Synchronized
 	fun beenden() {
-		abo?.let { karoo?.removeConsumer(it) }
-		abo = null
+		abos.forEach { karoo?.removeConsumer(it) }
+		abos = emptyList()
+		faehrt = false
 		freigeben()
 		arbeiter?.shutdownNow()
 		arbeiter = null
@@ -138,7 +192,9 @@ object Licht {
 		if (!gebunden) defekt = true
 	}
 
-	fun stand(jetzt: Long): Lichtstand {
+	fun stand(jetzt: Long): Lichtstand = lesen(jetzt).copy(stufe = stufe)
+
+	private fun lesen(jetzt: Long): Lichtstand {
 		val lichter = geraete
 		val gemeldet = dienst?.staende?.values?.firstOrNull()
 		return when {
@@ -154,9 +210,11 @@ object Licht {
 
 	// Ob es geklappt hat, zeigen die Taste und die Glühbirne, sobald das Licht den neuen Stand meldet
 	@Synchronized
-	fun schalten(modus: String) {
+	private fun schalten(modus: String) {
 		arbeiter?.execute { dienst?.schalten(modus) }
 	}
+
+	private fun speicher(context: Context) = context.getSharedPreferences("licht", Context.MODE_PRIVATE)
 
 	@Synchronized
 	private fun freigeben() {

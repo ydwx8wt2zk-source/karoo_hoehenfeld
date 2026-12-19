@@ -1,7 +1,7 @@
 /*
  * Datei: LichtTest.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 14:41
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 16:59
  */
 package de.fulland.hoehenfeld
 
@@ -114,8 +114,44 @@ class LichtTest {
 	@Test
 	fun ohneLicht() {
 		assertEquals(Lichtlage.FEHLT, Licht.stand(1_000).lage)
-		Licht.schalten("OFF")
-		assertEquals("Nachtblinken", Lichtmodus.lesen("SLOW_FLASH").name)
-		assertEquals("Custom mode 1", Lichtmodus.lesen("CUSTOM_MODE_1").name)
+		Licht.weiter(1_000)
+		assertEquals(Lichtstufe.AUTO, Licht.stand(1_000).stufe)
+		assertEquals(listOf(Lichtstufe.AN, Lichtstufe.AUS, Lichtstufe.AUTO), Lichtstufe.entries.map { it.naechste() })
+		assertEquals("STEADY4", Lichtstand(Lichtlage.DA, "OFF", listOf("FAST_FLASH", "STEADY4")).leuchten)
+	}
+
+	@Test
+	fun automatik() {
+		val automatik = Lichtautomatik()
+		automatik.start(0)
+		automatik.radar(sendet = true, auto = false, jetzt = 100)
+		assertTrue(automatik.sollAn(1_000))
+		assertFalse(automatik.sollAn(9_000))
+		// Ein Auto kommt, überholt und ist weg
+		automatik.radar(sendet = true, auto = true, jetzt = 60_000)
+		assertTrue(automatik.sollAn(60_500))
+		assertTrue(automatik.sollAn(90_000))
+		automatik.radar(sendet = true, auto = false, jetzt = 95_000)
+		assertTrue(automatik.sollAn(102_000))
+		assertFalse(automatik.sollAn(103_500))
+		// Fällt das Radar unterwegs aus, geht das Licht an und danach wieder aus
+		automatik.radar(sendet = false, auto = false, jetzt = 200_000)
+		assertFalse(automatik.sollAn(203_000))
+		assertTrue(automatik.sollAn(205_500))
+		automatik.radar(sendet = true, auto = false, jetzt = 210_000)
+		assertFalse(automatik.sollAn(211_000))
+	}
+
+	@Test
+	fun radarBrauchtLicht() {
+		val automatik = Lichtautomatik()
+		automatik.start(0)
+		automatik.radar(sendet = true, auto = false, jetzt = 100)
+		assertFalse(automatik.sollAn(9_000))
+		// Verstummt gleich nach dem Ausschalten: Licht bleibt für den Rest der Fahrt an
+		automatik.radar(sendet = false, auto = false, jetzt = 12_000)
+		assertTrue(automatik.sollAn(17_500))
+		automatik.radar(sendet = true, auto = false, jetzt = 18_000)
+		assertTrue(automatik.sollAn(100_000))
 	}
 }

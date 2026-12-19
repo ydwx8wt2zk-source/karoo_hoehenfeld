@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
- * Version: 1.27.0
- * Geändert: 19.12.2026 16:07
+ * Version: 1.28.0
+ * Geändert: 19.12.2026 16:59
  */
 package de.fulland.hoehenfeld
 
@@ -438,8 +438,10 @@ class SeitenAnsichtTest {
 		speichern("v3", KartenAnsicht.bauen(context, 480, 212, KartenWerte(SeitenWerte.VORSCHAU.copy(getrennt = weg), "12:05", "16:22", false), false), 480, 212)
 		val getrennteZeilen = GeraeteListe.sortieren(GeraeteDataType.VORSCHAU.map { if (it.bereich == Bereich.PULS || it.bereich == Bereich.RADAR_LICHT) it.copy(stufe = null, aktuell = false, text = SeitenAnsicht.GETRENNT, getrennt = true) else it })
 		geraeteBild("v4", getrennteZeilen, 85.0, false)
-		val varia = Lichtstand(Lichtlage.DA, "SLOW_FLASH", listOf("STEADY4", "STEADY5", "SLOW_FLASH", "FAST_FLASH"))
-		speichern("s5", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, false, schnell = SchnellStand(true, licht = varia, lichtseite = true), schnellKlicks = SchnellReceiver.klicks(context)), 480, 726)
+		val varia = Lichtstand(Lichtlage.DA, "OFF", listOf("STEADY4"), Lichtstufe.AUTO)
+		speichern("s5", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, false, schnell = SchnellStand(true, gruppe = true, sperrbar = true, wlan = Wlanlage.AN, musikLaeuft = true, licht = varia)), 480, 726)
+		speichern("s7", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, false, schnell = SchnellStand(true, gruppe = true, sperrbar = true, wlan = Wlanlage.AN, musikLaeuft = true, licht = varia.copy(modus = "STEADY4", stufe = Lichtstufe.AN))), 480, 726)
+		speichern("s8", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, false, schnell = SchnellStand(true, gruppe = true, sperrbar = true, wlan = Wlanlage.AN, musikLaeuft = true, licht = varia.copy(stufe = Lichtstufe.AUS))), 480, 726)
 		speichern("s6", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, false, schnell = SchnellStand(true, licht = Lichtstand(Lichtlage.GETRENNT))), 480, 726)
 		speichern("s3", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, false, schnell = SchnellStand(true, gruppe = true, nachrichten = true), schnellKlicks = SchnellReceiver.klicks(context)), 480, 726)
 		speichern("s4", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, true, schnell = SchnellStand(true, gruppe = true, nachrichten = true, bestaetigen = true, ziel = "Peter")), 480, 726)

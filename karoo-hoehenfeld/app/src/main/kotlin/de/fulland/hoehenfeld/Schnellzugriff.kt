@@ -1,7 +1,7 @@
 /*
  * Datei: Schnellzugriff.kt
- * Version: 1.5.0
- * Geändert: 19.12.2026 15:59
+ * Version: 1.6.0
+ * Geändert: 19.12.2026 16:59
  */
 package de.fulland.hoehenfeld
 
@@ -35,17 +35,12 @@ enum class SchnellAktion {
 	KLO,
 	GUT,
 	LICHT,
-	LICHT_1,
-	LICHT_2,
-	LICHT_3,
-	LICHT_4,
-	LICHT_AUS,
 	MUSIK,
 	TITEL,
 }
 
-// nachrichten und lichtseite zeigen eine zweite Seite, bestaetigen wartet auf das zweite Antippen beim Sturz
-data class SchnellStand(val zuhause: Boolean, val gruppe: Boolean = false, val nachrichten: Boolean = false, val bestaetigen: Boolean = false, val ziel: String? = null, val licht: Lichtstand = Lichtstand(Lichtlage.FEHLT), val lichtseite: Boolean = false, val sperrbar: Boolean = false, val wlan: Wlanlage = Wlanlage.AUS, val musikLaeuft: Boolean = false, val musikHinweis: Hinweis? = null)
+// nachrichten zeigt die zweite Seite, bestaetigen wartet auf das zweite Antippen beim Sturz
+data class SchnellStand(val zuhause: Boolean, val gruppe: Boolean = false, val nachrichten: Boolean = false, val bestaetigen: Boolean = false, val ziel: String? = null, val licht: Lichtstand = Lichtstand(Lichtlage.FEHLT), val sperrbar: Boolean = false, val wlan: Wlanlage = Wlanlage.AUS, val musikLaeuft: Boolean = false, val musikHinweis: Hinweis? = null)
 
 // Tasten für den Karoo, erreichbar durch Antippen von Tempo und Wind
 object Schnellzugriff {
@@ -63,12 +58,7 @@ object Schnellzugriff {
 	private var nachrichten = false
 
 	@Volatile
-	private var lichtseite = false
-
-	@Volatile
 	private var sturzBis = 0L
-
-	private val LICHTTASTEN = SchnellAktion.LICHT..SchnellAktion.LICHT_AUS
 
 	fun starten(karooSystem: KarooSystemService) {
 		karoo = karooSystem
@@ -82,7 +72,7 @@ object Schnellzugriff {
 	fun stand(context: Context, jetzt: Long): SchnellStand? {
 		if (jetzt >= offenBis) return null
 		val musik = Musik.takt(sichtbar = true)
-		return SchnellStand(Einstellungen.zuhause(context) != null, Gruppeneinstellung.eingerichtet(context), nachrichten, jetzt < sturzBis, Gruppe.treffpunkt(jetzt)?.name, Licht.stand(jetzt), lichtseite, Regensperre.erlaubt(context), Wlan.lage(context), musik.wiedergabe?.laeuft == true, musik.hinweis)
+		return SchnellStand(Einstellungen.zuhause(context) != null, Gruppeneinstellung.eingerichtet(context), nachrichten, jetzt < sturzBis, Gruppe.treffpunkt(jetzt)?.name, Licht.stand(jetzt), Regensperre.erlaubt(context), Wlan.lage(context), musik.wiedergabe?.laeuft == true, musik.hinweis)
 	}
 
 	private fun senden(effekt: KarooEffect) {
@@ -94,15 +84,13 @@ object Schnellzugriff {
 		val nachfragen = aktion == SchnellAktion.STURZ && jetzt >= sturzBis
 		val seiteAuf = aktion == SchnellAktion.NACHRICHT && Gruppeneinstellung.eingerichtet(context)
 		val licht = Licht.stand(jetzt)
-		val lichtwahl = aktion == SchnellAktion.LICHT && licht.lage == Lichtlage.DA && licht.modi.size > 1
 		offenBis = when {
-			aktion == SchnellAktion.OEFFNEN || nachfragen || seiteAuf || lichtwahl -> jetzt + OFFEN_MS
+			aktion == SchnellAktion.OEFFNEN || nachfragen || seiteAuf -> jetzt + OFFEN_MS
 			// Kurz offen lassen, damit die Wirkung zu sehen ist
-			aktion in LICHTTASTEN && licht.lage in listOf(Lichtlage.DA, Lichtlage.SUCHT) -> jetzt + KURZ_MS
+			aktion == SchnellAktion.LICHT && licht.lage in listOf(Lichtlage.DA, Lichtlage.SUCHT) -> jetzt + KURZ_MS
 			aktion == SchnellAktion.WLAN || aktion == SchnellAktion.MUSIK || aktion == SchnellAktion.TITEL -> jetzt + KURZ_MS
 			else -> 0
 		}
-		lichtseite = lichtwahl
 		if (offenBis > 0) Licht.bereithalten(jetzt)
 		nachrichten = nachfragen || seiteAuf
 		sturzBis = if (nachfragen) jetzt + STURZ_MS else 0
@@ -130,10 +118,7 @@ object Schnellzugriff {
 			SchnellAktion.HUNGER -> Gruppe.senden(Nachricht.HUNGER)
 			SchnellAktion.KLO -> Gruppe.senden(Nachricht.KLO)
 			SchnellAktion.GUT -> Gruppe.senden(Nachricht.GUT)
-			SchnellAktion.LICHT -> if (!lichtwahl && licht.lage == Lichtlage.DA) Licht.schalten(if (licht.an) Lichtstand.AUS else licht.modi.first())
-			SchnellAktion.LICHT_1, SchnellAktion.LICHT_2, SchnellAktion.LICHT_3, SchnellAktion.LICHT_4 ->
-				licht.modi.getOrNull(aktion.ordinal - SchnellAktion.LICHT_1.ordinal)?.let(Licht::schalten)
-			SchnellAktion.LICHT_AUS -> Licht.schalten(Lichtstand.AUS)
+			SchnellAktion.LICHT -> Licht.weiter(jetzt)
 			SchnellAktion.CENTER -> senden(PerformHardwareAction.ControlCenterComboPress)
 		}
 	}
