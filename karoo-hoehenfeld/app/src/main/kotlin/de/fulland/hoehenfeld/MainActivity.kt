@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.15.0
- * Geändert: 19.12.2026 14:29
+ * Version: 1.16.0
+ * Geändert: 19.12.2026 15:48
  */
 package de.fulland.hoehenfeld
 
@@ -13,6 +13,7 @@ import android.net.Uri
 import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
+import android.provider.Settings
 import android.view.View
 import android.widget.Button
 import android.widget.EditText
@@ -48,6 +49,7 @@ class MainActivity : Activity() {
 		schalter(R.id.abbiegeton, Einstellungen.abbiegeton(this)) { Einstellungen.abbiegetonSetzen(this, it) }
 		findViewById<Button>(R.id.spotify_knopf).setOnClickListener { spotify() }
 		findViewById<Button>(R.id.zuhause_knopf).setOnClickListener { zuhause() }
+		findViewById<Button>(R.id.sperre_knopf).setOnClickListener { sperreErlauben() }
 		gruppe()
 		karooSystem.connect()
 		anzeigen()
@@ -63,6 +65,9 @@ class MainActivity : Activity() {
 		super.onResume()
 		sensoren.run()
 		zuhauseAnzeigen()
+		val erlaubt = Regensperre.erlaubt(this)
+		findViewById<TextView>(R.id.sperre_stand).setText(if (erlaubt) R.string.sperre_an else R.string.sperre_aus)
+		findViewById<Button>(R.id.sperre_knopf).visibility = if (erlaubt) View.GONE else View.VISIBLE
 	}
 
 	override fun onPause() {
@@ -90,6 +95,14 @@ class MainActivity : Activity() {
 
 	private fun zuhauseAnzeigen() {
 		if (ortung == null) findViewById<TextView>(R.id.zuhause_stand).setText(if (Einstellungen.zuhause(this) == null) R.string.zuhause_aus else R.string.zuhause_an)
+	}
+
+	private fun sperreErlauben() {
+		try {
+			startActivity(Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION, Uri.parse("package:$packageName")))
+		} catch (e: ActivityNotFoundException) {
+			findViewById<TextView>(R.id.sperre_stand).setText(R.string.sperre_fehlt)
+		}
 	}
 
 	private fun gruppe() {

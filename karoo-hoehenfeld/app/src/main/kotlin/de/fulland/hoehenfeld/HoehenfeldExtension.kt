@@ -1,7 +1,7 @@
 /*
  * Datei: HoehenfeldExtension.kt
- * Version: 1.22.0
- * Geändert: 19.12.2026 14:41
+ * Version: 1.23.0
+ * Geändert: 19.12.2026 15:48
  */
 package de.fulland.hoehenfeld
 
@@ -17,7 +17,7 @@ import io.hammerhead.karooext.models.PlayBeepPattern
 import io.hammerhead.karooext.models.RideState
 import io.hammerhead.karooext.models.StreamState
 
-class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.21.0") {
+class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.22.0") {
 	private val karooSystem by lazy { KarooSystemService(this) }
 
 	private val akkuwarnung by lazy { Akkuwarnung(karooSystem) }
@@ -56,6 +56,8 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.21.0") {
 			Verbindungen.fahrt(zustand)
 			Schnellzugriff.fahrt(zustand)
 			Gruppe.fahrt(zustand)
+			// Nach der Fahrt soll niemand vor einem gesperrten Bildschirm stehen
+			if (zustand is RideState.Idle) Regensperre.entsperren()
 			if (zustand is RideState.Idle) Verpflegungsstand.neueFahrt(this)
 		}
 		karooSystem.wert(DataType.Type.CALORIES, DataType.Field.CALORIES, Verpflegungsstand::verbrauch)
@@ -82,6 +84,7 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.21.0") {
 		Abbiegen.beenden()
 		Gruppe.beenden()
 		Licht.beenden()
+		Regensperre.entsperren()
 		Musik.beenden()
 		karooSystem.disconnect()
 		super.onDestroy()

@@ -1,7 +1,7 @@
 /*
  * Datei: Schnellzugriff.kt
- * Version: 1.3.0
- * Geändert: 19.12.2026 14:41
+ * Version: 1.4.0
+ * Geändert: 19.12.2026 15:48
  */
 package de.fulland.hoehenfeld
 
@@ -12,7 +12,6 @@ import android.content.Intent
 import io.hammerhead.karooext.KarooSystemService
 import io.hammerhead.karooext.models.KarooEffect
 import io.hammerhead.karooext.models.LaunchPinDrop
-import io.hammerhead.karooext.models.MarkLap
 import io.hammerhead.karooext.models.PauseRide
 import io.hammerhead.karooext.models.PerformHardwareAction
 import io.hammerhead.karooext.models.ResumeRide
@@ -24,7 +23,7 @@ import io.hammerhead.karooext.models.TurnScreenOff
 enum class SchnellAktion {
 	OEFFNEN,
 	SCHLIESSEN,
-	RUNDE,
+	SPERRE,
 	PAUSE,
 	KARTE,
 	HAUSE,
@@ -47,7 +46,7 @@ enum class SchnellAktion {
 }
 
 // nachrichten und lichtseite zeigen eine zweite Seite, bestaetigen wartet auf das zweite Antippen beim Sturz
-data class SchnellStand(val pausiert: Boolean, val zuhause: Boolean, val gruppe: Boolean = false, val nachrichten: Boolean = false, val bestaetigen: Boolean = false, val ziel: String? = null, val licht: Lichtstand = Lichtstand(Lichtlage.FEHLT), val lichtseite: Boolean = false)
+data class SchnellStand(val pausiert: Boolean, val zuhause: Boolean, val gruppe: Boolean = false, val nachrichten: Boolean = false, val bestaetigen: Boolean = false, val ziel: String? = null, val licht: Lichtstand = Lichtstand(Lichtlage.FEHLT), val lichtseite: Boolean = false, val sperrbar: Boolean = false)
 
 // Tasten für den Karoo, erreichbar durch Antippen von Tempo und Wind
 object Schnellzugriff {
@@ -88,7 +87,7 @@ object Schnellzugriff {
 	// Schließt sich von selbst, damit die Fahrdaten nicht lange verdeckt bleiben
 	fun stand(context: Context, jetzt: Long): SchnellStand? {
 		if (jetzt >= offenBis) return null
-		return SchnellStand((fahrt as? RideState.Paused)?.auto == false, Einstellungen.zuhause(context) != null, Gruppeneinstellung.eingerichtet(context), nachrichten, jetzt < sturzBis, Gruppe.treffpunkt(jetzt)?.name, Licht.stand(jetzt), lichtseite)
+		return SchnellStand((fahrt as? RideState.Paused)?.auto == false, Einstellungen.zuhause(context) != null, Gruppeneinstellung.eingerichtet(context), nachrichten, jetzt < sturzBis, Gruppe.treffpunkt(jetzt)?.name, Licht.stand(jetzt), lichtseite, Regensperre.erlaubt(context))
 	}
 
 	private fun senden(effekt: KarooEffect) {
@@ -113,7 +112,7 @@ object Schnellzugriff {
 		sturzBis = if (nachfragen) jetzt + STURZ_MS else 0
 		when (aktion) {
 			SchnellAktion.OEFFNEN, SchnellAktion.SCHLIESSEN -> Unit
-			SchnellAktion.RUNDE -> senden(MarkLap)
+			SchnellAktion.SPERRE -> if (Regensperre.erlaubt(context)) Regensperre.sperren(context) else app(context)
 			SchnellAktion.PAUSE -> when ((fahrt as? RideState.Paused)?.auto) {
 				false -> senden(ResumeRide)
 				true -> Unit

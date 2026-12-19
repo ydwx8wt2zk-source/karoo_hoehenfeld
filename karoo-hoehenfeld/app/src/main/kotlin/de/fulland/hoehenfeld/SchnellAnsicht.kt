@@ -1,7 +1,7 @@
 /*
  * Datei: SchnellAnsicht.kt
- * Version: 1.3.0
- * Geändert: 19.12.2026 14:41
+ * Version: 1.4.0
+ * Geändert: 19.12.2026 15:48
  */
 package de.fulland.hoehenfeld
 
@@ -134,14 +134,14 @@ object SchnellAnsicht {
 			else -> SeitenFarben.normal(nacht).copy(schrift = SeitenFarben.grau(nacht))
 		}
 		return listOf(
-			Taste(SchnellAktion.RUNDE, R.id.schnell_runde, R.id.schnell_runde_symbol, R.id.schnell_runde_text, R.id.schnell_runde_zusatz, "Runde"),
+			Taste(SchnellAktion.CENTER, R.id.schnell_center, R.id.schnell_center_symbol, R.id.schnell_center_text, R.id.schnell_center_zusatz, "Control Center"),
 			Taste(SchnellAktion.PAUSE, R.id.schnell_pause, R.id.schnell_pause_symbol, R.id.schnell_pause_text, R.id.schnell_pause_zusatz, if (stand.pausiert) "Weiter" else "Pause", farbe = if (stand.pausiert) SeitenFarben.GRUEN else SeitenFarben.ORANGE),
 			Taste(SchnellAktion.KARTE, R.id.schnell_karte, R.id.schnell_karte_symbol, R.id.schnell_karte_text, R.id.schnell_karte_zusatz, "Karte"),
 			Taste(SchnellAktion.HAUSE, R.id.schnell_hause, R.id.schnell_hause_symbol, R.id.schnell_hause_text, R.id.schnell_hause_zusatz, "Nach Hause", if (stand.zuhause) "" else "nicht gesetzt"),
 			Taste(SchnellAktion.BILDSCHIRM, R.id.schnell_bildschirm, R.id.schnell_bildschirm_symbol, R.id.schnell_bildschirm_text, R.id.schnell_bildschirm_zusatz, "Bildschirm aus"),
 			Taste(SchnellAktion.NACHRICHT, R.id.schnell_nachricht, R.id.schnell_nachricht_symbol, R.id.schnell_nachricht_text, R.id.schnell_nachricht_zusatz, "Nachricht", if (stand.gruppe) "" else "nicht eingerichtet", SeitenFarben.BLAU),
 			Taste(SchnellAktion.LICHT, R.id.schnell_licht, R.id.schnell_licht_symbol, R.id.schnell_licht_text, R.id.schnell_licht_zusatz, "Rücklicht", licht(stand.licht), lichtfarbe),
-			Taste(SchnellAktion.CENTER, R.id.schnell_center, R.id.schnell_center_symbol, R.id.schnell_center_text, R.id.schnell_center_zusatz, "Control Center"),
+			Taste(SchnellAktion.SPERRE, R.id.schnell_sperre, R.id.schnell_sperre_symbol, R.id.schnell_sperre_text, R.id.schnell_sperre_zusatz, "Regensperre", if (stand.sperrbar) "" else "nicht erlaubt"),
 		)
 	}
 

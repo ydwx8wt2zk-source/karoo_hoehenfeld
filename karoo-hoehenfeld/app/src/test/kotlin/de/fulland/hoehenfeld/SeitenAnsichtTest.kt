@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
- * Version: 1.24.0
- * Geändert: 19.12.2026 14:41
+ * Version: 1.25.0
+ * Geändert: 19.12.2026 15:48
  */
 package de.fulland.hoehenfeld
 
@@ -279,7 +279,7 @@ class SeitenAnsichtTest {
 		assertEquals(SchnellStand(false, false), Schnellzugriff.stand(context, 2_000))
 		assertNull(Schnellzugriff.stand(context, 16_500))
 		Schnellzugriff.aktion(context, SchnellAktion.OEFFNEN, 20_000)
-		Schnellzugriff.aktion(context, SchnellAktion.RUNDE, 21_000)
+		Schnellzugriff.aktion(context, SchnellAktion.KARTE, 21_000)
 		assertNull(Schnellzugriff.stand(context, 21_500))
 		Einstellungen.zuhauseSetzen(context, 51.9, 8.4)
 		assertEquals(51.9 to 8.4, Einstellungen.zuhause(context))
@@ -425,7 +425,7 @@ class SeitenAnsichtTest {
 		val essen = SeitenWerte.VORSCHAU.copy(pause = Verpflegung.naechste(1_500_000.0, 15, 45, trinkStart = 1_400, essEnergie = 380))
 		speichern("b4", SeitenAnsicht.bauen(context, 480, 726, essen, false, anstieg = lage), 480, 726)
 		speichern("b5", SeitenAnsicht.bauen(context, 480, 726, abfahrt, true, anstieg = lage.copy(sekunden = 4_980, stelle = 2, hoehenmeter = 1_240)), 480, 726)
-		speichern("s1", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, false, schnell = SchnellStand(false, true, gruppe = true, licht = Lichtstand(Lichtlage.DA, "STEADY4", listOf("STEADY4"))), schnellKlicks = SchnellReceiver.klicks(context)), 480, 726)
+		speichern("s1", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, false, schnell = SchnellStand(false, true, gruppe = true, sperrbar = true, licht = Lichtstand(Lichtlage.DA, "STEADY4", listOf("STEADY4"))), schnellKlicks = SchnellReceiver.klicks(context)), 480, 726)
 		speichern("s2", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, true, schnell = SchnellStand(true, false, licht = Lichtstand(Lichtlage.DA, "OFF", listOf("STEADY4")))), 480, 726)
 		val weg = setOf(Bereich.PULS, Bereich.RADAR_LICHT, Bereich.SCHALTUNG)
 		speichern("v1", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU.copy(puls = null, gang = null, getrennt = weg), false), 480, 726)

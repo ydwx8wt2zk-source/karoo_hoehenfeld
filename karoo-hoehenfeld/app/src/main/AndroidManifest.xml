@@ -1,12 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: AndroidManifest.xml
-	Version: 1.11.0
-	Geändert: 19.12.2026 14:41
+	Version: 1.12.0
+	Geändert: 19.12.2026 15:48
 -->
 <manifest
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:tools="http://schemas.android.com/tools">
+
+	<uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
 
 	<queries>
 		<package android:name="io.hammerhead.sensorservice" />
