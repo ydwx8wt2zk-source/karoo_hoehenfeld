@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: extension_info.xml
-	Version: 1.1.0
-	Geändert: 19.12.2026 07:43
+	Version: 1.2.0
+	Geändert: 19.12.2026 08:46
 -->
 <ExtensionInfo
 	displayName="@string/app_name"
@@ -21,4 +21,10 @@
 		graphical="true"
 		icon="@drawable/ic_gauge"
 		typeId="komplettseite" />
+	<DataType
+		description="@string/axs_description"
+		displayName="@string/axs_name"
+		graphical="true"
+		icon="@drawable/ic_settings_bolt"
+		typeId="axs-akkus" />
 </ExtensionInfo>

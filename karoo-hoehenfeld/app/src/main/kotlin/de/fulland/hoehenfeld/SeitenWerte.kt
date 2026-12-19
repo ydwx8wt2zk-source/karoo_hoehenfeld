@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenWerte.kt
- * Version: 1.2.0
- * Geändert: 19.12.2026 08:13
+ * Version: 1.3.0
+ * Geändert: 19.12.2026 08:46
  */
 package de.fulland.hoehenfeld
 
@@ -44,8 +44,8 @@ data class SeitenWerte(
 	val maximum: Double? = null,
 	val temperatur: Double? = null,
 	val gang: Double? = null,
-	val schaltwerkAkku: Double? = null,
-	val radarAkku: Double? = null,
+	val axsTeile: List<AkkuTeil> = emptyList(),
+	val radarAkku: Akkustufe? = null,
 	val fahrzeit: Double? = null,
 	val trinkMinuten: Int = 0,
 	val essMinuten: Int = 0,
@@ -58,6 +58,10 @@ data class SeitenWerte(
 			val meter = strecke?.takeIf { it >= 1000 } ?: return null
 			return anstieg?.let { (it / (meter / 1000) * 10).roundToLong() / 10.0 }
 		}
+
+	// Das Bauteil mit dem niedrigsten Akkustand
+	val axsSchwaechstes: AkkuTeil?
+		get() = axsTeile.maxByOrNull { it.stufe.ordinal }
 
 	companion object {
 		// Beispielwerte für die Seitenbearbeitung auf dem Karoo
@@ -82,8 +86,8 @@ data class SeitenWerte(
 			maximum = 48.3 / 3.6,
 			temperatur = 19.0,
 			gang = 8.0,
-			schaltwerkAkku = 1.0,
-			radarAkku = 0.0,
+			axsTeile = AxsDataType.VORSCHAU.filter { it.stufe <= Akkustufe.OK },
+			radarAkku = Akkustufe.VOLL,
 			fahrzeit = 5_639_000.0,
 			trinkMinuten = 15,
 			essMinuten = 45,

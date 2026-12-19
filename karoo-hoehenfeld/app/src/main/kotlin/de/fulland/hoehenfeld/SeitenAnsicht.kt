@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsicht.kt
- * Version: 1.2.0
- * Geändert: 19.12.2026 08:13
+ * Version: 1.3.0
+ * Geändert: 19.12.2026 08:46
  */
 package de.fulland.hoehenfeld
 
@@ -52,8 +52,8 @@ object SeitenAnsicht {
 		views.setImageViewResource(R.id.icon_pause, if (pause?.essen == true) R.drawable.ic_apple else R.drawable.ic_bottle)
 
 		val akkus = mapOf(
-			R.id.icon_schaltwerk to Akkustufe.ausStatus(werte.schaltwerkAkku),
-			R.id.icon_radar to Akkustufe.ausStatus(werte.radarAkku),
+			R.id.icon_schaltwerk to werte.axsSchwaechstes?.stufe,
+			R.id.icon_radar to werte.radarAkku,
 		)
 		for ((icon, stufe) in akkus) {
 			views.setImageViewResource(icon, stufe?.symbol ?: R.drawable.ic_akku_0)
@@ -105,9 +105,15 @@ object SeitenAnsicht {
 			Zelle(R.id.zelle_climb, R.id.icon_climb, R.id.titel_climb, R.id.wert_climb, null, context.getString(R.string.titel_climb), Format.dezimal(w.climbIndex), null, SeitenFarben.climbIndex(w.climbIndex), 108f, 17f, 46f),
 			Zelle(R.id.zelle_pause, R.id.icon_pause, R.id.titel_pause, R.id.wert_pause, null, pause?.titel ?: "Trinken", pause?.text ?: Format.LEER, null, SeitenFarben.pause(pause), 108f, 17f, 46f),
 			Zelle(R.id.zelle_gang, R.id.icon_gang, R.id.titel_gang, R.id.wert_gang, null, context.getString(R.string.titel_gang), Format.ganz(w.gang?.takeIf { it > 0 }), null, null, 108f, 17f, 46f),
-			Zelle(R.id.zelle_schaltwerk, R.id.icon_schaltwerk, R.id.titel_schaltwerk, R.id.wert_schaltwerk, null, context.getString(R.string.titel_schaltwerk), akkus[R.id.icon_schaltwerk]?.text ?: Format.LEER, null, null, 108f, 17f, 18f),
+			Zelle(R.id.zelle_schaltwerk, R.id.icon_schaltwerk, R.id.titel_schaltwerk, R.id.wert_schaltwerk, null, context.getString(R.string.titel_schaltwerk), axsText(w.axsSchwaechstes), null, null, 108f, 17f, 18f),
 			Zelle(R.id.zelle_radar, R.id.icon_radar, R.id.titel_radar, R.id.wert_radar, null, context.getString(R.string.titel_radar), akkus[R.id.icon_radar]?.text ?: Format.LEER, null, null, 108f, 17f, 18f),
 		)
+	}
+
+	private fun axsText(teil: AkkuTeil?): String = when {
+		teil == null -> Format.LEER
+		teil.stufe <= Akkustufe.OK -> "Alle gut"
+		else -> teil.kurzname ?: teil.stufe.text
 	}
 
 	private fun passendeGroesse(text: String, groesse: Float, maxBreite: Float, stil: Int): Float {

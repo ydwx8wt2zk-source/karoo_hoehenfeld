@@ -1,7 +1,7 @@
 /*
  * Datei: KomplettseiteDataType.kt
- * Version: 1.2.0
- * Geändert: 19.12.2026 08:13
+ * Version: 1.3.0
+ * Geändert: 19.12.2026 08:46
  */
 package de.fulland.hoehenfeld
 
@@ -32,6 +32,12 @@ class KomplettseiteDataType(
 		var werte = start
 			private set
 
+		@Volatile
+		var geraete: List<AkkuGeraet> = emptyList()
+
+		@Volatile
+		var schaltwerk: Akkustufe? = null
+
 		@Synchronized
 		fun aendern(aenderung: SeitenWerte.() -> SeitenWerte) {
 			werte = werte.aenderung()
@@ -52,7 +58,10 @@ class KomplettseiteDataType(
 				val werte = if (config.preview) {
 					speicher.werte
 				} else {
+					val jetzt = System.currentTimeMillis()
 					speicher.werte.copy(
+						axsTeile = AkkuTeile.mitSchaltwerk(AkkuTeile.axs(speicher.geraete, jetzt), speicher.schaltwerk),
+						radarAkku = AkkuTeile.radar(speicher.geraete, jetzt),
 						trinkMinuten = Einstellungen.trinkMinuten(context),
 						essMinuten = Einstellungen.essMinuten(context),
 					)
@@ -95,23 +104,14 @@ class KomplettseiteDataType(
 			wert(DataType.Type.SHIFTING_REAR_GEAR, DataType.Field.SHIFTING_REAR_GEAR) { speicher.aendern { copy(gang = it) } },
 			wert(DataType.Type.ELAPSED_TIME, DataType.Field.ELAPSED_TIME) { speicher.aendern { copy(fahrzeit = it) } },
 			daten(DataType.Type.SHIFTING_BATTERY) { punkt ->
-				val status = punkt?.values?.let {
-					it[DataType.Field.SHIFTING_BATTERY_STATUS_REAR_DERAILLEUR] ?: it[DataType.Field.SHIFTING_BATTERY_STATUS]
-				}
-				speicher.aendern { copy(schaltwerkAkku = status) }
+				speicher.schaltwerk = Akkustufe.ausStatus(punkt?.values?.get(DataType.Field.SHIFTING_BATTERY_STATUS_REAR_DERAILLEUR))
 			},
 			// Headwind meldet Fehler als negative Richtung
 			headwind("headwind") { speicher.aendern { copy(windrichtung = it?.takeIf { grad -> grad >= 0 }) } },
 			headwind("headwindSpeed") { speicher.aendern { copy(gegenwind = it) } },
 			headwind("windSpeed") { speicher.aendern { copy(wind = it) } },
 			headwind("windGusts") { speicher.aendern { copy(boeen = it) } },
-			// Letzter gemeldeter Akkustand des gekoppelten Radars
-			karooSystem.addConsumer { geraete: SavedDevices ->
-				val radar = geraete.devices
-					.filter { it.enabled && it.details.lastBattery != null && it.supportedDataTypes.any { typ -> "RADAR" in typ } }
-					.maxByOrNull { it.details.lastBatteryUpdate ?: 0L }
-				speicher.aendern { copy(radarAkku = radar?.details?.lastBattery?.ordinal?.toDouble()) }
-			},
+			karooSystem.addConsumer { geraete: SavedDevices -> speicher.geraete = AkkuTeile.lesen(geraete) },
 			karooSystem.addConsumer { profil: UserProfile ->
 				speicher.aendern {
 					copy(
