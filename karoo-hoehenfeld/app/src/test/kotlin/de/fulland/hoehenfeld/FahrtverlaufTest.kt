@@ -1,7 +1,7 @@
 /*
  * Datei: FahrtverlaufTest.kt
  * Version: 1.1.0
- * Geändert: 19.12.2026 18:53
+ * Geändert: 19.12.2026 18:56
  */
 package de.fulland.hoehenfeld
 
@@ -25,14 +25,14 @@ class FahrtverlaufTest {
 	@Test
 	fun tempoverlauf() {
 		val tempo = Tempoverlauf()
-		repeat(14) { tempo.zaehlen(20.0) }
-		assertEquals(emptyList<Int>(), tempo.punkte())
-		tempo.zaehlen(35.0)
-		assertEquals(listOf(21), tempo.punkte())
-		repeat(15 * 50) { tempo.zaehlen(30.0) }
-		assertEquals(List(40) { 30 }, tempo.punkte())
+		repeat(14) { tempo.zaehlen(20.0, null) }
+		assertEquals(emptyList<Verlaufspunkt>(), tempo.punkte())
+		tempo.zaehlen(35.0, 81.6)
+		assertEquals(listOf(Verlaufspunkt(21, 82)), tempo.punkte())
+		repeat(15 * 50) { tempo.zaehlen(30.0, 90.0) }
+		assertEquals(List(40) { Verlaufspunkt(30, 90) }, tempo.punkte())
 		tempo.loeschen()
-		assertEquals(emptyList<Int>(), tempo.punkte())
+		assertEquals(emptyList<Verlaufspunkt>(), tempo.punkte())
 	}
 
 	@Test

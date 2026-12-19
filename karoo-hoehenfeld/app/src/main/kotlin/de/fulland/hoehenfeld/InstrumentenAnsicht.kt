@@ -1,7 +1,7 @@
 /*
  * Datei: InstrumentenAnsicht.kt
  * Version: 1.1.0
- * Geändert: 19.12.2026 18:53
+ * Geändert: 19.12.2026 18:56
  */
 package de.fulland.hoehenfeld
 
@@ -23,11 +23,11 @@ import kotlin.math.min
 import kotlin.math.roundToInt
 import kotlin.math.sin
 
-// tempo sind km/h der letzten zehn Minuten, regen ist die Stärke von 0 bis 3 für je fünf Minuten
-data class Instrumente(val zonenzeit: List<Int> = emptyList(), val hoehenbild: Hoehenbild? = null, val tempo: List<Int> = emptyList(), val regen: List<Int>? = null) {
+// verlauf sind die letzten zehn Minuten, regen ist die Stärke von 0 bis 3 für je fünf Minuten
+data class Instrumente(val zonenzeit: List<Int> = emptyList(), val hoehenbild: Hoehenbild? = null, val verlauf: List<Verlaufspunkt> = emptyList(), val regen: List<Int>? = null) {
 	companion object {
-		val VORSCHAU = Instrumente(listOf(12, 44, 36, 9, 3), Hoehenbild(listOf(120, 124, 131, 128, 135, 146, 142, 148, 155, 168, 160, 152, 157, 149, 140), 0.5f), TEMPO, listOf(0, 0, 0, 0, 0, 0, 1, 2, 3, 2, 1, 0))
-		private val TEMPO get() = listOf(24, 23, 22, 21, 23, 25, 26, 25, 25, 24, 23, 22, 24, 25, 27, 28, 27, 26, 27, 28, 30, 29, 29, 28, 27, 29, 30, 29, 30, 31, 32, 31, 31, 30, 29, 28, 30, 31, 29, 28)
+		val VORSCHAU = Instrumente(listOf(12, 44, 36, 9, 3), Hoehenbild(listOf(120, 124, 131, 128, 135, 146, 142, 148, 155, 168, 160, 152, 157, 149, 140), 0.5f), verlauf(), listOf(0, 0, 0, 0, 0, 0, 1, 2, 3, 2, 1, 0))
+		private fun verlauf() = listOf(24, 23, 22, 21, 23, 25, 26, 25, 25, 24, 23, 22, 24, 25, 27, 28, 27, 26, 27, 28, 30, 29, 29, 28, 27, 29, 30, 29, 30, 31, 32, 31, 31, 30, 29, 28, 30, 31, 29, 28).mapIndexed { index, kmh -> Verlaufspunkt(kmh, (135 + 14 * sin(index / 5.0) + index * 0.4).roundToInt()) }
 	}
 }
 
@@ -54,8 +54,8 @@ object InstrumentenAnsicht {
 		val gruen = SeitenFarben.akkuSymbol(Akkustufe.VOLL, nacht)
 		val paint = Paint(Paint.ANTI_ALIAS_FLAG)
 
-		fun bild(breite: Float, hoehe: Float, hintergrund: Int = normal.hintergrund, art: Bitmap.Config = Bitmap.Config.RGB_565, schaerfe: Float = 1f, malen: Canvas.() -> Unit): Bitmap {
-			val bitmap = Bitmap.createBitmap((breite * faktor * schaerfe).roundToInt().coerceAtLeast(1), (hoehe * faktor * schaerfe).roundToInt().coerceAtLeast(1), art)
+		fun bild(breite: Float, hoehe: Float, hintergrund: Int = normal.hintergrund, art: Bitmap.Config = Bitmap.Config.RGB_565, malen: Canvas.() -> Unit): Bitmap {
+			val bitmap = Bitmap.createBitmap((breite * faktor).roundToInt().coerceAtLeast(1), (hoehe * faktor).roundToInt().coerceAtLeast(1), art)
 			Canvas(bitmap).apply {
 				drawColor(hintergrund)
 				scale(bitmap.width / breite, bitmap.height / hoehe)
@@ -140,35 +140,14 @@ object InstrumentenAnsicht {
 		val farbe = SeitenFarben.wind(w.gegenwind?.roundToInt()) ?: stil.normal
 		setInt(R.id.r_kopf, "setBackgroundColor", farbe.hintergrund)
 		schrift(R.id.r_tempo, Format.dezimal(w.geschwindigkeit?.times(3.6)), 126f, farbe.schrift, stil, 318f)
-		setImageViewBitmap(R.id.r_verlauf, tempoverlauf(stil, instrumente.tempo, farbe.schrift, if (instrumente.regen == null) 130f else 114f))
+		setImageViewBitmap(R.id.r_verlauf, hintergrund(stil, w, instrumente))
+		setInt(R.id.r_verlauf, "setColorFilter", farbe.schrift)
 		setViewVisibility(R.id.r_regen, if (instrumente.regen == null) View.GONE else View.VISIBLE)
 		instrumente.regen?.let { setImageViewBitmap(R.id.r_regen, regenstreifen(stil, it, farbe)) }
 		schrift(R.id.r_wind, Windkopf.windText(w), 30f, farbe.schrift, stil, 260f)
 		val staerke = w.wind?.let { "${it.roundToInt()}" + (w.boeen?.let { boeen -> "/${boeen.roundToInt()}" } ?: "") }
 		wetter(R.id.r_staerke_icon, R.id.r_staerke, staerke, farbe, stil)
 		wetter(R.id.r_grad_icon, R.id.r_grad, w.temperatur?.let { "${Format.ganz(it)}°" }, farbe, stil)
-		// Pfeil im Kompassring, oben bedeutet Rückenwind
-		setImageViewBitmap(
-			R.id.r_ring,
-			with(stil) {
-				bild(112f, 112f, Color.TRANSPARENT, Bitmap.Config.ARGB_8888) {
-					paint.style = Paint.Style.STROKE
-					paint.color = farbe.schrift
-					paint.alpha = 0x73
-					paint.strokeWidth = 4f
-					drawCircle(56f, 56f, 50f, paint)
-					paint.alpha = 0xFF
-					for (grad in 0 until 360 step 45) {
-						save()
-						rotate(grad.toFloat(), 56f, 56f)
-						paint.strokeWidth = if (grad % 90 == 0) 5f else 3f
-						drawLine(56f, 1f, 56f, 13f, paint)
-						restore()
-					}
-					w.windrichtung?.let { Windkopf.pfeil(this, farbe, 56f, 56f, 84f, it.toFloat()) }
-				}
-			},
-		)
 	}
 
 	private fun RemoteViews.wetter(icon: Int, id: Int, text: String?, farbe: Farbe, stil: Stil) {
@@ -179,30 +158,72 @@ object InstrumentenAnsicht {
 		schrift(id, text.orEmpty(), 23f, farbe.schrift, stil, 80f, fett = false)
 	}
 
-	// Blasse Fläche hinter dem Tempo, rechts ist jetzt. Halbe Auflösung genügt und hält die Übertragung klein.
-	private fun tempoverlauf(stil: Stil, tempo: List<Int>, farbe: Int, boden: Float): Bitmap = stil.bild(480f, 130f, Color.TRANSPARENT, Bitmap.Config.ARGB_8888, 0.5f) {
-		if (tempo.size >= 2) {
-			val unten = tempo.min()
-			val spanne = maxOf(tempo.max() - unten, 8)
-			val schritt = 480f / (Tempoverlauf.PUNKTE - 1)
-			val links = 480f - (tempo.size - 1) * schritt
-			val form = Path().apply {
-				moveTo(links, boden)
-				tempo.forEachIndexed { index, wert -> lineTo(links + index * schritt, boden - 25f - 50f * (wert - unten) / spanne) }
-				lineTo(480f, boden)
-				close()
-			}
-			stil.paint.style = Paint.Style.FILL
-			stil.paint.color = farbe
-			stil.paint.alpha = if (farbe == Color.WHITE) 0x36 else 0x22
-			drawPath(form, stil.paint)
-			stil.paint.alpha = 0xFF
+	// Tempofläche, Höhenlinie und Windring liegen hinter der Zahl. Das Bild enthält nur die Deckkraft, die Farbe kommt erst beim Anzeigen dazu, so bleibt es klein.
+	private fun hintergrund(stil: Stil, w: SeitenWerte, instrumente: Instrumente): Bitmap = stil.bild(480f, 130f, Color.TRANSPARENT, Bitmap.Config.ALPHA_8) {
+		val boden = if (instrumente.regen == null) 130f else 114f
+		val paint = stil.paint
+		paint.color = Color.BLACK
+		verlauf(instrumente.verlauf, boden, paint)
+
+		// Kompassring, oben bedeutet Rückenwind
+		save()
+		translate(402f, boden / 2)
+		paint.style = Paint.Style.STROKE
+		paint.alpha = 0x73
+		paint.strokeWidth = 4f
+		drawCircle(0f, 0f, 51f, paint)
+		paint.alpha = 0xFF
+		for (grad in 0 until 360 step 45) {
+			save()
+			rotate(grad.toFloat())
+			paint.strokeWidth = if (grad % 90 == 0) 5f else 3f
+			drawLine(0f, -56f, 0f, -44f, paint)
+			restore()
 		}
+		w.windrichtung?.let { Windkopf.pfeil(this, Farbe(0, Color.BLACK), 0f, 0f, 86f, it.toFloat()) }
+		restore()
+	}
+
+	// Rechts ist jetzt. Fläche ist das Tempo, Linie die gefahrene Höhe.
+	private fun Canvas.verlauf(punkte: List<Verlaufspunkt>, boden: Float, paint: Paint) {
+		if (punkte.size < 2) return
+		val schritt = 480f / (Tempoverlauf.PUNKTE - 1)
+		val links = 480f - (punkte.size - 1) * schritt
+		val tempo = punkte.map { it.kmh }
+		val langsam = tempo.min()
+		val spanne = maxOf(tempo.max() - langsam, 8)
+		val flaeche = Path().apply {
+			moveTo(links, boden)
+			tempo.forEachIndexed { index, wert -> lineTo(links + index * schritt, boden - 25f - 45f * (wert - langsam) / spanne) }
+			lineTo(480f, boden)
+			close()
+		}
+		paint.style = Paint.Style.FILL
+		paint.alpha = 0x2E
+		drawPath(flaeche, paint)
+
+		val hoehen = punkte.mapNotNull { it.hoehe }
+		if (hoehen.size < 2) return
+		val tief = hoehen.min()
+		// Flache Strecken bleiben eine ruhige Linie
+		val unterschied = maxOf(hoehen.max() - tief, 20)
+		val linie = Path()
+		punkte.forEachIndexed { index, punkt ->
+			val hoehe = punkt.hoehe ?: return@forEachIndexed
+			val x = links + index * schritt
+			val y = boden - 12f - 88f * (hoehe - tief) / unterschied
+			if (linie.isEmpty) linie.moveTo(x, y) else linie.lineTo(x, y)
+		}
+		paint.style = Paint.Style.STROKE
+		paint.strokeWidth = 2.5f
+		paint.strokeJoin = Paint.Join.ROUND
+		paint.alpha = 0xB0
+		drawPath(linie, paint)
 	}
 
 	// Zwölf Kästchen für je fünf Minuten, je kräftiger das Blau, desto stärker der Regen
 	private fun regenstreifen(stil: Stil, regen: List<Int>, farbe: Farbe): Bitmap = with(stil) {
-		bild(444f, 20f, Color.TRANSPARENT, Bitmap.Config.ARGB_8888) {
+		bild(444f, 20f, farbe.hintergrund) {
 			Windkopf.symbol(context, this, R.drawable.ic_cloud_rain, Farbe(0, farbe.schrift), 10f, 10f, 20f)
 			val blau = if (farbe.hintergrund == Color.BLACK) REGEN_DUNKEL else REGEN
 			val leer = Color.argb(0x38, Color.red(farbe.schrift), Color.green(farbe.schrift), Color.blue(farbe.schrift))

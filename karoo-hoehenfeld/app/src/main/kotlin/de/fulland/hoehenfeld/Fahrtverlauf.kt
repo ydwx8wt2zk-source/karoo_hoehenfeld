@@ -1,7 +1,7 @@
 /*
  * Datei: Fahrtverlauf.kt
  * Version: 1.1.0
- * Geändert: 19.12.2026 18:53
+ * Geändert: 19.12.2026 18:56
  */
 package de.fulland.hoehenfeld
 
@@ -85,7 +85,7 @@ object Fahrtverlauf {
 
 	fun zonenzeit(): List<Int> = zeiten.minuten()
 
-	fun tempo(): List<Int> = tempo.punkte()
+	fun tempo(): List<Verlaufspunkt> = tempo.punkte()
 
 	// Letzte zehn Kilometer, die eigene Stelle ist der rechte Rand
 	@Synchronized
@@ -93,7 +93,7 @@ object Fahrtverlauf {
 
 	private fun takt() {
 		if (!faehrt) return
-		geschwindigkeit?.let { tempo.zaehlen(it * 3.6) }
+		geschwindigkeit?.let { tempo.zaehlen(it * 3.6, hoehe) }
 		if (zeiten.zaehlen(watt, zonen) % 30 == 0) sichern()
 	}
 
@@ -118,26 +118,28 @@ object Fahrtverlauf {
 	private const val PUNKTE = 40
 }
 
-// Tempo der letzten zehn Minuten in km/h, ein Punkt ist das Mittel aus 15 Sekunden. Pausen zählen nicht mit.
+data class Verlaufspunkt(val kmh: Int, val hoehe: Int?)
+
+// Tempo und Höhe der letzten zehn Minuten, ein Punkt ist das mittlere Tempo aus 15 Sekunden. Pausen zählen nicht mit.
 class Tempoverlauf {
-	private val punkte = ArrayDeque<Int>()
+	private val punkte = ArrayDeque<Verlaufspunkt>()
 	private var summe = 0.0
 	private var anzahl = 0
 
 	// Einmal pro Sekunde aufrufen
 	@Synchronized
-	fun zaehlen(kmh: Double) {
+	fun zaehlen(kmh: Double, hoehe: Double?) {
 		if (!kmh.isFinite()) return
 		summe += kmh
 		if (++anzahl < SEKUNDEN) return
-		punkte += (summe / anzahl).roundToInt()
+		punkte += Verlaufspunkt((summe / anzahl).roundToInt(), hoehe?.takeIf { it.isFinite() }?.roundToInt())
 		while (punkte.size > PUNKTE) punkte.removeFirst()
 		summe = 0.0
 		anzahl = 0
 	}
 
 	@Synchronized
-	fun punkte(): List<Int> = punkte.toList()
+	fun punkte(): List<Verlaufspunkt> = punkte.toList()
 
 	@Synchronized
 	fun loeschen() {

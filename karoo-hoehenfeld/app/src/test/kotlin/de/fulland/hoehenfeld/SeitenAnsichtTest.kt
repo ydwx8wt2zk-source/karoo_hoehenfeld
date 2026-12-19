@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
  * Version: 1.31.0
- * Geändert: 19.12.2026 18:53
+ * Geändert: 19.12.2026 18:56
  */
 package de.fulland.hoehenfeld
 
@@ -442,7 +442,7 @@ class SeitenAnsichtTest {
 		rund("u1", SeitenWerte.VORSCHAU, false)
 		rund("u2", SeitenWerte.VORSCHAU.copy(steigung = 8.4, watt = 312.0, puls = 168.0, kadenz = 71.0, gegenwind = 9.0, windrichtung = 160.0, geschwindigkeit = 4.5, strecke = 142_600.0, restStrecke = 112_300.0, lichtAn = false), true)
 		rund("u3", SeitenWerte(), false, Instrumente())
-		rund("u4", SeitenWerte.VORSCHAU.copy(restStrecke = null, restAnstieg = null, steigung = -5.0, kadenz = null, getrennt = setOf(Bereich.LEISTUNG, Bereich.SCHALTUNG), aus = setOf(Bereich.PULS, Bereich.RADAR_LICHT)), false, rund.copy(hoehenbild = Hoehenbild(listOf(80, 82, 85, 90, 88), 1f), tempo = rund.tempo.take(12), regen = null))
+		rund("u4", SeitenWerte.VORSCHAU.copy(restStrecke = null, restAnstieg = null, steigung = -5.0, kadenz = null, getrennt = setOf(Bereich.LEISTUNG, Bereich.SCHALTUNG), aus = setOf(Bereich.PULS, Bereich.RADAR_LICHT)), false, rund.copy(hoehenbild = Hoehenbild(listOf(80, 82, 85, 90, 88), 1f), verlauf = rund.verlauf.take(12), regen = null))
 		rund("x1", SeitenWerte.VORSCHAU.copy(gegenwind = 1.0, wind = 4.0, boeen = 8.0, windrichtung = 95.0), false)
 		rund("x2", SeitenWerte.VORSCHAU, false, rund.copy(regen = null))
 		rund("x3", SeitenWerte.VORSCHAU.copy(gegenwind = 32.0, wind = 35.0, boeen = 62.0, windrichtung = 170.0, temperatur = -12.0, geschwindigkeit = 28.2), false)
