@@ -1,10 +1,11 @@
 /*
  * Datei: Windkopf.kt
- * Version: 1.1.0
- * Geändert: 19.12.2026 08:01
+ * Version: 1.2.0
+ * Geändert: 19.12.2026 08:11
  */
 package de.fulland.hoehenfeld
 
+import android.content.Context
 import android.graphics.Bitmap
 import android.graphics.Canvas
 import android.graphics.Paint
@@ -18,7 +19,7 @@ import kotlin.math.roundToInt
 object Windkopf {
 	private const val SCHNITT_TOLERANZ = 0.1 / 3.6
 
-	fun zeichnen(werte: SeitenWerte, farbe: Farbe, breite: Int, hoehe: Int): Bitmap {
+	fun zeichnen(context: Context, werte: SeitenWerte, farbe: Farbe, breite: Int, hoehe: Int): Bitmap {
 		val bitmap = Bitmap.createBitmap(breite, hoehe, Bitmap.Config.RGB_565)
 		val canvas = Canvas(bitmap)
 		canvas.drawColor(farbe.hintergrund)
@@ -31,30 +32,34 @@ object Windkopf {
 		// Geschwindigkeit
 		val tempo = Format.dezimal(werte.geschwindigkeit?.times(3.6))
 		fett.textSize = 140f * s
-		einpassen(fett, tempo, breite - 170f * s)
+		einpassen(fett, tempo, breite - 190f * s)
 		canvas.drawText(tempo, rand, 122f * s, fett)
 
 		// Windpfeil, oben bedeutet Rückenwind
-		val mitte = breite - 70f * s
+		val mitte = breite - 87f * s
 		if (werte.windrichtung != null) {
 			pfeil(canvas, farbe, mitte, 60f * s, 92f * s, werte.windrichtung.toFloat())
 		}
 
+		// Temperatur rechts unter dem Windpfeil
+		fett.textSize = 26f * s
+		val temperatur = werte.temperatur?.let { "${Format.ganz(it)}°" } ?: Format.LEER
+		val temperaturStart = breite - rand - fett.measureText(temperatur)
+		canvas.drawText(temperatur, temperaturStart, 137f * s, fett)
+		symbol(context, canvas, R.drawable.ic_temperature, farbe, temperaturStart - 14f * s, 127f * s, 26f * s)
+
 		// Vergleich mit dem Schnitt
-		normal.textSize = 20f * s
 		val tempoWert = werte.geschwindigkeit
 		val schnittWert = werte.schnitt
 		if (tempoWert != null && schnittWert != null) {
-			val text = "Schnitt"
-			val textBreite = normal.measureText(text)
 			val differenz = tempoWert - schnittWert
-			val start = mitte - (textBreite + 24f * s) / 2f
+			val vergleichX = temperaturStart - 85f * s
 			if (abs(differenz) <= SCHNITT_TOLERANZ) {
-				canvas.drawText("=", start + 4f * s, 134f * s, normal)
+				canvas.drawText("=", vergleichX - fett.measureText("=") / 2f, 137f * s, fett)
 			} else {
-				pfeil(canvas, farbe, start + 10f * s, 127f * s, 24f * s, if (differenz > 0) 0f else 180f)
+				pfeil(canvas, farbe, vergleichX, 127f * s, 28f * s, if (differenz > 0) 0f else 180f)
 			}
-			canvas.drawText(text, start + 24f * s, 134f * s, normal)
+			symbol(context, canvas, R.drawable.ic_math_avg, farbe, vergleichX + 29f * s, 127f * s, 28f * s)
 		}
 
 		// Windwerte
@@ -93,6 +98,14 @@ object Windkopf {
 	private fun einpassen(paint: Paint, text: String, maxBreite: Float) {
 		val gemessen = paint.measureText(text)
 		if (gemessen > maxBreite && maxBreite > 0) paint.textSize *= maxBreite / gemessen
+	}
+
+	private fun symbol(context: Context, canvas: Canvas, id: Int, farbe: Farbe, x: Float, y: Float, groesse: Float) {
+		val bild = context.getDrawable(id)?.mutate() ?: return
+		val halb = groesse / 2f
+		bild.setTint(farbe.schrift)
+		bild.setBounds((x - halb).roundToInt(), (y - halb).roundToInt(), (x + halb).roundToInt(), (y + halb).roundToInt())
+		bild.draw(canvas)
 	}
 
 	// Form entspricht dem Tabler-Icon arrow-up

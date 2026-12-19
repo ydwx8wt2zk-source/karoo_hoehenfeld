@@ -1,6 +1,6 @@
 # Datei: build.yml
-# Version: 1.2.0
-# Geändert: 19.12.2026 08:01
+# Version: 1.3.0
+# Geändert: 19.12.2026 08:11
 name: APK bauen
 
 on:
@@ -60,4 +60,4 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           cp app/build/outputs/apk/release/app-release.apk hoehenfeld.apk
-          gh release create "v1.2.${{ github.run_number }}" hoehenfeld.apk --target "${{ github.sha }}" --title "Höhenfeld 1.2.${{ github.run_number }}" --notes "Automatisch gebaut" --latest
+          gh release create "v1.3.${{ github.run_number }}" hoehenfeld.apk --target "${{ github.sha }}" --title "Höhenfeld 1.3.${{ github.run_number }}" --notes "Automatisch gebaut" --latest

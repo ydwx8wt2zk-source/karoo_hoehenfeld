@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenFarben.kt
- * Version: 1.1.0
- * Geändert: 19.12.2026 08:01
+ * Version: 1.2.0
+ * Geändert: 19.12.2026 08:11
  */
 package de.fulland.hoehenfeld
 
@@ -41,13 +41,6 @@ object SeitenFarben {
 		prozent < 8 -> GELB
 		prozent < 12 -> ORANGE
 		else -> ROT
-	}
-
-	fun temperatur(grad: Int?): Farbe? = when {
-		grad == null -> null
-		grad < 5 -> BLAU
-		grad >= 28 -> ORANGE
-		else -> null
 	}
 
 	// obergrenzen enthält das Maximum jeder Zone, beginnend mit Zone 1

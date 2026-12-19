@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenWerte.kt
- * Version: 1.1.0
- * Geändert: 19.12.2026 08:01
+ * Version: 1.2.0
+ * Geändert: 19.12.2026 08:11
  */
 package de.fulland.hoehenfeld
 
@@ -45,6 +45,7 @@ data class SeitenWerte(
 	val temperatur: Double? = null,
 	val gang: Double? = null,
 	val schaltwerkAkku: Double? = null,
+	val radarAkku: Double? = null,
 	val fahrzeit: Double? = null,
 	val trinkMinuten: Int = 0,
 	val essMinuten: Int = 0,
@@ -82,6 +83,7 @@ data class SeitenWerte(
 			temperatur = 19.0,
 			gang = 8.0,
 			schaltwerkAkku = 1.0,
+			radarAkku = 0.0,
 			fahrzeit = 5_639_000.0,
 			trinkMinuten = 15,
 			essMinuten = 45,

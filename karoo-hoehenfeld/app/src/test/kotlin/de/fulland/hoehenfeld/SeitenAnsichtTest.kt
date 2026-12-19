@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
- * Version: 1.1.0
- * Geändert: 19.12.2026 08:01
+ * Version: 1.2.0
+ * Geändert: 19.12.2026 08:11
  */
 package de.fulland.hoehenfeld
 
@@ -27,11 +27,11 @@ class SeitenAnsichtTest {
 	private val anstieg = SeitenWerte.VORSCHAU.copy(
 		geschwindigkeit = 14.2 / 3.6, windrichtung = 200.0, gegenwind = 18.0, wind = 21.0, boeen = 34.0,
 		strecke = 118_400.0, restStrecke = 117_100.0, watt = 285.0, puls = 168.0, anstieg = 1846.0, hoehe = 1612.0,
-		steigung = 8.4, temperatur = 31.0, gang = 3.0, schaltwerkAkku = 3.0, fahrzeit = 8_030_000.0,
+		steigung = 8.4, temperatur = 31.0, gang = 3.0, schaltwerkAkku = 3.0, radarAkku = 2.0, fahrzeit = 8_030_000.0,
 	)
 	private val abfahrt = SeitenWerte.VORSCHAU.copy(
 		geschwindigkeit = 102.3 / 3.6, windrichtung = 98.0, gegenwind = 1.0, wind = 9.0, boeen = 15.0,
-		watt = 0.0, kadenz = 0.0, puls = 121.0, steigung = -16.2, temperatur = -3.0, gang = 12.0, schaltwerkAkku = 4.0, fahrzeit = 8_110_000.0,
+		watt = 0.0, kadenz = 0.0, puls = 121.0, steigung = -16.2, temperatur = -3.0, gang = 12.0, schaltwerkAkku = 4.0, radarAkku = 3.0, fahrzeit = 8_110_000.0,
 	)
 
 	@Test

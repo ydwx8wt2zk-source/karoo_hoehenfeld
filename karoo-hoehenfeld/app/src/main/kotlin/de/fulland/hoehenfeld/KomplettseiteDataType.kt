@@ -1,7 +1,7 @@
 /*
  * Datei: KomplettseiteDataType.kt
- * Version: 1.1.0
- * Geändert: 19.12.2026 08:01
+ * Version: 1.2.0
+ * Geändert: 19.12.2026 08:11
  */
 package de.fulland.hoehenfeld
 
@@ -13,6 +13,7 @@ import io.hammerhead.karooext.internal.ViewEmitter
 import io.hammerhead.karooext.models.DataPoint
 import io.hammerhead.karooext.models.DataType
 import io.hammerhead.karooext.models.OnStreamState
+import io.hammerhead.karooext.models.SavedDevices
 import io.hammerhead.karooext.models.StreamState
 import io.hammerhead.karooext.models.UpdateGraphicConfig
 import io.hammerhead.karooext.models.UserProfile
@@ -104,6 +105,13 @@ class KomplettseiteDataType(
 			headwind("headwindSpeed") { speicher.aendern { copy(gegenwind = it) } },
 			headwind("windSpeed") { speicher.aendern { copy(wind = it) } },
 			headwind("windGusts") { speicher.aendern { copy(boeen = it) } },
+			// Letzter gemeldeter Akkustand des gekoppelten Radars
+			karooSystem.addConsumer { geraete: SavedDevices ->
+				val radar = geraete.devices
+					.filter { it.enabled && it.details.lastBattery != null && it.supportedDataTypes.any { typ -> "RADAR" in typ } }
+					.maxByOrNull { it.details.lastBatteryUpdate ?: 0L }
+				speicher.aendern { copy(radarAkku = radar?.details?.lastBattery?.ordinal?.toDouble()) }
+			},
 			karooSystem.addConsumer { profil: UserProfile ->
 				speicher.aendern {
 					copy(

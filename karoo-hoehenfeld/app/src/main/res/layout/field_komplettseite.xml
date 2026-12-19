@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: field_komplettseite.xml
-	Version: 1.1.0
-	Geändert: 19.12.2026 08:01
+	Version: 1.2.0
+	Geändert: 19.12.2026 08:11
 -->
 <LinearLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -526,49 +526,6 @@
 		</LinearLayout>
 
 		<LinearLayout
-			android:id="@+id/zelle_temperatur"
-			android:layout_width="0dp"
-			android:layout_height="match_parent"
-			android:layout_marginStart="1dp"
-			android:layout_weight="1"
-			android:gravity="center"
-			android:orientation="vertical">
-
-			<LinearLayout
-				android:layout_width="wrap_content"
-				android:layout_height="wrap_content"
-				android:gravity="center"
-				android:orientation="horizontal">
-
-				<ImageView
-					android:id="@+id/icon_temperatur"
-					android:layout_width="9dp"
-					android:layout_height="9dp"
-					android:importantForAccessibility="no"
-					android:src="@drawable/ic_temperature" />
-
-				<TextView
-					android:id="@+id/titel_temperatur"
-					android:layout_width="wrap_content"
-					android:layout_height="wrap_content"
-					android:layout_marginStart="2dp"
-					android:includeFontPadding="false"
-					android:maxLines="1"
-					android:text="@string/titel_temperatur"
-					android:textSize="10dp" />
-			</LinearLayout>
-
-			<TextView
-				android:id="@+id/wert_temperatur"
-				android:layout_width="wrap_content"
-				android:layout_height="wrap_content"
-				android:includeFontPadding="false"
-				android:maxLines="1"
-				android:textSize="28dp"
-				android:textStyle="bold" />
-		</LinearLayout>
-
-		<LinearLayout
 			android:id="@+id/zelle_gang"
 			android:layout_width="0dp"
 			android:layout_height="match_parent"
@@ -638,6 +595,40 @@
 
 			<TextView
 				android:id="@+id/wert_schaltwerk"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:includeFontPadding="false"
+				android:maxLines="1"
+				android:textSize="10dp" />
+		</LinearLayout>
+
+		<LinearLayout
+			android:id="@+id/zelle_radar"
+			android:layout_width="0dp"
+			android:layout_height="match_parent"
+			android:layout_marginStart="1dp"
+			android:layout_weight="1"
+			android:gravity="center"
+			android:orientation="vertical">
+
+			<TextView
+				android:id="@+id/titel_radar"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:includeFontPadding="false"
+				android:maxLines="1"
+				android:text="@string/titel_radar"
+				android:textSize="9dp" />
+
+			<ImageView
+				android:id="@+id/icon_radar"
+				android:layout_width="36dp"
+				android:layout_height="25dp"
+				android:importantForAccessibility="no"
+				android:src="@drawable/ic_akku_0" />
+
+			<TextView
+				android:id="@+id/wert_radar"
 				android:layout_width="wrap_content"
 				android:layout_height="wrap_content"
 				android:includeFontPadding="false"

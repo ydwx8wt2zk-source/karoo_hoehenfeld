@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsicht.kt
- * Version: 1.1.0
- * Geändert: 19.12.2026 08:01
+ * Version: 1.2.0
+ * Geändert: 19.12.2026 08:11
  */
 package de.fulland.hoehenfeld
 
@@ -44,23 +44,28 @@ object SeitenAnsicht {
 
 		val kopfHoehe = (hoehe * KOPF_HOEHE / BASIS_HOEHE).roundToInt().coerceAtLeast(1)
 		val kopfFarbe = SeitenFarben.wind(werte.gegenwind?.roundToInt()) ?: normal
-		views.setImageViewBitmap(R.id.windkopf, Windkopf.zeichnen(werte, kopfFarbe, breite.coerceAtLeast(1), kopfHoehe))
+		views.setImageViewBitmap(R.id.windkopf, Windkopf.zeichnen(context, werte, kopfFarbe, breite.coerceAtLeast(1), kopfHoehe))
 
 		// Titel und Symbol wechseln zwischen Trinken und Essen
 		val pause = Verpflegung.naechste(werte.fahrzeit, werte.trinkMinuten, werte.essMinuten)
 		views.setTextViewText(R.id.titel_pause, pause?.titel ?: "Trinken")
 		views.setImageViewResource(R.id.icon_pause, if (pause?.essen == true) R.drawable.ic_apple else R.drawable.ic_bottle)
 
-		val akku = Akkustufe.ausStatus(werte.schaltwerkAkku)
-		views.setImageViewResource(R.id.icon_schaltwerk, akku?.symbol ?: R.drawable.ic_akku_0)
+		val akkus = mapOf(
+			R.id.icon_schaltwerk to Akkustufe.ausStatus(werte.schaltwerkAkku),
+			R.id.icon_radar to Akkustufe.ausStatus(werte.radarAkku),
+		)
+		for ((icon, stufe) in akkus) {
+			views.setImageViewResource(icon, stufe?.symbol ?: R.drawable.ic_akku_0)
+		}
 
-		for (zelle in zellen(context, werte, pause, akku)) {
+		for (zelle in zellen(context, werte, pause, akkus)) {
 			val farbe = zelle.farbe ?: normal
 			views.setInt(zelle.flaeche, "setBackgroundColor", farbe.hintergrund)
-			val symbolFarbe = if (zelle.icon == R.id.icon_schaltwerk) SeitenFarben.akkuSymbol(akku, nacht) else farbe.schrift
+			val symbolFarbe = if (zelle.icon in akkus) SeitenFarben.akkuSymbol(akkus[zelle.icon], nacht) else farbe.schrift
 			views.setInt(zelle.icon, "setColorFilter", symbolFarbe)
 			views.setTextColor(zelle.titel, farbe.schrift)
-			val symbolBreite = if (zelle.icon == R.id.icon_schaltwerk) 0f else (if (zelle.titelGroesse < 20f) 11f else 14f) * dichte
+			val symbolBreite = if (zelle.icon in akkus) 0f else (if (zelle.titelGroesse < 20f) 11f else 14f) * dichte
 			val titelBreite = (zelle.breite + 6f) * breite / BASIS_BREITE - symbolBreite
 			views.setTextViewTextSize(
 				zelle.titel,
@@ -83,8 +88,7 @@ object SeitenAnsicht {
 		return views
 	}
 
-	private fun zellen(context: Context, w: SeitenWerte, pause: Verpflegung?, akku: Akkustufe?): List<Zelle> {
-		val temperatur = w.temperatur?.takeIf { it.isFinite() }?.roundToInt()
+	private fun zellen(context: Context, w: SeitenWerte, pause: Verpflegung?, akkus: Map<Int, Akkustufe?>): List<Zelle> {
 		val steigung = w.steigung?.takeIf { it.isFinite() }
 		return listOf(
 			Zelle(R.id.zelle_strecke, R.id.icon_strecke, R.id.titel_strecke, R.id.wert_strecke, R.id.extra_strecke, context.getString(R.string.titel_strecke), Format.kilometer(w.strecke), "Rest ${Format.kilometer(w.restStrecke)}", null, 224f, 20f, 62f),
@@ -97,9 +101,9 @@ object SeitenAnsicht {
 			Zelle(R.id.zelle_steigung, R.id.icon_steigung, R.id.titel_steigung, R.id.wert_steigung, null, context.getString(R.string.titel_steigung), Format.dezimal(steigung), null, SeitenFarben.steigung(steigung), 108f, 17f, 46f),
 			Zelle(R.id.zelle_climb, R.id.icon_climb, R.id.titel_climb, R.id.wert_climb, null, context.getString(R.string.titel_climb), Format.dezimal(w.climbIndex), null, SeitenFarben.climbIndex(w.climbIndex), 108f, 17f, 46f),
 			Zelle(R.id.zelle_pause, R.id.icon_pause, R.id.titel_pause, R.id.wert_pause, null, pause?.titel ?: "Trinken", pause?.text ?: Format.LEER, null, SeitenFarben.pause(pause), 108f, 17f, 46f),
-			Zelle(R.id.zelle_temperatur, R.id.icon_temperatur, R.id.titel_temperatur, R.id.wert_temperatur, null, context.getString(R.string.titel_temperatur), Format.ganz(w.temperatur), null, SeitenFarben.temperatur(temperatur), 108f, 17f, 46f),
 			Zelle(R.id.zelle_gang, R.id.icon_gang, R.id.titel_gang, R.id.wert_gang, null, context.getString(R.string.titel_gang), Format.ganz(w.gang?.takeIf { it > 0 }), null, null, 108f, 17f, 46f),
-			Zelle(R.id.zelle_schaltwerk, R.id.icon_schaltwerk, R.id.titel_schaltwerk, R.id.wert_schaltwerk, null, context.getString(R.string.titel_schaltwerk), akku?.text ?: Format.LEER, null, null, 108f, 17f, 18f),
+			Zelle(R.id.zelle_schaltwerk, R.id.icon_schaltwerk, R.id.titel_schaltwerk, R.id.wert_schaltwerk, null, context.getString(R.string.titel_schaltwerk), akkus[R.id.icon_schaltwerk]?.text ?: Format.LEER, null, null, 108f, 17f, 18f),
+			Zelle(R.id.zelle_radar, R.id.icon_radar, R.id.titel_radar, R.id.wert_radar, null, context.getString(R.string.titel_radar), akkus[R.id.icon_radar]?.text ?: Format.LEER, null, null, 108f, 17f, 18f),
 		)
 	}
 
