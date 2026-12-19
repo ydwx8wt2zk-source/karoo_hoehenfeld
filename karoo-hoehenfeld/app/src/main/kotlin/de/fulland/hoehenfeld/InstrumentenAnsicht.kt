@@ -1,7 +1,7 @@
 /*
  * Datei: InstrumentenAnsicht.kt
  * Version: 1.1.0
- * Geändert: 19.12.2026 18:56
+ * Geändert: 19.12.2026 18:59
  */
 package de.fulland.hoehenfeld
 
@@ -13,6 +13,7 @@ import android.graphics.Color
 import android.graphics.Paint
 import android.graphics.Path
 import android.graphics.RectF
+import android.graphics.Region
 import android.graphics.Typeface
 import android.util.TypedValue
 import android.view.View
@@ -218,7 +219,11 @@ object InstrumentenAnsicht {
 		paint.strokeWidth = 2.5f
 		paint.strokeJoin = Paint.Join.ROUND
 		paint.alpha = 0xB0
+		// Im Windring hat der Pfeil Vorrang
+		save()
+		clipPath(Path().apply { addCircle(402f, boden / 2, 51f, Path.Direction.CW) }, Region.Op.DIFFERENCE)
 		drawPath(linie, paint)
+		restore()
 	}
 
 	// Zwölf Kästchen für je fünf Minuten, je kräftiger das Blau, desto stärker der Regen

@@ -2,7 +2,7 @@
 <!--
 	Datei: field_rund.xml
 	Version: 1.2.0
-	Geändert: 19.12.2026 18:56
+	Geändert: 19.12.2026 18:59
 -->
 <!-- Die Zahlenfelder sind höher als ihr Rahmen, damit auch hohe Schriften mittig stehen und nicht abgeschnitten werden -->
 <LinearLayout
