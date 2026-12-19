@@ -1,13 +1,14 @@
 /*
  * Datei: Sonnenuntergang.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 09:16
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 17:15
  */
 package de.fulland.hoehenfeld
 
 import kotlin.math.PI
 import kotlin.math.acos
 import kotlin.math.asin
+import kotlin.math.atan2
 import kotlin.math.cos
 import kotlin.math.roundToLong
 import kotlin.math.sin
@@ -33,6 +34,20 @@ object Sonnenuntergang {
 		if (winkel < -1 || winkel > 1) return null
 		val untergang = transit + Math.toDegrees(acos(winkel)) / 360
 		return ((untergang - JULIAN_1970) * TAG_MS).roundToLong()
+	}
+
+	// Wahr, solange die Sonne unter dem Horizont steht
+	fun istDunkel(jetzt: Long, breite: Double, laenge: Double): Boolean {
+		val tage = jetzt / TAG_MS + JULIAN_1970 - JULIAN_2000
+		val anomalie = grad(357.5291 + 0.98560028 * tage)
+		val mitte = 1.9148 * sin(anomalie) + 0.02 * sin(2 * anomalie) + 0.0003 * sin(3 * anomalie)
+		val ekliptik = grad(Math.toDegrees(anomalie) + mitte + 180 + 102.9372)
+		val schiefe = grad(23.44)
+		val deklination = asin(sin(ekliptik) * sin(schiefe))
+		val rektaszension = atan2(sin(ekliptik) * cos(schiefe), cos(ekliptik))
+		val stunde = grad(280.16 + 360.9856235 * tage + laenge) - rektaszension
+		val phi = grad(breite)
+		return asin(sin(phi) * sin(deklination) + cos(phi) * cos(deklination) * cos(stunde)) < grad(-0.833)
 	}
 
 	private fun grad(wert: Double): Double = wert * PI / 180

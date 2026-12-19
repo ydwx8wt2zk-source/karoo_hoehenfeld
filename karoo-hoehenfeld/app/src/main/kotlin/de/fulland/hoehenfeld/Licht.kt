@@ -1,7 +1,7 @@
 /*
  * Datei: Licht.kt
- * Version: 1.2.0
- * Geändert: 19.12.2026 16:59
+ * Version: 1.3.0
+ * Geändert: 19.12.2026 17:15
  */
 package de.fulland.hoehenfeld
 
@@ -16,6 +16,7 @@ import android.os.Parcel
 import io.hammerhead.datamodels.timeseriesData.models.LightMode
 import io.hammerhead.karooext.KarooSystemService
 import io.hammerhead.karooext.models.DataType
+import io.hammerhead.karooext.models.OnLocationChanged
 import io.hammerhead.karooext.models.OnStreamState
 import io.hammerhead.karooext.models.RideState
 import io.hammerhead.karooext.models.SavedDevices
@@ -81,6 +82,10 @@ object Licht {
 	private var defekt = false
 
 	private val automatik = Lichtautomatik()
+	private var ortung: String? = null
+
+	@Volatile
+	private var ort: Pair<Double, Double>? = null
 	private var geschaltet = 0L
 
 	@Volatile
@@ -112,8 +117,15 @@ object Licht {
 	}
 
 	// Jede neue Fahrt beginnt mit der Automatik
+	@Synchronized
 	fun fahrt(zustand: RideState) {
 		val neu = zustand !is RideState.Idle
+		if (neu && ortung == null) {
+			ortung = karoo?.addConsumer { stelle: OnLocationChanged -> ort = stelle.lat to stelle.lng }
+		} else if (!neu) {
+			ortung?.let { karoo?.removeConsumer(it) }
+			ortung = null
+		}
 		if (neu && !faehrt) automatik.start(System.currentTimeMillis())
 		if (!neu) setzen(Lichtstufe.AUTO)
 		faehrt = neu
@@ -141,7 +153,9 @@ object Licht {
 			if (!faehrt || stufe != Lichtstufe.AUTO) return
 			bereithalten(jetzt)
 			val stand = dienst?.staende?.values?.firstOrNull() ?: return
-			val an = automatik.sollAn(jetzt)
+			// Von Sonnenuntergang bis Sonnenaufgang bleibt das Licht an, ebenso solange der Standort fehlt
+			val dunkel = ort?.let { Sonnenuntergang.istDunkel(jetzt, it.first, it.second) } ?: true
+			val an = automatik.sollAn(jetzt, dunkel)
 			if (stand.an == an || jetzt - geschaltet in 0..WIEDERHOLEN_MS) return
 			geschaltet = jetzt
 			dienst?.schalten(if (an) stand.leuchten ?: return else Lichtstand.AUS)
@@ -154,6 +168,8 @@ object Licht {
 	fun beenden() {
 		abos.forEach { karoo?.removeConsumer(it) }
 		abos = emptyList()
+		ortung?.let { karoo?.removeConsumer(it) }
+		ortung = null
 		faehrt = false
 		freigeben()
 		arbeiter?.shutdownNow()

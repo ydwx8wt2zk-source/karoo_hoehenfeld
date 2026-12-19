@@ -1,7 +1,7 @@
 /*
  * Datei: Lichtautomatik.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 16:59
+ * Version: 1.1.0
+ * Geändert: 19.12.2026 17:15
  */
 package de.fulland.hoehenfeld
 
@@ -43,11 +43,11 @@ class Lichtautomatik {
 	}
 
 	@Synchronized
-	fun sollAn(jetzt: Long): Boolean {
+	fun sollAn(jetzt: Long, dunkel: Boolean = false): Boolean {
 		val aus = ausSeit
 		if (!sendet && aus != null && jetzt - stilleSeit >= STILLE_MS && stilleSeit - aus in 0..VERSTUMMT_MS) radarBrauchtLicht = true
 		if (auto) letztesAuto = jetzt
-		val an = radarBrauchtLicht || auto || (!sendet && jetzt - stilleSeit >= STILLE_MS) || jetzt - letztesAuto < NACHLAUF_MS
+		val an = dunkel || radarBrauchtLicht || auto || (!sendet && jetzt - stilleSeit >= STILLE_MS) || jetzt - letztesAuto < NACHLAUF_MS
 		if (an) ausSeit = null else if (aus == null) ausSeit = jetzt
 		return an
 	}

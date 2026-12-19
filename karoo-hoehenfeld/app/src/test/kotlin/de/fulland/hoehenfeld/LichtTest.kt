@@ -1,7 +1,7 @@
 /*
  * Datei: LichtTest.kt
- * Version: 1.1.0
- * Geändert: 19.12.2026 16:59
+ * Version: 1.2.0
+ * Geändert: 19.12.2026 17:15
  */
 package de.fulland.hoehenfeld
 
@@ -153,5 +153,24 @@ class LichtTest {
 		assertTrue(automatik.sollAn(17_500))
 		automatik.radar(sendet = true, auto = false, jetzt = 18_000)
 		assertTrue(automatik.sollAn(100_000))
+	}
+
+	@Test
+	fun dunkelheit() {
+		val automatik = Lichtautomatik()
+		automatik.start(0)
+		automatik.radar(sendet = true, auto = false, jetzt = 100)
+		assertTrue(automatik.sollAn(100_000, dunkel = true))
+		assertFalse(automatik.sollAn(101_000, dunkel = false))
+		// Beide Berechnungen stimmen beim Wechsel am Abend überein, und am Morgen wird es wieder hell
+		for (tag in listOf(1_797_678_000_000L, 1_782_039_600_000L)) {
+			val abend = Sonnenuntergang.berechnen(tag, 51.9, 8.38)!!
+			assertFalse(Sonnenuntergang.istDunkel(abend - 5 * 60_000, 51.9, 8.38))
+			assertTrue(Sonnenuntergang.istDunkel(abend + 5 * 60_000, 51.9, 8.38))
+			assertFalse(Sonnenuntergang.istDunkel(tag, 51.9, 8.38))
+		}
+		// 19.12.2026: Aufgang in Gütersloh gegen 7:30 Uhr UTC
+		assertTrue(Sonnenuntergang.istDunkel(1_797_663_600_000L, 51.9, 8.38))
+		assertFalse(Sonnenuntergang.istDunkel(1_797_667_200_000L, 51.9, 8.38))
 	}
 }
