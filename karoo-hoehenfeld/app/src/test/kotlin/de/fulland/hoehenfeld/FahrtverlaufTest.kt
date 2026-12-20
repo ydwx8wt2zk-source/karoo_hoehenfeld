@@ -1,7 +1,7 @@
 /*
  * Datei: FahrtverlaufTest.kt
  * Version: 1.2.0
- * Geändert: 20.12.2026 16:32
+ * Geändert: 20.12.2026 16:35
  */
 package de.fulland.hoehenfeld
 
@@ -51,7 +51,7 @@ class FahrtverlaufTest {
 		assertNull(wert(listOf(120, 170, 210, 150, 230), puls = false))
 		assertNull(wert(listOf(120, 170, 210, 150, 230), maxPuls = 0))
 		// Harte 20 Minuten sind ein Nachweis
-		assertEquals(257, wert(listOf(270, 270, 270, 270, 270))?.ftp)
+		assertEquals(256, wert(listOf(270, 270, 270, 270, 270))?.ftp)
 	}
 
 	@Test

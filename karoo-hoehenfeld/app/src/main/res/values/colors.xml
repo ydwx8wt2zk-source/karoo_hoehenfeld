@@ -2,7 +2,7 @@
 <!--
 	Datei: colors.xml
 	Version: 1.8.0
-	Geändert: 20.12.2026 16:32
+	Geändert: 20.12.2026 16:35
 -->
 <resources>
 	<color name="field_muted">#FF5A5A5A</color>
