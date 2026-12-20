@@ -1,7 +1,7 @@
 /*
  * Datei: FarbAnsicht.kt
  * Version: 1.3.0
- * Geändert: 20.12.2026 15:52
+ * Geändert: 20.12.2026 15:55
  */
 package de.fulland.hoehenfeld
 
@@ -42,10 +42,12 @@ object FarbAnsicht {
 			setInt(R.id.f_seite, "setBackgroundColor", Farbstil.grund(nacht))
 			kopf(maler, w, instrumente, faktor)
 
-			val zeile = (hoehe * 110f / BASIS_HOEHE).roundToInt()
+			// Der Hinweis ist ein volles Farbbild und wird zum Sparen etwas kleiner gezeichnet
+			val spalte = (breite * 0.78f).roundToInt()
+			val zeile = (hoehe * 110f / BASIS_HOEHE * 0.78f).roundToInt()
 			val ersatz = when {
-				abbiegen != null -> AbbiegeAnsicht.bild(context, breite, zeile, abbiegen)
-				anstieg != null -> AnstiegAnsicht.bild(context, breite, zeile, anstieg, nacht)
+				abbiegen != null -> AbbiegeAnsicht.bild(context, spalte, zeile, abbiegen)
+				anstieg != null -> AnstiegAnsicht.bild(context, spalte, zeile, anstieg, nacht)
 				else -> null
 			}
 			setViewVisibility(R.id.f_hinweis, if (ersatz == null) View.GONE else View.VISIBLE)
