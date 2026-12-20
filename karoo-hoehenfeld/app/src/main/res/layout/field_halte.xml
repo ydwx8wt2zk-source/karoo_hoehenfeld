@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: field_halte.xml
-	Version: 1.0.0
-	Geändert: 19.12.2026 19:42
+	Version: 1.1.0
+	Geändert: 20.12.2026 08:51
 -->
 <LinearLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -14,7 +14,7 @@
 	<LinearLayout
 		android:id="@+id/h_filter"
 		android:layout_width="match_parent"
-		android:layout_height="35dp"
+		android:layout_height="39dp"
 		android:baselineAligned="false"
 		android:orientation="horizontal">
 
@@ -31,12 +31,12 @@
 				android:layout_height="match_parent"
 				android:importantForAccessibility="no"
 				android:scaleType="fitXY"
-				android:src="@drawable/halt_kachel" />
+				android:src="@drawable/taste_flaeche" />
 
 			<ImageView
 				android:id="@+id/h_cafe_symbol"
-				android:layout_width="18dp"
-				android:layout_height="18dp"
+				android:layout_width="21dp"
+				android:layout_height="21dp"
 				android:layout_gravity="center"
 				android:importantForAccessibility="no"
 				android:scaleType="fitCenter" />
@@ -55,12 +55,12 @@
 				android:layout_height="match_parent"
 				android:importantForAccessibility="no"
 				android:scaleType="fitXY"
-				android:src="@drawable/halt_kachel" />
+				android:src="@drawable/taste_flaeche" />
 
 			<ImageView
 				android:id="@+id/h_baecker_symbol"
-				android:layout_width="18dp"
-				android:layout_height="18dp"
+				android:layout_width="21dp"
+				android:layout_height="21dp"
 				android:layout_gravity="center"
 				android:importantForAccessibility="no"
 				android:scaleType="fitCenter" />
@@ -79,12 +79,12 @@
 				android:layout_height="match_parent"
 				android:importantForAccessibility="no"
 				android:scaleType="fitXY"
-				android:src="@drawable/halt_kachel" />
+				android:src="@drawable/taste_flaeche" />
 
 			<ImageView
 				android:id="@+id/h_wasser_symbol"
-				android:layout_width="18dp"
-				android:layout_height="18dp"
+				android:layout_width="21dp"
+				android:layout_height="21dp"
 				android:layout_gravity="center"
 				android:importantForAccessibility="no"
 				android:scaleType="fitCenter" />
@@ -103,12 +103,12 @@
 				android:layout_height="match_parent"
 				android:importantForAccessibility="no"
 				android:scaleType="fitXY"
-				android:src="@drawable/halt_kachel" />
+				android:src="@drawable/taste_flaeche" />
 
 			<ImageView
 				android:id="@+id/h_wc_symbol"
-				android:layout_width="18dp"
-				android:layout_height="18dp"
+				android:layout_width="21dp"
+				android:layout_height="21dp"
 				android:layout_gravity="center"
 				android:importantForAccessibility="no"
 				android:scaleType="fitCenter" />
@@ -127,12 +127,12 @@
 				android:layout_height="match_parent"
 				android:importantForAccessibility="no"
 				android:scaleType="fitXY"
-				android:src="@drawable/halt_kachel" />
+				android:src="@drawable/taste_flaeche" />
 
 			<ImageView
 				android:id="@+id/h_markt_symbol"
-				android:layout_width="18dp"
-				android:layout_height="18dp"
+				android:layout_width="21dp"
+				android:layout_height="21dp"
 				android:layout_gravity="center"
 				android:importantForAccessibility="no"
 				android:scaleType="fitCenter" />

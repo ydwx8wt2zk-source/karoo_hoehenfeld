@@ -1,7 +1,7 @@
 /*
  * Datei: GeraeteDataType.kt
- * Version: 1.3.0
- * Geändert: 19.12.2026 16:07
+ * Version: 1.4.0
+ * Geändert: 20.12.2026 08:51
  */
 package de.fulland.hoehenfeld
 
@@ -20,7 +20,7 @@ class GeraeteDataType(
 	extension: String,
 ) : DataTypeImpl(extension, "geraete") {
 
-	private data class Stand(val karoo: Double?, val geraete: List<GeraeteZeile>, val nacht: Boolean, val lichtAn: Boolean?)
+	private data class Stand(val karoo: Double?, val geraete: List<GeraeteZeile>, val nacht: Boolean, val licht: Lichtstand?)
 
 	override fun startView(context: Context, config: ViewConfig, emitter: ViewEmitter) {
 		emitter.onNext(UpdateGraphicConfig(showHeader = false))
@@ -28,19 +28,20 @@ class GeraeteDataType(
 		val geraete = Geraetestand(karooSystem)
 		if (!config.preview) geraete.starten()
 
+		val lichtKlick = if (config.preview) null else LichtReceiver.klicks(context)[Lichtaktion.WEITER]
 		val executor = Executors.newSingleThreadScheduledExecutor()
 		var letzterStand: Stand? = null
 		executor.scheduleWithFixedDelay({
 			try {
 				val nacht = istNacht(context)
 				val stand = if (config.preview) {
-					Stand(85.0, VORSCHAU, nacht, true)
+					Stand(85.0, VORSCHAU, nacht, Lichtstand(Lichtlage.DA, "STEADY4", listOf("STEADY4")))
 				} else {
 					val jetzt = System.currentTimeMillis()
-					Stand(geraete.karoo, geraete.liste(jetzt), nacht, Licht.anzeige(jetzt).takeIf { it.lage == Lichtlage.DA }?.an)
+					Stand(geraete.karoo, geraete.liste(jetzt), nacht, Licht.anzeige(jetzt).takeIf { it.lage == Lichtlage.DA })
 				}
 				if (stand != letzterStand) {
-					emitter.updateView(GeraeteAnsicht.bauen(context, config.viewSize.first, config.viewSize.second, stand.karoo, stand.geraete, nacht, stand.lichtAn))
+					emitter.updateView(GeraeteAnsicht.bauen(context, config.viewSize.first, config.viewSize.second, stand.karoo, stand.geraete, nacht, stand.licht, lichtKlick))
 					letzterStand = stand
 				}
 			} catch (e: Exception) {

@@ -1,7 +1,7 @@
 /*
  * Datei: Lichtmenue.kt
  * Version: 1.0.0
- * Geändert: 20.12.2026 08:44
+ * Geändert: 20.12.2026 08:51
  */
 package de.fulland.hoehenfeld
 
@@ -16,6 +16,7 @@ enum class Lichtaktion {
 	AUTO,
 	AN,
 	AUS,
+	WEITER,
 }
 
 // Auswahl für das Rücklicht auf der Hauptseite, schließt sich nach der Wahl oder von selbst
@@ -37,6 +38,7 @@ object Lichtmenue {
 			Lichtaktion.AUTO -> Licht.waehlen(Lichtstufe.AUTO, jetzt)
 			Lichtaktion.AN -> Licht.waehlen(Lichtstufe.AN, jetzt)
 			Lichtaktion.AUS -> Licht.waehlen(Lichtstufe.AUS, jetzt)
+			Lichtaktion.WEITER -> Licht.weiter(jetzt)
 			else -> Unit
 		}
 	}

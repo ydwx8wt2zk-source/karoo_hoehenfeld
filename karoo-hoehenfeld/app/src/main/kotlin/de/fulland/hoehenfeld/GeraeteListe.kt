@@ -1,7 +1,7 @@
 /*
  * Datei: GeraeteListe.kt
- * Version: 1.5.0
- * Geändert: 19.12.2026 13:25
+ * Version: 1.6.0
+ * Geändert: 20.12.2026 08:51
  */
 package de.fulland.hoehenfeld
 
@@ -36,6 +36,8 @@ object GeraeteListe {
 
 	// Das Rücklicht der Varia ist aus, wenn das Radar aus ist
 	private val VARIA = Regex("\\b(varia|rtl ?\\d*)\\b", RegexOption.IGNORE_CASE)
+
+	private val REIFEN = Regex("t[iy]re", RegexOption.IGNORE_CASE)
 
 	// Nur verbundene Geräte. Ohne Angabe zur Verbindung zählt die letzte Akkumeldung.
 	fun lesen(geraete: SavedDevices, jetzt: Long, schaltwerk: Akkustufe?, verbindungen: Map<Bereich, Verbindung> = emptyMap(), getrennt: Set<Bereich> = emptySet(), letzteQuellen: Map<Bereich, String> = emptyMap()): List<GeraeteZeile> {
@@ -132,7 +134,7 @@ object GeraeteListe {
 		Bereich.LEISTUNG -> R.drawable.ic_bolt
 		Bereich.PULS -> R.drawable.ic_heart
 		Bereich.RADAR_LICHT -> if (istLicht(name)) R.drawable.ic_bulb else R.drawable.ic_radar
-		Bereich.WEITERE -> R.drawable.ic_access_point
+		Bereich.WEITERE -> if (REIFEN.containsMatchIn(name)) R.drawable.ic_gauge else R.drawable.ic_access_point
 	}
 
 	private fun bereich(geraet: SavedDevices.SavedDevice): Bereich {

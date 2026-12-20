@@ -2,7 +2,7 @@
 <!--
 	Datei: field_farbe.xml
 	Version: 1.0.0
-	Geändert: 20.12.2026 08:44
+	Geändert: 20.12.2026 08:51
 -->
 <FrameLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -158,7 +158,7 @@
 						android:layout_weight="11"
 						android:importantForAccessibility="no"
 						android:scaleType="fitXY"
-						android:src="@drawable/halt_kachel" />
+						android:src="@drawable/taste_flaeche" />
 				</LinearLayout>
 			</FrameLayout>
 

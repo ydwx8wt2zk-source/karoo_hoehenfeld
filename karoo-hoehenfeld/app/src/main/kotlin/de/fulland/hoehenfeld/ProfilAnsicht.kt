@@ -1,7 +1,7 @@
 /*
  * Datei: ProfilAnsicht.kt
- * Version: 1.4.0
- * Geändert: 19.12.2026 11:41
+ * Version: 1.5.0
+ * Geändert: 20.12.2026 08:51
  */
 package de.fulland.hoehenfeld
 
@@ -9,6 +9,7 @@ import android.app.PendingIntent
 import android.content.Context
 import android.graphics.Bitmap
 import android.graphics.Canvas
+import android.graphics.Color
 import android.graphics.Paint
 import android.graphics.Path
 import android.graphics.Typeface
@@ -24,6 +25,7 @@ object ProfilAnsicht {
 	private const val ZUSATZ_AB = 300f
 	private const val WIND_HOEHE = 38f
 	private const val MAX_PIXEL = 180_000f
+	private const val STEIL_AB = 5.0
 	private val TEILUNGEN = listOf(24, 20, 15, 12, 10, 8, 6, 5, 4, 3, 2, 1)
 	private val SCHRITTE = listOf(0.1, 0.2, 0.5, 1.0, 2.0, 5.0, 10.0, 20.0, 50.0, 100.0, 200.0, 500.0)
 
@@ -53,25 +55,31 @@ object ProfilAnsicht {
 		}
 
 		val zusatz = if (h / s >= ZUSATZ_AB) 86f * s else 0f
-		kopf(context, canvas, werte, farbe, b.toFloat(), s)
+		// In niedrigen Feldern ist auch die Titelzeile niedriger
+		val titel = (if (h / s >= 190f) 50f else 38f) * s
+		kopf(Maler(context, nacht, 1f), canvas, werte, b / s, titel / s, s)
 		// Bleibt zu wenig Platz für den Graphen, fällt der Windstreifen weg
-		val wind = if (werte.wind.isNotEmpty() && h - zusatz - 34f * s - WIND_HOEHE * s >= 96f * s) WIND_HOEHE * s else 0f
-		graph(canvas, werte, farbe, nacht, b.toFloat(), 34f * s, h - zusatz - wind, s)
+		val wind = if (werte.wind.isNotEmpty() && h - zusatz - titel - WIND_HOEHE * s >= 96f * s) WIND_HOEHE * s else 0f
+		graph(Maler(context, nacht, 1f), canvas, werte, farbe, b.toFloat(), titel, h - zusatz - wind, s)
 		if (wind > 0) windstreifen(canvas, werte.wind, b.toFloat(), h - zusatz - wind, s)
-		if (zusatz > 0) zeile(context, canvas, werte.felder, farbe, nacht, b.toFloat(), h - zusatz, h.toFloat(), s)
+		if (zusatz > 0) zeile(Maler(context, nacht, 1f), canvas, werte.felder, b / s, (h - zusatz) / s, h / s, s)
 		return bitmap
 	}
 
-	private fun kopf(context: Context, canvas: Canvas, werte: ProfilWerte, farbe: Farbe, breite: Float, s: Float) {
-		val schrift = Windkopf.schrift(farbe, Typeface.BOLD).apply { textSize = 22f * s }
-		canvas.drawText(werte.titel, 12f * s, 25f * s, schrift)
-		val rechts = "${werte.hoehenmeter} Hm"
-		val start = breite - 12f * s - schrift.measureText(rechts)
-		canvas.drawText(rechts, start, 25f * s, schrift)
-		Windkopf.symbol(context, canvas, R.drawable.ic_trending_up, farbe, start - 15f * s, 17f * s, 22f * s)
+	// Links die Reichweite als Taste, daneben die Höhenmeter bis dahin
+	private fun kopf(maler: Maler, canvas: Canvas, werte: ProfilWerte, breite: Float, hoehe: Float, s: Float) {
+		canvas.save()
+		canvas.scale(s, s)
+		val taste = maler.breite(werte.titel, 25f) + 34f
+		maler.kasten(canvas, 6f, 5f, taste, hoehe - 8f, if (maler.nacht) Farbstil.taste(true) else Farbstil.dunkel(false), 10f)
+		val grundlinie = hoehe / 2 + 10f
+		maler.wort(canvas, werte.titel, 6f + taste / 2, grundlinie, 25f, Color.WHITE)
+		maler.symbol(canvas, R.drawable.ic_trending_up, taste + 30f, hoehe / 2 + 1f, 27f, Farbstil.neben(maler.nacht))
+		maler.wort(canvas, "${werte.hoehenmeter} m", taste + 50f, grundlinie + 1f, 28f, Farbstil.schrift(maler.nacht), maxBreite = breite - taste - 60f, lage = Paint.Align.LEFT)
+		canvas.restore()
 	}
 
-	private fun graph(canvas: Canvas, werte: ProfilWerte, farbe: Farbe, nacht: Boolean, breite: Float, oben: Float, unten: Float, s: Float) {
+	private fun graph(maler: Maler, canvas: Canvas, werte: ProfilWerte, farbe: Farbe, breite: Float, oben: Float, unten: Float, s: Float) {
 		val boden = unten - 28f * s
 		val decke = oben + 30f * s
 		val tief = werte.hoehen.min()
@@ -85,6 +93,7 @@ object ProfilAnsicht {
 		val proTeil = Profil.ABSCHNITTE / teile
 		// Ohne Kantenglättung bleiben zwischen den Flächen keine hellen Streifen
 		val flaeche = Paint().apply { isAntiAlias = false }
+		var steilste: Triple<Int, Double, Int>? = null
 		for (teil in 0 until teile) {
 			val von = teil * proTeil
 			val bis = von + proTeil
@@ -96,6 +105,7 @@ object ProfilAnsicht {
 				close()
 			}
 			flaeche.color = SeitenFarben.steigung(steigung)?.hintergrund ?: SeitenFarben.flach()
+			if (steigung >= STEIL_AB && steigung > (steilste?.second ?: 0.0)) steilste = Triple((von + bis) / 2, steigung, flaeche.color)
 			canvas.drawPath(pfad, flaeche)
 		}
 
@@ -113,6 +123,15 @@ object ProfilAnsicht {
 			linie,
 		)
 
+		steilste?.let { (index, steigung, ton) -> schild(canvas, farbe, "${steigung.roundToInt()} %", ton, x(index), y(werte.hoehen[index]), boden, breite, s) }
+
+		// Die eigene Stelle ist immer ganz links
+		maler.paint.style = Paint.Style.FILL
+		maler.paint.color = farbe.hintergrund
+		canvas.drawCircle(11f * s, y(werte.hoehen[0]), 11f * s, maler.paint)
+		maler.paint.color = farbe.schrift
+		canvas.drawCircle(11f * s, y(werte.hoehen[0]), 8f * s, maler.paint)
+
 		// Höchster Punkt
 		val gipfel = werte.hoehen.indices.maxByOrNull { werte.hoehen[it] } ?: 0
 		val schrift = Windkopf.schrift(farbe, Typeface.BOLD).apply { textSize = 22f * s }
@@ -124,7 +143,7 @@ object ProfilAnsicht {
 		val achse = Windkopf.schrift(farbe, Typeface.NORMAL).apply { textSize = 19f * s }
 		val schritt = SCHRITTE.firstOrNull { werte.km / it <= 5.01 } ?: SCHRITTE.last()
 		val ende = (werte.km / schritt + 0.01).toInt()
-		for (nummer in 0..ende) {
+		for (nummer in 1..ende) {
 			val km = nummer * schritt
 			val zahl = if (schritt < 1) Format.dezimal(km) else km.roundToInt().toString()
 			val beschriftung = if (nummer == ende) "$zahl km" else zahl
@@ -145,23 +164,33 @@ object ProfilAnsicht {
 		}
 	}
 
-	private fun zeile(context: Context, canvas: Canvas, felder: List<ProfilFeld>, normal: Farbe, nacht: Boolean, breite: Float, oben: Float, unten: Float, s: Float) {
-		canvas.drawRect(0f, oben, breite, unten, Paint().apply { color = SeitenFarben.linie(nacht) })
-		val zelle = breite / felder.size
-		felder.forEachIndexed { index, feld ->
-			val farbe = SeitenFarben.steigung(feld.steigung) ?: normal
-			val links = index * zelle + if (index == 0) 0f else s
-			val rechts = (index + 1) * zelle - if (index == felder.lastIndex) 0f else s
-			canvas.drawRect(links, oben + 2f * s, rechts, unten, Paint().apply { color = farbe.hintergrund })
+	// Die größte Steigung steht direkt am steilsten Stück
+	private fun schild(canvas: Canvas, farbe: Farbe, text: String, ton: Int, x: Float, kurve: Float, boden: Float, breite: Float, s: Float) {
+		val hoch = 30f * s
+		if (boden - kurve < hoch + 12f * s) return
+		val schrift = Windkopf.schrift(Farbe(0, if (ton == SeitenFarben.ROT.hintergrund && farbe.schrift == Color.BLACK) ton else farbe.schrift), Typeface.BOLD).apply { textSize = 23f * s }
+		val halb = schrift.measureText(text) / 2 + 8f * s
+		val mitte = x.coerceIn(halb + 4f * s, breite - halb - 4f * s)
+		val oben = ((kurve + boden) / 2 - hoch / 2).coerceIn(kurve + 8f * s, boden - hoch - 4f * s)
+		canvas.drawRoundRect(mitte - halb, oben, mitte + halb, oben + hoch, 8f * s, 8f * s, Paint(Paint.ANTI_ALIAS_FLAG).apply { color = farbe.hintergrund })
+		canvas.drawText(text, mitte - halb + 8f * s, oben + 23f * s, schrift)
+	}
 
-			val mitte = (links + rechts) / 2f
-			val titel = Windkopf.schrift(farbe, Typeface.NORMAL).apply { textSize = 17f * s }
-			val start = mitte - (titel.measureText(feld.titel) + 21f * s) / 2f
-			Windkopf.symbol(context, canvas, feld.symbol, farbe, start + 9f * s, oben + 19f * s, 18f * s)
-			canvas.drawText(feld.titel, start + 21f * s, oben + 25f * s, titel)
-			val wert = Windkopf.schrift(farbe, Typeface.BOLD).apply { textSize = 42f * s }
-			Windkopf.einpassen(wert, feld.text, rechts - links - 12f * s)
-			canvas.drawText(feld.text, mitte - wert.measureText(feld.text) / 2f, oben + 70f * s, wert)
+	private fun zeile(maler: Maler, canvas: Canvas, felder: List<ProfilFeld>, breite: Float, oben: Float, unten: Float, s: Float) {
+		val nacht = maler.nacht
+		val zelle = breite / felder.size
+		canvas.save()
+		canvas.scale(s, s)
+		felder.forEachIndexed { index, feld ->
+			val x = index * zelle
+			val farbe = SeitenFarben.steigung(feld.steigung)?.hintergrund
+			maler.kasten(canvas, x, oben, zelle, unten - oben, farbe?.let { Farbstil.zart(it, nacht) } ?: Farbstil.genau(Farbstil.band(nacht)))
+			if (index > 0) maler.kasten(canvas, x - 1f, oben, 2f, unten - oben, Farbstil.grund(nacht))
+			farbe?.let { maler.kasten(canvas, x, unten - 7f, zelle, 7f, it) }
+			maler.symbol(canvas, feld.symbol, x + 19f, oben + 17f, 23f, Farbstil.neben(nacht))
+			maler.wort(canvas, feld.titel, x + 36f, oben + 24f, 19f, Farbstil.neben(nacht), false, zelle - 40f, Paint.Align.LEFT)
+			maler.zahl(canvas, feld.text, x + zelle / 2, oben + 69f, 44f, Farbstil.schrift(nacht), zelle - 14f)
 		}
+		canvas.restore()
 	}
 }

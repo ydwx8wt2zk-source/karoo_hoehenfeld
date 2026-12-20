@@ -1,7 +1,7 @@
 /*
  * Datei: Maler.kt
  * Version: 1.0.0
- * Geändert: 20.12.2026 08:44
+ * Geändert: 20.12.2026 08:51
  */
 package de.fulland.hoehenfeld
 
@@ -9,7 +9,9 @@ import android.content.Context
 import android.graphics.Bitmap
 import android.graphics.Canvas
 import android.graphics.Color
+import android.graphics.LinearGradient
 import android.graphics.Paint
+import android.graphics.Shader
 import android.graphics.Typeface
 import android.os.Build
 import kotlin.math.roundToInt
@@ -43,6 +45,13 @@ object Farbstil {
 	fun gut(nacht: Boolean): Int = if (nacht) Color.rgb(0x35, 0xC4, 0x6A) else Color.rgb(0x15, 0x80, 0x3D)
 
 	fun blau(nacht: Boolean): Int = if (nacht) Color.rgb(0x4C, 0x8D, 0xFF) else Color.rgb(0x1D, 0x5F, 0xBF)
+
+	// Abgerundete Flächen auf normalem Hintergrund
+	fun kachel(nacht: Boolean): Int = if (nacht) Color.rgb(0x26, 0x26, 0x26) else Color.rgb(0xED, 0xEF, 0xF1)
+
+	// Auf der dunklen Musikseite
+	val MUSIK_TASTE = Color.rgb(0x14, 0x66, 0x3A)
+	val MUSIK_RUHIG = Color.rgb(0x14, 0x53, 0x2D)
 
 	// Schwarz auf Orange, sonst Weiß
 	fun auf(farbe: Int): Int = if (farbe == ORANGE || farbe == MUSIK_HELL) Color.BLACK else Color.WHITE
@@ -85,6 +94,13 @@ class Maler(val context: Context, val nacht: Boolean, private val faktor: Float)
 		return bitmap
 	}
 
+	// Farbverlauf nach rechts unten, wirkt ruhiger als eine einfarbige Fläche
+	fun verlauf(canvas: Canvas, x: Float, y: Float, breite: Float, hoehe: Float, farbe: Int) {
+		val dunkel = Color.rgb((Color.red(farbe) * 0.62f).roundToInt(), (Color.green(farbe) * 0.62f).roundToInt(), (Color.blue(farbe) * 0.62f).roundToInt())
+		val flaeche = Paint(Paint.DITHER_FLAG).apply { shader = LinearGradient(x, y, x + breite, y + hoehe, farbe, dunkel, Shader.TileMode.CLAMP) }
+		canvas.drawRect(x, y, x + breite, y + hoehe, flaeche)
+	}
+
 	// Enthält nur die Deckkraft und ist halb so groß, die Farbe kommt erst beim Anzeigen dazu
 	fun maske(breite: Float, hoehe: Float, malen: Canvas.() -> Unit): Bitmap = bild(breite, hoehe, Color.TRANSPARENT, Bitmap.Config.ALPHA_8, malen)
 
@@ -107,6 +123,8 @@ class Maler(val context: Context, val nacht: Boolean, private val faktor: Float)
 	private fun halbfett(stift: Paint) {
 		if (Build.VERSION.SDK_INT >= 28) stift.typeface = Typeface.create(Typeface.DEFAULT, 600, false)
 	}
+
+	fun breite(text: String, groesse: Float): Float = stift(Color.BLACK, groesse, true).measureText(text)
 
 	fun wort(canvas: Canvas, text: String, x: Float, y: Float, groesse: Float, farbe: Int, fett: Boolean = true, maxBreite: Float = 999f, lage: Paint.Align = Paint.Align.CENTER) {
 		val stift = stift(farbe, groesse, fett)

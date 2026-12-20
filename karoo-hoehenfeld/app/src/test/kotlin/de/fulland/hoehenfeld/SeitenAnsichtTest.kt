@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
  * Version: 1.35.0
- * Geändert: 20.12.2026 08:44
+ * Geändert: 20.12.2026 08:51
  */
 package de.fulland.hoehenfeld
 
@@ -448,8 +448,8 @@ class SeitenAnsichtTest {
 		rund("x3", SeitenWerte.VORSCHAU.copy(gegenwind = 32.0, wind = 35.0, boeen = 62.0, windrichtung = 170.0, temperatur = -12.0, geschwindigkeit = 28.2), false)
 		rund("u5", SeitenWerte.VORSCHAU, false, abbiegen = Abbiegehinweis(R.drawable.ic_flag, 120, 40, 14, ziel = true))
 		speichern("l1", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU.copy(lichtAn = false), true), 480, 726)
-		speichern("l2", GeraeteAnsicht.bauen(context, 480, 742, 85.0, GeraeteDataType.VORSCHAU, false, true), 480, 742)
-		speichern("l3", GeraeteAnsicht.bauen(context, 480, 742, 85.0, GeraeteDataType.VORSCHAU.take(4), true, false), 480, 742)
+		speichern("l2", GeraeteAnsicht.bauen(context, 480, 742, 85.0, GeraeteDataType.VORSCHAU, false, Lichtstand(Lichtlage.DA, "STEADY4", listOf("STEADY4"))), 480, 742)
+		speichern("l3", GeraeteAnsicht.bauen(context, 480, 742, 85.0, GeraeteDataType.VORSCHAU.take(4), true, Lichtstand(Lichtlage.DA, "OFF", listOf("STEADY4"))), 480, 742)
 		speichern("v5", SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU.copy(puls = null, gang = null, aus = weg), false), 480, 726)
 		speichern("w1", SeitenAnsicht.bauen(context, 480, 726, abfahrt.copy(wattSekunden = 30, kalorien = 2_847), true), 480, 726)
 		speichern("v3", KartenAnsicht.bauen(context, 480, 212, KartenWerte(SeitenWerte.VORSCHAU.copy(getrennt = weg), "12:05", "16:22", false), false), 480, 212)

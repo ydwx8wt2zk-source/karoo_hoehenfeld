@@ -1,7 +1,7 @@
 /*
  * Datei: Abbiegen.kt
- * Version: 1.4.0
- * Geändert: 19.12.2026 19:42
+ * Version: 1.5.0
+ * Geändert: 20.12.2026 08:51
  */
 package de.fulland.hoehenfeld
 
@@ -28,8 +28,22 @@ data class Abbiegehinweis(
 	val entfernung: String
 		get() = if (meter < 20) "Jetzt" else "$meter m"
 
-	val zusatz: String
-		get() = listOfNotNull("Ziel".takeIf { ziel }, "Kreisel".takeIf { kreisel }, sekunden?.let { if (kreisel || ziel) "$it Sek." else "in $it Sek." }).joinToString(" · ")
+	val richtung: String
+		get() = when {
+			ziel -> "Ziel"
+			kreisel -> "Kreisel"
+			symbol == R.drawable.ic_corner_up_right -> "rechts abbiegen"
+			symbol == R.drawable.ic_corner_up_left -> "links abbiegen"
+			symbol == R.drawable.ic_arrow_bear_right -> "halb rechts"
+			symbol == R.drawable.ic_arrow_bear_left -> "halb links"
+			symbol == R.drawable.ic_arrow_sharp_turn_right -> "scharf rechts"
+			symbol == R.drawable.ic_arrow_sharp_turn_left -> "scharf links"
+			symbol == R.drawable.ic_arrow_back_up -> "wenden"
+			else -> "geradeaus"
+		}
+
+	val dauer: String
+		get() = sekunden?.let { "$it s" }.orEmpty()
 
 	val windText: String
 		get() = when {

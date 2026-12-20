@@ -1,7 +1,7 @@
 /*
  * Datei: FarbAnsicht.kt
  * Version: 1.0.0
- * Geändert: 20.12.2026 08:44
+ * Geändert: 20.12.2026 08:51
  */
 package de.fulland.hoehenfeld
 
@@ -402,8 +402,8 @@ object FarbAnsicht {
 				if (pause == null || pause.faellig || pause.quittiert) {
 					wort(this, pause?.titel ?: "Trinken", 75f, 24f, 22f, vorn, false, 146f)
 				} else {
-					kasten(this, 0f, 10f, 150f, 14f, if (farbe == null) Farbstil.leer(nacht) else Color.argb(0x40, 0, 0, 0), 7f)
-					kasten(this, 0f, 10f, (150f * pause.sekunden / (minuten.coerceAtLeast(1) * 60f)).coerceIn(14f, 150f), 14f, if (farbe == null) Farbstil.blau(nacht) else vorn, 7f)
+					kasten(this, 12f, 10f, 128f, 14f, if (farbe == null) Farbstil.leer(nacht) else Color.argb(0x40, 0, 0, 0), 7f)
+					kasten(this, 12f, 10f, (128f * pause.sekunden / (minuten.coerceAtLeast(1) * 60f)).coerceIn(14f, 128f), 14f, if (farbe == null) Farbstil.blau(nacht) else vorn, 7f)
 				}
 			})
 

@@ -1,7 +1,7 @@
 /*
  * Datei: ReifenAnsicht.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 20:28
+ * Version: 1.1.0
+ * Geändert: 20.12.2026 08:51
  */
 package de.fulland.hoehenfeld
 
@@ -12,7 +12,6 @@ import android.graphics.Color
 import android.graphics.DashPathEffect
 import android.graphics.Paint
 import android.graphics.Path
-import android.graphics.Typeface
 import android.widget.RemoteViews
 import kotlin.math.min
 import kotlin.math.roundToInt
@@ -22,7 +21,6 @@ object ReifenAnsicht {
 	private const val RAD_BREITE = 480f
 	private const val RAD_HOEHE = 290f
 	private const val SCHMAL = 300f
-	private val ORANGE = Color.rgb(0xE0, 0x7B, 0x00)
 
 	fun bauen(context: Context, breite: Int, hoehe: Int, staende: Map<Reifen, Reifenstand>, nacht: Boolean): RemoteViews {
 		return RemoteViews(context.packageName, R.layout.field_reifen).apply {
@@ -52,11 +50,12 @@ object ReifenAnsicht {
 	}
 
 	private class Stift(val context: Context, val nacht: Boolean) {
+		val maler = Maler(context, nacht, 1f)
 		val normal = SeitenFarben.normal(nacht)
-		val grau = SeitenFarben.grau(nacht)
+		val grau = Farbstil.neben(nacht)
 		val leer = if (nacht) Color.rgb(0x3A, 0x3A, 0x3A) else Color.rgb(0xDC, 0xDC, 0xDC)
 		val rahmen = if (nacht) Color.rgb(0x9A, 0x9A, 0x9A) else Color.rgb(0x4A, 0x4A, 0x4A)
-		val gruen = SeitenFarben.akkuSymbol(Akkustufe.VOLL, nacht)
+		val gruen = Farbstil.GRUEN
 		val rot = SeitenFarben.getrennt(nacht)
 		val paint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
 			strokeCap = Paint.Cap.ROUND
@@ -64,11 +63,18 @@ object ReifenAnsicht {
 		}
 
 		fun farbe(lage: Drucklage): Int = when (lage) {
-			Drucklage.KEIN_SIGNAL -> grau
-			Drucklage.OHNE_ZIEL -> SeitenFarben.BLAU.hintergrund
+			Drucklage.KEIN_SIGNAL -> SeitenFarben.grau(nacht)
+			Drucklage.OHNE_ZIEL -> Farbstil.BLAU
 			Drucklage.GUT -> gruen
-			Drucklage.DANEBEN -> ORANGE
+			Drucklage.DANEBEN -> Farbstil.ORANGE
+			Drucklage.KRITISCH -> Farbstil.ROT
+		}
+
+		// Orange ist als Schrift auf Weiß zu hell
+		fun textfarbe(lage: Drucklage): Int = when (lage) {
+			Drucklage.DANEBEN -> if (nacht) Farbstil.ORANGE else Color.rgb(0xB4, 0x53, 0x09)
 			Drucklage.KRITISCH -> rot
+			else -> grau
 		}
 
 		fun Canvas.linie(farbe: Int, staerke: Float, malen: Path.() -> Unit) {
@@ -85,14 +91,7 @@ object ReifenAnsicht {
 			drawCircle(x, y, radius, paint)
 		}
 
-		fun Canvas.wort(text: String, x: Float, y: Float, groesse: Float, farbe: Int, fett: Boolean = false, maxBreite: Float = 999f, lage: Paint.Align = Paint.Align.CENTER) {
-			val schrift = Windkopf.schrift(Farbe(0, farbe), if (fett) Typeface.BOLD else Typeface.NORMAL).apply {
-				textSize = groesse
-				textAlign = lage
-			}
-			Windkopf.einpassen(schrift, text, maxBreite)
-			drawText(text, x, y, schrift)
-		}
+		fun Canvas.wort(text: String, x: Float, y: Float, groesse: Float, farbe: Int, fett: Boolean = false, maxBreite: Float = 999f, lage: Paint.Align = Paint.Align.CENTER) = maler.wort(this, text, x, y, groesse, farbe, fett, maxBreite, lage)
 
 		fun fahrrad(canvas: Canvas, staende: Map<Reifen, Reifenstand>) = with(canvas) {
 			// Rahmen, Sattelstütze und Gabel, die Räder decken ihre Enden ab
@@ -149,7 +148,8 @@ object ReifenAnsicht {
 			if (stand == null) return@with
 			val farbe = farbe(stand.lage)
 			kreis(x, MITTE_Y, RADIUS + 12f, normal.hintergrund)
-			kreis(x, MITTE_Y, RADIUS - 13f, leer, 3f)
+			// Das Innere trägt die Farbe des Reifens ganz zart
+			kreis(x, MITTE_Y, RADIUS, if (stand.lage == Drucklage.KEIN_SIGNAL) Farbstil.band(nacht) else Farbstil.zart(farbe, nacht))
 			when (stand.lage) {
 				// Platter Reifen
 				Drucklage.KRITISCH -> linie(farbe, REIFEN) {
@@ -170,11 +170,10 @@ object ReifenAnsicht {
 			if (stand.druck == null) {
 				Windkopf.symbol(context, this, R.drawable.ic_access_point_off, Farbe(0, farbe), x, MITTE_Y, 54f)
 			} else {
-				wort(Format.dezimal(stand.druck), x, MITTE_Y + 20f, 62f, if (stand.lage == Drucklage.KRITISCH) farbe else normal.schrift, fett = true, maxBreite = 118f)
-				wort("Ziel ${Format.dezimal(stand.ziel)}", x, MITTE_Y + 47f, 20f, grau)
+				maler.zahl(this, Format.dezimal(stand.druck), x, MITTE_Y + 20f, 66f, normal.schrift, 120f)
+				wort("Ziel ${Format.dezimal(stand.ziel)}", x, MITTE_Y + 50f, 22f, grau)
 			}
-			val ruhig = stand.lage != Drucklage.DANEBEN && stand.lage != Drucklage.KRITISCH
-			wort(stand.text, x, MITTE_Y + RADIUS + 42f, 23f, if (ruhig) grau else farbe, fett = !ruhig, maxBreite = 196f)
+			wort(stand.text, x, MITTE_Y + RADIUS + 42f, 24f, textfarbe(stand.lage), fett = true, maxBreite = 196f)
 		}
 
 		// Je Reifen eine Zeile, der Balken nur bei genug Breite
@@ -189,7 +188,6 @@ object ReifenAnsicht {
 				val stand = staende[reifen] ?: return@forEachIndexed
 				val oben = index * zeile + (zeile - ZEILE) / 2
 				val farbe = farbe(stand.lage)
-				val ruhig = stand.lage != Drucklage.DANEBEN && stand.lage != Drucklage.KRITISCH
 				if (index > 0) {
 					paint.style = Paint.Style.FILL
 					paint.color = SeitenFarben.linie(nacht)
@@ -197,12 +195,12 @@ object ReifenAnsicht {
 				}
 				wort(reifen.titel, 14f, oben + 35f, 23f, normal.schrift, fett = true, lage = Paint.Align.LEFT)
 				// In der schmalen Fassung steht der Zustand als Farbpunkt neben dem Namen
-				if (schmal) kreis(26f, oben + 64f, 11f, farbe) else wort(stand.text.removePrefix("${reifen.titel} ").replace(reifen.titel, "kein Ziel"), 14f, oben + 74f, 22f, if (ruhig) grau else farbe, fett = !ruhig, maxBreite = 172f, lage = Paint.Align.LEFT)
+				if (schmal) kreis(26f, oben + 64f, 11f, farbe) else wort(stand.text.removePrefix("${reifen.titel} ").replace(reifen.titel, "kein Ziel"), 14f, oben + 74f, 22f, textfarbe(stand.lage), fett = true, maxBreite = 172f, lage = Paint.Align.LEFT)
 				val zahlRechts = if (schmal) rand - 12f else 296f
 				if (stand.druck == null) {
 					Windkopf.symbol(context, this, R.drawable.ic_access_point_off, Farbe(0, grau), zahlRechts - 42f, oben + 50f, 48f)
 				} else {
-					wort(Format.dezimal(stand.druck), zahlRechts, oben + 72f, 62f, if (stand.lage == Drucklage.KRITISCH) farbe else normal.schrift, fett = true, maxBreite = 110f, lage = Paint.Align.RIGHT)
+					maler.zahl(this, Format.dezimal(stand.druck), zahlRechts, oben + 72f, 64f, normal.schrift, 112f, Paint.Align.RIGHT)
 				}
 				if (schmal) return@forEachIndexed
 				if (stand.druck != null) wort("bar", 302f, oben + 72f, 20f, grau, lage = Paint.Align.LEFT)
@@ -229,7 +227,7 @@ object ReifenAnsicht {
 			const val VORN_X = 378f
 			const val MITTE_Y = 150f
 			const val RADIUS = 84f
-			const val REIFEN = 15f
+			const val REIFEN = 19f
 			const val ZEILE = 100f
 
 			// Ein bar Abweichung in Punkten

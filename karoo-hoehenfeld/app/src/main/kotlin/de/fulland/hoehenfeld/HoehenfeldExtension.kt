@@ -1,7 +1,7 @@
 /*
  * Datei: HoehenfeldExtension.kt
  * Version: 1.36.0
- * Geändert: 20.12.2026 08:44
+ * Geändert: 20.12.2026 08:51
  */
 package de.fulland.hoehenfeld
 

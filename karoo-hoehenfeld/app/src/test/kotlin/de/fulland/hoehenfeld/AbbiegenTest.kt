@@ -1,7 +1,7 @@
 /*
  * Datei: AbbiegenTest.kt
- * Version: 1.1.0
- * Geändert: 19.12.2026 11:36
+ * Version: 1.2.0
+ * Geändert: 20.12.2026 08:51
  */
 package de.fulland.hoehenfeld
 
@@ -79,7 +79,7 @@ class AbbiegenTest {
 		rechner.windrichtung = 0.0
 		val quer = rechner.berechnen()!!
 		assertEquals(R.drawable.ic_corner_up_right, quer.symbol)
-		assertEquals(listOf("250 m", "in 50 Sek.", "Seite"), listOf(quer.entfernung, quer.zusatz, quer.windart))
+		assertEquals(listOf("250 m", "50 s", "Seite"), listOf(quer.entfernung, quer.dauer, quer.windart))
 		assertEquals(6.0, quer.steigung!!, 0.1)
 		// Wind weht nach links, nach der Rechtskurve also von vorn
 		rechner.windrichtung = 270.0

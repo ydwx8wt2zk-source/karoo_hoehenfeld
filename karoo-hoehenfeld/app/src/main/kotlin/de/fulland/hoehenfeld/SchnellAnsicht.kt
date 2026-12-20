@@ -1,7 +1,7 @@
 /*
  * Datei: SchnellAnsicht.kt
  * Version: 1.9.0
- * Geändert: 20.12.2026 08:44
+ * Geändert: 20.12.2026 08:51
  */
 package de.fulland.hoehenfeld
 
@@ -70,7 +70,6 @@ object SchnellAnsicht {
 	)
 
 	private fun musik(context: Context, views: RemoteViews, stand: SchnellStand, nacht: Boolean, faktor: Float, klicks: Map<SchnellAktion, PendingIntent>?) = with(views) {
-		val ruhig = Color.rgb(0x14, 0x66, 0x3A)
 		setInt(R.id.zugriff_musik, "setBackgroundColor", Farbstil.musikGrund(nacht))
 		setInt(R.id.zugriff_musik_linie, "setColorFilter", Farbstil.GRUEN)
 		setInt(R.id.zugriff_musik_symbol, "setColorFilter", Farbstil.MUSIK_HELL)
@@ -84,13 +83,13 @@ object SchnellAnsicht {
 			else -> if (stand.musikLaeuft) "Pause" else "Abspielen"
 		}
 		val startbar = stand.musikHinweis == null || stand.musikHinweis == Hinweis.NICHTS
-		val tasten = Tasten(context, nacht, faktor, ruhig)
+		val tasten = Tasten(context, nacht, faktor, Farbstil.MUSIK_TASTE)
 		removeAllViews(R.id.zugriff_musik_tasten)
 		addView(R.id.zugriff_musik_tasten, tasten.bauen(Taste(if (stand.musikLaeuft) R.drawable.ic_player_pause else R.drawable.ic_player_play, name, farbe = Farbstil.GRUEN.takeIf { startbar }, klick = klicks?.get(SchnellAktion.MUSIK)), Tastenart.QUER, 28f))
 		addView(R.id.zugriff_musik_tasten, tasten.bauen(Taste(R.drawable.ic_player_skip_forward, "Weiter", farbe = Farbstil.GRUEN.takeIf { stand.musikHinweis == null }, klick = klicks?.get(SchnellAktion.TITEL)), Tastenart.QUER, 28f))
 	}
 
-	private fun licht(licht: Lichtstand): String = when (licht.lage) {
+	fun licht(licht: Lichtstand): String = when (licht.lage) {
 		Lichtlage.FEHLT -> "nicht gekoppelt"
 		Lichtlage.SUCHT -> "verbindet …"
 		Lichtlage.GETRENNT -> "getrennt"
