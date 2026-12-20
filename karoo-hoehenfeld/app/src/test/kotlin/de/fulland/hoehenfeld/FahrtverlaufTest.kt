@@ -1,7 +1,7 @@
 /*
  * Datei: FahrtverlaufTest.kt
- * Version: 1.2.0
- * Geändert: 20.12.2026 16:35
+ * Version: 1.3.0
+ * Geändert: 20.12.2026 17:23
  */
 package de.fulland.hoehenfeld
 
@@ -52,6 +52,44 @@ class FahrtverlaufTest {
 		assertNull(wert(listOf(120, 170, 210, 150, 230), maxPuls = 0))
 		// Harte 20 Minuten sind ein Nachweis
 		assertEquals(256, wert(listOf(270, 270, 270, 270, 270))?.ftp)
+	}
+
+	@Test
+	fun tour() {
+		val rechner = Tourrechner()
+		// Flach, 2 km mit 6 %, eben, hinunter, 1 km mit 4 %, dann eine sanfte Steigung, die nicht zählt
+		val profil = listOf(0 to 100, 3_000 to 100, 5_000 to 220, 6_000 to 220, 8_000 to 90, 9_000 to 130, 10_500 to 130, 14_000 to 170)
+		fun hoehe(meter: Int): Double {
+			val (von, bis) = profil.zipWithNext().first { meter <= it.second.first }
+			return von.second + (bis.second - von.second) * (meter - von.first).toDouble() / (bis.first - von.first)
+		}
+		for (meter in 0..14_000 step 5) {
+			rechner.zaehlen(if (meter in 3_000..5_000) 250.0 else 150.0)
+			rechner.strecke(meter.toDouble(), hoehe(meter))
+			rechner.zeit(meter * 200.0)
+			rechner.hoehenmeter(meter / 70.0)
+		}
+		rechner.radar(Radarzaehlung(true, 4, 1))
+		val gesichert = Tourrechner().apply { lesen(rechner.text()) }
+		val tour = rechner.auswerten(listOf(100, 300))!!
+		assertEquals(listOf(14_000, 2_800, 200, 4, 1), listOf(tour.meter, tour.sekunden, tour.hoehenmeter, tour.autos, tour.schnelle))
+		assertEquals(18.0, tour.kmh, 0.01)
+		assertEquals(tour.toString(), 2, tour.anstiege.size)
+		val (erster, zweiter) = tour.anstiege
+		assertTrue(erster.toString(), erster.meter in 1_900..2_250 && erster.hoehenmeter in 115..120 && erster.watt!! in 230..250)
+		assertTrue(zweiter.toString(), zweiter.meter in 900..1_300 && zweiter.hoehenmeter in 37..41)
+		assertEquals(tour, Tour.lesen(tour.text()))
+		assertEquals(tour, gesichert.auswerten(listOf(100, 300)))
+		rechner.loeschen()
+		assertNull(rechner.auswerten(emptyList()))
+	}
+
+	@Test
+	fun abend() {
+		val warnung = Abendwarnung()
+		val minute = 60_000L
+		fun faellig(jetzt: Int, ankunft: Int, gefahren: Int = 60) = warnung.faellig(jetzt * minute, ankunft * minute, 1_000 * minute, gefahren * 60_000.0)
+		assertEquals(listOf(false, false, true, false, true, false), listOf(faellig(800, 1_040, 10), faellig(800, 1_002), faellig(800, 1_040), faellig(830, 1_040), faellig(861, 1_040), faellig(1_001, 1_040)))
 	}
 
 	@Test

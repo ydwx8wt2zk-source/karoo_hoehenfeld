@@ -1,7 +1,7 @@
 /*
  * Datei: RadarverkehrTest.kt
- * Version: 1.1.0
- * Geändert: 20.12.2026 15:16
+ * Version: 1.2.0
+ * Geändert: 20.12.2026 17:23
  */
 package de.fulland.hoehenfeld
 
@@ -35,6 +35,32 @@ class RadarverkehrTest {
 		rechner.auto(12, stufe = 0)
 		assertEquals(Verkehr(vorbei = true), rechner.stand(12_000, 30))
 		assertEquals(Verkehr(), rechner.stand(15_000, 30))
+	}
+
+	@Test
+	fun signale() {
+		val rechner = Verkehrsrechner()
+		val folge = mutableListOf<Pair<Int, Radarsignal>>()
+		fun pruefen(sekunde: Int) = rechner.signal(sekunde * 1_000L, 30)?.let { folge += sekunde to it }
+		// Ein langsames Auto, kurz fällt das Radar aus, danach ein schnelles und die freie Straße
+		for (sekunde in 0..8) {
+			if (sekunde == 5) rechner.auto(sekunde, stufe = 0) else rechner.auto(sekunde, 140.0 - sekunde * 4)
+			pruefen(sekunde)
+		}
+		for (sekunde in 9..13) {
+			rechner.auto(sekunde, 108.0 - (sekunde - 8) * 4, 140.0 - (sekunde - 9) * 15)
+			pruefen(sekunde)
+		}
+		for (sekunde in 14..20) {
+			rechner.auto(sekunde, stufe = 0)
+			pruefen(sekunde)
+		}
+		assertEquals(listOf(2 to Radarsignal.LANGSAM, 11 to Radarsignal.SCHNELL, 16 to Radarsignal.FREI), folge)
+		assertEquals(Radarzaehlung(true, 2, 1), rechner.zaehlung())
+		assertEquals(Radarzaehlung(true, 0, 0), rechner.zaehlung())
+		// Allein und mit hoher Warnstufe kommt der Ton sofort
+		rechner.auto(30, 140.0, stufe = 2)
+		assertEquals(Radarsignal.SCHNELL, rechner.signal(30_000, 30))
 	}
 
 	@Test

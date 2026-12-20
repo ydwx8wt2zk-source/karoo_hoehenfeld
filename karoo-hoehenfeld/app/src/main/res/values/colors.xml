@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: colors.xml
-	Version: 1.9.0
-	Geändert: 20.12.2026 16:54
+	Version: 1.10.0
+	Geändert: 20.12.2026 17:23
 -->
 <resources>
 	<color name="field_muted">#FF5A5A5A</color>
@@ -13,6 +13,8 @@
 	<color name="hinweis_wetter">#37474F</color>
 	<color name="hinweis_rot">#C62828</color>
 	<color name="hinweis_schrift">#FFFFFF</color>
+	<color name="hinweis_hell">#FFFFFF</color>
+	<color name="hinweis_abend">#4B2E9E</color>
 	<color name="radar_gelb">#FFE600</color>
 	<color name="radar_rot">#FF0A1E</color>
 	<color name="menu_hintergrund">#000000</color>

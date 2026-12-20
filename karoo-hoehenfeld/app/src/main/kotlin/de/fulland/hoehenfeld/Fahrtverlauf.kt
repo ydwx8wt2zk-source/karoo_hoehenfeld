@@ -1,7 +1,7 @@
 /*
  * Datei: Fahrtverlauf.kt
- * Version: 1.3.0
- * Geändert: 20.12.2026 16:35
+ * Version: 1.4.0
+ * Geändert: 20.12.2026 17:23
  */
 package de.fulland.hoehenfeld
 
@@ -25,6 +25,7 @@ data class Hoehenbild(val hoehen: List<Int>, val stelle: Float)
 object Fahrtverlauf {
 	private const val ZEITEN = "zeiten"
 	private const val FTPWERTE = "ftp"
+	private const val TOURWERTE = "tour"
 	private var karoo: KarooSystemService? = null
 	private var context: Context? = null
 	private var consumer: List<String> = emptyList()
@@ -34,6 +35,7 @@ object Fahrtverlauf {
 	private var letzteStrecke: Double? = null
 	private val tempo = Tempoverlauf()
 	private val ftprechner = Ftprechner()
+	private val tourrechner = Tourrechner()
 
 	@Volatile
 	private var puls: Double? = null
@@ -63,11 +65,14 @@ object Fahrtverlauf {
 		karoo = karooSystem
 		zeiten.lesen(speicher(context).getString(ZEITEN, null))
 		ftprechner.lesen(speicher(context).getString(FTPWERTE, null))
+		tourrechner.lesen(speicher(context).getString(TOURWERTE, null))
 		consumer = listOf(
 			karooSystem.wert(DataType.Type.SMOOTHED_3S_AVERAGE_POWER, DataType.Field.SMOOTHED_3S_AVERAGE_POWER) { watt = it },
 			karooSystem.wert(DataType.Type.SMOOTHED_3S_AVERAGE_SPEED, DataType.Field.SMOOTHED_3S_AVERAGE_SPEED) { geschwindigkeit = it },
 			karooSystem.wert(DataType.Type.PRESSURE_ELEVATION_CORRECTION, DataType.Field.PRESSURE_ELEVATION) { hoehe = it },
 			karooSystem.wert(DataType.Type.DISTANCE, DataType.Field.DISTANCE, ::strecke),
+			karooSystem.wert(DataType.Type.ELAPSED_TIME, DataType.Field.ELAPSED_TIME) { zeit -> if (faehrt) zeit?.let(tourrechner::zeit) },
+			karooSystem.wert(DataType.Type.ELEVATION_GAIN, DataType.Field.ELEVATION_GAIN) { hm -> if (faehrt) hm?.let(tourrechner::hoehenmeter) },
 			karooSystem.wert(DataType.Type.HEART_RATE, DataType.Field.HEART_RATE) { puls = it },
 			karooSystem.addConsumer { neu: UserProfile ->
 				profil = neu
@@ -90,7 +95,7 @@ object Fahrtverlauf {
 	fun fahrt(zustand: RideState) {
 		faehrt = zustand is RideState.Recording
 		if (zustand is RideState.Idle) {
-			ftpAuswerten()
+			auswerten()
 			zeiten.loeschen()
 			hoehen.clear()
 			tempo.loeschen()
@@ -98,6 +103,8 @@ object Fahrtverlauf {
 		}
 		if (!faehrt) sichern()
 	}
+
+	fun radar(zaehlung: Radarzaehlung) = tourrechner.radar(zaehlung)
 
 	fun zonenzeit(): List<Int> = zeiten.minuten()
 
@@ -111,13 +118,15 @@ object Fahrtverlauf {
 		if (!faehrt) return
 		geschwindigkeit?.let { tempo.zaehlen(it * 3.6, hoehe) }
 		ftprechner.zaehlen(watt, puls)
+		tourrechner.zaehlen(watt)
 		if (zeiten.zaehlen(watt, context?.let { Trainingszonen.watt(it, zonen) } ?: zonen) % 30 == 0) sichern()
 	}
 
 	@Synchronized
 	private fun strecke(meter: Double?) {
-		val hier = hoehe?.toInt() ?: return
 		if (meter == null || !faehrt) return
+		tourrechner.strecke(meter, hoehe)
+		val hier = hoehe?.toInt() ?: return
 		val letzte = letzteStrecke
 		if (letzte != null && abs(meter - letzte) < ABSTAND) return
 		letzteStrecke = meter
@@ -125,22 +134,32 @@ object Fahrtverlauf {
 		while (hoehen.size > PUNKTE) hoehen.removeFirst()
 	}
 
-	// Nach der Fahrt wartet die Schätzung im Menü, bis sie übernommen oder verworfen ist
-	private fun ftpAuswerten() {
+	// Nach der Fahrt gibt es nur ein Fenster, auch wenn zusätzlich eine FTP-Schätzung wartet
+	private fun auswerten() {
 		val app = context ?: return
-		val schaetzung = ftprechner.auswerten(Einstellungen.maxPuls(app) ?: profil?.maxHr ?: 0)
-		ftprechner.loeschen()
-		if (schaetzung == null) return
-		val neu = Ftpspeicher.merken(app, schaetzung, System.currentTimeMillis())
-		val bisher = (Einstellungen.ftp(app) ?: profil?.ftp)?.let { "bisher $it W" }.orEmpty()
-		Hinweisfenster.melden(InRideAlert("ftp", R.drawable.ic_bolt, "FTP etwa ${neu.ftp} W", bisher, 30_000, R.color.hinweis_trinken, R.color.hinweis_schrift), "Antippen zum Ansehen") {
-			app.startActivity(Intent(app, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK).putExtra(Menuseite.SCHLUESSEL, Menuseite.ZONEN.ordinal))
+		val ftp = ftpAuswerten(app)
+		val tour = tourrechner.auswerten(zeiten.sekunden())
+		tourrechner.loeschen()
+		tour?.let { Tourspeicher.merken(app, it) }
+		if (tour == null && ftp == null) return
+		val titel = if (tour == null) "FTP etwa ${ftp?.ftp} W" else "Tour fertig"
+		val text = listOfNotNull(tour?.let { "${Format.kilometer(it.meter.toDouble())} km" }, ftp?.takeIf { tour != null }?.let { "FTP etwa ${it.ftp} W" }).joinToString(" · ")
+		val ziel = if (tour == null) Menuseite.ZONEN else Menuseite.TOUR
+		Hinweisfenster.melden(InRideAlert("tour", if (tour == null) R.drawable.ic_bolt else R.drawable.ic_flag, titel, text, 30_000, R.color.hinweis_trinken, R.color.hinweis_schrift), "Antippen zum Ansehen") {
+			app.startActivity(Intent(app, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK).putExtra(Menuseite.SCHLUESSEL, ziel.ordinal))
 			null
 		}
 	}
 
+	// Die Schätzung wartet im Menü, bis sie übernommen oder verworfen ist
+	private fun ftpAuswerten(app: Context): Ftpschaetzung? {
+		val schaetzung = ftprechner.auswerten(Einstellungen.maxPuls(app) ?: profil?.maxHr ?: 0)
+		ftprechner.loeschen()
+		return schaetzung?.let { Ftpspeicher.merken(app, it, System.currentTimeMillis()) }
+	}
+
 	private fun sichern() {
-		context?.let { speicher(it).edit().putString(ZEITEN, zeiten.text()).putString(FTPWERTE, ftprechner.text()).apply() }
+		context?.let { speicher(it).edit().putString(ZEITEN, zeiten.text()).putString(FTPWERTE, ftprechner.text()).putString(TOURWERTE, tourrechner.text()).apply() }
 	}
 
 	private fun speicher(context: Context) = context.getSharedPreferences("verlauf", Context.MODE_PRIVATE)
@@ -200,6 +219,9 @@ class Zonenzeit {
 
 	@Synchronized
 	fun minuten(): List<Int> = sekunden.map { (it + 30) / 60 }.let { liste -> liste.take(liste.indexOfLast { it > 0 } + 1) }
+
+	@Synchronized
+	fun sekunden(): List<Int> = sekunden.toList()
 
 	@Synchronized
 	fun loeschen() = sekunden.fill(0)

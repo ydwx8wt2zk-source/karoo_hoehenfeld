@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: strings.xml
-	Version: 1.35.0
-	Geändert: 20.12.2026 16:54
+	Version: 1.36.0
+	Geändert: 20.12.2026 17:23
 -->
 <resources>
 	<string name="app_name">KarooApp</string>
@@ -73,6 +73,20 @@
 	<string name="radar_schneller">%1$d km/h schneller</string>
 	<string name="radar_gelb">bis %1$d km/h schneller</string>
 	<string name="radar_rot">ab %1$d km/h schneller</string>
+	<string name="radarton_titel">Ton</string>
+	<string name="radarton">Auto kommt</string>
+	<string name="radarton_rot">Nur bei roten Autos</string>
+	<string name="freiton">Straße wieder frei</string>
+	<string name="radarton_probe">So klingt es</string>
+	<string name="radarton_langsam">Langsam, einmal</string>
+	<string name="radarton_schnell">Schnell, dreimal</string>
+	<string name="radarton_frei">Frei, kurz und tief</string>
+	<string name="radarton_info">Danach im Karoo das Radar stumm stellen, sonst piepen beide.</string>
+	<string name="menu_tour">Letzte Tour</string>
+	<string name="tour_leer">Nach der nächsten Fahrt ab 2 Kilometern steht hier die Zusammenfassung.</string>
+	<string name="tour_ftp">FTP etwa %1$d W ansehen</string>
+	<string name="anstiegshinweis">Hinweis 500 m vor einem Anstieg</string>
+	<string name="lichtwarnung">Warnung bei Ankunft im Dunkeln</string>
 	<string name="radar_info">Gemeint ist der Unterschied zu deinem eigenen Tempo. Bis es gemessen ist, zählt die Warnstufe des Radars.</string>
 	<string name="reifen_name">Reifendruck</string>
 	<string name="reifen_description">Druck vorn und hinten mit Zielbereich und Warnung bei Druckverlust</string>

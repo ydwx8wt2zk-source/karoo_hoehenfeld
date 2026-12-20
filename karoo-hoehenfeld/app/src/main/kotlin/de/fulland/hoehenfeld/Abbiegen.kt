@@ -1,7 +1,7 @@
 /*
  * Datei: Abbiegen.kt
- * Version: 1.6.0
- * Geändert: 20.12.2026 15:16
+ * Version: 1.7.0
+ * Geändert: 20.12.2026 17:23
  */
 package de.fulland.hoehenfeld
 
@@ -80,6 +80,9 @@ data class Anstiegslage(
 	}
 }
 
+// Ein Anstieg voraus, meter ist der Weg bis zu seinem Beginn, spitze die steilsten 100 Meter in Prozent
+data class Anstiegsvorschau(val meter: Int, val lage: Anstiegslage, val spitze: Double)
+
 // Läuft im Hintergrund mit und liefert allen Seiten denselben Hinweis
 object Abbiegen {
 	private var karoo: KarooSystemService? = null
@@ -123,6 +126,8 @@ object Abbiegen {
 
 	fun restAnstieg(): Double? = rechner.restAnstieg()
 
+	fun naechsterAnstieg(): Anstiegsvorschau? = rechner.naechsterAnstieg()
+
 	fun hoehenbild(): Hoehenbild? = rechner.hoehenbild()
 
 	// Route und die eigene Stelle darauf
@@ -159,6 +164,7 @@ class Abbiegerechner {
 
 	private var anstiege: List<Anstieg> = emptyList()
 	private var ausgeblendet: Double? = null
+	private val angekuendigt = mutableSetOf<Double>()
 	private var mittel: Double? = null
 	private var mittelZeit = 0L
 	private var letzterTon: Double? = null
@@ -173,7 +179,10 @@ class Abbiegerechner {
 	@Synchronized
 	fun route(strecke: Strecke?, hoehen: List<HoehenPunkt>, abseits: Boolean, anstiege: List<Anstieg> = emptyList()) {
 		this.anstiege = anstiege.sortedBy { it.start }
-		if (strecke == null) letzterTon = null
+		if (strecke == null) {
+			letzterTon = null
+			angekuendigt.clear()
+		}
 		this.strecke = strecke
 		this.hoehen = hoehen
 		this.abseits = abseits
@@ -295,6 +304,26 @@ class Abbiegerechner {
 	@Synchronized
 	fun restAnstieg(): Double? = laufenderAnstieg()?.let { (anstieg, position) -> anstieg.ende - position }
 
+	// Liefert jeden Anstieg nur einmal, kurz bevor er beginnt
+	@Synchronized
+	fun naechsterAnstieg(): Anstiegsvorschau? {
+		val strecke = strecke ?: return null
+		if (abseits || hoehen.size < 2) return null
+		val position = strecke.laenge - (rest ?: return null)
+		val anstieg = anstiege.firstOrNull { it.laenge >= ANSTIEG_KURZ && it.start - position in 50.0..ANSTIEG_VORAUS && it.start !in angekuendigt } ?: return null
+		angekuendigt += anstieg.start
+		val stueck = anstieg.laenge / Anstiegslage.PUNKTE
+		val verlauf = (0..Anstiegslage.PUNKTE).map { Profil.hoehe(hoehen, anstieg.start + stueck * it) }
+		val fenster = (100 / stueck).roundToInt().coerceIn(1, Anstiegslage.PUNKTE)
+		val spitze = (0..Anstiegslage.PUNKTE - fenster).maxOf { (verlauf[it + fenster] - verlauf[it]) / (fenster * stueck) * 100 }
+		val hoehenmeter = verlauf.last() - verlauf.first()
+		return Anstiegsvorschau(
+			((anstieg.start - position) / 50).roundToInt() * 50,
+			Anstiegslage(anstieg.laenge.roundToInt(), hoehenmeter.roundToInt(), hoehenmeter / anstieg.laenge * 100, null, anstieg.laenge, verlauf, 0),
+			spitze,
+		)
+	}
+
 	// Route fünf Kilometer zurück und fünf voraus, in Schritten weitergerückt, damit nicht jede Sekunde neu gezeichnet wird
 	@Synchronized
 	fun hoehenbild(): Hoehenbild? {
@@ -340,6 +369,8 @@ class Abbiegerechner {
 		private const val ZIEL = 25.0
 		private const val TON_AB = 50.0
 		private const val TON_SEKUNDEN = 5.0
+		const val ANSTIEG_VORAUS = 500.0
+		const val ANSTIEG_KURZ = 500.0
 		private const val ANSTIEG_REST = 20.0
 		private const val WIND_AB = 3.0
 		private const val WIND_STUECKE = 10

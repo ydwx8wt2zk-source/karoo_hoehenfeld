@@ -1,7 +1,7 @@
 /*
  * Datei: HoehenfeldExtension.kt
- * Version: 1.42.0
- * Geändert: 20.12.2026 17:08
+ * Version: 1.43.0
+ * Geändert: 20.12.2026 17:23
  */
 package de.fulland.hoehenfeld
 
@@ -17,11 +17,12 @@ import io.hammerhead.karooext.models.PlayBeepPattern
 import io.hammerhead.karooext.models.RideState
 import io.hammerhead.karooext.models.StreamState
 
-class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.41.0") {
+class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.42.0") {
 	private val karooSystem by lazy { KarooSystemService(this) }
 
 	private val akkuwarnung by lazy { Akkuwarnung(karooSystem) }
 	private val bergwarnung by lazy { Bergwarnung(this, karooSystem) }
+	private val vorausschau by lazy { Vorausschau(this, karooSystem) }
 	private val wetter by lazy { Wetterwaechter(this, karooSystem) }
 
 	@Volatile
@@ -46,6 +47,7 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.41.0") {
 		Gruppe.starten(this, karooSystem)
 		Licht.starten(this, karooSystem)
 		Radarverkehr.starten(karooSystem)
+		Radarton.starten(karooSystem)
 		Fahrtverlauf.starten(this, karooSystem)
 		Abbiegen.starten(karooSystem) {
 			if (faehrt && Einstellungen.abbiegeton(this)) karooSystem.dispatch(ABBIEGETON)
@@ -54,6 +56,7 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.41.0") {
 		Halte.starten(this, karooSystem)
 		Reifendruck.starten(this, karooSystem)
 		bergwarnung.starten()
+		vorausschau.starten()
 		Verbindungen.starten(karooSystem)
 		Musik.starten(this, KarooNetz(karooSystem))
 		// Ohne laufende Fahrt beginnen die Timer wieder bei null
@@ -61,6 +64,7 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.41.0") {
 			faehrt = zustand is RideState.Recording
 			akkuwarnung.fahrt(zustand)
 			bergwarnung.fahrt(faehrt)
+			vorausschau.fahrt(faehrt)
 			Verbindungen.fahrt(zustand)
 			Gruppe.fahrt(zustand)
 			Licht.fahrt(zustand)
@@ -96,12 +100,14 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.41.0") {
 	override fun onDestroy() {
 		akkuwarnung.beenden()
 		bergwarnung.beenden()
+		vorausschau.beenden()
 		Verbindungen.beenden()
 		Schnellzugriff.beenden()
 		Abbiegen.beenden()
 		Gruppe.beenden()
 		Licht.beenden()
 		Radarleiste.beenden()
+		Radarton.beenden()
 		Radarverkehr.beenden()
 		Fahrtverlauf.beenden()
 		wetter.beenden()

@@ -1,7 +1,7 @@
 /*
  * Datei: Menuseite.kt
- * Version: 1.5.0
- * Geändert: 20.12.2026 16:54
+ * Version: 1.6.0
+ * Geändert: 20.12.2026 17:23
  */
 package de.fulland.hoehenfeld
 
@@ -19,6 +19,7 @@ enum class Menuseite(val titel: Int, val kachel: Int, val inhalt: Int) {
 	SPOTIFY(R.string.menu_spotify, R.id.menu_spotify, R.id.seite_spotify),
 	SCHNELL(R.string.menu_schnell, R.id.menu_schnell, R.id.seite_schnell),
 	SENSOREN(R.string.menu_sensoren, R.id.menu_sensoren, R.id.seite_sensoren),
+	TOUR(R.string.menu_tour, R.id.menu_tour, R.id.seite_tour),
 	INFO(R.string.menu_info, R.id.menu_info, R.id.seite_info),
 	;
 

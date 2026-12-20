@@ -1,7 +1,7 @@
 /*
  * Datei: Radarverkehr.kt
- * Version: 1.1.0
- * Geändert: 20.12.2026 15:16
+ * Version: 1.2.0
+ * Geändert: 20.12.2026 17:23
  */
 package de.fulland.hoehenfeld
 
@@ -26,11 +26,23 @@ data class Verkehr(val autos: List<Auto> = emptyList(), val vorbei: Boolean = fa
 		get() = autos.firstOrNull { it.schnell } ?: autos.firstOrNull()
 }
 
+enum class Radarsignal {
+	LANGSAM,
+	SCHNELL,
+	FREI,
+}
+
+// Neue Autos seit der letzten Abfrage, da ist wahr, sobald ein Radar etwas gemeldet hat
+data class Radarzaehlung(val da: Boolean, val autos: Int, val schnelle: Int)
+
 // Schätzt für jedes Auto aus den Entfernungen, wie viel schneller es ist
 class Verkehrsrechner {
 	private class Spur {
 		val punkte = ArrayDeque<Pair<Long, Double>>()
 		var schnell = false
+
+		// 0 noch nicht gemeldet, 1 langsam, 2 schnell
+		var gemeldet = 0
 
 		val meter: Double
 			get() = punkte.last().second
@@ -50,6 +62,12 @@ class Verkehrsrechner {
 	}
 
 	private var spuren: List<Spur> = emptyList()
+	private var verloren: List<Spur> = emptyList()
+	private var leerSeit: Long? = null
+	private var offen = false
+	private var da = false
+	private var autos = 0
+	private var schnelle = 0
 	private var stufe = 0
 	private var gemeldet = 0L
 	private var vorbeiBis = 0L
@@ -63,7 +81,12 @@ class Verkehrsrechner {
 		if (!sendet) vorbeiBis = 0
 		// War das letzte Auto schon nah, hat es überholt. Sonst ist es vermutlich abgebogen.
 		else if (neu.isEmpty() && vorher != null && vorher < UEBERHOLT_M) vorbeiBis = jetzt + VORBEI_MS
-		spuren = zuordnen(bekannt, neu, jetzt)
+		// Setzt das Radar kurz aus, ist es danach noch dasselbe Auto
+		verloren = (verloren + bekannt).filter { jetzt - it.punkte.last().first <= AUSSETZER_MS && it.meter > NAH_M }
+		spuren = zuordnen((bekannt + verloren).distinct(), neu, jetzt)
+		verloren = (verloren - spuren.toSet())
+		if (sendet) da = true else offen = false
+		leerSeit = if (sendet && neu.isEmpty()) leerSeit ?: jetzt else null
 		this.stufe = stufe
 		gemeldet = jetzt
 	}
@@ -98,7 +121,42 @@ class Verkehrsrechner {
 		)
 	}
 
+	// Jedes Auto meldet sich einmal und noch einmal, wenn sich zeigt, dass es schnell ist
+	@Synchronized
+	fun signal(jetzt: Long, grenze: Int): Radarsignal? {
+		stand(jetzt, grenze)
+		var neu = 0
+		if (jetzt - gemeldet <= STILLE_MS) {
+			for (spur in spuren) {
+				// Die Warnstufe des Radars gilt für alle zusammen, bei mehreren Autos zählt erst die Messung
+				if (!spur.gemessen && !(spur.schnell && spuren.size == 1)) continue
+				val stufe = if (spur.schnell) 2 else 1
+				if (stufe <= spur.gemeldet) continue
+				if (spur.gemeldet == 0) autos++
+				if (stufe == 2) schnelle++
+				spur.gemeldet = stufe
+				neu = maxOf(neu, stufe)
+			}
+		}
+		if (neu > 0) {
+			offen = true
+			return if (neu == 2) Radarsignal.SCHNELL else Radarsignal.LANGSAM
+		}
+		if (!offen || leerSeit?.let { jetzt - it >= FREI_MS } != true) return null
+		offen = false
+		return Radarsignal.FREI
+	}
+
+	@Synchronized
+	fun zaehlung(): Radarzaehlung = Radarzaehlung(da, autos, schnelle).also {
+		autos = 0
+		schnelle = 0
+	}
+
 	private companion object {
+		const val AUSSETZER_MS = 4_000L
+		const val FREI_MS = 2_000L
+		const val NAH_M = 20
 		const val SPRUNG_M = 15
 		const val UEBERHOLT_M = 45
 		const val MESSDAUER_MS = 1_500L
@@ -134,4 +192,8 @@ object Radarverkehr {
 	}
 
 	fun stand(jetzt: Long, grenze: Int): Verkehr = rechner.stand(jetzt, grenze)
+
+	fun signal(jetzt: Long, grenze: Int): Radarsignal? = rechner.signal(jetzt, grenze)
+
+	fun zaehlung(): Radarzaehlung = rechner.zaehlung()
 }

@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.26.0
- * Geändert: 20.12.2026 16:54
+ * Version: 1.27.0
+ * Geändert: 20.12.2026 17:23
  */
 package de.fulland.hoehenfeld
 
@@ -73,6 +73,15 @@ class MainActivity : Activity() {
 		knopf(R.id.erinnerung_plus) { Einstellungen.erinnerungAendern(this, 1) }
 		schalter(R.id.erinnerung_ton, Einstellungen.erinnerungston(this)) { Einstellungen.erinnerungstonSetzen(this, it) }
 		schalter(R.id.radar_ueberall, Einstellungen.radarUeberall(this)) { Einstellungen.radarUeberallSetzen(this, it) }
+		schalter(R.id.radarton, Einstellungen.radarton(this)) { Einstellungen.radartonSetzen(this, it) }
+		schalter(R.id.radarton_rot, Einstellungen.radartonNurRot(this)) { Einstellungen.radartonNurRotSetzen(this, it) }
+		schalter(R.id.freiton, Einstellungen.freiton(this)) { Einstellungen.freitonSetzen(this, it) }
+		for ((id, signal) in listOf(R.id.probe_langsam to Radarsignal.LANGSAM, R.id.probe_schnell to Radarsignal.SCHNELL, R.id.probe_frei to Radarsignal.FREI)) {
+			findViewById<View>(id).setOnClickListener { karooSystem.dispatch(Radarton.ton(signal)) }
+		}
+		schalter(R.id.anstiegshinweis, Einstellungen.anstiegshinweis(this)) { Einstellungen.anstiegshinweisSetzen(this, it) }
+		schalter(R.id.lichtwarnung, Einstellungen.lichtwarnung(this)) { Einstellungen.lichtwarnungSetzen(this, it) }
+		findViewById<Button>(R.id.tour_ftp).setOnClickListener { oeffnen(Menuseite.ZONEN) }
 		schalter(R.id.bergwarnung, Einstellungen.bergwarnung(this)) { Einstellungen.bergwarnungSetzen(this, it) }
 		knopf(R.id.wetterdauer_minus) { Einstellungen.wetterdauerAendern(this, -1) }
 		knopf(R.id.wetterdauer_plus) { Einstellungen.wetterdauerAendern(this, 1) }
@@ -344,6 +353,20 @@ class MainActivity : Activity() {
 		findViewById<Button>(R.id.ftp_behalten).text = if (bisher == null) getString(R.string.ftp_verwerfen) else getString(R.string.ftp_behalten, getString(R.string.ftp_watt, bisher))
 	}
 
+	private fun tour() {
+		val tour = Tourspeicher.letzte(this)
+		val ftp = Ftpspeicher.offen(this)
+		findViewById<View>(R.id.tour_leer).visibility = if (tour == null) View.VISIBLE else View.GONE
+		val knopf = findViewById<Button>(R.id.tour_ftp)
+		knopf.visibility = if (ftp == null) View.GONE else View.VISIBLE
+		if (ftp != null) knopf.text = getString(R.string.tour_ftp, ftp.ftp)
+		val bild = findViewById<ImageView>(R.id.tour_bild)
+		bild.visibility = if (tour == null) View.GONE else View.VISIBLE
+		if (tour == null) return
+		bild.setImageBitmap(Tourbild.zeichnen(this, tour, Tourspeicher.vergleich(this)))
+		bild.contentDescription = "${Format.kilometer(tour.meter.toDouble())} km, ${Tourbild.dauer(tour.sekunden)} Stunden, ${tour.hoehenmeter} Höhenmeter"
+	}
+
 	private fun pulswert(): String = Einstellungen.maxPuls(this)?.let { getString(R.string.puls_bpm, it) } ?: getString(R.string.zonen_karoo)
 
 	private fun ftpwert(): String = Einstellungen.ftp(this)?.let { getString(R.string.ftp_watt, it) } ?: getString(R.string.zonen_karoo)
@@ -379,6 +402,8 @@ class MainActivity : Activity() {
 		minuten(R.id.essen_wert, Einstellungen.essMinuten(this))
 		if (Einstellungen.nachEnergie(this)) findViewById<TextView>(R.id.essen_wert).text = getString(R.string.kalorien, Einstellungen.essZiel(this))
 		schaetzung()
+		tour()
+		for (id in listOf(R.id.radarton_rot, R.id.freiton)) findViewById<View>(id).visibility = if (Einstellungen.radarton(this)) View.VISIBLE else View.GONE
 		findViewById<TextView>(R.id.puls_wert).text = pulswert()
 		findViewById<TextView>(R.id.ftp_wert).text = ftpwert()
 		tafel(R.id.puls_tafel, Trainingszonen.puls(this, profil?.heartRateZones?.map { it.max }.orEmpty()), Trainingszonen.PULSNAMEN, false)

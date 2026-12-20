@@ -1,7 +1,7 @@
 /*
  * Datei: Radarleiste.kt
- * Version: 1.0.0
- * Geändert: 20.12.2026 15:34
+ * Version: 1.1.0
+ * Geändert: 20.12.2026 17:23
  */
 package de.fulland.hoehenfeld
 
@@ -118,7 +118,9 @@ object Radarleiste {
 		if (takt != null) return
 		takt = object : Runnable {
 			override fun run() {
-				val verkehr = Radarverkehr.stand(System.currentTimeMillis(), Einstellungen.radarGrenze(context))
+				val jetzt = System.currentTimeMillis()
+				Radarton.takt(context, jetzt)
+				val verkehr = Radarverkehr.stand(jetzt, Einstellungen.radarGrenze(context))
 				if (sichtbar(context, verkehr)) zeigen(context, verkehr) else entfernen()
 				uhr.postDelayed(this, TAKT_MS)
 			}

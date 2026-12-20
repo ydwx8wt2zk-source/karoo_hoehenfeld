@@ -1,7 +1,7 @@
 /*
  * Datei: MenuTest.kt
- * Version: 1.7.0
- * Geändert: 20.12.2026 16:54
+ * Version: 1.8.0
+ * Geändert: 20.12.2026 17:23
  */
 package de.fulland.hoehenfeld
 
@@ -172,6 +172,18 @@ class MenuTest {
 			ansicht.draw(Canvas(bild))
 			File("build/vorschau/i$nummer.png").outputStream().use { bild.compress(Bitmap.CompressFormat.PNG, 100, it) }
 		}
+		val form = (0..Anstiegslage.PUNKTE).map { Profil.hoehe(ProfilDataType.BEISPIEL.punkte, 3_400.0 + 2_800.0 * it / Anstiegslage.PUNKTE) }
+		val vorschau = Anstiegsvorschau(500, Anstiegslage(2_800, 146, 5.2, null, 2_800.0, form, 0), 9.0)
+		for ((name, ansicht) in listOf(
+			"i7" to Hinweisansicht(context, Vorausschau.anstiegshinweis(vorschau), null, jetzt - 4_000) { maler, canvas -> Vorausschau.profil(maler, canvas, vorschau.lage) },
+			"i8" to Hinweisansicht(context, Vorausschau.abendhinweis("16:16", "16:52"), null, jetzt - 5_000),
+			"i9" to Hinweisansicht(context, hinweis(R.drawable.ic_flag, "Tour fertig", "84.6 km · FTP etwa 248 W", R.color.hinweis_trinken), "Antippen zum Ansehen", jetzt - 1_000),
+		)) {
+			ansicht.layout(0, 0, 480, 150)
+			val bild = Bitmap.createBitmap(480, 150, Bitmap.Config.ARGB_8888)
+			ansicht.draw(Canvas(bild))
+			File("build/vorschau/$name.png").outputStream().use { bild.compress(Bitmap.CompressFormat.PNG, 100, it) }
+		}
 		// Ohne Erlaubnis, ohne Auto oder bei offenem Menü bleibt der Balken weg
 		assertFalse(Radarleiste.sichtbar(context, auto))
 		org.robolectric.shadows.ShadowSettings.setCanDrawOverlays(true)
@@ -183,6 +195,38 @@ class MenuTest {
 		Einstellungen.radarUeberallSetzen(context, false)
 		assertFalse(Radarleiste.sichtbar(context, auto))
 		Einstellungen.radarUeberallSetzen(context, true)
+	}
+
+	@Test
+	fun letzteTour() {
+		val context = RuntimeEnvironment.getApplication()
+		val tour = Tour(84_600, 11_520, 612, listOf(1_800, 4_100, 2_200, 1_200, 400, 200, 100), listOf(Touranstieg(2_800, 146, 238), Touranstieg(600, 26, 190), Touranstieg(1_400, 92, 251), Touranstieg(900, 41, 260)), 47, 9)
+		repeat(3) { Tourspeicher.merken(context, tour.copy(meter = 72_600, sekunden = 10_320, hoehenmeter = 517)) }
+		Tourspeicher.merken(context, tour)
+		assertEquals(tour, Tourspeicher.letzte(context))
+		assertEquals(72_600, Tourspeicher.vergleich(context)?.meter)
+		val ziel = Intent(context, MainActivity::class.java).putExtra(Menuseite.SCHLUESSEL, Menuseite.TOUR.ordinal)
+		val app = Robolectric.buildActivity(MainActivity::class.java, ziel).setup().get()
+		assertEquals(View.GONE, app.findViewById<View>(R.id.tour_leer).visibility)
+		speichern("q1", app.findViewById<View>(R.id.menu_kopf).parent as View)
+		context.getSharedPreferences("tour", 0).edit().clear().commit()
+		Tourspeicher.merken(context, Tour(12_300, 2_000, 85))
+		val ohne = Robolectric.buildActivity(MainActivity::class.java, ziel).setup().get()
+		speichern("q2", ohne.findViewById<View>(R.id.menu_kopf).parent as View)
+		context.getSharedPreferences("tour", 0).edit().clear().commit()
+	}
+
+	@Test
+	fun radartonSchalter() {
+		val context = RuntimeEnvironment.getApplication()
+		fun hoerbar(vararg signale: Radarsignal) = signale.map { Radarton.hoerbar(context, it) }
+		assertEquals(listOf(true, true, true, false), hoerbar(Radarsignal.LANGSAM, Radarsignal.SCHNELL, Radarsignal.FREI, Radarsignal.FREI))
+		Einstellungen.radartonNurRotSetzen(context, true)
+		assertEquals(listOf(false, false, true), hoerbar(Radarsignal.LANGSAM, Radarsignal.FREI, Radarsignal.SCHNELL))
+		Einstellungen.radartonSetzen(context, false)
+		assertEquals(listOf(false), hoerbar(Radarsignal.SCHNELL))
+		Einstellungen.radartonSetzen(context, true)
+		Einstellungen.radartonNurRotSetzen(context, false)
 	}
 
 	@Test

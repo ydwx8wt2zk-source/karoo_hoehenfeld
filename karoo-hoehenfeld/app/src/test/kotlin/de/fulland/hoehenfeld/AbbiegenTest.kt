@@ -1,7 +1,7 @@
 /*
  * Datei: AbbiegenTest.kt
- * Version: 1.2.0
- * Geändert: 20.12.2026 08:55
+ * Version: 1.3.0
+ * Geändert: 20.12.2026 17:23
  */
 package de.fulland.hoehenfeld
 
@@ -10,6 +10,7 @@ import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
+import kotlin.math.roundToInt
 import kotlin.math.cos
 import kotlin.math.sin
 
@@ -118,6 +119,10 @@ class AbbiegenTest {
 		val hoehen = listOf(HoehenPunkt(0.0, 100.0), HoehenPunkt(500.0, 100.0), HoehenPunkt(1_500.0, 180.0), HoehenPunkt(2_000.0, 180.0))
 		rechner.route(route, hoehen, false, listOf(Anstieg(500.0, 1_000.0, 8.0, 80.0)))
 		assertNull(rechner.anstieg())
+		// 100 Meter vorher wird er angekündigt, aber nur einmal
+		val vorschau = rechner.naechsterAnstieg()!!
+		assertEquals(listOf(100, 80, 8), listOf(vorschau.meter, vorschau.lage.hoehenmeter, vorschau.spitze.roundToInt()))
+		assertNull(rechner.naechsterAnstieg())
 		rechner.rest = route.laenge - 750
 		rechner.tempoMelden(3.0, 1_000)
 		val lage = rechner.anstieg()!!

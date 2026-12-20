@@ -1,7 +1,7 @@
 /*
  * Datei: Einstellungen.kt
- * Version: 1.17.0
- * Geändert: 20.12.2026 17:08
+ * Version: 1.18.0
+ * Geändert: 20.12.2026 17:23
  */
 package de.fulland.hoehenfeld
 
@@ -54,6 +54,11 @@ object Einstellungen {
 	private val PULSBEREICH = 100..230
 	private const val FTP = "ftp"
 	private val FTPBEREICH = 50..600
+	private const val RADARTON = "radarton"
+	private const val RADARTON_ROT = "radarton_rot"
+	private const val FREITON = "freiton"
+	private const val ANSTIEGSHINWEIS = "anstiegshinweis"
+	private const val LICHTWARNUNG = "lichtwarnung"
 	private const val NEBENWERT = "nebenwert_"
 	private const val RADAR_GRENZE = "radar_grenze"
 	const val RADAR_MIN = 10
@@ -237,6 +242,36 @@ object Einstellungen {
 
 	fun eigeneZonenLoeschen(context: Context) {
 		speicher(context).edit().remove(MAX_PULS).remove(FTP).apply()
+	}
+
+	fun radarton(context: Context): Boolean = speicher(context).getBoolean(RADARTON, true)
+
+	fun radartonSetzen(context: Context, an: Boolean) {
+		speicher(context).edit().putBoolean(RADARTON, an).apply()
+	}
+
+	fun radartonNurRot(context: Context): Boolean = speicher(context).getBoolean(RADARTON_ROT, false)
+
+	fun radartonNurRotSetzen(context: Context, an: Boolean) {
+		speicher(context).edit().putBoolean(RADARTON_ROT, an).apply()
+	}
+
+	fun freiton(context: Context): Boolean = speicher(context).getBoolean(FREITON, true)
+
+	fun freitonSetzen(context: Context, an: Boolean) {
+		speicher(context).edit().putBoolean(FREITON, an).apply()
+	}
+
+	fun anstiegshinweis(context: Context): Boolean = speicher(context).getBoolean(ANSTIEGSHINWEIS, true)
+
+	fun anstiegshinweisSetzen(context: Context, an: Boolean) {
+		speicher(context).edit().putBoolean(ANSTIEGSHINWEIS, an).apply()
+	}
+
+	fun lichtwarnung(context: Context): Boolean = speicher(context).getBoolean(LICHTWARNUNG, true)
+
+	fun lichtwarnungSetzen(context: Context, an: Boolean) {
+		speicher(context).edit().putBoolean(LICHTWARNUNG, an).apply()
 	}
 
 	fun nebenwert(context: Context, feld: Messfeld): Nebenwert = Nebenwert.entries.getOrElse(speicher(context).getInt(NEBENWERT + feld.name, 0)) { Nebenwert.SCHNITT }

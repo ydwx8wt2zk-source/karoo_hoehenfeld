@@ -1,7 +1,7 @@
 /*
  * Datei: Hinweisfenster.kt
- * Version: 1.0.0
- * Geändert: 20.12.2026 16:35
+ * Version: 1.1.0
+ * Geändert: 20.12.2026 17:23
  */
 package de.fulland.hoehenfeld
 
@@ -53,8 +53,8 @@ object Hinweisfenster {
 		karoo = null
 	}
 
-	// zeile steht zusätzlich unter dem Text, zum Beispiel was das Antippen bewirkt
-	fun melden(hinweis: InRideAlert, zeile: String? = null, tippen: (() -> String?)? = null) {
+	// zeile steht zusätzlich unter dem Text, zum Beispiel was das Antippen bewirkt. bild ersetzt das Symbol.
+	fun melden(hinweis: InRideAlert, zeile: String? = null, bild: ((Maler, Canvas) -> Unit)? = null, tippen: (() -> String?)? = null) {
 		val app = context
 		if (app == null || !Regensperre.erlaubt(app)) {
 			karoo?.dispatch(hinweis)
@@ -63,7 +63,7 @@ object Hinweisfenster {
 		uhr.post {
 			stapel.removeAll { it.hinweis.id == hinweis.id }
 			val jetzt = SystemClock.uptimeMillis()
-			val ansicht = Hinweisansicht(app, hinweis, zeile, jetzt)
+			val ansicht = Hinweisansicht(app, hinweis, zeile, jetzt, bild)
 			val eintrag = Eintrag(hinweis, ansicht, hinweis.autoDismissMs?.let { jetzt + it })
 			ansicht.setOnClickListener { antippen(eintrag, tippen) }
 			stapel += eintrag
@@ -142,7 +142,7 @@ object Hinweisfenster {
 
 // Der Hintergrund läuft von links nach rechts dunkler voll, bis das Fenster schließt
 @SuppressLint("ViewConstructor")
-class Hinweisansicht(context: Context, private val hinweis: InRideAlert, private val zeile: String?, private val start: Long) : View(context) {
+class Hinweisansicht(context: Context, private val hinweis: InRideAlert, private val zeile: String?, private val start: Long, private val bild: ((Maler, Canvas) -> Unit)? = null) : View(context) {
 	private val maler = Maler(context, false, 1f)
 	private val farbe = context.getColor(hinweis.backgroundColor)
 	private val schrift = context.getColor(hinweis.textColor)
@@ -178,15 +178,17 @@ class Hinweisansicht(context: Context, private val hinweis: InRideAlert, private
 	}
 
 	private fun inhalt(canvas: Canvas) {
-		maler.symbol(canvas, hinweis.icon, 62f, HOEHE / 2, 80f, schrift)
+		val links = if (bild == null) 116f else 24f
+		val platz = if (bild == null) 344f else 432f
+		if (bild == null) maler.symbol(canvas, hinweis.icon, 62f, HOEHE / 2, 80f, schrift) else bild.invoke(maler, canvas)
 		val text = zeilen(hinweis.detail.orEmpty(), if (zeile == null) 2 else 1) + listOfNotNull(zeile)
 		val oben = when (text.size) {
 			0 -> 90f
 			1 -> 70f
 			else -> 56f
 		}
-		maler.wort(canvas, hinweis.title, 116f, oben, 40f, schrift, maxBreite = 344f, lage = Paint.Align.LEFT)
-		text.forEachIndexed { index, wort -> maler.wort(canvas, wort, 116f, oben + 37f + index * 34f, 27f, schrift, wort != zeile, 344f, Paint.Align.LEFT) }
+		maler.wort(canvas, hinweis.title, links, oben, 40f, schrift, maxBreite = platz, lage = Paint.Align.LEFT)
+		text.forEachIndexed { index, wort -> maler.wort(canvas, wort, links, oben + 37f + index * 34f, 27f, schrift, wort != zeile, platz, Paint.Align.LEFT) }
 	}
 
 	// Ein langer Satz wird möglichst in der Mitte geteilt
