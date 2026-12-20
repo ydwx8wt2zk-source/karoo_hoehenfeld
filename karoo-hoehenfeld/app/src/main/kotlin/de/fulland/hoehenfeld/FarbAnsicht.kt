@@ -1,7 +1,7 @@
 /*
  * Datei: FarbAnsicht.kt
  * Version: 1.3.0
- * Geändert: 20.12.2026 15:49
+ * Geändert: 20.12.2026 15:52
  */
 package de.fulland.hoehenfeld
 
@@ -40,7 +40,7 @@ object FarbAnsicht {
 		val maler = Maler(context, nacht, faktor)
 		return RemoteViews(context.packageName, R.layout.field_farbe).apply {
 			setInt(R.id.f_seite, "setBackgroundColor", Farbstil.grund(nacht))
-			kopf(maler, w, instrumente)
+			kopf(maler, w, instrumente, faktor)
 
 			val zeile = (hoehe * 110f / BASIS_HOEHE).roundToInt()
 			val ersatz = when {
@@ -80,7 +80,7 @@ object FarbAnsicht {
 		setInt(id, "setColorFilter", farbe)
 	}
 
-	private fun RemoteViews.kopf(maler: Maler, w: SeitenWerte, instrumente: Instrumente) {
+	private fun RemoteViews.kopf(maler: Maler, w: SeitenWerte, instrumente: Instrumente, faktor: Float) {
 		setInt(R.id.f_kopf, "setBackgroundColor", Farbstil.wind(w.gegenwind?.roundToInt(), maler.nacht))
 		val regen = instrumente.regen
 		maske(R.id.f_kopf_bild, with(maler) {
@@ -116,7 +116,8 @@ object FarbAnsicht {
 		}, Color.WHITE)
 		setViewVisibility(R.id.f_regen, if (regen == null) View.GONE else View.VISIBLE)
 		if (regen != null) {
-			setImageViewBitmap(R.id.f_regen, with(maler) {
+			// Die Kästchen brauchen nicht die volle Auflösung, das spart Übertragung
+			setImageViewBitmap(R.id.f_regen, with(Maler(maler.context, maler.nacht, faktor * 0.8f)) {
 				bild(448f, 22f, Color.TRANSPARENT, Bitmap.Config.ARGB_8888) {
 					symbol(this, R.drawable.ic_cloud_rain, 11f, 11f, 21f, Color.WHITE)
 					val breite = 418f / regen.size
