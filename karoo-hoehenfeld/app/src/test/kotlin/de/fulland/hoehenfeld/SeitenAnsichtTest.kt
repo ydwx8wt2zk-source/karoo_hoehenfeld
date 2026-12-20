@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
- * Version: 1.39.0
- * Geändert: 20.12.2026 16:54
+ * Version: 1.40.0
+ * Geändert: 20.12.2026 17:08
  */
 package de.fulland.hoehenfeld
 
@@ -309,6 +309,14 @@ class SeitenAnsichtTest {
 	}
 
 	@Test
+	fun nebenwerte() {
+		val context = RuntimeEnvironment.getApplication()
+		val folge = (0..3).map { Einstellungen.nebenwert(context, Messfeld.PULS).also { NebenwertReceiver().onReceive(context, android.content.Intent().putExtra("feld", Messfeld.PULS.ordinal)) } }
+		assertEquals(listOf(Nebenwert.SCHNITT, Nebenwert.MAXIMUM, Nebenwert.AUS, Nebenwert.SCHNITT), folge)
+		assertEquals(Nebenwert.SCHNITT, Einstellungen.nebenwert(context, Messfeld.WATT))
+	}
+
+	@Test
 	fun fensterAntippen() {
 		val context = RuntimeEnvironment.getApplication()
 		Verpflegungsstand.neueFahrt(context)
@@ -532,8 +540,8 @@ class SeitenAnsichtTest {
 		val grund = Instrumente.VORSCHAU.copy(farbig = true, regen = null, licht = Lichtstufe.AUTO)
 		val tag = SeitenWerte.VORSCHAU.copy(temperatur = 4.0)
 		val gegen = tag.copy(steigung = 8.4, watt = 312.0, puls = 168.0, kadenz = 71.0, gegenwind = 18.0, windrichtung = 160.0, geschwindigkeit = 4.5, strecke = 142_600.0, restStrecke = 112_300.0)
-		fun seite(name: String, w: SeitenWerte, nacht: Boolean, i: Instrumente = grund, abbiegen: Abbiegehinweis? = null) {
-			val views = SeitenAnsicht.bauen(context, 480, 726, w, nacht, abbiegen = abbiegen, schnellKlicks = SchnellReceiver.klicks(context), instrumente = i, lichtKlicks = LichtReceiver.klicks(context))
+		fun seite(name: String, w: SeitenWerte, nacht: Boolean, i: Instrumente = grund, abbiegen: Abbiegehinweis? = null, anstieg: Anstiegslage? = null) {
+			val views = SeitenAnsicht.bauen(context, 480, 726, w, nacht, abbiegen = abbiegen, anstieg = anstieg, anstiegKlick = AnstiegReceiver.klick(context), schnellKlicks = SchnellReceiver.klicks(context), instrumente = i, lichtKlicks = LichtReceiver.klicks(context), nebenKlicks = NebenwertReceiver.klicks(context))
 			val bytes = bilder(speichern(name, views, 480, 726, schrift))
 			assertTrue("$name $bytes", bytes < 460_000)
 		}
@@ -547,6 +555,13 @@ class SeitenAnsichtTest {
 		seite("y8", gegen, true, grund.copy(menue = true, licht = Lichtstufe.AN))
 		seite("y9", SeitenWerte(), false, Instrumente(farbig = true))
 		seite("z1", tag.copy(geschwindigkeit = 28.5, restStrecke = null, kadenz = null, getrennt = setOf(Bereich.LEISTUNG, Bereich.SCHALTUNG), aus = setOf(Bereich.PULS, Bereich.RADAR_LICHT), lichtAn = null, pause = Verpflegung.naechste(2_710_000.0, 15, 45)), false, grund.copy(hoehenbild = Hoehenbild(listOf(80, 82, 85, 90, 88), 1f), licht = null))
+		val form = (0..Anstiegslage.PUNKTE).map { Profil.hoehe(ProfilDataType.BEISPIEL.punkte, 3_400.0 + 2_800.0 * it / Anstiegslage.PUNKTE) }
+		val lage = Anstiegslage(1_240, 86, 7.1, 270, 2_800.0, form, 52, 820)
+		seite("o1", gegen, false, anstieg = lage)
+		seite("o2", gegen.copy(steigung = 12.4), true, grund.copy(regen = Instrumente.VORSCHAU.regen), anstieg = lage.copy(rest = 12_400, hoehenmeter = 1_086, sekunden = 4_980))
+		seite("o3", gegen, false, grund.copy(regen = Instrumente.VORSCHAU.regen), Abbiegehinweis.BEISPIEL, lage)
+		seite("o4", tag, false, grund.copy(neben = Messfeld.entries.associateWith { Nebenwert.MAXIMUM }))
+		seite("o5", tag, false, grund.copy(neben = Messfeld.entries.associateWith { Nebenwert.AUS }))
 		seite("z6", gegen.copy(radarAkku = Akkustufe.TIEF, axsTeile = gegen.axsTeile.map { it.copy(stufe = Akkustufe.LEER) }), false)
 		seite("z5", tag, false, grund.copy(regen = Instrumente.VORSCHAU.regen), abbiegen = Abbiegehinweis.BEISPIEL)
 		seite("z2", tag, false, abbiegen = Abbiegehinweis(R.drawable.ic_flag, 120, 40, 14, ziel = true))

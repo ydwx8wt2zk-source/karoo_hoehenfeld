@@ -1,7 +1,7 @@
 /*
  * Datei: AnstiegAnsicht.kt
- * Version: 1.1.0
- * Geändert: 19.12.2026 13:01
+ * Version: 1.2.0
+ * Geändert: 20.12.2026 17:08
  */
 package de.fulland.hoehenfeld
 
@@ -51,7 +51,8 @@ object AnstiegAnsicht {
 		return bitmap
 	}
 
-	private fun form(canvas: Canvas, lage: Anstiegslage, farbe: Farbe, breite: Float, oben: Float, unten: Float, s: Float) {
+	// Farbige Stücke je nach Steigung und die eigene Stelle darin
+	fun form(canvas: Canvas, lage: Anstiegslage, farbe: Farbe, breite: Float, oben: Float, unten: Float, s: Float) {
 		val tief = lage.hoehen.min()
 		val spanne = max(lage.hoehen.max() - tief, 10.0)
 		fun x(index: Int): Float = breite * index / Anstiegslage.PUNKTE
@@ -98,7 +99,7 @@ object AnstiegAnsicht {
 		canvas.drawCircle(mitteX, y(lage.stelle), 8f * s, kreis)
 	}
 
-	private fun zeit(sekunden: Int?): String = when {
+	fun zeit(sekunden: Int?): String = when {
 		sekunden == null -> Format.LEER
 		sekunden >= 3600 -> String.format(Locale.ROOT, "%d:%02d", sekunden / 3600, sekunden / 60 % 60)
 		else -> String.format(Locale.ROOT, "%d:%02d", sekunden / 60, sekunden % 60)

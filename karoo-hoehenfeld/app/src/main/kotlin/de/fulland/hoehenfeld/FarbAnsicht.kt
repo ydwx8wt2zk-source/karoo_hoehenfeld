@@ -1,7 +1,7 @@
 /*
  * Datei: FarbAnsicht.kt
- * Version: 1.4.0
- * Geändert: 20.12.2026 16:54
+ * Version: 1.5.0
+ * Geändert: 20.12.2026 17:08
  */
 package de.fulland.hoehenfeld
 
@@ -38,7 +38,7 @@ object FarbAnsicht {
 	private val NEBEN = Color.argb(0xC0, 0, 0, 0)
 	private val LINIE = Color.argb(0x50, 0, 0, 0)
 
-	fun bauen(context: Context, breite: Int, hoehe: Int, w: SeitenWerte, instrumente: Instrumente, nacht: Boolean, abbiegen: Abbiegehinweis?, anstieg: Anstiegslage?, pauseKlick: PendingIntent?, anstiegKlick: PendingIntent?, schnellKlick: PendingIntent?, lichtKlicks: Map<Lichtaktion, PendingIntent>?): RemoteViews {
+	fun bauen(context: Context, breite: Int, hoehe: Int, w: SeitenWerte, instrumente: Instrumente, nacht: Boolean, abbiegen: Abbiegehinweis?, anstieg: Anstiegslage?, pauseKlick: PendingIntent?, anstiegKlick: PendingIntent?, schnellKlick: PendingIntent?, lichtKlicks: Map<Lichtaktion, PendingIntent>?, nebenKlicks: Map<Messfeld, PendingIntent>?): RemoteViews {
 		val faktor = min(breite / BASIS_BREITE, hoehe / BASIS_HOEHE)
 		val maler = Maler(context, nacht, faktor)
 		return RemoteViews(context.packageName, R.layout.field_farbe).apply {
@@ -48,20 +48,23 @@ object FarbAnsicht {
 			// Der Hinweis ist ein volles Farbbild und wird zum Sparen etwas kleiner gezeichnet
 			val spalte = (breite * 0.78f).roundToInt()
 			val zeile = (hoehe * 110f / BASIS_HOEHE * 0.78f).roundToInt()
-			val ersatz = when {
-				abbiegen != null -> AbbiegeAnsicht.bild(context, spalte, zeile, abbiegen)
-				anstieg != null -> AnstiegAnsicht.bild(context, spalte, zeile, anstieg, nacht)
-				else -> null
+			setViewVisibility(R.id.f_hinweis, if (abbiegen == null) View.GONE else View.VISIBLE)
+			setViewVisibility(R.id.f_strecke, if (abbiegen == null) View.VISIBLE else View.GONE)
+			if (abbiegen != null) {
+				setImageViewBitmap(R.id.f_hinweis, AbbiegeAnsicht.bild(context, spalte, zeile, abbiegen))
+			} else if (anstieg != null) {
+				bisOben(maler, anstieg)
+			} else {
+				strecke(maler, w)
 			}
-			setViewVisibility(R.id.f_hinweis, if (ersatz == null) View.GONE else View.VISIBLE)
-			setViewVisibility(R.id.f_strecke, if (ersatz == null) View.VISIBLE else View.GONE)
-			if (ersatz != null) setImageViewBitmap(R.id.f_hinweis, ersatz) else strecke(maler, w)
 
 			val puls = w.puls.takeIf { it != null && it > 0 }
-			instrument(maler, w, Bereich.LEISTUNG, R.id.f_watt, R.id.f_watt_bild, R.id.f_watt_text, R.drawable.ic_bolt_filled, "W", w.watt, w.wattZonen, 0.0, "NP ${Format.ganz(w.np)}")
-			instrument(maler, w, Bereich.PULS, R.id.f_puls, R.id.f_puls_bild, R.id.f_puls_text, R.drawable.ic_heart_filled, "BPM", puls, w.pulsZonen, (w.pulsZonen.firstOrNull() ?: 0) * 0.6, "Ø ${Format.ganz(w.schnittPuls)}")
-			kadenz(maler, w)
-			gelaende(maler, w, instrumente.hoehenbild)
+			instrument(maler, w, Bereich.LEISTUNG, R.id.f_watt, R.id.f_watt_bild, R.id.f_watt_text, R.drawable.ic_bolt_filled, "W", w.watt, w.wattZonen, 0.0, nebentext(instrumente, Messfeld.WATT, "NP", w.np, w.maxWatt))
+			instrument(maler, w, Bereich.PULS, R.id.f_puls, R.id.f_puls_bild, R.id.f_puls_text, R.drawable.ic_heart_filled, "BPM", puls, w.pulsZonen, (w.pulsZonen.firstOrNull() ?: 0) * 0.6, nebentext(instrumente, Messfeld.PULS, "Ø", w.schnittPuls, w.maxPuls))
+			kadenz(maler, w, instrumente.neben[Messfeld.KADENZ] ?: Nebenwert.SCHNITT)
+			setViewVisibility(R.id.f_berg, if (anstieg == null) View.GONE else View.VISIBLE)
+			setViewVisibility(R.id.f_gelaende, if (anstieg == null) View.VISIBLE else View.GONE)
+			if (anstieg != null) berg(maler, w, anstieg, faktor) else gelaende(maler, w, instrumente.hoehenbild)
 			status(maler, w, instrumente, faktor)
 			menue(context, instrumente, nacht, faktor, lichtKlicks)
 
@@ -70,6 +73,11 @@ object FarbAnsicht {
 			anstiegKlick?.let {
 				setOnClickPendingIntent(R.id.f_hinweis, it)
 				setOnClickPendingIntent(R.id.f_strecke, it)
+			}
+			nebenKlicks?.let {
+				setOnClickPendingIntent(R.id.f_watt, it.getValue(Messfeld.WATT))
+				setOnClickPendingIntent(R.id.f_kadenz, it.getValue(Messfeld.KADENZ))
+				setOnClickPendingIntent(R.id.f_puls, it.getValue(Messfeld.PULS))
 			}
 			if (instrumente.licht != null) lichtKlicks?.get(Lichtaktion.OEFFNEN)?.let { setOnClickPendingIntent(R.id.f_lichtfeld, it) }
 		}
@@ -206,6 +214,53 @@ object FarbAnsicht {
 		zahl(canvas, wert, x + 10f, 89f, 68f, VOLL, frei, Paint.Align.LEFT, 0.7f)
 	}
 
+	// Leer, wenn der kleine Wert ausgeschaltet ist
+	private fun nebentext(instrumente: Instrumente, feld: Messfeld, name: String, schnitt: Double?, maximum: Double?): String = when (instrumente.neben[feld]) {
+		Nebenwert.AUS -> ""
+		Nebenwert.MAXIMUM -> "Max ${Format.ganz(maximum)}"
+		else -> "$name ${Format.ganz(schnitt)}"
+	}
+
+	// Im Anstieg steht hier, was bis zum Gipfel noch fehlt. Antippen holt Strecke und Schnitt zurück.
+	private fun RemoteViews.bisOben(maler: Maler, anstieg: Anstiegslage) = with(maler) {
+		val stunden = (anstieg.sekunden ?: 0) >= 3600
+		val felder = listOf(
+			Triple(R.drawable.ic_mountain, "km hoch", Format.kilometer(anstieg.rest.toDouble())),
+			Triple(R.drawable.ic_trending_up, "Hm", anstieg.hoehenmeter.toString()),
+			Triple(R.drawable.ic_clock, if (stunden) "Std." else "Min.", AnstiegAnsicht.zeit(anstieg.sekunden)),
+		)
+		maske(R.id.f_strecke_text, maske(480f, 96f) {
+			kasten(this, 0f, 0f, 480f, 2f, LINIE)
+			felder.forEachIndexed { index, (symbol, einheit, wert) ->
+				val x = index * 160f
+				if (index > 0) kasten(this, x - 1f, 2f, 2f, 94f, LINIE)
+				symbol(this, symbol, x + 23f, 21f, 27f, NEBEN)
+				wort(this, einheit, x + 95f, 29f, 24f, NEBEN, maxBreite = 112f)
+				zahl(this, wert, x + 80f, 92f, 64f, VOLL, 148f, klein = 0.7f)
+			}
+		}, Farbstil.schrift(nacht))
+		setImageViewBitmap(R.id.f_strecke_balken, bild(48f, 2f, Farbstil.grund(nacht)) {})
+	}
+
+	// Große Steigung in ihrer Farbe, daneben der ganze Anstieg
+	private fun RemoteViews.berg(maler: Maler, w: SeitenWerte, anstieg: Anstiegslage, faktor: Float) {
+		val nacht = maler.nacht
+		val farbe = SeitenFarben.steigung(w.steigung) ?: Farbe(Farbstil.band(nacht), Farbstil.schrift(nacht))
+		setInt(R.id.f_berg_text, "setBackgroundColor", farbe.hintergrund)
+		maske(R.id.f_berg_text, with(maler) {
+			maske(184f, 136f) {
+				symbol(this, R.drawable.ic_percentage, 25f, 27f, 32f, VOLL)
+				zahl(this, Format.dezimal(w.steigung?.takeIf { it.isFinite() }), 92f, 116f, 92f, VOLL, 166f, klein = 0.6f)
+			}
+		}, farbe.schrift)
+		setImageViewBitmap(R.id.f_berg_bild, Maler(maler.context, nacht, faktor * 0.85f).run {
+			bild(296f, 136f, Farbstil.grund(nacht)) {
+				AnstiegAnsicht.form(this, anstieg, SeitenFarben.normal(nacht), 296f, 24f, 136f, 1f)
+				kasten(this, 0f, 0f, 296f, 2f, Farbstil.linie(nacht))
+			}
+		})
+	}
+
 	private fun RemoteViews.instrument(maler: Maler, w: SeitenWerte, bereich: Bereich, flaeche: Int, bild: Int, text: Int, symbol: Int, einheit: String, wert: Double?, zonen: List<Int>, unten: Double, zusatz: String) {
 		val nacht = maler.nacht
 		val getrennt = bereich in w.getrennt
@@ -249,13 +304,15 @@ object FarbAnsicht {
 					paint.strokeCap = Paint.Cap.BUTT
 				}
 				wort(this, einheit, 90f, 60f, 24f, neben)
-				wort(this, Format.ganz(wert), 90f, 112f, 60f, Farbstil.schrift(nacht), maxBreite = 116f)
+				// Ohne den kleinen Wert darunter ist Platz für eine größere Zahl
+				val allein = zusatz.isEmpty()
+				wort(this, Format.ganz(wert), 90f, if (allein) 120f else 112f, if (allein) 74f else 60f, Farbstil.schrift(nacht), maxBreite = if (allein) 130f else 116f)
 			}
 		})
 		maske(text, maler.maske(180f, 38f) { if (!weg) maler.wort(this, zusatz, 90f, 28f, 32f, VOLL, maxBreite = 172f) else if (getrennt) maler.wort(this, SeitenAnsicht.GETRENNT, 90f, 27f, 28f, VOLL, maxBreite = 172f) }, if (getrennt) SeitenFarben.getrennt(nacht) else Farbstil.schrift(nacht))
 	}
 
-	private fun RemoteViews.kadenz(maler: Maler, w: SeitenWerte) {
+	private fun RemoteViews.kadenz(maler: Maler, w: SeitenWerte, neben: Nebenwert) {
 		// Die Kadenz kann auch von einem eigenen Sensor kommen
 		val weg = w.kadenz == null && (Bereich.LEISTUNG in w.getrennt || Bereich.LEISTUNG in w.aus)
 		setViewVisibility(R.id.f_kadenz_ziel, if (weg) View.INVISIBLE else View.VISIBLE)
@@ -270,7 +327,8 @@ object FarbAnsicht {
 					symbol(this, R.drawable.ic_access_point_off, 44f, 100f, 46f, Color.argb(0x80, 0, 0, 0))
 					return@maske
 				}
-				wort(this, Format.ganz(w.kadenz), 44f, 84f, 48f, VOLL, maxBreite = 82f)
+				val allein = neben == Nebenwert.AUS
+				wort(this, Format.ganz(w.kadenz), 44f, if (allein) 88f else 84f, if (allein) 60f else 48f, VOLL, maxBreite = 80f)
 				kasten(this, 38f, 100f, 12f, 48f, Color.argb(0x24, 0, 0, 0), 6f)
 				// Der Balken reicht von 50 bis 120 Umdrehungen, grün ist 80 bis 95
 				w.kadenz?.takeIf { it > 0 }?.let {
@@ -287,7 +345,15 @@ object FarbAnsicht {
 						paint,
 					)
 				}
-				wort(this, "Ø ${Format.ganz(w.schnittKadenz)}", 44f, 180f, 32f, VOLL, maxBreite = 84f)
+				when (neben) {
+					Nebenwert.SCHNITT -> wort(this, "Ø ${Format.ganz(w.schnittKadenz)}", 44f, 180f, 32f, VOLL, maxBreite = 84f)
+					Nebenwert.MAXIMUM -> {
+						// Für das Wort Max ist das Feld zu schmal
+						symbol(this, R.drawable.ic_arrow_up, 15f, 169f, 26f, VOLL)
+						wort(this, Format.ganz(w.maxKadenz), 28f, 180f, 32f, VOLL, maxBreite = 56f, lage = Paint.Align.LEFT)
+					}
+					Nebenwert.AUS -> Unit
+				}
 			}
 		}, Farbstil.schrift(maler.nacht))
 	}

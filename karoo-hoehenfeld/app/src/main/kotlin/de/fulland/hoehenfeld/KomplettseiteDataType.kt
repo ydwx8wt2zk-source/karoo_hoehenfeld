@@ -1,7 +1,7 @@
 /*
  * Datei: KomplettseiteDataType.kt
- * Version: 1.18.0
- * Geändert: 20.12.2026 15:58
+ * Version: 1.19.0
+ * Geändert: 20.12.2026 17:08
  */
 package de.fulland.hoehenfeld
 
@@ -52,6 +52,7 @@ class KomplettseiteDataType(
 		val consumer = if (config.preview) emptyList() else abonnieren(speicher)
 
 		val klick = if (config.preview) null else VerpflegungReceiver.klick(context)
+		val nebenKlicks = if (config.preview) null else NebenwertReceiver.klicks(context)
 		val anstiegKlick = if (config.preview) null else AnstiegReceiver.klick(context)
 		val schnellKlicks = if (config.preview) null else SchnellReceiver.klicks(context)
 		val lichtKlicks = if (config.preview) null else LichtReceiver.klicks(context)
@@ -90,13 +91,13 @@ class KomplettseiteDataType(
 					darstellung == Darstellung.KLASSISCH -> null
 					config.preview -> Instrumente.VORSCHAU.copy(farbig = darstellung == Darstellung.FARBIG)
 					else -> Instrumente(Fahrtverlauf.zonenzeit(), Abbiegen.hoehenbild() ?: Fahrtverlauf.hoehenbild(), Fahrtverlauf.tempo(), Regenstreifen.stufen(System.currentTimeMillis())).let {
-						if (darstellung == Darstellung.FARBIG) it.copy(farbig = true, licht = licht?.stufe, menue = licht != null && Lichtmenue.offen(System.currentTimeMillis()), verkehr = verkehr) else it
+						if (darstellung == Darstellung.FARBIG) it.copy(farbig = true, licht = licht?.stufe, menue = licht != null && Lichtmenue.offen(System.currentTimeMillis()), verkehr = verkehr, neben = Messfeld.entries.associateWith { feld -> Einstellungen.nebenwert(context, feld) }) else it
 					}
 				}
 				val stand = Stand(werte, istNacht(context), if (config.preview) null else Abbiegen.hinweis(), if (config.preview) null else Abbiegen.anstieg(), if (config.preview) null else Schnellzugriff.stand(context, System.currentTimeMillis()), instrumente)
 				if (stand != letzterStand) {
 					emitter.updateView(
-						SeitenAnsicht.bauen(context, config.viewSize.first, config.viewSize.second, stand.werte, stand.nacht, klick, stand.abbiegen, stand.anstieg, anstiegKlick, stand.schnell, schnellKlicks, stand.instrumente, lichtKlicks),
+						SeitenAnsicht.bauen(context, config.viewSize.first, config.viewSize.second, stand.werte, stand.nacht, klick, stand.abbiegen, stand.anstieg, anstiegKlick, stand.schnell, schnellKlicks, stand.instrumente, lichtKlicks, nebenKlicks),
 					)
 					letzterStand = stand
 				}
@@ -126,6 +127,9 @@ class KomplettseiteDataType(
 			karooSystem.wert(DataType.Type.PRESSURE_ELEVATION_CORRECTION, DataType.Field.PRESSURE_ELEVATION) { speicher.aendern { copy(hoehe = it) } },
 			karooSystem.wert(DataType.Type.ELEVATION_GRADE, DataType.Field.ELEVATION_GRADE) { speicher.aendern { copy(steigung = it) } },
 			karooSystem.wert(DataType.Type.ELEVATION_REMAINING, DataType.Field.ASCENT_REMAINING) { speicher.aendern { copy(restAnstieg = it) } },
+			karooSystem.wert(DataType.Type.MAX_POWER, DataType.Field.MAX_POWER) { speicher.aendern { copy(maxWatt = it) } },
+			karooSystem.wert(DataType.Type.MAX_HR, DataType.Field.MAX_HR) { speicher.aendern { copy(maxPuls = it) } },
+			karooSystem.wert(DataType.Type.MAX_CADENCE, DataType.Field.MAX_CADENCE) { speicher.aendern { copy(maxKadenz = it) } },
 			karooSystem.wert(DataType.Type.MAX_SPEED, DataType.Field.MAX_SPEED) { speicher.aendern { copy(maximum = it) } },
 			karooSystem.wert(DataType.Type.TEMPERATURE, DataType.Field.TEMPERATURE) { speicher.aendern { copy(temperatur = it) } },
 			karooSystem.daten(DataType.Type.SHIFTING_REAR_GEAR) { punkt ->

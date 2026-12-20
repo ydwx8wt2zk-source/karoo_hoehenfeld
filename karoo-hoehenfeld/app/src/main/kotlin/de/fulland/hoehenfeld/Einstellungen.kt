@@ -1,7 +1,7 @@
 /*
  * Datei: Einstellungen.kt
- * Version: 1.16.0
- * Geändert: 20.12.2026 16:35
+ * Version: 1.17.0
+ * Geändert: 20.12.2026 17:08
  */
 package de.fulland.hoehenfeld
 
@@ -54,6 +54,7 @@ object Einstellungen {
 	private val PULSBEREICH = 100..230
 	private const val FTP = "ftp"
 	private val FTPBEREICH = 50..600
+	private const val NEBENWERT = "nebenwert_"
 	private const val RADAR_GRENZE = "radar_grenze"
 	const val RADAR_MIN = 10
 	const val RADAR_MAX = 60
@@ -236,6 +237,12 @@ object Einstellungen {
 
 	fun eigeneZonenLoeschen(context: Context) {
 		speicher(context).edit().remove(MAX_PULS).remove(FTP).apply()
+	}
+
+	fun nebenwert(context: Context, feld: Messfeld): Nebenwert = Nebenwert.entries.getOrElse(speicher(context).getInt(NEBENWERT + feld.name, 0)) { Nebenwert.SCHNITT }
+
+	fun nebenwertWeiter(context: Context, feld: Messfeld) {
+		speicher(context).edit().putInt(NEBENWERT + feld.name, nebenwert(context, feld).naechster().ordinal).apply()
 	}
 
 	// Ab diesem Unterschied zum eigenen Tempo gilt ein Auto als schnell

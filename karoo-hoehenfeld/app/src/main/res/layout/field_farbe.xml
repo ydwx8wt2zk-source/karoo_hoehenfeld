@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: field_farbe.xml
-	Version: 1.3.0
-	Geändert: 20.12.2026 16:54
+	Version: 1.4.0
+	Geändert: 20.12.2026 17:08
 -->
 <FrameLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -181,6 +181,32 @@
 					android:importantForAccessibility="no"
 					android:scaleType="fitCenter" />
 			</LinearLayout>
+		</LinearLayout>
+
+		<LinearLayout
+			android:id="@+id/f_berg"
+			android:layout_width="match_parent"
+			android:layout_height="0dp"
+			android:layout_weight="136"
+			android:baselineAligned="false"
+			android:orientation="horizontal"
+			android:visibility="gone">
+
+			<ImageView
+				android:id="@+id/f_berg_text"
+				android:layout_width="0dp"
+				android:layout_height="match_parent"
+				android:layout_weight="184"
+				android:importantForAccessibility="no"
+				android:scaleType="fitXY" />
+
+			<ImageView
+				android:id="@+id/f_berg_bild"
+				android:layout_width="0dp"
+				android:layout_height="match_parent"
+				android:layout_weight="296"
+				android:importantForAccessibility="no"
+				android:scaleType="fitXY" />
 		</LinearLayout>
 
 		<LinearLayout

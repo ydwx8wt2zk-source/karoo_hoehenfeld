@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsicht.kt
- * Version: 1.16.0
- * Geändert: 20.12.2026 08:55
+ * Version: 1.17.0
+ * Geändert: 20.12.2026 17:08
  */
 package de.fulland.hoehenfeld
 
@@ -45,7 +45,7 @@ object SeitenAnsicht {
 		val wertGroesse: Float,
 	)
 
-	fun bauen(context: Context, breite: Int, hoehe: Int, werte: SeitenWerte, nacht: Boolean, pauseKlick: PendingIntent? = null, abbiegen: Abbiegehinweis? = null, anstieg: Anstiegslage? = null, anstiegKlick: PendingIntent? = null, schnell: SchnellStand? = null, schnellKlicks: Map<SchnellAktion, PendingIntent>? = null, instrumente: Instrumente? = null, lichtKlicks: Map<Lichtaktion, PendingIntent>? = null): RemoteViews {
+	fun bauen(context: Context, breite: Int, hoehe: Int, werte: SeitenWerte, nacht: Boolean, pauseKlick: PendingIntent? = null, abbiegen: Abbiegehinweis? = null, anstieg: Anstiegslage? = null, anstiegKlick: PendingIntent? = null, schnell: SchnellStand? = null, schnellKlicks: Map<SchnellAktion, PendingIntent>? = null, instrumente: Instrumente? = null, lichtKlicks: Map<Lichtaktion, PendingIntent>? = null, nebenKlicks: Map<Messfeld, PendingIntent>? = null): RemoteViews {
 		val faktor = min(breite / BASIS_BREITE, hoehe / BASIS_HOEHE)
 		val dichte = context.resources.displayMetrics.density
 		val normal = SeitenFarben.normal(nacht)
@@ -55,7 +55,7 @@ object SeitenAnsicht {
 		val oeffnen = schnellKlicks?.get(SchnellAktion.OEFFNEN)
 		val ganz = when {
 			schnell != null -> SchnellAnsicht.bauen(context, schnell, nacht, faktor, schnellKlicks)
-			instrumente?.farbig == true -> FarbAnsicht.bauen(context, breite, hoehe, werte, instrumente, nacht, abbiegen, anstieg, pauseKlick, anstiegKlick, oeffnen, lichtKlicks)
+			instrumente?.farbig == true -> FarbAnsicht.bauen(context, breite, hoehe, werte, instrumente, nacht, abbiegen, anstieg, pauseKlick, anstiegKlick, oeffnen, lichtKlicks, nebenKlicks)
 			instrumente != null -> InstrumentenAnsicht.bauen(context, breite, hoehe, werte, instrumente, nacht, abbiegen, anstieg, pauseKlick, anstiegKlick, oeffnen)
 			else -> null
 		}
