@@ -1,7 +1,7 @@
 /*
  * Datei: Bergwarnung.kt
- * Version: 1.1.0
- * Geändert: 20.12.2026 15:58
+ * Version: 1.2.0
+ * Geändert: 20.12.2026 16:32
  */
 package de.fulland.hoehenfeld
 
@@ -49,7 +49,7 @@ class Bergwarnung(private val context: Context, private val karooSystem: KarooSy
 		val amBerg = (steigung >= 3 || restMeter != null) && (restMeter == null || restMeter > 400)
 		val schwelle = Einstellungen.ftp(context) ?: schwelle
 		if (belastung.melden(watt, schwelle, amBerg, System.currentTimeMillis())) {
-			karooSystem.dispatch(InRideAlert("bergwarnung", R.drawable.ic_activity, "Zu hart am Berg", "3 Minuten über deiner Schwelle von $schwelle Watt", 8_000, R.color.hinweis_rot, R.color.hinweis_schrift))
+			Hinweisfenster.melden(InRideAlert("bergwarnung", R.drawable.ic_activity, "Zu hart am Berg", "3 Minuten über deiner Schwelle von $schwelle Watt", 8_000, R.color.hinweis_rot, R.color.hinweis_schrift))
 		}
 	}
 }

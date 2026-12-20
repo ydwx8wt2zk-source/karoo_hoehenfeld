@@ -1,7 +1,7 @@
 /*
  * Datei: Wetter.kt
- * Version: 1.4.0
- * Geändert: 20.12.2026 15:58
+ * Version: 1.5.0
+ * Geändert: 20.12.2026 16:32
  */
 package de.fulland.hoehenfeld
 
@@ -291,7 +291,7 @@ class Wetterwaechter(private val context: Context, private val karoo: KarooSyste
 			val meldung = dienst.pruefen(System.currentTimeMillis(), lat, lng, Einstellungen.regenwarnung(context), Einstellungen.wetterbericht(context), Einstellungen.darstellung(context) != Darstellung.KLASSISCH) ?: return
 			val farbe = if (meldung.gefahr) R.color.warnung else if (meldung.regen) R.color.hinweis_trinken else R.color.hinweis_wetter
 			val dauer = Einstellungen.wetterdauer(context).takeIf { it > 0 }?.times(1_000L)
-			karoo.dispatch(InRideAlert("wetter", meldung.symbol, meldung.titel, meldung.text, dauer, farbe, if (meldung.gefahr) R.color.warnung_schrift else R.color.hinweis_schrift))
+			Hinweisfenster.melden(InRideAlert("wetter", meldung.symbol, meldung.titel, meldung.text, dauer, farbe, if (meldung.gefahr) R.color.warnung_schrift else R.color.hinweis_schrift))
 			karoo.dispatch(if (meldung.regen || meldung.gefahr) WARNTON else TON)
 		} catch (e: Exception) {
 			Timber.w("Wetter: ${e.message}")

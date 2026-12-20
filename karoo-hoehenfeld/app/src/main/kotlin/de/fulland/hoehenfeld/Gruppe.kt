@@ -1,7 +1,7 @@
 /*
  * Datei: Gruppe.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 13:48
+ * Version: 1.1.0
+ * Geändert: 20.12.2026 16:32
  */
 package de.fulland.hoehenfeld
 
@@ -76,7 +76,7 @@ object Gruppe {
 	private fun ausfuehren(aufgabe: (Gruppendienst) -> List<Gruppenmeldung>) {
 		try {
 			val meldungen = aufgabe(dienst ?: return)
-			meldungen.forEach { karoo?.dispatch(hinweis(it)) }
+			meldungen.forEach { Hinweisfenster.melden(hinweis(it)) }
 			val ton = when {
 				meldungen.any { it.nachricht == Nachricht.STURZ } -> ALARM
 				meldungen.any { it.nachricht != null } -> TON

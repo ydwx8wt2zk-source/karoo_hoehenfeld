@@ -1,7 +1,7 @@
 /*
  * Datei: HoehenfeldExtension.kt
- * Version: 1.39.0
- * Geändert: 20.12.2026 15:58
+ * Version: 1.40.0
+ * Geändert: 20.12.2026 16:32
  */
 package de.fulland.hoehenfeld
 
@@ -17,7 +17,7 @@ import io.hammerhead.karooext.models.PlayBeepPattern
 import io.hammerhead.karooext.models.RideState
 import io.hammerhead.karooext.models.StreamState
 
-class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.38.0") {
+class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.39.0") {
 	private val karooSystem by lazy { KarooSystemService(this) }
 
 	private val akkuwarnung by lazy { Akkuwarnung(karooSystem) }
@@ -42,6 +42,7 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.38.0") {
 	override fun onCreate() {
 		super.onCreate()
 		karooSystem.connect()
+		Hinweisfenster.starten(this, karooSystem)
 		Gruppe.starten(this, karooSystem)
 		Licht.starten(this, karooSystem)
 		Radarverkehr.starten(karooSystem)
@@ -70,7 +71,6 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.38.0") {
 			Reifendruck.fahrt(zustand)
 			// Nach der Fahrt soll niemand vor einem gesperrten Bildschirm stehen
 			if (zustand is RideState.Idle) Regensperre.entsperren()
-			if (zustand is RideState.Idle) Erinnerungsfenster.schliessen()
 			if (zustand is RideState.Idle) Verpflegungsstand.neueFahrt(this)
 		}
 		karooSystem.wert(DataType.Type.CALORIES, DataType.Field.CALORIES, Verpflegungsstand::verbrauch)
@@ -80,13 +80,15 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.38.0") {
 			val fahrzeit = (event.state as? StreamState.Streaming)?.dataPoint?.values?.get(DataType.Field.ELAPSED_TIME)
 			val verloren = if (faehrt) Verbindungen.neuGetrennt(System.currentTimeMillis()) else null
 			if (verloren != null && Einstellungen.trennhinweis(this)) {
-				karooSystem.dispatch(InRideAlert("getrennt", R.drawable.ic_access_point_off, "Verbindung weg", verloren, 8_000, R.color.hinweis_rot, R.color.hinweis_schrift))
+				Hinweisfenster.melden(InRideAlert("getrennt", R.drawable.ic_access_point_off, "Verbindung weg", verloren, 8_000, R.color.hinweis_rot, R.color.hinweis_schrift))
 			}
 			val erinnerung = if (faehrt) Verpflegungsstand.erinnern(this, fahrzeit) else null
 			erinnerung?.let { (pause, text) ->
 				if (Einstellungen.erinnerungston(this)) karooSystem.dispatch(TON)
-				// Das Fenster des Karoo meldet kein Antippen, deshalb nach Möglichkeit ein eigenes
-				if (Regensperre.erlaubt(this)) Erinnerungsfenster.zeigen(this, pause, text) else karooSystem.dispatch(hinweis(pause, text))
+				Hinweisfenster.melden(hinweis(pause, text), "Antippen zum Bestätigen") {
+					val fertig = if (pause.trinken && pause.essen) "Erledigt" else if (pause.trinken) "Getrunken" else "Gegessen"
+					fertig.takeIf { Verpflegungsstand.bestaetigen(this, System.currentTimeMillis()) }
+				}
 			}
 		}
 	}
@@ -106,7 +108,7 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.38.0") {
 		Halte.beenden()
 		Reifendruck.beenden()
 		Regensperre.entsperren()
-		Erinnerungsfenster.schliessen()
+		Hinweisfenster.beenden()
 		Musik.beenden()
 		karooSystem.disconnect()
 		super.onDestroy()
@@ -121,7 +123,7 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.38.0") {
 			else -> Triple("Essen", R.drawable.ic_apple, R.color.hinweis_essen)
 		}
 		val schrift = if (farbe == R.color.warnung) R.color.warnung_schrift else R.color.hinweis_schrift
-		return InRideAlert("verpflegung", symbol, titel, text, 8_000, farbe, schrift)
+		return InRideAlert("verpflegung", symbol, titel, text, 12_000, farbe, schrift)
 	}
 
 	private companion object {

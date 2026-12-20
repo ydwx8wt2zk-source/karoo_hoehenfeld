@@ -1,7 +1,7 @@
 /*
  * Datei: Akkuwarnung.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 11:36
+ * Version: 1.1.0
+ * Geändert: 20.12.2026 16:32
  */
 package de.fulland.hoehenfeld
 
@@ -41,7 +41,7 @@ class Akkuwarnung(private val karooSystem: KarooSystemService) {
 		val text = text(geraete.liste(System.currentTimeMillis()))
 		geraete.beenden()
 		if (text == null) return
-		karooSystem.dispatch(InRideAlert("akku", R.drawable.ic_battery_1, "Akku fast leer", text, ANZEIGEN_MS, R.color.warnung, R.color.warnung_schrift))
+		Hinweisfenster.melden(InRideAlert("akku", R.drawable.ic_battery_1, "Akku fast leer", text, ANZEIGEN_MS, R.color.warnung, R.color.warnung_schrift))
 	}
 
 	companion object {

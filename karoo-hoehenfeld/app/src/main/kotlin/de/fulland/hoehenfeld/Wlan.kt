@@ -1,7 +1,7 @@
 /*
  * Datei: Wlan.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 15:59
+ * Version: 1.1.0
+ * Geändert: 20.12.2026 16:32
  */
 package de.fulland.hoehenfeld
 
@@ -53,10 +53,10 @@ object Wlan {
 			false
 		}
 		if (!angenommen) {
-			if (!fenster(app)) melden(senden)
+			if (!fenster(app)) melden()
 			return false
 		}
-		uhr.postDelayed({ if (lage(app) == (if (ziel) Wlanlage.AUS else Wlanlage.AN)) melden(senden) }, PRUEFEN_MS)
+		uhr.postDelayed({ if (lage(app) == (if (ziel) Wlanlage.AUS else Wlanlage.AN)) melden() }, PRUEFEN_MS)
 		return true
 	}
 
@@ -71,8 +71,8 @@ object Wlan {
 		}
 	}
 
-	private fun melden(senden: (KarooEffect) -> Unit) {
-		senden(InRideAlert("wlan", R.drawable.ic_wifi_off, "WLAN reagiert nicht", "Bitte im Control Center schalten", 6_000, R.color.warnung, R.color.warnung_schrift))
+	private fun melden() {
+		Hinweisfenster.melden(InRideAlert("wlan", R.drawable.ic_wifi_off, "WLAN reagiert nicht", "Bitte im Control Center schalten", 6_000, R.color.warnung, R.color.warnung_schrift))
 	}
 
 	private fun verwaltung(context: Context): WifiManager? = context.applicationContext.getSystemService(Context.WIFI_SERVICE) as? WifiManager

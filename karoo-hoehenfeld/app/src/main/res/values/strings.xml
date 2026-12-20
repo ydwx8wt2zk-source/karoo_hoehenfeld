@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: strings.xml
-	Version: 1.33.0
-	Geändert: 20.12.2026 15:58
+	Version: 1.34.0
+	Geändert: 20.12.2026 16:32
 -->
 <resources>
 	<string name="app_name">KarooApp</string>
@@ -49,6 +49,10 @@
 	<string name="radar_ueberall">Auf allen Seiten zeigen</string>
 	<string name="radar_fehlt">Dafür bei KarooApp „Über anderen Apps einblenden“ einschalten.</string>
 	<string name="menu_zonen">Zonen</string>
+	<string name="ftp_geschaetzt">Geschätzte FTP</string>
+	<string name="ftp_uebernehmen">Übernehmen</string>
+	<string name="ftp_behalten">%1$s behalten</string>
+	<string name="ftp_verwerfen">Nicht übernehmen</string>
 	<string name="puls_titel">Maximale Herzfrequenz</string>
 	<string name="puls_minus">Herzfrequenz verringern</string>
 	<string name="puls_plus">Herzfrequenz erhöhen</string>

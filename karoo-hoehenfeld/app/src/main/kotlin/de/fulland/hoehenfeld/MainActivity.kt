@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.24.0
- * Geändert: 20.12.2026 15:58
+ * Version: 1.25.0
+ * Geändert: 20.12.2026 16:32
  */
 package de.fulland.hoehenfeld
 
@@ -21,6 +21,7 @@ import android.view.inputmethod.InputMethodManager
 import android.widget.Button
 import android.widget.CompoundButton
 import android.widget.EditText
+import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.SeekBar
 import android.widget.TextView
@@ -58,6 +59,15 @@ class MainActivity : Activity() {
 		knopf(R.id.puls_plus) { Einstellungen.maxPulsAendern(this, it, profil?.maxHr ?: 185) }
 		knopf(R.id.ftp_minus) { Einstellungen.ftpAendern(this, -it, profil?.ftp ?: 200) }
 		knopf(R.id.ftp_plus) { Einstellungen.ftpAendern(this, it, profil?.ftp ?: 200) }
+		findViewById<Button>(R.id.ftp_uebernehmen).setOnClickListener {
+			Ftpspeicher.offen(this)?.let { Einstellungen.ftpSetzen(this, it.ftp) }
+			Ftpspeicher.erledigt(this)
+			anzeigen()
+		}
+		findViewById<Button>(R.id.ftp_behalten).setOnClickListener {
+			Ftpspeicher.erledigt(this)
+			anzeigen()
+		}
 		knopf(R.id.zonen_knopf) { Einstellungen.eigeneZonenLoeschen(this) }
 		knopf(R.id.erinnerung_minus) { Einstellungen.erinnerungAendern(this, -1) }
 		knopf(R.id.erinnerung_plus) { Einstellungen.erinnerungAendern(this, 1) }
@@ -134,7 +144,7 @@ class MainActivity : Activity() {
 		for (eintrag in Menuseite.entries) {
 			findViewById<TextView>(eintrag.stand).text = when (eintrag) {
 				Menuseite.HAUPTSEITE -> "${Einstellungen.darstellung(this).text}, Watt über ${Einstellungen.wattSekunden(this)} s"
-				Menuseite.ZONEN -> "Max. ${pulswert()}, FTP ${ftpwert()}"
+				Menuseite.ZONEN -> Ftpspeicher.offen(this)?.let { "Neue Schätzung: FTP ${it.ftp} W" } ?: "Max. ${pulswert()}, FTP ${ftpwert()}"
 				Menuseite.VERPFLEGUNG -> {
 					val trinken = Einstellungen.trinkMinuten(this)
 					val essen = if (Einstellungen.nachEnergie(this)) "${Einstellungen.essZiel(this)} kcal" else "${Einstellungen.essMinuten(this)} min"
@@ -344,6 +354,18 @@ class MainActivity : Activity() {
 		}
 	}
 
+	private fun schaetzung() {
+		val offen = Ftpspeicher.offen(this)
+		findViewById<View>(R.id.ftp_karte).visibility = if (offen == null) View.GONE else View.VISIBLE
+		if (offen == null) return
+		val bisher = Einstellungen.ftp(this) ?: profil?.ftp?.takeIf { it > 0 }
+		findViewById<TextView>(R.id.ftp_karte_wert).text = getString(R.string.ftp_watt, offen.ftp)
+		findViewById<TextView>(R.id.ftp_karte_text).text = listOfNotNull(bisher?.let { "bisher $it W" }, if (offen.sicher) "Genauigkeit gut" else "Genauigkeit mittel").joinToString(" · ")
+		findViewById<ImageView>(R.id.ftp_karte_bild).setImageBitmap(Ftpbild.zeichnen(this, offen))
+		findViewById<TextView>(R.id.ftp_karte_wege).text = listOfNotNull(offen.ausPuls?.let { "Aus Puls und Leistung: $it W" }, offen.aus20?.let { "Aus den besten 20 Minuten: $it W" }).joinToString("\n")
+		findViewById<Button>(R.id.ftp_behalten).text = if (bisher == null) getString(R.string.ftp_verwerfen) else getString(R.string.ftp_behalten, getString(R.string.ftp_watt, bisher))
+	}
+
 	private fun pulswert(): String = Einstellungen.maxPuls(this)?.let { getString(R.string.puls_bpm, it) } ?: getString(R.string.zonen_karoo)
 
 	private fun ftpwert(): String = Einstellungen.ftp(this)?.let { getString(R.string.ftp_watt, it) } ?: getString(R.string.zonen_karoo)
@@ -378,6 +400,7 @@ class MainActivity : Activity() {
 		minuten(R.id.trinken_wert, Einstellungen.trinkMinuten(this))
 		minuten(R.id.essen_wert, Einstellungen.essMinuten(this))
 		if (Einstellungen.nachEnergie(this)) findViewById<TextView>(R.id.essen_wert).text = getString(R.string.kalorien, Einstellungen.essZiel(this))
+		schaetzung()
 		findViewById<TextView>(R.id.puls_wert).text = pulswert()
 		findViewById<TextView>(R.id.ftp_wert).text = ftpwert()
 		tafel(R.id.puls_tafel, Trainingszonen.puls(this, profil?.heartRateZones?.map { it.max }.orEmpty()), Trainingszonen.PULSNAMEN, false)

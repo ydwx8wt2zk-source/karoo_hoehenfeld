@@ -1,13 +1,15 @@
 /*
  * Datei: Fahrtverlauf.kt
- * Version: 1.2.0
- * Geändert: 20.12.2026 15:58
+ * Version: 1.3.0
+ * Geändert: 20.12.2026 16:32
  */
 package de.fulland.hoehenfeld
 
 import android.content.Context
+import android.content.Intent
 import io.hammerhead.karooext.KarooSystemService
 import io.hammerhead.karooext.models.DataType
+import io.hammerhead.karooext.models.InRideAlert
 import io.hammerhead.karooext.models.RideState
 import io.hammerhead.karooext.models.UserProfile
 import java.util.concurrent.Executors
@@ -22,6 +24,7 @@ data class Hoehenbild(val hoehen: List<Int>, val stelle: Float)
 // Zählt die Zeit in den Leistungszonen und merkt sich die gefahrenen Höhen, auch wenn die Seite gerade nicht zu sehen ist
 object Fahrtverlauf {
 	private const val ZEITEN = "zeiten"
+	private const val FTPWERTE = "ftp"
 	private var karoo: KarooSystemService? = null
 	private var context: Context? = null
 	private var consumer: List<String> = emptyList()
@@ -30,6 +33,13 @@ object Fahrtverlauf {
 	private val hoehen = ArrayDeque<Int>()
 	private var letzteStrecke: Double? = null
 	private val tempo = Tempoverlauf()
+	private val ftprechner = Ftprechner()
+
+	@Volatile
+	private var puls: Double? = null
+
+	@Volatile
+	private var profil: UserProfile? = null
 
 	@Volatile
 	private var watt: Double? = null
@@ -52,12 +62,17 @@ object Fahrtverlauf {
 		this.context = context.applicationContext
 		karoo = karooSystem
 		zeiten.lesen(speicher(context).getString(ZEITEN, null))
+		ftprechner.lesen(speicher(context).getString(FTPWERTE, null))
 		consumer = listOf(
 			karooSystem.wert(DataType.Type.SMOOTHED_3S_AVERAGE_POWER, DataType.Field.SMOOTHED_3S_AVERAGE_POWER) { watt = it },
 			karooSystem.wert(DataType.Type.SMOOTHED_3S_AVERAGE_SPEED, DataType.Field.SMOOTHED_3S_AVERAGE_SPEED) { geschwindigkeit = it },
 			karooSystem.wert(DataType.Type.PRESSURE_ELEVATION_CORRECTION, DataType.Field.PRESSURE_ELEVATION) { hoehe = it },
 			karooSystem.wert(DataType.Type.DISTANCE, DataType.Field.DISTANCE, ::strecke),
-			karooSystem.addConsumer { profil: UserProfile -> zonen = profil.powerZones.map { it.max } },
+			karooSystem.wert(DataType.Type.HEART_RATE, DataType.Field.HEART_RATE) { puls = it },
+			karooSystem.addConsumer { neu: UserProfile ->
+				profil = neu
+				zonen = neu.powerZones.map { it.max }
+			},
 		)
 		arbeiter = Executors.newSingleThreadScheduledExecutor().also { it.scheduleAtFixedRate({ takt() }, 1, 1, TimeUnit.SECONDS) }
 	}
@@ -75,6 +90,7 @@ object Fahrtverlauf {
 	fun fahrt(zustand: RideState) {
 		faehrt = zustand is RideState.Recording
 		if (zustand is RideState.Idle) {
+			ftpAuswerten()
 			zeiten.loeschen()
 			hoehen.clear()
 			tempo.loeschen()
@@ -94,6 +110,7 @@ object Fahrtverlauf {
 	private fun takt() {
 		if (!faehrt) return
 		geschwindigkeit?.let { tempo.zaehlen(it * 3.6, hoehe) }
+		ftprechner.zaehlen(watt, puls)
 		if (zeiten.zaehlen(watt, context?.let { Trainingszonen.watt(it, zonen) } ?: zonen) % 30 == 0) sichern()
 	}
 
@@ -108,8 +125,22 @@ object Fahrtverlauf {
 		while (hoehen.size > PUNKTE) hoehen.removeFirst()
 	}
 
+	// Nach der Fahrt wartet die Schätzung im Menü, bis sie übernommen oder verworfen ist
+	private fun ftpAuswerten() {
+		val app = context ?: return
+		val schaetzung = ftprechner.auswerten(Einstellungen.maxPuls(app) ?: profil?.maxHr ?: 0)
+		ftprechner.loeschen()
+		if (schaetzung == null) return
+		val neu = Ftpspeicher.merken(app, schaetzung, System.currentTimeMillis())
+		val bisher = (Einstellungen.ftp(app) ?: profil?.ftp)?.let { "bisher $it W" }.orEmpty()
+		Hinweisfenster.melden(InRideAlert("ftp", R.drawable.ic_bolt, "FTP etwa ${neu.ftp} W", bisher, 30_000, R.color.hinweis_trinken, R.color.hinweis_schrift), "Antippen zum Ansehen") {
+			app.startActivity(Intent(app, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK).putExtra(Menuseite.SCHLUESSEL, Menuseite.ZONEN.ordinal))
+			null
+		}
+	}
+
 	private fun sichern() {
-		context?.let { speicher(it).edit().putString(ZEITEN, zeiten.text()).apply() }
+		context?.let { speicher(it).edit().putString(ZEITEN, zeiten.text()).putString(FTPWERTE, ftprechner.text()).apply() }
 	}
 
 	private fun speicher(context: Context) = context.getSharedPreferences("verlauf", Context.MODE_PRIVATE)

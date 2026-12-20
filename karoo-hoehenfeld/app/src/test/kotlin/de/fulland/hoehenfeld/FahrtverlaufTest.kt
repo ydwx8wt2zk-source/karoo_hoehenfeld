@@ -1,16 +1,58 @@
 /*
  * Datei: FahrtverlaufTest.kt
- * Version: 1.1.0
- * Geändert: 19.12.2026 18:59
+ * Version: 1.2.0
+ * Geändert: 20.12.2026 16:32
  */
 package de.fulland.hoehenfeld
 
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
 import org.junit.Test
 
 class FahrtverlaufTest {
 	private val zonen = listOf(140, 190, 230, 290, 340, 400, 2000)
+
+	companion object {
+		// Je fünf Minuten gleichmäßige Leistung, der Puls folgt träge. 250 Watt gehören zum Schwellenpuls von 165.
+		fun fahrt(rechner: Ftprechner, stufen: List<Int>, puls: Boolean = true) {
+			var herz = 80.0
+			repeat(480) { rechner.zaehlen(100.0, 100.0) }
+			for (stufe in stufen) {
+				repeat(300) { sekunde ->
+					val watt = stufe + (sekunde * 37 % 21) - 10.0
+					herz += (60 + 0.42 * stufe - herz) / 35
+					rechner.zaehlen(watt, if (puls) herz + (sekunde % 7 - 3) * 0.5 else null)
+				}
+			}
+		}
+	}
+
+	@Test
+	fun ftpAusPulsUndLeistung() {
+		val rechner = Ftprechner()
+		fahrt(rechner, listOf(120, 170, 210, 150, 230, 190, 130, 220))
+		val schaetzung = rechner.auswerten(185)!!
+		assertTrue(schaetzung.toString(), schaetzung.ftp in 243..257)
+		assertTrue(schaetzung.sicher)
+		// Auch nach einem Neustart mitten in der Fahrt
+		val neu = Ftprechner().apply { lesen(rechner.text()) }
+		assertEquals(schaetzung, neu.auswerten(185))
+		rechner.loeschen()
+		assertNull(rechner.auswerten(185))
+	}
+
+	@Test
+	fun ftpNichtRaten() {
+		fun wert(stufen: List<Int>, maxPuls: Int = 185, puls: Boolean = true) = Ftprechner().also { fahrt(it, stufen, puls) }.auswerten(maxPuls)
+		// Gleichmäßig, nur locker, ohne Pulsgurt oder ohne maximale Herzfrequenz
+		assertNull(wert(List(8) { 160 }))
+		assertNull(wert(listOf(80, 120, 90, 130, 100, 120)))
+		assertNull(wert(listOf(120, 170, 210, 150, 230), puls = false))
+		assertNull(wert(listOf(120, 170, 210, 150, 230), maxPuls = 0))
+		// Harte 20 Minuten sind ein Nachweis
+		assertEquals(257, wert(listOf(270, 270, 270, 270, 270))?.ftp)
+	}
 
 	@Test
 	fun zonenlage() {

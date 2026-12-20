@@ -1,7 +1,7 @@
 /*
  * Datei: Einstellungen.kt
- * Version: 1.15.0
- * Geändert: 20.12.2026 15:58
+ * Version: 1.16.0
+ * Geändert: 20.12.2026 16:32
  */
 package de.fulland.hoehenfeld
 
@@ -221,6 +221,10 @@ object Einstellungen {
 	fun maxPulsAendern(context: Context, schritt: Int, startwert: Int) = eigenerWert(context, MAX_PULS, PULSBEREICH, maxPuls(context), schritt, startwert)
 
 	fun ftp(context: Context): Int? = speicher(context).getInt(FTP, 0).takeIf { it in FTPBEREICH }
+
+	fun ftpSetzen(context: Context, watt: Int) {
+		speicher(context).edit().putInt(FTP, watt.coerceIn(FTPBEREICH)).apply()
+	}
 
 	fun ftpAendern(context: Context, schritt: Int, startwert: Int) = eigenerWert(context, FTP, FTPBEREICH, ftp(context), schritt, startwert)
 

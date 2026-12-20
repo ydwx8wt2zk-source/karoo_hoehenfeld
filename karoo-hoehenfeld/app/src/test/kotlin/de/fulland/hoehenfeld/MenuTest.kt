@@ -1,7 +1,7 @@
 /*
  * Datei: MenuTest.kt
- * Version: 1.5.0
- * Geändert: 20.12.2026 15:58
+ * Version: 1.6.0
+ * Geändert: 20.12.2026 16:32
  */
 package de.fulland.hoehenfeld
 
@@ -96,6 +96,28 @@ class MenuTest {
 	}
 
 	@Test
+	fun ftpUebernehmen() {
+		val context = RuntimeEnvironment.getApplication()
+		val rechner = Ftprechner()
+		FahrtverlaufTest.fahrt(rechner, listOf(120, 170, 210, 150, 230, 190, 130, 220))
+		Einstellungen.ftpSetzen(context, 240)
+		val neu = Ftpspeicher.merken(context, rechner.auswerten(185)!!, 1_000_000)
+		assertEquals(neu, Ftpspeicher.offen(context))
+		val ziel = Intent(context, MainActivity::class.java).putExtra(Menuseite.SCHLUESSEL, Menuseite.ZONEN.ordinal)
+		val app = Robolectric.buildActivity(MainActivity::class.java, ziel).setup().get()
+		assertEquals("240 W behalten", app.findViewById<TextView>(R.id.ftp_behalten).text.toString())
+		speichern("j1", app.findViewById<View>(R.id.menu_kopf).parent as View)
+		app.findViewById<View>(R.id.ftp_uebernehmen).performClick()
+		assertEquals(neu.ftp, Einstellungen.ftp(app))
+		assertEquals(View.GONE, app.findViewById<View>(R.id.ftp_karte).visibility)
+		// Die nächste Fahrt wird mit dieser gemittelt, nachgewiesene 20 Minuten gelten mindestens
+		assertEquals(neu.ftp - 10, Ftpspeicher.merken(context, neu.copy(ftp = neu.ftp - 20, aus20 = null), 2_000_000).ftp)
+		assertEquals(400, Ftpspeicher.merken(context, neu.copy(aus20 = 400), 3_000_000).ftp)
+		Ftpspeicher.erledigt(context)
+		Einstellungen.eigeneZonenLoeschen(context)
+	}
+
+	@Test
 	fun eigeneZonen() {
 		val ziel = Intent(RuntimeEnvironment.getApplication(), MainActivity::class.java).putExtra(Menuseite.SCHLUESSEL, Menuseite.ZONEN.ordinal)
 		val app = Robolectric.buildActivity(MainActivity::class.java, ziel).setup().get()
@@ -128,13 +150,24 @@ class MenuTest {
 			File("build/vorschau").mkdirs()
 			File("build/vorschau/f${nummer + 2}.png").outputStream().use { bild.compress(Bitmap.CompressFormat.PNG, 100, it) }
 		}
-		val pause = Verpflegung("Trinken", false, 0, true)
-		for ((nummer, art) in listOf(pause, Verpflegung("Essen", true, 0, true, energie = true), Verpflegung("Beides", true, 0, true), pause).withIndex()) {
-			val ansicht = Erinnerungsansicht(context, art, listOf("Seit 20 Minuten nichts getrunken", "520 kcal verbraucht", "Beides ist fällig", "")[nummer]).apply { erledigt = nummer == 3 }
+		val jetzt = android.os.SystemClock.uptimeMillis()
+		fun hinweis(symbol: Int, titel: String, text: String, farbe: Int, dauer: Long? = 10_000) = io.hammerhead.karooext.models.InRideAlert("a", symbol, titel, text, dauer, farbe, if (farbe == R.color.warnung) R.color.warnung_schrift else R.color.hinweis_schrift)
+		val bestaetigen = "Antippen zum Bestätigen"
+		val fenster = listOf(
+			Triple(hinweis(R.drawable.ic_bottle, "Trinken", "Seit 20 Minuten nichts getrunken", R.color.hinweis_trinken), bestaetigen, 2_000),
+			Triple(hinweis(R.drawable.ic_bottle, "Essen und Trinken", "Beides ist fällig", R.color.warnung), bestaetigen, 8_000),
+			Triple(hinweis(R.drawable.ic_cloud_rain, "Regen in 20 Min.", "leichter Regen\netwa 25 Min.", R.color.hinweis_wetter), null, 5_000),
+			Triple(hinweis(R.drawable.ic_activity, "Zu hart am Berg", "3 Minuten über deiner Schwelle von 250 Watt", R.color.hinweis_rot), null, 4_000),
+			Triple(hinweis(R.drawable.ic_bolt, "FTP etwa 248 W", "bisher 240 W", R.color.hinweis_trinken), "Antippen zum Ansehen", 3_000),
+			Triple(hinweis(R.drawable.ic_alert_triangle, "Peter ist gestürzt", "", R.color.hinweis_rot, null), null, 0),
+			Triple(hinweis(R.drawable.ic_bottle, "Trinken", "", R.color.hinweis_trinken), bestaetigen, 0),
+		)
+		for ((nummer, eintrag) in fenster.withIndex()) {
+			val ansicht = Hinweisansicht(context, eintrag.first, eintrag.second, jetzt - eintrag.third).apply { if (nummer == 6) erledigt = "Getrunken" }
 			ansicht.layout(0, 0, 480, 150)
 			val bild = Bitmap.createBitmap(480, 150, Bitmap.Config.ARGB_8888)
 			ansicht.draw(Canvas(bild))
-			File("build/vorschau/f${nummer + 5}.png").outputStream().use { bild.compress(Bitmap.CompressFormat.PNG, 100, it) }
+			File("build/vorschau/i$nummer.png").outputStream().use { bild.compress(Bitmap.CompressFormat.PNG, 100, it) }
 		}
 		// Ohne Erlaubnis, ohne Auto oder bei offenem Menü bleibt der Balken weg
 		assertFalse(Radarleiste.sichtbar(context, auto))

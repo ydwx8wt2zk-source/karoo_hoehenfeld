@@ -1,7 +1,7 @@
 /*
  * Datei: Reifendruck.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 20:28
+ * Version: 1.1.0
+ * Geändert: 20.12.2026 16:32
  */
 package de.fulland.hoehenfeld
 
@@ -218,7 +218,7 @@ object Reifendruck {
 		try {
 			val (reifen, verlust) = pruefer.warnung(System.currentTimeMillis()) ?: return
 			if (context?.let(Einstellungen::reifenwarnung) != true) return
-			karoo?.dispatch(InRideAlert("reifen", R.drawable.ic_alert_triangle, "Reifen ${reifen.titel.lowercase()}", "Verliert Luft\n${verlust.text}", 15_000, R.color.hinweis_rot, R.color.hinweis_schrift))
+			Hinweisfenster.melden(InRideAlert("reifen", R.drawable.ic_alert_triangle, "Reifen ${reifen.titel.lowercase()}", "Verliert Luft\n${verlust.text}", 15_000, R.color.hinweis_rot, R.color.hinweis_schrift))
 			karoo?.dispatch(TON)
 		} catch (e: Exception) {
 			Timber.w("Reifendruck: ${e.message}")

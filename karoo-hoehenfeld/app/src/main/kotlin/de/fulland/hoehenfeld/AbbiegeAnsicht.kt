@@ -1,7 +1,7 @@
 /*
  * Datei: AbbiegeAnsicht.kt
- * Version: 1.2.0
- * Geändert: 20.12.2026 15:16
+ * Version: 1.3.0
+ * Geändert: 20.12.2026 16:32
  */
 package de.fulland.hoehenfeld
 
@@ -12,12 +12,12 @@ import android.graphics.Color
 import android.graphics.Paint
 import kotlin.math.min
 
-// Gelber Streifen mit Pfeil, Entfernung und Richtung. Der Balken läuft bis zur Kurve voll.
+// Gelber Streifen mit Pfeil, Entfernung und Richtung
 object AbbiegeAnsicht {
 	private const val BASIS_BREITE = 480f
 	private const val SCHRIFT = Color.BLACK
-	private val GELB = Color.rgb(0xFF, 0xD9, 0x2E)
-	private val DUNKELGELB = Color.rgb(0xF5, 0xBE, 0x00)
+	private val GELB = Color.rgb(0xFF, 0xD2, 0x1F)
+	private val DUNKELGELB = Color.rgb(0xE3, 0xA4, 0x00)
 
 	fun bild(context: Context, breite: Int, hoehe: Int, hinweis: Abbiegehinweis): Bitmap {
 		val bitmap = Bitmap.createBitmap(breite.coerceAtLeast(1), hoehe.coerceAtLeast(1), Bitmap.Config.RGB_565)
@@ -30,9 +30,8 @@ object AbbiegeAnsicht {
 		val hoch = hoehe / breite >= 0.24f
 		val s = min(breite / BASIS_BREITE, hoehe / if (hoch) 148f else 84f)
 		rahmen(context, canvas, 0f, oben, breite, unten, s) { maler, b, h ->
-			maler.verlauf(this, 0f, 0f, b, h, GELB, DUNKELGELB)
+			flaeche(maler, this, b, h, hinweis)
 			if (hoch) gross(maler, this, b, h, hinweis) else klein(maler, this, b, h, hinweis)
-			balken(maler, this, b, h, hinweis)
 		}
 	}
 
@@ -40,11 +39,10 @@ object AbbiegeAnsicht {
 	fun halb(context: Context, canvas: Canvas, links: Float, breite: Float, hoehe: Float, hinweis: Abbiegehinweis) {
 		val s = min((breite - links) / 240f, hoehe / 120f)
 		rahmen(context, canvas, links, 0f, breite, hoehe, s) { maler, b, h ->
-			maler.verlauf(this, 0f, 0f, b, h, GELB, DUNKELGELB)
+			flaeche(maler, this, b, h, hinweis)
 			maler.symbol(this, hinweis.symbol, 48f, h / 2, 76f, SCHRIFT)
 			entfernung(maler, this, hinweis, 94f, h / 2 + 10f, 54f, b - 104f)
 			maler.wort(this, listOf(hinweis.richtung, hinweis.dauer).filter { it.isNotEmpty() }.joinToString(" · "), 94f, h / 2 + 40f, 23f, SCHRIFT, maxBreite = b - 104f, lage = Paint.Align.LEFT)
-			balken(maler, this, b, h, hinweis)
 		}
 	}
 
@@ -56,9 +54,10 @@ object AbbiegeAnsicht {
 		canvas.restore()
 	}
 
-	private fun balken(maler: Maler, canvas: Canvas, breite: Float, hoehe: Float, h: Abbiegehinweis) {
-		maler.kasten(canvas, 0f, hoehe - 8f, breite, 8f, Color.argb(0x2E, 0, 0, 0))
-		maler.kasten(canvas, 0f, hoehe - 8f, breite * (100 - h.anteil.coerceIn(0, 100)) / 100f, 8f, SCHRIFT)
+	// Der dunklere Ton läuft von links nach rechts und ist an der Kurve am Ende
+	private fun flaeche(maler: Maler, canvas: Canvas, breite: Float, hoehe: Float, h: Abbiegehinweis) {
+		maler.kasten(canvas, 0f, 0f, breite, hoehe, GELB)
+		maler.kasten(canvas, 0f, 0f, breite * (100 - h.anteil.coerceIn(0, 100)) / 100f, hoehe, DUNKELGELB)
 	}
 
 	// Die Einheit ist kleiner als die Zahl
@@ -69,7 +68,7 @@ object AbbiegeAnsicht {
 	}
 
 	private fun klein(maler: Maler, canvas: Canvas, breite: Float, hoehe: Float, h: Abbiegehinweis) {
-		val mitte = (hoehe - 8f) / 2
+		val mitte = hoehe / 2
 		maler.symbol(canvas, h.symbol, 54f, mitte, 80f, SCHRIFT)
 		entfernung(maler, canvas, h, 108f, mitte + 25f, 70f, 190f)
 		val einzeln = h.dauer.isEmpty()
@@ -79,7 +78,7 @@ object AbbiegeAnsicht {
 
 	// Mit mehr Höhe stehen auch Wind und Steigung nach der Kurve dabei
 	private fun gross(maler: Maler, canvas: Canvas, breite: Float, hoehe: Float, h: Abbiegehinweis) {
-		val mitte = (hoehe - 8f) / 2
+		val mitte = hoehe / 2
 		maler.symbol(canvas, h.symbol, 62f, mitte, 108f, SCHRIFT)
 		entfernung(maler, canvas, h, 124f, mitte + 8f, 70f, 190f)
 		maler.wort(canvas, listOf(h.richtung, h.dauer).filter { it.isNotEmpty() }.joinToString(" · "), 124f, mitte + 44f, 25f, SCHRIFT, maxBreite = 206f, lage = Paint.Align.LEFT)

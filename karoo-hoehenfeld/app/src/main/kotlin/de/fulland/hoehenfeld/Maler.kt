@@ -1,7 +1,7 @@
 /*
  * Datei: Maler.kt
- * Version: 1.2.0
- * Geändert: 20.12.2026 15:58
+ * Version: 1.3.0
+ * Geändert: 20.12.2026 16:32
  */
 package de.fulland.hoehenfeld
 
@@ -63,6 +63,8 @@ object Farbstil {
 	val MUSIK_TASTE = Color.rgb(0x14, 0x66, 0x3A)
 	val MUSIK_RUHIG = Color.rgb(0x14, 0x53, 0x2D)
 
+	fun dunkler(farbe: Int, anteil: Float): Int = Color.rgb((Color.red(farbe) * anteil).roundToInt(), (Color.green(farbe) * anteil).roundToInt(), (Color.blue(farbe) * anteil).roundToInt())
+
 	// Schwarz auf Orange, sonst Weiß
 	fun auf(farbe: Int): Int = if (farbe == ORANGE || farbe == MUSIK_HELL || farbe == RADAR_GELB || farbe == RADAR_GRUEN) Color.BLACK else Color.WHITE
 
@@ -105,12 +107,11 @@ class Maler(val context: Context, val nacht: Boolean, private val faktor: Float)
 	}
 
 	// Farbverlauf nach rechts unten, wirkt ruhiger als eine einfarbige Fläche
-	fun verlauf(canvas: Canvas, x: Float, y: Float, breite: Float, hoehe: Float, farbe: Int, dunkel: Int = dunkler(farbe)) {
+	fun verlauf(canvas: Canvas, x: Float, y: Float, breite: Float, hoehe: Float, farbe: Int) {
+		val dunkel = Farbstil.dunkler(farbe, 0.62f)
 		val flaeche = Paint(Paint.DITHER_FLAG).apply { shader = LinearGradient(x, y, x + breite, y + hoehe, farbe, dunkel, Shader.TileMode.CLAMP) }
 		canvas.drawRect(x, y, x + breite, y + hoehe, flaeche)
 	}
-
-	private fun dunkler(farbe: Int): Int = Color.rgb((Color.red(farbe) * 0.62f).roundToInt(), (Color.green(farbe) * 0.62f).roundToInt(), (Color.blue(farbe) * 0.62f).roundToInt())
 
 	// Enthält nur die Deckkraft und ist halb so groß, die Farbe kommt erst beim Anzeigen dazu
 	fun maske(breite: Float, hoehe: Float, malen: Canvas.() -> Unit): Bitmap = bild(breite, hoehe, Color.TRANSPARENT, Bitmap.Config.ALPHA_8, malen)
