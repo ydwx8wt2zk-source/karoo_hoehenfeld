@@ -1,7 +1,7 @@
 /*
  * Datei: KartenAnsicht.kt
- * Version: 1.5.0
- * Geändert: 20.12.2026 08:55
+ * Version: 1.6.0
+ * Geändert: 20.12.2026 17:36
  */
 package de.fulland.hoehenfeld
 
@@ -18,13 +18,14 @@ import kotlin.math.sqrt
 
 data class KartenWerte(val seite: SeitenWerte, val ankunft: String, val sonnenuntergang: String, val ankunftImDunkeln: Boolean)
 
-// Feld für die Kartenseite: links Tempo und Wind, rechts Ankunft, Sonnenuntergang und Strecke.
+// Feld für die Kartenseite: links Tempo und Wind, rechts Ankunft und Rest. Der Sonnenuntergang erscheint nur, wenn es vor dem Ziel dunkel wird.
 // Ist genug Höhe da, kommt darunter eine Zeile mit Puls, Watt, Steigung und restlichen Höhenmetern dazu.
 object KartenAnsicht {
 	private const val BASIS_BREITE = 480f
 	private const val KOPF_HOEHE = 120f
 	private const val BASIS_HOEHE = 206f
 	private const val ZUSATZ_AB = 0.36f
+	private val ABEND = Color.rgb(0x4B, 0x2E, 0x9E)
 	private const val MAX_PIXEL = 110_000f
 
 	fun bauen(context: Context, breite: Int, hoehe: Int, werte: KartenWerte, nacht: Boolean, abbiegen: Abbiegehinweis? = null): RemoteViews {
@@ -60,33 +61,40 @@ object KartenAnsicht {
 	}
 
 	// Ohne Text kommen keine Daten, abgerissen färbt das Symbol rot
-	private class Feld(val symbol: Int, val text: String?, val farbe: Farbe? = null, val abgerissen: Boolean = false)
+	private class Feld(val symbol: Int, val einheit: String, val text: String?, val flaeche: Int? = null, val ton: Int? = null, val abgerissen: Boolean = false)
 
+	// Farbig wird es erst ab der Schwelle und bei Steigung
 	private fun zusatzzeile(maler: Maler, canvas: Canvas, w: SeitenWerte, oben: Float, breite: Float, unten: Float) {
 		val nacht = maler.nacht
-		fun messwert(bereich: Bereich, symbol: Int, wert: Double?, zonen: List<Int>) =
-			if (bereich in w.getrennt || bereich in w.aus) Feld(symbol, null, abgerissen = bereich in w.getrennt) else Feld(symbol, Format.ganz(wert), SeitenFarben.zone(wert?.roundToInt(), zonen))
+		fun messwert(bereich: Bereich, symbol: Int, einheit: String, wert: Double?, zonen: List<Int>): Feld {
+			if (bereich in w.getrennt || bereich in w.aus) return Feld(symbol, einheit, null, abgerissen = bereich in w.getrennt)
+			val farbe = Zonen.lage(wert, zonen, 0.0)?.zone?.takeIf { it >= FarbAnsicht.SCHWELLENZONE }?.let { Farbstil.zone(it, zonen.size) }
+			return Feld(symbol, einheit, Format.ganz(wert), farbe?.let { Farbstil.zart(it, nacht, 2f) }, farbe)
+		}
+		val steigung = SeitenFarben.steigung(w.steigung)
 		val felder = listOf(
-			messwert(Bereich.PULS, R.drawable.ic_heart, w.puls, w.pulsZonen),
-			messwert(Bereich.LEISTUNG, R.drawable.ic_bolt, w.watt, w.wattZonen),
-			Feld(R.drawable.ic_percentage, Format.dezimal(w.steigung), SeitenFarben.steigung(w.steigung)),
-			Feld(R.drawable.ic_mountain, Format.ganz(w.restAnstieg)),
+			messwert(Bereich.PULS, R.drawable.ic_heart_filled, "BPM", w.puls, w.pulsZonen),
+			messwert(Bereich.LEISTUNG, R.drawable.ic_bolt_filled, "W", w.watt, w.wattZonen),
+			Feld(R.drawable.ic_percentage, "", Format.dezimal(w.steigung), steigung?.hintergrund),
+			Feld(R.drawable.ic_mountain, "Hm", Format.ganz(w.restAnstieg)),
 		)
 		val zelle = breite / felder.size
 		felder.forEachIndexed { index, feld ->
 			val x = index * zelle
-			val grund = feld.farbe?.let { Farbstil.zart(it.hintergrund, nacht) } ?: Farbstil.genau(Farbstil.band(nacht))
-			maler.kasten(canvas, x, oben, zelle, unten - oben, grund)
-			if (index > 0) maler.kasten(canvas, x - 1f, oben, 2f, unten - oben, Farbstil.grund(nacht))
-			feld.farbe?.let { maler.kasten(canvas, x, unten - 7f, zelle, 7f, it.hintergrund) }
-			maler.symbol(canvas, feld.symbol, x + 19f, oben + 18f, 24f, Farbstil.neben(nacht))
-			val grundlinie = (oben + unten) / 2 + 27f
+			val schrift = if (index == 2 && steigung != null) steigung.schrift else Farbstil.schrift(nacht)
+			val neben = if (index == 2 && steigung != null) steigung.schrift else Farbstil.neben(nacht)
+			feld.flaeche?.let { maler.kasten(canvas, x, oben, zelle, unten - oben, it) }
+			val grundlinie = unten - 10f - (unten - oben - 84f).coerceAtLeast(0f) / 4
+			maler.symbol(canvas, feld.symbol, x + 19f, oben + 18f, 25f, feld.ton ?: if (index < 2) SeitenFarben.grau(nacht) else neben)
+			maler.wort(canvas, feld.einheit, x + zelle / 2 + 8f, oben + 26f, 21f, neben)
 			if (feld.text == null) {
-				maler.symbol(canvas, R.drawable.ic_access_point_off, x + zelle / 2, grundlinie - 18f, 42f, if (feld.abgerissen) SeitenFarben.getrennt(nacht) else SeitenFarben.grau(nacht))
+				maler.symbol(canvas, R.drawable.ic_access_point_off, x + zelle / 2, grundlinie - 20f, 42f, if (feld.abgerissen) SeitenFarben.getrennt(nacht) else SeitenFarben.grau(nacht))
 			} else {
-				maler.zahl(canvas, feld.text, x + zelle / 2 + 4f, grundlinie, 46f, Farbstil.schrift(nacht), zelle - 14f)
+				maler.zahl(canvas, feld.text, x + zelle / 2, grundlinie, 56f, schrift, zelle - 12f)
 			}
+			if (index > 0) maler.kasten(canvas, x - 1f, oben, 2f, unten - oben, Farbstil.linie(nacht))
 		}
+		maler.kasten(canvas, 0f, oben - 1f, breite, 2f, Farbstil.linie(nacht))
 	}
 
 	private fun links(maler: Maler, canvas: Canvas, werte: SeitenWerte, mitte: Float, oben: Float) {
@@ -106,21 +114,27 @@ object KartenAnsicht {
 	}
 
 	private fun rechts(maler: Maler, canvas: Canvas, werte: KartenWerte, mitte: Float, breite: Float, oben: Float) {
-		val schrift = Farbstil.schrift(maler.nacht)
-		val neben = Farbstil.neben(maler.nacht)
-		// Sonnenuntergang, farbig bei Ankunft im Dunkeln
-		val sonne = if (werte.ankunftImDunkeln) SeitenFarben.warnung(maler.nacht) else neben
-		maler.symbol(canvas, R.drawable.ic_sunset_2, breite - 44f, oben + 24f, 34f, sonne)
-		maler.wort(canvas, werte.sonnenuntergang, breite - 12f, oben + 70f, 25f, sonne, maxBreite = 70f, lage = Paint.Align.RIGHT)
+		val dunkel = werte.ankunftImDunkeln
+		val schrift = if (dunkel) Color.WHITE else Farbstil.schrift(maler.nacht)
+		val neben = if (dunkel) Color.WHITE else Farbstil.neben(maler.nacht)
+		if (dunkel) maler.kasten(canvas, mitte, 0f, breite - mitte, KOPF_HOEHE + 2 * oben, ABEND)
 		// Ankunft als Uhrzeit, Pausen eingerechnet
-		maler.symbol(canvas, R.drawable.ic_clock_pin, mitte + 24f, oben + 19f, 25f, neben)
-		maler.wort(canvas, werte.ankunft, mitte + 12f, oben + 72f, 50f, schrift, maxBreite = breite - mitte - 104f, lage = Paint.Align.LEFT)
-		// Strecke und Rest in Kilometern
-		val halb = (breite - mitte) / 2
-		listOf(R.drawable.ic_route to werte.seite.strecke, R.drawable.ic_flag to werte.seite.restStrecke).forEachIndexed { index, (symbol, meter) ->
-			val x = mitte + 12f + index * (halb - 2f)
-			maler.symbol(canvas, symbol, x + 12f, oben + 99f, 25f, neben)
-			maler.zahl(canvas, Format.kilometer(meter), x + 29f, oben + 110f, 32f, schrift, halb - 40f, Paint.Align.LEFT)
+		maler.symbol(canvas, R.drawable.ic_clock_pin, mitte + 25f, oben + 30f, 32f, neben)
+		maler.wort(canvas, werte.ankunft, breite - 12f, oben + 66f, 64f, schrift, maxBreite = breite - mitte - 60f, lage = Paint.Align.RIGHT)
+		// Ohne Route stehen hier die gefahrenen Kilometer
+		val rest = werte.seite.restStrecke
+		val symbol = if (rest == null) R.drawable.ic_route else R.drawable.ic_flag
+		val kilometer = Format.kilometer(rest ?: werte.seite.strecke)
+		if (dunkel) {
+			maler.symbol(canvas, R.drawable.ic_sunset_2, mitte + 25f, oben + 98f, 30f, neben)
+			maler.wort(canvas, werte.sonnenuntergang, mitte + 45f, oben + 109f, 30f, schrift, maxBreite = 80f, lage = Paint.Align.LEFT)
+			val weite = maler.zahl(canvas, kilometer, breite - 12f, oben + 109f, 32f, schrift, 74f, Paint.Align.RIGHT)
+			maler.symbol(canvas, symbol, breite - 28f - weite, oben + 98f, 26f, neben)
+			return
 		}
+		maler.kasten(canvas, mitte, oben + 77f, breite - mitte, 2f, Farbstil.linie(maler.nacht))
+		maler.symbol(canvas, symbol, mitte + 25f, oben + 99f, 30f, neben)
+		maler.wort(canvas, "km", breite - 12f, oben + 112f, 24f, schrift, lage = Paint.Align.RIGHT)
+		maler.zahl(canvas, kilometer, breite - 20f - maler.breite("km", 24f), oben + 112f, 40f, schrift, 130f, Paint.Align.RIGHT)
 	}
 }

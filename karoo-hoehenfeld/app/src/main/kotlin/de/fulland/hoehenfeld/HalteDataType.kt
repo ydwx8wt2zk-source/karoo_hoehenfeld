@@ -1,7 +1,7 @@
 /*
  * Datei: HalteDataType.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 19:42
+ * Version: 1.1.0
+ * Geändert: 20.12.2026 17:36
  */
 package de.fulland.hoehenfeld
 
@@ -63,11 +63,11 @@ class HalteDataType(
 		// Beispiel für die Seitenbearbeitung auf dem Karoo
 		val VORSCHAU = Haltestand(
 			listOf(
-				halt(Haltesorte.CAFE, "Café am Markt", 2_400.0, "150 m abseits", Zeitangabe("offen bis 18:00", Zeitton.GRUEN, true)),
-				halt(Haltesorte.WASSER, "Friedhof", 4_100.0, "an der Route", Zeitangabe("Wasserhahn möglich", Zeitton.GRAU, null)),
-				halt(Haltesorte.BAECKER, "Bäckerei Lange", 6_800.0, "300 m abseits", Zeitangabe("schließt in 20 Min.", Zeitton.ORANGE, true)),
-				halt(Haltesorte.WC, "WC Stadtpark", 7_200.0, "an der Route", Zeitangabe("Zeiten unbekannt", Zeitton.GRAU, null)),
-				halt(Haltesorte.MARKT, "Supermarkt", 11_500.0, "900 m abseits", Zeitangabe("geschlossen", Zeitton.ROT, false)),
+				halt(Haltesorte.CAFE, "Café am Markt", 2_400.0, "+150 m", Zeitangabe("offen bis 18:00", Zeitton.GRUEN, true)),
+				halt(Haltesorte.WASSER, "Friedhof", 4_100.0, "am Weg", Zeitangabe("Wasser möglich", Zeitton.GRAU, null)),
+				halt(Haltesorte.BAECKER, "Bäckerei Lange", 6_800.0, "+300 m", Zeitangabe("noch 20 min offen", Zeitton.ORANGE, true)),
+				halt(Haltesorte.WC, "WC Stadtpark", 7_200.0, "am Weg", Zeitangabe("Zeiten unbekannt", Zeitton.GRAU, null)),
+				halt(Haltesorte.MARKT, "Supermarkt", 11_500.0, "+900 m", Zeitangabe("geschlossen", Zeitton.ROT, false)),
 			),
 			null,
 		)

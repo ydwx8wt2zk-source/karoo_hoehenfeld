@@ -1,7 +1,7 @@
 /*
  * Datei: HalteTest.kt
- * Version: 1.1.0
- * Geändert: 19.12.2026 20:06
+ * Version: 1.2.0
+ * Geändert: 20.12.2026 17:36
  */
 package de.fulland.hoehenfeld
 
@@ -30,8 +30,8 @@ class HalteTest {
 	fun oeffnungszeiten() {
 		val laden = "Mo-Fr 06:30-18:00; Sa 07:00-13:00; Su,PH 08:00-11:00"
 		assertEquals(Zeitangabe("offen bis 13:00", Zeitton.GRUEN, true), angabe(laden, zeit(10)))
-		assertEquals(Zeitangabe("schließt in 20 Min.", Zeitton.ORANGE, true), angabe(laden, zeit(12, 40)))
-		assertEquals(Zeitangabe("schließt in 20 Min.", Zeitton.ORANGE, false), angabe(laden, zeit(12, 40), 40))
+		assertEquals(Zeitangabe("noch 20 min offen", Zeitton.ORANGE, true), angabe(laden, zeit(12, 40)))
+		assertEquals(Zeitangabe("noch 20 min offen", Zeitton.ORANGE, false), angabe(laden, zeit(12, 40), 40))
 		assertEquals(Zeitangabe("schließt um 13:00", Zeitton.ORANGE, false), angabe(laden, zeit(10), 200))
 		assertEquals(Zeitangabe("geschlossen", Zeitton.ROT, false), angabe(laden, zeit(14)))
 		assertEquals(Zeitangabe("öffnet um 7:00", Zeitton.ROT, false), angabe(laden, zeit(6)))
@@ -79,9 +79,9 @@ class HalteTest {
 		val voraus = Haltesuche.voraus(Haltesuche.anRoute(orte, strecke, 600), 1_112.0, zeit(10))
 		assertEquals(listOf("Café am Markt", "Bäckerei", "WC", "Waldfriedhof", "Backstube"), voraus.map { it.ort.name })
 		assertEquals(1_112.0, voraus.first().meter, 5.0)
-		assertEquals("200 m abseits", voraus.first().lage)
-		assertEquals("an der Route", voraus[1].lage)
-		assertEquals("im Winter oft abgestellt", voraus[3].zeit.text)
+		assertEquals("+200 m", voraus.first().lage)
+		assertEquals("am Weg", voraus[1].lage)
+		assertEquals("im Winter oft aus", voraus[3].zeit.text)
 		// Die geschlossene Bäckerei macht Platz für die offene dahinter
 		assertEquals(listOf("Café am Markt", "WC", "Waldfriedhof", "Backstube"), Haltesuche.auswahl(voraus, Haltesorte.entries.toSet(), 4).map { it.ort.name })
 		assertEquals(listOf("Bäckerei", "Backstube"), Haltesuche.auswahl(voraus, setOf(Haltesorte.BAECKER), 5).map { it.ort.name })

@@ -1,7 +1,7 @@
 /*
  * Datei: HalteAnsicht.kt
- * Version: 1.2.0
- * Geändert: 20.12.2026 08:55
+ * Version: 1.3.0
+ * Geändert: 20.12.2026 17:36
  */
 package de.fulland.hoehenfeld
 
@@ -61,7 +61,7 @@ object HalteAnsicht {
 			setViewVisibility(R.id.h_liste, if (stand.lage == null) View.VISIBLE else View.GONE)
 			stand.lage?.let { text(R.id.h_meldung, it.text + stand.fehler?.let { fehler -> "\n(Fehler $fehler)" }.orEmpty(), 34f * faktor, SeitenFarben.grau(nacht)) }
 			removeAllViews(R.id.h_liste)
-			stand.halte.forEachIndexed { index, halt -> addView(R.id.h_liste, zeile(context, halt, nacht, faktor, if (index % 2 == 0) Farbstil.band(nacht) else normal.hintergrund, haltKlick(halt.ort))) }
+			stand.halte.forEach { halt -> addView(R.id.h_liste, zeile(context, halt, nacht, faktor, haltKlick(halt.ort))) }
 			repeat((anzahl - stand.halte.size).coerceAtLeast(0)) { addView(R.id.h_liste, RemoteViews(context.packageName, R.layout.row_leer)) }
 		}
 	}
@@ -72,23 +72,22 @@ object HalteAnsicht {
 		setTextViewTextSize(id, TypedValue.COMPLEX_UNIT_PX, groesse)
 	}
 
-	private fun zeile(context: Context, halt: Halt, nacht: Boolean, faktor: Float, grund: Int, klick: PendingIntent?): RemoteViews {
+	private fun zeile(context: Context, halt: Halt, nacht: Boolean, faktor: Float, klick: PendingIntent?): RemoteViews {
 		val zu = halt.zeit.offen == false
 		val grau = SeitenFarben.grau(nacht)
 		val schrift = if (zu) grau else SeitenFarben.normal(nacht).schrift
 		return RemoteViews(context.packageName, R.layout.row_halt).apply {
 			val farbe = if (zu) SeitenFarben.flach() else farbe(halt.ort.sorte)
-			setInt(R.id.halt, "setBackgroundColor", grund)
-			setInt(R.id.halt_streifen, "setBackgroundColor", farbe)
-			setInt(R.id.halt_kachel, "setColorFilter", farbe)
+			setInt(R.id.halt, "setBackgroundColor", Farbstil.linie(nacht))
+			setInt(R.id.halt_grund, "setBackgroundColor", Farbstil.grund(nacht))
+			setInt(R.id.halt_kachel, "setBackgroundColor", farbe)
 			setImageViewResource(R.id.halt_symbol, halt.ort.sorte.symbol)
 			setInt(R.id.halt_symbol, "setColorFilter", Color.WHITE)
-			text(R.id.halt_name, halt.ort.name, 29f * faktor, schrift)
-			text(R.id.halt_lage, halt.lage, 23f * faktor, Farbstil.neben(nacht))
-			text(R.id.halt_zeit, halt.zeit.text, 23f * faktor, ton(halt.zeit.ton, nacht))
+			text(R.id.halt_name, halt.ort.name, 36f * faktor, schrift)
+			text(R.id.halt_zeit, halt.zeit.text, 28f * faktor, if (zu) grau else ton(halt.zeit.ton, nacht))
 			val km = Format.kilometer(halt.meter)
-			text(R.id.halt_km, klein(km), SeitenAnsicht.passendeGroesse(km, 48f * faktor, 102f * faktor, Typeface.BOLD), schrift)
-			text(R.id.halt_einheit, context.getString(R.string.halt_km), 20f * faktor, grau)
+			text(R.id.halt_km, klein(km), SeitenAnsicht.passendeGroesse(km, 58f * faktor, 124f * faktor, Typeface.BOLD), schrift)
+			text(R.id.halt_lage, halt.lage, 25f * faktor, if (zu) grau else Farbstil.neben(nacht))
 			setViewVisibility(R.id.halt_pfeil, if (halt.richtung == null) View.GONE else View.VISIBLE)
 			halt.richtung?.let { setImageViewBitmap(R.id.halt_pfeil, pfeil(it, schrift)) }
 			klick?.let { setOnClickPendingIntent(R.id.halt, it) }
@@ -117,7 +116,7 @@ object HalteAnsicht {
 	}
 
 	private fun ton(ton: Zeitton, nacht: Boolean): Int = when (ton) {
-		Zeitton.GRAU -> SeitenFarben.grau(nacht)
+		Zeitton.GRAU -> Farbstil.neben(nacht)
 		Zeitton.GRUEN -> SeitenFarben.akkuSymbol(Akkustufe.VOLL, nacht)
 		Zeitton.ORANGE -> if (nacht) SeitenFarben.ORANGE.hintergrund else Color.rgb(0xB4, 0x53, 0x09)
 		Zeitton.ROT -> SeitenFarben.getrennt(nacht)

@@ -1,7 +1,7 @@
 /*
  * Datei: GeraeteAnsicht.kt
- * Version: 1.4.0
- * Geändert: 20.12.2026 08:55
+ * Version: 1.5.0
+ * Geändert: 20.12.2026 17:36
  */
 package de.fulland.hoehenfeld
 
@@ -14,15 +14,15 @@ import android.widget.RemoteViews
 import kotlin.math.min
 import kotlin.math.roundToInt
 
-// Seite mit allen gekoppelten Geräten: oben, worum man sich kümmern muss, darunter der Rest als kleine Kacheln
+// Seite mit allen gekoppelten Geräten: oben, worum man sich kümmern muss, darunter der Rest in zwei Spalten, bei vielen in drei
 object GeraeteAnsicht {
 	private const val BASIS_BREITE = 480f
-	private const val TITEL_HOEHE = 48f
-	private const val KARTE_HOEHE = 80f
-	private const val LICHT_HOEHE = 96f
+	private const val KARTE_HOEHE = 90f
+	private const val LICHT_HOEHE = 90f
 	private const val REIHE_MIN = 92f
 	private const val REIHE_MAX = 118f
-	private const val SPALTEN = 3
+	private const val ZWEISPALTIG_BIS = 8
+	private val NUMMER = Regex(" \\d{3,}$")
 
 	fun bauen(context: Context, breite: Int, hoehe: Int, karoo: Double?, geraete: List<GeraeteZeile>, nacht: Boolean, licht: Lichtstand? = null, lichtKlick: PendingIntent? = null): RemoteViews {
 		val faktor = min(breite / BASIS_BREITE, 1.2f)
@@ -35,37 +35,37 @@ object GeraeteAnsicht {
 		val views = RemoteViews(context.packageName, R.layout.field_geraete)
 		views.setInt(R.id.geraete, "setBackgroundColor", Farbstil.grund(nacht))
 		views.removeAllViews(R.id.geraete)
-		if (warnungen.isNotEmpty()) {
-			views.addView(R.id.geraete, titel(context, if (warnungen.any { it.getrennt }) "Bitte prüfen" else "Bald laden", nacht, faktor))
-			for (geraet in warnungen.sortedByDescending { if (it.getrennt) Int.MAX_VALUE else it.stufe?.ordinal ?: 0 }) views.addView(R.id.geraete, warnung(context, geraet, faktor))
-		}
-		if (gute.isNotEmpty()) {
-			views.addView(R.id.geraete, titel(context, "Alles gut", nacht, faktor))
-			val reihen = gute.chunked(SPALTEN)
-			for (reihe in reihen) views.addView(R.id.geraete, reihe(context, reihe, nacht, faktor))
-			// Bei wenigen Geräten bleibt der Rest frei, statt die Kacheln zu strecken
-			val platz = frei - kopfHoehe(zeilen)
-			repeat(((platz / REIHE_MAX).toInt() - reihen.size).coerceAtLeast(0)) { views.addView(R.id.geraete, RemoteViews(context.packageName, R.layout.row_leer)) }
-		} else {
-			views.addView(R.id.geraete, RemoteViews(context.packageName, R.layout.row_leer))
-		}
+		for (geraet in warnungen.sortedByDescending { if (it.getrennt) Int.MAX_VALUE else it.stufe?.ordinal ?: 0 }) views.addView(R.id.geraete, warnung(context, geraet, kurz(geraet, zeilen), faktor))
+		val spalten = spalten(gute.size, frei - kopfHoehe(zeilen))
+		val reihen = gute.chunked(spalten)
+		for (reihe in reihen) views.addView(R.id.geraete, reihe(context, reihe, spalten, zeilen, nacht, faktor))
+		// Bei wenigen Geräten bleibt der Rest frei, statt die Kacheln zu strecken
+		val platz = frei - kopfHoehe(zeilen)
+		val leer = ((platz / REIHE_MAX).toInt() - reihen.size).coerceAtLeast(if (reihen.isEmpty()) 1 else 0)
+		repeat(leer) { index -> views.addView(R.id.geraete, if (index == 0 && reihen.isNotEmpty()) abschluss(context, nacht) else RemoteViews(context.packageName, R.layout.row_leer)) }
 		if (licht != null) views.addView(R.id.geraete, licht(context, licht, nacht, faktor, lichtKlick))
 		return views
 	}
 
 	private fun dringend(geraet: GeraeteZeile): Boolean = geraet.getrennt || (geraet.aktuell && (geraet.stufe == Akkustufe.TIEF || geraet.stufe == Akkustufe.LEER))
 
-	private fun kopfHoehe(zeilen: List<GeraeteZeile>): Float {
-		val warnungen = zeilen.count(::dringend)
-		return (if (warnungen > 0) TITEL_HOEHE + warnungen * KARTE_HOEHE else 0f) + if (warnungen < zeilen.size) TITEL_HOEHE else 0f
+	private fun kopfHoehe(zeilen: List<GeraeteZeile>): Float = zeilen.count(::dringend) * KARTE_HOEHE
+
+	private fun reihen(anzahl: Int, spalten: Int): Int = (anzahl + spalten - 1) / spalten
+
+	private fun spalten(anzahl: Int, platz: Float): Int = if (anzahl <= ZWEISPALTIG_BIS && reihen(anzahl, 2) * REIHE_MIN <= platz) 2 else 3
+
+	// Die Nummer hinter dem Namen zählt nur, wenn es mehrere davon gibt
+	private fun kurz(geraet: GeraeteZeile, alle: List<GeraeteZeile>): String {
+		val name = geraet.name.replace(NUMMER, "")
+		return if (alle.count { it.name.replace(NUMMER, "") == name } > 1) geraet.name else name
 	}
 
 	// Wird es zu eng, fallen zuerst die grauen Kacheln weg, danach die vollsten Akkus
 	private fun kuerzen(geraete: List<GeraeteZeile>, hoehe: Float): List<GeraeteZeile> {
 		var zeilen = geraete
 		while (zeilen.size > 1) {
-			val reihen = (zeilen.count { !dringend(it) } + SPALTEN - 1) / SPALTEN
-			if (kopfHoehe(zeilen) + reihen * REIHE_MIN <= hoehe) break
+			if (kopfHoehe(zeilen) + reihen(zeilen.count { !dringend(it) }, 3) * REIHE_MIN <= hoehe) break
 			val weg = zeilen.lastOrNull { !it.aktuell && !it.getrennt } ?: zeilen.filterNot(::dringend).minByOrNull { it.stufe?.ordinal ?: 0 } ?: zeilen.last()
 			zeilen = zeilen.filterNot { it === weg }
 		}
@@ -83,18 +83,14 @@ object GeraeteAnsicht {
 		setInt(id, "setColorFilter", farbe)
 	}
 
-	private fun titel(context: Context, text: String, nacht: Boolean, faktor: Float): RemoteViews {
-		return RemoteViews(context.packageName, R.layout.row_bereich).apply { text(R.id.bereich, text, 27f * faktor, Farbstil.schrift(nacht)) }
-	}
-
-	private fun warnung(context: Context, geraet: GeraeteZeile, faktor: Float): RemoteViews {
+	private fun warnung(context: Context, geraet: GeraeteZeile, name: String, faktor: Float): RemoteViews {
 		val farbe = if (geraet.stufe == Akkustufe.TIEF && !geraet.getrennt) Farbstil.ORANGE else Farbstil.ROT
 		val schrift = Farbstil.auf(farbe)
 		return RemoteViews(context.packageName, R.layout.karte_geraet).apply {
 			setInt(R.id.karte_farbe, "setColorFilter", farbe)
-			symbol(R.id.karte_symbol, geraet.symbol, schrift)
-			text(R.id.karte_name, geraet.name, 32f * faktor, schrift)
-			text(R.id.karte_stand, geraet.text, 25f * faktor, schrift)
+			symbol(R.id.karte_symbol, voll(geraet.symbol), schrift)
+			text(R.id.karte_name, name, 38f * faktor, schrift)
+			text(R.id.karte_stand, geraet.text, 31f * faktor, schrift)
 			symbol(R.id.karte_akku, if (geraet.getrennt) R.drawable.ic_access_point_off else geraet.stufe?.symbol ?: R.drawable.ic_akku_0, schrift)
 		}
 	}
@@ -105,29 +101,47 @@ object GeraeteAnsicht {
 		return RemoteViews(context.packageName, R.layout.karte_licht).apply {
 			setInt(R.id.karte_farbe, "setColorFilter", farbe)
 			symbol(R.id.karte_symbol, if (licht.an) R.drawable.ic_bulb else R.drawable.ic_bulb_off, schrift)
-			text(R.id.karte_name, "Rücklicht", 32f * faktor, schrift)
-			text(R.id.karte_stand, SchnellAnsicht.licht(licht), 25f * faktor, schrift)
+			text(R.id.karte_name, "Rücklicht", 38f * faktor, schrift)
+			text(R.id.karte_stand, SchnellAnsicht.licht(licht), 31f * faktor, schrift)
 			setViewVisibility(R.id.karte_akku, View.GONE)
 			klick?.let { setOnClickPendingIntent(R.id.karte_flaeche, it) }
 		}
 	}
 
-	private fun reihe(context: Context, geraete: List<GeraeteZeile>, nacht: Boolean, faktor: Float): RemoteViews {
+	private fun voll(symbol: Int): Int = when (symbol) {
+		R.drawable.ic_heart -> R.drawable.ic_heart_filled
+		R.drawable.ic_bolt -> R.drawable.ic_bolt_filled
+		else -> symbol
+	}
+
+	private fun reihe(context: Context, geraete: List<GeraeteZeile>, spalten: Int, alle: List<GeraeteZeile>, nacht: Boolean, faktor: Float): RemoteViews {
 		return RemoteViews(context.packageName, R.layout.tastenreihe).apply {
+			setInt(R.id.reihe, "setBackgroundColor", Farbstil.linie(nacht))
 			removeAllViews(R.id.reihe)
-			for (geraet in geraete) addView(R.id.reihe, kachel(context, geraet, nacht, faktor))
-			repeat(SPALTEN - geraete.size) { addView(R.id.reihe, RemoteViews(context.packageName, R.layout.kachel_leer)) }
+			for (geraet in geraete) addView(R.id.reihe, kachel(context, geraet, kurz(geraet, alle), spalten, nacht, faktor))
+			repeat(spalten - geraete.size) { addView(R.id.reihe, leer(context, nacht)) }
 		}
 	}
 
-	private fun kachel(context: Context, geraet: GeraeteZeile, nacht: Boolean, faktor: Float): RemoteViews {
+	// Leere Zelle ohne Symbole, nur mit den Linien
+	private fun leer(context: Context, nacht: Boolean): RemoteViews = RemoteViews(context.packageName, R.layout.kachel_geraet).apply { setInt(R.id.kachel_flaeche, "setBackgroundColor", Farbstil.grund(nacht)) }
+
+	// Freie Fläche mit der Linie unter der letzten Reihe
+	private fun abschluss(context: Context, nacht: Boolean): RemoteViews = RemoteViews(context.packageName, R.layout.tastenreihe).apply {
+		setInt(R.id.reihe, "setBackgroundColor", Farbstil.linie(nacht))
+		removeAllViews(R.id.reihe)
+		addView(R.id.reihe, leer(context, nacht))
+	}
+
+	private fun kachel(context: Context, geraet: GeraeteZeile, name: String, spalten: Int, nacht: Boolean, faktor: Float): RemoteViews {
 		val grau = SeitenFarben.grau(nacht)
 		val schrift = if (geraet.aktuell) Farbstil.schrift(nacht) else grau
+		val (groesse, breite) = if (spalten == 2) 32f to 206f else 25f to 126f
 		return RemoteViews(context.packageName, R.layout.kachel_geraet).apply {
-			setInt(R.id.kachel_farbe, "setColorFilter", Farbstil.kachel(nacht))
-			symbol(R.id.kachel_symbol, geraet.symbol, schrift)
+			setInt(R.id.kachel_flaeche, "setBackgroundColor", Farbstil.grund(nacht))
+			symbol(R.id.kachel_symbol, geraet.symbol, if (geraet.aktuell) Farbstil.neben(nacht) else grau)
 			symbol(R.id.kachel_akku, geraet.stufe?.symbol ?: R.drawable.ic_akku_0, if (geraet.aktuell && geraet.stufe != null) SeitenFarben.akkuSymbol(geraet.stufe, nacht) else grau)
-			text(R.id.kachel_name, geraet.name, SeitenAnsicht.passendeGroesse(geraet.name, 22f * faktor, 136f * faktor, Typeface.BOLD).coerceAtLeast(17f * faktor), schrift)
+			text(R.id.kachel_name, name, SeitenAnsicht.passendeGroesse(name, groesse * faktor, breite * faktor, Typeface.BOLD).coerceAtLeast(20f * faktor), schrift)
 		}
 	}
 

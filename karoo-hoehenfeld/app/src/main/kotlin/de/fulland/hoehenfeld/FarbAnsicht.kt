@@ -1,7 +1,7 @@
 /*
  * Datei: FarbAnsicht.kt
- * Version: 1.5.0
- * Geändert: 20.12.2026 17:08
+ * Version: 1.6.0
+ * Geändert: 20.12.2026 17:36
  */
 package de.fulland.hoehenfeld
 
@@ -30,7 +30,7 @@ object FarbAnsicht {
 	private const val BOGEN = 240f
 
 	// Die vierte Zone heißt bei Puls und Leistung Schwelle
-	private const val SCHWELLENZONE = 3
+	const val SCHWELLENZONE = 3
 	private val REGEN = listOf(Color.rgb(0xA9, 0xD1, 0xFF), Color.rgb(0x3D, 0x8B, 0xFF), Color.rgb(0x0F, 0x2F, 0x9E))
 
 	// Deckkraft in den Masken

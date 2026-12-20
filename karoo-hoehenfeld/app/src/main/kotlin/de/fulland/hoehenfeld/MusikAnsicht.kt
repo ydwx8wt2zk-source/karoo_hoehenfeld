@@ -1,7 +1,7 @@
 /*
  * Datei: MusikAnsicht.kt
- * Version: 1.6.0
- * Geändert: 20.12.2026 08:55
+ * Version: 1.7.0
+ * Geändert: 20.12.2026 17:36
  */
 package de.fulland.hoehenfeld
 
@@ -11,7 +11,6 @@ import android.graphics.Color
 import android.util.TypedValue
 import android.view.View
 import android.widget.RemoteViews
-import java.util.Locale
 import kotlin.math.min
 import kotlin.math.roundToInt
 
@@ -23,7 +22,6 @@ object MusikAnsicht {
 	private const val BASIS_HOEHE = 734f
 
 	private val HELL = Color.rgb(0xD1, 0xFA, 0xE5)
-	private val MATT = Color.rgb(0xA7, 0xD7, 0xB8)
 	private val GRUEN = Farbe(Farbstil.GRUEN, Color.WHITE)
 	private val TASTE = Farbe(Farbstil.MUSIK_TASTE, Color.WHITE)
 	private val RUHIG = Farbe(Farbstil.MUSIK_RUHIG, Color.WHITE)
@@ -53,8 +51,6 @@ object MusikAnsicht {
 		zeigen(views, R.id.musik_hinweis, hinweis != null)
 		zeigen(views, R.id.musik_liste, liste)
 		zeigen(views, R.id.musik_schalter, !niedrig)
-		zeigen(views, R.id.musik_zeiten, !niedrig)
-		zeigen(views, R.id.musik_quelle, !niedrig)
 
 		// Der Abbiegehinweis ersetzt nur Flächen ohne Tasten, die man gerade trifft
 		zeigen(views, R.id.musik_info, abbiegen == null)
@@ -66,28 +62,22 @@ object MusikAnsicht {
 			val (ziel, anteil) = when {
 				liste -> R.id.liste_abbiegen to 104f / 734f
 				hinweis != null -> R.id.hinweis_abbiegen to 148f / 704f
-				else -> R.id.musik_abbiegen to 250f / (576f + if (niedrig) 0f else 132f)
+				else -> R.id.musik_abbiegen to 168f / (566f + if (niedrig) 0f else 150f)
 			}
 			views.setImageViewBitmap(ziel, AbbiegeAnsicht.bild(context, breite, (hoehe * anteil).roundToInt(), abbiegen))
 		}
 
-		stand.wiedergabe?.let { player(views, stand, it, jetzt, faktor) }
+		stand.wiedergabe?.let { player(views, it, jetzt, faktor, niedrig) }
 		hinweis?.let { hinweis(views, it, faktor) }
 		liste(views, stand, faktor)
 		if (klicks != null) klicks(views, klicks, hinweis)
 		return views
 	}
 
-	private fun player(views: RemoteViews, stand: MusikStand, w: Wiedergabe, jetzt: Long, faktor: Float) {
-		views.setInt(R.id.musik_note_flaeche, "setColorFilter", Farbstil.MUSIK_RUHIG)
-		views.setInt(R.id.musik_note, "setColorFilter", Farbstil.MUSIK_HELL)
-		text(views, R.id.musik_titel, w.titel, 36f * faktor, Color.WHITE)
-		text(views, R.id.musik_interpret, w.interpret, 28f * faktor, HELL)
-		text(views, R.id.musik_quelle, listOfNotNull(stand.quellenName, w.geraet.takeIf { it.isNotEmpty() }).joinToString(" · "), 22f * faktor, MATT)
-
+	private fun player(views: RemoteViews, w: Wiedergabe, jetzt: Long, faktor: Float, niedrig: Boolean) {
+		text(views, R.id.musik_titel, w.titel, (if (niedrig) 38f else 48f) * faktor, Color.WHITE)
+		text(views, R.id.musik_interpret, w.interpret, (if (niedrig) 27f else 35f) * faktor, HELL)
 		val position = w.positionUm(jetzt)
-		text(views, R.id.musik_position, zeit(position), 23f * faktor, Color.WHITE)
-		text(views, R.id.musik_dauer, zeit(w.dauer), 23f * faktor, Color.WHITE)
 		views.setProgressBar(R.id.musik_balken, 1000, if (w.dauer > 0) (position * 1000 / w.dauer).toInt() else 0, false)
 
 		knopf(views, R.id.musik_zurueck_flaeche, R.id.musik_zurueck_symbol, TASTE)
@@ -97,13 +87,13 @@ object MusikAnsicht {
 
 		val zufall = if (w.zufall) AKTIV else RUHIG
 		knopf(views, R.id.musik_zufall_flaeche, R.id.musik_zufall_symbol, zufall)
-		text(views, R.id.musik_zufall_text, "Zufall", 22f * faktor, zufall.schrift)
+		text(views, R.id.musik_zufall_text, "Zufall", 27f * faktor, zufall.schrift)
 		val wiederholen = if (w.wiederholung == Wiederholung.AUS) RUHIG else AKTIV
 		knopf(views, R.id.musik_wiederholen_flaeche, R.id.musik_wiederholen_symbol, wiederholen)
 		views.setImageViewResource(R.id.musik_wiederholen_symbol, if (w.wiederholung == Wiederholung.TITEL) R.drawable.ic_repeat_once else R.drawable.ic_repeat)
-		text(views, R.id.musik_wiederholen_text, if (w.wiederholung == Wiederholung.TITEL) "Ein Titel" else "Wiederholen", 22f * faktor, wiederholen.schrift)
+		text(views, R.id.musik_wiederholen_text, if (w.wiederholung == Wiederholung.TITEL) "Ein Titel" else "Wiederholen", 24f * faktor, wiederholen.schrift)
 		knopf(views, R.id.musik_playlists_flaeche, R.id.musik_playlists_symbol, RUHIG)
-		text(views, R.id.musik_playlists_text, "Playlists", 22f * faktor, RUHIG.schrift)
+		text(views, R.id.musik_playlists_text, "Playlists", 27f * faktor, RUHIG.schrift)
 	}
 
 	private fun hinweis(views: RemoteViews, hinweis: Hinweis, faktor: Float) {
@@ -114,8 +104,8 @@ object MusikAnsicht {
 		}
 		knopf(views, R.id.musik_hinweis_flaeche, R.id.hinweis_symbol, farbe)
 		views.setImageViewResource(R.id.hinweis_symbol, hinweis.symbol)
-		text(views, R.id.hinweis_titel, hinweis.titel, 36f * faktor, farbe.schrift)
-		text(views, R.id.hinweis_text, hinweis.text, 24f * faktor, farbe.schrift)
+		text(views, R.id.hinweis_titel, hinweis.titel, 42f * faktor, farbe.schrift)
+		text(views, R.id.hinweis_text, hinweis.text, 27f * faktor, farbe.schrift)
 	}
 
 	private fun liste(views: RemoteViews, stand: MusikStand, faktor: Float) {
@@ -133,7 +123,7 @@ object MusikAnsicht {
 			val leer = if (index > 0 || stand.playlists.isNotEmpty()) "" else if (stand.listeLaedt) "Wird geladen" else "Keine Playlists"
 			val unten = listOfNotNull(playlist?.titel?.let { "$it Titel" }, "läuft".takeIf { aktiv && stand.wiedergabe?.laeuft == true })
 			text(views, eintrag.titel, playlist?.name ?: leer, 34f * faktor, farbe.schrift)
-			text(views, eintrag.text, unten.joinToString(" · "), 20f * faktor, farbe.schrift)
+			text(views, eintrag.text, unten.joinToString(" · "), 24f * faktor, farbe.schrift)
 		}
 		knopf(views, R.id.liste_hoch_flaeche, R.id.liste_hoch_symbol, if (stand.seite > 0) TASTE else grau)
 		text(views, R.id.liste_seite, "${stand.seite + 1} von ${stand.seiten}", 26f * faktor, Color.WHITE)
@@ -174,14 +164,5 @@ object MusikAnsicht {
 		views.setTextViewText(id, text)
 		views.setTextColor(id, farbe)
 		views.setTextViewTextSize(id, TypedValue.COMPLEX_UNIT_PX, groesse)
-	}
-
-	private fun zeit(ms: Long): String {
-		val sekunden = ms / 1000
-		return if (sekunden >= 3600) {
-			String.format(Locale.ROOT, "%d:%02d:%02d", sekunden / 3600, sekunden / 60 % 60, sekunden % 60)
-		} else {
-			String.format(Locale.ROOT, "%d:%02d", sekunden / 60, sekunden % 60)
-		}
 	}
 }

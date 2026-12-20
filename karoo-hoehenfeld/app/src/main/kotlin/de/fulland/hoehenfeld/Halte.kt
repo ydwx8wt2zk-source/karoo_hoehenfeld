@@ -1,7 +1,7 @@
 /*
  * Datei: Halte.kt
- * Version: 1.1.0
- * Geändert: 19.12.2026 20:06
+ * Version: 1.2.0
+ * Geändert: 20.12.2026 17:36
  */
 package de.fulland.hoehenfeld
 
@@ -86,7 +86,7 @@ object Haltesuche {
 		val passage = passagen.firstOrNull { it.stelle > stelle - 50 } ?: return@mapNotNull null
 		val meter = (passage.stelle - stelle).coerceAtLeast(0.0)
 		val abstand = (passage.abstand / 50).roundToInt() * 50
-		Halt(ort, meter, if (abstand <= 50) "an der Route" else "$abstand m abseits", null, zeit(ort, jetzt, meter))
+		Halt(ort, meter, if (abstand <= 50) "am Weg" else "+$abstand m", null, zeit(ort, jetzt, meter))
 	}
 
 	fun umkreis(orte: Collection<Haltort>, hier: Pair<Double, Double>, kurs: Double?, jetzt: Calendar): List<Halt> = orte.map { ort ->
@@ -101,7 +101,7 @@ object Haltesuche {
 		if (ort.sorte == Haltesorte.WASSER) {
 			// Außenhähne sind bei Frostgefahr meist abgesperrt
 			val winter = jetzt.get(Calendar.MONTH) in listOf(Calendar.NOVEMBER, Calendar.DECEMBER, Calendar.JANUARY, Calendar.FEBRUARY, Calendar.MARCH)
-			return if (winter) Zeitangabe("im Winter oft abgestellt", Zeitton.GRAU, null) else Zeitangabe(if (ort.friedhof) "Wasserhahn möglich" else "Trinkwasser", Zeitton.GRAU, null)
+			return if (winter) Zeitangabe("im Winter oft aus", Zeitton.GRAU, null) else Zeitangabe(if (ort.friedhof) "Wasser möglich" else "Trinkwasser", Zeitton.GRAU, null)
 		}
 		return Oeffnungszeiten.angabe(ort.zeiten, jetzt, (meter / METER_PRO_MINUTE).roundToInt())
 	}

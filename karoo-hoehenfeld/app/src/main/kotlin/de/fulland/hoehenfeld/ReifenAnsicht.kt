@@ -1,7 +1,7 @@
 /*
  * Datei: ReifenAnsicht.kt
- * Version: 1.1.0
- * Geändert: 20.12.2026 08:55
+ * Version: 1.2.0
+ * Geändert: 20.12.2026 17:36
  */
 package de.fulland.hoehenfeld
 
@@ -93,6 +93,9 @@ object ReifenAnsicht {
 
 		fun Canvas.wort(text: String, x: Float, y: Float, groesse: Float, farbe: Int, fett: Boolean = false, maxBreite: Float = 999f, lage: Paint.Align = Paint.Align.CENTER) = maler.wort(this, text, x, y, groesse, farbe, fett, maxBreite, lage)
 
+		// Welcher Reifen gemeint ist, zeigt schon seine Stelle
+		private fun kurz(stand: Reifenstand, reifen: Reifen): String = stand.text.removePrefix("${reifen.titel} ").replace(reifen.titel, "kein Ziel")
+
 		fun fahrrad(canvas: Canvas, staende: Map<Reifen, Reifenstand>) = with(canvas) {
 			// Rahmen, Sattelstütze und Gabel, die Räder decken ihre Enden ab
 			linie(rahmen, 6f) {
@@ -141,7 +144,7 @@ object ReifenAnsicht {
 				moveTo(0f, MITTE_Y + RADIUS + 10f)
 				lineTo(RAD_BREITE, MITTE_Y + RADIUS + 10f)
 			}
-			wort("bar", RAD_BREITE / 2, MITTE_Y + RADIUS + 41f, 20f, grau)
+			wort("bar", RAD_BREITE / 2, MITTE_Y + RADIUS + 43f, 26f, grau, fett = true)
 		}
 
 		private fun laufrad(canvas: Canvas, x: Float, stand: Reifenstand?) = with(canvas) {
@@ -170,10 +173,10 @@ object ReifenAnsicht {
 			if (stand.druck == null) {
 				Windkopf.symbol(context, this, R.drawable.ic_access_point_off, Farbe(0, farbe), x, MITTE_Y, 54f)
 			} else {
-				maler.zahl(this, Format.dezimal(stand.druck), x, MITTE_Y + 20f, 66f, normal.schrift, 120f)
-				wort("Ziel ${Format.dezimal(stand.ziel)}", x, MITTE_Y + 50f, 22f, grau)
+				maler.zahl(this, Format.dezimal(stand.druck), x, MITTE_Y + 17f, 80f, normal.schrift, 134f)
+				wort("Ziel ${Format.dezimal(stand.ziel)}", x, MITTE_Y + 52f, 27f, normal.schrift, fett = true, maxBreite = 100f)
 			}
-			wort(stand.text, x, MITTE_Y + RADIUS + 42f, 24f, textfarbe(stand.lage), fett = true, maxBreite = 196f)
+			wort(kurz(stand, if (x == VORN_X) Reifen.VORN else Reifen.HINTEN), x, MITTE_Y + RADIUS + 45f, 34f, if (stand.lage == Drucklage.GUT) normal.schrift else textfarbe(stand.lage), fett = true, maxBreite = 198f)
 		}
 
 		// Je Reifen eine Zeile, der Balken nur bei genug Breite
@@ -193,9 +196,9 @@ object ReifenAnsicht {
 					paint.color = SeitenFarben.linie(nacht)
 					drawRect(0f, zeile, rand, zeile + 2f, paint)
 				}
-				wort(reifen.titel, 14f, oben + 35f, 23f, normal.schrift, fett = true, lage = Paint.Align.LEFT)
+				wort(reifen.titel, 14f, oben + 37f, 29f, normal.schrift, fett = true, lage = Paint.Align.LEFT)
 				// In der schmalen Fassung steht der Zustand als Farbpunkt neben dem Namen
-				if (schmal) kreis(26f, oben + 64f, 11f, farbe) else wort(stand.text.removePrefix("${reifen.titel} ").replace(reifen.titel, "kein Ziel"), 14f, oben + 74f, 22f, textfarbe(stand.lage), fett = true, maxBreite = 172f, lage = Paint.Align.LEFT)
+				if (schmal) kreis(26f, oben + 64f, 11f, farbe) else wort(kurz(stand, reifen), 14f, oben + 77f, 27f, textfarbe(stand.lage), fett = true, maxBreite = 172f, lage = Paint.Align.LEFT)
 				val zahlRechts = if (schmal) rand - 12f else 296f
 				if (stand.druck == null) {
 					Windkopf.symbol(context, this, R.drawable.ic_access_point_off, Farbe(0, grau), zahlRechts - 42f, oben + 50f, 48f)
@@ -203,9 +206,9 @@ object ReifenAnsicht {
 					maler.zahl(this, Format.dezimal(stand.druck), zahlRechts, oben + 72f, 64f, normal.schrift, 112f, Paint.Align.RIGHT)
 				}
 				if (schmal) return@forEachIndexed
-				if (stand.druck != null) wort("bar", 302f, oben + 72f, 20f, grau, lage = Paint.Align.LEFT)
+				if (stand.druck != null) wort("bar", 302f, oben + 72f, 22f, grau, fett = true, lage = Paint.Align.LEFT)
 				val ziel = stand.ziel ?: return@forEachIndexed
-				wort("Ziel ${Format.dezimal(ziel)}", 408f, oben + 36f, 20f, grau)
+				wort("Ziel ${Format.dezimal(ziel)}", 408f, oben + 38f, 26f, normal.schrift, fett = true)
 				paint.style = Paint.Style.FILL
 				paint.color = leer
 				drawRoundRect(350f, oben + 52f, 466f, oben + 64f, 6f, 6f, paint)

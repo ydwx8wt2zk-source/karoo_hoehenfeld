@@ -1,7 +1,7 @@
 /*
  * Datei: Profil.kt
- * Version: 1.2.0
- * Geändert: 19.12.2026 11:36
+ * Version: 1.3.0
+ * Geändert: 20.12.2026 17:36
  */
 package de.fulland.hoehenfeld
 
@@ -65,24 +65,24 @@ object Profil {
 	private fun felder(route: Route, position: Double): List<ProfilFeld> {
 		val anstieg = route.anstiege.sortedBy { it.start }.firstOrNull { it.ende > position + 20 }
 			?: return listOf(
-				ProfilFeld(R.drawable.ic_mountain, "Anstieg in km", Format.LEER),
-				ProfilFeld(R.drawable.ic_route, "Länge km", Format.LEER),
-				ProfilFeld(R.drawable.ic_percentage, "Ø", Format.LEER),
+				ProfilFeld(R.drawable.ic_mountain, "in km", Format.LEER),
+				ProfilFeld(R.drawable.ic_route, "km lang", Format.LEER),
+				ProfilFeld(R.drawable.ic_percentage, "Schnitt", Format.LEER),
 			)
 		if (anstieg.start > position) {
 			return listOf(
-				ProfilFeld(R.drawable.ic_mountain, "Anstieg in km", Format.kilometer(anstieg.start - position)),
-				ProfilFeld(R.drawable.ic_route, "Länge km", Format.kilometer(anstieg.laenge)),
-				ProfilFeld(R.drawable.ic_percentage, "Ø", Format.dezimal(anstieg.steigung), anstieg.steigung),
+				ProfilFeld(R.drawable.ic_mountain, "in km", Format.kilometer(anstieg.start - position)),
+				ProfilFeld(R.drawable.ic_route, "km lang", Format.kilometer(anstieg.laenge)),
+				ProfilFeld(R.drawable.ic_percentage, "Schnitt", Format.dezimal(anstieg.steigung), anstieg.steigung),
 			)
 		}
 		val rest = anstieg.ende - position
 		val hoehenmeter = max(0.0, hoehe(route.punkte, anstieg.ende) - hoehe(route.punkte, position))
 		val steigung = hoehenmeter / rest * 100
 		return listOf(
-			ProfilFeld(R.drawable.ic_mountain, "Bis oben km", Format.kilometer(rest)),
-			ProfilFeld(R.drawable.ic_trending_up, "Noch Hm", Format.ganz(hoehenmeter)),
-			ProfilFeld(R.drawable.ic_percentage, "Ø", Format.dezimal(steigung), steigung),
+			ProfilFeld(R.drawable.ic_mountain, "km hoch", Format.kilometer(rest)),
+			ProfilFeld(R.drawable.ic_trending_up, "Hm", Format.ganz(hoehenmeter)),
+			ProfilFeld(R.drawable.ic_percentage, "Schnitt", Format.dezimal(steigung), steigung),
 		)
 	}
 

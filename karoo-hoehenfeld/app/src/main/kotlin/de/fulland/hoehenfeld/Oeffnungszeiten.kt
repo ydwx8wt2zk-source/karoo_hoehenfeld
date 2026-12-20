@@ -1,7 +1,7 @@
 /*
  * Datei: Oeffnungszeiten.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 19:42
+ * Version: 1.1.0
+ * Geändert: 20.12.2026 17:36
  */
 package de.fulland.hoehenfeld
 
@@ -92,7 +92,7 @@ object Oeffnungszeiten {
 		val rest = ende - minute
 		return when {
 			rest > ankunft + 10 && rest > 30 -> Zeitangabe("offen bis ${uhr(ende)}", Zeitton.GRUEN, true)
-			rest <= 60 -> Zeitangabe("schließt in ${(rest + 4) / 5 * 5} Min.", Zeitton.ORANGE, rest > ankunft)
+			rest <= 60 -> Zeitangabe("noch ${(rest + 4) / 5 * 5} min offen", Zeitton.ORANGE, rest > ankunft)
 			else -> Zeitangabe("schließt um ${uhr(ende)}", Zeitton.ORANGE, rest > ankunft)
 		}
 	}
