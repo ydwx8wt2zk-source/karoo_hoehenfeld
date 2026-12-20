@@ -1,7 +1,7 @@
 /*
  * Datei: Tour.kt
  * Version: 1.0.0
- * Geändert: 20.12.2026 17:23
+ * Geändert: 20.12.2026 17:26
  */
 package de.fulland.hoehenfeld
 
@@ -71,8 +71,8 @@ class Anstiegssucher {
 			return
 		}
 		if (hoehe >= oben.hoehe) gipfel = punkt
-		val flach = meter - fenster.first().meter >= FLACH - 2 * SCHRITT && hoehe - fenster.first().hoehe < FLACH * 0.015
-		if (hoehe < (gipfel ?: oben).hoehe - ABSTIEG) abschliessen() else if (flach) abschliessen(fenster.first())
+		val flach = meter - fenster.first().meter >= FLACH - 2 * SCHRITT && hoehe - fenster.first().hoehe < FLACH * KNICK
+		if (hoehe < (gipfel ?: oben).hoehe - ABSTIEG) abschliessen() else if (flach) abschliessen(fenster.maxByOrNull { it.hoehe - it.meter * KNICK })
 	}
 
 	// Nach einem flachen Stück endet der Anstieg dort, wo es flach wurde
@@ -117,6 +117,9 @@ class Anstiegssucher {
 		const val ANFANG = 15.0
 		const val ABSTIEG = 10.0
 		const val FLACH = 800.0
+
+		// Unter dieser Steigung gilt die Straße als flach
+		const val KNICK = 0.015
 	}
 }
 
