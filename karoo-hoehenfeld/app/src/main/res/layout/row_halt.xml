@@ -2,7 +2,7 @@
 <!--
 	Datei: row_halt.xml
 	Version: 1.2.0
-	Geändert: 20.12.2026 17:36
+	Geändert: 20.12.2026 17:39
 -->
 <LinearLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -95,9 +95,8 @@
 
 				<ImageView
 					android:id="@+id/halt_pfeil"
-					android:layout_width="18dp"
-					android:layout_height="18dp"
-					android:layout_marginEnd="4dp"
+					android:layout_width="21dp"
+					android:layout_height="21dp"
 					android:importantForAccessibility="no"
 					android:scaleType="fitCenter" />
 

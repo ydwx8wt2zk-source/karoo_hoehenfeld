@@ -1,7 +1,7 @@
 /*
  * Datei: MusikStand.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 10:09
+ * Version: 1.1.0
+ * Geändert: 20.12.2026 17:39
  */
 package de.fulland.hoehenfeld
 
@@ -61,9 +61,6 @@ data class MusikStand(
 
 	val sichtbare: List<Playlist>
 		get() = playlists.drop(seite * PRO_SEITE).take(PRO_SEITE)
-
-	val quellenName: String?
-		get() = wiedergabe?.quelle?.let { quelle -> playlists.firstOrNull { it.adresse == quelle }?.name }
 
 	val hinweis: Hinweis?
 		get() = when {

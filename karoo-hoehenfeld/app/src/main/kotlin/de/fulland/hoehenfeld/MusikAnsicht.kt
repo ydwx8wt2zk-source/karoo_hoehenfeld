@@ -1,7 +1,7 @@
 /*
  * Datei: MusikAnsicht.kt
  * Version: 1.7.0
- * Geändert: 20.12.2026 17:36
+ * Geändert: 20.12.2026 17:39
  */
 package de.fulland.hoehenfeld
 
@@ -51,6 +51,7 @@ object MusikAnsicht {
 		zeigen(views, R.id.musik_hinweis, hinweis != null)
 		zeigen(views, R.id.musik_liste, liste)
 		zeigen(views, R.id.musik_schalter, !niedrig)
+		if (niedrig) views.setViewPadding(R.id.musik_info, 13, 4, 13, 4)
 
 		// Der Abbiegehinweis ersetzt nur Flächen ohne Tasten, die man gerade trifft
 		zeigen(views, R.id.musik_info, abbiegen == null)
@@ -75,8 +76,8 @@ object MusikAnsicht {
 	}
 
 	private fun player(views: RemoteViews, w: Wiedergabe, jetzt: Long, faktor: Float, niedrig: Boolean) {
-		text(views, R.id.musik_titel, w.titel, (if (niedrig) 38f else 48f) * faktor, Color.WHITE)
-		text(views, R.id.musik_interpret, w.interpret, (if (niedrig) 27f else 35f) * faktor, HELL)
+		text(views, R.id.musik_titel, w.titel, (if (niedrig) 34f else 48f) * faktor, Color.WHITE)
+		text(views, R.id.musik_interpret, w.interpret, (if (niedrig) 25f else 35f) * faktor, HELL)
 		val position = w.positionUm(jetzt)
 		views.setProgressBar(R.id.musik_balken, 1000, if (w.dauer > 0) (position * 1000 / w.dauer).toInt() else 0, false)
 

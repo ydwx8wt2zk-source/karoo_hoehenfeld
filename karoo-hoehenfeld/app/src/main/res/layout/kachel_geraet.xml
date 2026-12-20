@@ -2,10 +2,11 @@
 <!--
 	Datei: kachel_geraet.xml
 	Version: 1.1.0
-	Geändert: 20.12.2026 17:36
+	Geändert: 20.12.2026 17:39
 -->
 <FrameLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:id="@+id/kachel"
 	android:layout_width="0dp"
 	android:layout_height="match_parent"
 	android:layout_weight="1"

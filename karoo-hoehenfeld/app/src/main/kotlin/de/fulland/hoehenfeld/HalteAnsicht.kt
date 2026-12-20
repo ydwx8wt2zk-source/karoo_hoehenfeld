@@ -1,7 +1,7 @@
 /*
  * Datei: HalteAnsicht.kt
  * Version: 1.3.0
- * Geändert: 20.12.2026 17:36
+ * Geändert: 20.12.2026 17:39
  */
 package de.fulland.hoehenfeld
 
@@ -87,7 +87,8 @@ object HalteAnsicht {
 			text(R.id.halt_zeit, halt.zeit.text, 28f * faktor, if (zu) grau else ton(halt.zeit.ton, nacht))
 			val km = Format.kilometer(halt.meter)
 			text(R.id.halt_km, klein(km), SeitenAnsicht.passendeGroesse(km, 58f * faktor, 124f * faktor, Typeface.BOLD), schrift)
-			text(R.id.halt_lage, halt.lage, 25f * faktor, if (zu) grau else Farbstil.neben(nacht))
+			// Beim Pfeil ist klar, dass es die Luftlinie ist
+			text(R.id.halt_lage, if (halt.richtung == null) halt.lage else "", 25f * faktor, if (zu) grau else Farbstil.neben(nacht))
 			setViewVisibility(R.id.halt_pfeil, if (halt.richtung == null) View.GONE else View.VISIBLE)
 			halt.richtung?.let { setImageViewBitmap(R.id.halt_pfeil, pfeil(it, schrift)) }
 			klick?.let { setOnClickPendingIntent(R.id.halt, it) }

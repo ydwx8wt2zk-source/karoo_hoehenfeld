@@ -1,7 +1,7 @@
 /*
  * Datei: GeraeteAnsicht.kt
  * Version: 1.5.0
- * Geändert: 20.12.2026 17:36
+ * Geändert: 20.12.2026 17:39
  */
 package de.fulland.hoehenfeld
 
@@ -118,8 +118,8 @@ object GeraeteAnsicht {
 		return RemoteViews(context.packageName, R.layout.tastenreihe).apply {
 			setInt(R.id.reihe, "setBackgroundColor", Farbstil.linie(nacht))
 			removeAllViews(R.id.reihe)
-			for (geraet in geraete) addView(R.id.reihe, kachel(context, geraet, kurz(geraet, alle), spalten, nacht, faktor))
-			repeat(spalten - geraete.size) { addView(R.id.reihe, leer(context, nacht)) }
+			geraete.forEachIndexed { index, geraet -> addView(R.id.reihe, kachel(context, geraet, kurz(geraet, alle), spalten, nacht, faktor).apply { if (index == spalten - 1) ohneRand() }) }
+			for (index in geraete.size until spalten) addView(R.id.reihe, leer(context, nacht).apply { if (index == spalten - 1) ohneRand() })
 		}
 	}
 
@@ -130,8 +130,11 @@ object GeraeteAnsicht {
 	private fun abschluss(context: Context, nacht: Boolean): RemoteViews = RemoteViews(context.packageName, R.layout.tastenreihe).apply {
 		setInt(R.id.reihe, "setBackgroundColor", Farbstil.linie(nacht))
 		removeAllViews(R.id.reihe)
-		addView(R.id.reihe, leer(context, nacht))
+		addView(R.id.reihe, leer(context, nacht).apply { ohneRand() })
 	}
+
+	// Am rechten Rand braucht es keine Linie
+	private fun RemoteViews.ohneRand() = setViewPadding(R.id.kachel, 0, 2, 0, 0)
 
 	private fun kachel(context: Context, geraet: GeraeteZeile, name: String, spalten: Int, nacht: Boolean, faktor: Float): RemoteViews {
 		val grau = SeitenFarben.grau(nacht)

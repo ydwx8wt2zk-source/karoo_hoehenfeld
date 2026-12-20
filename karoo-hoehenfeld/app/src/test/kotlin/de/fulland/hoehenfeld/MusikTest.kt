@@ -1,7 +1,7 @@
 /*
  * Datei: MusikTest.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 10:09
+ * Version: 1.1.0
+ * Geändert: 20.12.2026 17:39
  */
 package de.fulland.hoehenfeld
 
@@ -106,7 +106,6 @@ class MusikTest {
 		musik.aktion(MusikAktion.LISTE_AUF, jetzt)
 		val stand = musik.takt(jetzt, true)
 		assertEquals(listOf(7, 8), stand.sichtbare.map { it.titel })
-		assertEquals("Zwei", stand.quellenName)
 		musik.aktion(MusikAktion.EINTRAG_3, jetzt)
 		assertTrue(musik.takt(jetzt, true).listeOffen)
 		musik.aktion(MusikAktion.EINTRAG_1, jetzt)
