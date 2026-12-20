@@ -1,7 +1,7 @@
 /*
  * Datei: Maler.kt
  * Version: 1.0.0
- * Geändert: 20.12.2026 08:51
+ * Geändert: 20.12.2026 08:55
  */
 package de.fulland.hoehenfeld
 
@@ -33,7 +33,7 @@ object Farbstil {
 
 	fun leer(nacht: Boolean): Int = if (nacht) Color.rgb(0x38, 0x38, 0x38) else Color.rgb(0xDF, 0xDF, 0xDF)
 
-	fun band(nacht: Boolean): Int = if (nacht) Color.rgb(0x14, 0x14, 0x14) else Color.rgb(0xF2, 0xF2, 0xF2)
+	fun band(nacht: Boolean): Int = if (nacht) Color.rgb(0x18, 0x18, 0x18) else Color.rgb(0xEF, 0xEF, 0xEF)
 
 	// Hintergrund und Tasten der antippbaren Seiten
 	fun dunkel(nacht: Boolean): Int = if (nacht) Color.rgb(0x14, 0x14, 0x14) else Color.rgb(0x1F, 0x29, 0x33)

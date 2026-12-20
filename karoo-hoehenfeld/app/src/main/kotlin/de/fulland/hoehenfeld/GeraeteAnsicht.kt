@@ -1,7 +1,7 @@
 /*
  * Datei: GeraeteAnsicht.kt
  * Version: 1.4.0
- * Geändert: 20.12.2026 08:51
+ * Geändert: 20.12.2026 08:55
  */
 package de.fulland.hoehenfeld
 
@@ -40,7 +40,7 @@ object GeraeteAnsicht {
 			for (geraet in warnungen.sortedByDescending { if (it.getrennt) Int.MAX_VALUE else it.stufe?.ordinal ?: 0 }) views.addView(R.id.geraete, warnung(context, geraet, faktor))
 		}
 		if (gute.isNotEmpty()) {
-			views.addView(R.id.geraete, titel(context, if (warnungen.isEmpty()) "Alles gut" else "Die anderen", nacht, faktor))
+			views.addView(R.id.geraete, titel(context, "Alles gut", nacht, faktor))
 			val reihen = gute.chunked(SPALTEN)
 			for (reihe in reihen) views.addView(R.id.geraete, reihe(context, reihe, nacht, faktor))
 			// Bei wenigen Geräten bleibt der Rest frei, statt die Kacheln zu strecken
