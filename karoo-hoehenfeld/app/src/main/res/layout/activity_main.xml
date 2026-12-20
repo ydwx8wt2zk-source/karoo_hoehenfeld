@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: activity_main.xml
-	Version: 1.24.0
-	Geändert: 20.12.2026 16:35
+	Version: 1.25.0
+	Geändert: 20.12.2026 16:48
 -->
 <LinearLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -64,680 +64,498 @@
 				android:layout_height="wrap_content"
 				android:orientation="vertical">
 
-				<LinearLayout
-					android:id="@+id/menu_hauptseite"
+				<TextView
 					android:layout_width="match_parent"
-					android:layout_height="60dp"
-					android:layout_marginBottom="6dp"
-					android:background="@drawable/menu_zeile"
-					android:gravity="center_vertical"
-					android:orientation="horizontal"
-					android:paddingEnd="8dp"
-					android:paddingStart="12dp">
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="2dp"
+					android:layout_marginStart="4dp"
+					android:layout_marginTop="6dp"
+					android:text="@string/gruppe_fahrt"
+					android:textColor="@color/menu_gruppe"
+					android:textSize="13sp"
+					android:textStyle="bold" />
 
-					<ImageView
-						android:layout_width="26dp"
-						android:layout_height="26dp"
-						android:importantForAccessibility="no"
-						android:src="@drawable/ic_gauge"
-			android:tint="@color/menu_schrift" />
+				<LinearLayout
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:baselineAligned="false"
+					android:orientation="horizontal">
 
 					<LinearLayout
+						android:id="@+id/menu_hauptseite"
 						android:layout_width="0dp"
-						android:layout_height="wrap_content"
-						android:layout_marginStart="12dp"
+						android:layout_height="60dp"
+						android:layout_margin="2dp"
 						android:layout_weight="1"
-						android:orientation="vertical">
+						android:background="@drawable/menu_zeile"
+						android:gravity="center"
+						android:orientation="vertical"
+						android:padding="3dp">
+
+						<ImageView
+							android:layout_width="24dp"
+							android:layout_height="24dp"
+							android:importantForAccessibility="no"
+							android:src="@drawable/ic_layout_dashboard"
+							android:tint="@color/menu_schrift" />
 
 						<TextView
 							android:layout_width="match_parent"
 							android:layout_height="wrap_content"
-							android:maxLines="1"
+							android:layout_marginTop="2dp"
+							android:gravity="center"
+							android:includeFontPadding="false"
+							android:maxLines="2"
 							android:text="@string/menu_hauptseite"
 							android:textColor="@color/menu_schrift"
-							android:textSize="16sp"
+							android:textSize="11sp"
 							android:textStyle="bold" />
-
-						<TextView
-							android:id="@+id/menu_hauptseite_stand"
-							android:layout_width="match_parent"
-							android:layout_height="wrap_content"
-							android:ellipsize="end"
-							android:maxLines="1"
-							android:textColor="@color/menu_nebentext"
-							android:textSize="12sp" />
 					</LinearLayout>
 
-					<ImageView
-						android:layout_width="20dp"
-						android:layout_height="20dp"
-						android:importantForAccessibility="no"
-						android:src="@drawable/ic_chevron_right"
-			android:tint="@color/menu_schrift" />
-				</LinearLayout>
-
-				<LinearLayout
-					android:id="@+id/menu_zonen"
-					android:layout_width="match_parent"
-					android:layout_height="60dp"
-					android:layout_marginBottom="6dp"
-					android:background="@drawable/menu_zeile"
-					android:gravity="center_vertical"
-					android:orientation="horizontal"
-					android:paddingEnd="8dp"
-					android:paddingStart="12dp">
-
-					<ImageView
-						android:layout_width="26dp"
-						android:layout_height="26dp"
-						android:importantForAccessibility="no"
-						android:src="@drawable/ic_heart"
-			android:tint="@color/menu_schrift" />
-
 					<LinearLayout
+						android:id="@+id/menu_zonen"
 						android:layout_width="0dp"
-						android:layout_height="wrap_content"
-						android:layout_marginStart="12dp"
+						android:layout_height="60dp"
+						android:layout_margin="2dp"
 						android:layout_weight="1"
-						android:orientation="vertical">
+						android:background="@drawable/menu_zeile"
+						android:gravity="center"
+						android:orientation="vertical"
+						android:padding="3dp">
+
+						<ImageView
+							android:layout_width="24dp"
+							android:layout_height="24dp"
+							android:importantForAccessibility="no"
+							android:src="@drawable/ic_heart"
+							android:tint="@color/menu_schrift" />
 
 						<TextView
 							android:layout_width="match_parent"
 							android:layout_height="wrap_content"
-							android:maxLines="1"
+							android:layout_marginTop="2dp"
+							android:gravity="center"
+							android:includeFontPadding="false"
+							android:maxLines="2"
 							android:text="@string/menu_zonen"
 							android:textColor="@color/menu_schrift"
-							android:textSize="16sp"
+							android:textSize="11sp"
 							android:textStyle="bold" />
-
-						<TextView
-							android:id="@+id/menu_zonen_stand"
-							android:layout_width="match_parent"
-							android:layout_height="wrap_content"
-							android:ellipsize="end"
-							android:maxLines="1"
-							android:textColor="@color/menu_nebentext"
-							android:textSize="12sp" />
 					</LinearLayout>
 
-					<ImageView
-						android:layout_width="20dp"
-						android:layout_height="20dp"
-						android:importantForAccessibility="no"
-						android:src="@drawable/ic_chevron_right"
-			android:tint="@color/menu_schrift" />
-				</LinearLayout>
-
-				<LinearLayout
-					android:id="@+id/menu_verpflegung"
-					android:layout_width="match_parent"
-					android:layout_height="60dp"
-					android:layout_marginBottom="6dp"
-					android:background="@drawable/menu_zeile"
-					android:gravity="center_vertical"
-					android:orientation="horizontal"
-					android:paddingEnd="8dp"
-					android:paddingStart="12dp">
-
-					<ImageView
-						android:layout_width="26dp"
-						android:layout_height="26dp"
-						android:importantForAccessibility="no"
-						android:src="@drawable/ic_bottle"
-			android:tint="@color/menu_schrift" />
-
 					<LinearLayout
+						android:id="@+id/menu_verpflegung"
 						android:layout_width="0dp"
-						android:layout_height="wrap_content"
-						android:layout_marginStart="12dp"
+						android:layout_height="60dp"
+						android:layout_margin="2dp"
 						android:layout_weight="1"
-						android:orientation="vertical">
+						android:background="@drawable/menu_zeile"
+						android:gravity="center"
+						android:orientation="vertical"
+						android:padding="3dp">
+
+						<ImageView
+							android:layout_width="24dp"
+							android:layout_height="24dp"
+							android:importantForAccessibility="no"
+							android:src="@drawable/ic_bottle"
+							android:tint="@color/menu_schrift" />
 
 						<TextView
 							android:layout_width="match_parent"
 							android:layout_height="wrap_content"
-							android:maxLines="1"
+							android:layout_marginTop="2dp"
+							android:gravity="center"
+							android:includeFontPadding="false"
+							android:maxLines="2"
 							android:text="@string/menu_verpflegung"
 							android:textColor="@color/menu_schrift"
-							android:textSize="16sp"
+							android:textSize="11sp"
 							android:textStyle="bold" />
-
-						<TextView
-							android:id="@+id/menu_verpflegung_stand"
-							android:layout_width="match_parent"
-							android:layout_height="wrap_content"
-							android:ellipsize="end"
-							android:maxLines="1"
-							android:textColor="@color/menu_nebentext"
-							android:textSize="12sp" />
 					</LinearLayout>
-
-					<ImageView
-						android:layout_width="20dp"
-						android:layout_height="20dp"
-						android:importantForAccessibility="no"
-						android:src="@drawable/ic_chevron_right"
-			android:tint="@color/menu_schrift" />
 				</LinearLayout>
 
 				<LinearLayout
-					android:id="@+id/menu_wetter"
 					android:layout_width="match_parent"
-					android:layout_height="60dp"
-					android:layout_marginBottom="6dp"
-					android:background="@drawable/menu_zeile"
-					android:gravity="center_vertical"
-					android:orientation="horizontal"
-					android:paddingEnd="8dp"
-					android:paddingStart="12dp">
-
-					<ImageView
-						android:layout_width="26dp"
-						android:layout_height="26dp"
-						android:importantForAccessibility="no"
-						android:src="@drawable/ic_cloud_rain"
-			android:tint="@color/menu_schrift" />
+					android:layout_height="wrap_content"
+					android:baselineAligned="false"
+					android:orientation="horizontal">
 
 					<LinearLayout
+						android:id="@+id/menu_halte"
 						android:layout_width="0dp"
-						android:layout_height="wrap_content"
-						android:layout_marginStart="12dp"
+						android:layout_height="60dp"
+						android:layout_margin="2dp"
 						android:layout_weight="1"
-						android:orientation="vertical">
+						android:background="@drawable/menu_zeile"
+						android:gravity="center"
+						android:orientation="vertical"
+						android:padding="3dp">
+
+						<ImageView
+							android:layout_width="24dp"
+							android:layout_height="24dp"
+							android:importantForAccessibility="no"
+							android:src="@drawable/ic_coffee"
+							android:tint="@color/menu_schrift" />
 
 						<TextView
 							android:layout_width="match_parent"
 							android:layout_height="wrap_content"
-							android:maxLines="1"
-							android:text="@string/menu_wetter"
-							android:textColor="@color/menu_schrift"
-							android:textSize="16sp"
-							android:textStyle="bold" />
-
-						<TextView
-							android:id="@+id/menu_wetter_stand"
-							android:layout_width="match_parent"
-							android:layout_height="wrap_content"
-							android:ellipsize="end"
-							android:maxLines="1"
-							android:textColor="@color/menu_nebentext"
-							android:textSize="12sp" />
-					</LinearLayout>
-
-					<ImageView
-						android:layout_width="20dp"
-						android:layout_height="20dp"
-						android:importantForAccessibility="no"
-						android:src="@drawable/ic_chevron_right"
-			android:tint="@color/menu_schrift" />
-				</LinearLayout>
-
-				<LinearLayout
-					android:id="@+id/menu_halte"
-					android:layout_width="match_parent"
-					android:layout_height="60dp"
-					android:layout_marginBottom="6dp"
-					android:background="@drawable/menu_zeile"
-					android:gravity="center_vertical"
-					android:orientation="horizontal"
-					android:paddingEnd="8dp"
-					android:paddingStart="12dp">
-
-					<ImageView
-						android:layout_width="26dp"
-						android:layout_height="26dp"
-						android:importantForAccessibility="no"
-						android:src="@drawable/ic_coffee"
-			android:tint="@color/menu_schrift" />
-
-					<LinearLayout
-						android:layout_width="0dp"
-						android:layout_height="wrap_content"
-						android:layout_marginStart="12dp"
-						android:layout_weight="1"
-						android:orientation="vertical">
-
-						<TextView
-							android:layout_width="match_parent"
-							android:layout_height="wrap_content"
-							android:maxLines="1"
+							android:layout_marginTop="2dp"
+							android:gravity="center"
+							android:includeFontPadding="false"
+							android:maxLines="2"
 							android:text="@string/menu_halte"
 							android:textColor="@color/menu_schrift"
-							android:textSize="16sp"
+							android:textSize="11sp"
 							android:textStyle="bold" />
-
-						<TextView
-							android:id="@+id/menu_halte_stand"
-							android:layout_width="match_parent"
-							android:layout_height="wrap_content"
-							android:ellipsize="end"
-							android:maxLines="1"
-							android:textColor="@color/menu_nebentext"
-							android:textSize="12sp" />
 					</LinearLayout>
 
-					<ImageView
-						android:layout_width="20dp"
-						android:layout_height="20dp"
-						android:importantForAccessibility="no"
-						android:src="@drawable/ic_chevron_right"
-			android:tint="@color/menu_schrift" />
-				</LinearLayout>
-
-				<LinearLayout
-					android:id="@+id/menu_reifen"
-					android:layout_width="match_parent"
-					android:layout_height="60dp"
-					android:layout_marginBottom="6dp"
-					android:background="@drawable/menu_zeile"
-					android:gravity="center_vertical"
-					android:orientation="horizontal"
-					android:paddingEnd="8dp"
-					android:paddingStart="12dp">
-
-					<ImageView
-						android:layout_width="26dp"
-						android:layout_height="26dp"
-						android:importantForAccessibility="no"
-						android:src="@drawable/ic_bike"
-			android:tint="@color/menu_schrift" />
-
 					<LinearLayout
+						android:id="@+id/menu_radar"
 						android:layout_width="0dp"
-						android:layout_height="wrap_content"
-						android:layout_marginStart="12dp"
+						android:layout_height="60dp"
+						android:layout_margin="2dp"
 						android:layout_weight="1"
-						android:orientation="vertical">
+						android:background="@drawable/menu_zeile"
+						android:gravity="center"
+						android:orientation="vertical"
+						android:padding="3dp">
+
+						<ImageView
+							android:layout_width="24dp"
+							android:layout_height="24dp"
+							android:importantForAccessibility="no"
+							android:src="@drawable/ic_radar"
+							android:tint="@color/menu_schrift" />
 
 						<TextView
 							android:layout_width="match_parent"
 							android:layout_height="wrap_content"
-							android:maxLines="1"
-							android:text="@string/menu_reifen"
-							android:textColor="@color/menu_schrift"
-							android:textSize="16sp"
-							android:textStyle="bold" />
-
-						<TextView
-							android:id="@+id/menu_reifen_stand"
-							android:layout_width="match_parent"
-							android:layout_height="wrap_content"
-							android:ellipsize="end"
-							android:maxLines="1"
-							android:textColor="@color/menu_nebentext"
-							android:textSize="12sp" />
-					</LinearLayout>
-
-					<ImageView
-						android:layout_width="20dp"
-						android:layout_height="20dp"
-						android:importantForAccessibility="no"
-						android:src="@drawable/ic_chevron_right"
-			android:tint="@color/menu_schrift" />
-				</LinearLayout>
-
-				<LinearLayout
-					android:id="@+id/menu_radar"
-					android:layout_width="match_parent"
-					android:layout_height="60dp"
-					android:layout_marginBottom="6dp"
-					android:background="@drawable/menu_zeile"
-					android:gravity="center_vertical"
-					android:orientation="horizontal"
-					android:paddingEnd="8dp"
-					android:paddingStart="12dp">
-
-					<ImageView
-						android:layout_width="26dp"
-						android:layout_height="26dp"
-						android:importantForAccessibility="no"
-						android:src="@drawable/ic_radar"
-			android:tint="@color/menu_schrift" />
-
-					<LinearLayout
-						android:layout_width="0dp"
-						android:layout_height="wrap_content"
-						android:layout_marginStart="12dp"
-						android:layout_weight="1"
-						android:orientation="vertical">
-
-						<TextView
-							android:layout_width="match_parent"
-							android:layout_height="wrap_content"
-							android:maxLines="1"
+							android:layout_marginTop="2dp"
+							android:gravity="center"
+							android:includeFontPadding="false"
+							android:maxLines="2"
 							android:text="@string/menu_radar"
 							android:textColor="@color/menu_schrift"
-							android:textSize="16sp"
+							android:textSize="11sp"
 							android:textStyle="bold" />
-
-						<TextView
-							android:id="@+id/menu_radar_stand"
-							android:layout_width="match_parent"
-							android:layout_height="wrap_content"
-							android:ellipsize="end"
-							android:maxLines="1"
-							android:textColor="@color/menu_nebentext"
-							android:textSize="12sp" />
 					</LinearLayout>
 
-					<ImageView
-						android:layout_width="20dp"
-						android:layout_height="20dp"
-						android:importantForAccessibility="no"
-						android:src="@drawable/ic_chevron_right"
-			android:tint="@color/menu_schrift" />
-				</LinearLayout>
-
-				<LinearLayout
-					android:id="@+id/menu_hinweise"
-					android:layout_width="match_parent"
-					android:layout_height="60dp"
-					android:layout_marginBottom="6dp"
-					android:background="@drawable/menu_zeile"
-					android:gravity="center_vertical"
-					android:orientation="horizontal"
-					android:paddingEnd="8dp"
-					android:paddingStart="12dp">
-
-					<ImageView
-						android:layout_width="26dp"
-						android:layout_height="26dp"
-						android:importantForAccessibility="no"
-						android:src="@drawable/ic_bell"
-			android:tint="@color/menu_schrift" />
-
 					<LinearLayout
+						android:id="@+id/menu_schnell"
 						android:layout_width="0dp"
-						android:layout_height="wrap_content"
-						android:layout_marginStart="12dp"
+						android:layout_height="60dp"
+						android:layout_margin="2dp"
 						android:layout_weight="1"
-						android:orientation="vertical">
+						android:background="@drawable/menu_zeile"
+						android:gravity="center"
+						android:orientation="vertical"
+						android:padding="3dp">
+
+						<ImageView
+							android:layout_width="24dp"
+							android:layout_height="24dp"
+							android:importantForAccessibility="no"
+							android:src="@drawable/ic_adjustments_horizontal"
+							android:tint="@color/menu_schrift" />
 
 						<TextView
 							android:layout_width="match_parent"
 							android:layout_height="wrap_content"
-							android:maxLines="1"
-							android:text="@string/menu_hinweise"
-							android:textColor="@color/menu_schrift"
-							android:textSize="16sp"
-							android:textStyle="bold" />
-
-						<TextView
-							android:id="@+id/menu_hinweise_stand"
-							android:layout_width="match_parent"
-							android:layout_height="wrap_content"
-							android:ellipsize="end"
-							android:maxLines="1"
-							android:textColor="@color/menu_nebentext"
-							android:textSize="12sp" />
-					</LinearLayout>
-
-					<ImageView
-						android:layout_width="20dp"
-						android:layout_height="20dp"
-						android:importantForAccessibility="no"
-						android:src="@drawable/ic_chevron_right"
-			android:tint="@color/menu_schrift" />
-				</LinearLayout>
-
-				<LinearLayout
-					android:id="@+id/menu_gruppe"
-					android:layout_width="match_parent"
-					android:layout_height="60dp"
-					android:layout_marginBottom="6dp"
-					android:background="@drawable/menu_zeile"
-					android:gravity="center_vertical"
-					android:orientation="horizontal"
-					android:paddingEnd="8dp"
-					android:paddingStart="12dp">
-
-					<ImageView
-						android:layout_width="26dp"
-						android:layout_height="26dp"
-						android:importantForAccessibility="no"
-						android:src="@drawable/ic_message_circle"
-			android:tint="@color/menu_schrift" />
-
-					<LinearLayout
-						android:layout_width="0dp"
-						android:layout_height="wrap_content"
-						android:layout_marginStart="12dp"
-						android:layout_weight="1"
-						android:orientation="vertical">
-
-						<TextView
-							android:layout_width="match_parent"
-							android:layout_height="wrap_content"
-							android:maxLines="1"
-							android:text="@string/menu_gruppe"
-							android:textColor="@color/menu_schrift"
-							android:textSize="16sp"
-							android:textStyle="bold" />
-
-						<TextView
-							android:id="@+id/menu_gruppe_stand"
-							android:layout_width="match_parent"
-							android:layout_height="wrap_content"
-							android:ellipsize="end"
-							android:maxLines="1"
-							android:textColor="@color/menu_nebentext"
-							android:textSize="12sp" />
-					</LinearLayout>
-
-					<ImageView
-						android:layout_width="20dp"
-						android:layout_height="20dp"
-						android:importantForAccessibility="no"
-						android:src="@drawable/ic_chevron_right"
-			android:tint="@color/menu_schrift" />
-				</LinearLayout>
-
-				<LinearLayout
-					android:id="@+id/menu_spotify"
-					android:layout_width="match_parent"
-					android:layout_height="60dp"
-					android:layout_marginBottom="6dp"
-					android:background="@drawable/menu_zeile"
-					android:gravity="center_vertical"
-					android:orientation="horizontal"
-					android:paddingEnd="8dp"
-					android:paddingStart="12dp">
-
-					<ImageView
-						android:layout_width="26dp"
-						android:layout_height="26dp"
-						android:importantForAccessibility="no"
-						android:src="@drawable/ic_music"
-			android:tint="@color/menu_schrift" />
-
-					<LinearLayout
-						android:layout_width="0dp"
-						android:layout_height="wrap_content"
-						android:layout_marginStart="12dp"
-						android:layout_weight="1"
-						android:orientation="vertical">
-
-						<TextView
-							android:layout_width="match_parent"
-							android:layout_height="wrap_content"
-							android:maxLines="1"
-							android:text="@string/menu_spotify"
-							android:textColor="@color/menu_schrift"
-							android:textSize="16sp"
-							android:textStyle="bold" />
-
-						<TextView
-							android:id="@+id/menu_spotify_stand"
-							android:layout_width="match_parent"
-							android:layout_height="wrap_content"
-							android:ellipsize="end"
-							android:maxLines="1"
-							android:textColor="@color/menu_nebentext"
-							android:textSize="12sp" />
-					</LinearLayout>
-
-					<ImageView
-						android:layout_width="20dp"
-						android:layout_height="20dp"
-						android:importantForAccessibility="no"
-						android:src="@drawable/ic_chevron_right"
-			android:tint="@color/menu_schrift" />
-				</LinearLayout>
-
-				<LinearLayout
-					android:id="@+id/menu_schnell"
-					android:layout_width="match_parent"
-					android:layout_height="60dp"
-					android:layout_marginBottom="6dp"
-					android:background="@drawable/menu_zeile"
-					android:gravity="center_vertical"
-					android:orientation="horizontal"
-					android:paddingEnd="8dp"
-					android:paddingStart="12dp">
-
-					<ImageView
-						android:layout_width="26dp"
-						android:layout_height="26dp"
-						android:importantForAccessibility="no"
-						android:src="@drawable/ic_adjustments_horizontal"
-			android:tint="@color/menu_schrift" />
-
-					<LinearLayout
-						android:layout_width="0dp"
-						android:layout_height="wrap_content"
-						android:layout_marginStart="12dp"
-						android:layout_weight="1"
-						android:orientation="vertical">
-
-						<TextView
-							android:layout_width="match_parent"
-							android:layout_height="wrap_content"
-							android:maxLines="1"
+							android:layout_marginTop="2dp"
+							android:gravity="center"
+							android:includeFontPadding="false"
+							android:maxLines="2"
 							android:text="@string/menu_schnell"
 							android:textColor="@color/menu_schrift"
-							android:textSize="16sp"
+							android:textSize="11sp"
 							android:textStyle="bold" />
-
-						<TextView
-							android:id="@+id/menu_schnell_stand"
-							android:layout_width="match_parent"
-							android:layout_height="wrap_content"
-							android:ellipsize="end"
-							android:maxLines="1"
-							android:textColor="@color/menu_nebentext"
-							android:textSize="12sp" />
 					</LinearLayout>
-
-					<ImageView
-						android:layout_width="20dp"
-						android:layout_height="20dp"
-						android:importantForAccessibility="no"
-						android:src="@drawable/ic_chevron_right"
-			android:tint="@color/menu_schrift" />
 				</LinearLayout>
 
-				<LinearLayout
-					android:id="@+id/menu_sensoren"
+				<TextView
 					android:layout_width="match_parent"
-					android:layout_height="60dp"
-					android:layout_marginBottom="6dp"
-					android:background="@drawable/menu_zeile"
-					android:gravity="center_vertical"
-					android:orientation="horizontal"
-					android:paddingEnd="8dp"
-					android:paddingStart="12dp">
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="2dp"
+					android:layout_marginStart="4dp"
+					android:layout_marginTop="6dp"
+					android:text="@string/gruppe_hinweise"
+					android:textColor="@color/menu_gruppe"
+					android:textSize="13sp"
+					android:textStyle="bold" />
 
-					<ImageView
-						android:layout_width="26dp"
-						android:layout_height="26dp"
-						android:importantForAccessibility="no"
-						android:src="@drawable/ic_access_point"
-			android:tint="@color/menu_schrift" />
+				<LinearLayout
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:baselineAligned="false"
+					android:orientation="horizontal">
 
 					<LinearLayout
+						android:id="@+id/menu_wetter"
 						android:layout_width="0dp"
-						android:layout_height="wrap_content"
-						android:layout_marginStart="12dp"
+						android:layout_height="60dp"
+						android:layout_margin="2dp"
 						android:layout_weight="1"
-						android:orientation="vertical">
+						android:background="@drawable/menu_zeile"
+						android:gravity="center"
+						android:orientation="vertical"
+						android:padding="3dp">
+
+						<ImageView
+							android:layout_width="24dp"
+							android:layout_height="24dp"
+							android:importantForAccessibility="no"
+							android:src="@drawable/ic_cloud_rain"
+							android:tint="@color/menu_schrift" />
 
 						<TextView
 							android:layout_width="match_parent"
 							android:layout_height="wrap_content"
-							android:maxLines="1"
+							android:layout_marginTop="2dp"
+							android:gravity="center"
+							android:includeFontPadding="false"
+							android:maxLines="2"
+							android:text="@string/menu_wetter"
+							android:textColor="@color/menu_schrift"
+							android:textSize="11sp"
+							android:textStyle="bold" />
+					</LinearLayout>
+
+					<LinearLayout
+						android:id="@+id/menu_hinweise"
+						android:layout_width="0dp"
+						android:layout_height="60dp"
+						android:layout_margin="2dp"
+						android:layout_weight="1"
+						android:background="@drawable/menu_zeile"
+						android:gravity="center"
+						android:orientation="vertical"
+						android:padding="3dp">
+
+						<ImageView
+							android:layout_width="24dp"
+							android:layout_height="24dp"
+							android:importantForAccessibility="no"
+							android:src="@drawable/ic_bell"
+							android:tint="@color/menu_schrift" />
+
+						<TextView
+							android:layout_width="match_parent"
+							android:layout_height="wrap_content"
+							android:layout_marginTop="2dp"
+							android:gravity="center"
+							android:includeFontPadding="false"
+							android:maxLines="2"
+							android:text="@string/menu_hinweise"
+							android:textColor="@color/menu_schrift"
+							android:textSize="11sp"
+							android:textStyle="bold" />
+					</LinearLayout>
+
+					<LinearLayout
+						android:id="@+id/menu_reifen"
+						android:layout_width="0dp"
+						android:layout_height="60dp"
+						android:layout_margin="2dp"
+						android:layout_weight="1"
+						android:background="@drawable/menu_zeile"
+						android:gravity="center"
+						android:orientation="vertical"
+						android:padding="3dp">
+
+						<ImageView
+							android:layout_width="24dp"
+							android:layout_height="24dp"
+							android:importantForAccessibility="no"
+							android:src="@drawable/ic_bike"
+							android:tint="@color/menu_schrift" />
+
+						<TextView
+							android:layout_width="match_parent"
+							android:layout_height="wrap_content"
+							android:layout_marginTop="2dp"
+							android:gravity="center"
+							android:includeFontPadding="false"
+							android:maxLines="2"
+							android:text="@string/menu_reifen"
+							android:textColor="@color/menu_schrift"
+							android:textSize="11sp"
+							android:textStyle="bold" />
+					</LinearLayout>
+				</LinearLayout>
+
+				<TextView
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="2dp"
+					android:layout_marginStart="4dp"
+					android:layout_marginTop="6dp"
+					android:text="@string/gruppe_verbindungen"
+					android:textColor="@color/menu_gruppe"
+					android:textSize="13sp"
+					android:textStyle="bold" />
+
+				<LinearLayout
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:baselineAligned="false"
+					android:orientation="horizontal">
+
+					<LinearLayout
+						android:id="@+id/menu_gruppe"
+						android:layout_width="0dp"
+						android:layout_height="60dp"
+						android:layout_margin="2dp"
+						android:layout_weight="1"
+						android:background="@drawable/menu_zeile"
+						android:gravity="center"
+						android:orientation="vertical"
+						android:padding="3dp">
+
+						<ImageView
+							android:layout_width="24dp"
+							android:layout_height="24dp"
+							android:importantForAccessibility="no"
+							android:src="@drawable/ic_message_circle"
+							android:tint="@color/menu_schrift" />
+
+						<TextView
+							android:layout_width="match_parent"
+							android:layout_height="wrap_content"
+							android:layout_marginTop="2dp"
+							android:gravity="center"
+							android:includeFontPadding="false"
+							android:maxLines="2"
+							android:text="@string/menu_gruppe"
+							android:textColor="@color/menu_schrift"
+							android:textSize="11sp"
+							android:textStyle="bold" />
+					</LinearLayout>
+
+					<LinearLayout
+						android:id="@+id/menu_spotify"
+						android:layout_width="0dp"
+						android:layout_height="60dp"
+						android:layout_margin="2dp"
+						android:layout_weight="1"
+						android:background="@drawable/menu_zeile"
+						android:gravity="center"
+						android:orientation="vertical"
+						android:padding="3dp">
+
+						<ImageView
+							android:layout_width="24dp"
+							android:layout_height="24dp"
+							android:importantForAccessibility="no"
+							android:src="@drawable/ic_music"
+							android:tint="@color/menu_schrift" />
+
+						<TextView
+							android:layout_width="match_parent"
+							android:layout_height="wrap_content"
+							android:layout_marginTop="2dp"
+							android:gravity="center"
+							android:includeFontPadding="false"
+							android:maxLines="2"
+							android:text="@string/menu_spotify"
+							android:textColor="@color/menu_schrift"
+							android:textSize="11sp"
+							android:textStyle="bold" />
+					</LinearLayout>
+
+					<LinearLayout
+						android:id="@+id/menu_sensoren"
+						android:layout_width="0dp"
+						android:layout_height="60dp"
+						android:layout_margin="2dp"
+						android:layout_weight="1"
+						android:background="@drawable/menu_zeile"
+						android:gravity="center"
+						android:orientation="vertical"
+						android:padding="3dp">
+
+						<ImageView
+							android:layout_width="24dp"
+							android:layout_height="24dp"
+							android:importantForAccessibility="no"
+							android:src="@drawable/ic_access_point"
+							android:tint="@color/menu_schrift" />
+
+						<TextView
+							android:layout_width="match_parent"
+							android:layout_height="wrap_content"
+							android:layout_marginTop="2dp"
+							android:gravity="center"
+							android:includeFontPadding="false"
+							android:maxLines="2"
 							android:text="@string/menu_sensoren"
 							android:textColor="@color/menu_schrift"
-							android:textSize="16sp"
+							android:textSize="11sp"
 							android:textStyle="bold" />
-
-						<TextView
-							android:id="@+id/menu_sensoren_stand"
-							android:layout_width="match_parent"
-							android:layout_height="wrap_content"
-							android:ellipsize="end"
-							android:maxLines="1"
-							android:textColor="@color/menu_nebentext"
-							android:textSize="12sp" />
 					</LinearLayout>
-
-					<ImageView
-						android:layout_width="20dp"
-						android:layout_height="20dp"
-						android:importantForAccessibility="no"
-						android:src="@drawable/ic_chevron_right"
-			android:tint="@color/menu_schrift" />
 				</LinearLayout>
 
-				<LinearLayout
-					android:id="@+id/menu_info"
+				<TextView
 					android:layout_width="match_parent"
-					android:layout_height="60dp"
-					android:layout_marginBottom="6dp"
-					android:background="@drawable/menu_zeile"
-					android:gravity="center_vertical"
-					android:orientation="horizontal"
-					android:paddingEnd="8dp"
-					android:paddingStart="12dp">
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="2dp"
+					android:layout_marginStart="4dp"
+					android:layout_marginTop="6dp"
+					android:text="@string/gruppe_app"
+					android:textColor="@color/menu_gruppe"
+					android:textSize="13sp"
+					android:textStyle="bold" />
 
-					<ImageView
-						android:layout_width="26dp"
-						android:layout_height="26dp"
-						android:importantForAccessibility="no"
-						android:src="@drawable/ic_info_circle"
-			android:tint="@color/menu_schrift" />
+				<LinearLayout
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:baselineAligned="false"
+					android:orientation="horizontal">
 
 					<LinearLayout
+						android:id="@+id/menu_info"
 						android:layout_width="0dp"
-						android:layout_height="wrap_content"
-						android:layout_marginStart="12dp"
+						android:layout_height="60dp"
+						android:layout_margin="2dp"
 						android:layout_weight="1"
-						android:orientation="vertical">
+						android:background="@drawable/menu_zeile"
+						android:gravity="center"
+						android:orientation="vertical"
+						android:padding="3dp">
+
+						<ImageView
+							android:layout_width="24dp"
+							android:layout_height="24dp"
+							android:importantForAccessibility="no"
+							android:src="@drawable/ic_info_circle"
+							android:tint="@color/menu_schrift" />
 
 						<TextView
 							android:layout_width="match_parent"
 							android:layout_height="wrap_content"
-							android:maxLines="1"
+							android:layout_marginTop="2dp"
+							android:gravity="center"
+							android:includeFontPadding="false"
+							android:maxLines="2"
 							android:text="@string/menu_info"
 							android:textColor="@color/menu_schrift"
-							android:textSize="16sp"
+							android:textSize="11sp"
 							android:textStyle="bold" />
-
-						<TextView
-							android:id="@+id/menu_info_stand"
-							android:layout_width="match_parent"
-							android:layout_height="wrap_content"
-							android:ellipsize="end"
-							android:maxLines="1"
-							android:textColor="@color/menu_nebentext"
-							android:textSize="12sp" />
 					</LinearLayout>
 
-					<ImageView
-						android:layout_width="20dp"
-						android:layout_height="20dp"
-						android:importantForAccessibility="no"
-						android:src="@drawable/ic_chevron_right"
-			android:tint="@color/menu_schrift" />
+					<TextView
+						android:layout_width="0dp"
+						android:layout_height="60dp"
+						android:layout_margin="2dp"
+						android:layout_weight="1" />
+
+					<TextView
+						android:layout_width="0dp"
+						android:layout_height="60dp"
+						android:layout_margin="2dp"
+						android:layout_weight="1" />
 				</LinearLayout>
 			</LinearLayout>
 

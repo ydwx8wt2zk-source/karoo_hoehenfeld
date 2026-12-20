@@ -1,7 +1,7 @@
 /*
  * Datei: Maler.kt
- * Version: 1.3.0
- * Geändert: 20.12.2026 16:35
+ * Version: 1.4.0
+ * Geändert: 20.12.2026 16:48
  */
 package de.fulland.hoehenfeld
 
@@ -77,8 +77,8 @@ object Farbstil {
 	}
 
 	// Zarter Farbton einer Fläche. Gerundet auf Werte, die auch im kleinen Bildformat exakt gleich aussehen.
-	fun zart(farbe: Int, nacht: Boolean): Int {
-		val anteil = if (nacht) 0.2f else 0.14f
+	fun zart(farbe: Int, nacht: Boolean, kraft: Float = 1f): Int {
+		val anteil = (if (nacht) 0.2f else 0.14f) * kraft
 		val grund = grund(nacht)
 		fun misch(a: Int, b: Int) = (a * anteil + b * (1 - anteil)).roundToInt()
 		return genau(Color.rgb(misch(Color.red(farbe), Color.red(grund)), misch(Color.green(farbe), Color.green(grund)), misch(Color.blue(farbe), Color.blue(grund))))

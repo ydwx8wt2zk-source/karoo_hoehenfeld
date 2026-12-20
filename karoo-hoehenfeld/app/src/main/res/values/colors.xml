@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: colors.xml
-	Version: 1.8.0
-	Geändert: 20.12.2026 16:35
+	Version: 1.9.0
+	Geändert: 20.12.2026 16:48
 -->
 <resources>
 	<color name="field_muted">#FF5A5A5A</color>
@@ -19,6 +19,7 @@
 	<color name="menu_flaeche">#1F2326</color>
 	<color name="menu_an">#12351F</color>
 	<color name="menu_gruen">#008A3A</color>
+	<color name="menu_gruppe">#8FC1FF</color>
 	<color name="menu_aktiv">#39424A</color>
 	<color name="menu_knopf_gedrueckt">#174A94</color>
 	<color name="menu_schrift">#FFFFFF</color>

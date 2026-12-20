@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.25.0
- * Geändert: 20.12.2026 16:35
+ * Version: 1.26.0
+ * Geändert: 20.12.2026 16:48
  */
 package de.fulland.hoehenfeld
 
@@ -46,7 +46,7 @@ class MainActivity : Activity() {
 	override fun onCreate(savedInstanceState: Bundle?) {
 		super.onCreate(savedInstanceState)
 		setContentView(R.layout.activity_main)
-		for (eintrag in Menuseite.entries) findViewById<View>(eintrag.zeile).setOnClickListener { oeffnen(eintrag) }
+		for (eintrag in Menuseite.entries) findViewById<View>(eintrag.kachel).setOnClickListener { oeffnen(eintrag) }
 		findViewById<View>(R.id.menu_kopf).setOnClickListener { if (seite != null) oeffnen(null) }
 		findViewById<TextView>(R.id.info_version).text = getString(R.string.info_version, packageManager.getPackageInfo(packageName, 0).versionName)
 
@@ -134,34 +134,12 @@ class MainActivity : Activity() {
 		findViewById<View>(R.id.menu_rolle).scrollTo(0, 0)
 		// Sonst bliebe die Tastatur der Mitfahrer-Seite stehen
 		currentFocus?.let { (getSystemService(INPUT_METHOD_SERVICE) as InputMethodManager).hideSoftInputFromWindow(it.windowToken, 0) }
-		zusammenfassen()
+		markieren()
 	}
 
-	// Zweite Zeile im Menü, damit die wichtigsten Einstellungen ohne Öffnen zu sehen sind
-	private fun zusammenfassen() {
-		fun anAus(an: Boolean, name: String): String? = name.takeIf { an }
-		fun liste(vararg teile: String?): String = teile.filterNotNull().joinToString(", ").ifEmpty { "Alles aus" }
-		for (eintrag in Menuseite.entries) {
-			findViewById<TextView>(eintrag.stand).text = when (eintrag) {
-				Menuseite.HAUPTSEITE -> "${Einstellungen.darstellung(this).text}, Watt über ${Einstellungen.wattSekunden(this)} s"
-				Menuseite.ZONEN -> Ftpspeicher.offen(this)?.let { "Neue Schätzung: FTP ${it.ftp} W" } ?: "Max. ${pulswert()}, FTP ${ftpwert()}"
-				Menuseite.VERPFLEGUNG -> {
-					val trinken = Einstellungen.trinkMinuten(this)
-					val essen = if (Einstellungen.nachEnergie(this)) "${Einstellungen.essZiel(this)} kcal" else "${Einstellungen.essMinuten(this)} min"
-					"${if (trinken == 0) "Trinken aus" else "Alle $trinken min"}, ${if (Einstellungen.essMinuten(this) == 0) "Essen aus" else essen}"
-				}
-				Menuseite.WETTER -> liste(anAus(Einstellungen.wetterbericht(this), "Bericht"), anAus(Einstellungen.regenwarnung(this), "Regenwarnung"))
-				Menuseite.HALTE -> "${getString(R.string.halte_meter, Einstellungen.halteAbstand(this))} abseits, ${getString(R.string.halte_kilometer, Einstellungen.halteUmkreis(this))} rund"
-				Menuseite.REIFEN -> "Vorn ${reifenziel(Reifen.VORN)}, hinten ${reifenziel(Reifen.HINTEN)}"
-				Menuseite.RADAR -> "Rot ${getString(R.string.radar_rot, Einstellungen.radarGrenze(this))}"
-				Menuseite.HINWEISE -> liste(anAus(Einstellungen.abbiegeton(this), "Abbiegen"), anAus(Einstellungen.bergwarnung(this), "Berg"), anAus(Einstellungen.trennhinweis(this), "Verbindung"))
-				Menuseite.GRUPPE -> if (Gruppeneinstellung.eingerichtet(this)) "${Gruppeneinstellung.name(this)}, Gruppe ${Gruppeneinstellung.code(this)}" else "Nicht eingerichtet"
-				Menuseite.SPOTIFY -> if (SpotifyZugang.angemeldet(this)) "Angemeldet" else "Nicht angemeldet"
-				Menuseite.SCHNELL -> "Zuhause ${if (Einstellungen.zuhause(this) == null) "fehlt" else "gesetzt"}, Regensperre ${if (Regensperre.erlaubt(this)) "erlaubt" else "nicht erlaubt"}"
-				Menuseite.SENSOREN -> "Verbindungen prüfen"
-				Menuseite.INFO -> "Version und Hilfe"
-			}
-		}
+	// Wartet eine neue FTP-Schätzung, leuchtet die Kachel grün
+	private fun markieren() {
+		findViewById<View>(R.id.menu_zonen).setBackgroundResource(if (Ftpspeicher.offen(this) == null) R.drawable.menu_zeile else R.drawable.menu_knopf_gruen)
 	}
 
 	override fun onNewIntent(intent: Intent) {
@@ -422,7 +400,7 @@ class MainActivity : Activity() {
 		val angemeldet = SpotifyZugang.angemeldet(this)
 		spotifyStand(getString(if (angemeldet) R.string.spotify_an else R.string.spotify_aus))
 		findViewById<Button>(R.id.spotify_knopf).setText(if (angemeldet) R.string.spotify_abmelden else R.string.spotify_anmelden)
-		zusammenfassen()
+		markieren()
 	}
 
 	private fun minuten(id: Int, wert: Int) {

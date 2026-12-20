@@ -1,7 +1,7 @@
 /*
  * Datei: FarbAnsicht.kt
- * Version: 1.3.0
- * Geändert: 20.12.2026 15:58
+ * Version: 1.4.0
+ * Geändert: 20.12.2026 16:48
  */
 package de.fulland.hoehenfeld
 
@@ -21,13 +21,16 @@ import kotlin.math.min
 import kotlin.math.roundToInt
 import kotlin.math.sin
 
-// Farbige Hauptseite: Watt und Puls färben sich nach Zone, bei Verkehr von hinten wird die untere Leiste zur Straße. Gelb ist langsam, rot ist schnell.
+// Farbige Hauptseite: Watt und Puls färben sich ab der Schwelle, bei Verkehr von hinten wird die untere Leiste zur Straße. Gelb ist langsam, rot ist schnell.
 // Einfarbige Teile sind Masken, damit die Übertragung zum Karoo klein bleibt.
 object FarbAnsicht {
 	private const val BASIS_BREITE = 480f
 	private const val BASIS_HOEHE = 726f
 	private const val START = 150f
 	private const val BOGEN = 240f
+
+	// Die vierte Zone heißt bei Puls und Leistung Schwelle
+	private const val SCHWELLENZONE = 3
 	private val REGEN = listOf(Color.rgb(0xA9, 0xD1, 0xFF), Color.rgb(0x3D, 0x8B, 0xFF), Color.rgb(0x0F, 0x2F, 0x9E))
 
 	// Deckkraft in den Masken
@@ -210,13 +213,15 @@ object FarbAnsicht {
 		val lage = if (weg) null else Zonen.lage(wert, zonen, unten)
 		val anzahl = zonen.size.takeIf { it > 0 } ?: 5
 		fun farbe(zone: Int): Int = Farbstil.zone(zone, anzahl)
-		val grund = if (lage == null) Farbstil.genau(Farbstil.band(nacht)) else Farbstil.zart(farbe(lage.zone), nacht)
+		// Unterhalb der Schwelle bleibt das Feld ruhig, nur die aktuelle Zone hat Farbe
+		val laut = lage != null && lage.zone >= SCHWELLENZONE
+		val grund = if (weg) Farbstil.genau(Farbstil.band(nacht)) else if (laut) Farbstil.zart(farbe(lage!!.zone), nacht, 2f) else Farbstil.grund(nacht)
 		setInt(flaeche, "setBackgroundColor", grund)
 		val neben = Farbstil.neben(nacht)
 		setImageViewBitmap(bild, with(maler) {
 			bild(196f, 152f, grund) {
 				kasten(this, 0f, 0f, 196f, 2f, Farbstil.linie(nacht))
-				symbol(this, symbol, 25f, 25f, 32f, lage?.let { farbe(it.zone) } ?: neben)
+				symbol(this, symbol, 25f, 25f, 32f, if (laut) farbe(lage!!.zone) else SeitenFarben.grau(nacht))
 				translate(8f, 16f)
 				if (weg) {
 					symbol(this, R.drawable.ic_access_point_off, 90f, 82f, 62f, if (getrennt) SeitenFarben.getrennt(nacht) else SeitenFarben.grau(nacht))
@@ -228,8 +233,8 @@ object FarbAnsicht {
 				for (zone in 0 until anzahl) {
 					val aktiv = zone == lage?.zone
 					val radius = if (aktiv) 79f else 76f
-					paint.color = farbe(zone)
-					paint.alpha = if (aktiv) 0xFF else if (nacht) 0x70 else 0x66
+					paint.color = if (aktiv || laut) farbe(zone) else Farbstil.leer(nacht)
+					paint.alpha = if (aktiv || !laut) 0xFF else if (nacht) 0x80 else 0x70
 					paint.strokeWidth = if (aktiv) 20f else 12f
 					drawArc(RectF(90f - radius, mitteY - radius, 90f + radius, mitteY + radius), START + zone * stueck + 1.5f, stueck - 3f, false, paint)
 				}
@@ -382,21 +387,21 @@ object FarbAnsicht {
 		setInt(R.id.f_pause, "setBackgroundColor", grund)
 		symbol(R.id.f_pause_icon, if (pause?.essen != true) R.drawable.ic_bottle else if (pause.energie) R.drawable.ic_flame else R.drawable.ic_apple, farbe?.let { vorn } ?: neben)
 		with(maler) {
-			maske(R.id.f_pause_text, maske(128f, 44f) { wort(this, pause?.text ?: Format.LEER, 2f, 35f, 36f, VOLL, maxBreite = 124f, lage = Paint.Align.LEFT) }, vorn)
-			setImageViewBitmap(R.id.f_pause_balken, bild(174f, 52f, grund) {
+			maske(R.id.f_pause_text, maske(146f, 44f) { wort(this, pause?.text ?: Format.LEER, 3f, 38f, 46f, VOLL, maxBreite = 136f, lage = Paint.Align.LEFT) }, vorn)
+			setImageViewBitmap(R.id.f_pause_balken, bild(196f, 52f, grund) {
 				if (pause != null && (pause.faellig || pause.quittiert)) {
-					wort(this, pause.titel, 87f, 36f, 28f, vorn, maxBreite = 164f)
+					wort(this, pause.titel, 98f, 36f, 30f, vorn, maxBreite = 184f)
 					return@bild
 				}
 				// Läuft bis zur nächsten Pause leer
 				val minuten = if (pause?.trinken == true) Einstellungen.trinkMinuten(context) else Einstellungen.essMinuten(context)
-				kasten(this, 12f, 1f, 150f, 9f, if (farbe == null) Farbstil.leer(nacht) else Color.argb(0x40, 0, 0, 0), 4.5f)
-				pause?.let { kasten(this, 12f, 1f, (150f * it.sekunden / (minuten.coerceAtLeast(1) * 60f)).coerceIn(9f, 150f), 9f, if (farbe == null) Farbstil.blau(nacht) else vorn, 4.5f) }
+				kasten(this, 14f, 2f, 168f, 9f, if (farbe == null) Farbstil.leer(nacht) else Color.argb(0x40, 0, 0, 0), 4.5f)
+				pause?.let { kasten(this, 14f, 2f, (168f * it.sekunden / (minuten.coerceAtLeast(1) * 60f)).coerceIn(9f, 168f), 9f, if (farbe == null) Farbstil.blau(nacht) else vorn, 4.5f) }
 				// Verbrauch der ganzen Fahrt
 				symbol(this, R.drawable.ic_flame, 28f, 30f, 25f, if (farbe == null) neben else vorn)
 				val kcal = w.kalorien?.toString() ?: Format.LEER
 				wort(this, kcal, 48f, 40f, 27f, vorn, lage = Paint.Align.LEFT)
-				if (w.kalorien != null) wort(this, "kcal", 53f + breite(kcal, 27f), 40f, 20f, vorn, maxBreite = 116f - breite(kcal, 27f), lage = Paint.Align.LEFT)
+				if (w.kalorien != null) wort(this, "kcal", 53f + breite(kcal, 27f), 40f, 20f, vorn, maxBreite = 138f - breite(kcal, 27f), lage = Paint.Align.LEFT)
 			})
 
 			setInt(R.id.f_linie_links, "setBackgroundColor", Farbstil.linie(nacht))
@@ -405,22 +410,22 @@ object FarbAnsicht {
 			val ohneGang = Bereich.SCHALTUNG in w.getrennt || Bereich.SCHALTUNG in w.aus
 			val gang = w.gang?.roundToInt()?.takeIf { it > 0 && !ohneGang }
 			symbol(R.id.f_gang_icon, R.drawable.ic_settings, neben)
-			maske(R.id.f_gang_text, maske(60f, 44f) { wort(this, gang?.toString() ?: Format.LEER, 2f, 35f, 36f, VOLL, maxBreite = 56f, lage = Paint.Align.LEFT) }, schrift)
-			setImageViewBitmap(R.id.f_gang_bild, bild(142f, 38f, Farbstil.genau(Farbstil.band(nacht))) {
+			maske(R.id.f_gang_text, maske(74f, 46f) { wort(this, gang?.toString() ?: Format.LEER, 4f, 41f, 50f, VOLL, maxBreite = 68f, lage = Paint.Align.LEFT) }, schrift)
+			setImageViewBitmap(R.id.f_gang_bild, bild(176f, 44f, Farbstil.genau(Farbstil.band(nacht))) {
 				// Die Kassette, links das größte Ritzel
 				val anzahl = w.gangMax?.roundToInt()?.takeIf { it in 2..20 && !ohneGang } ?: return@bild
-				val abstand = 128f / anzahl
+				val abstand = 160f / anzahl
 				for (nummer in 1..anzahl) {
-					val hoch = 12f + 22f * (anzahl - nummer) / (anzahl - 1)
-					kasten(this, 8f + (nummer - 1) * abstand, 36f - hoch, abstand * 0.72f, hoch, if (nummer == gang) Farbstil.gut(nacht) else if (nacht) Color.rgb(0x4A, 0x4A, 0x4A) else Color.rgb(0xC6, 0xC6, 0xC6), 2f)
+					val hoch = 13f + 21f * (anzahl - nummer) / (anzahl - 1)
+					kasten(this, 8f + (nummer - 1) * abstand, 38f - hoch, abstand * 0.72f, hoch, if (nummer == gang) Farbstil.gut(nacht) else if (nacht) Color.rgb(0x4A, 0x4A, 0x4A) else Color.rgb(0xC6, 0xC6, 0xC6), 2f)
 				}
 			})
 		}
-		akku(R.id.f_axs_akku, w, Bereich.SCHALTUNG, w.axsSchwaechstes?.stufe, nacht)
-
-		val radarWeg = Bereich.RADAR_LICHT in w.getrennt || Bereich.RADAR_LICHT in w.aus
-		symbol(R.id.f_radar_icon, R.drawable.ic_radar, if (radarWeg) SeitenFarben.grau(nacht) else Farbstil.gut(nacht))
-		akku(R.id.f_radar_akku, w, Bereich.RADAR_LICHT, w.radarAkku, nacht)
+		// Akkus erscheinen erst, wenn sie schwach sind oder die Verbindung fehlt
+		warnung(R.id.f_axs_akku, w, Bereich.SCHALTUNG, w.axsSchwaechstes?.stufe, nacht)
+		val radar = warnung(R.id.f_radar_akku, w, Bereich.RADAR_LICHT, w.radarAkku, nacht)
+		setViewVisibility(R.id.f_radar, if (radar) View.VISIBLE else View.GONE)
+		setInt(R.id.f_radar_icon, "setColorFilter", neben)
 		val licht = instrumente.licht
 		val an = w.lichtAn == true && licht != null
 		setInt(R.id.f_licht_kachel, "setColorFilter", if (an) Farbstil.ORANGE else if (nacht) Color.rgb(0x33, 0x33, 0x33) else Color.rgb(0xDA, 0xDD, 0xE0))
@@ -435,13 +440,22 @@ object FarbAnsicht {
 		Lichtstufe.AUS -> "Aus"
 	}
 
-	private fun RemoteViews.akku(id: Int, w: SeitenWerte, bereich: Bereich, stufe: Akkustufe?, nacht: Boolean) {
+	// Orange oder rote Fläche mit dem Akku, zurück kommt, ob etwas zu sehen ist
+	private fun RemoteViews.warnung(id: Int, w: SeitenWerte, bereich: Bereich, stufe: Akkustufe?, nacht: Boolean): Boolean {
 		val getrennt = bereich in w.getrennt
-		if (getrennt || bereich in w.aus) {
-			symbol(id, R.drawable.ic_access_point_off, if (getrennt) SeitenFarben.getrennt(nacht) else SeitenFarben.grau(nacht))
-		} else {
-			symbol(id, stufe?.symbol ?: R.drawable.ic_akku_0, if (stufe == null) SeitenFarben.grau(nacht) else SeitenFarben.akkuSymbol(stufe, nacht))
+		val flaeche = when {
+			getrennt -> Farbstil.ROT
+			// Nicht verbunden bleibt sichtbar, sonst fährt man ohne Radar und merkt es nicht
+			bereich in w.aus -> Color.TRANSPARENT
+			stufe == Akkustufe.LEER -> Farbstil.ROT
+			stufe == Akkustufe.TIEF -> Farbstil.ORANGE
+			else -> null
 		}
+		setViewVisibility(id, if (flaeche == null) View.GONE else View.VISIBLE)
+		if (flaeche == null) return false
+		setInt(id, "setBackgroundColor", flaeche)
+		symbol(id, if (getrennt || bereich in w.aus) R.drawable.ic_access_point_off else stufe?.symbol ?: R.drawable.ic_akku_0, if (flaeche == Color.TRANSPARENT) SeitenFarben.grau(nacht) else Farbstil.auf(flaeche))
+		return true
 	}
 
 	private fun RemoteViews.menue(context: Context, instrumente: Instrumente, nacht: Boolean, faktor: Float, klicks: Map<Lichtaktion, PendingIntent>?) {

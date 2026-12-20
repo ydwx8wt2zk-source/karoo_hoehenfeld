@@ -1,7 +1,7 @@
 /*
  * Datei: MenuTest.kt
- * Version: 1.6.0
- * Geändert: 20.12.2026 16:35
+ * Version: 1.7.0
+ * Geändert: 20.12.2026 16:48
  */
 package de.fulland.hoehenfeld
 
@@ -51,7 +51,7 @@ class MenuTest {
 		fun titel() = app.findViewById<TextView>(R.id.menu_titel).text.toString()
 		speichern("e0", inhalt)
 		for ((nummer, seite) in Menuseite.entries.withIndex()) {
-			app.findViewById<View>(seite.zeile).performClick()
+			app.findViewById<View>(seite.kachel).performClick()
 			assertEquals(app.getString(seite.titel), titel())
 			assertEquals(View.VISIBLE, app.findViewById<View>(seite.inhalt).visibility)
 			assertEquals(View.GONE, app.findViewById<View>(R.id.seite_menu).visibility)
@@ -106,6 +106,9 @@ class MenuTest {
 		val ziel = Intent(context, MainActivity::class.java).putExtra(Menuseite.SCHLUESSEL, Menuseite.ZONEN.ordinal)
 		val app = Robolectric.buildActivity(MainActivity::class.java, ziel).setup().get()
 		assertEquals("240 W behalten", app.findViewById<TextView>(R.id.ftp_behalten).text.toString())
+		(app.findViewById<View>(R.id.menu_zurueck).parent as View).performClick()
+		speichern("j2", app.findViewById<View>(R.id.menu_kopf).parent as View)
+		app.findViewById<View>(R.id.menu_zonen).performClick()
 		speichern("j1", app.findViewById<View>(R.id.menu_kopf).parent as View)
 		app.findViewById<View>(R.id.ftp_uebernehmen).performClick()
 		assertEquals(neu.ftp, Einstellungen.ftp(app))

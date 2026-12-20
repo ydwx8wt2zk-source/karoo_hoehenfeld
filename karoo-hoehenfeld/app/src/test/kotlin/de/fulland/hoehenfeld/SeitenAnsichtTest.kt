@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
- * Version: 1.38.0
- * Geändert: 20.12.2026 15:58
+ * Version: 1.39.0
+ * Geändert: 20.12.2026 16:48
  */
 package de.fulland.hoehenfeld
 
@@ -547,6 +547,7 @@ class SeitenAnsichtTest {
 		seite("y8", gegen, true, grund.copy(menue = true, licht = Lichtstufe.AN))
 		seite("y9", SeitenWerte(), false, Instrumente(farbig = true))
 		seite("z1", tag.copy(geschwindigkeit = 28.5, restStrecke = null, kadenz = null, getrennt = setOf(Bereich.LEISTUNG, Bereich.SCHALTUNG), aus = setOf(Bereich.PULS, Bereich.RADAR_LICHT), lichtAn = null, pause = Verpflegung.naechste(2_710_000.0, 15, 45)), false, grund.copy(hoehenbild = Hoehenbild(listOf(80, 82, 85, 90, 88), 1f), licht = null))
+		seite("z6", gegen.copy(radarAkku = Akkustufe.TIEF, axsTeile = gegen.axsTeile.map { it.copy(stufe = Akkustufe.LEER) }), false)
 		seite("z5", tag, false, grund.copy(regen = Instrumente.VORSCHAU.regen), abbiegen = Abbiegehinweis.BEISPIEL)
 		seite("z2", tag, false, abbiegen = Abbiegehinweis(R.drawable.ic_flag, 120, 40, 14, ziel = true))
 		val zugriff = SchnellStand(true, gruppe = true, sperrbar = true, wlan = Wlanlage.AN, musikLaeuft = true, musikTitel = "Ein ziemlich langer Titel", licht = Lichtstand(Lichtlage.DA, "STEADY4", listOf("STEADY4"), grund = "dunkel"))
