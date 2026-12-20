@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Datei: menu_schalter.xml
+	Version: 1.0.0
+	Geändert: 20.12.2026 15:30
+-->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+	<item
+		android:drawable="@drawable/menu_flaeche_aktiv"
+		android:state_pressed="true" />
+	<item
+		android:drawable="@drawable/menu_flaeche_an"
+		android:state_checked="true" />
+	<item android:drawable="@drawable/menu_flaeche" />
+</selector>

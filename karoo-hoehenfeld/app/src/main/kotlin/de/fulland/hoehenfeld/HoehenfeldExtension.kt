@@ -1,7 +1,7 @@
 /*
  * Datei: HoehenfeldExtension.kt
- * Version: 1.37.0
- * Geändert: 20.12.2026 15:16
+ * Version: 1.38.0
+ * Geändert: 20.12.2026 15:30
  */
 package de.fulland.hoehenfeld
 
@@ -17,7 +17,7 @@ import io.hammerhead.karooext.models.PlayBeepPattern
 import io.hammerhead.karooext.models.RideState
 import io.hammerhead.karooext.models.StreamState
 
-class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.36.0") {
+class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.37.0") {
 	private val karooSystem by lazy { KarooSystemService(this) }
 
 	private val akkuwarnung by lazy { Akkuwarnung(karooSystem) }
@@ -63,6 +63,7 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.36.0") {
 			Verbindungen.fahrt(zustand)
 			Gruppe.fahrt(zustand)
 			Licht.fahrt(zustand)
+			Radarleiste.fahrt(this, zustand)
 			Fahrtverlauf.fahrt(zustand)
 			wetter.fahrt(zustand)
 			Halte.fahrt(zustand)
@@ -80,9 +81,10 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.36.0") {
 			if (verloren != null && Einstellungen.trennhinweis(this)) {
 				karooSystem.dispatch(InRideAlert("getrennt", R.drawable.ic_access_point_off, "Verbindung weg", verloren, 8_000, R.color.hinweis_rot, R.color.hinweis_schrift))
 			}
-			if (faehrt && Verpflegungsstand.tonFaellig(this, fahrzeit)) {
-				karooSystem.dispatch(TON)
-				Verpflegungsstand.hinweisFaellig(this, fahrzeit)?.let { (pause, text) -> karooSystem.dispatch(hinweis(pause, text)) }
+			val erinnerung = if (faehrt) Verpflegungsstand.erinnern(this, fahrzeit) else null
+			erinnerung?.let { (pause, text) ->
+				if (Einstellungen.erinnerungston(this)) karooSystem.dispatch(TON)
+				karooSystem.dispatch(hinweis(pause, text))
 			}
 		}
 	}
@@ -95,6 +97,7 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.36.0") {
 		Abbiegen.beenden()
 		Gruppe.beenden()
 		Licht.beenden()
+		Radarleiste.beenden()
 		Radarverkehr.beenden()
 		Fahrtverlauf.beenden()
 		wetter.beenden()

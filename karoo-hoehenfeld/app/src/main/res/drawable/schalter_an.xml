@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Datei: schalter_an.xml
+	Version: 1.0.0
+	Geändert: 20.12.2026 15:30
+-->
+<vector
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:width="49dp"
+	android:height="24dp"
+	android:viewportWidth="98"
+	android:viewportHeight="48">
+	<path
+		android:fillColor="#FF00B84A"
+		android:pathData="M25 1.5h48a22.5 22.5 0 0 1 0 45h-48a22.5 22.5 0 0 1 0 -45z" />
+	<path
+		android:fillColor="#FFFFFFFF"
+		android:pathData="M56 24a18 18 0 1 0 36 0a18 18 0 1 0 -36 0" />
+	<path
+		android:fillColor="#FFFFFFFF"
+		android:pathData="M28.8 32.5 27.6 28.5H22L20.8 32.5H17.1L22.6 15.7H27.1L32.6 32.5ZM24.8 19.1H24.7L22.9 25.4H26.7ZM34.7 32.5V19.9H38.3V22H38.4Q38.8 21.1 39.6 20.3Q40.4 19.6 41.9 19.6Q43.9 19.6 44.9 20.9Q45.9 22.2 45.9 24.6V32.5H42.3V24.9Q42.3 23.7 41.9 23.1Q41.5 22.5 40.6 22.5Q40.1 22.5 39.7 22.6Q39.3 22.7 39 22.9Q38.7 23.2 38.5 23.5Q38.3 23.9 38.3 24.3V32.5Z" />
+</vector>

@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.22.0
- * Geändert: 20.12.2026 15:16
+ * Version: 1.23.0
+ * Geändert: 20.12.2026 15:30
  */
 package de.fulland.hoehenfeld
 
@@ -17,9 +17,9 @@ import android.provider.Settings
 import android.view.View
 import android.view.inputmethod.InputMethodManager
 import android.widget.Button
+import android.widget.CompoundButton
 import android.widget.EditText
 import android.widget.SeekBar
-import android.widget.Switch
 import android.widget.TextView
 import io.hammerhead.karooext.KarooSystemService
 import io.hammerhead.karooext.models.OnLocationChanged
@@ -48,6 +48,10 @@ class MainActivity : Activity() {
 		knopf(R.id.essen_minus) { essenAendern(-it) }
 		knopf(R.id.essen_plus) { essenAendern(it) }
 		schalter(R.id.essen_energie, Einstellungen.nachEnergie(this)) { Einstellungen.nachEnergieSetzen(this, it) }
+		knopf(R.id.erinnerung_minus) { Einstellungen.erinnerungAendern(this, -1) }
+		knopf(R.id.erinnerung_plus) { Einstellungen.erinnerungAendern(this, 1) }
+		schalter(R.id.erinnerung_ton, Einstellungen.erinnerungston(this)) { Einstellungen.erinnerungstonSetzen(this, it) }
+		schalter(R.id.radar_ueberall, Einstellungen.radarUeberall(this)) { Einstellungen.radarUeberallSetzen(this, it) }
 		schalter(R.id.bergwarnung, Einstellungen.bergwarnung(this)) { Einstellungen.bergwarnungSetzen(this, it) }
 		knopf(R.id.wetterdauer_minus) { Einstellungen.wetterdauerAendern(this, -1) }
 		knopf(R.id.wetterdauer_plus) { Einstellungen.wetterdauerAendern(this, 1) }
@@ -72,7 +76,7 @@ class MainActivity : Activity() {
 		schalter(R.id.abbiegeton, Einstellungen.abbiegeton(this)) { Einstellungen.abbiegetonSetzen(this, it) }
 		findViewById<Button>(R.id.spotify_knopf).setOnClickListener { spotify() }
 		findViewById<Button>(R.id.zuhause_knopf).setOnClickListener { zuhause() }
-		findViewById<Button>(R.id.sperre_knopf).setOnClickListener { sperreErlauben() }
+		for (id in listOf(R.id.sperre_knopf, R.id.radar_knopf)) findViewById<Button>(id).setOnClickListener { sperreErlauben() }
 		gruppe()
 		karooSystem.connect()
 		anzeigen()
@@ -140,16 +144,18 @@ class MainActivity : Activity() {
 
 	override fun onResume() {
 		super.onResume()
+		Radarleiste.menueOffen = true
 		sensoren.run()
 		zuhauseAnzeigen()
 		val erlaubt = Regensperre.erlaubt(this)
 		findViewById<TextView>(R.id.sperre_stand).setText(if (erlaubt) R.string.sperre_an else R.string.sperre_aus)
 		findViewById<Button>(R.id.sperre_knopf).visibility = if (erlaubt) View.GONE else View.VISIBLE
-		zusammenfassen()
+		anzeigen()
 	}
 
 	override fun onPause() {
 		uhr.removeCallbacks(sensoren)
+		Radarleiste.menueOffen = false
 		super.onPause()
 	}
 
@@ -179,7 +185,7 @@ class MainActivity : Activity() {
 		try {
 			startActivity(Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION, Uri.parse("package:$packageName")))
 		} catch (e: ActivityNotFoundException) {
-			findViewById<TextView>(R.id.sperre_stand).setText(R.string.sperre_fehlt)
+			for (id in listOf(R.id.sperre_stand, R.id.radar_stand)) findViewById<TextView>(id).setText(R.string.sperre_fehlt)
 		}
 	}
 
@@ -312,7 +318,7 @@ class MainActivity : Activity() {
 	}
 
 	private fun schalter(id: Int, an: Boolean, aktion: (Boolean) -> Unit) {
-		val schalter = findViewById<Switch>(id)
+		val schalter = findViewById<CompoundButton>(id)
 		schalter.isChecked = an
 		schalter.setOnCheckedChangeListener { _, neu ->
 			aktion(neu)
@@ -324,6 +330,11 @@ class MainActivity : Activity() {
 		minuten(R.id.trinken_wert, Einstellungen.trinkMinuten(this))
 		minuten(R.id.essen_wert, Einstellungen.essMinuten(this))
 		if (Einstellungen.nachEnergie(this)) findViewById<TextView>(R.id.essen_wert).text = getString(R.string.kalorien, Einstellungen.essZiel(this))
+		val erinnerung = Einstellungen.erinnerung(this)
+		findViewById<TextView>(R.id.erinnerung_wert).text = if (erinnerung == 0) getString(R.string.erinnerung_neu) else getString(R.string.erinnerung_alle, erinnerung)
+		// Der Hinweis auf die Erlaubnis erscheint nur, wenn sie gebraucht wird
+		val fehlt = Einstellungen.radarUeberall(this) && !Regensperre.erlaubt(this)
+		for (id in listOf(R.id.radar_stand, R.id.radar_knopf)) findViewById<View>(id).visibility = if (fehlt) View.VISIBLE else View.GONE
 		findViewById<TextView>(R.id.darstellung_wert).text = Einstellungen.darstellung(this).text
 		findViewById<TextView>(R.id.reifen_vorn_wert).text = reifenziel(Reifen.VORN)
 		findViewById<TextView>(R.id.reifen_hinten_wert).text = reifenziel(Reifen.HINTEN)

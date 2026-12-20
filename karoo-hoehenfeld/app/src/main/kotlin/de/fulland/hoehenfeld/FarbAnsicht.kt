@@ -1,7 +1,7 @@
 /*
  * Datei: FarbAnsicht.kt
- * Version: 1.1.0
- * Geändert: 20.12.2026 15:16
+ * Version: 1.2.0
+ * Geändert: 20.12.2026 15:30
  */
 package de.fulland.hoehenfeld
 
@@ -335,36 +335,11 @@ object FarbAnsicht {
 	// Das Fahrrad ist rechts, die Autos kommen von links. Die Länge entspricht 140 Metern.
 	private fun RemoteViews.strasse(maler: Maler, verkehr: Verkehr) {
 		val auto = verkehr.wichtigstes
-		val farbe = if (auto == null) Farbstil.RADAR_GRUEN else if (auto.schnell) Farbstil.RADAR_ROT else Farbstil.RADAR_GELB
+		val farbe = Radarbild.farbe(verkehr)
 		setInt(R.id.f_strasse_text, "setBackgroundColor", farbe)
 		setViewVisibility(R.id.f_strasse_bild, if (auto == null) View.GONE else View.VISIBLE)
-		with(maler) {
-			if (auto == null) {
-				maske(R.id.f_strasse_text, maske(480f, 94f) {
-					symbol(this, R.drawable.ic_circle_check, 120f, 47f, 50f, VOLL)
-					wort(this, "Auto vorbei", 160f, 60f, 38f, VOLL, lage = Paint.Align.LEFT)
-				}, Farbstil.auf(farbe))
-				return@with
-			}
-			maske(R.id.f_strasse_text, maske(480f, 58f) {
-				val breite = zahl(this, auto.meter.toString(), 14f, 46f, 48f, VOLL, 120f, Paint.Align.LEFT)
-				wort(this, "m", 20f + breite, 46f, 26f, VOLL, lage = Paint.Align.LEFT)
-				auto.sekunden?.let { wort(this, "$it s", 226f, 43f, 33f, VOLL) }
-				auto.kmh?.let { wort(this, "+$it km/h", 468f, 43f, 33f, VOLL, maxBreite = 180f, lage = Paint.Align.RIGHT) }
-			}, Farbstil.auf(farbe))
-			val asphalt = Color.BLACK
-			setImageViewBitmap(R.id.f_strasse_bild, bild(480f, 36f, asphalt) {
-				for (strich in 0..11) kasten(this, 6f + strich * 40f, 17f, 20f, 3f, Color.rgb(0xA0, 0xA0, 0xA0))
-				kasten(this, 438f, 1f, 42f, 34f, asphalt)
-				symbol(this, R.drawable.ic_bike, 459f, 18f, 34f, Farbstil.RADAR_GRUEN)
-				// Das nächste zuletzt, es liegt obenauf
-				verkehr.autos.reversed().forEach {
-					val x = 417f - it.meter.coerceAtMost(140) / 140f * 398f
-					kasten(this, x - 20f, 2f, 40f, 32f, asphalt)
-					symbol(this, R.drawable.ic_car_filled, x, 18f, 36f, if (it.schnell) Farbstil.RADAR_ROT else Farbstil.RADAR_GELB)
-				}
-			})
-		}
+		maske(R.id.f_strasse_text, if (auto == null) maler.maske(480f, 94f) { Radarbild.vorbei(maler, this, VOLL) } else maler.maske(480f, 58f) { Radarbild.werte(maler, this, auto, VOLL) }, Farbstil.auf(farbe))
+		if (auto != null) setImageViewBitmap(R.id.f_strasse_bild, maler.bild(480f, 36f, Color.BLACK) { Radarbild.strasse(maler, this, verkehr.autos) })
 	}
 
 	private fun RemoteViews.leiste(maler: Maler, w: SeitenWerte, instrumente: Instrumente) {

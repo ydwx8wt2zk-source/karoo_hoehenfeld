@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: strings.xml
-	Version: 1.31.0
-	Geändert: 20.12.2026 15:16
+	Version: 1.32.0
+	Geändert: 20.12.2026 15:30
 -->
 <resources>
 	<string name="app_name">KarooApp</string>
@@ -40,6 +40,14 @@
 	<string name="halte_description">Café, Bäcker, Wasser, WC und Supermarkt entlang der Route oder in der Nähe, Antippen öffnet die Navigation</string>
 	<string name="halt_km">km</string>
 	<string name="halte_quelle">Halte: © OpenStreetMap-Mitwirkende (ODbL), einmal pro Woche aktualisiert für Deutschland, Österreich, die Schweiz und Benelux. Angaben und Öffnungszeiten können fehlen oder veraltet sein.</string>
+	<string name="erinnerung_titel">Wenn ich nicht antippe</string>
+	<string name="erinnerung_minus">Früher wiederholen</string>
+	<string name="erinnerung_plus">Später wiederholen</string>
+	<string name="erinnerung_ton">Mit Ton</string>
+	<string name="erinnerung_alle">alle %1$d min</string>
+	<string name="erinnerung_neu">neu starten</string>
+	<string name="radar_ueberall">Auf allen Seiten zeigen</string>
+	<string name="radar_fehlt">Dafür bei KarooApp „Über anderen Apps einblenden“ einschalten.</string>
 	<string name="menu_radar">Radar</string>
 	<string name="radar_titel">Rot ab</string>
 	<string name="radar_schneller">%1$d km/h schneller</string>
@@ -132,7 +140,7 @@
 	<string name="menu_sensoren">Sensoren</string>
 	<string name="menu_info">Info</string>
 	<string name="menu_zurueck">Zurück zum Menü</string>
-	<string name="verpflegung_info">Die Zeiten zählen nach Fahrzeit ohne Pausen. Ein Tipp auf den Timer der Hauptseite startet ihn neu. Langes Drücken auf Plus oder Minus geht in Fünferschritten.</string>
+	<string name="verpflegung_info">Die Zeiten zählen nach Fahrzeit ohne Pausen. Ein Tipp auf den Timer der Hauptseite startet ihn neu. Ohne Antippen kommt die Erinnerung im gewählten Abstand wieder. Bei „neu starten“ kommt sie nur einmal, danach läuft der Timer von selbst weiter. Langes Drücken auf Plus oder Minus geht in Fünferschritten.</string>
 	<string name="wetterdauer_titel">Einblendung bleibt stehen</string>
 	<string name="wetterdauer_minus">Kürzer einblenden</string>
 	<string name="wetterdauer_plus">Länger einblenden</string>

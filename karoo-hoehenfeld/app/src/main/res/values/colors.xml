@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: colors.xml
-	Version: 1.6.0
-	Geändert: 20.12.2026 15:16
+	Version: 1.7.0
+	Geändert: 20.12.2026 15:30
 -->
 <resources>
 	<color name="field_muted">#FF5A5A5A</color>
@@ -17,6 +17,7 @@
 	<color name="radar_rot">#FF0A1E</color>
 	<color name="menu_hintergrund">#000000</color>
 	<color name="menu_flaeche">#1F2326</color>
+	<color name="menu_an">#12351F</color>
 	<color name="menu_aktiv">#39424A</color>
 	<color name="menu_knopf_gedrueckt">#174A94</color>
 	<color name="menu_schrift">#FFFFFF</color>

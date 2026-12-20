@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: activity_main.xml
-	Version: 1.21.0
-	Geändert: 20.12.2026 15:16
+	Version: 1.22.0
+	Geändert: 20.12.2026 15:30
 -->
 <LinearLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -877,19 +877,91 @@
 						android:textSize="24sp" />
 				</LinearLayout>
 
-				<Switch
+				<CheckBox
 					android:id="@+id/essen_energie"
 					android:layout_width="match_parent"
 					android:layout_height="wrap_content"
 					android:layout_marginBottom="6dp"
-					android:background="@drawable/menu_zeile"
+					android:background="@drawable/menu_schalter"
+					android:button="@null"
+					android:drawableEnd="@drawable/schalter"
+					android:drawablePadding="8dp"
+					android:gravity="center_vertical"
 					android:minHeight="56dp"
 					android:paddingBottom="6dp"
 					android:paddingEnd="10dp"
 					android:paddingStart="12dp"
 					android:paddingTop="6dp"
 					android:text="@string/essen_energie"
+					android:textColor="@color/schalter_schrift"
+					android:textSize="15sp" />
+
+				<TextView
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="4dp"
+					android:layout_marginTop="6dp"
+					android:text="@string/erinnerung_titel"
 					android:textColor="@color/menu_schrift"
+					android:textSize="15sp"
+					android:textStyle="bold" />
+
+				<LinearLayout
+					android:layout_width="match_parent"
+					android:layout_height="52dp"
+					android:layout_marginBottom="8dp"
+					android:background="@drawable/menu_flaeche"
+					android:gravity="center_vertical"
+					android:orientation="horizontal">
+
+					<Button
+						android:id="@+id/erinnerung_minus"
+						android:layout_width="56dp"
+						android:layout_height="match_parent"
+						android:background="@drawable/menu_knopf"
+						android:contentDescription="@string/erinnerung_minus"
+						android:text="−"
+						android:textColor="@color/menu_schrift"
+						android:textSize="24sp" />
+
+					<TextView
+						android:id="@+id/erinnerung_wert"
+						android:layout_width="0dp"
+						android:layout_height="wrap_content"
+						android:layout_weight="1"
+						android:gravity="center"
+						android:textColor="@color/menu_schrift"
+						android:textSize="18sp"
+						android:textStyle="bold" />
+
+					<Button
+						android:id="@+id/erinnerung_plus"
+						android:layout_width="56dp"
+						android:layout_height="match_parent"
+						android:background="@drawable/menu_knopf"
+						android:contentDescription="@string/erinnerung_plus"
+						android:text="+"
+						android:textColor="@color/menu_schrift"
+						android:textSize="24sp" />
+				</LinearLayout>
+
+				<CheckBox
+					android:id="@+id/erinnerung_ton"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="6dp"
+					android:background="@drawable/menu_schalter"
+					android:button="@null"
+					android:drawableEnd="@drawable/schalter"
+					android:drawablePadding="8dp"
+					android:gravity="center_vertical"
+					android:minHeight="56dp"
+					android:paddingBottom="6dp"
+					android:paddingEnd="10dp"
+					android:paddingStart="12dp"
+					android:paddingTop="6dp"
+					android:text="@string/erinnerung_ton"
+					android:textColor="@color/schalter_schrift"
 					android:textSize="15sp" />
 
 				<TextView
@@ -909,34 +981,42 @@
 				android:orientation="vertical"
 				android:visibility="gone">
 
-				<Switch
+				<CheckBox
 					android:id="@+id/wetterbericht"
 					android:layout_width="match_parent"
 					android:layout_height="wrap_content"
 					android:layout_marginBottom="6dp"
-					android:background="@drawable/menu_zeile"
+					android:background="@drawable/menu_schalter"
+					android:button="@null"
+					android:drawableEnd="@drawable/schalter"
+					android:drawablePadding="8dp"
+					android:gravity="center_vertical"
 					android:minHeight="56dp"
 					android:paddingBottom="6dp"
 					android:paddingEnd="10dp"
 					android:paddingStart="12dp"
 					android:paddingTop="6dp"
 					android:text="@string/wetterbericht"
-					android:textColor="@color/menu_schrift"
+					android:textColor="@color/schalter_schrift"
 					android:textSize="15sp" />
 
-				<Switch
+				<CheckBox
 					android:id="@+id/regenwarnung"
 					android:layout_width="match_parent"
 					android:layout_height="wrap_content"
 					android:layout_marginBottom="6dp"
-					android:background="@drawable/menu_zeile"
+					android:background="@drawable/menu_schalter"
+					android:button="@null"
+					android:drawableEnd="@drawable/schalter"
+					android:drawablePadding="8dp"
+					android:gravity="center_vertical"
 					android:minHeight="56dp"
 					android:paddingBottom="6dp"
 					android:paddingEnd="10dp"
 					android:paddingStart="12dp"
 					android:paddingTop="6dp"
 					android:text="@string/regenwarnung"
-					android:textColor="@color/menu_schrift"
+					android:textColor="@color/schalter_schrift"
 					android:textSize="15sp" />
 
 				<TextView
@@ -1267,19 +1347,23 @@
 						android:textSize="24sp" />
 				</LinearLayout>
 
-				<Switch
+				<CheckBox
 					android:id="@+id/reifenwarnung"
 					android:layout_width="match_parent"
 					android:layout_height="wrap_content"
 					android:layout_marginBottom="6dp"
-					android:background="@drawable/menu_zeile"
+					android:background="@drawable/menu_schalter"
+					android:button="@null"
+					android:drawableEnd="@drawable/schalter"
+					android:drawablePadding="8dp"
+					android:gravity="center_vertical"
 					android:minHeight="56dp"
 					android:paddingBottom="6dp"
 					android:paddingEnd="10dp"
 					android:paddingStart="12dp"
 					android:paddingTop="6dp"
 					android:text="@string/reifenwarnung"
-					android:textColor="@color/menu_schrift"
+					android:textColor="@color/schalter_schrift"
 					android:textSize="15sp" />
 
 				<TextView
@@ -1355,6 +1439,46 @@
 					android:text="@string/radar_info"
 					android:textColor="@color/menu_nebentext"
 					android:textSize="13sp" />
+
+				<CheckBox
+					android:id="@+id/radar_ueberall"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="6dp"
+					android:background="@drawable/menu_schalter"
+					android:button="@null"
+					android:drawableEnd="@drawable/schalter"
+					android:drawablePadding="8dp"
+					android:gravity="center_vertical"
+					android:minHeight="56dp"
+					android:paddingBottom="6dp"
+					android:paddingEnd="10dp"
+					android:paddingStart="12dp"
+					android:paddingTop="6dp"
+					android:text="@string/radar_ueberall"
+					android:textColor="@color/schalter_schrift"
+					android:textSize="15sp" />
+
+				<TextView
+					android:id="@+id/radar_stand"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="4dp"
+					android:layout_marginTop="6dp"
+					android:text="@string/radar_fehlt"
+					android:textColor="@color/menu_nebentext"
+					android:textSize="13sp" />
+
+				<Button
+					android:id="@+id/radar_knopf"
+					android:layout_width="match_parent"
+					android:layout_height="52dp"
+					android:layout_marginBottom="8dp"
+					android:background="@drawable/menu_knopf"
+					android:text="@string/sperre_knopf"
+					android:textAllCaps="false"
+					android:textColor="@color/menu_schrift"
+					android:textSize="16sp" />
 			</LinearLayout>
 
 			<LinearLayout
@@ -1364,49 +1488,61 @@
 				android:orientation="vertical"
 				android:visibility="gone">
 
-				<Switch
+				<CheckBox
 					android:id="@+id/abbiegeton"
 					android:layout_width="match_parent"
 					android:layout_height="wrap_content"
 					android:layout_marginBottom="6dp"
-					android:background="@drawable/menu_zeile"
+					android:background="@drawable/menu_schalter"
+					android:button="@null"
+					android:drawableEnd="@drawable/schalter"
+					android:drawablePadding="8dp"
+					android:gravity="center_vertical"
 					android:minHeight="56dp"
 					android:paddingBottom="6dp"
 					android:paddingEnd="10dp"
 					android:paddingStart="12dp"
 					android:paddingTop="6dp"
 					android:text="@string/abbiegeton"
-					android:textColor="@color/menu_schrift"
+					android:textColor="@color/schalter_schrift"
 					android:textSize="15sp" />
 
-				<Switch
+				<CheckBox
 					android:id="@+id/bergwarnung"
 					android:layout_width="match_parent"
 					android:layout_height="wrap_content"
 					android:layout_marginBottom="6dp"
-					android:background="@drawable/menu_zeile"
+					android:background="@drawable/menu_schalter"
+					android:button="@null"
+					android:drawableEnd="@drawable/schalter"
+					android:drawablePadding="8dp"
+					android:gravity="center_vertical"
 					android:minHeight="56dp"
 					android:paddingBottom="6dp"
 					android:paddingEnd="10dp"
 					android:paddingStart="12dp"
 					android:paddingTop="6dp"
 					android:text="@string/bergwarnung"
-					android:textColor="@color/menu_schrift"
+					android:textColor="@color/schalter_schrift"
 					android:textSize="15sp" />
 
-				<Switch
+				<CheckBox
 					android:id="@+id/trennhinweis"
 					android:layout_width="match_parent"
 					android:layout_height="wrap_content"
 					android:layout_marginBottom="6dp"
-					android:background="@drawable/menu_zeile"
+					android:background="@drawable/menu_schalter"
+					android:button="@null"
+					android:drawableEnd="@drawable/schalter"
+					android:drawablePadding="8dp"
+					android:gravity="center_vertical"
 					android:minHeight="56dp"
 					android:paddingBottom="6dp"
 					android:paddingEnd="10dp"
 					android:paddingStart="12dp"
 					android:paddingTop="6dp"
 					android:text="@string/trennhinweis"
-					android:textColor="@color/menu_schrift"
+					android:textColor="@color/schalter_schrift"
 					android:textSize="15sp" />
 			</LinearLayout>
 

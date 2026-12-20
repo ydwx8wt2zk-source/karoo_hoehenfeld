@@ -1,7 +1,7 @@
 /*
  * Datei: Einstellungen.kt
- * Version: 1.13.0
- * Geändert: 20.12.2026 15:16
+ * Version: 1.14.0
+ * Geändert: 20.12.2026 15:30
  */
 package de.fulland.hoehenfeld
 
@@ -46,6 +46,10 @@ object Einstellungen {
 	private const val REIFENWARNUNG = "reifenwarnung"
 
 	// Zehntel bar
+	private const val ERINNERUNG = "erinnerung"
+	private val ERINNERUNGEN = listOf(2, 3, 5, 10, 15, 0)
+	private const val ERINNERUNGSTON = "erinnerung_ton"
+	private const val RADAR_UEBERALL = "radar_ueberall"
 	private const val RADAR_GRENZE = "radar_grenze"
 	const val RADAR_MIN = 10
 	const val RADAR_MAX = 60
@@ -188,6 +192,23 @@ object Einstellungen {
 
 	fun reifenToleranzAendern(context: Context, schritt: Int) {
 		speicher(context).edit().putInt(REIFEN_TOLERANZ, (reifenToleranz(context) + schritt).coerceIn(1, 10)).apply()
+	}
+
+	// Minuten bis zur nächsten Erinnerung, 0 startet den Timer ohne Antippen neu
+	fun erinnerung(context: Context): Int = speicher(context).getInt(ERINNERUNG, 5).takeIf { it in ERINNERUNGEN } ?: 5
+
+	fun erinnerungAendern(context: Context, schritt: Int) = stufe(context, ERINNERUNG, ERINNERUNGEN, erinnerung(context), schritt)
+
+	fun erinnerungston(context: Context): Boolean = speicher(context).getBoolean(ERINNERUNGSTON, true)
+
+	fun erinnerungstonSetzen(context: Context, an: Boolean) {
+		speicher(context).edit().putBoolean(ERINNERUNGSTON, an).apply()
+	}
+
+	fun radarUeberall(context: Context): Boolean = speicher(context).getBoolean(RADAR_UEBERALL, true)
+
+	fun radarUeberallSetzen(context: Context, an: Boolean) {
+		speicher(context).edit().putBoolean(RADAR_UEBERALL, an).apply()
 	}
 
 	// Ab diesem Unterschied zum eigenen Tempo gilt ein Auto als schnell

@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
- * Version: 1.36.0
- * Geändert: 20.12.2026 15:16
+ * Version: 1.37.0
+ * Geändert: 20.12.2026 15:30
  */
 package de.fulland.hoehenfeld
 
@@ -296,7 +296,7 @@ class SeitenAnsichtTest {
 	fun verpflegungshinweis() {
 		val context = RuntimeEnvironment.getApplication()
 		Verpflegungsstand.neueFahrt(context)
-		fun hinweis(sekunde: Int) = if (Verpflegungsstand.tonFaellig(context, sekunde * 1000.0)) Verpflegungsstand.hinweisFaellig(context, sekunde * 1000.0)?.second else null
+		fun hinweis(sekunde: Int) = Verpflegungsstand.erinnern(context, sekunde * 1000.0)?.second
 		assertEquals(listOf(900 to "Seit 15 Minuten nichts getrunken", 1_200 to "Seit 20 Minuten nichts getrunken"), (890..1_300).mapNotNull { s -> hinweis(s)?.let { s to it } })
 		// Wird dazu das Essen fällig, kommt der Hinweis sofort neu
 		Verpflegungsstand.kalorien = 523.0
@@ -304,6 +304,28 @@ class SeitenAnsichtTest {
 		Einstellungen.startSetzen(context, 1_340, 0, 0)
 		assertEquals("520 kcal verbraucht", (1_341..1_375).firstNotNullOfOrNull { hinweis(it) })
 		Verpflegungsstand.kalorien = null
+		Verpflegungsstand.neueFahrt(context)
+	}
+
+	// Mit Handschuhen geht es auch ohne Antippen weiter
+	@Test
+	fun erinnerungOhneAntippen() {
+		val context = RuntimeEnvironment.getApplication()
+		Einstellungen.essenSetzen(context, 0)
+		Verpflegungsstand.neueFahrt(context)
+		fun sekunden(bis: Int) = (0..bis).filter { Verpflegungsstand.erinnern(context, it * 1000.0) != null }
+		Einstellungen.erinnerungAendern(context, 1)
+		assertEquals(listOf(900, 1_500, 2_100), sekunden(2_200))
+		repeat(3) { Einstellungen.erinnerungAendern(context, 1) }
+		assertEquals(0, Einstellungen.erinnerung(context))
+		Verpflegungsstand.neueFahrt(context)
+		assertEquals(listOf(900, 1_800, 2_700), sekunden(2_800))
+		Verpflegungsstand.neueFahrt(context)
+		// Eine Minute lang steht die Pause noch als fällig da
+		assertEquals(listOf(900), sekunden(950))
+		assertTrue(Verpflegungsstand.anzeige(context, 950_000.0, 0)?.faellig == true)
+		Verpflegungsstand.erinnern(context, 960_000.0)
+		assertEquals(840L, Verpflegungsstand.anzeige(context, 960_000.0, 0)?.sekunden)
 		Verpflegungsstand.neueFahrt(context)
 	}
 
@@ -385,12 +407,12 @@ class SeitenAnsichtTest {
 	fun ton() {
 		val context = RuntimeEnvironment.getApplication()
 		Verpflegungsstand.neueFahrt(context)
-		fun ton(sekunde: Int) = Verpflegungsstand.tonFaellig(context, sekunde * 1000.0)
-		assertEquals(listOf(900, 930, 960, 990), (890..1000).filter { ton(it) })
+		fun ton(sekunde: Int) = Verpflegungsstand.erinnern(context, sekunde * 1000.0) != null
+		assertEquals(listOf(900), (890..1000).filter { ton(it) })
 		// Nach dem Zurücksetzen Ruhe bis zum nächsten Termin
 		Verpflegungsstand.anzeige(context, 1_000_000.0, 0)
 		Verpflegungsstand.antippen(context, 10_000)
-		assertEquals(listOf(1_900, 1_930), (1_001..1_950).filter { ton(it) })
+		assertEquals(listOf(1_900, 2_200), (1_001..2_250).filter { ton(it) })
 		Verpflegungsstand.neueFahrt(context)
 	}
 

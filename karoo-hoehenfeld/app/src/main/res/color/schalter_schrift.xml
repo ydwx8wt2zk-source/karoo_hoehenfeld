@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Datei: schalter_schrift.xml
+	Version: 1.0.0
+	Geändert: 20.12.2026 15:30
+-->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+	<item
+		android:color="@color/menu_schrift"
+		android:state_checked="true" />
+	<item android:color="@color/menu_nebentext" />
+</selector>

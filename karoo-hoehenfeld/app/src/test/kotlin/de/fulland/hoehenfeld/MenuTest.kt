@@ -1,7 +1,7 @@
 /*
  * Datei: MenuTest.kt
- * Version: 1.3.0
- * Geändert: 20.12.2026 15:16
+ * Version: 1.4.0
+ * Geändert: 20.12.2026 15:30
  */
 package de.fulland.hoehenfeld
 
@@ -76,6 +76,48 @@ class MenuTest {
 		repeat(9) { app.findViewById<View>(R.id.halte_umkreis_minus).performClick() }
 		assertEquals("1000 m" to "2 km", text(R.id.halte_abstand_wert) to text(R.id.halte_umkreis_wert))
 		assertEquals(1000 to 2, Einstellungen.halteAbstand(app) to Einstellungen.halteUmkreis(app))
+	}
+
+	@Test
+	fun schalterUndErinnerung() {
+		val ziel = Intent(RuntimeEnvironment.getApplication(), MainActivity::class.java).putExtra(Menuseite.SCHLUESSEL, Menuseite.VERPFLEGUNG.ordinal)
+		val app = Robolectric.buildActivity(MainActivity::class.java, ziel).setup().get()
+		val wert = app.findViewById<TextView>(R.id.erinnerung_wert)
+		assertEquals("alle 5 min", wert.text.toString())
+		repeat(5) { app.findViewById<View>(R.id.erinnerung_plus).performClick() }
+		assertEquals("neu starten", wert.text.toString())
+		assertTrue(Einstellungen.erinnerungston(app))
+		app.findViewById<View>(R.id.erinnerung_ton).performClick()
+		assertFalse(Einstellungen.erinnerungston(app))
+		// Den unteren Teil der Seite zeigen
+		val rolle = app.findViewById<View>(R.id.menu_rolle)
+		rolle.scrollTo(0, 400)
+		speichern("f1", app.findViewById<View>(R.id.menu_kopf).parent as View)
+	}
+
+	@Test
+	fun radarleiste() {
+		val context = RuntimeEnvironment.getApplication()
+		val auto = Verkehr(listOf(Auto(46, 14), Auto(104, 61, true)))
+		for ((nummer, verkehr) in listOf(auto, Verkehr(listOf(Auto(118, 22))), Verkehr(vorbei = true)).withIndex()) {
+			val ansicht = Radaransicht(context).apply { this.verkehr = verkehr }
+			ansicht.layout(0, 0, 480, 94)
+			val bild = Bitmap.createBitmap(480, 94, Bitmap.Config.ARGB_8888)
+			ansicht.draw(Canvas(bild))
+			File("build/vorschau").mkdirs()
+			File("build/vorschau/f${nummer + 2}.png").outputStream().use { bild.compress(Bitmap.CompressFormat.PNG, 100, it) }
+		}
+		// Ohne Erlaubnis, ohne Auto oder bei offenem Menü bleibt der Balken weg
+		assertFalse(Radarleiste.sichtbar(context, auto))
+		org.robolectric.shadows.ShadowSettings.setCanDrawOverlays(true)
+		assertTrue(Radarleiste.sichtbar(context, auto))
+		assertFalse(Radarleiste.sichtbar(context, Verkehr()))
+		Radarleiste.menueOffen = true
+		assertFalse(Radarleiste.sichtbar(context, auto))
+		Radarleiste.menueOffen = false
+		Einstellungen.radarUeberallSetzen(context, false)
+		assertFalse(Radarleiste.sichtbar(context, auto))
+		Einstellungen.radarUeberallSetzen(context, true)
 	}
 
 	@Test

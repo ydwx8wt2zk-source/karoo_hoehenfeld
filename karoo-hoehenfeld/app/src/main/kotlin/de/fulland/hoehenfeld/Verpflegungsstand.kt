@@ -1,7 +1,7 @@
 /*
  * Datei: Verpflegungsstand.kt
- * Version: 1.3.0
- * Geändert: 19.12.2026 14:02
+ * Version: 1.4.0
+ * Geändert: 20.12.2026 15:30
  */
 package de.fulland.hoehenfeld
 
@@ -11,15 +11,13 @@ import android.content.Context
 object Verpflegungsstand {
 	private const val ENTPRELLEN_MS = 700L
 	private const val QUITTUNG_MS = 4000L
-	private const val TON_ABSTAND = 30L
-	private const val HINWEIS_ABSTAND = 300L
+	private const val NEUSTART = 60L
 
 	private class Quittung(val titel: String, val essen: Boolean, val zeit: Long, val trinkStart: Long, val essStart: Long, val essKalorien: Long, val energie: Boolean)
 
 	private var quittung: Quittung? = null
 	private var angezeigt: Verpflegung? = null
 	private var fahrzeit: Long? = null
-	private var letzterTon: Long? = null
 	private var letzterHinweis: Pair<String, Long>? = null
 
 	// Verbrauch dieser Fahrt, null solange der Karoo noch keinen Wert geliefert hat
@@ -61,29 +59,26 @@ object Verpflegungsstand {
 		return Verpflegung(aktuell.titel, aktuell.essen, 0, faellig = false, quittiert = true, energie = aktuell.energie)
 	}
 
-	// Wahr beim Wechsel auf fällig und danach alle 30 Sekunden Fahrzeit bis zum Zurücksetzen
+	// Text für Ton und Hinweisfenster, beim Fälligwerden und danach im eingestellten Abstand
 	@Synchronized
-	fun tonFaellig(context: Context, fahrzeitMs: Double?): Boolean {
-		val faellig = naechste(context, fahrzeitMs)?.faellig == true
-		if (!faellig || fahrzeitMs == null) {
-			letzterTon = null
+	fun erinnern(context: Context, fahrzeitMs: Double?): Pair<Verpflegung, String>? {
+		val pause = naechste(context, fahrzeitMs)?.takeIf { it.faellig }
+		if (pause == null || fahrzeitMs == null) {
 			letzterHinweis = null
-			return false
+			return null
 		}
 		val sekunde = (fahrzeitMs / 1000).toLong()
-		val vorher = letzterTon
-		if (vorher != null && sekunde - vorher in 0 until TON_ABSTAND) return false
-		letzterTon = sekunde
-		return true
-	}
-
-	// Text für den eingeblendeten Hinweis, beim Fälligwerden und danach alle 5 Minuten
-	@Synchronized
-	fun hinweisFaellig(context: Context, fahrzeitMs: Double?): Pair<Verpflegung, String>? {
-		val pause = naechste(context, fahrzeitMs)?.takeIf { it.faellig } ?: return null
-		val sekunde = (fahrzeitMs ?: return null).toLong() / 1000
-		val vorher = letzterHinweis
-		if (vorher != null && vorher.first == pause.titel && sekunde - vorher.second in 0 until HINWEIS_ABSTAND) return null
+		val vorher = letzterHinweis?.takeIf { it.first == pause.titel && it.second <= sekunde }
+		if (vorher != null) {
+			val abstand = Einstellungen.erinnerung(context)
+			val vergangen = sekunde - vorher.second
+			// Eine Minute lang bleibt die Pause noch als fällig stehen, gezählt wird ab der Erinnerung
+			if (abstand == 0 && vergangen >= NEUSTART) {
+				zuruecksetzen(context, pause, vorher.second)
+				letzterHinweis = null
+			}
+			if (abstand == 0 || vergangen < abstand * 60) return null
+		}
 		letzterHinweis = pause.titel to sekunde
 		fun minuten(start: Long): Long = (if (start > sekunde) sekunde else sekunde - start) / 60
 		val text = when {
@@ -110,13 +105,17 @@ object Verpflegungsstand {
 		val trinkStart = Einstellungen.trinkStart(context)
 		val essStart = Einstellungen.essStart(context)
 		val essKalorien = Einstellungen.essKalorien(context)
+		zuruecksetzen(context, pause, start)
+		quittung = Quittung(pause.titel, pause.essen, jetzt, trinkStart, essStart, essKalorien, pause.energie)
+	}
+
+	private fun zuruecksetzen(context: Context, pause: Verpflegung, start: Long) {
 		Einstellungen.startSetzen(
 			context,
-			if (pause.trinken) start else trinkStart,
-			if (pause.essen) start else essStart,
-			if (pause.essen) kalorien?.toLong() ?: 0 else essKalorien,
+			if (pause.trinken) start else Einstellungen.trinkStart(context),
+			if (pause.essen) start else Einstellungen.essStart(context),
+			if (pause.essen) kalorien?.toLong() ?: 0 else Einstellungen.essKalorien(context),
 		)
-		quittung = Quittung(pause.titel, pause.essen, jetzt, trinkStart, essStart, essKalorien, pause.energie)
 	}
 
 	@Synchronized
@@ -125,7 +124,6 @@ object Verpflegungsstand {
 		quittung = null
 		kalorien = null
 		direkt = false
-		letzterTon = null
 		letzterHinweis = null
 	}
 }
