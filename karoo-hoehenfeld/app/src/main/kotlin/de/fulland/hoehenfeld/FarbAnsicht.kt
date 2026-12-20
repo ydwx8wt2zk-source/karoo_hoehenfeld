@@ -1,7 +1,7 @@
 /*
  * Datei: FarbAnsicht.kt
  * Version: 1.3.0
- * Geändert: 20.12.2026 15:55
+ * Geändert: 20.12.2026 15:58
  */
 package de.fulland.hoehenfeld
 
@@ -409,10 +409,10 @@ object FarbAnsicht {
 			setImageViewBitmap(R.id.f_gang_bild, bild(142f, 38f, Farbstil.genau(Farbstil.band(nacht))) {
 				// Die Kassette, links das größte Ritzel
 				val anzahl = w.gangMax?.roundToInt()?.takeIf { it in 2..20 && !ohneGang } ?: return@bild
-				val abstand = 142f / anzahl
+				val abstand = 128f / anzahl
 				for (nummer in 1..anzahl) {
 					val hoch = 12f + 22f * (anzahl - nummer) / (anzahl - 1)
-					kasten(this, (nummer - 1) * abstand, 36f - hoch, abstand * 0.72f, hoch, if (nummer == gang) Farbstil.gut(nacht) else if (nacht) Color.rgb(0x4A, 0x4A, 0x4A) else Color.rgb(0xC6, 0xC6, 0xC6), 2f)
+					kasten(this, 8f + (nummer - 1) * abstand, 36f - hoch, abstand * 0.72f, hoch, if (nummer == gang) Farbstil.gut(nacht) else if (nacht) Color.rgb(0x4A, 0x4A, 0x4A) else Color.rgb(0xC6, 0xC6, 0xC6), 2f)
 				}
 			})
 		}
