@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Datei: tastenreihe.xml
+	Version: 1.0.0
+	Geändert: 20.12.2026 08:44
+-->
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:id="@+id/reihe"
+	android:layout_width="match_parent"
+	android:layout_height="0dp"
+	android:layout_weight="1"
+	android:baselineAligned="false"
+	android:orientation="horizontal" />

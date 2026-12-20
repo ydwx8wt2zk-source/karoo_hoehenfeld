@@ -1,12 +1,19 @@
 /*
  * Datei: Einstellungen.kt
- * Version: 1.11.0
- * Geändert: 19.12.2026 20:28
+ * Version: 1.12.0
+ * Geändert: 20.12.2026 08:44
  */
 package de.fulland.hoehenfeld
 
 import android.content.Context
 import android.content.SharedPreferences
+
+// Aussehen der Hauptseite
+enum class Darstellung(val text: String) {
+	FARBIG("Farbig"),
+	RUND("Rund"),
+	KLASSISCH("Klassisch"),
+}
 
 object Einstellungen {
 	const val SCHRITT = 1
@@ -23,6 +30,7 @@ object Einstellungen {
 	private const val BERGWARNUNG = "bergwarnung"
 	private const val TRENNHINWEIS = "trennhinweis"
 	private const val RUNDINSTRUMENTE = "rundinstrumente"
+	private const val DARSTELLUNG = "darstellung"
 	private const val REGENWARNUNG = "regenwarnung"
 	private const val WETTERBERICHT = "wetterbericht"
 	private const val WETTERDAUER = "wetterdauer"
@@ -86,10 +94,16 @@ object Einstellungen {
 		speicher(context).edit().putBoolean(BERGWARNUNG, an).apply()
 	}
 
-	fun rundinstrumente(context: Context): Boolean = speicher(context).getBoolean(RUNDINSTRUMENTE, true)
+	// Wer die Rundinstrumente abgeschaltet hatte, behält die klassische Seite
+	fun darstellung(context: Context): Darstellung {
+		val klassisch = !speicher(context).getBoolean(RUNDINSTRUMENTE, true)
+		val stelle = speicher(context).getInt(DARSTELLUNG, if (klassisch) Darstellung.KLASSISCH.ordinal else Darstellung.FARBIG.ordinal)
+		return Darstellung.entries.getOrElse(stelle) { Darstellung.FARBIG }
+	}
 
-	fun rundinstrumenteSetzen(context: Context, an: Boolean) {
-		speicher(context).edit().putBoolean(RUNDINSTRUMENTE, an).apply()
+	fun darstellungAendern(context: Context, schritt: Int) {
+		val neu = (darstellung(context).ordinal + schritt).coerceIn(0, Darstellung.entries.lastIndex)
+		speicher(context).edit().putInt(DARSTELLUNG, neu).apply()
 	}
 
 	fun regenwarnung(context: Context): Boolean = speicher(context).getBoolean(REGENWARNUNG, true)

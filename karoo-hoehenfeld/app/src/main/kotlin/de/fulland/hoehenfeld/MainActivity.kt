@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.20.0
- * Geändert: 19.12.2026 20:28
+ * Version: 1.21.0
+ * Geändert: 20.12.2026 08:44
  */
 package de.fulland.hoehenfeld
 
@@ -52,7 +52,8 @@ class MainActivity : Activity() {
 		knopf(R.id.wetterdauer_minus) { Einstellungen.wetterdauerAendern(this, -1) }
 		knopf(R.id.wetterdauer_plus) { Einstellungen.wetterdauerAendern(this, 1) }
 		wattSchieber()
-		schalter(R.id.rundinstrumente, Einstellungen.rundinstrumente(this)) { Einstellungen.rundinstrumenteSetzen(this, it) }
+		knopf(R.id.darstellung_minus) { Einstellungen.darstellungAendern(this, -1) }
+		knopf(R.id.darstellung_plus) { Einstellungen.darstellungAendern(this, 1) }
 		schalter(R.id.regenwarnung, Einstellungen.regenwarnung(this)) { Einstellungen.regenwarnungSetzen(this, it) }
 		knopf(R.id.reifen_vorn_minus) { Einstellungen.reifenZielAendern(this, Reifen.VORN, -it, Reifendruck.startwert(Reifen.VORN)) }
 		knopf(R.id.reifen_vorn_plus) { Einstellungen.reifenZielAendern(this, Reifen.VORN, it, Reifendruck.startwert(Reifen.VORN)) }
@@ -110,7 +111,7 @@ class MainActivity : Activity() {
 		fun liste(vararg teile: String?): String = teile.filterNotNull().joinToString(", ").ifEmpty { "Alles aus" }
 		for (eintrag in Menuseite.entries) {
 			findViewById<TextView>(eintrag.stand).text = when (eintrag) {
-				Menuseite.HAUPTSEITE -> "${if (Einstellungen.rundinstrumente(this)) "Rund" else "Klassisch"}, Watt über ${Einstellungen.wattSekunden(this)} s"
+				Menuseite.HAUPTSEITE -> "${Einstellungen.darstellung(this).text}, Watt über ${Einstellungen.wattSekunden(this)} s"
 				Menuseite.VERPFLEGUNG -> {
 					val trinken = Einstellungen.trinkMinuten(this)
 					val essen = if (Einstellungen.nachEnergie(this)) "${Einstellungen.essZiel(this)} kcal" else "${Einstellungen.essMinuten(this)} min"
@@ -299,6 +300,7 @@ class MainActivity : Activity() {
 		minuten(R.id.trinken_wert, Einstellungen.trinkMinuten(this))
 		minuten(R.id.essen_wert, Einstellungen.essMinuten(this))
 		if (Einstellungen.nachEnergie(this)) findViewById<TextView>(R.id.essen_wert).text = getString(R.string.kalorien, Einstellungen.essZiel(this))
+		findViewById<TextView>(R.id.darstellung_wert).text = Einstellungen.darstellung(this).text
 		findViewById<TextView>(R.id.reifen_vorn_wert).text = reifenziel(Reifen.VORN)
 		findViewById<TextView>(R.id.reifen_hinten_wert).text = reifenziel(Reifen.HINTEN)
 		findViewById<TextView>(R.id.reifen_toleranz_wert).text = getString(R.string.reifen_toleranz, Format.dezimal(Einstellungen.reifenToleranz(this) / 10.0))

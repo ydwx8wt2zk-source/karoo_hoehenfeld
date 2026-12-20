@@ -1,7 +1,7 @@
 /*
  * Datei: Licht.kt
- * Version: 1.4.0
- * Geändert: 19.12.2026 18:20
+ * Version: 1.5.0
+ * Geändert: 20.12.2026 08:44
  */
 package de.fulland.hoehenfeld
 
@@ -137,8 +137,11 @@ object Licht {
 
 	// Auto, An, Aus und wieder von vorn
 	fun weiter(jetzt: Long) {
+		if (stand(jetzt).lage == Lichtlage.DA) waehlen(stufe.naechste(), jetzt)
+	}
+
+	fun waehlen(neu: Lichtstufe, jetzt: Long) {
 		val stand = stand(jetzt).takeIf { it.lage == Lichtlage.DA } ?: return
-		val neu = stufe.naechste()
 		setzen(neu)
 		when (neu) {
 			Lichtstufe.AUTO -> automatik.start(jetzt)

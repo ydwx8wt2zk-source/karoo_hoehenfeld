@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Datei: kopf_verlauf.xml
+	Version: 1.0.0
+	Geändert: 20.12.2026 08:44
+-->
+<!-- Wird über die Windfarbe gelegt, so braucht der Farbverlauf kein eigenes Bild -->
+<shape
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:shape="rectangle">
+	<gradient
+		android:angle="315"
+		android:endColor="#66000000"
+		android:startColor="#00000000" />
+</shape>

@@ -1,106 +1,93 @@
 /*
  * Datei: SchnellAnsicht.kt
- * Version: 1.8.0
- * Geändert: 19.12.2026 18:20
+ * Version: 1.9.0
+ * Geändert: 20.12.2026 08:44
  */
 package de.fulland.hoehenfeld
 
 import android.app.PendingIntent
+import android.content.Context
+import android.graphics.Color
 import android.util.TypedValue
 import android.view.View
 import android.widget.RemoteViews
 
-// Füllt die Tasten des Schnellzugriffs auf der Komplettseite
+// Schnellzugriff und Nachrichten, liegen für kurze Zeit über der Hauptseite
 object SchnellAnsicht {
-	private class Taste(val aktion: SchnellAktion, val flaeche: Int, val symbol: Int, val text: Int, val zusatz: Int, val name: String, val hinweis: String = "", val farbe: Farbe? = null)
-
-	fun fuellen(views: RemoteViews, stand: SchnellStand?, nacht: Boolean, faktor: Float, klicks: Map<SchnellAktion, PendingIntent>?) {
-		views.setViewVisibility(R.id.seite_inhalt, if (stand == null) View.VISIBLE else View.GONE)
-		views.setViewVisibility(R.id.schnell, if (stand != null && !stand.nachrichten) View.VISIBLE else View.GONE)
-		views.setViewVisibility(R.id.nachricht, if (stand?.nachrichten == true) View.VISIBLE else View.GONE)
-		klicks?.get(SchnellAktion.OEFFNEN)?.let { views.setOnClickPendingIntent(R.id.windkopf, it) }
-		if (stand == null) return
-
-		if (stand.nachrichten) {
-			nachrichten(views, stand, nacht, faktor, klicks)
-			return
-		}
-		val normal = SeitenFarben.normal(nacht)
-		views.setInt(R.id.schnell_zu, "setBackgroundColor", normal.hintergrund)
-		views.setInt(R.id.schnell_zu_symbol, "setColorFilter", normal.schrift)
-		views.setInt(R.id.schnell_titel, "setBackgroundColor", normal.hintergrund)
-		views.setTextColor(R.id.schnell_titel, normal.schrift)
-		views.setTextViewTextSize(R.id.schnell_titel, TypedValue.COMPLEX_UNIT_PX, 32f * faktor)
-		klicks?.get(SchnellAktion.SCHLIESSEN)?.let { views.setOnClickPendingIntent(R.id.schnell_zu, it) }
-		views.setImageViewResource(R.id.schnell_wlan_symbol, if (stand.wlan == Wlanlage.AUS) R.drawable.ic_wifi_off else R.drawable.ic_wifi)
-		musik(views, stand, nacht, faktor, klicks)
-
-		views.setImageViewResource(R.id.schnell_licht_symbol, if (stand.licht.an) R.drawable.ic_bulb else R.drawable.ic_bulb_off)
-
-		for (taste in tasten(stand, nacht)) {
-			val farbe = taste.farbe ?: normal
-			views.setInt(taste.flaeche, "setBackgroundColor", farbe.hintergrund)
-			views.setInt(taste.symbol, "setColorFilter", farbe.schrift)
-			text(views, taste.text, taste.name, 25f * faktor, farbe)
-			text(views, taste.zusatz, taste.hinweis, 17f * faktor, farbe)
-			views.setViewVisibility(taste.zusatz, if (taste.hinweis.isEmpty()) View.GONE else View.VISIBLE)
-			klicks?.get(taste.aktion)?.let { views.setOnClickPendingIntent(taste.flaeche, it) }
-		}
-	}
-
-	private fun nachrichten(views: RemoteViews, stand: SchnellStand, nacht: Boolean, faktor: Float, klicks: Map<SchnellAktion, PendingIntent>?) {
-		val normal = SeitenFarben.normal(nacht)
-		views.setInt(R.id.nachricht_zu, "setBackgroundColor", normal.hintergrund)
-		views.setInt(R.id.nachricht_zu_symbol, "setColorFilter", normal.schrift)
-		klicks?.get(SchnellAktion.SCHLIESSEN)?.let { views.setOnClickPendingIntent(R.id.nachricht_zu, it) }
-		// Hat sich jemand gemeldet, führt die Titelzeile zu ihm
-		val titel = if (stand.ziel == null) normal else SeitenFarben.BLAU
-		views.setInt(R.id.nachricht_titel, "setBackgroundColor", titel.hintergrund)
-		text(views, R.id.nachricht_titel, stand.ziel?.let { "Zu $it" } ?: "Nachricht", 32f * faktor, titel)
-		klicks?.get(if (stand.ziel == null) SchnellAktion.NACHRICHT else SchnellAktion.ZIEL)?.let { views.setOnClickPendingIntent(R.id.nachricht_titel, it) }
-		for (taste in NACHRICHTEN) {
-			val sturz = taste.aktion == SchnellAktion.STURZ
-			val farbe = when {
-				sturz && stand.bestaetigen -> SeitenFarben.ORANGE
-				else -> taste.farbe ?: normal
+	fun bauen(context: Context, stand: SchnellStand, nacht: Boolean, faktor: Float, klicks: Map<SchnellAktion, PendingIntent>?): RemoteViews {
+		val tasten = Tasten(context, nacht, faktor)
+		return RemoteViews(context.packageName, R.layout.field_zugriff).apply {
+			setInt(R.id.zugriff, "setBackgroundColor", Farbstil.dunkel(nacht))
+			setInt(R.id.zugriff_zu_flaeche, "setColorFilter", Farbstil.taste(nacht))
+			setInt(R.id.zugriff_zu_symbol, "setColorFilter", Color.WHITE)
+			klicks?.get(SchnellAktion.SCHLIESSEN)?.let { setOnClickPendingIntent(R.id.zugriff_zu, it) }
+			removeAllViews(R.id.zugriff_reihen)
+			setViewVisibility(R.id.zugriff_musik, if (stand.nachrichten) View.GONE else View.VISIBLE)
+			if (stand.nachrichten) {
+				// Hat sich jemand gemeldet, führt die Titelzeile zu ihm
+				text(R.id.zugriff_titel, stand.ziel?.let { "Zu $it" } ?: "Nachricht", 33f * faktor)
+				setInt(R.id.zugriff_titel, "setBackgroundColor", if (stand.ziel == null) Color.TRANSPARENT else Farbstil.BLAU)
+				klicks?.get(if (stand.ziel == null) SchnellAktion.NACHRICHT else SchnellAktion.ZIEL)?.let { setOnClickPendingIntent(R.id.zugriff_titel, it) }
+				for (reihe in nachrichten(stand, klicks).chunked(2)) addView(R.id.zugriff_reihen, tasten.reihe(reihe, Tastenart.GROSS, 30f))
+			} else {
+				text(R.id.zugriff_titel, "Schnellzugriff", 33f * faktor)
+				setInt(R.id.zugriff_titel, "setBackgroundColor", Color.TRANSPARENT)
+				val alle = zugriff(stand, klicks)
+				for (reihe in listOf(alle.take(3), alle.drop(3).take(3), alle.drop(6))) addView(R.id.zugriff_reihen, tasten.reihe(reihe, Tastenart.NORMAL, 25f))
+				musik(context, this, stand, nacht, faktor, klicks)
 			}
-			views.setInt(taste.flaeche, "setBackgroundColor", farbe.hintergrund)
-			views.setInt(taste.symbol, "setColorFilter", farbe.schrift)
-			text(views, taste.text, if (sturz && stand.bestaetigen) "Noch mal\ntippen" else taste.name, 25f * faktor, farbe)
-			klicks?.get(taste.aktion)?.let { views.setOnClickPendingIntent(taste.flaeche, it) }
 		}
 	}
 
-	private val NACHRICHTEN = listOf(
-		Taste(SchnellAktion.VERLOREN, R.id.nachricht_verloren, R.id.nachricht_verloren_symbol, R.id.nachricht_verloren_text, 0, "Hab dich\nverloren"),
-		Taste(SchnellAktion.STURZ, R.id.nachricht_sturz, R.id.nachricht_sturz_symbol, R.id.nachricht_sturz_text, 0, "Bin gestürzt", farbe = SeitenFarben.ROT),
-		Taste(SchnellAktion.LANGSAMER, R.id.nachricht_langsamer, R.id.nachricht_langsamer_symbol, R.id.nachricht_langsamer_text, 0, "Mach mal\nlangsamer"),
-		Taste(SchnellAktion.HUNGER, R.id.nachricht_hunger, R.id.nachricht_hunger_symbol, R.id.nachricht_hunger_text, 0, "Ich hab\nHunger"),
-		Taste(SchnellAktion.KLO, R.id.nachricht_klo, R.id.nachricht_klo_symbol, R.id.nachricht_klo_text, 0, "Ich muss\naufs Klo"),
-		Taste(SchnellAktion.GUT, R.id.nachricht_gut, R.id.nachricht_gut_symbol, R.id.nachricht_gut_text, 0, "Alles gut", farbe = SeitenFarben.GRUEN),
+	private fun RemoteViews.text(id: Int, text: String, groesse: Float, farbe: Int = Color.WHITE) {
+		setTextViewText(id, text)
+		setTextColor(id, farbe)
+		setTextViewTextSize(id, TypedValue.COMPLEX_UNIT_PX, groesse)
+	}
+
+	private fun zugriff(stand: SchnellStand, klicks: Map<SchnellAktion, PendingIntent>?): List<Taste> {
+		val wlan = stand.wlan == Wlanlage.AN
+		return listOf(
+			Taste(R.drawable.ic_adjustments_horizontal, "Control", klick = klicks?.get(SchnellAktion.CENTER)),
+			Taste(if (stand.wlan == Wlanlage.AUS) R.drawable.ic_wifi_off else R.drawable.ic_wifi, "WLAN", stand.wlan.text, Farbstil.BLAU.takeIf { wlan }, klick = klicks?.get(SchnellAktion.WLAN)),
+			Taste(R.drawable.ic_map, "Karte", klick = klicks?.get(SchnellAktion.KARTE)),
+			Taste(R.drawable.ic_home, "Zuhause", if (stand.zuhause) "" else "nicht gesetzt", klick = klicks?.get(SchnellAktion.HAUSE)),
+			Taste(R.drawable.ic_device_mobile_off, "Display aus", klick = klicks?.get(SchnellAktion.BILDSCHIRM)),
+			Taste(R.drawable.ic_lock, "Sperre", if (stand.sperrbar) "" else "nicht erlaubt", klick = klicks?.get(SchnellAktion.SPERRE)),
+			Taste(R.drawable.ic_message_circle, "Nachricht", if (stand.gruppe) "" else "nicht eingerichtet", Farbstil.BLAU, klick = klicks?.get(SchnellAktion.NACHRICHT)),
+			Taste(if (stand.licht.an) R.drawable.ic_bulb else R.drawable.ic_bulb_off, "Rücklicht", licht(stand.licht), Farbstil.ORANGE.takeIf { stand.licht.an }, stand.licht.lage != Lichtlage.DA, klicks?.get(SchnellAktion.LICHT)),
+		)
+	}
+
+	// Der Notfall und die Entwarnung liegen unten nebeneinander
+	private fun nachrichten(stand: SchnellStand, klicks: Map<SchnellAktion, PendingIntent>?): List<Taste> = listOf(
+		Taste(R.drawable.ic_map_pin_question, "Hab dich\nverloren", klick = klicks?.get(SchnellAktion.VERLOREN)),
+		Taste(R.drawable.ic_toilet_paper, "Ich muss\naufs Klo", klick = klicks?.get(SchnellAktion.KLO)),
+		Taste(R.drawable.ic_arrow_big_down_lines, "Mach mal\nlangsamer", klick = klicks?.get(SchnellAktion.LANGSAMER)),
+		Taste(R.drawable.ic_apple, "Ich hab\nHunger", klick = klicks?.get(SchnellAktion.HUNGER)),
+		Taste(R.drawable.ic_alert_triangle, if (stand.bestaetigen) "Noch mal\ntippen" else "Bin gestürzt", farbe = if (stand.bestaetigen) Farbstil.ORANGE else Farbstil.ROT, klick = klicks?.get(SchnellAktion.STURZ)),
+		Taste(R.drawable.ic_thumb_up, "Alles gut", farbe = Farbstil.GRUEN, klick = klicks?.get(SchnellAktion.GUT)),
 	)
 
-	// Schmale Zeile für Spotify, grün solange es etwas zu steuern gibt
-	private fun musik(views: RemoteViews, stand: SchnellStand, nacht: Boolean, faktor: Float, klicks: Map<SchnellAktion, PendingIntent>?) {
-		val grau = SeitenFarben.normal(nacht).copy(schrift = SeitenFarben.grau(nacht))
+	private fun musik(context: Context, views: RemoteViews, stand: SchnellStand, nacht: Boolean, faktor: Float, klicks: Map<SchnellAktion, PendingIntent>?) = with(views) {
+		val ruhig = Color.rgb(0x14, 0x66, 0x3A)
+		setInt(R.id.zugriff_musik, "setBackgroundColor", Farbstil.musikGrund(nacht))
+		setInt(R.id.zugriff_musik_linie, "setColorFilter", Farbstil.GRUEN)
+		setInt(R.id.zugriff_musik_symbol, "setColorFilter", Farbstil.MUSIK_HELL)
+		text(R.id.zugriff_musik_name, "Spotify", 29f * faktor)
+		text(R.id.zugriff_musik_titel, stand.musikTitel.orEmpty(), 22f * faktor, Color.rgb(0xD1, 0xFA, 0xE5))
 		val name = when (stand.musikHinweis) {
 			Hinweis.ANMELDEN -> "Anmelden"
-			Hinweis.EMPFANG -> "Kein Empfang"
-			Hinweis.GERAET -> "Spotify schläft"
+			Hinweis.EMPFANG -> "Kein Netz"
+			Hinweis.GERAET -> "Schläft"
 			Hinweis.LADEN -> "Lädt …"
 			else -> if (stand.musikLaeuft) "Pause" else "Abspielen"
 		}
 		val startbar = stand.musikHinweis == null || stand.musikHinweis == Hinweis.NICHTS
-		views.setImageViewResource(R.id.schnell_musik_symbol, if (stand.musikLaeuft) R.drawable.ic_player_pause else R.drawable.ic_player_play)
-		zeile(views, R.id.schnell_musik, R.id.schnell_musik_symbol, R.id.schnell_musik_text, name, faktor, if (startbar) SeitenFarben.GRUEN else grau, klicks?.get(SchnellAktion.MUSIK))
-		zeile(views, R.id.schnell_titelweiter, R.id.schnell_titelweiter_symbol, R.id.schnell_titelweiter_text, "Weiter", faktor, if (stand.musikHinweis == null) SeitenFarben.GRUEN else grau, klicks?.get(SchnellAktion.TITEL))
-	}
-
-	private fun zeile(views: RemoteViews, flaeche: Int, symbol: Int, text: Int, name: String, faktor: Float, farbe: Farbe, klick: PendingIntent?) {
-		views.setInt(flaeche, "setBackgroundColor", farbe.hintergrund)
-		views.setInt(symbol, "setColorFilter", farbe.schrift)
-		text(views, text, name, 24f * faktor, farbe)
-		klick?.let { views.setOnClickPendingIntent(flaeche, it) }
+		val tasten = Tasten(context, nacht, faktor, ruhig)
+		removeAllViews(R.id.zugriff_musik_tasten)
+		addView(R.id.zugriff_musik_tasten, tasten.bauen(Taste(if (stand.musikLaeuft) R.drawable.ic_player_pause else R.drawable.ic_player_play, name, farbe = Farbstil.GRUEN.takeIf { startbar }, klick = klicks?.get(SchnellAktion.MUSIK)), Tastenart.QUER, 28f))
+		addView(R.id.zugriff_musik_tasten, tasten.bauen(Taste(R.drawable.ic_player_skip_forward, "Weiter", farbe = Farbstil.GRUEN.takeIf { stand.musikHinweis == null }, klick = klicks?.get(SchnellAktion.TITEL)), Tastenart.QUER, 28f))
 	}
 
 	private fun licht(licht: Lichtstand): String = when (licht.lage) {
@@ -113,29 +100,5 @@ object SchnellAnsicht {
 			Lichtstufe.AN -> if (licht.an) "immer an" else "schaltet …"
 			Lichtstufe.AUS -> if (licht.an) "schaltet …" else "immer aus"
 		}
-	}
-
-	private fun tasten(stand: SchnellStand, nacht: Boolean): List<Taste> {
-		val lichtfarbe = when {
-			stand.licht.an -> SeitenFarben.GELB
-			stand.licht.lage == Lichtlage.DA -> null
-			else -> SeitenFarben.normal(nacht).copy(schrift = SeitenFarben.grau(nacht))
-		}
-		return listOf(
-			Taste(SchnellAktion.CENTER, R.id.schnell_center, R.id.schnell_center_symbol, R.id.schnell_center_text, R.id.schnell_center_zusatz, "Control Center"),
-			Taste(SchnellAktion.WLAN, R.id.schnell_wlan, R.id.schnell_wlan_symbol, R.id.schnell_wlan_text, R.id.schnell_wlan_zusatz, "WLAN", stand.wlan.text, if (stand.wlan == Wlanlage.AN) SeitenFarben.BLAU else null),
-			Taste(SchnellAktion.KARTE, R.id.schnell_karte, R.id.schnell_karte_symbol, R.id.schnell_karte_text, R.id.schnell_karte_zusatz, "Karte"),
-			Taste(SchnellAktion.HAUSE, R.id.schnell_hause, R.id.schnell_hause_symbol, R.id.schnell_hause_text, R.id.schnell_hause_zusatz, "Nach Hause", if (stand.zuhause) "" else "nicht gesetzt"),
-			Taste(SchnellAktion.BILDSCHIRM, R.id.schnell_bildschirm, R.id.schnell_bildschirm_symbol, R.id.schnell_bildschirm_text, R.id.schnell_bildschirm_zusatz, "Bildschirm aus"),
-			Taste(SchnellAktion.NACHRICHT, R.id.schnell_nachricht, R.id.schnell_nachricht_symbol, R.id.schnell_nachricht_text, R.id.schnell_nachricht_zusatz, "Nachricht", if (stand.gruppe) "" else "nicht eingerichtet", SeitenFarben.BLAU),
-			Taste(SchnellAktion.LICHT, R.id.schnell_licht, R.id.schnell_licht_symbol, R.id.schnell_licht_text, R.id.schnell_licht_zusatz, "Rücklicht", licht(stand.licht), lichtfarbe),
-			Taste(SchnellAktion.SPERRE, R.id.schnell_sperre, R.id.schnell_sperre_symbol, R.id.schnell_sperre_text, R.id.schnell_sperre_zusatz, "Regensperre", if (stand.sperrbar) "" else "nicht erlaubt"),
-		)
-	}
-
-	private fun text(views: RemoteViews, id: Int, text: String, groesse: Float, farbe: Farbe) {
-		views.setTextViewText(id, text)
-		views.setTextColor(id, farbe.schrift)
-		views.setTextViewTextSize(id, TypedValue.COMPLEX_UNIT_PX, groesse)
 	}
 }

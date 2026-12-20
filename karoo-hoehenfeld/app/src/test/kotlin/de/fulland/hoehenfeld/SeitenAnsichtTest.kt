@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
- * Version: 1.34.0
- * Geändert: 19.12.2026 20:28
+ * Version: 1.35.0
+ * Geändert: 20.12.2026 08:44
  */
 package de.fulland.hoehenfeld
 
@@ -484,6 +484,34 @@ class SeitenAnsichtTest {
 	private fun kartenBild(name: String, werte: KartenWerte, hoehe: Int, nacht: Boolean) {
 		val context = RuntimeEnvironment.getApplication()
 		speichern(name, KartenAnsicht.bauen(context, 480, hoehe, werte, nacht), 480, hoehe)
+	}
+
+	@Test
+	fun farbig() {
+		val context = RuntimeEnvironment.getApplication()
+		val schrift = Typeface.createFromFile(File("src/test/schrift/IBMPlexSans-Bold.ttf"))
+		val grund = Instrumente.VORSCHAU.copy(farbig = true, regen = null, licht = Lichtstufe.AUTO)
+		val tag = SeitenWerte.VORSCHAU.copy(temperatur = 4.0)
+		val gegen = tag.copy(steigung = 8.4, watt = 312.0, puls = 168.0, kadenz = 71.0, gegenwind = 18.0, windrichtung = 160.0, geschwindigkeit = 4.5, strecke = 142_600.0, restStrecke = 112_300.0)
+		fun seite(name: String, w: SeitenWerte, nacht: Boolean, i: Instrumente = grund, abbiegen: Abbiegehinweis? = null) {
+			val views = SeitenAnsicht.bauen(context, 480, 726, w, nacht, abbiegen = abbiegen, schnellKlicks = SchnellReceiver.klicks(context), instrumente = i, lichtKlicks = LichtReceiver.klicks(context))
+			val bytes = bilder(speichern(name, views, 480, 726, schrift))
+			assertTrue("$name $bytes", bytes < 460_000)
+		}
+		seite("y1", tag, false)
+		seite("y2", gegen, true)
+		seite("y3", tag.copy(gegenwind = 1.0, windrichtung = 95.0, wind = 4.0, boeen = 8.0, lichtAn = false), false, grund.copy(regen = Instrumente.VORSCHAU.regen))
+		seite("y4", tag, false, grund.copy(verkehr = Verkehr(listOf(46, 84, 112), 3, 52, nah = true)))
+		seite("y5", tag, false, grund.copy(verkehr = Verkehr(listOf(118))))
+		seite("y6", tag, false, grund.copy(verkehr = Verkehr(vorbei = true)))
+		seite("y7", tag, false, grund.copy(menue = true))
+		seite("y8", gegen, true, grund.copy(menue = true, licht = Lichtstufe.AN))
+		seite("y9", SeitenWerte(), false, Instrumente(farbig = true))
+		seite("z1", tag.copy(geschwindigkeit = 28.5, restStrecke = null, kadenz = null, getrennt = setOf(Bereich.LEISTUNG, Bereich.SCHALTUNG), aus = setOf(Bereich.PULS, Bereich.RADAR_LICHT), lichtAn = null, pause = Verpflegung.naechste(2_710_000.0, 15, 45)), false, grund.copy(hoehenbild = Hoehenbild(listOf(80, 82, 85, 90, 88), 1f), licht = null))
+		seite("z2", tag, false, abbiegen = Abbiegehinweis(R.drawable.ic_flag, 120, 40, 14, ziel = true))
+		val zugriff = SchnellStand(true, gruppe = true, sperrbar = true, wlan = Wlanlage.AN, musikLaeuft = true, musikTitel = "Ein ziemlich langer Titel", licht = Lichtstand(Lichtlage.DA, "STEADY4", listOf("STEADY4"), grund = "dunkel"))
+		speichern("z3", SeitenAnsicht.bauen(context, 480, 726, tag, false, schnell = zugriff, schnellKlicks = SchnellReceiver.klicks(context)), 480, 726, schrift)
+		speichern("z4", SeitenAnsicht.bauen(context, 480, 726, tag, true, schnell = zugriff.copy(nachrichten = true)), 480, 726, schrift)
 	}
 
 	@Test

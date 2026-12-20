@@ -1,7 +1,7 @@
 /*
  * Datei: Schnellzugriff.kt
- * Version: 1.7.0
- * Geändert: 19.12.2026 18:05
+ * Version: 1.8.0
+ * Geändert: 20.12.2026 08:44
  */
 package de.fulland.hoehenfeld
 
@@ -40,7 +40,7 @@ enum class SchnellAktion {
 }
 
 // nachrichten zeigt die zweite Seite, bestaetigen wartet auf das zweite Antippen beim Sturz
-data class SchnellStand(val zuhause: Boolean, val gruppe: Boolean = false, val nachrichten: Boolean = false, val bestaetigen: Boolean = false, val ziel: String? = null, val licht: Lichtstand = Lichtstand(Lichtlage.FEHLT), val sperrbar: Boolean = false, val wlan: Wlanlage = Wlanlage.AUS, val musikLaeuft: Boolean = false, val musikHinweis: Hinweis? = null)
+data class SchnellStand(val zuhause: Boolean, val gruppe: Boolean = false, val nachrichten: Boolean = false, val bestaetigen: Boolean = false, val ziel: String? = null, val licht: Lichtstand = Lichtstand(Lichtlage.FEHLT), val sperrbar: Boolean = false, val wlan: Wlanlage = Wlanlage.AUS, val musikLaeuft: Boolean = false, val musikHinweis: Hinweis? = null, val musikTitel: String? = null)
 
 // Tasten für den Karoo, erreichbar durch Antippen von Tempo und Wind
 object Schnellzugriff {
@@ -72,7 +72,7 @@ object Schnellzugriff {
 	fun stand(context: Context, jetzt: Long): SchnellStand? {
 		if (jetzt >= offenBis) return null
 		val musik = Musik.takt(sichtbar = true)
-		return SchnellStand(Einstellungen.zuhause(context) != null, Gruppeneinstellung.eingerichtet(context), nachrichten, jetzt < sturzBis, Gruppe.treffpunkt(jetzt)?.name, Licht.stand(jetzt), Regensperre.erlaubt(context), Wlan.lage(context), musik.wiedergabe?.laeuft == true, musik.hinweis)
+		return SchnellStand(Einstellungen.zuhause(context) != null, Gruppeneinstellung.eingerichtet(context), nachrichten, jetzt < sturzBis, Gruppe.treffpunkt(jetzt)?.name, Licht.stand(jetzt), Regensperre.erlaubt(context), Wlan.lage(context), musik.wiedergabe?.laeuft == true, musik.hinweis, musik.wiedergabe?.titel)
 	}
 
 	private fun senden(effekt: KarooEffect) {

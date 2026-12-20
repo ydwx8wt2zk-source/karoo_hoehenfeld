@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: AndroidManifest.xml
-	Version: 1.15.0
-	Geändert: 19.12.2026 19:42
+	Version: 1.16.0
+	Geändert: 20.12.2026 08:44
 -->
 <manifest
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -58,6 +58,10 @@
 
 		<receiver
 			android:name=".HalteReceiver"
+			android:exported="false" />
+
+		<receiver
+			android:name=".LichtReceiver"
 			android:exported="false" />
 
 		<receiver

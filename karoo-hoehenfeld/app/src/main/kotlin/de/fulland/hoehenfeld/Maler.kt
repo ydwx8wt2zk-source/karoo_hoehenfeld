@@ -1,0 +1,137 @@
+/*
+ * Datei: Maler.kt
+ * Version: 1.0.0
+ * Geändert: 20.12.2026 08:44
+ */
+package de.fulland.hoehenfeld
+
+import android.content.Context
+import android.graphics.Bitmap
+import android.graphics.Canvas
+import android.graphics.Color
+import android.graphics.Paint
+import android.graphics.Typeface
+import android.os.Build
+import kotlin.math.roundToInt
+
+// Farben der neuen Darstellung: grün ist gut, orange heißt aufpassen, rot handeln. Dunkle Flächen lassen sich antippen.
+object Farbstil {
+	val GRUEN = Color.rgb(0x1B, 0x9A, 0x4A)
+	val ORANGE = Color.rgb(0xF5, 0xA3, 0x07)
+	val ROT = Color.rgb(0xD6, 0x28, 0x39)
+	val BLAU = Color.rgb(0x2F, 0x6F, 0xD6)
+	val MUSIK_HELL = Color.rgb(0x4A, 0xDE, 0x80)
+	val ZONEN = listOf(Color.rgb(0x9A, 0x9A, 0x9A), BLAU, GRUEN, ORANGE, Color.rgb(0xF0, 0x64, 0x2A), ROT, Color.rgb(0x8A, 0x3F, 0xC4))
+
+	fun grund(nacht: Boolean): Int = if (nacht) Color.BLACK else Color.WHITE
+
+	fun schrift(nacht: Boolean): Int = if (nacht) Color.WHITE else Color.BLACK
+
+	fun neben(nacht: Boolean): Int = if (nacht) Color.rgb(0xC4, 0xC4, 0xC4) else Color.rgb(0x44, 0x44, 0x44)
+
+	fun leer(nacht: Boolean): Int = if (nacht) Color.rgb(0x38, 0x38, 0x38) else Color.rgb(0xDF, 0xDF, 0xDF)
+
+	fun band(nacht: Boolean): Int = if (nacht) Color.rgb(0x14, 0x14, 0x14) else Color.rgb(0xF2, 0xF2, 0xF2)
+
+	// Hintergrund und Tasten der antippbaren Seiten
+	fun dunkel(nacht: Boolean): Int = if (nacht) Color.rgb(0x14, 0x14, 0x14) else Color.rgb(0x1F, 0x29, 0x33)
+
+	fun taste(nacht: Boolean): Int = if (nacht) Color.rgb(0x33, 0x33, 0x33) else Color.rgb(0x3A, 0x46, 0x52)
+
+	fun musikGrund(nacht: Boolean): Int = if (nacht) Color.rgb(0x06, 0x21, 0x0F) else Color.rgb(0x0C, 0x3B, 0x1E)
+
+	fun gut(nacht: Boolean): Int = if (nacht) Color.rgb(0x35, 0xC4, 0x6A) else Color.rgb(0x15, 0x80, 0x3D)
+
+	fun blau(nacht: Boolean): Int = if (nacht) Color.rgb(0x4C, 0x8D, 0xFF) else Color.rgb(0x1D, 0x5F, 0xBF)
+
+	// Schwarz auf Orange, sonst Weiß
+	fun auf(farbe: Int): Int = if (farbe == ORANGE || farbe == MUSIK_HELL) Color.BLACK else Color.WHITE
+
+	// Kopf nach Wind, die Schrift ist immer weiß. Nachts gedämpft.
+	fun wind(gegenwind: Int?, nacht: Boolean): Int = when (SeitenFarben.wind(gegenwind)) {
+		SeitenFarben.GRUEN -> if (nacht) Color.rgb(0x14, 0x63, 0x2F) else GRUEN
+		SeitenFarben.ORANGE -> if (nacht) Color.rgb(0x75, 0x40, 0x00) else Color.rgb(0xC2, 0x62, 0x0A)
+		SeitenFarben.ROT -> if (nacht) Color.rgb(0x6E, 0x18, 0x26) else ROT
+		else -> if (nacht) Color.rgb(0x2B, 0x33, 0x3A) else Color.rgb(0x50, 0x60, 0x6E)
+	}
+
+	// Zarter Farbton einer Fläche. Gerundet auf Werte, die auch im kleinen Bildformat exakt gleich aussehen.
+	fun zart(farbe: Int, nacht: Boolean): Int {
+		val anteil = if (nacht) 0.2f else 0.14f
+		val grund = grund(nacht)
+		fun misch(a: Int, b: Int) = (a * anteil + b * (1 - anteil)).roundToInt()
+		return genau(Color.rgb(misch(Color.red(farbe), Color.red(grund)), misch(Color.green(farbe), Color.green(grund)), misch(Color.blue(farbe), Color.blue(grund))))
+	}
+
+	fun genau(farbe: Int): Int {
+		val rot = Color.red(farbe) shr 3
+		val gruen = Color.green(farbe) shr 2
+		val blau = Color.blue(farbe) shr 3
+		return Color.rgb((rot shl 3) or (rot shr 2), (gruen shl 2) or (gruen shr 4), (blau shl 3) or (blau shr 2))
+	}
+}
+
+// Zeichenhilfen mit den Maßen der 480 Punkte breiten Vorlage
+class Maler(val context: Context, val nacht: Boolean, private val faktor: Float) {
+	val paint = Paint(Paint.ANTI_ALIAS_FLAG)
+
+	fun bild(breite: Float, hoehe: Float, grund: Int, art: Bitmap.Config = Bitmap.Config.RGB_565, malen: Canvas.() -> Unit): Bitmap {
+		val bitmap = Bitmap.createBitmap((breite * faktor).roundToInt().coerceAtLeast(1), (hoehe * faktor).roundToInt().coerceAtLeast(1), art)
+		Canvas(bitmap).apply {
+			if (grund != Color.TRANSPARENT) drawColor(grund)
+			scale(bitmap.width / breite, bitmap.height / hoehe)
+			malen()
+		}
+		return bitmap
+	}
+
+	// Enthält nur die Deckkraft und ist halb so groß, die Farbe kommt erst beim Anzeigen dazu
+	fun maske(breite: Float, hoehe: Float, malen: Canvas.() -> Unit): Bitmap = bild(breite, hoehe, Color.TRANSPARENT, Bitmap.Config.ALPHA_8, malen)
+
+	fun kasten(canvas: Canvas, x: Float, y: Float, breite: Float, hoehe: Float, farbe: Int, rund: Float = 0f) {
+		paint.style = Paint.Style.FILL
+		paint.color = farbe
+		canvas.drawRoundRect(x, y, x + breite, y + hoehe, rund, rund, paint)
+	}
+
+	fun symbol(canvas: Canvas, id: Int, x: Float, y: Float, groesse: Float, farbe: Int) = Windkopf.symbol(context, canvas, id, Farbe(0, farbe), x, y, groesse)
+
+	private fun stift(farbe: Int, groesse: Float, fett: Boolean) = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+		color = farbe
+		textSize = groesse
+		typeface = Typeface.create(Typeface.DEFAULT, Typeface.BOLD)
+		if (!fett) halbfett(this)
+	}
+
+	// Etwas leichter als fett, ältere Geräte kennen nur fett
+	private fun halbfett(stift: Paint) {
+		if (Build.VERSION.SDK_INT >= 28) stift.typeface = Typeface.create(Typeface.DEFAULT, 600, false)
+	}
+
+	fun wort(canvas: Canvas, text: String, x: Float, y: Float, groesse: Float, farbe: Int, fett: Boolean = true, maxBreite: Float = 999f, lage: Paint.Align = Paint.Align.CENTER) {
+		val stift = stift(farbe, groesse, fett)
+		stift.textAlign = lage
+		Windkopf.einpassen(stift, text, maxBreite)
+		canvas.drawText(text, x, y, stift)
+	}
+
+	// Große Zahl mit kleiner Nachkommastelle, zurück kommt die Breite
+	fun zahl(canvas: Canvas, text: String, x: Float, y: Float, groesse: Float, farbe: Int, maxBreite: Float = 999f, lage: Paint.Align = Paint.Align.CENTER, klein: Float = 0.55f): Float {
+		val ganz = text.substringBefore('.')
+		val rest = text.removePrefix(ganz)
+		val gross = stift(farbe, groesse, true)
+		val nach = stift(farbe, groesse * klein, true)
+		val breite = gross.measureText(ganz) + nach.measureText(rest)
+		val passend = if (breite > maxBreite) maxBreite / breite else 1f
+		gross.textSize *= passend
+		nach.textSize *= passend
+		val links = when (lage) {
+			Paint.Align.LEFT -> x
+			Paint.Align.RIGHT -> x - breite * passend
+			else -> x - breite * passend / 2
+		}
+		canvas.drawText(ganz, links, y, gross)
+		canvas.drawText(rest, links + gross.measureText(ganz), y, nach)
+		return breite * passend
+	}
+}

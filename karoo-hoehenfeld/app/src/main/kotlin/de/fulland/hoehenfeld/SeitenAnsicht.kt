@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsicht.kt
- * Version: 1.15.0
- * Geändert: 19.12.2026 18:05
+ * Version: 1.16.0
+ * Geändert: 20.12.2026 08:44
  */
 package de.fulland.hoehenfeld
 
@@ -45,23 +45,28 @@ object SeitenAnsicht {
 		val wertGroesse: Float,
 	)
 
-	fun bauen(context: Context, breite: Int, hoehe: Int, werte: SeitenWerte, nacht: Boolean, pauseKlick: PendingIntent? = null, abbiegen: Abbiegehinweis? = null, anstieg: Anstiegslage? = null, anstiegKlick: PendingIntent? = null, schnell: SchnellStand? = null, schnellKlicks: Map<SchnellAktion, PendingIntent>? = null, instrumente: Instrumente? = null): RemoteViews {
+	fun bauen(context: Context, breite: Int, hoehe: Int, werte: SeitenWerte, nacht: Boolean, pauseKlick: PendingIntent? = null, abbiegen: Abbiegehinweis? = null, anstieg: Anstiegslage? = null, anstiegKlick: PendingIntent? = null, schnell: SchnellStand? = null, schnellKlicks: Map<SchnellAktion, PendingIntent>? = null, instrumente: Instrumente? = null, lichtKlicks: Map<Lichtaktion, PendingIntent>? = null): RemoteViews {
 		val faktor = min(breite / BASIS_BREITE, hoehe / BASIS_HOEHE)
 		val dichte = context.resources.displayMetrics.density
 		val normal = SeitenFarben.normal(nacht)
 		val views = RemoteViews(context.packageName, R.layout.field_komplettseite)
 
 		views.setInt(R.id.seite, "setBackgroundColor", SeitenFarben.linie(nacht))
-		SchnellAnsicht.fuellen(views, schnell, nacht, faktor, schnellKlicks)
-		views.setViewVisibility(R.id.rund, if (instrumente != null && schnell == null) View.VISIBLE else View.GONE)
+		val oeffnen = schnellKlicks?.get(SchnellAktion.OEFFNEN)
+		val ganz = when {
+			schnell != null -> SchnellAnsicht.bauen(context, schnell, nacht, faktor, schnellKlicks)
+			instrumente?.farbig == true -> FarbAnsicht.bauen(context, breite, hoehe, werte, instrumente, nacht, abbiegen, anstieg, pauseKlick, anstiegKlick, oeffnen, lichtKlicks)
+			instrumente != null -> InstrumentenAnsicht.bauen(context, breite, hoehe, werte, instrumente, nacht, abbiegen, anstieg, pauseKlick, anstiegKlick, oeffnen)
+			else -> null
+		}
 		views.removeAllViews(R.id.rund)
-		if (instrumente != null) {
-			views.setViewVisibility(R.id.seite_inhalt, View.GONE)
-			if (schnell == null) {
-				views.addView(R.id.rund, InstrumentenAnsicht.bauen(context, breite, hoehe, werte, instrumente, nacht, abbiegen, anstieg, pauseKlick, anstiegKlick, schnellKlicks?.get(SchnellAktion.OEFFNEN)))
-			}
+		views.setViewVisibility(R.id.rund, if (ganz != null) View.VISIBLE else View.GONE)
+		views.setViewVisibility(R.id.seite_inhalt, if (ganz == null) View.VISIBLE else View.GONE)
+		if (ganz != null) {
+			views.addView(R.id.rund, ganz)
 			return views
 		}
+		oeffnen?.let { views.setOnClickPendingIntent(R.id.windkopf, it) }
 
 		val kopfHoehe = (hoehe * KOPF_HOEHE / BASIS_HOEHE).roundToInt().coerceAtLeast(1)
 		val kopfFarbe = SeitenFarben.wind(werte.gegenwind?.roundToInt()) ?: normal

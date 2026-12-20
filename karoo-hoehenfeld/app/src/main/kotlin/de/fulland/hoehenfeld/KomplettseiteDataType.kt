@@ -1,7 +1,7 @@
 /*
  * Datei: KomplettseiteDataType.kt
- * Version: 1.15.0
- * Geändert: 19.12.2026 18:59
+ * Version: 1.16.0
+ * Geändert: 20.12.2026 08:44
  */
 package de.fulland.hoehenfeld
 
@@ -54,12 +54,14 @@ class KomplettseiteDataType(
 		val klick = if (config.preview) null else VerpflegungReceiver.klick(context)
 		val anstiegKlick = if (config.preview) null else AnstiegReceiver.klick(context)
 		val schnellKlicks = if (config.preview) null else SchnellReceiver.klicks(context)
+		val lichtKlicks = if (config.preview) null else LichtReceiver.klicks(context)
 
 		// Der Karoo nimmt höchstens eine Aktualisierung pro Sekunde an
 		val executor = Executors.newSingleThreadScheduledExecutor()
 		var letzterStand: Stand? = null
 		executor.scheduleWithFixedDelay({
 			try {
+				val licht = if (config.preview) null else Licht.anzeige(System.currentTimeMillis()).takeIf { it.lage == Lichtlage.DA }
 				val werte = if (config.preview) {
 					speicher.werte
 				} else {
@@ -68,7 +70,7 @@ class KomplettseiteDataType(
 						axsTeile = AkkuTeile.mitSchaltwerk(AkkuTeile.axs(speicher.geraete, jetzt), speicher.schaltwerk),
 						radarAkku = AkkuTeile.radar(speicher.geraete, jetzt),
 						aus = Verbindungen.aus(jetzt),
-						lichtAn = Licht.anzeige(jetzt).takeIf { it.lage == Lichtlage.DA }?.an,
+						lichtAn = licht?.an,
 						watt = speicher.watt[Einstellungen.wattSekunden(context)],
 						wattSekunden = Einstellungen.wattSekunden(context),
 						kalorien = Verpflegungsstand.kalorien?.toInt(),
@@ -78,15 +80,21 @@ class KomplettseiteDataType(
 						fahrzeit = null,
 					)
 				}
+				val darstellung = Einstellungen.darstellung(context)
+				val verkehr = Radarverkehr.stand(System.currentTimeMillis())
+				// Kommt ein Auto, hat die Straße Vorrang
+				if (verkehr.autos.isNotEmpty()) Lichtmenue.schliessen()
 				val instrumente = when {
-					!Einstellungen.rundinstrumente(context) -> null
-					config.preview -> Instrumente.VORSCHAU
-					else -> Instrumente(Fahrtverlauf.zonenzeit(), Abbiegen.hoehenbild() ?: Fahrtverlauf.hoehenbild(), Fahrtverlauf.tempo(), Regenstreifen.stufen(System.currentTimeMillis()))
+					darstellung == Darstellung.KLASSISCH -> null
+					config.preview -> Instrumente.VORSCHAU.copy(farbig = darstellung == Darstellung.FARBIG)
+					else -> Instrumente(Fahrtverlauf.zonenzeit(), Abbiegen.hoehenbild() ?: Fahrtverlauf.hoehenbild(), Fahrtverlauf.tempo(), Regenstreifen.stufen(System.currentTimeMillis())).let {
+						if (darstellung == Darstellung.FARBIG) it.copy(farbig = true, licht = licht?.stufe, menue = licht != null && Lichtmenue.offen(System.currentTimeMillis()), verkehr = verkehr) else it
+					}
 				}
 				val stand = Stand(werte, istNacht(context), if (config.preview) null else Abbiegen.hinweis(), if (config.preview) null else Abbiegen.anstieg(), if (config.preview) null else Schnellzugriff.stand(context, System.currentTimeMillis()), instrumente)
 				if (stand != letzterStand) {
 					emitter.updateView(
-						SeitenAnsicht.bauen(context, config.viewSize.first, config.viewSize.second, stand.werte, stand.nacht, klick, stand.abbiegen, stand.anstieg, anstiegKlick, stand.schnell, schnellKlicks, stand.instrumente),
+						SeitenAnsicht.bauen(context, config.viewSize.first, config.viewSize.second, stand.werte, stand.nacht, klick, stand.abbiegen, stand.anstieg, anstiegKlick, stand.schnell, schnellKlicks, stand.instrumente, lichtKlicks),
 					)
 					letzterStand = stand
 				}
