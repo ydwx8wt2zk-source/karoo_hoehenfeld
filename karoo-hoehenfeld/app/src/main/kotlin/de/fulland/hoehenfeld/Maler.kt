@@ -1,7 +1,7 @@
 /*
  * Datei: Maler.kt
- * Version: 1.0.0
- * Geändert: 20.12.2026 08:55
+ * Version: 1.1.0
+ * Geändert: 20.12.2026 15:09
  */
 package de.fulland.hoehenfeld
 
@@ -22,6 +22,10 @@ object Farbstil {
 	val ORANGE = Color.rgb(0xF5, 0xA3, 0x07)
 	val ROT = Color.rgb(0xD6, 0x28, 0x39)
 	val BLAU = Color.rgb(0x2F, 0x6F, 0xD6)
+	// Signalfarben für Verkehr von hinten, nachts genauso hell
+	val RADAR_GELB = Color.rgb(0xFF, 0xE6, 0x00)
+	val RADAR_ROT = Color.rgb(0xFF, 0x0A, 0x1E)
+	val RADAR_GRUEN = Color.rgb(0x00, 0xD9, 0x5A)
 	val MUSIK_HELL = Color.rgb(0x4A, 0xDE, 0x80)
 	val ZONEN = listOf(Color.rgb(0x9A, 0x9A, 0x9A), BLAU, GRUEN, ORANGE, Color.rgb(0xF0, 0x64, 0x2A), ROT, Color.rgb(0x8A, 0x3F, 0xC4))
 
@@ -54,7 +58,7 @@ object Farbstil {
 	val MUSIK_RUHIG = Color.rgb(0x14, 0x53, 0x2D)
 
 	// Schwarz auf Orange, sonst Weiß
-	fun auf(farbe: Int): Int = if (farbe == ORANGE || farbe == MUSIK_HELL) Color.BLACK else Color.WHITE
+	fun auf(farbe: Int): Int = if (farbe == ORANGE || farbe == MUSIK_HELL || farbe == RADAR_GELB || farbe == RADAR_GRUEN) Color.BLACK else Color.WHITE
 
 	// Kopf nach Wind, die Schrift ist immer weiß. Nachts gedämpft.
 	fun wind(gegenwind: Int?, nacht: Boolean): Int = when (SeitenFarben.wind(gegenwind)) {
@@ -95,11 +99,12 @@ class Maler(val context: Context, val nacht: Boolean, private val faktor: Float)
 	}
 
 	// Farbverlauf nach rechts unten, wirkt ruhiger als eine einfarbige Fläche
-	fun verlauf(canvas: Canvas, x: Float, y: Float, breite: Float, hoehe: Float, farbe: Int) {
-		val dunkel = Color.rgb((Color.red(farbe) * 0.62f).roundToInt(), (Color.green(farbe) * 0.62f).roundToInt(), (Color.blue(farbe) * 0.62f).roundToInt())
+	fun verlauf(canvas: Canvas, x: Float, y: Float, breite: Float, hoehe: Float, farbe: Int, dunkel: Int = dunkler(farbe)) {
 		val flaeche = Paint(Paint.DITHER_FLAG).apply { shader = LinearGradient(x, y, x + breite, y + hoehe, farbe, dunkel, Shader.TileMode.CLAMP) }
 		canvas.drawRect(x, y, x + breite, y + hoehe, flaeche)
 	}
+
+	private fun dunkler(farbe: Int): Int = Color.rgb((Color.red(farbe) * 0.62f).roundToInt(), (Color.green(farbe) * 0.62f).roundToInt(), (Color.blue(farbe) * 0.62f).roundToInt())
 
 	// Enthält nur die Deckkraft und ist halb so groß, die Farbe kommt erst beim Anzeigen dazu
 	fun maske(breite: Float, hoehe: Float, malen: Canvas.() -> Unit): Bitmap = bild(breite, hoehe, Color.TRANSPARENT, Bitmap.Config.ALPHA_8, malen)

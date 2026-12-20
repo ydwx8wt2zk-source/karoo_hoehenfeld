@@ -1,7 +1,7 @@
 /*
  * Datei: MenuTest.kt
- * Version: 1.2.0
- * Geändert: 19.12.2026 20:28
+ * Version: 1.3.0
+ * Geändert: 20.12.2026 15:09
  */
 package de.fulland.hoehenfeld
 
@@ -76,6 +76,16 @@ class MenuTest {
 		repeat(9) { app.findViewById<View>(R.id.halte_umkreis_minus).performClick() }
 		assertEquals("1000 m" to "2 km", text(R.id.halte_abstand_wert) to text(R.id.halte_umkreis_wert))
 		assertEquals(1000 to 2, Einstellungen.halteAbstand(app) to Einstellungen.halteUmkreis(app))
+	}
+
+	@Test
+	fun radargrenze() {
+		val ziel = Intent(RuntimeEnvironment.getApplication(), MainActivity::class.java).putExtra(Menuseite.SCHLUESSEL, Menuseite.RADAR.ordinal)
+		val app = Robolectric.buildActivity(MainActivity::class.java, ziel).setup().get()
+		fun text(id: Int) = app.findViewById<TextView>(id).text.toString()
+		assertEquals(listOf("30 km/h schneller", "bis 29 km/h schneller", "ab 30 km/h schneller"), listOf(R.id.radar_wert, R.id.radar_gelb, R.id.radar_rot).map(::text))
+		app.findViewById<android.widget.SeekBar>(R.id.radar_schieber).progress = 10
+		assertEquals(60 to "60 km/h schneller", Einstellungen.radarGrenze(app) to text(R.id.radar_wert))
 	}
 
 	@Test

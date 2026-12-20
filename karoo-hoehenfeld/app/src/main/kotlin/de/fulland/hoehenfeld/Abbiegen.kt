@@ -1,7 +1,7 @@
 /*
  * Datei: Abbiegen.kt
- * Version: 1.5.0
- * Geändert: 20.12.2026 08:55
+ * Version: 1.6.0
+ * Geändert: 20.12.2026 15:09
  */
 package de.fulland.hoehenfeld
 
@@ -32,8 +32,8 @@ data class Abbiegehinweis(
 		get() = when {
 			ziel -> "Ziel"
 			kreisel -> "Kreisel"
-			symbol == R.drawable.ic_corner_up_right -> "rechts abbiegen"
-			symbol == R.drawable.ic_corner_up_left -> "links abbiegen"
+			symbol == R.drawable.ic_corner_up_right -> "rechts"
+			symbol == R.drawable.ic_corner_up_left -> "links"
 			symbol == R.drawable.ic_arrow_bear_right -> "halb rechts"
 			symbol == R.drawable.ic_arrow_bear_left -> "halb links"
 			symbol == R.drawable.ic_arrow_sharp_turn_right -> "scharf rechts"

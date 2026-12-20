@@ -1,7 +1,7 @@
 /*
  * Datei: KomplettseiteDataType.kt
- * Version: 1.16.0
- * Geändert: 20.12.2026 08:55
+ * Version: 1.17.0
+ * Geändert: 20.12.2026 15:09
  */
 package de.fulland.hoehenfeld
 
@@ -81,7 +81,7 @@ class KomplettseiteDataType(
 					)
 				}
 				val darstellung = Einstellungen.darstellung(context)
-				val verkehr = Radarverkehr.stand(System.currentTimeMillis())
+				val verkehr = Radarverkehr.stand(System.currentTimeMillis(), Einstellungen.radarGrenze(context))
 				// Kommt ein Auto, hat die Straße Vorrang
 				if (verkehr.autos.isNotEmpty()) Lichtmenue.schliessen()
 				val instrumente = when {

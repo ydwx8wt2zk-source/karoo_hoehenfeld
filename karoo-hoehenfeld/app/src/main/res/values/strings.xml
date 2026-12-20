@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: strings.xml
-	Version: 1.30.0
-	Geändert: 20.12.2026 08:55
+	Version: 1.31.0
+	Geändert: 20.12.2026 15:09
 -->
 <resources>
 	<string name="app_name">KarooApp</string>
@@ -40,6 +40,12 @@
 	<string name="halte_description">Café, Bäcker, Wasser, WC und Supermarkt entlang der Route oder in der Nähe, Antippen öffnet die Navigation</string>
 	<string name="halt_km">km</string>
 	<string name="halte_quelle">Halte: © OpenStreetMap-Mitwirkende (ODbL), einmal pro Woche aktualisiert für Deutschland, Österreich, die Schweiz und Benelux. Angaben und Öffnungszeiten können fehlen oder veraltet sein.</string>
+	<string name="menu_radar">Radar</string>
+	<string name="radar_titel">Rot ab</string>
+	<string name="radar_schneller">%1$d km/h schneller</string>
+	<string name="radar_gelb">bis %1$d km/h schneller</string>
+	<string name="radar_rot">ab %1$d km/h schneller</string>
+	<string name="radar_info">Gemeint ist der Unterschied zu deinem eigenen Tempo. Bis es gemessen ist, zählt die Warnstufe des Radars.</string>
 	<string name="reifen_name">Reifendruck</string>
 	<string name="reifen_description">Druck vorn und hinten mit Zielbereich und Warnung bei Druckverlust</string>
 	<string name="menu_reifen">Reifendruck</string>

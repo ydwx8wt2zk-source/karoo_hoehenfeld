@@ -1,7 +1,7 @@
 /*
  * Datei: Radarverkehr.kt
- * Version: 1.0.0
- * Geändert: 20.12.2026 08:55
+ * Version: 1.1.0
+ * Geändert: 20.12.2026 15:09
  */
 package de.fulland.hoehenfeld
 
@@ -9,60 +9,100 @@ import io.hammerhead.karooext.KarooSystemService
 import io.hammerhead.karooext.models.DataType
 import io.hammerhead.karooext.models.OnStreamState
 import io.hammerhead.karooext.models.StreamState
+import kotlin.math.abs
 import kotlin.math.ceil
 import kotlin.math.roundToInt
 
-// autos sind Entfernungen in Metern, das nächste zuerst. sekunden und kmh fehlen, bis sich das Tempo abschätzen lässt.
-data class Verkehr(val autos: List<Int> = emptyList(), val sekunden: Int? = null, val kmh: Int? = null, val nah: Boolean = false, val vorbei: Boolean = false)
+// kmh ist der Unterschied zum eigenen Tempo und fehlt, bis er sich abschätzen lässt
+data class Auto(val meter: Int, val kmh: Int? = null, val schnell: Boolean = false) {
+	val sekunden: Int?
+		get() = kmh?.takeIf { it > 0 }?.let { ceil(meter * 3.6 / it).toInt().coerceIn(1, 99) }
+}
 
-// Schätzt aus den Entfernungen, wie schnell das nächste Auto aufholt
+// autos sind nach Entfernung geordnet, das nächste zuerst
+data class Verkehr(val autos: List<Auto> = emptyList(), val vorbei: Boolean = false) {
+	// Ein schnelles Auto geht vor, auch wenn davor noch ein langsames fährt
+	val wichtigstes: Auto?
+		get() = autos.firstOrNull { it.schnell } ?: autos.firstOrNull()
+}
+
+// Schätzt für jedes Auto aus den Entfernungen, wie viel schneller es ist
 class Verkehrsrechner {
-	private val spur = ArrayDeque<Pair<Long, Double>>()
-	private var weiten: List<Double> = emptyList()
+	private class Spur {
+		val punkte = ArrayDeque<Pair<Long, Double>>()
+		var schnell = false
+
+		val meter: Double
+			get() = punkte.last().second
+
+		val gemessen: Boolean
+			get() = punkte.last().first - punkte.first().first >= MESSDAUER_MS
+
+		// Meter je Sekunde, positiv heißt es kommt näher
+		val tempo: Double
+			get() = if (gemessen) (punkte.first().second - meter) * 1000 / (punkte.last().first - punkte.first().first) else 0.0
+
+		fun erwartet(jetzt: Long): Double = meter - tempo * (jetzt - punkte.last().first) / 1000
+	}
+
+	private var spuren: List<Spur> = emptyList()
 	private var stufe = 0
 	private var gemeldet = 0L
 	private var vorbeiBis = 0L
 
 	@Synchronized
 	fun melden(sendet: Boolean, stufe: Int, entfernungen: List<Double>, jetzt: Long) {
-		val neu = entfernungen.filter { it.isFinite() && it > 0 }.sorted()
-		val vorher = weiten.firstOrNull()
+		val neu = if (sendet) entfernungen.filter { it.isFinite() && it > 0 }.sorted() else emptyList()
+		// Nach einer langen Lücke sind es andere Autos
+		val bekannt = if (jetzt - gemeldet > LUECKE_MS) emptyList() else spuren
+		val vorher = bekannt.firstOrNull()?.meter
 		if (!sendet) vorbeiBis = 0
 		// War das letzte Auto schon nah, hat es überholt. Sonst ist es vermutlich abgebogen.
 		else if (neu.isEmpty() && vorher != null && vorher < UEBERHOLT_M) vorbeiBis = jetzt + VORBEI_MS
-		weiten = if (sendet) neu else emptyList()
+		spuren = zuordnen(bekannt, neu, jetzt)
 		this.stufe = stufe
 		gemeldet = jetzt
-		val naechstes = weiten.firstOrNull()
-		if (naechstes == null) {
-			spur.clear()
-			return
-		}
-		// Ein Sprung heißt, dass jetzt ein anderes Auto das nächste ist
-		if (spur.isNotEmpty() && (naechstes - spur.last().second > SPRUNG_M || spur.last().second - naechstes > 3 * SPRUNG_M)) spur.clear()
-		spur += jetzt to naechstes
-		while (jetzt - spur.first().first > SPUR_MS) spur.removeFirst()
 	}
 
+	// Das Radar nennt nur Entfernungen. Jede gehört zu dem Auto, das jetzt dort erwartet wird.
+	private fun zuordnen(bekannt: List<Spur>, neu: List<Double>, jetzt: Long): List<Spur> {
+		val paare = bekannt.flatMap { spur -> neu.indices.map { Triple(spur, it, neu[it] - spur.erwartet(jetzt)) } }
+			.filter { (spur, index, _) -> neu[index] - spur.meter <= SPRUNG_M && spur.meter - neu[index] <= 3 * SPRUNG_M }
+			.sortedBy { abs(it.third) }
+		val vergeben = mutableMapOf<Int, Spur>()
+		for ((spur, index, _) in paare) if (index !in vergeben && spur !in vergeben.values) vergeben[index] = spur
+		return neu.mapIndexed { index, meter ->
+			(vergeben[index] ?: Spur()).apply {
+				punkte += jetzt to meter
+				while (jetzt - punkte.first().first > SPUR_MS) punkte.removeFirst()
+			}
+		}
+	}
+
+	// grenze ist der Unterschied in km/h, ab dem ein Auto als schnell gilt
 	@Synchronized
-	fun stand(jetzt: Long): Verkehr {
+	fun stand(jetzt: Long, grenze: Int): Verkehr {
 		// Ohne neue Meldung lieber nichts zeigen als eine alte Entfernung
-		if (weiten.isEmpty() || jetzt - gemeldet > STILLE_MS) return Verkehr(vorbei = jetzt < vorbeiBis)
-		val naechstes = weiten.first()
-		val dauer = (spur.last().first - spur.first().first) / 1000.0
-		val tempo = if (dauer >= 1.5) ((spur.first().second - spur.last().second) / dauer).takeIf { it > 1 } else null
-		val sekunden = tempo?.let { ceil(naechstes / it).toInt().coerceIn(1, 99) }
-		return Verkehr(weiten.map { it.roundToInt() }, sekunden, tempo?.let { (it * 3.6).roundToInt() }, stufe >= 2 || naechstes < NAH_M || (sekunden != null && sekunden <= NAH_S))
+		if (spuren.isEmpty() || jetzt - gemeldet > STILLE_MS) return Verkehr(vorbei = jetzt < vorbeiBis)
+		return Verkehr(
+			spuren.map { spur ->
+				val kmh = (spur.tempo * 3.6).roundToInt().takeIf { it > 3 }
+				// Solange die Messung fehlt, zählt die Warnstufe des Radars. Etwas Spielraum verhindert Flackern.
+				spur.schnell = if (spur.gemessen) (kmh ?: 0) >= grenze - (if (spur.schnell) SPIELRAUM else 0) else stufe >= 2
+				Auto(spur.meter.roundToInt(), kmh, spur.schnell)
+			},
+		)
 	}
 
 	private companion object {
-		const val NAH_M = 50
-		const val NAH_S = 4
 		const val SPRUNG_M = 15
 		const val UEBERHOLT_M = 45
+		const val MESSDAUER_MS = 1_500L
 		const val SPUR_MS = 3_500L
 		const val VORBEI_MS = 3_000L
+		const val LUECKE_MS = 5_000L
 		const val STILLE_MS = 15_000L
+		const val SPIELRAUM = 4
 	}
 }
 
@@ -89,5 +129,5 @@ object Radarverkehr {
 		karoo = null
 	}
 
-	fun stand(jetzt: Long): Verkehr = rechner.stand(jetzt)
+	fun stand(jetzt: Long, grenze: Int): Verkehr = rechner.stand(jetzt, grenze)
 }

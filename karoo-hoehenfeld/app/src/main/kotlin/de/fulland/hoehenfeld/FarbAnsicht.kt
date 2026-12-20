@@ -1,7 +1,7 @@
 /*
  * Datei: FarbAnsicht.kt
- * Version: 1.0.0
- * Geändert: 20.12.2026 08:55
+ * Version: 1.1.0
+ * Geändert: 20.12.2026 15:09
  */
 package de.fulland.hoehenfeld
 
@@ -21,7 +21,7 @@ import kotlin.math.min
 import kotlin.math.roundToInt
 import kotlin.math.sin
 
-// Farbige Hauptseite: Watt und Puls färben sich nach Zone, bei Verkehr von hinten wird die untere Leiste zur Straße.
+// Farbige Hauptseite: Watt und Puls färben sich nach Zone, bei Verkehr von hinten wird die untere Leiste zur Straße. Gelb ist langsam, rot ist schnell.
 // Einfarbige Teile sind Masken, damit die Übertragung zum Karoo klein bleibt.
 object FarbAnsicht {
 	private const val BASIS_BREITE = 480f
@@ -41,7 +41,7 @@ object FarbAnsicht {
 			setInt(R.id.f_seite, "setBackgroundColor", Farbstil.grund(nacht))
 			kopf(maler, w, instrumente)
 
-			val zeile = (hoehe * 98f / BASIS_HOEHE).roundToInt()
+			val zeile = (hoehe * 110f / BASIS_HOEHE).roundToInt()
 			val ersatz = when {
 				abbiegen != null -> AbbiegeAnsicht.bild(context, breite, zeile, abbiegen)
 				anstieg != null -> AnstiegAnsicht.bild(context, breite, zeile, anstieg, nacht)
@@ -55,7 +55,6 @@ object FarbAnsicht {
 			instrument(maler, w, Bereich.LEISTUNG, R.id.f_watt, R.id.f_watt_bild, R.id.f_watt_text, R.drawable.ic_bolt, w.watt, w.wattZonen, 0.0, "NP ${Format.ganz(w.np)}")
 			instrument(maler, w, Bereich.PULS, R.id.f_puls, R.id.f_puls_bild, R.id.f_puls_text, R.drawable.ic_heart, puls, w.pulsZonen, (w.pulsZonen.firstOrNull() ?: 0) * 0.6, "Ø ${Format.ganz(w.schnittPuls)}")
 			kadenz(maler, w)
-			setImageViewBitmap(R.id.f_zonen, zonenstreifen(maler, instrumente.zonenzeit))
 			gelaende(maler, w, instrumente.hoehenbild)
 			status(maler, w, instrumente)
 			menue(context, instrumente, nacht, faktor, lichtKlicks)
@@ -102,7 +101,7 @@ object FarbAnsicht {
 				var rechts = 466f
 				w.temperatur?.let { rechts = wetter(this, R.drawable.ic_temperature, "${Format.ganz(it)}°", rechts) }
 				w.wind?.let { rechts = wetter(this, R.drawable.ic_wind, "${it.roundToInt()}" + (w.boeen?.let { boeen -> "/${boeen.roundToInt()}" } ?: ""), rechts) }
-				wort(this, Windkopf.windText(w), 16f, 182f, 30f, VOLL, maxBreite = rechts - 26f, lage = Paint.Align.LEFT)
+				wort(this, Windkopf.windText(w), 16f, 184f, 31f, VOLL, maxBreite = rechts - 22f, lage = Paint.Align.LEFT)
 			}
 		}, Color.WHITE)
 		setViewVisibility(R.id.f_regen, if (regen == null) View.GONE else View.VISIBLE)
@@ -119,9 +118,9 @@ object FarbAnsicht {
 
 	// Symbol und Wert rechtsbündig, zurück kommt der linke Rand
 	private fun Maler.wetter(canvas: Canvas, symbol: Int, text: String, rechts: Float): Float {
-		val breite = zahl(canvas, text, rechts, 182f, 24f, VOLL, 90f, Paint.Align.RIGHT, 1f)
-		symbol(canvas, symbol, rechts - breite - 17f, 173f, 26f, VOLL)
-		return rechts - breite - 41f
+		val breite = zahl(canvas, text, rechts, 184f, 30f, VOLL, 104f, Paint.Align.RIGHT, 1f)
+		symbol(canvas, symbol, rechts - breite - 16f, 173f, 28f, VOLL)
+		return rechts - breite - 38f
 	}
 
 	// Tempo der letzten zehn Minuten, rechts ist jetzt
@@ -150,16 +149,15 @@ object FarbAnsicht {
 		// Mitte ist der Schnitt, der Ausschlag das aktuelle Tempo bis 10 km/h Unterschied
 		val unterschied = w.geschwindigkeit?.let { tempo -> w.schnitt?.let { (tempo - it) * 3.6 } }?.toFloat()
 		with(maler) {
-			maske(R.id.f_strecke_text, maske(480f, 84f) {
-				symbol(this, R.drawable.ic_route, 29f, 31f, 29f, NEBEN)
-				symbol(this, R.drawable.ic_gauge, 269f, 31f, 29f, NEBEN)
-				zahl(this, Format.kilometer(w.strecke), 118f, 68f, 62f, VOLL, 142f)
-				zahl(this, Format.dezimal(w.schnitt?.times(3.6)), 358f, 68f, 62f, VOLL, 142f)
-				rest?.let { wort(this, Format.kilometer(it), 230f, 30f, 22f, NEBEN, false, 56f, Paint.Align.RIGHT) }
-				unterschied?.let {
+			maske(R.id.f_strecke_text, maske(480f, 96f) {
+				// Mit drei Stellen vor dem Punkt fällt die Nachkommastelle weg
+				fun kurz(text: String): String = if (text.substringBefore('.').length >= 3) text.substringBefore('.') else text
+				wertepaar(this, 0f, R.drawable.ic_route, Format.kilometer(w.strecke), R.drawable.ic_flag, rest?.let { kurz(Format.kilometer(it)) })
+				val abweichung = unterschied?.let {
 					val text = Format.dezimal(abs(it).toDouble())
-					wort(this, (if (text == "0.0") "" else if (it > 0) "+" else "−") + text, 470f, 30f, 22f, NEBEN, false, 56f, Paint.Align.RIGHT)
+					(if (text == "0.0") "" else if (it > 0) "+" else "−") + if (text.length > 3) text.substringBefore('.') else text
 				}
+				wertepaar(this, 240f, R.drawable.ic_gauge, Format.dezimal(w.schnitt?.times(3.6)), R.drawable.ic_arrows_diff, abweichung)
 			}, Farbstil.schrift(nacht))
 			setImageViewBitmap(R.id.f_strecke_balken, bild(480f, 14f, Farbstil.grund(nacht)) {
 				val leer = Farbstil.leer(nacht)
@@ -176,6 +174,17 @@ object FarbAnsicht {
 				kasten(this, 359f, 0f, 4f, 14f, Farbstil.schrift(nacht))
 			})
 		}
+	}
+
+	// Große Zahl links, der dazugehörige kleinere Wert rechts daneben
+	private fun Maler.wertepaar(canvas: Canvas, x: Float, symbol: Int, wert: String, nebensymbol: Int, nebenwert: String?) {
+		symbol(canvas, symbol, x + 23f, 20f, 27f, NEBEN)
+		var frei = 220f
+		if (nebenwert != null) {
+			symbol(canvas, nebensymbol, x + 218f, 20f, 27f, NEBEN)
+			frei -= zahl(canvas, nebenwert, x + 232f, 89f, 37f, VOLL, 92f, Paint.Align.RIGHT, 0.75f) + 12f
+		}
+		zahl(canvas, wert, x + 10f, 89f, 68f, VOLL, frei, Paint.Align.LEFT, 0.7f)
 	}
 
 	private fun RemoteViews.instrument(maler: Maler, w: SeitenWerte, bereich: Bereich, flaeche: Int, bild: Int, text: Int, symbol: Int, wert: Double?, zonen: List<Int>, unten: Double, zusatz: String) {
@@ -221,7 +230,7 @@ object FarbAnsicht {
 				wort(this, Format.ganz(wert), 90f, 112f, 60f, Farbstil.schrift(nacht), maxBreite = 116f)
 			}
 		})
-		maske(text, maler.maske(180f, 28f) { if (!weg) maler.wort(this, zusatz, 90f, 20f, 23f, NEBEN, false, 170f) else if (getrennt) maler.wort(this, SeitenAnsicht.GETRENNT, 90f, 20f, 22f, VOLL, false, 170f) }, if (getrennt) SeitenFarben.getrennt(nacht) else Farbstil.schrift(nacht))
+		maske(text, maler.maske(180f, 38f) { if (!weg) maler.wort(this, zusatz, 90f, 28f, 32f, VOLL, maxBreite = 172f) else if (getrennt) maler.wort(this, SeitenAnsicht.GETRENNT, 90f, 27f, 28f, VOLL, maxBreite = 172f) }, if (getrennt) SeitenFarben.getrennt(nacht) else Farbstil.schrift(nacht))
 	}
 
 	private fun RemoteViews.kadenz(maler: Maler, w: SeitenWerte) {
@@ -253,36 +262,15 @@ object FarbAnsicht {
 						paint,
 					)
 				}
-				wort(this, "Ø ${Format.ganz(w.schnittKadenz)}", 44f, 174f, 23f, NEBEN, false, 84f)
+				wort(this, "Ø ${Format.ganz(w.schnittKadenz)}", 44f, 180f, 32f, VOLL, maxBreite = 84f)
 			}
 		}, Farbstil.schrift(maler.nacht))
-	}
-
-	// Minuten je Leistungszone in dieser Fahrt
-	private fun zonenstreifen(maler: Maler, minuten: List<Int>): Bitmap = with(maler) {
-		bild(480f, 26f, Farbstil.leer(nacht)) {
-			val summe = minuten.sum()
-			if (summe == 0) {
-				wort(this, "Zeit in Wattzonen", 240f, 20f, 18f, Farbstil.neben(nacht), false)
-				return@bild
-			}
-			val sichtbar = minuten.withIndex().filter { it.value > 0 }
-			// Jede Zone bekommt mindestens so viel Platz, dass ihre Zahl lesbar bleibt
-			val frei = 480f - sichtbar.size * 30f
-			var x = 0f
-			for ((zone, wert) in sichtbar) {
-				val breite = 30f + frei * wert / summe
-				kasten(this, x, 0f, breite, 26f, Farbstil.ZONEN[zone])
-				wort(this, wert.toString(), x + breite / 2, 20f, 19f, if (zone == 0 || zone == 3) Color.BLACK else Color.WHITE, maxBreite = breite - 4f)
-				x += breite
-			}
-		}
 	}
 
 	private fun RemoteViews.gelaende(maler: Maler, w: SeitenWerte, hoehenbild: Hoehenbild?) {
 		val nacht = maler.nacht
 		maske(R.id.f_gelaende_text, with(maler) {
-			maske(480f, 86f) {
+			maske(480f, 100f) {
 				val felder = listOf(
 					R.drawable.ic_trending_up to Format.ganz(w.anstieg),
 					R.drawable.ic_mountain to Format.ganz(w.hoehe),
@@ -290,8 +278,8 @@ object FarbAnsicht {
 					R.drawable.ic_stairs_up to Format.dezimal(w.climbIndex),
 				)
 				felder.forEachIndexed { index, (symbol, text) ->
-					symbol(this, symbol, index * 120f + 22f, 22f, 26f, NEBEN)
-					zahl(this, text, index * 120f + 61f, 80f, 52f, VOLL, 112f)
+					symbol(this, symbol, index * 120f + 24f, 24f, 29f, NEBEN)
+					zahl(this, text, index * 120f + 60f, 96f, 58f, VOLL, 112f, klein = 0.7f)
 				}
 			}
 		}, Farbstil.schrift(nacht))
@@ -346,34 +334,34 @@ object FarbAnsicht {
 
 	// Das Fahrrad ist rechts, die Autos kommen von links. Die Länge entspricht 140 Metern.
 	private fun RemoteViews.strasse(maler: Maler, verkehr: Verkehr) {
-		val naechstes = verkehr.autos.firstOrNull()
-		val farbe = if (naechstes == null) Farbstil.GRUEN else if (verkehr.nah) Farbstil.ROT else Farbstil.ORANGE
+		val auto = verkehr.wichtigstes
+		val farbe = if (auto == null) Farbstil.RADAR_GRUEN else if (auto.schnell) Farbstil.RADAR_ROT else Farbstil.RADAR_GELB
 		setInt(R.id.f_strasse_text, "setBackgroundColor", farbe)
-		setViewVisibility(R.id.f_strasse_bild, if (naechstes == null) View.GONE else View.VISIBLE)
+		setViewVisibility(R.id.f_strasse_bild, if (auto == null) View.GONE else View.VISIBLE)
 		with(maler) {
-			if (naechstes == null) {
+			if (auto == null) {
 				maske(R.id.f_strasse_text, maske(480f, 94f) {
 					symbol(this, R.drawable.ic_circle_check, 120f, 47f, 50f, VOLL)
 					wort(this, "Auto vorbei", 160f, 60f, 38f, VOLL, lage = Paint.Align.LEFT)
-				}, Color.WHITE)
+				}, Farbstil.auf(farbe))
 				return@with
 			}
 			maske(R.id.f_strasse_text, maske(480f, 58f) {
-				val breite = zahl(this, naechstes.toString(), 14f, 46f, 48f, VOLL, 120f, Paint.Align.LEFT)
+				val breite = zahl(this, auto.meter.toString(), 14f, 46f, 48f, VOLL, 120f, Paint.Align.LEFT)
 				wort(this, "m", 20f + breite, 46f, 26f, VOLL, lage = Paint.Align.LEFT)
-				verkehr.sekunden?.let { wort(this, "$it s", 226f, 43f, 33f, VOLL) }
-				verkehr.kmh?.let { wort(this, "+$it km/h", 468f, 43f, 33f, VOLL, maxBreite = 180f, lage = Paint.Align.RIGHT) }
+				auto.sekunden?.let { wort(this, "$it s", 226f, 43f, 33f, VOLL) }
+				auto.kmh?.let { wort(this, "+$it km/h", 468f, 43f, 33f, VOLL, maxBreite = 180f, lage = Paint.Align.RIGHT) }
 			}, Farbstil.auf(farbe))
-			val asphalt = Farbstil.genau(Color.rgb(0x2A, 0x2A, 0x2A))
+			val asphalt = Color.BLACK
 			setImageViewBitmap(R.id.f_strasse_bild, bild(480f, 36f, asphalt) {
 				for (strich in 0..11) kasten(this, 6f + strich * 40f, 17f, 20f, 3f, Color.rgb(0xA0, 0xA0, 0xA0))
 				kasten(this, 438f, 1f, 42f, 34f, asphalt)
-				symbol(this, R.drawable.ic_bike, 459f, 18f, 34f, Farbstil.gut(true))
+				symbol(this, R.drawable.ic_bike, 459f, 18f, 34f, Farbstil.RADAR_GRUEN)
 				// Das nächste zuletzt, es liegt obenauf
-				verkehr.autos.withIndex().reversed().forEach { (index, meter) ->
-					val x = 417f - meter.coerceAtMost(140) / 140f * 398f
+				verkehr.autos.reversed().forEach {
+					val x = 417f - it.meter.coerceAtMost(140) / 140f * 398f
 					kasten(this, x - 20f, 2f, 40f, 32f, asphalt)
-					symbol(this, R.drawable.ic_car, x, 18f, 34f, if (index > 0) Color.WHITE else if (verkehr.nah) Color.rgb(0xFF, 0x6B, 0x6B) else Color.rgb(0xFF, 0xD2, 0x1F))
+					symbol(this, R.drawable.ic_car_filled, x, 18f, 36f, if (it.schnell) Farbstil.RADAR_ROT else Farbstil.RADAR_GELB)
 				}
 			})
 		}
@@ -396,15 +384,18 @@ object FarbAnsicht {
 		symbol(R.id.f_pause_icon, if (pause?.essen != true) R.drawable.ic_bottle else if (pause.energie) R.drawable.ic_flame else R.drawable.ic_apple, farbe?.let { vorn } ?: neben)
 		with(maler) {
 			maske(R.id.f_pause_text, maske(128f, 44f) { wort(this, pause?.text ?: Format.LEER, 2f, 35f, 36f, VOLL, maxBreite = 124f, lage = Paint.Align.LEFT) }, vorn)
-			setImageViewBitmap(R.id.f_pause_balken, bild(150f, 34f, grund) {
+			setImageViewBitmap(R.id.f_pause_balken, bild(174f, 52f, grund) {
+				if (pause != null && (pause.faellig || pause.quittiert)) {
+					wort(this, pause.titel, 87f, 36f, 28f, vorn, maxBreite = 164f)
+					return@bild
+				}
 				// Läuft bis zur nächsten Pause leer
 				val minuten = if (pause?.trinken == true) Einstellungen.trinkMinuten(context) else Einstellungen.essMinuten(context)
-				if (pause == null || pause.faellig || pause.quittiert) {
-					wort(this, pause?.titel ?: "Trinken", 75f, 24f, 22f, vorn, false, 146f)
-				} else {
-					kasten(this, 12f, 10f, 128f, 14f, if (farbe == null) Farbstil.leer(nacht) else Color.argb(0x40, 0, 0, 0), 7f)
-					kasten(this, 12f, 10f, (128f * pause.sekunden / (minuten.coerceAtLeast(1) * 60f)).coerceIn(14f, 128f), 14f, if (farbe == null) Farbstil.blau(nacht) else vorn, 7f)
-				}
+				kasten(this, 12f, 1f, 150f, 9f, if (farbe == null) Farbstil.leer(nacht) else Color.argb(0x40, 0, 0, 0), 4.5f)
+				pause?.let { kasten(this, 12f, 1f, (150f * it.sekunden / (minuten.coerceAtLeast(1) * 60f)).coerceIn(9f, 150f), 9f, if (farbe == null) Farbstil.blau(nacht) else vorn, 4.5f) }
+				// Verbrauch der ganzen Fahrt
+				symbol(this, R.drawable.ic_flame, 28f, 30f, 25f, if (farbe == null) neben else vorn)
+				wort(this, w.kalorien?.toString() ?: Format.LEER, 50f, 40f, 27f, vorn, maxBreite = 118f, lage = Paint.Align.LEFT)
 			})
 
 			val ohneGang = Bereich.SCHALTUNG in w.getrennt || Bereich.SCHALTUNG in w.aus
@@ -431,7 +422,7 @@ object FarbAnsicht {
 		setInt(R.id.f_licht_kachel, "setColorFilter", if (an) Farbstil.ORANGE else if (nacht) Color.rgb(0x33, 0x33, 0x33) else Color.rgb(0xDA, 0xDD, 0xE0))
 		val lichtfarbe = if (an) Color.BLACK else if (licht == null) SeitenFarben.grau(nacht) else schrift
 		symbol(R.id.f_licht_symbol, if (an || licht == Lichtstufe.AUTO) R.drawable.ic_bulb else R.drawable.ic_bulb_off, lichtfarbe)
-		maske(R.id.f_licht_text, maler.maske(76f, 24f) { maler.wort(this, licht?.let(::name) ?: Format.LEER, 38f, 18f, 21f, VOLL, false, 74f) }, lichtfarbe)
+		maske(R.id.f_licht_text, maler.maske(76f, 30f) { maler.wort(this, licht?.let(::name) ?: Format.LEER, 38f, 22f, 26f, VOLL, maxBreite = 74f) }, lichtfarbe)
 	}
 
 	private fun name(stufe: Lichtstufe): String = when (stufe) {

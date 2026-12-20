@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
- * Version: 1.35.0
- * Geändert: 20.12.2026 08:55
+ * Version: 1.36.0
+ * Geändert: 20.12.2026 15:09
  */
 package de.fulland.hoehenfeld
 
@@ -488,6 +488,7 @@ class SeitenAnsichtTest {
 
 	@Test
 	fun farbig() {
+		assertEquals(listOf(3, null, 99), listOf(Auto(46, 61), Auto(46), Auto(140, 4)).map { it.sekunden })
 		val context = RuntimeEnvironment.getApplication()
 		val schrift = Typeface.createFromFile(File("src/test/schrift/IBMPlexSans-Bold.ttf"))
 		val grund = Instrumente.VORSCHAU.copy(farbig = true, regen = null, licht = Lichtstufe.AUTO)
@@ -501,8 +502,8 @@ class SeitenAnsichtTest {
 		seite("y1", tag, false)
 		seite("y2", gegen, true)
 		seite("y3", tag.copy(gegenwind = 1.0, windrichtung = 95.0, wind = 4.0, boeen = 8.0, lichtAn = false), false, grund.copy(regen = Instrumente.VORSCHAU.regen))
-		seite("y4", tag, false, grund.copy(verkehr = Verkehr(listOf(46, 84, 112), 3, 52, nah = true)))
-		seite("y5", tag, false, grund.copy(verkehr = Verkehr(listOf(118))))
+		seite("y4", tag, false, grund.copy(verkehr = Verkehr(listOf(Auto(46, 14), Auto(104, 61, true)))))
+		seite("y5", tag, false, grund.copy(verkehr = Verkehr(listOf(Auto(118, 22), Auto(136)))))
 		seite("y6", tag, false, grund.copy(verkehr = Verkehr(vorbei = true)))
 		seite("y7", tag, false, grund.copy(menue = true))
 		seite("y8", gegen, true, grund.copy(menue = true, licht = Lichtstufe.AN))

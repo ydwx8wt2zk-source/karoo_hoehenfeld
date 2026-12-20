@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: activity_main.xml
-	Version: 1.20.0
-	Geändert: 20.12.2026 08:55
+	Version: 1.21.0
+	Geändert: 20.12.2026 15:09
 -->
 <LinearLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -308,6 +308,58 @@
 
 						<TextView
 							android:id="@+id/menu_reifen_stand"
+							android:layout_width="match_parent"
+							android:layout_height="wrap_content"
+							android:ellipsize="end"
+							android:maxLines="1"
+							android:textColor="@color/menu_nebentext"
+							android:textSize="12sp" />
+					</LinearLayout>
+
+					<ImageView
+						android:layout_width="20dp"
+						android:layout_height="20dp"
+						android:importantForAccessibility="no"
+						android:src="@drawable/ic_chevron_right"
+			android:tint="@color/menu_schrift" />
+				</LinearLayout>
+
+				<LinearLayout
+					android:id="@+id/menu_radar"
+					android:layout_width="match_parent"
+					android:layout_height="60dp"
+					android:layout_marginBottom="6dp"
+					android:background="@drawable/menu_zeile"
+					android:gravity="center_vertical"
+					android:orientation="horizontal"
+					android:paddingEnd="8dp"
+					android:paddingStart="12dp">
+
+					<ImageView
+						android:layout_width="26dp"
+						android:layout_height="26dp"
+						android:importantForAccessibility="no"
+						android:src="@drawable/ic_radar"
+			android:tint="@color/menu_schrift" />
+
+					<LinearLayout
+						android:layout_width="0dp"
+						android:layout_height="wrap_content"
+						android:layout_marginStart="12dp"
+						android:layout_weight="1"
+						android:orientation="vertical">
+
+						<TextView
+							android:layout_width="match_parent"
+							android:layout_height="wrap_content"
+							android:maxLines="1"
+							android:text="@string/menu_radar"
+							android:textColor="@color/menu_schrift"
+							android:textSize="16sp"
+							android:textStyle="bold" />
+
+						<TextView
+							android:id="@+id/menu_radar_stand"
 							android:layout_width="match_parent"
 							android:layout_height="wrap_content"
 							android:ellipsize="end"
@@ -1238,6 +1290,71 @@
 					android:text="@string/reifen_info"
 					android:textColor="@color/menu_nebentext"
 					android:textSize="12sp" />
+			</LinearLayout>
+
+			<LinearLayout
+				android:id="@+id/seite_radar"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:orientation="vertical"
+				android:visibility="gone">
+
+				<TextView
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="4dp"
+					android:layout_marginTop="6dp"
+					android:text="@string/radar_titel"
+					android:textColor="@color/menu_schrift"
+					android:textSize="15sp"
+					android:textStyle="bold" />
+
+				<TextView
+					android:id="@+id/radar_wert"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:gravity="center"
+					android:textColor="@color/menu_schrift"
+					android:textSize="18sp"
+					android:textStyle="bold" />
+
+				<SeekBar
+					android:id="@+id/radar_schieber"
+					android:layout_width="match_parent"
+					android:layout_height="52dp"
+					android:layout_marginBottom="8dp"
+					android:max="10" />
+
+				<TextView
+					android:id="@+id/radar_gelb"
+					android:layout_width="match_parent"
+					android:layout_height="36dp"
+					android:layout_marginBottom="6dp"
+					android:background="@color/radar_gelb"
+					android:gravity="center"
+					android:textColor="#000000"
+					android:textSize="15sp"
+					android:textStyle="bold" />
+
+				<TextView
+					android:id="@+id/radar_rot"
+					android:layout_width="match_parent"
+					android:layout_height="36dp"
+					android:layout_marginBottom="6dp"
+					android:background="@color/radar_rot"
+					android:gravity="center"
+					android:textColor="#FFFFFF"
+					android:textSize="15sp"
+					android:textStyle="bold" />
+
+				<TextView
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="4dp"
+					android:layout_marginTop="6dp"
+					android:text="@string/radar_info"
+					android:textColor="@color/menu_nebentext"
+					android:textSize="13sp" />
 			</LinearLayout>
 
 			<LinearLayout

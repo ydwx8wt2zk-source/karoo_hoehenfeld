@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.21.0
- * Geändert: 20.12.2026 08:55
+ * Version: 1.22.0
+ * Geändert: 20.12.2026 15:09
  */
 package de.fulland.hoehenfeld
 
@@ -52,6 +52,7 @@ class MainActivity : Activity() {
 		knopf(R.id.wetterdauer_minus) { Einstellungen.wetterdauerAendern(this, -1) }
 		knopf(R.id.wetterdauer_plus) { Einstellungen.wetterdauerAendern(this, 1) }
 		wattSchieber()
+		radar()
 		knopf(R.id.darstellung_minus) { Einstellungen.darstellungAendern(this, -1) }
 		knopf(R.id.darstellung_plus) { Einstellungen.darstellungAendern(this, 1) }
 		schalter(R.id.regenwarnung, Einstellungen.regenwarnung(this)) { Einstellungen.regenwarnungSetzen(this, it) }
@@ -120,6 +121,7 @@ class MainActivity : Activity() {
 				Menuseite.WETTER -> liste(anAus(Einstellungen.wetterbericht(this), "Bericht"), anAus(Einstellungen.regenwarnung(this), "Regenwarnung"))
 				Menuseite.HALTE -> "${getString(R.string.halte_meter, Einstellungen.halteAbstand(this))} abseits, ${getString(R.string.halte_kilometer, Einstellungen.halteUmkreis(this))} rund"
 				Menuseite.REIFEN -> "Vorn ${reifenziel(Reifen.VORN)}, hinten ${reifenziel(Reifen.HINTEN)}"
+				Menuseite.RADAR -> "Rot ${getString(R.string.radar_rot, Einstellungen.radarGrenze(this))}"
 				Menuseite.HINWEISE -> liste(anAus(Einstellungen.abbiegeton(this), "Abbiegen"), anAus(Einstellungen.bergwarnung(this), "Berg"), anAus(Einstellungen.trennhinweis(this), "Verbindung"))
 				Menuseite.GRUPPE -> if (Gruppeneinstellung.eingerichtet(this)) "${Gruppeneinstellung.name(this)}, Gruppe ${Gruppeneinstellung.code(this)}" else "Nicht eingerichtet"
 				Menuseite.SPOTIFY -> if (SpotifyZugang.angemeldet(this)) "Angemeldet" else "Nicht angemeldet"
@@ -279,6 +281,28 @@ class MainActivity : Activity() {
 				val sekunden = Einstellungen.WATT_STUFEN[stufe.coerceIn(0, 2)]
 				Einstellungen.wattSekundenSetzen(this@MainActivity, sekunden)
 				wert.text = getString(R.string.sekunden, sekunden)
+			}
+
+			override fun onStartTrackingTouch(leiste: SeekBar) = Unit
+
+			override fun onStopTrackingTouch(leiste: SeekBar) = Unit
+		})
+	}
+
+	private fun radar() {
+		val schieber = findViewById<SeekBar>(R.id.radar_schieber)
+		fun zeigen() {
+			val grenze = Einstellungen.radarGrenze(this)
+			findViewById<TextView>(R.id.radar_wert).text = getString(R.string.radar_schneller, grenze)
+			findViewById<TextView>(R.id.radar_gelb).text = getString(R.string.radar_gelb, grenze - 1)
+			findViewById<TextView>(R.id.radar_rot).text = getString(R.string.radar_rot, grenze)
+		}
+		schieber.progress = (Einstellungen.radarGrenze(this) - Einstellungen.RADAR_MIN) / Einstellungen.RADAR_SCHRITT
+		zeigen()
+		schieber.setOnSeekBarChangeListener(object : SeekBar.OnSeekBarChangeListener {
+			override fun onProgressChanged(leiste: SeekBar, stufe: Int, vonHand: Boolean) {
+				Einstellungen.radarGrenzeSetzen(this@MainActivity, Einstellungen.RADAR_MIN + stufe * Einstellungen.RADAR_SCHRITT)
+				zeigen()
 			}
 
 			override fun onStartTrackingTouch(leiste: SeekBar) = Unit

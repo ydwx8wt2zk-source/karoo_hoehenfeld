@@ -1,7 +1,7 @@
 /*
  * Datei: Einstellungen.kt
- * Version: 1.12.0
- * Geändert: 20.12.2026 08:55
+ * Version: 1.13.0
+ * Geändert: 20.12.2026 15:09
  */
 package de.fulland.hoehenfeld
 
@@ -46,6 +46,10 @@ object Einstellungen {
 	private const val REIFENWARNUNG = "reifenwarnung"
 
 	// Zehntel bar
+	private const val RADAR_GRENZE = "radar_grenze"
+	const val RADAR_MIN = 10
+	const val RADAR_MAX = 60
+	const val RADAR_SCHRITT = 5
 	private const val REIFEN_MIN = 10
 	private const val REIFEN_MAX = 100
 	private const val HALTE_ABSTAND = "halte_abstand"
@@ -184,6 +188,13 @@ object Einstellungen {
 
 	fun reifenToleranzAendern(context: Context, schritt: Int) {
 		speicher(context).edit().putInt(REIFEN_TOLERANZ, (reifenToleranz(context) + schritt).coerceIn(1, 10)).apply()
+	}
+
+	// Ab diesem Unterschied zum eigenen Tempo gilt ein Auto als schnell
+	fun radarGrenze(context: Context): Int = speicher(context).getInt(RADAR_GRENZE, 30).coerceIn(RADAR_MIN, RADAR_MAX)
+
+	fun radarGrenzeSetzen(context: Context, kmh: Int) {
+		speicher(context).edit().putInt(RADAR_GRENZE, kmh).apply()
 	}
 
 	fun reifenwarnung(context: Context): Boolean = speicher(context).getBoolean(REIFENWARNUNG, true)
