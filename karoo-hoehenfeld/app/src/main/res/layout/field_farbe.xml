@@ -2,7 +2,7 @@
 <!--
 	Datei: field_farbe.xml
 	Version: 1.1.0
-	Geändert: 20.12.2026 15:13
+	Geändert: 20.12.2026 15:16
 -->
 <FrameLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -433,7 +433,7 @@
 			android:id="@+id/f_menue_zu"
 			android:layout_width="match_parent"
 			android:layout_height="0dp"
-			android:layout_weight="484"
+			android:layout_weight="496"
 			android:background="#73000000">
 		</FrameLayout>
 
@@ -441,7 +441,7 @@
 			android:id="@+id/f_menue_tasten"
 			android:layout_width="match_parent"
 			android:layout_height="0dp"
-			android:layout_weight="148"
+			android:layout_weight="136"
 			android:orientation="horizontal"
 			android:baselineAligned="false"
 			android:padding="2dp">
