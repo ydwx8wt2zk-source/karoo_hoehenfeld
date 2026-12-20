@@ -1,7 +1,7 @@
 /*
  * Datei: KartenDataType.kt
- * Version: 1.5.0
- * Geändert: 19.12.2026 13:31
+ * Version: 1.6.0
+ * Geändert: 20.12.2026 15:49
  */
 package de.fulland.hoehenfeld
 
@@ -77,7 +77,7 @@ class KartenDataType(
 		val ankunft = Ankunft.berechnen(jetzt, werte.strecke, werte.restStrecke, speicher.gesamtzeit)
 		val untergang = speicher.ort?.let { Sonnenuntergang.berechnen(jetzt, it.lat, it.lng) }
 		return KartenWerte(
-			werte.copy(getrennt = Verbindungen.getrennt(jetzt), aus = Verbindungen.aus(jetzt), watt = speicher.watt[Einstellungen.wattSekunden(context)]),
+			werte.copy(getrennt = Verbindungen.getrennt(jetzt), aus = Verbindungen.aus(jetzt), watt = speicher.watt[Einstellungen.wattSekunden(context)], pulsZonen = Trainingszonen.puls(context, werte.pulsZonen), wattZonen = Trainingszonen.watt(context, werte.wattZonen)),
 			Ankunft.text(ankunft, jetzt),
 			Ankunft.text(untergang, jetzt),
 			ankunft != null && untergang != null && ankunft > untergang,

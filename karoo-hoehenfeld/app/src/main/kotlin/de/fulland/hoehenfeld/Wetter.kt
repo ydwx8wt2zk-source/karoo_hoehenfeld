@@ -1,7 +1,7 @@
 /*
  * Datei: Wetter.kt
- * Version: 1.3.0
- * Geändert: 20.12.2026 08:55
+ * Version: 1.4.0
+ * Geändert: 20.12.2026 15:49
  */
 package de.fulland.hoehenfeld
 
@@ -135,7 +135,12 @@ object Wetter {
 			stunde.tag -> R.drawable.ic_sun
 			else -> R.drawable.ic_moon
 		}
-		val wind = if (stunde.boen >= 45) "Böen ${stunde.boen.roundToInt()}" else "Wind ${verlauf(stunde.wind, stunde.windSpaeter, 3)}"
+		val wind = if (stunde.boen >= 45) {
+			"Böen ${stunde.boen.roundToInt()} km/h"
+		} else {
+			// Mit Verlauf wird die Zeile zu lang für das Wort davor
+			verlauf(stunde.wind, stunde.windSpaeter, 3).let { if ('→' in it) "$it km/h" else "Wind $it km/h" }
+		}
 		return Wettermeldung("Nächste Stunde", "$lage\n${verlauf(stunde.temperatur, stunde.temperaturSpaeter, 1)}° $wind", symbol, regen != null, gewitter || glaette)
 	}
 

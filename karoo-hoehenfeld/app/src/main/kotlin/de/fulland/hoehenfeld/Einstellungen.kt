@@ -1,7 +1,7 @@
 /*
  * Datei: Einstellungen.kt
- * Version: 1.14.0
- * Geändert: 20.12.2026 15:34
+ * Version: 1.15.0
+ * Geändert: 20.12.2026 15:49
  */
 package de.fulland.hoehenfeld
 
@@ -50,6 +50,10 @@ object Einstellungen {
 	private val ERINNERUNGEN = listOf(2, 3, 5, 10, 15, 0)
 	private const val ERINNERUNGSTON = "erinnerung_ton"
 	private const val RADAR_UEBERALL = "radar_ueberall"
+	private const val MAX_PULS = "max_puls"
+	private val PULSBEREICH = 100..230
+	private const val FTP = "ftp"
+	private val FTPBEREICH = 50..600
 	private const val RADAR_GRENZE = "radar_grenze"
 	const val RADAR_MIN = 10
 	const val RADAR_MAX = 60
@@ -209,6 +213,25 @@ object Einstellungen {
 
 	fun radarUeberallSetzen(context: Context, an: Boolean) {
 		speicher(context).edit().putBoolean(RADAR_UEBERALL, an).apply()
+	}
+
+	// Null übernimmt den Wert aus dem Karoo-Profil
+	fun maxPuls(context: Context): Int? = speicher(context).getInt(MAX_PULS, 0).takeIf { it in PULSBEREICH }
+
+	fun maxPulsAendern(context: Context, schritt: Int, startwert: Int) = eigenerWert(context, MAX_PULS, PULSBEREICH, maxPuls(context), schritt, startwert)
+
+	fun ftp(context: Context): Int? = speicher(context).getInt(FTP, 0).takeIf { it in FTPBEREICH }
+
+	fun ftpAendern(context: Context, schritt: Int, startwert: Int) = eigenerWert(context, FTP, FTPBEREICH, ftp(context), schritt, startwert)
+
+	// Das erste Antippen ändert den Wert aus dem Profil, unter dem kleinsten Wert geht es dorthin zurück
+	private fun eigenerWert(context: Context, name: String, bereich: IntRange, alt: Int?, schritt: Int, startwert: Int) {
+		val neu = (alt ?: startwert.coerceIn(bereich)) + schritt
+		speicher(context).edit().putInt(name, if (neu < bereich.first) 0 else neu.coerceAtMost(bereich.last)).apply()
+	}
+
+	fun eigeneZonenLoeschen(context: Context) {
+		speicher(context).edit().remove(MAX_PULS).remove(FTP).apply()
 	}
 
 	// Ab diesem Unterschied zum eigenen Tempo gilt ein Auto als schnell

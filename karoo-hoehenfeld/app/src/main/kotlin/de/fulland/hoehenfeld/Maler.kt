@@ -1,7 +1,7 @@
 /*
  * Datei: Maler.kt
- * Version: 1.1.0
- * Geändert: 20.12.2026 15:16
+ * Version: 1.2.0
+ * Geändert: 20.12.2026 15:49
  */
 package de.fulland.hoehenfeld
 
@@ -28,6 +28,12 @@ object Farbstil {
 	val RADAR_GRUEN = Color.rgb(0x00, 0xD9, 0x5A)
 	val MUSIK_HELL = Color.rgb(0x4A, 0xDE, 0x80)
 	val ZONEN = listOf(Color.rgb(0x9A, 0x9A, 0x9A), BLAU, GRUEN, ORANGE, Color.rgb(0xF0, 0x64, 0x2A), ROT, Color.rgb(0x8A, 0x3F, 0xC4))
+
+	// Bei fünf Zonen entfällt das helle Rot, damit die höchste wirklich rot ist
+	fun zone(zone: Int, anzahl: Int): Int = ZONEN[if (anzahl <= 5 && zone >= 4) 5 else zone.coerceAtMost(ZONEN.lastIndex)]
+
+	// Trennlinien zwischen den Feldern
+	fun linie(nacht: Boolean): Int = if (nacht) Color.rgb(0x58, 0x58, 0x58) else Color.rgb(0xB4, 0xB4, 0xB4)
 
 	fun grund(nacht: Boolean): Int = if (nacht) Color.BLACK else Color.WHITE
 

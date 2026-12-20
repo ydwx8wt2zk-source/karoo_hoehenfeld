@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.23.0
- * Geändert: 20.12.2026 15:34
+ * Version: 1.24.0
+ * Geändert: 20.12.2026 15:49
  */
 package de.fulland.hoehenfeld
 
@@ -9,6 +9,8 @@ import android.app.Activity
 import android.app.AlertDialog
 import android.content.ActivityNotFoundException
 import android.content.Intent
+import android.graphics.Color
+import android.graphics.Typeface
 import android.net.Uri
 import android.os.Bundle
 import android.os.Handler
@@ -19,14 +21,18 @@ import android.view.inputmethod.InputMethodManager
 import android.widget.Button
 import android.widget.CompoundButton
 import android.widget.EditText
+import android.widget.LinearLayout
 import android.widget.SeekBar
 import android.widget.TextView
 import io.hammerhead.karooext.KarooSystemService
 import io.hammerhead.karooext.models.OnLocationChanged
+import io.hammerhead.karooext.models.UserProfile
+import kotlin.math.roundToInt
 
 class MainActivity : Activity() {
 	private val karooSystem by lazy { KarooSystemService(this) }
 	private var ortung: String? = null
+	private var profil: UserProfile? = null
 	private var seite: Menuseite? = null
 	private val uhr = Handler(Looper.getMainLooper())
 	private val sensoren = object : Runnable {
@@ -48,6 +54,11 @@ class MainActivity : Activity() {
 		knopf(R.id.essen_minus) { essenAendern(-it) }
 		knopf(R.id.essen_plus) { essenAendern(it) }
 		schalter(R.id.essen_energie, Einstellungen.nachEnergie(this)) { Einstellungen.nachEnergieSetzen(this, it) }
+		knopf(R.id.puls_minus) { Einstellungen.maxPulsAendern(this, -it, profil?.maxHr ?: 185) }
+		knopf(R.id.puls_plus) { Einstellungen.maxPulsAendern(this, it, profil?.maxHr ?: 185) }
+		knopf(R.id.ftp_minus) { Einstellungen.ftpAendern(this, -it, profil?.ftp ?: 200) }
+		knopf(R.id.ftp_plus) { Einstellungen.ftpAendern(this, it, profil?.ftp ?: 200) }
+		knopf(R.id.zonen_knopf) { Einstellungen.eigeneZonenLoeschen(this) }
 		knopf(R.id.erinnerung_minus) { Einstellungen.erinnerungAendern(this, -1) }
 		knopf(R.id.erinnerung_plus) { Einstellungen.erinnerungAendern(this, 1) }
 		schalter(R.id.erinnerung_ton, Einstellungen.erinnerungston(this)) { Einstellungen.erinnerungstonSetzen(this, it) }
@@ -79,6 +90,12 @@ class MainActivity : Activity() {
 		for (id in listOf(R.id.sperre_knopf, R.id.radar_knopf)) findViewById<Button>(id).setOnClickListener { sperreErlauben() }
 		gruppe()
 		karooSystem.connect()
+		karooSystem.addConsumer { neu: UserProfile ->
+			runOnUiThread {
+				profil = neu
+				if (!isDestroyed) anzeigen()
+			}
+		}
 		anzeigen()
 		oeffnen(gewuenscht(savedInstanceState?.getInt(Menuseite.SCHLUESSEL, -1) ?: intent.getIntExtra(Menuseite.SCHLUESSEL, -1)))
 		anmeldungPruefen(intent)
@@ -117,6 +134,7 @@ class MainActivity : Activity() {
 		for (eintrag in Menuseite.entries) {
 			findViewById<TextView>(eintrag.stand).text = when (eintrag) {
 				Menuseite.HAUPTSEITE -> "${Einstellungen.darstellung(this).text}, Watt über ${Einstellungen.wattSekunden(this)} s"
+				Menuseite.ZONEN -> "Max. ${pulswert()}, FTP ${ftpwert()}"
 				Menuseite.VERPFLEGUNG -> {
 					val trinken = Einstellungen.trinkMinuten(this)
 					val essen = if (Einstellungen.nachEnergie(this)) "${Einstellungen.essZiel(this)} kcal" else "${Einstellungen.essMinuten(this)} min"
@@ -326,10 +344,45 @@ class MainActivity : Activity() {
 		}
 	}
 
+	private fun pulswert(): String = Einstellungen.maxPuls(this)?.let { getString(R.string.puls_bpm, it) } ?: getString(R.string.zonen_karoo)
+
+	private fun ftpwert(): String = Einstellungen.ftp(this)?.let { getString(R.string.ftp_watt, it) } ?: getString(R.string.zonen_karoo)
+
+	// Eine farbige Zeile je Zone mit ihrem Bereich
+	private fun tafel(id: Int, grenzen: List<Int>, namen: List<String>, offen: Boolean) {
+		val tafel = findViewById<LinearLayout>(id)
+		tafel.removeAllViews()
+		val dichte = resources.displayMetrics.density
+		grenzen.forEachIndexed { zone, _ ->
+			val farbe = Farbstil.zone(zone, grenzen.size)
+			val zeile = LinearLayout(this)
+			zeile.setBackgroundColor(farbe)
+			val rand = (8 * dichte).roundToInt()
+			zeile.setPadding(rand, rand / 4, rand, rand / 4)
+			val name = if (grenzen.size == namen.size) "${zone + 1}  ${namen[zone]}" else "Zone ${zone + 1}"
+			for ((text, gewicht) in listOf(name to 1f, Trainingszonen.bereich(grenzen, zone, offen) to 0f)) {
+				val feld = TextView(this)
+				feld.text = text
+				feld.textSize = 13f
+				feld.typeface = Typeface.DEFAULT_BOLD
+				feld.setTextColor(if (zone == 0) Color.BLACK else Farbstil.auf(farbe))
+				zeile.addView(feld, LinearLayout.LayoutParams(if (gewicht > 0) 0 else LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT, gewicht))
+			}
+			val lage = LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT)
+			lage.bottomMargin = (2 * dichte).roundToInt()
+			tafel.addView(zeile, lage)
+		}
+	}
+
 	private fun anzeigen() {
 		minuten(R.id.trinken_wert, Einstellungen.trinkMinuten(this))
 		minuten(R.id.essen_wert, Einstellungen.essMinuten(this))
 		if (Einstellungen.nachEnergie(this)) findViewById<TextView>(R.id.essen_wert).text = getString(R.string.kalorien, Einstellungen.essZiel(this))
+		findViewById<TextView>(R.id.puls_wert).text = pulswert()
+		findViewById<TextView>(R.id.ftp_wert).text = ftpwert()
+		tafel(R.id.puls_tafel, Trainingszonen.puls(this, profil?.heartRateZones?.map { it.max }.orEmpty()), Trainingszonen.PULSNAMEN, false)
+		tafel(R.id.ftp_tafel, Trainingszonen.watt(this, profil?.powerZones?.map { it.max }.orEmpty()), Trainingszonen.WATTNAMEN, true)
+		findViewById<View>(R.id.zonen_knopf).visibility = if (Einstellungen.maxPuls(this) == null && Einstellungen.ftp(this) == null) View.GONE else View.VISIBLE
 		val erinnerung = Einstellungen.erinnerung(this)
 		findViewById<TextView>(R.id.erinnerung_wert).text = if (erinnerung == 0) getString(R.string.erinnerung_neu) else getString(R.string.erinnerung_alle, erinnerung)
 		// Der Hinweis auf die Erlaubnis erscheint nur, wenn sie gebraucht wird

@@ -1,13 +1,14 @@
 /*
  * Datei: Menuseite.kt
- * Version: 1.3.0
- * Geändert: 20.12.2026 15:16
+ * Version: 1.4.0
+ * Geändert: 20.12.2026 15:49
  */
 package de.fulland.hoehenfeld
 
 // Bereiche der Einstellungen in der Reihenfolge des Menüs
 enum class Menuseite(val titel: Int, val zeile: Int, val stand: Int, val inhalt: Int) {
 	HAUPTSEITE(R.string.menu_hauptseite, R.id.menu_hauptseite, R.id.menu_hauptseite_stand, R.id.seite_hauptseite),
+	ZONEN(R.string.menu_zonen, R.id.menu_zonen, R.id.menu_zonen_stand, R.id.seite_zonen),
 	VERPFLEGUNG(R.string.menu_verpflegung, R.id.menu_verpflegung, R.id.menu_verpflegung_stand, R.id.seite_verpflegung),
 	WETTER(R.string.menu_wetter, R.id.menu_wetter, R.id.menu_wetter_stand, R.id.seite_wetter),
 	HALTE(R.string.menu_halte, R.id.menu_halte, R.id.menu_halte_stand, R.id.seite_halte),

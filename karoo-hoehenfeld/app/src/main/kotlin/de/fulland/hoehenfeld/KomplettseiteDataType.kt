@@ -1,7 +1,7 @@
 /*
  * Datei: KomplettseiteDataType.kt
- * Version: 1.17.0
- * Geändert: 20.12.2026 15:16
+ * Version: 1.18.0
+ * Geändert: 20.12.2026 15:49
  */
 package de.fulland.hoehenfeld
 
@@ -71,6 +71,8 @@ class KomplettseiteDataType(
 						radarAkku = AkkuTeile.radar(speicher.geraete, jetzt),
 						aus = Verbindungen.aus(jetzt),
 						lichtAn = licht?.an,
+						pulsZonen = Trainingszonen.puls(context, speicher.werte.pulsZonen),
+						wattZonen = Trainingszonen.watt(context, speicher.werte.wattZonen),
 						watt = speicher.watt[Einstellungen.wattSekunden(context)],
 						wattSekunden = Einstellungen.wattSekunden(context),
 						kalorien = Verpflegungsstand.kalorien?.toInt(),

@@ -1,7 +1,7 @@
 /*
  * Datei: WetterTest.kt
- * Version: 1.1.0
- * Geändert: 19.12.2026 18:59
+ * Version: 1.2.0
+ * Geändert: 20.12.2026 15:49
  */
 package de.fulland.hoehenfeld
 
@@ -70,11 +70,11 @@ class WetterTest {
 	@Test
 	fun texte() {
 		fun text(regen: Regenlage?, codes: String = "3,3,3,3,3,3,3,3,3", boen: Double = 27.0) = Wetter.bericht(Wetter.vorhersage(vorhersage(codes, boen = boen), start)!!.first, regen).text
-		assertEquals("Bleibt trocken\n8→6° Wind 11→16", text(null))
-		assertEquals("Regen in 20 Min.\n8→6° Böen 61", text(Regenlage(20, 45, 1.2), boen = 61.0))
-		assertEquals("Regen noch 25 Min.\n8→6° Wind 11→16", text(Regenlage(0, 25, 1.2)))
-		assertEquals("Schnee hält an\n8→6° Wind 11→16", text(Regenlage(0, null, 1.2), "3,71,71,71,71,71,71,71,71"))
-		assertEquals("Gewitter möglich\n8→6° Wind 11→16", text(null, "3,3,95,3,3,3,3,3,3"))
+		assertEquals("Bleibt trocken\n8→6° 11→16 km/h", text(null))
+		assertEquals("Regen in 20 Min.\n8→6° Böen 61 km/h", text(Regenlage(20, 45, 1.2), boen = 61.0))
+		assertEquals("Regen noch 25 Min.\n8→6° 11→16 km/h", text(Regenlage(0, 25, 1.2)))
+		assertEquals("Schnee hält an\n8→6° 11→16 km/h", text(Regenlage(0, null, 1.2), "3,71,71,71,71,71,71,71,71"))
+		assertEquals("Gewitter möglich\n8→6° 11→16 km/h", text(null, "3,3,95,3,3,3,3,3,3"))
 		val warnung = Wetter.warnung(Regenlage(20, 45, 4.0))
 		assertEquals("Regen in 20 Min." to "Kräftiger Regen\netwa 25 Min.", warnung.titel to warnung.text)
 	}

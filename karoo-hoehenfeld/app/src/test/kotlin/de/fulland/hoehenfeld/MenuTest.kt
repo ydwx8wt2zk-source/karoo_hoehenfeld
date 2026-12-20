@@ -1,7 +1,7 @@
 /*
  * Datei: MenuTest.kt
- * Version: 1.4.0
- * Geändert: 20.12.2026 15:34
+ * Version: 1.5.0
+ * Geändert: 20.12.2026 15:49
  */
 package de.fulland.hoehenfeld
 
@@ -93,6 +93,25 @@ class MenuTest {
 		val rolle = app.findViewById<View>(R.id.menu_rolle)
 		rolle.scrollTo(0, 400)
 		speichern("f1", app.findViewById<View>(R.id.menu_kopf).parent as View)
+	}
+
+	@Test
+	fun eigeneZonen() {
+		val ziel = Intent(RuntimeEnvironment.getApplication(), MainActivity::class.java).putExtra(Menuseite.SCHLUESSEL, Menuseite.ZONEN.ordinal)
+		val app = Robolectric.buildActivity(MainActivity::class.java, ziel).setup().get()
+		fun text(id: Int) = app.findViewById<TextView>(id).text.toString()
+		val karoo = listOf(100, 120)
+		assertEquals("wie im Karoo" to karoo, text(R.id.puls_wert) to Trainingszonen.puls(app, karoo))
+		app.findViewById<View>(R.id.puls_plus).performClick()
+		repeat(10) { app.findViewById<View>(R.id.ftp_plus).performLongClick() }
+		assertEquals("186 bpm" to "250 W", text(R.id.puls_wert) to text(R.id.ftp_wert))
+		assertEquals(listOf(112, 130, 149, 167, 186), Trainingszonen.puls(app, karoo))
+		assertEquals(listOf("bis 138", "139 – 188", "ab 376"), listOf(0, 1, 6).map { Trainingszonen.bereich(Trainingszonen.watt(app, karoo), it, true) })
+		speichern("f9", app.findViewById<View>(R.id.menu_kopf).parent as View)
+		app.findViewById<View>(R.id.menu_rolle).scrollTo(0, 500)
+		speichern("g9", app.findViewById<View>(R.id.menu_kopf).parent as View)
+		app.findViewById<View>(R.id.zonen_knopf).performClick()
+		assertEquals("wie im Karoo" to karoo, text(R.id.ftp_wert) to Trainingszonen.watt(app, karoo))
 	}
 
 	@Test

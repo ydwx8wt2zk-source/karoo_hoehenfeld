@@ -1,7 +1,7 @@
 /*
  * Datei: FarbAnsicht.kt
- * Version: 1.2.0
- * Geändert: 20.12.2026 15:34
+ * Version: 1.3.0
+ * Geändert: 20.12.2026 15:49
  */
 package de.fulland.hoehenfeld
 
@@ -33,6 +33,7 @@ object FarbAnsicht {
 	// Deckkraft in den Masken
 	private val VOLL = Color.BLACK
 	private val NEBEN = Color.argb(0xC0, 0, 0, 0)
+	private val LINIE = Color.argb(0x50, 0, 0, 0)
 
 	fun bauen(context: Context, breite: Int, hoehe: Int, w: SeitenWerte, instrumente: Instrumente, nacht: Boolean, abbiegen: Abbiegehinweis?, anstieg: Anstiegslage?, pauseKlick: PendingIntent?, anstiegKlick: PendingIntent?, schnellKlick: PendingIntent?, lichtKlicks: Map<Lichtaktion, PendingIntent>?): RemoteViews {
 		val faktor = min(breite / BASIS_BREITE, hoehe / BASIS_HOEHE)
@@ -52,8 +53,8 @@ object FarbAnsicht {
 			if (ersatz != null) setImageViewBitmap(R.id.f_hinweis, ersatz) else strecke(maler, w)
 
 			val puls = w.puls.takeIf { it != null && it > 0 }
-			instrument(maler, w, Bereich.LEISTUNG, R.id.f_watt, R.id.f_watt_bild, R.id.f_watt_text, R.drawable.ic_bolt, w.watt, w.wattZonen, 0.0, "NP ${Format.ganz(w.np)}")
-			instrument(maler, w, Bereich.PULS, R.id.f_puls, R.id.f_puls_bild, R.id.f_puls_text, R.drawable.ic_heart, puls, w.pulsZonen, (w.pulsZonen.firstOrNull() ?: 0) * 0.6, "Ø ${Format.ganz(w.schnittPuls)}")
+			instrument(maler, w, Bereich.LEISTUNG, R.id.f_watt, R.id.f_watt_bild, R.id.f_watt_text, R.drawable.ic_bolt_filled, "W", w.watt, w.wattZonen, 0.0, "NP ${Format.ganz(w.np)}")
+			instrument(maler, w, Bereich.PULS, R.id.f_puls, R.id.f_puls_bild, R.id.f_puls_text, R.drawable.ic_heart_filled, "BPM", puls, w.pulsZonen, (w.pulsZonen.firstOrNull() ?: 0) * 0.6, "Ø ${Format.ganz(w.schnittPuls)}")
 			kadenz(maler, w)
 			gelaende(maler, w, instrumente.hoehenbild)
 			status(maler, w, instrumente)
@@ -86,7 +87,16 @@ object FarbAnsicht {
 			maske(480f, 196f) {
 				val boden = if (regen == null) 150f else 121f
 				verlauf(instrumente.verlauf, boden, paint)
-				zahl(this, Format.dezimal(w.geschwindigkeit?.times(3.6)), 16f, if (regen == null) 126f else 107f, if (regen == null) 146f else 126f, VOLL, 318f, Paint.Align.LEFT, 0.5f)
+				val tempo = Format.dezimal(w.geschwindigkeit?.times(3.6))
+				val groesse = if (regen == null) 146f else 126f
+				val grundlinie = if (regen == null) 126f else 107f
+				val breite = zahl(this, tempo, 16f, grundlinie, groesse, VOLL, 318f, Paint.Align.LEFT, 0.5f)
+				// Die Einheit steht über der Nachkommastelle
+				if (w.geschwindigkeit != null) {
+					val ganz = breite(tempo.substringBefore('.'), groesse)
+					val anteil = ganz / (ganz + breite("." + tempo.substringAfter('.'), groesse * 0.5f))
+					wort(this, "km/h", 20f + breite * anteil, grundlinie - groesse * 0.5f, groesse * 0.205f, VOLL, lage = Paint.Align.LEFT)
+				}
 
 				// Windring, oben bedeutet Rückenwind
 				val mitte = if (regen == null) 76f else 62f
@@ -150,14 +160,16 @@ object FarbAnsicht {
 		val unterschied = w.geschwindigkeit?.let { tempo -> w.schnitt?.let { (tempo - it) * 3.6 } }?.toFloat()
 		with(maler) {
 			maske(R.id.f_strecke_text, maske(480f, 96f) {
+				kasten(this, 0f, 0f, 480f, 2f, LINIE)
+				kasten(this, 239f, 2f, 2f, 94f, LINIE)
 				// Mit drei Stellen vor dem Punkt fällt die Nachkommastelle weg
 				fun kurz(text: String): String = if (text.substringBefore('.').length >= 3) text.substringBefore('.') else text
-				wertepaar(this, 0f, R.drawable.ic_route, Format.kilometer(w.strecke), R.drawable.ic_flag, rest?.let { kurz(Format.kilometer(it)) })
+				wertepaar(this, 0f, R.drawable.ic_route, "km", Format.kilometer(w.strecke), R.drawable.ic_flag, rest?.let { kurz(Format.kilometer(it)) })
 				val abweichung = unterschied?.let {
 					val text = Format.dezimal(abs(it).toDouble())
 					(if (text == "0.0") "" else if (it > 0) "+" else "−") + if (text.length > 3) text.substringBefore('.') else text
 				}
-				wertepaar(this, 240f, R.drawable.ic_gauge, Format.dezimal(w.schnitt?.times(3.6)), R.drawable.ic_arrows_diff, abweichung)
+				wertepaar(this, 240f, R.drawable.ic_gauge, "km/h", Format.dezimal(w.schnitt?.times(3.6)), R.drawable.ic_arrows_diff, abweichung)
 			}, Farbstil.schrift(nacht))
 			setImageViewBitmap(R.id.f_strecke_balken, bild(480f, 14f, Farbstil.grund(nacht)) {
 				val leer = Farbstil.leer(nacht)
@@ -177,8 +189,9 @@ object FarbAnsicht {
 	}
 
 	// Große Zahl links, der dazugehörige kleinere Wert rechts daneben
-	private fun Maler.wertepaar(canvas: Canvas, x: Float, symbol: Int, wert: String, nebensymbol: Int, nebenwert: String?) {
+	private fun Maler.wertepaar(canvas: Canvas, x: Float, symbol: Int, einheit: String, wert: String, nebensymbol: Int, nebenwert: String?) {
 		symbol(canvas, symbol, x + 23f, 20f, 27f, NEBEN)
+		wort(canvas, einheit, x + 124f, 28f, 25f, NEBEN)
 		var frei = 220f
 		if (nebenwert != null) {
 			symbol(canvas, nebensymbol, x + 218f, 20f, 27f, NEBEN)
@@ -187,21 +200,22 @@ object FarbAnsicht {
 		zahl(canvas, wert, x + 10f, 89f, 68f, VOLL, frei, Paint.Align.LEFT, 0.7f)
 	}
 
-	private fun RemoteViews.instrument(maler: Maler, w: SeitenWerte, bereich: Bereich, flaeche: Int, bild: Int, text: Int, symbol: Int, wert: Double?, zonen: List<Int>, unten: Double, zusatz: String) {
+	private fun RemoteViews.instrument(maler: Maler, w: SeitenWerte, bereich: Bereich, flaeche: Int, bild: Int, text: Int, symbol: Int, einheit: String, wert: Double?, zonen: List<Int>, unten: Double, zusatz: String) {
 		val nacht = maler.nacht
 		val getrennt = bereich in w.getrennt
 		val weg = getrennt || bereich in w.aus
 		val lage = if (weg) null else Zonen.lage(wert, zonen, unten)
-		// Die Pulszonen überspringen das helle Rot, damit die höchste wirklich rot ist
 		val anzahl = zonen.size.takeIf { it > 0 } ?: 5
-		fun farbe(zone: Int): Int = Farbstil.ZONEN[if (anzahl <= 5 && zone >= 4) 5 else zone.coerceAtMost(Farbstil.ZONEN.lastIndex)]
+		fun farbe(zone: Int): Int = Farbstil.zone(zone, anzahl)
 		val grund = if (lage == null) Farbstil.genau(Farbstil.band(nacht)) else Farbstil.zart(farbe(lage.zone), nacht)
 		setInt(flaeche, "setBackgroundColor", grund)
 		val neben = Farbstil.neben(nacht)
 		setImageViewBitmap(bild, with(maler) {
-			bild(180f, 136f, grund) {
+			bild(196f, 152f, grund) {
+				kasten(this, 0f, 0f, 196f, 2f, Farbstil.linie(nacht))
+				symbol(this, symbol, 25f, 25f, 32f, lage?.let { farbe(it.zone) } ?: neben)
+				translate(8f, 16f)
 				if (weg) {
-					symbol(this, symbol, 90f, 30f, 28f, neben)
 					symbol(this, R.drawable.ic_access_point_off, 90f, 82f, 62f, if (getrennt) SeitenFarben.getrennt(nacht) else SeitenFarben.grau(nacht))
 					return@bild
 				}
@@ -226,7 +240,7 @@ object FarbAnsicht {
 					drawLine(90f + 63f * x, mitteY + 63f * y, 90f + 85f * x, mitteY + 85f * y, paint)
 					paint.strokeCap = Paint.Cap.BUTT
 				}
-				symbol(this, symbol, 90f, 46f, 26f, neben)
+				wort(this, einheit, 90f, 60f, 24f, neben)
 				wort(this, Format.ganz(wert), 90f, 112f, 60f, Farbstil.schrift(nacht), maxBreite = 116f)
 			}
 		})
@@ -240,6 +254,9 @@ object FarbAnsicht {
 		setInt(R.id.f_kadenz_ziel, "setColorFilter", Farbstil.gut(maler.nacht))
 		maske(R.id.f_kadenz_bild, with(maler) {
 			maske(88f, 190f) {
+				kasten(this, 0f, 0f, 88f, 2f, LINIE)
+				kasten(this, 0f, 2f, 2f, 188f, LINIE)
+				kasten(this, 86f, 2f, 2f, 188f, LINIE)
 				symbol(this, R.drawable.ic_rotate_clockwise, 44f, 24f, 26f, NEBEN)
 				if (weg) {
 					symbol(this, R.drawable.ic_access_point_off, 44f, 100f, 46f, Color.argb(0x80, 0, 0, 0))
@@ -272,19 +289,21 @@ object FarbAnsicht {
 		maske(R.id.f_gelaende_text, with(maler) {
 			maske(480f, 100f) {
 				val felder = listOf(
-					R.drawable.ic_trending_up to Format.ganz(w.anstieg),
 					R.drawable.ic_mountain to Format.ganz(w.hoehe),
 					R.drawable.ic_percentage to Format.dezimal(w.steigung?.takeIf { it.isFinite() }),
 					R.drawable.ic_stairs_up to Format.dezimal(w.climbIndex),
+					R.drawable.ic_trending_up to Format.ganz(w.anstieg),
 				)
+				kasten(this, 0f, 0f, 480f, 2f, LINIE)
 				felder.forEachIndexed { index, (symbol, text) ->
+					if (index > 0) kasten(this, index * 120f - 1f, 2f, 2f, 98f, LINIE)
 					symbol(this, symbol, index * 120f + 24f, 24f, 29f, NEBEN)
 					zahl(this, text, index * 120f + 60f, 96f, 58f, VOLL, 112f, klein = 0.7f)
 				}
 			}
 		}, Farbstil.schrift(nacht))
 		setImageViewBitmap(R.id.f_gelaende_bild, with(maler) {
-			bild(480f, 36f, Farbstil.grund(nacht)) {
+			val profil = bild(480f, 36f, Farbstil.grund(nacht)) {
 				val hoehen = hoehenbild?.hoehen.orEmpty()
 				if (hoehen.size < 2) {
 					kasten(this, 0f, 24f, 480f, 12f, Farbstil.leer(nacht))
@@ -319,6 +338,8 @@ object FarbAnsicht {
 				paint.color = Farbstil.schrift(nacht)
 				drawCircle(x, y(hier), 7f, paint)
 			}
+			Canvas(profil).drawRect(0f, profil.height - 2f, profil.width.toFloat(), profil.height.toFloat(), Paint().apply { color = Farbstil.linie(nacht) })
+			profil
 		})
 	}
 
@@ -370,8 +391,13 @@ object FarbAnsicht {
 				pause?.let { kasten(this, 12f, 1f, (150f * it.sekunden / (minuten.coerceAtLeast(1) * 60f)).coerceIn(9f, 150f), 9f, if (farbe == null) Farbstil.blau(nacht) else vorn, 4.5f) }
 				// Verbrauch der ganzen Fahrt
 				symbol(this, R.drawable.ic_flame, 28f, 30f, 25f, if (farbe == null) neben else vorn)
-				wort(this, w.kalorien?.toString() ?: Format.LEER, 50f, 40f, 27f, vorn, maxBreite = 118f, lage = Paint.Align.LEFT)
+				val kcal = w.kalorien?.toString() ?: Format.LEER
+				wort(this, kcal, 48f, 40f, 27f, vorn, lage = Paint.Align.LEFT)
+				if (w.kalorien != null) wort(this, "kcal", 53f + breite(kcal, 27f), 40f, 20f, vorn, maxBreite = 116f - breite(kcal, 27f), lage = Paint.Align.LEFT)
 			})
+
+			setInt(R.id.f_linie_links, "setBackgroundColor", Farbstil.linie(nacht))
+			setInt(R.id.f_linie_rechts, "setBackgroundColor", Farbstil.linie(nacht))
 
 			val ohneGang = Bereich.SCHALTUNG in w.getrennt || Bereich.SCHALTUNG in w.aus
 			val gang = w.gang?.roundToInt()?.takeIf { it > 0 && !ohneGang }

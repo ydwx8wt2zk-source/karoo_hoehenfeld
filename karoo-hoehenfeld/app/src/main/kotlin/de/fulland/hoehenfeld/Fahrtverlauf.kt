@@ -1,7 +1,7 @@
 /*
  * Datei: Fahrtverlauf.kt
- * Version: 1.1.0
- * Geändert: 19.12.2026 18:59
+ * Version: 1.2.0
+ * Geändert: 20.12.2026 15:49
  */
 package de.fulland.hoehenfeld
 
@@ -94,7 +94,7 @@ object Fahrtverlauf {
 	private fun takt() {
 		if (!faehrt) return
 		geschwindigkeit?.let { tempo.zaehlen(it * 3.6, hoehe) }
-		if (zeiten.zaehlen(watt, zonen) % 30 == 0) sichern()
+		if (zeiten.zaehlen(watt, context?.let { Trainingszonen.watt(it, zonen) } ?: zonen) % 30 == 0) sichern()
 	}
 
 	@Synchronized
