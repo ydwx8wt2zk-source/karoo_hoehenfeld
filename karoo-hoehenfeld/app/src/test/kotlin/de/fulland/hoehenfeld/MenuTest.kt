@@ -1,7 +1,7 @@
 /*
  * Datei: MenuTest.kt
- * Version: 1.8.0
- * Geändert: 20.12.2026 17:26
+ * Version: 1.9.0
+ * Geändert: 20.12.2026 17:53
  */
 package de.fulland.hoehenfeld
 
@@ -44,18 +44,30 @@ class MenuTest {
 		datei.outputStream().use { bild.compress(Bitmap.CompressFormat.PNG, 100, it) }
 	}
 
+	// Die ganze Seite ohne Scrollen, für die Anleitung
+	private fun ganz(name: String, ansicht: View) {
+		ansicht.measure(View.MeasureSpec.makeMeasureSpec(480, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(0, View.MeasureSpec.UNSPECIFIED))
+		ansicht.layout(0, 0, 480, ansicht.measuredHeight)
+		val bild = Bitmap.createBitmap(480, ansicht.measuredHeight, Bitmap.Config.ARGB_8888)
+		ansicht.draw(Canvas(bild).apply { drawColor(android.graphics.Color.BLACK) })
+		File("build/vorschau").mkdirs()
+		File("build/vorschau/$name.png").outputStream().use { bild.compress(Bitmap.CompressFormat.PNG, 100, it) }
+	}
+
 	@Test
 	fun menu() {
 		val app = Robolectric.buildActivity(MainActivity::class.java).setup().get()
 		val inhalt = app.findViewById<View>(R.id.menu_kopf).parent as View
 		fun titel() = app.findViewById<TextView>(R.id.menu_titel).text.toString()
 		speichern("e0", inhalt)
+		ganz("w_menu", inhalt)
 		for ((nummer, seite) in Menuseite.entries.withIndex()) {
 			app.findViewById<View>(seite.kachel).performClick()
 			assertEquals(app.getString(seite.titel), titel())
 			assertEquals(View.VISIBLE, app.findViewById<View>(seite.inhalt).visibility)
 			assertEquals(View.GONE, app.findViewById<View>(R.id.seite_menu).visibility)
 			speichern("e${nummer + 1}", inhalt)
+			ganz("w_${seite.name.lowercase()}", inhalt)
 			@Suppress("DEPRECATION")
 			app.onBackPressed()
 			assertEquals("KarooApp", titel())
@@ -110,6 +122,7 @@ class MenuTest {
 		speichern("j2", app.findViewById<View>(R.id.menu_kopf).parent as View)
 		app.findViewById<View>(R.id.menu_zonen).performClick()
 		speichern("j1", app.findViewById<View>(R.id.menu_kopf).parent as View)
+		ganz("w_ftp", app.findViewById<View>(R.id.menu_kopf).parent as View)
 		app.findViewById<View>(R.id.ftp_uebernehmen).performClick()
 		assertEquals(neu.ftp, Einstellungen.ftp(app))
 		assertEquals(View.GONE, app.findViewById<View>(R.id.ftp_karte).visibility)
@@ -135,6 +148,7 @@ class MenuTest {
 		speichern("f9", app.findViewById<View>(R.id.menu_kopf).parent as View)
 		app.findViewById<View>(R.id.menu_rolle).scrollTo(0, 500)
 		speichern("g9", app.findViewById<View>(R.id.menu_kopf).parent as View)
+		ganz("w_eigene", app.findViewById<View>(R.id.menu_kopf).parent as View)
 		app.findViewById<View>(R.id.zonen_knopf).performClick()
 		assertEquals("wie im Karoo" to karoo, text(R.id.ftp_wert) to Trainingszonen.watt(app, karoo))
 	}
@@ -209,6 +223,7 @@ class MenuTest {
 		val app = Robolectric.buildActivity(MainActivity::class.java, ziel).setup().get()
 		assertEquals(View.GONE, app.findViewById<View>(R.id.tour_leer).visibility)
 		speichern("q1", app.findViewById<View>(R.id.menu_kopf).parent as View)
+		ganz("w_letzte", app.findViewById<View>(R.id.menu_kopf).parent as View)
 		context.getSharedPreferences("tour", 0).edit().clear().commit()
 		Tourspeicher.merken(context, Tour(12_300, 2_000, 85))
 		val ohne = Robolectric.buildActivity(MainActivity::class.java, ziel).setup().get()
