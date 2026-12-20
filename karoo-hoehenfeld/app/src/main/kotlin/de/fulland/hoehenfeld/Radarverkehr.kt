@@ -1,7 +1,7 @@
 /*
  * Datei: Radarverkehr.kt
  * Version: 1.1.0
- * Geändert: 20.12.2026 15:09
+ * Geändert: 20.12.2026 15:13
  */
 package de.fulland.hoehenfeld
 
@@ -40,8 +40,12 @@ class Verkehrsrechner {
 
 		// Meter je Sekunde, positiv heißt es kommt näher
 		val tempo: Double
-			get() = if (gemessen) (punkte.first().second - meter) * 1000 / (punkte.last().first - punkte.first().first) else 0.0
+			get() {
+				val dauer = punkte.last().first - punkte.first().first
+				return if (dauer > 0) (punkte.first().second - meter) * 1000 / dauer else 0.0
+			}
 
+		// Für die Zuordnung reicht schon der erste Eindruck vom Tempo
 		fun erwartet(jetzt: Long): Double = meter - tempo * (jetzt - punkte.last().first) / 1000
 	}
 
@@ -86,7 +90,7 @@ class Verkehrsrechner {
 		if (spuren.isEmpty() || jetzt - gemeldet > STILLE_MS) return Verkehr(vorbei = jetzt < vorbeiBis)
 		return Verkehr(
 			spuren.map { spur ->
-				val kmh = (spur.tempo * 3.6).roundToInt().takeIf { it > 3 }
+				val kmh = (spur.tempo * 3.6).roundToInt().takeIf { spur.gemessen && it > 3 }
 				// Solange die Messung fehlt, zählt die Warnstufe des Radars. Etwas Spielraum verhindert Flackern.
 				spur.schnell = if (spur.gemessen) (kmh ?: 0) >= grenze - (if (spur.schnell) SPIELRAUM else 0) else stufe >= 2
 				Auto(spur.meter.roundToInt(), kmh, spur.schnell)
