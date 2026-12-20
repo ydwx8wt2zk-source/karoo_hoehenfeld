@@ -1,7 +1,7 @@
 /*
  * Datei: FarbAnsicht.kt
  * Version: 1.4.0
- * Geändert: 20.12.2026 16:48
+ * Geändert: 20.12.2026 16:51
  */
 package de.fulland.hoehenfeld
 
@@ -62,7 +62,7 @@ object FarbAnsicht {
 			instrument(maler, w, Bereich.PULS, R.id.f_puls, R.id.f_puls_bild, R.id.f_puls_text, R.drawable.ic_heart_filled, "BPM", puls, w.pulsZonen, (w.pulsZonen.firstOrNull() ?: 0) * 0.6, "Ø ${Format.ganz(w.schnittPuls)}")
 			kadenz(maler, w)
 			gelaende(maler, w, instrumente.hoehenbild)
-			status(maler, w, instrumente)
+			status(maler, w, instrumente, faktor)
 			menue(context, instrumente, nacht, faktor, lichtKlicks)
 
 			schnellKlick?.let { setOnClickPendingIntent(R.id.f_kopf, it) }
@@ -351,14 +351,14 @@ object FarbAnsicht {
 		})
 	}
 
-	private fun RemoteViews.status(maler: Maler, w: SeitenWerte, instrumente: Instrumente) {
+	private fun RemoteViews.status(maler: Maler, w: SeitenWerte, instrumente: Instrumente, faktor: Float) {
 		val nacht = maler.nacht
 		val verkehr = instrumente.verkehr
 		val strasse = verkehr.autos.isNotEmpty() || verkehr.vorbei
 		setViewVisibility(R.id.f_leiste, if (strasse) View.GONE else View.VISIBLE)
 		setViewVisibility(R.id.f_strasse, if (strasse) View.VISIBLE else View.GONE)
 		setInt(R.id.f_status, "setBackgroundColor", Farbstil.genau(Farbstil.band(nacht)))
-		if (strasse) strasse(maler, verkehr) else leiste(maler, w, instrumente)
+		if (strasse) strasse(maler, verkehr) else leiste(maler, w, instrumente, faktor)
 	}
 
 	// Das Fahrrad ist rechts, die Autos kommen von links. Die Länge entspricht 140 Metern.
@@ -371,7 +371,7 @@ object FarbAnsicht {
 		if (auto != null) setImageViewBitmap(R.id.f_strasse_bild, maler.bild(480f, 36f, Color.BLACK) { Radarbild.strasse(maler, this, verkehr.autos) })
 	}
 
-	private fun RemoteViews.leiste(maler: Maler, w: SeitenWerte, instrumente: Instrumente) {
+	private fun RemoteViews.leiste(maler: Maler, w: SeitenWerte, instrumente: Instrumente, faktor: Float) {
 		val nacht = maler.nacht
 		val neben = Farbstil.neben(nacht)
 		val schrift = Farbstil.schrift(nacht)
@@ -411,7 +411,8 @@ object FarbAnsicht {
 			val gang = w.gang?.roundToInt()?.takeIf { it > 0 && !ohneGang }
 			symbol(R.id.f_gang_icon, R.drawable.ic_settings, neben)
 			maske(R.id.f_gang_text, maske(74f, 46f) { wort(this, gang?.toString() ?: Format.LEER, 4f, 41f, 50f, VOLL, maxBreite = 68f, lage = Paint.Align.LEFT) }, schrift)
-			setImageViewBitmap(R.id.f_gang_bild, bild(176f, 44f, Farbstil.genau(Farbstil.band(nacht))) {
+			// Einfache Balken kommen mit weniger Auflösung aus
+			setImageViewBitmap(R.id.f_gang_bild, Maler(context, nacht, faktor * 0.7f).bild(176f, 44f, Farbstil.genau(Farbstil.band(nacht))) {
 				// Die Kassette, links das größte Ritzel
 				val anzahl = w.gangMax?.roundToInt()?.takeIf { it in 2..20 && !ohneGang } ?: return@bild
 				val abstand = 160f / anzahl
