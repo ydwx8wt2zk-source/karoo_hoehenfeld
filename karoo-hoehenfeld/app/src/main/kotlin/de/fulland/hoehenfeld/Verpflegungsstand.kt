@@ -1,7 +1,7 @@
 /*
  * Datei: Verpflegungsstand.kt
  * Version: 1.4.0
- * Geändert: 20.12.2026 15:30
+ * Geändert: 20.12.2026 15:34
  */
 package de.fulland.hoehenfeld
 
@@ -68,6 +68,7 @@ object Verpflegungsstand {
 			return null
 		}
 		val sekunde = (fahrzeitMs / 1000).toLong()
+		fahrzeit = sekunde
 		val vorher = letzterHinweis?.takeIf { it.first == pause.titel && it.second <= sekunde }
 		if (vorher != null) {
 			val abstand = Einstellungen.erinnerung(context)
@@ -100,7 +101,18 @@ object Verpflegungsstand {
 			quittung = null
 			return
 		}
-		val pause = angezeigt ?: return
+		erledigen(context, angezeigt ?: return, jetzt)
+	}
+
+	// Antippen des Hinweisfensters, gilt nur für eine Pause, die noch fällig ist
+	@Synchronized
+	fun bestaetigen(context: Context, jetzt: Long): Boolean {
+		val pause = naechste(context, fahrzeit?.times(1000.0))?.takeIf { it.faellig } ?: return false
+		erledigen(context, pause, jetzt)
+		return true
+	}
+
+	private fun erledigen(context: Context, pause: Verpflegung, jetzt: Long) {
 		val start = fahrzeit ?: return
 		val trinkStart = Einstellungen.trinkStart(context)
 		val essStart = Einstellungen.essStart(context)

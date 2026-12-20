@@ -1,7 +1,7 @@
 /*
  * Datei: Regensperre.kt
- * Version: 1.0.0
- * Geändert: 19.12.2026 15:51
+ * Version: 1.1.0
+ * Geändert: 20.12.2026 15:34
  */
 package de.fulland.hoehenfeld
 
@@ -29,6 +29,9 @@ object Regensperre {
 	private const val UEBERLAGERUNG = 2038
 	private val uhr = Handler(Looper.getMainLooper())
 	private var schicht: Pair<WindowManager, View>? = null
+
+	val aktiv: Boolean
+		get() = schicht != null
 
 	fun erlaubt(context: Context): Boolean = Build.VERSION.SDK_INT >= 26 && Settings.canDrawOverlays(context)
 

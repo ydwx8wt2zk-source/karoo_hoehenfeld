@@ -1,7 +1,7 @@
 /*
  * Datei: Einstellungen.kt
  * Version: 1.14.0
- * Geändert: 20.12.2026 15:30
+ * Geändert: 20.12.2026 15:34
  */
 package de.fulland.hoehenfeld
 

@@ -1,7 +1,7 @@
 /*
  * Datei: HoehenfeldExtension.kt
  * Version: 1.38.0
- * Geändert: 20.12.2026 15:30
+ * Geändert: 20.12.2026 15:34
  */
 package de.fulland.hoehenfeld
 
@@ -70,6 +70,7 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.37.0") {
 			Reifendruck.fahrt(zustand)
 			// Nach der Fahrt soll niemand vor einem gesperrten Bildschirm stehen
 			if (zustand is RideState.Idle) Regensperre.entsperren()
+			if (zustand is RideState.Idle) Erinnerungsfenster.schliessen()
 			if (zustand is RideState.Idle) Verpflegungsstand.neueFahrt(this)
 		}
 		karooSystem.wert(DataType.Type.CALORIES, DataType.Field.CALORIES, Verpflegungsstand::verbrauch)
@@ -84,7 +85,8 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.37.0") {
 			val erinnerung = if (faehrt) Verpflegungsstand.erinnern(this, fahrzeit) else null
 			erinnerung?.let { (pause, text) ->
 				if (Einstellungen.erinnerungston(this)) karooSystem.dispatch(TON)
-				karooSystem.dispatch(hinweis(pause, text))
+				// Das Fenster des Karoo meldet kein Antippen, deshalb nach Möglichkeit ein eigenes
+				if (Regensperre.erlaubt(this)) Erinnerungsfenster.zeigen(this, pause, text) else karooSystem.dispatch(hinweis(pause, text))
 			}
 		}
 	}
@@ -104,6 +106,7 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.37.0") {
 		Halte.beenden()
 		Reifendruck.beenden()
 		Regensperre.entsperren()
+		Erinnerungsfenster.schliessen()
 		Musik.beenden()
 		karooSystem.disconnect()
 		super.onDestroy()

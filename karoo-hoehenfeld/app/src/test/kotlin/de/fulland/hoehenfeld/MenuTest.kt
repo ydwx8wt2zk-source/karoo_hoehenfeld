@@ -1,7 +1,7 @@
 /*
  * Datei: MenuTest.kt
  * Version: 1.4.0
- * Geändert: 20.12.2026 15:30
+ * Geändert: 20.12.2026 15:34
  */
 package de.fulland.hoehenfeld
 
@@ -98,6 +98,8 @@ class MenuTest {
 	@Test
 	fun radarleiste() {
 		val context = RuntimeEnvironment.getApplication()
+		// Andere Tests lassen das Menü offen
+		Radarleiste.menueOffen = false
 		val auto = Verkehr(listOf(Auto(46, 14), Auto(104, 61, true)))
 		for ((nummer, verkehr) in listOf(auto, Verkehr(listOf(Auto(118, 22))), Verkehr(vorbei = true)).withIndex()) {
 			val ansicht = Radaransicht(context).apply { this.verkehr = verkehr }
@@ -106,6 +108,14 @@ class MenuTest {
 			ansicht.draw(Canvas(bild))
 			File("build/vorschau").mkdirs()
 			File("build/vorschau/f${nummer + 2}.png").outputStream().use { bild.compress(Bitmap.CompressFormat.PNG, 100, it) }
+		}
+		val pause = Verpflegung("Trinken", false, 0, true)
+		for ((nummer, art) in listOf(pause, Verpflegung("Essen", true, 0, true, energie = true), Verpflegung("Beides", true, 0, true), pause).withIndex()) {
+			val ansicht = Erinnerungsansicht(context, art, listOf("Seit 20 Minuten nichts getrunken", "520 kcal verbraucht", "Beides ist fällig", "")[nummer]).apply { erledigt = nummer == 3 }
+			ansicht.layout(0, 0, 480, 150)
+			val bild = Bitmap.createBitmap(480, 150, Bitmap.Config.ARGB_8888)
+			ansicht.draw(Canvas(bild))
+			File("build/vorschau/f${nummer + 5}.png").outputStream().use { bild.compress(Bitmap.CompressFormat.PNG, 100, it) }
 		}
 		// Ohne Erlaubnis, ohne Auto oder bei offenem Menü bleibt der Balken weg
 		assertFalse(Radarleiste.sichtbar(context, auto))

@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
  * Version: 1.37.0
- * Geändert: 20.12.2026 15:30
+ * Geändert: 20.12.2026 15:34
  */
 package de.fulland.hoehenfeld
 
@@ -24,6 +24,7 @@ import java.text.SimpleDateFormat
 import java.util.Locale
 import java.util.TimeZone
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -304,6 +305,21 @@ class SeitenAnsichtTest {
 		Einstellungen.startSetzen(context, 1_340, 0, 0)
 		assertEquals("520 kcal verbraucht", (1_341..1_375).firstNotNullOfOrNull { hinweis(it) })
 		Verpflegungsstand.kalorien = null
+		Verpflegungsstand.neueFahrt(context)
+	}
+
+	@Test
+	fun fensterAntippen() {
+		val context = RuntimeEnvironment.getApplication()
+		Verpflegungsstand.neueFahrt(context)
+		assertFalse(Verpflegungsstand.bestaetigen(context, 0))
+		Verpflegungsstand.erinnern(context, 905_000.0)
+		assertTrue(Verpflegungsstand.bestaetigen(context, 1_000))
+		// Ein zweiter Tipp bestätigt nichts, der Timer läuft schon wieder
+		assertFalse(Verpflegungsstand.bestaetigen(context, 1_500))
+		assertEquals(905L, Einstellungen.trinkStart(context))
+		assertTrue(Verpflegungsstand.anzeige(context, 906_000.0, 2_000)?.quittiert == true)
+		assertEquals(890L, Verpflegungsstand.anzeige(context, 915_000.0, 20_000)?.sekunden)
 		Verpflegungsstand.neueFahrt(context)
 	}
 
