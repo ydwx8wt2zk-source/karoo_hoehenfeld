@@ -2,7 +2,7 @@
 <!--
 	Datei: strings.xml
 	Version: 1.35.0
-	Geändert: 20.12.2026 16:51
+	Geändert: 20.12.2026 16:54
 -->
 <resources>
 	<string name="app_name">KarooApp</string>
@@ -156,6 +156,8 @@
 	<string name="menu_hinweise">Hinweise und Töne</string>
 	<string name="menu_gruppe">Mitfahrer</string>
 	<string name="menu_spotify">Spotify</string>
+	<string name="kachel_schnell">Schnell-\nzugriff</string>
+	<string name="kachel_reifen">Reifen-\ndruck</string>
 	<string name="menu_schnell">Schnellzugriff</string>
 	<string name="menu_sensoren">Sensoren</string>
 	<string name="menu_info">Info</string>
