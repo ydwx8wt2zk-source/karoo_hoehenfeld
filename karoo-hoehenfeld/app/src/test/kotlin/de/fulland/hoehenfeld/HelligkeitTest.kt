@@ -1,11 +1,13 @@
 /*
  * Datei: HelligkeitTest.kt
- * Version: 1.0.0
- * Geändert: 21.12.2026 07:29
+ * Version: 1.1.0
+ * Geändert: 21.12.2026 08:31
  */
 package de.fulland.hoehenfeld
 
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
@@ -13,6 +15,16 @@ import org.robolectric.RuntimeEnvironment
 
 @RunWith(RobolectricTestRunner::class)
 class HelligkeitTest {
+	// Ein gleichbleibender Wert kommt nur einmal, trotzdem wird es nach zehn Sekunden dunkel
+	@Test
+	fun gleichbleibend() {
+		val r = Helligkeitsrechner()
+		r.messen(10f, 0, 50)
+		assertFalse(r.dunkel)
+		for (s in 1..12) r.halten(s * 1000L, 50)
+		assertTrue(r.dunkel)
+	}
+
 	@Test
 	fun tunnel() {
 		val rechner = Helligkeitsrechner()

@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
  * Version: 1.29.0
- * Geändert: 21.12.2026 08:26
+ * Geändert: 21.12.2026 08:31
  */
 package de.fulland.hoehenfeld
 
@@ -43,7 +43,8 @@ class MainActivity : Activity() {
 	private val sensoren = object : Runnable {
 		override fun run() {
 			findViewById<TextView>(R.id.sensoren_stand).text = Verbindungen.bericht(System.currentTimeMillis())
-			findViewById<TextView>(R.id.licht_jetzt).text = Helligkeit.lux?.let { getString(R.string.licht_jetzt, it.roundToInt().toString()) } ?: if (Helligkeit.vorhanden(this@MainActivity)) getString(R.string.licht_jetzt, "–") else getString(R.string.licht_ohne)
+			Helligkeit.takt(System.currentTimeMillis())
+			findViewById<TextView>(R.id.licht_jetzt).text = Helligkeit.lux?.let { getString(R.string.licht_jetzt, it.roundToInt().toString()) + getString(if (Helligkeit.dunkel == true) R.string.licht_gilt_dunkel else R.string.licht_gilt_hell) } ?: if (Helligkeit.vorhanden(this@MainActivity)) getString(R.string.licht_jetzt, "–") else getString(R.string.licht_ohne)
 			uhr.postDelayed(this, 1_000)
 		}
 	}

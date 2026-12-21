@@ -1,7 +1,7 @@
 /*
  * Datei: FarbAnsicht.kt
  * Version: 1.7.0
- * Geändert: 21.12.2026 08:26
+ * Geändert: 21.12.2026 08:31
  */
 package de.fulland.hoehenfeld
 

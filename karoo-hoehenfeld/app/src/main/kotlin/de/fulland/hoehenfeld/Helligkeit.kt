@@ -1,7 +1,7 @@
 /*
  * Datei: Helligkeit.kt
- * Version: 1.0.0
- * Geändert: 21.12.2026 07:29
+ * Version: 1.1.0
+ * Geändert: 21.12.2026 08:31
  */
 package de.fulland.hoehenfeld
 
@@ -16,6 +16,8 @@ import android.hardware.SensorManager
 class Helligkeitsrechner {
 	private val werte = ArrayDeque<Float>()
 	private var anders: Long? = null
+	private var letzter: Float? = null
+	private var gemessen = 0L
 
 	var lux: Float? = null
 		private set
@@ -25,6 +27,8 @@ class Helligkeitsrechner {
 
 	@Synchronized
 	fun messen(wert: Float, jetzt: Long, grenze: Int) {
+		letzter = wert
+		gemessen = jetzt
 		if (werte.size >= FENSTER) werte.removeFirst()
 		werte.addLast(wert)
 		val mittel = werte.average().toFloat()
@@ -41,8 +45,18 @@ class Helligkeitsrechner {
 		anders = null
 	}
 
+	// Der Sensor meldet nur Änderungen. Bleibt es gleich dunkel, kommt kein neuer Wert,
+	// deshalb zählt der letzte Wert jede Sekunde weiter.
+	@Synchronized
+	fun halten(jetzt: Long, grenze: Int) {
+		val wert = letzter ?: return
+		if (jetzt - gemessen >= 900) messen(wert, jetzt, grenze)
+	}
+
 	@Synchronized
 	fun loeschen() {
+		letzter = null
+		gemessen = 0L
 		werte.clear()
 		lux = null
 		dunkel = false
@@ -92,6 +106,12 @@ object Helligkeit : SensorEventListener {
 	// Leer, solange der Sensor nicht läuft
 	val dunkel: Boolean?
 		get() = if (manager == null || rechner.lux == null) null else rechner.dunkel
+
+	// Jede Sekunde aus der Lichtautomatik und dem Menü
+	fun takt(jetzt: Long) {
+		val app = context ?: return
+		if (manager != null) rechner.halten(jetzt, Einstellungen.lichtLux(app))
+	}
 
 	override fun onSensorChanged(event: SensorEvent) {
 		val app = context ?: return

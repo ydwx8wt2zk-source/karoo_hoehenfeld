@@ -1,7 +1,7 @@
 /*
  * Datei: Licht.kt
- * Version: 1.6.0
- * Geändert: 21.12.2026 07:29
+ * Version: 1.7.0
+ * Geändert: 21.12.2026 08:31
  */
 package de.fulland.hoehenfeld
 
@@ -159,6 +159,7 @@ object Licht {
 	private fun takt(jetzt: Long) {
 		try {
 			if (!faehrt || stufe != Lichtstufe.AUTO) return
+			Helligkeit.takt(jetzt)
 			bereithalten(jetzt)
 			val stand = dienst?.staende?.values?.firstOrNull() ?: return
 			// Von Sonnenuntergang bis Sonnenaufgang bleibt das Licht an, ebenso solange der Standort fehlt

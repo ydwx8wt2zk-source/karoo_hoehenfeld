@@ -2,7 +2,7 @@
 <!--
 	Datei: strings.xml
 	Version: 1.39.0
-	Geändert: 21.12.2026 08:26
+	Geändert: 21.12.2026 08:31
 -->
 <resources>
 	<string name="app_name">KarooApp</string>
@@ -119,6 +119,8 @@
 	<string name="licht_lux">%1$d Lux</string>
 	<string name="licht_lux_minus">Weniger Lux</string>
 	<string name="licht_lux_plus">Mehr Lux</string>
+	<string name="licht_gilt_dunkel"> · gilt als dunkel, Licht geht während der Fahrt an</string>
+	<string name="licht_gilt_hell"> · gilt als hell</string>
 	<string name="licht_jetzt">Gerade gemessen: %1$s Lux</string>
 	<string name="licht_ohne">Der Karoo hat keinen Helligkeitssensor gemeldet.</string>
 	<string name="licht_info">Etwa 50 Lux: Tunnel oder späte Dämmerung. 400 Lux: trüber Wintertag. Hell wird es erst nach zwei Minuten wieder, damit kurze Lichtungen das Licht nicht ausschalten.</string>
