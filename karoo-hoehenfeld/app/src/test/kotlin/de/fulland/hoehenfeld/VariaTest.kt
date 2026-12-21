@@ -33,10 +33,10 @@ class VariaTest {
 	@Test
 	fun lichtbefehle() {
 		val aus = Lichtbefehle.schalten(1, 2, 5, 0x4B, false, 1)
-		assertEquals(listOf(34, 1, 0x28, 5, 0x4B, 0, 1, 0xFF), aus.map { it.toInt() and 0xFF })
+		assertEquals(listOf(34, 1, 0x20, 5, 0x4B, 0x10, 1, 0xFF), aus.map { it.toInt() and 0xFF })
 		val an = Lichtbefehle.schalten(1, 2, 6, 0x4B, true, 6)
-		assertEquals(26, an[6].toInt() and 0xFF)
+		assertEquals(24, an[6].toInt() and 0xFF)
 		val verbinden = Lichtbefehle.verbinden(2, 3253, 5, 0x4B)
-		assertEquals(listOf(33, 1, 0, 0x4B, 0x40, 0xB5, 0x0C, 5), verbinden.map { it.toInt() and 0xFF })
+		assertEquals(listOf(33, 1, 0xFF, 0x4B, 0x40, 0xB5, 0x0C, 5), verbinden.map { it.toInt() and 0xFF })
 	}
 }

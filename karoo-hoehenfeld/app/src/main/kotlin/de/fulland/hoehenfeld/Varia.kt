@@ -1,7 +1,7 @@
 /*
  * Datei: Varia.kt
- * Version: 1.3.0
- * Geändert: 21.12.2026 23:05
+ * Version: 1.4.0
+ * Geändert: 21.12.2026 23:17
  */
 package de.fulland.hoehenfeld
 
@@ -275,7 +275,7 @@ object VariaDirekt {
 		val nummer = context?.let { Einstellungen.varia(it) }
 		val jetzt = System.currentTimeMillis()
 		val aktuell = if (zustand == Variazustand.VERBUNDEN && jetzt - letzte > 3_000) Variazustand.VERBINDET else zustand
-		val diagnose = "Suchkanäle ${suchkanaele.keys.sorted()} · Radarkanal ${if (radarkanal != null) "offen" else "zu"} · Licht ${if (lichtBereit()) (if (lichtAn) "an" else "aus") else if (lichtkanal != null) "sucht" else "zu"} · Lichtnummer $lichtIndex · Modus $lichtModus · Befehl $befehl · Licht bestätigt ${if (bestaetigt == 0xFF) "nichts" else "#$bestaetigt"} · Verbinden $verbindenGesendet× · Funk zugestellt $zugestellt, nicht $nichtZugestellt · Sendeart $sendeart_ · Nachrichten $nachrichten (" +
+		val diagnose = "Suchkanäle ${suchkanaele.keys.sorted()} · Radarkanal ${if (radarkanal != null) "offen" else "zu"} · Licht ${if (lichtBereit()) (if (lichtAn) "an" else "aus") else if (lichtkanal != null) "sucht" else "zu"} · Lichtnummer $lichtIndex · Modus $lichtModus · Befehl $befehl · zuletzt gesteuert von ${if (bestaetigt == 0xFF) "niemand" else "$bestaetigt"} (App ${CONTROLLER.toInt() and 0xFF}) · Verbinden $verbindenGesendet× · Funk zugestellt $zugestellt, nicht $nichtZugestellt · Sendeart $sendeart_ · Nachrichten $nachrichten (" +
 			arten.entries.sortedBy { it.key }.joinToString(", ") { "${it.key} ${it.value}" } + ") · mit Kennung $mitZusatz" +
 			(if (zuletztId.isNotEmpty()) " · Kennung $zuletztId" else "") + (if (zuletztSeite.isNotEmpty()) " · Seite $zuletztSeite" else "") +
 			(if (ereignis.isNotEmpty()) " · $ereignis" else "") + (if (fehler.isNotEmpty()) " · Fehler: $fehler" else "")
@@ -360,6 +360,7 @@ object VariaDirekt {
 	// Sendet bestätigt und wartet auf das Ergebnis: zugestellt, nicht zugestellt oder keine Antwort
 	private fun senden(kanal: AntChannel, daten: ByteArray): String {
 		repeat(4) {
+			letzterBefehl = System.currentTimeMillis()
 			quittungen.clear()
 			try {
 				kanal.startSendAcknowledgedData(daten)
@@ -383,6 +384,9 @@ object VariaDirekt {
 
 	private val lichtArbeiter = Executors.newSingleThreadExecutor()
 	private val quittungen = LinkedBlockingQueue<Boolean>()
+
+	@Volatile
+	private var letzterBefehl = 0L
 
 	@Volatile
 	private var zugestellt = 0
@@ -429,6 +433,12 @@ object VariaDirekt {
 					lichtTyp = (seite[2].toInt() shr 2) and 7
 					lichtModus = (seite[6].toInt() and 0xFF) shr 2
 					bestaetigt = seite[4].toInt() and 0xFF
+					// Verbunden: spätestens alle 20 Sekunden etwas senden, sonst trennt das Licht
+					val jetzt = lichtZuletzt
+					if (lichtIndex != 0 && jetzt - letzterBefehl > 20_000) {
+						letzterBefehl = jetzt
+						lichtArbeiter.execute { lichtkanal?.let { k -> senden(k, Lichtbefehle.anfrage(lichtIndex, 18)) } }
+					}
 					if (lichtModus != 0) leuchtModus = lichtModus
 				}
 
@@ -643,13 +653,13 @@ object VariaDirekt {
 	}
 }
 
-// Befehle an ein ANT+-Fahrradlicht (Profil Bike Lights)
+// Befehle an ein ANT+-Fahrradlicht (Profil Bike Lights). Feldbelegung wie in Smart Bike Lights von maca88 (MIT), das Varia-Lichter so steuert.
 object Lichtbefehle {
 	// Seite 33: verbindet das Licht als Hauptlicht 1 mit diesem Steuergerät, Leuchtart bleibt
 	fun verbinden(typ: Int, nummer: Int, sendeart: Int, steuergeraet: Byte) = byteArrayOf(
 		33,
 		1,
-		0,
+		0xFF.toByte(),
 		steuergeraet,
 		((typ and 7) shl 5).toByte(),
 		(nummer and 0xFF).toByte(),
@@ -657,15 +667,18 @@ object Lichtbefehle {
 		sendeart.toByte(),
 	)
 
+	// Seite 70: bittet das Licht um eine Seite, hier Seite 18. Hält die Verbindung, wenn 30 Sekunden kein Befehl kam.
+	fun anfrage(index: Int, seite: Int) = byteArrayOf(70, index.toByte(), 0xFF.toByte(), 0, 0, 1, seite.toByte(), 1)
+
 	// Seite 34: Licht aus (Strahl aus) oder an mit der gewünschten Leuchtart
 	fun schalten(index: Int, typ: Int, folge: Int, steuergeraet: Byte, an: Boolean, modus: Int) = byteArrayOf(
 		34,
 		index.toByte(),
-		(0x08 or ((typ and 0xF) shl 4)).toByte(),
+		((typ and 0xF) shl 4).toByte(),
 		folge.toByte(),
 		steuergeraet,
-		0,
-		(if (an) ((modus and 0x3F) shl 2) or 2 else 1).toByte(),
+		0x10,
+		(if (an) (modus and 0x3F) shl 2 else 1).toByte(),
 		0xFF.toByte(),
 	)
 }
