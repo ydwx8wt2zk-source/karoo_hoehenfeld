@@ -1,7 +1,7 @@
 /*
  * Datei: KomplettseiteDataType.kt
- * Version: 1.20.0
- * Geändert: 21.12.2026 08:35
+ * Version: 1.21.0
+ * Geändert: 21.12.2026 09:14
  */
 package de.fulland.hoehenfeld
 
@@ -97,7 +97,8 @@ class KomplettseiteDataType(
 						if (darstellung == Darstellung.FARBIG) it.copy(farbig = true, licht = licht?.stufe, menue = licht != null && Lichtmenue.offen(System.currentTimeMillis()), verkehr = verkehr, neben = Messfeld.entries.associateWith { feld -> Einstellungen.nebenwert(context, feld) }) else it
 					}
 				}
-				val stand = Stand(werte, istNacht(context), if (config.preview) null else Abbiegen.hinweis(), if (config.preview) null else Abbiegen.anstieg(), if (config.preview) null else Schnellzugriff.stand(context, System.currentTimeMillis()), instrumente)
+				if (!config.preview) Abbiegeleiste.eigeneSeite = System.currentTimeMillis()
+				val stand = Stand(werte, istNacht(context), if (config.preview) null else Abbiegen.hinweis(context), if (config.preview) null else Abbiegen.anstieg(), if (config.preview) null else Schnellzugriff.stand(context, System.currentTimeMillis()), instrumente)
 				if (stand != letzterStand) {
 					emitter.updateView(
 						SeitenAnsicht.bauen(context, config.viewSize.first, config.viewSize.second, stand.werte, stand.nacht, klick, stand.abbiegen, stand.anstieg, anstiegKlick, stand.schnell, schnellKlicks, stand.instrumente, lichtKlicks, nebenKlicks),

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: activity_main.xml
-	Version: 1.29.0
-	Geändert: 21.12.2026 09:02
+	Version: 1.30.0
+	Geändert: 21.12.2026 09:14
 -->
 <LinearLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -2054,6 +2054,55 @@
 				android:orientation="vertical"
 				android:visibility="gone">
 
+				<TextView
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="4dp"
+					android:layout_marginTop="6dp"
+					android:text="@string/abbiegen_ab_titel"
+					android:textColor="@color/menu_schrift"
+					android:textSize="15sp"
+					android:textStyle="bold" />
+
+				<LinearLayout
+					android:layout_width="match_parent"
+					android:layout_height="52dp"
+					android:layout_marginBottom="8dp"
+					android:background="@drawable/menu_flaeche"
+					android:gravity="center_vertical"
+					android:orientation="horizontal">
+
+					<Button
+						android:id="@+id/abbiegen_ab_minus"
+						android:layout_width="56dp"
+						android:layout_height="match_parent"
+						android:background="@drawable/menu_knopf"
+						android:contentDescription="@string/abbiegen_ab_minus"
+						android:text="−"
+						android:textColor="@color/menu_schrift"
+						android:textSize="24sp" />
+
+					<TextView
+						android:id="@+id/abbiegen_ab_wert"
+						android:layout_width="0dp"
+						android:layout_height="wrap_content"
+						android:layout_weight="1"
+						android:gravity="center"
+						android:textColor="@color/menu_schrift"
+						android:textSize="18sp"
+						android:textStyle="bold" />
+
+					<Button
+						android:id="@+id/abbiegen_ab_plus"
+						android:layout_width="56dp"
+						android:layout_height="match_parent"
+						android:background="@drawable/menu_knopf"
+						android:contentDescription="@string/abbiegen_ab_plus"
+						android:text="+"
+						android:textColor="@color/menu_schrift"
+						android:textSize="24sp" />
+				</LinearLayout>
+
 				<CheckBox
 					android:id="@+id/abbiegeton"
 					android:layout_width="match_parent"
@@ -2072,6 +2121,34 @@
 					android:text="@string/abbiegeton"
 					android:textColor="@color/schalter_schrift"
 					android:textSize="15sp" />
+
+				<CheckBox
+					android:id="@+id/abbiegen_ueberall"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="6dp"
+					android:background="@drawable/menu_schalter"
+					android:button="@null"
+					android:drawableEnd="@drawable/schalter"
+					android:drawablePadding="8dp"
+					android:gravity="center_vertical"
+					android:minHeight="56dp"
+					android:paddingBottom="6dp"
+					android:paddingEnd="10dp"
+					android:paddingStart="12dp"
+					android:paddingTop="6dp"
+					android:text="@string/abbiegen_ueberall"
+					android:textColor="@color/schalter_schrift"
+					android:textSize="15sp" />
+
+				<TextView
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="8dp"
+					android:layout_marginTop="2dp"
+					android:text="@string/abbiegen_info"
+					android:textColor="@color/menu_nebentext"
+					android:textSize="13sp" />
 
 				<CheckBox
 					android:id="@+id/bergwarnung"

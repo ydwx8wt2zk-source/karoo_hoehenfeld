@@ -1,10 +1,11 @@
 /*
  * Datei: Abbiegen.kt
- * Version: 1.8.0
- * Geändert: 21.12.2026 08:35
+ * Version: 1.9.0
+ * Geändert: 21.12.2026 09:14
  */
 package de.fulland.hoehenfeld
 
+import android.content.Context
 import io.hammerhead.karooext.KarooSystemService
 import io.hammerhead.karooext.models.DataType
 import io.hammerhead.karooext.models.OnNavigationState
@@ -120,7 +121,10 @@ object Abbiegen {
 		rechner = Abbiegerechner()
 	}
 
-	fun hinweis(): Abbiegehinweis? = rechner.berechnen()
+	fun hinweis(context: Context): Abbiegehinweis? {
+		rechner.anzeigenAb = Einstellungen.abbiegenAb(context).toDouble()
+		return rechner.berechnen()
+	}
 
 	fun anstieg(): Anstiegslage? = rechner.anstieg()
 
@@ -141,6 +145,10 @@ object Abbiegen {
 }
 
 class Abbiegerechner {
+	// Ab dieser Entfernung vor der Kurve erscheint der Hinweis
+	@Volatile
+	var anzeigenAb = ANZEIGEN_AB
+
 	@Volatile
 	var rest: Double? = null
 
@@ -215,12 +223,12 @@ class Abbiegerechner {
 	@Synchronized
 	fun berechnen(): Abbiegehinweis? {
 		val strecke = strecke ?: return null
-		val entfernung = bisKurve?.takeIf { it in 0.0..ANZEIGEN_AB } ?: return null
+		val entfernung = bisKurve?.takeIf { it in 0.0..anzeigenAb } ?: return null
 		val position = strecke.laenge - (rest ?: return null)
 		if (abseits || position < -TOLERANZ) return null
 		val stelle = position + entfernung
 		val meter = (entfernung / 10).roundToInt() * 10
-		val anteil = (entfernung / ANZEIGEN_AB * 50).roundToInt() * 2
+		val anteil = (entfernung / anzeigenAb * 50).roundToInt() * 2
 		val sekunden = tempo?.takeIf { it > 1.5 }?.let { (entfernung / it).roundToInt() }
 		if (stelle > strecke.laenge - ZIEL) return Abbiegehinweis(R.drawable.ic_flag, meter, anteil, sekunden, ziel = true)
 

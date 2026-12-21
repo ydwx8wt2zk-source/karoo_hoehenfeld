@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.30.0
- * Geändert: 21.12.2026 09:02
+ * Version: 1.31.0
+ * Geändert: 21.12.2026 09:14
  */
 package de.fulland.hoehenfeld
 
@@ -129,6 +129,9 @@ class MainActivity : Activity() {
 		schalter(R.id.wetterbericht, Einstellungen.wetterbericht(this)) { Einstellungen.wetterberichtSetzen(this, it) }
 		schalter(R.id.trennhinweis, Einstellungen.trennhinweis(this)) { Einstellungen.trennhinweisSetzen(this, it) }
 		schalter(R.id.abbiegeton, Einstellungen.abbiegeton(this)) { Einstellungen.abbiegetonSetzen(this, it) }
+		schalter(R.id.abbiegen_ueberall, Einstellungen.abbiegenUeberall(this)) { Einstellungen.abbiegenUeberallSetzen(this, it) }
+		knopf(R.id.abbiegen_ab_minus) { Einstellungen.abbiegenAbAendern(this, -it) }
+		knopf(R.id.abbiegen_ab_plus) { Einstellungen.abbiegenAbAendern(this, it) }
 		findViewById<Button>(R.id.spotify_knopf).setOnClickListener { spotify() }
 		findViewById<Button>(R.id.zuhause_knopf).setOnClickListener { zuhause() }
 		for (id in listOf(R.id.sperre_knopf, R.id.radar_knopf)) findViewById<Button>(id).setOnClickListener { sperreErlauben() }
@@ -452,6 +455,7 @@ class MainActivity : Activity() {
 		findViewById<TextView>(R.id.wprime_wert).text = getString(R.string.wprime_wert, Einstellungen.wPrime(this))
 		geistListe()
 		findViewById<TextView>(R.id.licht_lux_wert).text = getString(R.string.licht_lux, Einstellungen.lichtLux(this))
+		findViewById<TextView>(R.id.abbiegen_ab_wert).text = getString(R.string.abbiegen_meter, Einstellungen.abbiegenAb(this))
 		findViewById<TextView>(R.id.licht_an_wert).text = dauerText(Einstellungen.lichtAn(this))
 		findViewById<TextView>(R.id.licht_aus_wert).text = dauerText(Einstellungen.lichtAus(this))
 		for (id in listOf(R.id.licht_lux_minus, R.id.licht_lux_plus, R.id.licht_an_minus, R.id.licht_an_plus, R.id.licht_aus_minus, R.id.licht_aus_plus)) findViewById<View>(id).isEnabled = Einstellungen.lichtsensor(this)

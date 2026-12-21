@@ -1,7 +1,7 @@
 /*
  * Datei: MusikDataType.kt
- * Version: 1.5.0
- * Geändert: 19.12.2026 14:29
+ * Version: 1.6.0
+ * Geändert: 21.12.2026 09:14
  */
 package de.fulland.hoehenfeld
 
@@ -46,7 +46,7 @@ class MusikDataType(
 			try {
 				val jetzt = if (config.preview) 0L else System.currentTimeMillis()
 				val musik = if (config.preview) MusikStand.VORSCHAU else Musik.takt(speicher.sichtbar)
-				val stand = Stand(musik, musik.wiedergabe?.positionUm(jetzt)?.div(1000), istNacht(context), if (config.preview) null else Abbiegen.hinweis())
+				val stand = Stand(musik, musik.wiedergabe?.positionUm(jetzt)?.div(1000), istNacht(context), if (config.preview) null else Abbiegen.hinweis(context))
 				if (stand != letzterStand && speicher.sichtbar) {
 					emitter.updateView(MusikAnsicht.bauen(context, config.viewSize.first, config.viewSize.second, musik, jetzt, stand.nacht, klicks, stand.abbiegen))
 					letzterStand = stand

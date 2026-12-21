@@ -1,7 +1,7 @@
 /*
  * Datei: KartenDataType.kt
- * Version: 1.6.0
- * Geändert: 20.12.2026 15:58
+ * Version: 1.7.0
+ * Geändert: 21.12.2026 09:14
  */
 package de.fulland.hoehenfeld
 
@@ -55,7 +55,7 @@ class KartenDataType(
 		var letzterStand: Triple<KartenWerte, Boolean, Abbiegehinweis?>? = null
 		executor.scheduleWithFixedDelay({
 			try {
-				val stand = Triple(if (config.preview) VORSCHAU else aktuell(context, speicher), istNacht(context), if (config.preview) null else Abbiegen.hinweis())
+				val stand = Triple(if (config.preview) VORSCHAU else aktuell(context, speicher), istNacht(context), if (config.preview) null else Abbiegen.hinweis(context))
 				if (stand != letzterStand) {
 					emitter.updateView(KartenAnsicht.bauen(context, config.viewSize.first, config.viewSize.second, stand.first, stand.second, stand.third))
 					letzterStand = stand

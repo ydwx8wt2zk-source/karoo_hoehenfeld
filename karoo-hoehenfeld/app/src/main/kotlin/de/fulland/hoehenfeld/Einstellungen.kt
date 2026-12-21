@@ -1,7 +1,7 @@
 /*
  * Datei: Einstellungen.kt
- * Version: 1.21.0
- * Geändert: 21.12.2026 09:02
+ * Version: 1.22.0
+ * Geändert: 21.12.2026 09:14
  */
 package de.fulland.hoehenfeld
 
@@ -27,6 +27,9 @@ object Einstellungen {
 	private const val ESS_ZIEL = "ess_ziel"
 	private const val ESS_KALORIEN = "ess_kalorien"
 	private const val ABBIEGETON = "abbiegeton"
+	private const val ABBIEGEN_AB = "abbiegen_ab"
+	private const val ABBIEGEN_UEBERALL = "abbiegen_ueberall"
+	val ABBIEGEN_STUFEN = listOf(100, 200, 300, 500, 800, 1000)
 	private const val BERGWARNUNG = "bergwarnung"
 	private const val TRENNHINWEIS = "trennhinweis"
 	private const val RUNDINSTRUMENTE = "rundinstrumente"
@@ -177,6 +180,17 @@ object Einstellungen {
 
 	fun zuhauseSetzen(context: Context, breite: Double, laenge: Double) {
 		speicher(context).edit().putString(ZUHAUSE, "$breite;$laenge").apply()
+	}
+
+	// Meter vor der Kurve, ab denen der Hinweis erscheint
+	fun abbiegenAb(context: Context): Int = speicher(context).getInt(ABBIEGEN_AB, 300).takeIf { it in ABBIEGEN_STUFEN } ?: 300
+
+	fun abbiegenAbAendern(context: Context, schritt: Int) = stufe(context, ABBIEGEN_AB, ABBIEGEN_STUFEN, abbiegenAb(context), schritt)
+
+	fun abbiegenUeberall(context: Context): Boolean = speicher(context).getBoolean(ABBIEGEN_UEBERALL, true)
+
+	fun abbiegenUeberallSetzen(context: Context, an: Boolean) {
+		speicher(context).edit().putBoolean(ABBIEGEN_UEBERALL, an).apply()
 	}
 
 	fun abbiegeton(context: Context): Boolean = speicher(context).getBoolean(ABBIEGETON, true)

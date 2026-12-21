@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: strings.xml
-	Version: 1.40.0
-	Geändert: 21.12.2026 09:02
+	Version: 1.41.0
+	Geändert: 21.12.2026 09:14
 -->
 <resources>
 	<string name="app_name">KarooApp</string>
@@ -166,6 +166,12 @@
 	<string name="spotify_browser">Auf dem Karoo wurde kein Browser gefunden.</string>
 	<string name="essen_energie">Essen nach Energie (Powermeter)</string>
 	<string name="kalorien">%1$d kcal</string>
+	<string name="abbiegen_ab_titel">Abbiegehinweis ab</string>
+	<string name="abbiegen_ab_minus">Später zeigen</string>
+	<string name="abbiegen_ab_plus">Früher zeigen</string>
+	<string name="abbiegen_meter">%1$d m</string>
+	<string name="abbiegen_ueberall">Auf allen Seiten zeigen</string>
+	<string name="abbiegen_info">100 bis 1000 m. Auf anderen Seiten liegt der Hinweis oben über dem Bild, so groß wie auf der Komplettseite. Antippen blendet ihn bis zur nächsten Kurve aus. Dafür ist die Erlaubnis „Über anderen Apps einblenden“ nötig.</string>
 	<string name="abbiegeton">Ton vor dem Abbiegen</string>
 	<string name="schnell_titel">Schnellzugriff</string>
 	<string name="schnell_zu">Zurück zu den Fahrdaten</string>
