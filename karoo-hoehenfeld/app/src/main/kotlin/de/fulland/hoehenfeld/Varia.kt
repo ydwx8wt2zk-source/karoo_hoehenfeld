@@ -127,6 +127,17 @@ object VariaDirekt {
 	@Volatile
 	private var fehler = ""
 
+	private val arten = ConcurrentHashMap<String, Int>()
+
+	@Volatile
+	private var mitZusatz = 0
+
+	@Volatile
+	private var zuletztId = ""
+
+	@Volatile
+	private var zuletztSeite = ""
+
 	private val verbindung = object : ServiceConnection {
 		override fun onServiceConnected(name: ComponentName?, dienst: IBinder?) {
 			anbieter = try {
@@ -191,6 +202,10 @@ object VariaDirekt {
 		nachrichten = 0
 		ereignis = ""
 		fehler = ""
+		arten.clear()
+		mitZusatz = 0
+		zuletztId = ""
+		zuletztSeite = ""
 		suchtBis = System.currentTimeMillis() + SUCHE_MS
 		zustand = Variazustand.SUCHT
 		weiter()
@@ -213,7 +228,9 @@ object VariaDirekt {
 		val nummer = context?.let { Einstellungen.varia(it) }
 		val jetzt = System.currentTimeMillis()
 		val aktuell = if (zustand == Variazustand.VERBUNDEN && jetzt - letzte > 3_000) Variazustand.VERBINDET else zustand
-		val diagnose = "Suchkanäle ${suchkanaele.size} · Radarkanal ${if (radarkanal != null) "offen" else "zu"} · Nachrichten $nachrichten" +
+		val diagnose = "Suchkanäle ${suchkanaele.keys.sorted()} · Radarkanal ${if (radarkanal != null) "offen" else "zu"} · Nachrichten $nachrichten (" +
+			arten.entries.sortedBy { it.key }.joinToString(", ") { "${it.key} ${it.value}" } + ") · mit Kennung $mitZusatz" +
+			(if (zuletztId.isNotEmpty()) " · Kennung $zuletztId" else "") + (if (zuletztSeite.isNotEmpty()) " · Seite $zuletztSeite" else "") +
 			(if (ereignis.isNotEmpty()) " · $ereignis" else "") + (if (fehler.isNotEmpty()) " · Fehler: $fehler" else "")
 		return Variastand(aktuell, nummer, (ziele1 + ziele2).sortedBy { it.meter }, akku, seiten, seit, funde.values.sortedByDescending { it.rssi ?: -128 }, suchtBis, diagnose)
 	}
@@ -224,7 +241,11 @@ object VariaDirekt {
 		val quelle = anbieter ?: return
 		if (zustand == Variazustand.SUCHT) {
 			// Immer nur einen Kanal auf einmal anfordern, der Funkdienst braucht dazwischen Zeit
-			val typ = listOf(RADAR, LICHT).firstOrNull { suchkanaele[it] == null } ?: return
+			val lichtAuch = (suchtBis ?: 0) - System.currentTimeMillis() < SUCHE_MS - 10_000 && funde.isEmpty()
+			val typ = listOf(RADAR, LICHT).filter { it == RADAR || lichtAuch }.firstOrNull { suchkanaele[it] == null } ?: run {
+				if (!lichtAuch) haupt.postDelayed({ if (zustand == Variazustand.SUCHT) weiter() }, 2_000)
+				return
+			}
 			if (suchkanalOeffnen(quelle, app, typ)) haupt.postDelayed({ if (zustand == Variazustand.SUCHT) weiter() }, 300)
 			else nochmal()
 			return
@@ -250,6 +271,7 @@ object VariaDirekt {
 			kanal.setChannelEventHandler(object : IAntChannelEventHandler {
 				override fun onReceiveMessage(art: MessageFromAntType?, nachricht: AntMessageParcel?) {
 					nachrichten++
+					arten.merge("$typ ${art?.name?.take(9) ?: "?"}", 1, Int::plus)
 					if (nachricht == null) return
 					if (art == MessageFromAntType.CHANNEL_EVENT) {
 						val code = ChannelEventMessage(nachricht).eventCode
@@ -263,15 +285,24 @@ object VariaDirekt {
 					}
 					if (art != MessageFromAntType.BROADCAST_DATA) return
 					val daten = BroadcastDataMessage(nachricht)
+					// Schon während der Suche zeigen, was das Radar sendet, auch ohne bekannte Nummer
+					daten.payload?.let { seite ->
+						zuletztSeite = (seite.firstOrNull()?.toInt()?.and(0xFF) ?: -1).toString()
+						if (typ == RADAR) empfangen(seite)
+						zustand = Variazustand.SUCHT
+					}
 					val zusatz = if (daten.hasExtendedData()) daten.extendedData else null
 					val id = zusatz?.channelId
+					if (id != null) mitZusatz++
 					if (id != null) {
+						zuletztId = "${id.deviceNumber}/${id.deviceType}"
 						merken(id.deviceNumber, id.deviceType and 0x7F, if (zusatz.hasRssi()) zusatz.rssi?.rssiValue else null)
 					} else {
 						// Ohne Zusatzdaten fragen wir den Kanal selbst, mit wem er verbunden ist
 						Thread {
 							try {
 								val gefunden = kanal.requestChannelId().channelId
+								zuletztId = "${gefunden.deviceNumber}/${gefunden.deviceType}"
 								merken(gefunden.deviceNumber, gefunden.deviceType and 0x7F, null)
 							} catch (e: Exception) {
 								fehler = e.javaClass.simpleName
@@ -292,6 +323,7 @@ object VariaDirekt {
 			kanal.setChannelId(ChannelId(0, typ, 0))
 			kanal.open()
 			suchkanaele[typ] = kanal
+			fehler = ""
 			return true
 		} catch (e: Exception) {
 			Timber.w(e, "Varia: Suche nicht möglich")

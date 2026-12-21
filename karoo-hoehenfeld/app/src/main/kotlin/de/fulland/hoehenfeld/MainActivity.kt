@@ -487,6 +487,10 @@ class MainActivity : Activity() {
 				val rest = (((stand.suchtBis ?: jetzt) - jetzt) / 1000).toInt().coerceAtLeast(0)
 				teile += Triple(getString(R.string.varia_sucht, rest), -1, null)
 				teile += Triple(getString(R.string.varia_suche_hinweis), 0, null)
+				if (stand.seiten > 0) {
+					val autos = stand.ziele.firstOrNull()?.let { getString(R.string.varia_autos, stand.ziele.size, it.meter.roundToInt(), it.kmh.roundToInt()) } ?: getString(R.string.varia_keine_autos)
+					teile += Triple(getString(R.string.varia_werte, autos, stand.seiten), R.color.menu_an, null)
+				}
 				if (stand.funde.isEmpty()) teile += Triple(getString(R.string.varia_keine), 0, null)
 				for (fund in stand.funde) {
 					val art = getString(if (fund.radar && fund.licht) R.string.varia_radar_licht else if (fund.radar) R.string.varia_nur_radar else R.string.varia_nur_licht)
