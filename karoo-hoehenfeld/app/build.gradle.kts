@@ -20,7 +20,7 @@ android {
 		// Nur bis 28 darf die App das WLAN schalten
 		targetSdk = 28
 		versionCode = buildNumber
-		versionName = "1.47.$buildNumber"
+		versionName = "1.48.$buildNumber"
 	}
 
 	// Fester Schlüssel, damit Updates über die installierte App passen
@@ -61,6 +61,8 @@ android {
 
 dependencies {
 	implementation("io.hammerhead:karoo-ext:1.1.9")
+	// ANT-Bibliothek von Dynastream für die direkte Verbindung zum Varia
+	implementation(files("libs/android_antlib_4-16-0.aar"))
 	implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.6.3")
 	implementation("com.jakewharton.timber:timber:5.0.1")
 

@@ -324,6 +324,13 @@ object Einstellungen {
 
 	fun wPrimeAendern(context: Context, schritt: Int) = stufe(context, W_PRIME, W_PRIME_STUFEN, wPrime(context), schritt)
 
+	// Nummer des direkt verbundenen Varia, leer ohne
+	fun varia(context: Context): Int? = speicher(context).getInt("varia_nummer", 0).takeIf { it > 0 }
+
+	fun variaSetzen(context: Context, nummer: Int?) {
+		speicher(context).edit().putInt("varia_nummer", nummer ?: 0).apply()
+	}
+
 	fun lichtsensor(context: Context): Boolean = speicher(context).getBoolean(LICHTSENSOR, true)
 
 	fun lichtsensorSetzen(context: Context, an: Boolean) {

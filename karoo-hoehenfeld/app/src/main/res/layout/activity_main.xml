@@ -1580,6 +1580,23 @@
 					android:layout_height="wrap_content"
 					android:layout_marginBottom="4dp"
 					android:layout_marginTop="6dp"
+					android:text="@string/varia_titel"
+					android:textColor="@color/menu_schrift"
+					android:textSize="15sp"
+					android:textStyle="bold" />
+
+				<LinearLayout
+					android:id="@+id/varia_bereich"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="10dp"
+					android:orientation="vertical" />
+
+				<TextView
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="4dp"
+					android:layout_marginTop="6dp"
 					android:text="@string/radarton_titel"
 					android:textColor="@color/menu_schrift"
 					android:textSize="15sp"

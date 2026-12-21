@@ -180,6 +180,7 @@ object Radarverkehr {
 		karoo = karooSystem
 		abo = karooSystem.addConsumer(OnStreamState.StartStreaming(DataType.Type.RADAR)) { event: OnStreamState ->
 			val werte = (event.state as? StreamState.Streaming)?.dataPoint?.values
+			if (werte != null) vomKaroo = System.currentTimeMillis()
 			rechner.melden(werte != null, werte?.get(DataType.Field.RADAR_THREAT_LEVEL)?.toInt() ?: 0, ZIELE.mapNotNull { werte?.get(it) }, System.currentTimeMillis())
 		}
 	}
@@ -190,6 +191,11 @@ object Radarverkehr {
 		abo = null
 		karoo = null
 	}
+
+	// Wann der Karoo zuletzt Radardaten geliefert hat, also selbst noch mit dem Radar verbunden ist
+	@Volatile
+	var vomKaroo = 0L
+		private set
 
 	fun stand(jetzt: Long, grenze: Int): Verkehr = rechner.stand(jetzt, grenze)
 
