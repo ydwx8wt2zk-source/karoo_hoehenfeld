@@ -1,7 +1,7 @@
 /*
  * Datei: FarbAnsicht.kt
  * Version: 1.8.0
- * Geändert: 21.12.2026 08:58
+ * Geändert: 21.12.2026 09:02
  */
 package de.fulland.hoehenfeld
 
@@ -43,7 +43,8 @@ object FarbAnsicht {
 		val maler = Maler(context, nacht, faktor)
 		return RemoteViews(context.packageName, R.layout.field_farbe).apply {
 			setInt(R.id.f_seite, "setBackgroundColor", Farbstil.grund(nacht))
-			kopf(maler, w, instrumente, faktor)
+			// Unter dem Abbiegehinweis ist der Kopf nicht zu sehen und wird nicht gezeichnet
+			if (abbiegen == null) kopf(maler, w, instrumente, faktor)
 
 			// Der Abbiegehinweis liegt groß über Tempo und Wind. Als volles Farbbild wird er zum Sparen etwas kleiner gezeichnet.
 			val spalte = (breite * 0.78f).roundToInt()
