@@ -1,7 +1,7 @@
 /*
  * Datei: FarbAnsicht.kt
  * Version: 1.7.0
- * Geändert: 21.12.2026 08:31
+ * Geändert: 21.12.2026 08:35
  */
 package de.fulland.hoehenfeld
 
@@ -176,6 +176,7 @@ object FarbAnsicht {
 		// Mitte ist der Schnitt, der Ausschlag das aktuelle Tempo bis 10 km/h Unterschied
 		val unterschied = w.geschwindigkeit?.let { tempo -> w.schnitt?.let { (tempo - it) * 3.6 } }?.toFloat()
 		with(maler) {
+			setInt(R.id.f_strecke_text, "setBackgroundColor", Farbstil.grund(nacht))
 			maske(R.id.f_strecke_text, maske(480f, 96f) {
 				kasten(this, 0f, 0f, 480f, 2f, LINIE)
 				kasten(this, 239f, 2f, 2f, 94f, LINIE)
@@ -232,8 +233,9 @@ object FarbAnsicht {
 			Triple(R.drawable.ic_trending_up, "Hm", anstieg.hoehenmeter.toString()),
 			Triple(R.drawable.ic_clock, if (stunden) "Std." else "Min.", AnstiegAnsicht.zeit(anstieg.sekunden)),
 		)
+		// Am Berg blau hinterlegt, damit man die Bergwerte sofort erkennt
+		setInt(R.id.f_strecke_text, "setBackgroundColor", Farbstil.blau(nacht))
 		maske(R.id.f_strecke_text, maske(480f, 96f) {
-			kasten(this, 0f, 0f, 480f, 2f, LINIE)
 			felder.forEachIndexed { index, (symbol, einheit, wert) ->
 				val x = index * 160f
 				if (index > 0) kasten(this, x - 1f, 2f, 2f, 94f, LINIE)
@@ -241,7 +243,7 @@ object FarbAnsicht {
 				wort(this, einheit, x + 95f, 29f, 24f, NEBEN, maxBreite = 112f)
 				zahl(this, wert, x + 80f, 92f, 64f, VOLL, 148f, klein = 0.7f)
 			}
-		}, Farbstil.schrift(nacht))
+		}, Color.WHITE)
 		// Der Balken darunter zeigt die Kraftreserve
 		setImageViewBitmap(
 			R.id.f_strecke_balken,
