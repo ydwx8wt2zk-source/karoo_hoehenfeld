@@ -1,7 +1,7 @@
 /*
  * Datei: Verpflegungsstand.kt
- * Version: 1.4.0
- * Geändert: 20.12.2026 15:34
+ * Version: 1.5.0
+ * Geändert: 21.12.2026 07:23
  */
 package de.fulland.hoehenfeld
 
@@ -62,6 +62,7 @@ object Verpflegungsstand {
 	// Text für Ton und Hinweisfenster, beim Fälligwerden und danach im eingestellten Abstand
 	@Synchronized
 	fun erinnern(context: Context, fahrzeitMs: Double?): Pair<Verpflegung, String>? {
+		fahrzeitMs?.takeIf { it.isFinite() && it >= 0 }?.let { fahrzeit = (it / 1000).toLong() }
 		val pause = naechste(context, fahrzeitMs)?.takeIf { it.faellig }
 		if (pause == null || fahrzeitMs == null) {
 			letzterHinweis = null
@@ -102,6 +103,14 @@ object Verpflegungsstand {
 			return
 		}
 		erledigen(context, angezeigt ?: return, jetzt)
+	}
+
+	// Taste am Lenker: erledigt die fällige oder sonst die nächste Pause, ohne Rückgängig
+	@Synchronized
+	fun taste(context: Context, jetzt: Long): String? {
+		val pause = naechste(context, fahrzeit?.times(1000.0)) ?: return null
+		erledigen(context, pause, jetzt)
+		return if (pause.trinken && pause.essen) "Erledigt" else if (pause.trinken) "Getrunken" else "Gegessen"
 	}
 
 	// Antippen des Hinweisfensters, gilt nur für eine Pause, die noch fällig ist

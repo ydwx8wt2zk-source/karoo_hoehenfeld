@@ -1,7 +1,7 @@
 /*
  * Datei: Licht.kt
- * Version: 1.5.0
- * Geändert: 20.12.2026 08:55
+ * Version: 1.6.0
+ * Geändert: 21.12.2026 07:23
  */
 package de.fulland.hoehenfeld
 
@@ -131,6 +131,7 @@ object Licht {
 			ortung = null
 		}
 		if (neu && !faehrt) automatik.start(System.currentTimeMillis())
+		context?.let { if (neu && Einstellungen.lichtsensor(it)) Helligkeit.anfordern(it, "licht") else Helligkeit.freigeben("licht") }
 		if (!neu) setzen(Lichtstufe.AUTO)
 		faehrt = neu
 	}
@@ -161,8 +162,11 @@ object Licht {
 			bereithalten(jetzt)
 			val stand = dienst?.staende?.values?.firstOrNull() ?: return
 			// Von Sonnenuntergang bis Sonnenaufgang bleibt das Licht an, ebenso solange der Standort fehlt
-			val dunkel = ort?.let { Sonnenuntergang.istDunkel(jetzt, it.first, it.second) } ?: true
-			grund = if (!dunkel) null else if (ort == null) "ohne GPS" else "dunkel"
+			val nacht = ort?.let { Sonnenuntergang.istDunkel(jetzt, it.first, it.second) } ?: true
+			// Tagsüber schaltet auch der Helligkeitssensor, zum Beispiel im Tunnel oder Wald
+			val trueb = !nacht && context?.let(Einstellungen::lichtsensor) == true && Helligkeit.dunkel == true
+			val dunkel = nacht || trueb
+			grund = if (!dunkel) null else if (trueb) "trüb" else if (ort == null) "ohne GPS" else "dunkel"
 			val an = automatik.sollAn(jetzt, dunkel)
 			if (stand.an == an || jetzt - geschaltet in 0..WIEDERHOLEN_MS) return
 			geschaltet = jetzt
@@ -179,6 +183,7 @@ object Licht {
 		ortung?.let { karoo?.removeConsumer(it) }
 		ortung = null
 		faehrt = false
+		Helligkeit.freigeben("licht")
 		freigeben()
 		arbeiter?.shutdownNow()
 		arbeiter = null

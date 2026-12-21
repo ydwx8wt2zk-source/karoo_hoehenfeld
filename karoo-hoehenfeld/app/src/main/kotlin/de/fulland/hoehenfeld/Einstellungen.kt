@@ -1,7 +1,7 @@
 /*
  * Datei: Einstellungen.kt
- * Version: 1.18.0
- * Geändert: 20.12.2026 17:26
+ * Version: 1.19.0
+ * Geändert: 21.12.2026 07:23
  */
 package de.fulland.hoehenfeld
 
@@ -60,6 +60,11 @@ object Einstellungen {
 	private const val ANSTIEGSHINWEIS = "anstiegshinweis"
 	private const val LICHTWARNUNG = "lichtwarnung"
 	private const val NEBENWERT = "nebenwert_"
+	private const val LICHTSENSOR = "lichtsensor"
+	private const val LICHT_LUX = "licht_lux"
+
+	// Unter dieser Helligkeit gilt es als dunkel, 50 entspricht etwa einem Tunnel oder später Dämmerung
+	val LICHT_STUFEN = listOf(10, 20, 50, 100, 200, 400, 800)
 	private const val RADAR_GRENZE = "radar_grenze"
 	const val RADAR_MIN = 10
 	const val RADAR_MAX = 60
@@ -273,6 +278,16 @@ object Einstellungen {
 	fun lichtwarnungSetzen(context: Context, an: Boolean) {
 		speicher(context).edit().putBoolean(LICHTWARNUNG, an).apply()
 	}
+
+	fun lichtsensor(context: Context): Boolean = speicher(context).getBoolean(LICHTSENSOR, true)
+
+	fun lichtsensorSetzen(context: Context, an: Boolean) {
+		speicher(context).edit().putBoolean(LICHTSENSOR, an).apply()
+	}
+
+	fun lichtLux(context: Context): Int = speicher(context).getInt(LICHT_LUX, 50).takeIf { it in LICHT_STUFEN } ?: 50
+
+	fun lichtLuxAendern(context: Context, schritt: Int) = stufe(context, LICHT_LUX, LICHT_STUFEN, lichtLux(context), schritt)
 
 	fun nebenwert(context: Context, feld: Messfeld): Nebenwert = Nebenwert.entries.getOrElse(speicher(context).getInt(NEBENWERT + feld.name, 0)) { Nebenwert.SCHNITT }
 

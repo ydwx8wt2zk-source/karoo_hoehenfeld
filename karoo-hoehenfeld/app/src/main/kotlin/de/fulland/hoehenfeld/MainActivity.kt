@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.27.0
- * Geändert: 20.12.2026 17:26
+ * Version: 1.28.0
+ * Geändert: 21.12.2026 07:23
  */
 package de.fulland.hoehenfeld
 
@@ -39,6 +39,7 @@ class MainActivity : Activity() {
 	private val sensoren = object : Runnable {
 		override fun run() {
 			findViewById<TextView>(R.id.sensoren_stand).text = Verbindungen.bericht(System.currentTimeMillis())
+			findViewById<TextView>(R.id.licht_jetzt).text = Helligkeit.lux?.let { getString(R.string.licht_jetzt, it.roundToInt().toString()) } ?: if (Helligkeit.vorhanden(this@MainActivity)) getString(R.string.licht_jetzt, "–") else getString(R.string.licht_ohne)
 			uhr.postDelayed(this, 1_000)
 		}
 	}
@@ -99,6 +100,9 @@ class MainActivity : Activity() {
 		schalter(R.id.reifenwarnung, Einstellungen.reifenwarnung(this)) { Einstellungen.reifenwarnungSetzen(this, it) }
 		knopf(R.id.halte_abstand_minus) { Einstellungen.halteAbstandAendern(this, -1) }
 		knopf(R.id.halte_abstand_plus) { Einstellungen.halteAbstandAendern(this, 1) }
+		schalter(R.id.lichtsensor, Einstellungen.lichtsensor(this)) { Einstellungen.lichtsensorSetzen(this, it) }
+		knopf(R.id.licht_lux_minus) { Einstellungen.lichtLuxAendern(this, -it) }
+		knopf(R.id.licht_lux_plus) { Einstellungen.lichtLuxAendern(this, it) }
 		knopf(R.id.halte_umkreis_minus) { Einstellungen.halteUmkreisAendern(this, -1) }
 		knopf(R.id.halte_umkreis_plus) { Einstellungen.halteUmkreisAendern(this, 1) }
 		schalter(R.id.wetterbericht, Einstellungen.wetterbericht(this)) { Einstellungen.wetterberichtSetzen(this, it) }
@@ -160,6 +164,7 @@ class MainActivity : Activity() {
 	override fun onResume() {
 		super.onResume()
 		Radarleiste.menueOffen = true
+		Helligkeit.anfordern(this, "menu")
 		sensoren.run()
 		zuhauseAnzeigen()
 		val erlaubt = Regensperre.erlaubt(this)
@@ -170,6 +175,7 @@ class MainActivity : Activity() {
 
 	override fun onPause() {
 		uhr.removeCallbacks(sensoren)
+		Helligkeit.freigeben("menu")
 		Radarleiste.menueOffen = false
 		super.onPause()
 	}
@@ -419,6 +425,8 @@ class MainActivity : Activity() {
 		findViewById<TextView>(R.id.reifen_hinten_wert).text = reifenziel(Reifen.HINTEN)
 		findViewById<TextView>(R.id.reifen_toleranz_wert).text = getString(R.string.reifen_toleranz, Format.dezimal(Einstellungen.reifenToleranz(this) / 10.0))
 		findViewById<TextView>(R.id.halte_abstand_wert).text = getString(R.string.halte_meter, Einstellungen.halteAbstand(this))
+		findViewById<TextView>(R.id.licht_lux_wert).text = getString(R.string.licht_lux, Einstellungen.lichtLux(this))
+		for (id in listOf(R.id.licht_lux_minus, R.id.licht_lux_plus)) findViewById<View>(id).isEnabled = Einstellungen.lichtsensor(this)
 		findViewById<TextView>(R.id.halte_umkreis_wert).text = getString(R.string.halte_kilometer, Einstellungen.halteUmkreis(this))
 		val dauer = Einstellungen.wetterdauer(this)
 		findViewById<TextView>(R.id.wetterdauer_wert).text = if (dauer == 0) getString(R.string.wetterdauer_fest) else getString(R.string.sekunden, dauer)

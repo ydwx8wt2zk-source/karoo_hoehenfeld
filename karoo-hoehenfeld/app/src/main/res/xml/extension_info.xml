@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: extension_info.xml
-	Version: 1.8.0
-	Geändert: 19.12.2026 20:28
+	Version: 1.9.0
+	Geändert: 21.12.2026 07:23
 -->
 <ExtensionInfo
 	displayName="@string/app_name"
@@ -52,4 +52,16 @@
 		graphical="true"
 		icon="@drawable/ic_playlist"
 		typeId="musik" />
+	<BonusAction
+		actionId="licht"
+		displayName="@string/taste_licht" />
+	<BonusAction
+		actionId="verpflegung"
+		displayName="@string/taste_verpflegung" />
+	<BonusAction
+		actionId="sperre"
+		displayName="@string/taste_sperre" />
+	<BonusAction
+		actionId="radarton"
+		displayName="@string/taste_radarton" />
 </ExtensionInfo>
