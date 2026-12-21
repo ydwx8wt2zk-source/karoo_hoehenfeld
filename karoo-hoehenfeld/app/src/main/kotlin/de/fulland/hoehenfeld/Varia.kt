@@ -223,7 +223,10 @@ object VariaDirekt {
 		val app = context ?: return
 		val quelle = anbieter ?: return
 		if (zustand == Variazustand.SUCHT) {
-			for (typ in listOf(RADAR, LICHT)) if (suchkanaele[typ] == null) suchkanalOeffnen(quelle, app, typ)
+			// Immer nur einen Kanal auf einmal anfordern, der Funkdienst braucht dazwischen Zeit
+			val typ = listOf(RADAR, LICHT).firstOrNull { suchkanaele[it] == null } ?: return
+			if (suchkanalOeffnen(quelle, app, typ)) haupt.postDelayed({ if (zustand == Variazustand.SUCHT) weiter() }, 300)
+			else nochmal()
 			return
 		}
 		val nummer = Einstellungen.varia(app) ?: run {
@@ -233,7 +236,15 @@ object VariaDirekt {
 		if (radarkanal == null) radarOeffnen(quelle, app, nummer)
 	}
 
-	private fun suchkanalOeffnen(quelle: AntChannelProvider, app: Context, typ: Int) {
+	// Ist gerade kein Kanal frei (etwa weil ein alter noch freigegeben wird), gleich noch einmal versuchen
+	private fun nochmal() {
+		haupt.removeCallbacks(erneut)
+		haupt.postDelayed(erneut, (1_000 + Math.random() * 1_500).toLong())
+	}
+
+	private val erneut = Runnable { weiter() }
+
+	private fun suchkanalOeffnen(quelle: AntChannelProvider, app: Context, typ: Int): Boolean {
 		try {
 			val kanal = quelle.acquireChannel(app, PredefinedNetwork.ANT_PLUS)
 			kanal.setChannelEventHandler(object : IAntChannelEventHandler {
@@ -281,9 +292,11 @@ object VariaDirekt {
 			kanal.setChannelId(ChannelId(0, typ, 0))
 			kanal.open()
 			suchkanaele[typ] = kanal
+			return true
 		} catch (e: Exception) {
 			Timber.w(e, "Varia: Suche nicht möglich")
 			fehler = "${e.javaClass.simpleName} ${e.message ?: ""}".trim()
+			return false
 		}
 	}
 
@@ -335,10 +348,11 @@ object VariaDirekt {
 			kanal.setChannelId(ChannelId(nummer, RADAR, 0))
 			kanal.open()
 			radarkanal = kanal
+			fehler = ""
 		} catch (e: Exception) {
 			Timber.w(e, "Varia: Radarkanal nicht möglich")
 			fehler = "${e.javaClass.simpleName} ${e.message ?: ""}".trim()
-			zustand = Variazustand.KEIN_ANT
+			nochmal()
 		}
 	}
 
