@@ -1,7 +1,7 @@
 /*
  * Datei: Varia.kt
- * Version: 1.2.0
- * Geändert: 21.12.2026 22:49
+ * Version: 1.3.0
+ * Geändert: 21.12.2026 23:05
  */
 package de.fulland.hoehenfeld
 
@@ -28,6 +28,9 @@ import com.dsi.ant.message.fromant.MessageFromAntType
 import com.dsi.ant.message.ipc.AntMessageParcel
 import timber.log.Timber
 import java.util.concurrent.ConcurrentHashMap
+import java.util.concurrent.Executors
+import java.util.concurrent.LinkedBlockingQueue
+import java.util.concurrent.TimeUnit
 
 // Ein Auto, wie das Radar es meldet. Stufe 1 = kommt, 2 = kommt schnell. Seite 0 = dahinter, 1 = rechts, 2 = links.
 data class Radarziel(val stufe: Int, val seite: Int, val meter: Double, val kmh: Double)
@@ -272,7 +275,7 @@ object VariaDirekt {
 		val nummer = context?.let { Einstellungen.varia(it) }
 		val jetzt = System.currentTimeMillis()
 		val aktuell = if (zustand == Variazustand.VERBUNDEN && jetzt - letzte > 3_000) Variazustand.VERBINDET else zustand
-		val diagnose = "Suchkanäle ${suchkanaele.keys.sorted()} · Radarkanal ${if (radarkanal != null) "offen" else "zu"} · Licht ${if (lichtBereit()) (if (lichtAn) "an" else "aus") else if (lichtkanal != null) "sucht" else "zu"} · Lichtnummer $lichtIndex · Modus $lichtModus · Befehl $befehl · Licht bestätigt ${if (bestaetigt == 0xFF) "nichts" else "#$bestaetigt"} · Verbinden $verbindenGesendet× · Nachrichten $nachrichten (" +
+		val diagnose = "Suchkanäle ${suchkanaele.keys.sorted()} · Radarkanal ${if (radarkanal != null) "offen" else "zu"} · Licht ${if (lichtBereit()) (if (lichtAn) "an" else "aus") else if (lichtkanal != null) "sucht" else "zu"} · Lichtnummer $lichtIndex · Modus $lichtModus · Befehl $befehl · Licht bestätigt ${if (bestaetigt == 0xFF) "nichts" else "#$bestaetigt"} · Verbinden $verbindenGesendet× · Funk zugestellt $zugestellt, nicht $nichtZugestellt · Sendeart $sendeart_ · Nachrichten $nachrichten (" +
 			arten.entries.sortedBy { it.key }.joinToString(", ") { "${it.key} ${it.value}" } + ") · mit Kennung $mitZusatz" +
 			(if (zuletztId.isNotEmpty()) " · Kennung $zuletztId" else "") + (if (zuletztSeite.isNotEmpty()) " · Seite $zuletztSeite" else "") +
 			(if (ereignis.isNotEmpty()) " · $ereignis" else "") + (if (fehler.isNotEmpty()) " · Fehler: $fehler" else "")
@@ -323,9 +326,10 @@ object VariaDirekt {
 
 	// Schaltet das Rücklicht: an mit der zuletzt genutzten Leuchtart, sonst Dauerlicht.
 	// Ein Varia nimmt Befehle erst an, wenn ein Steuergerät es verbunden hat (Seite 33). Danach meldet es Lichtnummer 1.
+	// Befehle laufen nacheinander, jeder wartet auf die Quittung des Funks, bevor der nächste kommt.
 	fun licht(an: Boolean) {
 		val kanal = lichtkanal ?: return
-		Thread {
+		lichtArbeiter.execute {
 			try {
 				if (lichtIndex == 0) {
 					val id = try {
@@ -333,21 +337,61 @@ object VariaDirekt {
 					} catch (e: Exception) {
 						null
 					}
-					val nummer = id?.deviceNumber ?: (context?.let(Einstellungen::varia) ?: return@Thread)
+					val nummer = id?.deviceNumber ?: (context?.let(Einstellungen::varia) ?: return@execute)
 					val sendeart = id?.transmissionType ?: 0
-					kanal.startSendAcknowledgedData(Lichtbefehle.verbinden(lichtTyp, nummer, sendeart, CONTROLLER))
-					verbindenGesendet++
-					// Kurz warten, bis das Licht seine neue Nummer meldet
-					repeat(10) { if (lichtIndex == 0) Thread.sleep(200) }
+					sendeart_ = sendeart
+					for (versuch in 1..3) {
+						verbindenGesendet++
+						senden(kanal, Lichtbefehle.verbinden(lichtTyp, nummer, sendeart, CONTROLLER))
+						// Warten, bis das Licht seine neue Nummer meldet
+						repeat(10) { if (lichtIndex == 0) Thread.sleep(200) }
+						if (lichtIndex != 0) break
+					}
 				}
 				folge = (folge + 1) and 0xFF
-				kanal.startSendAcknowledgedData(Lichtbefehle.schalten(lichtIndex, lichtTyp, folge, CONTROLLER, an, leuchtModus))
-				befehl = "#$folge ${if (an) "an" else "aus"} an Licht $lichtIndex"
+				val ergebnis = senden(kanal, Lichtbefehle.schalten(lichtIndex, lichtTyp, folge, CONTROLLER, an, leuchtModus))
+				befehl = "#$folge ${if (an) "an" else "aus"} an Licht $lichtIndex $ergebnis"
 			} catch (e: Exception) {
 				fehler = "Licht: ${e.javaClass.simpleName} ${e.message ?: ""}".trim()
 			}
-		}.start()
+		}
 	}
+
+	// Sendet bestätigt und wartet auf das Ergebnis: zugestellt, nicht zugestellt oder keine Antwort
+	private fun senden(kanal: AntChannel, daten: ByteArray): String {
+		repeat(4) {
+			quittungen.clear()
+			try {
+				kanal.startSendAcknowledgedData(daten)
+			} catch (e: Exception) {
+				// Läuft noch eine Übertragung, kurz warten und neu versuchen
+				Thread.sleep(400)
+				return@repeat
+			}
+			when (quittungen.poll(2, TimeUnit.SECONDS)) {
+				true -> {
+					zugestellt++
+					return "zugestellt"
+				}
+				false -> nichtZugestellt++
+				null -> return "ohne Antwort"
+			}
+			Thread.sleep(250)
+		}
+		return "nicht zugestellt"
+	}
+
+	private val lichtArbeiter = Executors.newSingleThreadExecutor()
+	private val quittungen = LinkedBlockingQueue<Boolean>()
+
+	@Volatile
+	private var zugestellt = 0
+
+	@Volatile
+	private var nichtZugestellt = 0
+
+	@Volatile
+	private var sendeart_ = -1
 
 	@Volatile
 	private var befehl = "keiner"
@@ -364,6 +408,13 @@ object VariaDirekt {
 			kanal.setChannelEventHandler(object : IAntChannelEventHandler {
 				override fun onReceiveMessage(art: MessageFromAntType?, nachricht: AntMessageParcel?) {
 					if (nachricht == null) return
+					if (art == MessageFromAntType.CHANNEL_EVENT) {
+						when (ChannelEventMessage(nachricht).eventCode) {
+							EventCode.TRANSFER_TX_COMPLETED -> quittungen.offer(true)
+							EventCode.TRANSFER_TX_FAILED -> quittungen.offer(false)
+							else -> {}
+						}
+					}
 					if (art == MessageFromAntType.CHANNEL_EVENT && ChannelEventMessage(nachricht).eventCode == EventCode.CHANNEL_CLOSED) {
 						lichtkanal?.let { freigeben(it) }
 						lichtkanal = null
