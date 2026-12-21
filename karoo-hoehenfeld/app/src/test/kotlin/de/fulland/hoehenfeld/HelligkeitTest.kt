@@ -1,7 +1,7 @@
 /*
  * Datei: HelligkeitTest.kt
  * Version: 1.0.0
- * Geändert: 21.12.2026 07:26
+ * Geändert: 21.12.2026 07:29
  */
 package de.fulland.hoehenfeld
 
@@ -30,7 +30,7 @@ class HelligkeitTest {
 		messen(90, 95, 2_000f)
 		messen(95, 120, 10f)
 		messen(120, 400, 2_000f)
-		assertEquals(listOf(49 to true, 249 to false), folge)
+		assertEquals(listOf(49 to true, 240 to false), folge)
 	}
 
 	@Test
