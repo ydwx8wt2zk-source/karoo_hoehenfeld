@@ -17,7 +17,7 @@ import io.hammerhead.karooext.models.PlayBeepPattern
 import io.hammerhead.karooext.models.RideState
 import io.hammerhead.karooext.models.StreamState
 
-class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.51.0") {
+class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.52.0") {
 	private val karooSystem by lazy { KarooSystemService(this) }
 
 	private val akkuwarnung by lazy { Akkuwarnung(karooSystem) }
@@ -50,6 +50,7 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.51.0") {
 		Geist.starten(this, karooSystem)
 		Kraftreserve.starten(this, karooSystem)
 		Radarverkehr.starten(karooSystem)
+		VariaDirekt.starten(this, VariaDirekt.DIENST)
 		Radarton.starten(karooSystem)
 		Fahrtverlauf.starten(this, karooSystem)
 		Abbiegen.starten(karooSystem) {
@@ -118,6 +119,7 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.51.0") {
 		Abbiegeleiste.beenden()
 		Radarton.beenden()
 		Radarverkehr.beenden()
+		VariaDirekt.anhalten(VariaDirekt.DIENST)
 		Fahrtverlauf.beenden()
 		wetter.beenden()
 		Halte.beenden()

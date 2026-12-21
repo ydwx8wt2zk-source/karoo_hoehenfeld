@@ -20,7 +20,7 @@ data class Auto(val meter: Int, val kmh: Int? = null, val schnell: Boolean = fal
 }
 
 // autos sind nach Entfernung geordnet, das nächste zuerst
-data class Verkehr(val autos: List<Auto> = emptyList(), val vorbei: Boolean = false) {
+data class Verkehr(val autos: List<Auto> = emptyList(), val vorbei: Boolean = false, val weg: Boolean = false) {
 	// Ein schnelles Auto geht vor, auch wenn davor noch ein langsames fährt
 	val wichtigstes: Auto?
 		get() = autos.firstOrNull { it.schnell } ?: autos.firstOrNull()
@@ -181,6 +181,8 @@ object Radarverkehr {
 		abo = karooSystem.addConsumer(OnStreamState.StartStreaming(DataType.Type.RADAR)) { event: OnStreamState ->
 			val werte = (event.state as? StreamState.Streaming)?.dataPoint?.values
 			if (werte != null) vomKaroo = System.currentTimeMillis()
+			// Kommt das Radar direkt vom Varia, zählt nur das
+			if (VariaDirekt.radarAktiv(System.currentTimeMillis())) return@addConsumer
 			rechner.melden(werte != null, werte?.get(DataType.Field.RADAR_THREAT_LEVEL)?.toInt() ?: 0, ZIELE.mapNotNull { werte?.get(it) }, System.currentTimeMillis())
 		}
 	}
@@ -196,6 +198,9 @@ object Radarverkehr {
 	@Volatile
 	var vomKaroo = 0L
 		private set
+
+	// Werte, die die App selbst vom Varia empfängt
+	fun direkt(stufe: Int, entfernungen: List<Double>, jetzt: Long) = rechner.melden(true, stufe, entfernungen, jetzt)
 
 	fun stand(jetzt: Long, grenze: Int): Verkehr = rechner.stand(jetzt, grenze)
 

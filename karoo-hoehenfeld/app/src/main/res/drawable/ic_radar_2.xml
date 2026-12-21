@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Datei: ic_radar_2.xml
+	Version: 1.0.0
+	Geändert: 21.12.2026 22:22
+-->
+<!-- Tabler Icons: radar-2 (MIT) -->
+<vector
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:width="24dp"
+	android:height="24dp"
+	android:viewportWidth="24"
+	android:viewportHeight="24">
+	<path
+		android:pathData="M11 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+		android:strokeWidth="2"
+		android:strokeColor="#FFFFFFFF"
+		android:strokeLineCap="round"
+		android:strokeLineJoin="round" />
+	<path
+		android:pathData="M15.51 15.56a5 5 0 1 0 -3.51 1.44"
+		android:strokeWidth="2"
+		android:strokeColor="#FFFFFFFF"
+		android:strokeLineCap="round"
+		android:strokeLineJoin="round" />
+	<path
+		android:pathData="M18.832 17.86a9 9 0 1 0 -6.832 3.14"
+		android:strokeWidth="2"
+		android:strokeColor="#FFFFFFFF"
+		android:strokeLineCap="round"
+		android:strokeLineJoin="round" />
+	<path
+		android:pathData="M12 12v9"
+		android:strokeWidth="2"
+		android:strokeColor="#FFFFFFFF"
+		android:strokeLineCap="round"
+		android:strokeLineJoin="round" />
+</vector>

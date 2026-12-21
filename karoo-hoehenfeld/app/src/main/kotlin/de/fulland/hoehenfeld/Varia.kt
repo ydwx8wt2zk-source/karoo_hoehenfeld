@@ -76,7 +76,8 @@ data class Variastand(
 	val diagnose: String,
 )
 
-// Testversion: verbindet sich nur, solange das Menü offen ist, und zeigt, ob Daten vom Varia kommen
+// Verbindet die App direkt per ANT+ mit dem Varia: Radar lesen und Rücklicht schalten.
+// Läuft, solange der Dienst der App läuft und ein Varia gespeichert ist, sonst nur bei offenem Menü.
 object VariaDirekt {
 	private const val RF = 57
 	private const val PERIODE = 4084
@@ -84,6 +85,9 @@ object VariaDirekt {
 	private const val LICHT = 35
 	private const val SUCHE_MS = 30_000L
 	private const val STILLE_MS = 30_000L
+	const val DIENST = "dienst"
+	const val MENU = "menu"
+	private const val CONTROLLER = 0x4B.toByte()
 	private val haupt = Handler(Looper.getMainLooper())
 	private var context: Context? = null
 	private var gebunden = false
@@ -91,6 +95,10 @@ object VariaDirekt {
 	// Je ein Suchkanal für Radar und Licht, wie bei jedem ANT+-Gerät mit Platzhalter-Nummer
 	private val suchkanaele = ConcurrentHashMap<Int, AntChannel>()
 	private var radarkanal: AntChannel? = null
+	private var lichtkanal: AntChannel? = null
+
+	// Wer die Verbindung braucht: der Dienst der App und das Menü
+	private val halter = mutableSetOf<String>()
 	private val funde = ConcurrentHashMap<Int, Variafund>()
 
 	@Volatile
@@ -116,6 +124,25 @@ object VariaDirekt {
 
 	@Volatile
 	private var seit: Long? = null
+
+	// Rücklicht: Stand aus Seite 1 des Lichtkanals
+	@Volatile
+	private var lichtZuletzt = 0L
+
+	@Volatile
+	private var lichtModus = 0
+
+	@Volatile
+	private var lichtIndex = 0
+
+	@Volatile
+	private var lichtTyp = 0
+
+	@Volatile
+	private var leuchtModus = 1
+
+	@Volatile
+	private var folge = 0
 
 	// Für die Fehlersuche im Test: was vom Funk kommt
 	@Volatile
@@ -157,15 +184,20 @@ object VariaDirekt {
 			anbieter = null
 			suchkanaele.clear()
 			radarkanal = null
+			lichtkanal = null
 			if (gebunden) zustand = Variazustand.VERBINDET
 		}
 	}
 
-	// Beim Öffnen des Menüs: verbinden, wenn ein Varia gespeichert ist
-	fun starten(context: Context) {
+	// Der Dienst hält die Verbindung während der Fahrt, das Menü zum Einrichten
+	@Synchronized
+	fun starten(context: Context, wer: String) {
 		val app = context.applicationContext
 		this.context = app
+		if (wer == DIENST && Einstellungen.varia(app) == null) return
+		halter += wer
 		if (!gebunden) {
+			gestartet = System.currentTimeMillis()
 			gebunden = try {
 				AntService.bindService(app, verbindung)
 			} catch (e: Exception) {
@@ -180,10 +212,18 @@ object VariaDirekt {
 		haupt.postDelayed(waechter, 5_000)
 	}
 
-	fun anhalten() {
+	@Synchronized
+	fun anhalten(wer: String) {
+		halter -= wer
+		// Ohne Suche im Menü läuft die Verbindung für den Dienst weiter
+		if (halter.isNotEmpty()) {
+			if (zustand == Variazustand.SUCHT) sucheBeenden()
+			return
+		}
 		haupt.removeCallbacks(waechter)
 		sucheBeenden()
 		radarSchliessen()
+		lichtSchliessen()
 		if (gebunden) {
 			try {
 				context?.unbindService(verbindung)
@@ -214,6 +254,8 @@ object VariaDirekt {
 
 	fun verbinden(nummer: Int) {
 		context?.let { Einstellungen.variaSetzen(it, nummer) }
+		// Ab jetzt hält auch der Dienst die Verbindung, damit sie nach dem Menü weiterläuft
+		synchronized(this) { halter += DIENST }
 		sucheBeenden()
 		weiter()
 	}
@@ -221,6 +263,8 @@ object VariaDirekt {
 	fun vergessen() {
 		context?.let { Einstellungen.variaSetzen(it, null) }
 		radarSchliessen()
+		lichtSchliessen()
+		synchronized(this) { halter -= DIENST }
 		zustand = Variazustand.AUS
 	}
 
@@ -228,7 +272,7 @@ object VariaDirekt {
 		val nummer = context?.let { Einstellungen.varia(it) }
 		val jetzt = System.currentTimeMillis()
 		val aktuell = if (zustand == Variazustand.VERBUNDEN && jetzt - letzte > 3_000) Variazustand.VERBINDET else zustand
-		val diagnose = "Suchkanäle ${suchkanaele.keys.sorted()} · Radarkanal ${if (radarkanal != null) "offen" else "zu"} · Nachrichten $nachrichten (" +
+		val diagnose = "Suchkanäle ${suchkanaele.keys.sorted()} · Radarkanal ${if (radarkanal != null) "offen" else "zu"} · Licht ${if (lichtBereit()) (if (lichtAn) "an" else "aus") else if (lichtkanal != null) "sucht" else "zu"} · Nachrichten $nachrichten (" +
 			arten.entries.sortedBy { it.key }.joinToString(", ") { "${it.key} ${it.value}" } + ") · mit Kennung $mitZusatz" +
 			(if (zuletztId.isNotEmpty()) " · Kennung $zuletztId" else "") + (if (zuletztSeite.isNotEmpty()) " · Seite $zuletztSeite" else "") +
 			(if (ereignis.isNotEmpty()) " · $ereignis" else "") + (if (fehler.isNotEmpty()) " · Fehler: $fehler" else "")
@@ -254,7 +298,97 @@ object VariaDirekt {
 			zustand = Variazustand.AUS
 			return
 		}
-		if (radarkanal == null) radarOeffnen(quelle, app, nummer)
+		if (radarkanal == null) {
+			radarOeffnen(quelle, app, nummer)
+			// Der Lichtkanal kommt einen Moment später, der Funkdienst braucht dazwischen Zeit
+			haupt.postDelayed({ weiter() }, 1_500)
+			return
+		}
+		if (lichtkanal == null) lichtOeffnen(quelle, app, nummer)
+	}
+
+	// Liefert das Varia seit mindestens 30 Sekunden keine Daten, obwohl es verbunden sein sollte
+	fun weg(jetzt: Long): Boolean = DIENST in halter && zustand != Variazustand.SUCHT && jetzt - maxOf(letzte, gestartet) > STILLE_MS
+
+	@Volatile
+	private var gestartet = 0L
+
+	// Kommen die Radardaten gerade direkt vom Varia?
+	fun radarAktiv(jetzt: Long): Boolean = jetzt - letzte < 5_000
+
+	fun lichtBereit(jetzt: Long = System.currentTimeMillis()): Boolean = lichtkanal != null && jetzt - lichtZuletzt < 5_000
+
+	val lichtAn: Boolean
+		get() = lichtModus != 0
+
+	// Schaltet das Rücklicht: an mit der zuletzt genutzten Leuchtart, sonst Dauerlicht
+	fun licht(an: Boolean) {
+		val kanal = lichtkanal ?: return
+		folge = (folge + 1) and 0xFF
+		val befehl = byteArrayOf(
+			34,
+			lichtIndex.toByte(),
+			(0x08 or (lichtTyp shl 4)).toByte(),
+			folge.toByte(),
+			CONTROLLER,
+			0,
+			(if (an) (leuchtModus shl 2) or 2 else 1).toByte(),
+			0xFF.toByte(),
+		)
+		Thread {
+			try {
+				kanal.startSendAcknowledgedData(befehl)
+			} catch (e: Exception) {
+				fehler = "Licht: ${e.javaClass.simpleName}"
+			}
+		}.start()
+	}
+
+	private fun lichtOeffnen(quelle: AntChannelProvider, app: Context, nummer: Int) {
+		try {
+			val kanal = quelle.acquireChannel(app, PredefinedNetwork.ANT_PLUS)
+			kanal.setChannelEventHandler(object : IAntChannelEventHandler {
+				override fun onReceiveMessage(art: MessageFromAntType?, nachricht: AntMessageParcel?) {
+					if (nachricht == null) return
+					if (art == MessageFromAntType.CHANNEL_EVENT && ChannelEventMessage(nachricht).eventCode == EventCode.CHANNEL_CLOSED) {
+						lichtkanal?.let { freigeben(it) }
+						lichtkanal = null
+						haupt.postDelayed({ weiter() }, 2_000)
+						return
+					}
+					if (art != MessageFromAntType.BROADCAST_DATA) return
+					val seite = BroadcastDataMessage(nachricht).payload ?: return
+					if (seite.size < 8 || seite[0].toInt() != 1) return
+					lichtZuletzt = System.currentTimeMillis()
+					lichtIndex = seite[1].toInt() and 0x3F
+					lichtTyp = (seite[2].toInt() shr 2) and 7
+					lichtModus = (seite[6].toInt() and 0xFF) shr 2
+					if (lichtModus != 0) leuchtModus = lichtModus
+				}
+
+				override fun onChannelDeath() {
+					lichtkanal = null
+					haupt.postDelayed({ weiter() }, 3_000)
+				}
+			})
+			kanal.assign(ChannelType.BIDIRECTIONAL_SLAVE)
+			kanal.setRfFrequency(RF)
+			kanal.setPeriod(PERIODE)
+			kanal.setSearchTimeout(LowPrioritySearchTimeout.MAX, HighPrioritySearchTimeout.MAX)
+			kanal.setChannelId(ChannelId(nummer, LICHT, 0))
+			kanal.open()
+			lichtkanal = kanal
+		} catch (e: Exception) {
+			Timber.w(e, "Varia: Lichtkanal nicht möglich")
+			fehler = "Licht: ${e.javaClass.simpleName} ${e.message ?: ""}".trim()
+			nochmal()
+		}
+	}
+
+	private fun lichtSchliessen() {
+		lichtkanal?.let { freigeben(it) }
+		lichtkanal = null
+		lichtZuletzt = 0L
 	}
 
 	// Ist gerade kein Kanal frei (etwa weil ein alter noch freigegeben wird), gleich noch einmal versuchen
@@ -395,7 +529,14 @@ object VariaDirekt {
 		if (letzte == 0L || jetzt - letzte > STILLE_MS) seit = jetzt
 		letzte = jetzt
 		zustand = Variazustand.VERBUNDEN
-		Radarseiten.ziele(seite)?.let { if (seite[0].toInt() == 48) ziele1 = it else ziele2 = it }
+		Radarseiten.ziele(seite)?.let {
+			if (seite[0].toInt() == 48) ziele1 = it else ziele2 = it
+			// An die Radarfunktionen der App weitergeben, wie sonst die Werte vom Karoo
+			if (seite[0].toInt() == 48) {
+				val alle = ziele1 + ziele2
+				Radarverkehr.direkt(alle.maxOfOrNull { z -> z.stufe } ?: 0, alle.map { z -> z.meter }, jetzt)
+			}
+		}
 		Radarseiten.akku(seite)?.let { akku = it }
 	}
 

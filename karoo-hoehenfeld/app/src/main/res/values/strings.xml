@@ -166,8 +166,8 @@
 	<string name="spotify_browser">Auf dem Karoo wurde kein Browser gefunden.</string>
 	<string name="essen_energie">Essen nach Energie (Powermeter)</string>
 	<string name="kalorien">%1$d kcal</string>
-	<string name="varia_titel">Varia direkt (Test)</string>
-	<string name="varia_test">Testversion: Sie zeigt nur, ob Daten vom Varia ankommen, solange dieses Menü offen ist. Der Karoo darf dafür mit dem Varia gekoppelt bleiben. Fahrfunktionen nutzen sie noch nicht.</string>
+	<string name="varia_titel">Varia direkt</string>
+	<string name="varia_test">Die App verbindet sich selbst mit dem Varia, liest das Radar und schaltet das Rücklicht. Dafür das Varia im Karoo unter Apps → Sensoren ausschalten, sonst kommen hier keine Daten an.</string>
 	<string name="varia_suchen">Varia suchen</string>
 	<string name="varia_sucht">Suche läuft … %1$d s</string>
 	<string name="varia_suche_hinweis">Varia einschalten und neben den Karoo halten. Tippen zum Verbinden.</string>
@@ -187,7 +187,7 @@
 	<string name="varia_autos">%1$d Autos, nächstes %2$d m, +%3$d km/h</string>
 	<string name="varia_akku">Akku %1$s</string>
 	<string name="varia_vergessen">Trennen und vergessen</string>
-	<string name="varia_karoo">Der Karoo ist auch mit dem Radar verbunden. Für den Test ist das in Ordnung, später sollte es nur einer sein.</string>
+	<string name="varia_karoo">Der Karoo nutzt das Radar noch selbst. Bitte unter Apps → Sensoren das Varia ausschalten, sonst bekommt die App keine Daten.</string>
 	<string name="abbiegen_ab_titel">Abbiegehinweis ab</string>
 	<string name="abbiegen_ab_minus">Später zeigen</string>
 	<string name="abbiegen_ab_plus">Früher zeigen</string>

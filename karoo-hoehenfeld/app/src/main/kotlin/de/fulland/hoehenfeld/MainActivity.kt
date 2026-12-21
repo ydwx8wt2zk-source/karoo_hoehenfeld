@@ -190,7 +190,7 @@ class MainActivity : Activity() {
 		super.onResume()
 		Radarleiste.menueOffen = true
 		Helligkeit.anfordern(this, "menu")
-		VariaDirekt.starten(this)
+		VariaDirekt.starten(this, VariaDirekt.MENU)
 		sensoren.run()
 		zuhauseAnzeigen()
 		val erlaubt = Regensperre.erlaubt(this)
@@ -202,7 +202,7 @@ class MainActivity : Activity() {
 	override fun onPause() {
 		uhr.removeCallbacks(sensoren)
 		Helligkeit.freigeben("menu")
-		VariaDirekt.anhalten()
+		VariaDirekt.anhalten(VariaDirekt.MENU)
 		Radarleiste.menueOffen = false
 		super.onPause()
 	}
