@@ -141,6 +141,9 @@ class GeistTest {
 		seite("geist_9", SeitenAnsicht.bauen(context, 480, 726, berg.copy(reserve = 0.62), false, anstieg = lage, instrumente = grund), schrift)
 		seite("geist_a", SeitenAnsicht.bauen(context, 480, 726, berg.copy(reserve = 0.18), false, anstieg = lage, instrumente = grund), schrift)
 
+		seite("geist_r", SeitenAnsicht.bauen(context, 480, 726, tag, false, abbiegen = Abbiegehinweis.BEISPIEL, instrumente = Instrumente.VORSCHAU), schrift)
+		seite("geist_k", SeitenAnsicht.bauen(context, 480, 726, tag, false, abbiegen = Abbiegehinweis.BEISPIEL), schrift)
+		seite("geist_f", SeitenAnsicht.bauen(context, 480, 726, tag.copy(geist = vor), false, abbiegen = Abbiegehinweis.BEISPIEL, instrumente = grund), schrift)
 		Geistspeicher.merken(context, 11, 62_400.0, Geistrechner().also { r -> var m = 0.0; var s = 0.0; while (m < 62_400) { r.melden(11, 62_400.0, m, s, m); m += 7.4; s += 1 } }.fahrt(1_789_000_000_000)!!)
 		val app = Robolectric.buildActivity(MainActivity::class.java, Intent(context, MainActivity::class.java).putExtra(Menuseite.SCHLUESSEL, Menuseite.GEIST.ordinal)).setup().get()
 		menu("geist_m", app.findViewById<View>(R.id.menu_kopf).parent as View)

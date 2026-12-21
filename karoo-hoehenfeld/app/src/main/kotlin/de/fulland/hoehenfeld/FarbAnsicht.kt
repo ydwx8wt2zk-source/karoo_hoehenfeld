@@ -1,7 +1,7 @@
 /*
  * Datei: FarbAnsicht.kt
- * Version: 1.7.0
- * Geändert: 21.12.2026 08:35
+ * Version: 1.8.0
+ * Geändert: 21.12.2026 08:58
  */
 package de.fulland.hoehenfeld
 
@@ -45,19 +45,18 @@ object FarbAnsicht {
 			setInt(R.id.f_seite, "setBackgroundColor", Farbstil.grund(nacht))
 			kopf(maler, w, instrumente, faktor)
 
-			// Der Hinweis ist ein volles Farbbild und wird zum Sparen etwas kleiner gezeichnet
+			// Der Abbiegehinweis liegt groß über Tempo und Wind. Als volles Farbbild wird er zum Sparen etwas kleiner gezeichnet.
 			val spalte = (breite * 0.78f).roundToInt()
-			val zeile = (hoehe * 110f / BASIS_HOEHE * 0.78f).roundToInt()
-			setViewVisibility(R.id.f_hinweis, if (abbiegen == null) View.GONE else View.VISIBLE)
-			setViewVisibility(R.id.f_strecke, if (abbiegen == null) View.VISIBLE else View.GONE)
-			if (abbiegen != null) {
-				setImageViewBitmap(R.id.f_hinweis, AbbiegeAnsicht.bild(context, spalte, zeile, abbiegen))
-			} else if (anstieg != null) {
+			val zeile = (hoehe * 196f / BASIS_HOEHE * 0.78f).roundToInt()
+			setViewVisibility(R.id.f_abbiegen, if (abbiegen == null) View.GONE else View.VISIBLE)
+			setViewVisibility(R.id.f_kopf, if (abbiegen == null) View.VISIBLE else View.GONE)
+			if (abbiegen != null) setImageViewBitmap(R.id.f_abbiegen, AbbiegeAnsicht.bild(context, spalte, zeile, abbiegen))
+			if (anstieg != null) {
 				bisOben(maler, anstieg, w.reserve)
 			} else {
 				strecke(maler, w)
 			}
-			val geist = w.geist?.takeIf { abbiegen == null && anstieg == null }
+			val geist = w.geist?.takeIf { anstieg == null }
 			setViewVisibility(R.id.f_geist_reihe, if (geist == null) View.GONE else View.VISIBLE)
 			if (geist != null) geist(maler, geist)
 
@@ -71,10 +70,12 @@ object FarbAnsicht {
 			status(maler, w, instrumente, faktor)
 			menue(context, instrumente, nacht, faktor, lichtKlicks)
 
-			schnellKlick?.let { setOnClickPendingIntent(R.id.f_kopf, it) }
+			schnellKlick?.let {
+				setOnClickPendingIntent(R.id.f_kopf, it)
+				setOnClickPendingIntent(R.id.f_abbiegen, it)
+			}
 			pauseKlick?.let { setOnClickPendingIntent(R.id.f_pause, it) }
 			anstiegKlick?.let {
-				setOnClickPendingIntent(R.id.f_hinweis, it)
 				setOnClickPendingIntent(R.id.f_strecke, it)
 			}
 			nebenKlicks?.let {

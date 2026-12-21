@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: field_rund.xml
-	Version: 1.2.0
-	Geändert: 19.12.2026 18:59
+	Version: 1.3.0
+	Geändert: 21.12.2026 08:58
 -->
 <!-- Die Zahlenfelder sind höher als ihr Rahmen, damit auch hohe Schriften mittig stehen und nicht abgeschnitten werden -->
 <LinearLayout
@@ -133,6 +133,143 @@
 	</FrameLayout>
 
 	<ImageView
+		android:id="@+id/r_abbiegen"
+		android:layout_width="match_parent"
+		android:layout_height="0dp"
+		android:layout_weight="178"
+		android:importantForAccessibility="no"
+		android:scaleType="fitXY"
+		android:visibility="gone" />
+
+	<LinearLayout
+		android:layout_width="match_parent"
+		android:layout_height="0dp"
+		android:layout_marginTop="1dp"
+		android:layout_weight="158"
+		android:baselineAligned="false"
+		android:orientation="horizontal">
+
+		<LinearLayout
+			android:id="@+id/r_watt"
+			android:layout_width="0dp"
+			android:layout_height="match_parent"
+			android:layout_weight="178"
+			android:orientation="vertical">
+
+			<LinearLayout
+				android:layout_width="match_parent"
+				android:layout_height="0dp"
+				android:layout_weight="30"
+				android:gravity="center"
+				android:orientation="horizontal">
+
+				<ImageView
+					android:id="@+id/r_watt_icon"
+					android:layout_width="10dp"
+					android:layout_height="10dp"
+					android:importantForAccessibility="no"
+					android:src="@drawable/ic_bolt" />
+
+				<TextView
+					android:id="@+id/r_watt_titel"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:layout_marginStart="2dp"
+					android:includeFontPadding="false"
+					android:maxLines="1" />
+			</LinearLayout>
+
+			<ImageView
+				android:id="@+id/r_watt_bild"
+				android:layout_width="match_parent"
+				android:layout_height="0dp"
+				android:layout_weight="128"
+				android:importantForAccessibility="no"
+				android:scaleType="fitXY" />
+		</LinearLayout>
+
+		<LinearLayout
+			android:id="@+id/r_kadenz"
+			android:layout_width="0dp"
+			android:layout_height="match_parent"
+			android:layout_marginStart="1dp"
+			android:layout_weight="120"
+			android:orientation="vertical">
+
+			<LinearLayout
+				android:layout_width="match_parent"
+				android:layout_height="0dp"
+				android:layout_weight="30"
+				android:gravity="center"
+				android:orientation="horizontal">
+
+				<ImageView
+					android:id="@+id/r_kadenz_icon"
+					android:layout_width="10dp"
+					android:layout_height="10dp"
+					android:importantForAccessibility="no"
+					android:src="@drawable/ic_rotate_clockwise" />
+
+				<TextView
+					android:id="@+id/r_kadenz_titel"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:layout_marginStart="2dp"
+					android:includeFontPadding="false"
+					android:maxLines="1" />
+			</LinearLayout>
+
+			<ImageView
+				android:id="@+id/r_kadenz_bild"
+				android:layout_width="match_parent"
+				android:layout_height="0dp"
+				android:layout_weight="128"
+				android:importantForAccessibility="no"
+				android:scaleType="fitXY" />
+		</LinearLayout>
+
+		<LinearLayout
+			android:id="@+id/r_puls"
+			android:layout_width="0dp"
+			android:layout_height="match_parent"
+			android:layout_marginStart="1dp"
+			android:layout_weight="178"
+			android:orientation="vertical">
+
+			<LinearLayout
+				android:layout_width="match_parent"
+				android:layout_height="0dp"
+				android:layout_weight="30"
+				android:gravity="center"
+				android:orientation="horizontal">
+
+				<ImageView
+					android:id="@+id/r_puls_icon"
+					android:layout_width="10dp"
+					android:layout_height="10dp"
+					android:importantForAccessibility="no"
+					android:src="@drawable/ic_heart" />
+
+				<TextView
+					android:id="@+id/r_puls_titel"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:layout_marginStart="2dp"
+					android:includeFontPadding="false"
+					android:maxLines="1" />
+			</LinearLayout>
+
+			<ImageView
+				android:id="@+id/r_puls_bild"
+				android:layout_width="match_parent"
+				android:layout_height="0dp"
+				android:layout_weight="128"
+				android:importantForAccessibility="no"
+				android:scaleType="fitXY" />
+		</LinearLayout>
+	</LinearLayout>
+
+	<ImageView
 		android:id="@+id/r_hinweis"
 		android:layout_width="match_parent"
 		android:layout_height="0dp"
@@ -258,134 +395,6 @@
 				android:layout_width="match_parent"
 				android:layout_height="0dp"
 				android:layout_weight="34"
-				android:importantForAccessibility="no"
-				android:scaleType="fitXY" />
-		</LinearLayout>
-	</LinearLayout>
-
-	<LinearLayout
-		android:layout_width="match_parent"
-		android:layout_height="0dp"
-		android:layout_marginTop="1dp"
-		android:layout_weight="158"
-		android:baselineAligned="false"
-		android:orientation="horizontal">
-
-		<LinearLayout
-			android:id="@+id/r_watt"
-			android:layout_width="0dp"
-			android:layout_height="match_parent"
-			android:layout_weight="178"
-			android:orientation="vertical">
-
-			<LinearLayout
-				android:layout_width="match_parent"
-				android:layout_height="0dp"
-				android:layout_weight="30"
-				android:gravity="center"
-				android:orientation="horizontal">
-
-				<ImageView
-					android:id="@+id/r_watt_icon"
-					android:layout_width="10dp"
-					android:layout_height="10dp"
-					android:importantForAccessibility="no"
-					android:src="@drawable/ic_bolt" />
-
-				<TextView
-					android:id="@+id/r_watt_titel"
-					android:layout_width="wrap_content"
-					android:layout_height="wrap_content"
-					android:layout_marginStart="2dp"
-					android:includeFontPadding="false"
-					android:maxLines="1" />
-			</LinearLayout>
-
-			<ImageView
-				android:id="@+id/r_watt_bild"
-				android:layout_width="match_parent"
-				android:layout_height="0dp"
-				android:layout_weight="128"
-				android:importantForAccessibility="no"
-				android:scaleType="fitXY" />
-		</LinearLayout>
-
-		<LinearLayout
-			android:id="@+id/r_kadenz"
-			android:layout_width="0dp"
-			android:layout_height="match_parent"
-			android:layout_marginStart="1dp"
-			android:layout_weight="120"
-			android:orientation="vertical">
-
-			<LinearLayout
-				android:layout_width="match_parent"
-				android:layout_height="0dp"
-				android:layout_weight="30"
-				android:gravity="center"
-				android:orientation="horizontal">
-
-				<ImageView
-					android:id="@+id/r_kadenz_icon"
-					android:layout_width="10dp"
-					android:layout_height="10dp"
-					android:importantForAccessibility="no"
-					android:src="@drawable/ic_rotate_clockwise" />
-
-				<TextView
-					android:id="@+id/r_kadenz_titel"
-					android:layout_width="wrap_content"
-					android:layout_height="wrap_content"
-					android:layout_marginStart="2dp"
-					android:includeFontPadding="false"
-					android:maxLines="1" />
-			</LinearLayout>
-
-			<ImageView
-				android:id="@+id/r_kadenz_bild"
-				android:layout_width="match_parent"
-				android:layout_height="0dp"
-				android:layout_weight="128"
-				android:importantForAccessibility="no"
-				android:scaleType="fitXY" />
-		</LinearLayout>
-
-		<LinearLayout
-			android:id="@+id/r_puls"
-			android:layout_width="0dp"
-			android:layout_height="match_parent"
-			android:layout_marginStart="1dp"
-			android:layout_weight="178"
-			android:orientation="vertical">
-
-			<LinearLayout
-				android:layout_width="match_parent"
-				android:layout_height="0dp"
-				android:layout_weight="30"
-				android:gravity="center"
-				android:orientation="horizontal">
-
-				<ImageView
-					android:id="@+id/r_puls_icon"
-					android:layout_width="10dp"
-					android:layout_height="10dp"
-					android:importantForAccessibility="no"
-					android:src="@drawable/ic_heart" />
-
-				<TextView
-					android:id="@+id/r_puls_titel"
-					android:layout_width="wrap_content"
-					android:layout_height="wrap_content"
-					android:layout_marginStart="2dp"
-					android:includeFontPadding="false"
-					android:maxLines="1" />
-			</LinearLayout>
-
-			<ImageView
-				android:id="@+id/r_puls_bild"
-				android:layout_width="match_parent"
-				android:layout_height="0dp"
-				android:layout_weight="128"
 				android:importantForAccessibility="no"
 				android:scaleType="fitXY" />
 		</LinearLayout>

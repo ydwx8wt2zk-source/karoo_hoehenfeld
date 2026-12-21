@@ -1,7 +1,7 @@
 /*
  * Datei: Einstellungen.kt
- * Version: 1.20.0
- * Geändert: 21.12.2026 08:35
+ * Version: 1.21.0
+ * Geändert: 21.12.2026 08:58
  */
 package de.fulland.hoehenfeld
 
@@ -71,6 +71,10 @@ object Einstellungen {
 
 	// Unter dieser Helligkeit gilt es als dunkel, 50 entspricht etwa einem Tunnel oder später Dämmerung
 	val LICHT_STUFEN = listOf(10, 20, 50, 100, 200, 400, 800)
+	private const val LICHT_AN = "licht_an"
+	private const val LICHT_AUS = "licht_aus"
+	val LICHT_AN_STUFEN = listOf(3, 5, 10, 20, 30, 60)
+	val LICHT_AUS_STUFEN = listOf(30, 60, 120, 300, 600)
 	private const val RADAR_GRENZE = "radar_grenze"
 	const val RADAR_MIN = 10
 	const val RADAR_MAX = 60
@@ -315,6 +319,16 @@ object Einstellungen {
 	fun lichtLux(context: Context): Int = speicher(context).getInt(LICHT_LUX, 50).takeIf { it in LICHT_STUFEN } ?: 50
 
 	fun lichtLuxAendern(context: Context, schritt: Int) = stufe(context, LICHT_LUX, LICHT_STUFEN, lichtLux(context), schritt)
+
+	// So lange in Sekunden muss es dunkel sein, bis das Licht angeht
+	fun lichtAn(context: Context): Int = speicher(context).getInt(LICHT_AN, 10).takeIf { it in LICHT_AN_STUFEN } ?: 10
+
+	fun lichtAnAendern(context: Context, schritt: Int) = stufe(context, LICHT_AN, LICHT_AN_STUFEN, lichtAn(context), schritt)
+
+	// So lange in Sekunden muss es wieder hell sein, bis das Licht ausgeht
+	fun lichtAus(context: Context): Int = speicher(context).getInt(LICHT_AUS, 120).takeIf { it in LICHT_AUS_STUFEN } ?: 120
+
+	fun lichtAusAendern(context: Context, schritt: Int) = stufe(context, LICHT_AUS, LICHT_AUS_STUFEN, lichtAus(context), schritt)
 
 	fun nebenwert(context: Context, feld: Messfeld): Nebenwert = Nebenwert.entries.getOrElse(speicher(context).getInt(NEBENWERT + feld.name, 0)) { Nebenwert.SCHNITT }
 

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: field_farbe.xml
-	Version: 1.5.0
-	Geändert: 21.12.2026 08:35
+	Version: 1.6.0
+	Geändert: 21.12.2026 08:58
 -->
 <FrameLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -57,63 +57,13 @@
 		</FrameLayout>
 
 		<ImageView
-			android:id="@+id/f_hinweis"
+			android:id="@+id/f_abbiegen"
 			android:layout_width="match_parent"
 			android:layout_height="0dp"
-			android:layout_weight="110"
+			android:layout_weight="196"
 			android:importantForAccessibility="no"
-			android:visibility="gone"
-			android:scaleType="fitXY" />
-
-		<LinearLayout
-			android:id="@+id/f_strecke"
-			android:layout_width="match_parent"
-			android:layout_height="0dp"
-			android:layout_weight="110"
-			android:orientation="vertical">
-
-			<FrameLayout
-				android:layout_width="match_parent"
-				android:layout_height="0dp"
-				android:layout_weight="96">
-
-				<ImageView
-					android:id="@+id/f_strecke_text"
-					android:layout_width="match_parent"
-					android:layout_height="match_parent"
-					android:importantForAccessibility="no"
-					android:scaleType="fitXY" />
-
-				<LinearLayout
-					android:id="@+id/f_geist_reihe"
-					android:layout_width="match_parent"
-					android:layout_height="match_parent"
-					android:orientation="horizontal"
-					android:visibility="gone">
-
-					<TextView
-						android:layout_width="0dp"
-						android:layout_height="match_parent"
-						android:layout_weight="1" />
-
-					<ImageView
-						android:id="@+id/f_geist"
-						android:layout_width="0dp"
-						android:layout_height="match_parent"
-						android:layout_weight="1"
-						android:importantForAccessibility="no"
-						android:scaleType="fitXY" />
-				</LinearLayout>
-			</FrameLayout>
-
-			<ImageView
-				android:id="@+id/f_strecke_balken"
-				android:layout_width="match_parent"
-				android:layout_height="0dp"
-				android:layout_weight="14"
-				android:importantForAccessibility="no"
-				android:scaleType="fitXY" />
-		</LinearLayout>
+			android:scaleType="fitXY"
+			android:visibility="gone" />
 
 		<LinearLayout
 			android:layout_width="match_parent"
@@ -207,6 +157,56 @@
 					android:importantForAccessibility="no"
 					android:scaleType="fitCenter" />
 			</LinearLayout>
+		</LinearLayout>
+
+		<LinearLayout
+			android:id="@+id/f_strecke"
+			android:layout_width="match_parent"
+			android:layout_height="0dp"
+			android:layout_weight="110"
+			android:orientation="vertical">
+
+			<FrameLayout
+				android:layout_width="match_parent"
+				android:layout_height="0dp"
+				android:layout_weight="96">
+
+				<ImageView
+					android:id="@+id/f_strecke_text"
+					android:layout_width="match_parent"
+					android:layout_height="match_parent"
+					android:importantForAccessibility="no"
+					android:scaleType="fitXY" />
+
+				<LinearLayout
+					android:id="@+id/f_geist_reihe"
+					android:layout_width="match_parent"
+					android:layout_height="match_parent"
+					android:orientation="horizontal"
+					android:visibility="gone">
+
+					<TextView
+						android:layout_width="0dp"
+						android:layout_height="match_parent"
+						android:layout_weight="1" />
+
+					<ImageView
+						android:id="@+id/f_geist"
+						android:layout_width="0dp"
+						android:layout_height="match_parent"
+						android:layout_weight="1"
+						android:importantForAccessibility="no"
+						android:scaleType="fitXY" />
+				</LinearLayout>
+			</FrameLayout>
+
+			<ImageView
+				android:id="@+id/f_strecke_balken"
+				android:layout_width="match_parent"
+				android:layout_height="0dp"
+				android:layout_weight="14"
+				android:importantForAccessibility="no"
+				android:scaleType="fitXY" />
 		</LinearLayout>
 
 		<LinearLayout

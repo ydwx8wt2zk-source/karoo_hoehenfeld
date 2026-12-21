@@ -1,7 +1,7 @@
 /*
  * Datei: InstrumentenAnsicht.kt
- * Version: 1.3.0
- * Geändert: 20.12.2026 17:08
+ * Version: 1.4.0
+ * Geändert: 21.12.2026 08:58
  */
 package de.fulland.hoehenfeld
 
@@ -100,12 +100,12 @@ object InstrumentenAnsicht {
 			for (flaeche in FLAECHEN) setInt(flaeche, "setBackgroundColor", stil.normal.hintergrund)
 			kopf(stil, w, instrumente)
 
+			// Der Abbiegehinweis liegt groß über dem Kopf, der Anstieg ersetzt die Streckenzeile
+			setViewVisibility(R.id.r_abbiegen, if (abbiegen == null) View.GONE else View.VISIBLE)
+			setViewVisibility(R.id.r_kopf, if (abbiegen == null) View.VISIBLE else View.GONE)
+			if (abbiegen != null) setImageViewBitmap(R.id.r_abbiegen, AbbiegeAnsicht.bild(context, breite, (hoehe * 178f / BASIS_HOEHE).roundToInt(), abbiegen))
 			val zeile = (hoehe * 122f / BASIS_HOEHE).roundToInt()
-			val ersatz = when {
-				abbiegen != null -> AbbiegeAnsicht.bild(context, breite, zeile, abbiegen)
-				anstieg != null -> AnstiegAnsicht.bild(context, breite, zeile, anstieg, nacht)
-				else -> null
-			}
+			val ersatz = anstieg?.let { AnstiegAnsicht.bild(context, breite, zeile, it, nacht) }
 			setViewVisibility(R.id.r_hinweis, if (ersatz == null) View.GONE else View.VISIBLE)
 			setViewVisibility(R.id.r_reihe_strecke, if (ersatz == null) View.VISIBLE else View.GONE)
 			if (ersatz != null) setImageViewBitmap(R.id.r_hinweis, ersatz) else strecke(stil, w)
@@ -115,7 +115,10 @@ object InstrumentenAnsicht {
 			gelaende(stil, w, instrumente.hoehenbild)
 			versorgung(stil, w)
 
-			schnellKlick?.let { setOnClickPendingIntent(R.id.r_kopf, it) }
+			schnellKlick?.let {
+				setOnClickPendingIntent(R.id.r_kopf, it)
+				setOnClickPendingIntent(R.id.r_abbiegen, it)
+			}
 			pauseKlick?.let { setOnClickPendingIntent(R.id.r_pause, it) }
 			anstiegKlick?.let {
 				setOnClickPendingIntent(R.id.r_hinweis, it)

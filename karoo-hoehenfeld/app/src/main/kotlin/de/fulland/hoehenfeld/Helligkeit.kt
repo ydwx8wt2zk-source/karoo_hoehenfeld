@@ -1,7 +1,7 @@
 /*
  * Datei: Helligkeit.kt
- * Version: 1.1.0
- * Geändert: 21.12.2026 08:35
+ * Version: 1.2.0
+ * Geändert: 21.12.2026 08:58
  */
 package de.fulland.hoehenfeld
 
@@ -26,7 +26,7 @@ class Helligkeitsrechner {
 		private set
 
 	@Synchronized
-	fun messen(wert: Float, jetzt: Long, grenze: Int) {
+	fun messen(wert: Float, jetzt: Long, grenze: Int, zumDunkel: Long = ZUM_DUNKEL_MS, zumHell: Long = ZUM_HELL_MS) {
 		letzter = wert
 		gemessen = jetzt
 		if (werte.size >= FENSTER) werte.removeFirst()
@@ -40,7 +40,7 @@ class Helligkeitsrechner {
 			return
 		}
 		val seit = anders ?: jetzt.also { anders = it }
-		if (jetzt - seit < if (neu) ZUM_DUNKEL_MS else ZUM_HELL_MS) return
+		if (jetzt - seit < if (neu) zumDunkel else zumHell) return
 		dunkel = neu
 		anders = null
 	}
@@ -48,9 +48,9 @@ class Helligkeitsrechner {
 	// Der Sensor meldet nur Änderungen. Bleibt es gleich dunkel, kommt kein neuer Wert,
 	// deshalb zählt der letzte Wert jede Sekunde weiter.
 	@Synchronized
-	fun halten(jetzt: Long, grenze: Int) {
+	fun halten(jetzt: Long, grenze: Int, zumDunkel: Long = ZUM_DUNKEL_MS, zumHell: Long = ZUM_HELL_MS) {
 		val wert = letzter ?: return
-		if (jetzt - gemessen >= 900) messen(wert, jetzt, grenze)
+		if (jetzt - gemessen >= 900) messen(wert, jetzt, grenze, zumDunkel, zumHell)
 	}
 
 	@Synchronized
@@ -110,12 +110,12 @@ object Helligkeit : SensorEventListener {
 	// Jede Sekunde aus der Lichtautomatik und dem Menü
 	fun takt(jetzt: Long) {
 		val app = context ?: return
-		if (manager != null) rechner.halten(jetzt, Einstellungen.lichtLux(app))
+		if (manager != null) rechner.halten(jetzt, Einstellungen.lichtLux(app), Einstellungen.lichtAn(app) * 1000L, Einstellungen.lichtAus(app) * 1000L)
 	}
 
 	override fun onSensorChanged(event: SensorEvent) {
 		val app = context ?: return
-		rechner.messen(event.values[0], System.currentTimeMillis(), Einstellungen.lichtLux(app))
+		rechner.messen(event.values[0], System.currentTimeMillis(), Einstellungen.lichtLux(app), Einstellungen.lichtAn(app) * 1000L, Einstellungen.lichtAus(app) * 1000L)
 	}
 
 	override fun onAccuracyChanged(sensor: Sensor?, genauigkeit: Int) = Unit

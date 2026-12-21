@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsicht.kt
- * Version: 1.17.0
- * Geändert: 20.12.2026 17:08
+ * Version: 1.18.0
+ * Geändert: 21.12.2026 08:58
  */
 package de.fulland.hoehenfeld
 
@@ -72,13 +72,12 @@ object SeitenAnsicht {
 		val kopfFarbe = SeitenFarben.wind(werte.gegenwind?.roundToInt()) ?: normal
 		views.setImageViewBitmap(R.id.windkopf, Windkopf.zeichnen(context, werte, kopfFarbe, breite.coerceAtLeast(1), kopfHoehe))
 
-		// Im Anstieg und vor einer Kurve wird die Zeile mit Strecke und Schnitt ersetzt
+		// Vor einer Kurve liegt der Hinweis groß über dem Kopf, im Anstieg wird die Zeile mit Strecke und Schnitt ersetzt
+		views.setViewVisibility(R.id.abbiegen_gross, if (abbiegen == null) View.GONE else View.VISIBLE)
+		views.setViewVisibility(R.id.windkopf, if (abbiegen == null) View.VISIBLE else View.GONE)
+		if (abbiegen != null) views.setImageViewBitmap(R.id.abbiegen_gross, AbbiegeAnsicht.bild(context, breite, kopfHoehe, abbiegen))
 		val zeilenHoehe = (hoehe * 148f / BASIS_HOEHE).roundToInt()
-		val ersatz = when {
-			abbiegen != null -> AbbiegeAnsicht.bild(context, breite, zeilenHoehe, abbiegen)
-			anstieg != null -> AnstiegAnsicht.bild(context, breite, zeilenHoehe, anstieg, nacht)
-			else -> null
-		}
+		val ersatz = anstieg?.let { AnstiegAnsicht.bild(context, breite, zeilenHoehe, it, nacht) }
 		views.setViewVisibility(R.id.abbiegen, if (ersatz == null) View.GONE else View.VISIBLE)
 		views.setViewVisibility(R.id.reihe_strecke, if (ersatz == null) View.VISIBLE else View.GONE)
 		if (ersatz != null) views.setImageViewBitmap(R.id.abbiegen, ersatz)

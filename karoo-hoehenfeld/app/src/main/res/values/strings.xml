@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: strings.xml
-	Version: 1.39.0
-	Geändert: 21.12.2026 08:35
+	Version: 1.40.0
+	Geändert: 21.12.2026 08:58
 -->
 <resources>
 	<string name="app_name">KarooApp</string>
@@ -123,7 +123,15 @@
 	<string name="licht_gilt_hell"> · gilt als hell</string>
 	<string name="licht_jetzt">Gerade gemessen: %1$s Lux</string>
 	<string name="licht_ohne">Der Karoo hat keinen Helligkeitssensor gemeldet.</string>
-	<string name="licht_info">Etwa 50 Lux: Tunnel oder späte Dämmerung. 400 Lux: trüber Wintertag. Hell wird es erst nach zwei Minuten wieder, damit kurze Lichtungen das Licht nicht ausschalten.</string>
+	<string name="licht_info">Etwa 50 Lux: Tunnel oder späte Dämmerung. 400 Lux: trüber Wintertag. So lange muss es dunkel sein, bis das Licht angeht, und so lange wieder hell, bis es ausgeht. Kurze Lichtungen schalten es dann nicht aus. Nachts bleibt es immer an.</string>
+	<string name="licht_an_titel">Licht an nach</string>
+	<string name="licht_aus_titel">Wieder aus nach</string>
+	<string name="licht_an_minus">Früher an</string>
+	<string name="licht_an_plus">Später an</string>
+	<string name="licht_aus_minus">Früher aus</string>
+	<string name="licht_aus_plus">Später aus</string>
+	<string name="dauer_sekunden">%1$d s</string>
+	<string name="dauer_minuten">%1$d min</string>
 	<string name="radar_info">Gemeint ist der Unterschied zu deinem eigenen Tempo. Bis es gemessen ist, zählt die Warnstufe des Radars.</string>
 	<string name="reifen_name">Reifendruck</string>
 	<string name="reifen_description">Druck vorn und hinten mit Zielbereich und Warnung bei Druckverlust</string>

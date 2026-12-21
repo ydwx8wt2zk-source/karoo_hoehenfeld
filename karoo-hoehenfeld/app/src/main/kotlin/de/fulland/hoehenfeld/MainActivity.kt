@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.29.0
- * Geändert: 21.12.2026 08:35
+ * Version: 1.30.0
+ * Geändert: 21.12.2026 08:58
  */
 package de.fulland.hoehenfeld
 
@@ -120,6 +120,10 @@ class MainActivity : Activity() {
 		schalter(R.id.lichtsensor, Einstellungen.lichtsensor(this)) { Einstellungen.lichtsensorSetzen(this, it) }
 		knopf(R.id.licht_lux_minus) { Einstellungen.lichtLuxAendern(this, -it) }
 		knopf(R.id.licht_lux_plus) { Einstellungen.lichtLuxAendern(this, it) }
+		knopf(R.id.licht_an_minus) { Einstellungen.lichtAnAendern(this, -it) }
+		knopf(R.id.licht_an_plus) { Einstellungen.lichtAnAendern(this, it) }
+		knopf(R.id.licht_aus_minus) { Einstellungen.lichtAusAendern(this, -it) }
+		knopf(R.id.licht_aus_plus) { Einstellungen.lichtAusAendern(this, it) }
 		knopf(R.id.halte_umkreis_minus) { Einstellungen.halteUmkreisAendern(this, -1) }
 		knopf(R.id.halte_umkreis_plus) { Einstellungen.halteUmkreisAendern(this, 1) }
 		schalter(R.id.wetterbericht, Einstellungen.wetterbericht(this)) { Einstellungen.wetterberichtSetzen(this, it) }
@@ -448,7 +452,9 @@ class MainActivity : Activity() {
 		findViewById<TextView>(R.id.wprime_wert).text = getString(R.string.wprime_wert, Einstellungen.wPrime(this))
 		geistListe()
 		findViewById<TextView>(R.id.licht_lux_wert).text = getString(R.string.licht_lux, Einstellungen.lichtLux(this))
-		for (id in listOf(R.id.licht_lux_minus, R.id.licht_lux_plus)) findViewById<View>(id).isEnabled = Einstellungen.lichtsensor(this)
+		findViewById<TextView>(R.id.licht_an_wert).text = dauerText(Einstellungen.lichtAn(this))
+		findViewById<TextView>(R.id.licht_aus_wert).text = dauerText(Einstellungen.lichtAus(this))
+		for (id in listOf(R.id.licht_lux_minus, R.id.licht_lux_plus, R.id.licht_an_minus, R.id.licht_an_plus, R.id.licht_aus_minus, R.id.licht_aus_plus)) findViewById<View>(id).isEnabled = Einstellungen.lichtsensor(this)
 		findViewById<TextView>(R.id.halte_umkreis_wert).text = getString(R.string.halte_kilometer, Einstellungen.halteUmkreis(this))
 		val dauer = Einstellungen.wetterdauer(this)
 		findViewById<TextView>(R.id.wetterdauer_wert).text = if (dauer == 0) getString(R.string.wetterdauer_fest) else getString(R.string.sekunden, dauer)
@@ -459,6 +465,8 @@ class MainActivity : Activity() {
 	}
 
 	// Je Route eine Zeile mit Papierkorb, gelöscht wird erst beim zweiten Tipp
+	private fun dauerText(sekunden: Int): String = if (sekunden < 60) getString(R.string.dauer_sekunden, sekunden) else getString(R.string.dauer_minuten, sekunden / 60)
+
 	private fun geistListe() {
 		val liste = findViewById<LinearLayout>(R.id.geist_liste)
 		liste.removeAllViews()

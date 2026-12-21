@@ -23,6 +23,11 @@ class HelligkeitTest {
 		assertFalse(r.dunkel)
 		for (s in 1..12) r.halten(s * 1000L, 50)
 		assertTrue(r.dunkel)
+		// Mit eingestellten 3 Sekunden geht es schneller
+		val schnell = Helligkeitsrechner()
+		schnell.messen(10f, 0, 50, 3_000, 30_000)
+		for (s in 1..4) schnell.halten(s * 1000L, 50, 3_000, 30_000)
+		assertTrue(schnell.dunkel)
 	}
 
 	@Test

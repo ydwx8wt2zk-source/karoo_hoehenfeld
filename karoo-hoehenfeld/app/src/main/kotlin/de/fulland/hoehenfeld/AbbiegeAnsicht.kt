@@ -1,7 +1,7 @@
 /*
  * Datei: AbbiegeAnsicht.kt
- * Version: 1.3.0
- * Geändert: 20.12.2026 16:35
+ * Version: 1.4.0
+ * Geändert: 21.12.2026 08:58
  */
 package de.fulland.hoehenfeld
 
@@ -27,11 +27,16 @@ object AbbiegeAnsicht {
 
 	fun malen(context: Context, canvas: Canvas, oben: Float, breite: Float, unten: Float, hinweis: Abbiegehinweis) {
 		val hoehe = unten - oben
+		val riesig = hoehe / breite >= 0.36f
 		val hoch = hoehe / breite >= 0.24f
-		val s = min(breite / BASIS_BREITE, hoehe / if (hoch) 148f else 84f)
+		val s = min(breite / BASIS_BREITE, hoehe / if (riesig) 190f else if (hoch) 148f else 84f)
 		rahmen(context, canvas, 0f, oben, breite, unten, s) { maler, b, h ->
 			flaeche(maler, this, b, h, hinweis)
-			if (hoch) gross(maler, this, b, h, hinweis) else klein(maler, this, b, h, hinweis)
+			when {
+				riesig -> riesig(maler, this, b, h, hinweis)
+				hoch -> gross(maler, this, b, h, hinweis)
+				else -> klein(maler, this, b, h, hinweis)
+			}
 		}
 	}
 
@@ -74,6 +79,22 @@ object AbbiegeAnsicht {
 		val einzeln = h.dauer.isEmpty()
 		maler.wort(canvas, h.richtung, breite - 16f, mitte + if (einzeln) 12f else -5f, 33f, SCHRIFT, maxBreite = 156f, lage = Paint.Align.RIGHT)
 		if (!einzeln) maler.wort(canvas, h.dauer, breite - 16f, mitte + 28f, 30f, SCHRIFT, true, 156f, Paint.Align.RIGHT)
+	}
+
+	// Statt Tempo und Wind: Pfeil und Entfernung so groß wie das Tempo, darunter Richtung und was nach der Kurve kommt
+	private fun riesig(maler: Maler, canvas: Canvas, breite: Float, hoehe: Float, h: Abbiegehinweis) {
+		val unten = hoehe - 18f
+		maler.symbol(canvas, h.symbol, 80f, 72f, 140f, SCHRIFT)
+		entfernung(maler, canvas, h, 166f, 128f, 124f, breite - 180f)
+		val rechts = if (h.ziel) 0f else 200f
+		maler.wort(canvas, listOf(h.richtung, h.dauer).filter { it.isNotEmpty() }.joinToString(" · "), 16f, unten, 30f, SCHRIFT, maxBreite = breite - 40f - rechts, lage = Paint.Align.LEFT)
+		if (h.ziel) return
+		val werte = listOf(R.drawable.ic_wind to h.windText, R.drawable.ic_percentage to Format.dezimal(h.steigung))
+		werte.forEachIndexed { index, (symbol, text) ->
+			val x = breite - 16f - (1 - index) * 104f
+			maler.zahl(canvas, text, x, unten, 32f, SCHRIFT, 64f, Paint.Align.RIGHT)
+			maler.symbol(canvas, symbol, x - 82f, unten - 11f, 26f, SCHRIFT)
+		}
 	}
 
 	// Mit mehr Höhe stehen auch Wind und Steigung nach der Kurve dabei
