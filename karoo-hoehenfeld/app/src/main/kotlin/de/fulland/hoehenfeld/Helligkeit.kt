@@ -1,7 +1,7 @@
 /*
  * Datei: Helligkeit.kt
  * Version: 1.0.0
- * Geändert: 21.12.2026 07:23
+ * Geändert: 21.12.2026 07:26
  */
 package de.fulland.hoehenfeld
 
@@ -15,7 +15,7 @@ import android.hardware.SensorManager
 // Hell wird es erst nach zwei Minuten wieder, damit Lücken in einer Allee das Licht nicht ausschalten.
 class Helligkeitsrechner {
 	private val werte = ArrayDeque<Float>()
-	private var gewechselt = 0L
+	private var anders: Long? = null
 
 	var lux: Float? = null
 		private set
@@ -30,10 +30,15 @@ class Helligkeitsrechner {
 		val mittel = werte.average().toFloat()
 		lux = mittel
 		val neu = mittel < grenze
-		if (neu == dunkel) return
-		if (jetzt - gewechselt < if (neu) ZUM_DUNKEL_MS else ZUM_HELL_MS) return
+		// Gewechselt wird erst, wenn der neue Zustand eine Weile anhält
+		if (neu == dunkel) {
+			anders = null
+			return
+		}
+		val seit = anders ?: jetzt.also { anders = it }
+		if (jetzt - seit < if (neu) ZUM_DUNKEL_MS else ZUM_HELL_MS) return
 		dunkel = neu
-		gewechselt = jetzt
+		anders = null
 	}
 
 	@Synchronized
@@ -41,7 +46,7 @@ class Helligkeitsrechner {
 		werte.clear()
 		lux = null
 		dunkel = false
-		gewechselt = 0L
+		anders = null
 	}
 
 	private companion object {
