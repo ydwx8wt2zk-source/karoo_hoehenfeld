@@ -511,6 +511,7 @@ class MainActivity : Activity() {
 		}
 		if (stand.zustand != Variazustand.SUCHT) teile += Triple(getString(R.string.varia_suchen), R.color.hinweis_trinken, VariaDirekt::suchen)
 		if (stand.nummer != null && stand.zustand != Variazustand.SUCHT) teile += Triple(getString(R.string.varia_vergessen), -1, VariaDirekt::vergessen)
+		if (stand.zustand != Variazustand.AUS) teile += Triple(stand.diagnose, 0, null)
 		if (jetzt - Radarverkehr.vomKaroo < 10_000) teile += Triple(getString(R.string.varia_karoo), R.color.hinweis_rot, null)
 		val zeichen = teile.joinToString("|") { "${it.first}${it.second}${it.third != null}" }
 		if (zeichen == variaZuletzt) return

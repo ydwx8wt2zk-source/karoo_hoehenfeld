@@ -14,14 +14,16 @@ import android.os.Looper
 import com.dsi.ant.AntService
 import com.dsi.ant.channel.AntChannel
 import com.dsi.ant.channel.AntChannelProvider
-import com.dsi.ant.channel.Capabilities
 import com.dsi.ant.channel.IAntChannelEventHandler
 import com.dsi.ant.channel.PredefinedNetwork
 import com.dsi.ant.message.ChannelId
 import com.dsi.ant.message.ChannelType
-import com.dsi.ant.message.ExtendedAssignment
+import com.dsi.ant.message.EventCode
+import com.dsi.ant.message.HighPrioritySearchTimeout
 import com.dsi.ant.message.LibConfig
+import com.dsi.ant.message.LowPrioritySearchTimeout
 import com.dsi.ant.message.fromant.BroadcastDataMessage
+import com.dsi.ant.message.fromant.ChannelEventMessage
 import com.dsi.ant.message.fromant.MessageFromAntType
 import com.dsi.ant.message.ipc.AntMessageParcel
 import timber.log.Timber
@@ -71,6 +73,7 @@ data class Variastand(
 	val seit: Long?,
 	val funde: List<Variafund>,
 	val suchtBis: Long?,
+	val diagnose: String,
 )
 
 // Testversion: verbindet sich nur, solange das Menü offen ist, und zeigt, ob Daten vom Varia kommen
@@ -85,7 +88,8 @@ object VariaDirekt {
 	private var context: Context? = null
 	private var gebunden = false
 	private var anbieter: AntChannelProvider? = null
-	private var suchkanal: AntChannel? = null
+	// Je ein Suchkanal für Radar und Licht, wie bei jedem ANT+-Gerät mit Platzhalter-Nummer
+	private val suchkanaele = ConcurrentHashMap<Int, AntChannel>()
 	private var radarkanal: AntChannel? = null
 	private val funde = ConcurrentHashMap<Int, Variafund>()
 
@@ -113,6 +117,16 @@ object VariaDirekt {
 	@Volatile
 	private var seit: Long? = null
 
+	// Für die Fehlersuche im Test: was vom Funk kommt
+	@Volatile
+	private var nachrichten = 0
+
+	@Volatile
+	private var ereignis = ""
+
+	@Volatile
+	private var fehler = ""
+
 	private val verbindung = object : ServiceConnection {
 		override fun onServiceConnected(name: ComponentName?, dienst: IBinder?) {
 			anbieter = try {
@@ -130,7 +144,7 @@ object VariaDirekt {
 
 		override fun onServiceDisconnected(name: ComponentName?) {
 			anbieter = null
-			suchkanal = null
+			suchkanaele.clear()
 			radarkanal = null
 			if (gebunden) zustand = Variazustand.VERBINDET
 		}
@@ -174,6 +188,9 @@ object VariaDirekt {
 	fun suchen() {
 		funde.clear()
 		radarSchliessen()
+		nachrichten = 0
+		ereignis = ""
+		fehler = ""
 		suchtBis = System.currentTimeMillis() + SUCHE_MS
 		zustand = Variazustand.SUCHT
 		weiter()
@@ -196,7 +213,9 @@ object VariaDirekt {
 		val nummer = context?.let { Einstellungen.varia(it) }
 		val jetzt = System.currentTimeMillis()
 		val aktuell = if (zustand == Variazustand.VERBUNDEN && jetzt - letzte > 3_000) Variazustand.VERBINDET else zustand
-		return Variastand(aktuell, nummer, (ziele1 + ziele2).sortedBy { it.meter }, akku, seiten, seit, funde.values.sortedByDescending { it.rssi ?: -128 }, suchtBis)
+		val diagnose = "Suchkanäle ${suchkanaele.size} · Radarkanal ${if (radarkanal != null) "offen" else "zu"} · Nachrichten $nachrichten" +
+			(if (ereignis.isNotEmpty()) " · $ereignis" else "") + (if (fehler.isNotEmpty()) " · Fehler: $fehler" else "")
+		return Variastand(aktuell, nummer, (ziele1 + ziele2).sortedBy { it.meter }, akku, seiten, seit, funde.values.sortedByDescending { it.rssi ?: -128 }, suchtBis, diagnose)
 	}
 
 	// Was gerade zu tun ist: suchen oder mit dem gespeicherten Varia verbinden
@@ -204,7 +223,7 @@ object VariaDirekt {
 		val app = context ?: return
 		val quelle = anbieter ?: return
 		if (zustand == Variazustand.SUCHT) {
-			if (suchkanal == null) suchkanalOeffnen(quelle, app)
+			for (typ in listOf(RADAR, LICHT)) if (suchkanaele[typ] == null) suchkanalOeffnen(quelle, app, typ)
 			return
 		}
 		val nummer = Einstellungen.varia(app) ?: run {
@@ -214,43 +233,70 @@ object VariaDirekt {
 		if (radarkanal == null) radarOeffnen(quelle, app, nummer)
 	}
 
-	private fun suchkanalOeffnen(quelle: AntChannelProvider, app: Context) {
+	private fun suchkanalOeffnen(quelle: AntChannelProvider, app: Context, typ: Int) {
 		try {
-			val faehig = Capabilities().apply { supportBackgroundScanning(true) }
-			val kanal = quelle.acquireChannel(app, PredefinedNetwork.ANT_PLUS, faehig)
+			val kanal = quelle.acquireChannel(app, PredefinedNetwork.ANT_PLUS)
 			kanal.setChannelEventHandler(object : IAntChannelEventHandler {
 				override fun onReceiveMessage(art: MessageFromAntType?, nachricht: AntMessageParcel?) {
-					if (art != MessageFromAntType.BROADCAST_DATA || nachricht == null) return
+					nachrichten++
+					if (nachricht == null) return
+					if (art == MessageFromAntType.CHANNEL_EVENT) {
+						val code = ChannelEventMessage(nachricht).eventCode
+						ereignis = "$typ: $code"
+						// Die Suche hat aufgegeben: neu anfangen, solange gesucht wird
+						if (code == EventCode.CHANNEL_CLOSED || code == EventCode.RX_SEARCH_TIMEOUT) {
+							suchkanaele.remove(typ)?.let { freigeben(it) }
+							haupt.postDelayed({ if (zustand == Variazustand.SUCHT) weiter() }, 500)
+						}
+						return
+					}
+					if (art != MessageFromAntType.BROADCAST_DATA) return
 					val daten = BroadcastDataMessage(nachricht)
-					if (!daten.hasExtendedData()) return
-					val zusatz = daten.extendedData ?: return
-					val id = zusatz.channelId ?: return
-					if (id.deviceType != RADAR && id.deviceType != LICHT) return
-					val alt = funde[id.deviceNumber]
-					val rssi = if (zusatz.hasRssi()) zusatz.rssi?.rssiValue else alt?.rssi
-					funde[id.deviceNumber] = Variafund(id.deviceNumber, (alt?.radar ?: false) || id.deviceType == RADAR, (alt?.licht ?: false) || id.deviceType == LICHT, rssi, System.currentTimeMillis())
+					val zusatz = if (daten.hasExtendedData()) daten.extendedData else null
+					val id = zusatz?.channelId
+					if (id != null) {
+						merken(id.deviceNumber, id.deviceType and 0x7F, if (zusatz.hasRssi()) zusatz.rssi?.rssiValue else null)
+					} else {
+						// Ohne Zusatzdaten fragen wir den Kanal selbst, mit wem er verbunden ist
+						Thread {
+							try {
+								val gefunden = kanal.requestChannelId().channelId
+								merken(gefunden.deviceNumber, gefunden.deviceType and 0x7F, null)
+							} catch (e: Exception) {
+								fehler = e.javaClass.simpleName
+							}
+						}.start()
+					}
 				}
 
 				override fun onChannelDeath() {
-					suchkanal = null
+					suchkanaele.remove(typ)
 				}
 			})
-			kanal.assign(ChannelType.SLAVE_RECEIVE_ONLY, ExtendedAssignment().apply { enableBackgroundScanning() })
+			kanal.assign(ChannelType.SLAVE_RECEIVE_ONLY)
 			kanal.setRfFrequency(RF)
+			kanal.setPeriod(PERIODE)
+			kanal.setSearchTimeout(LowPrioritySearchTimeout.MAX, HighPrioritySearchTimeout.MAX)
 			kanal.setAdapterWideLibConfig(LibConfig(true, true, false))
-			kanal.setChannelId(ChannelId(0, 0, 0))
+			kanal.setChannelId(ChannelId(0, typ, 0))
 			kanal.open()
-			suchkanal = kanal
+			suchkanaele[typ] = kanal
 		} catch (e: Exception) {
 			Timber.w(e, "Varia: Suche nicht möglich")
-			zustand = Variazustand.KEIN_ANT
+			fehler = "${e.javaClass.simpleName} ${e.message ?: ""}".trim()
 		}
+	}
+
+	private fun merken(nummer: Int, typ: Int, rssi: Int?) {
+		if (nummer == 0 || (typ != RADAR && typ != LICHT)) return
+		val alt = funde[nummer]
+		funde[nummer] = Variafund(nummer, (alt?.radar ?: false) || typ == RADAR, (alt?.licht ?: false) || typ == LICHT, rssi ?: alt?.rssi, System.currentTimeMillis())
 	}
 
 	private fun sucheBeenden() {
 		suchtBis = null
-		suchkanal?.let { freigeben(it) }
-		suchkanal = null
+		suchkanaele.values.forEach { freigeben(it) }
+		suchkanaele.clear()
 		if (zustand == Variazustand.SUCHT) zustand = Variazustand.AUS
 	}
 
@@ -260,7 +306,20 @@ object VariaDirekt {
 			val kanal = quelle.acquireChannel(app, PredefinedNetwork.ANT_PLUS)
 			kanal.setChannelEventHandler(object : IAntChannelEventHandler {
 				override fun onReceiveMessage(art: MessageFromAntType?, nachricht: AntMessageParcel?) {
-					if (art != MessageFromAntType.BROADCAST_DATA || nachricht == null) return
+					nachrichten++
+					if (nachricht == null) return
+					if (art == MessageFromAntType.CHANNEL_EVENT) {
+						val code = ChannelEventMessage(nachricht).eventCode
+						ereignis = "Radar: $code"
+						// Aufgegeben: kurz warten, dann neu verbinden
+						if (code == EventCode.CHANNEL_CLOSED) {
+							radarkanal?.let { freigeben(it) }
+							radarkanal = null
+							haupt.postDelayed({ weiter() }, 2_000)
+						}
+						return
+					}
+					if (art != MessageFromAntType.BROADCAST_DATA) return
 					empfangen(BroadcastDataMessage(nachricht).payload)
 				}
 
@@ -272,11 +331,13 @@ object VariaDirekt {
 			kanal.assign(ChannelType.BIDIRECTIONAL_SLAVE)
 			kanal.setRfFrequency(RF)
 			kanal.setPeriod(PERIODE)
+			kanal.setSearchTimeout(LowPrioritySearchTimeout.MAX, HighPrioritySearchTimeout.MAX)
 			kanal.setChannelId(ChannelId(nummer, RADAR, 0))
 			kanal.open()
 			radarkanal = kanal
 		} catch (e: Exception) {
 			Timber.w(e, "Varia: Radarkanal nicht möglich")
+			fehler = "${e.javaClass.simpleName} ${e.message ?: ""}".trim()
 			zustand = Variazustand.KEIN_ANT
 		}
 	}
