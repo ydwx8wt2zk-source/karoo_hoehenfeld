@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: activity_main.xml
-	Version: 1.30.0
-	Geändert: 21.12.2026 09:14
+	Version: 1.31.0
+	Geändert: 21.12.2026 23:28
 -->
 <LinearLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -2631,6 +2631,29 @@
 				android:layout_height="wrap_content"
 				android:orientation="vertical"
 				android:visibility="gone">
+
+				<TextView
+					android:id="@+id/handy_lesen"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginTop="6dp"
+					android:background="@drawable/menu_zeile"
+					android:gravity="center_vertical"
+					android:minHeight="52dp"
+					android:padding="12dp"
+					android:text="@string/handy_lesen"
+					android:textColor="@color/menu_schrift"
+					android:textSize="16sp"
+					android:textStyle="bold" />
+
+				<TextView
+					android:id="@+id/handy_bericht"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="10dp"
+					android:layout_marginTop="4dp"
+					android:textColor="@color/menu_nebentext"
+					android:textSize="13sp" />
 
 				<TextView
 					android:id="@+id/info_version"

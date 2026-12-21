@@ -1,7 +1,7 @@
 /*
  * Datei: build.gradle.kts
- * Version: 1.54.0
- * Geändert: 21.12.2026 23:17
+ * Version: 1.55.0
+ * Geändert: 21.12.2026 23:28
  */
 plugins {
 	id("com.android.application")
@@ -20,7 +20,7 @@ android {
 		// Nur bis 28 darf die App das WLAN schalten
 		targetSdk = 28
 		versionCode = buildNumber
-		versionName = "1.55.$buildNumber"
+		versionName = "1.56.$buildNumber"
 	}
 
 	// Fester Schlüssel, damit Updates über die installierte App passen

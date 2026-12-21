@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.32.0
- * Geändert: 21.12.2026 22:27
+ * Version: 1.33.0
+ * Geändert: 21.12.2026 23:28
  */
 package de.fulland.hoehenfeld
 
@@ -45,6 +45,7 @@ class MainActivity : Activity() {
 			findViewById<TextView>(R.id.sensoren_stand).text = Verbindungen.bericht(System.currentTimeMillis())
 			Helligkeit.takt(System.currentTimeMillis())
 			variaAnzeigen()
+			findViewById<TextView>(R.id.handy_bericht).text = Handyakku.bericht
 			findViewById<TextView>(R.id.licht_jetzt).text = Helligkeit.lux?.let { getString(R.string.licht_jetzt, it.roundToInt().toString()) + getString(if (Helligkeit.dunkel == true) R.string.licht_gilt_dunkel else R.string.licht_gilt_hell) } ?: if (Helligkeit.vorhanden(this@MainActivity)) getString(R.string.licht_jetzt, "–") else getString(R.string.licht_ohne)
 			uhr.postDelayed(this, 1_000)
 		}
@@ -58,6 +59,7 @@ class MainActivity : Activity() {
 		setContentView(R.layout.activity_main)
 		for (eintrag in Menuseite.entries) findViewById<View>(eintrag.kachel).setOnClickListener { oeffnen(eintrag) }
 		findViewById<View>(R.id.menu_kopf).setOnClickListener { if (seite != null) oeffnen(null) }
+		findViewById<View>(R.id.handy_lesen).setOnClickListener { Handyakku.lesen(this) }
 		findViewById<TextView>(R.id.info_version).text = getString(R.string.info_version, packageManager.getPackageInfo(packageName, 0).versionName)
 
 		knopf(R.id.trinken_minus) { Einstellungen.trinkenSetzen(this, Einstellungen.trinkMinuten(this) - it) }

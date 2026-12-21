@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: strings.xml
-	Version: 1.42.0
-	Geändert: 21.12.2026 22:27
+	Version: 1.43.0
+	Geändert: 21.12.2026 23:28
 -->
 <resources>
 	<string name="app_name">KarooApp</string>
@@ -256,4 +256,5 @@
 	<string name="wetterdauer_fest">bis zum Antippen</string>
 	<string name="zuhause_titel">Nach Hause</string>
 	<string name="info_version">KarooApp %1$s</string>
+	<string name="handy_lesen">Handy-Akku lesen (Test)</string>
 </resources>
