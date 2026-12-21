@@ -1,7 +1,7 @@
 /*
  * Datei: Varia.kt
- * Version: 1.1.0
- * Geändert: 21.12.2026 22:27
+ * Version: 1.2.0
+ * Geändert: 21.12.2026 22:45
  */
 package de.fulland.hoehenfeld
 
@@ -272,7 +272,7 @@ object VariaDirekt {
 		val nummer = context?.let { Einstellungen.varia(it) }
 		val jetzt = System.currentTimeMillis()
 		val aktuell = if (zustand == Variazustand.VERBUNDEN && jetzt - letzte > 3_000) Variazustand.VERBINDET else zustand
-		val diagnose = "Suchkanäle ${suchkanaele.keys.sorted()} · Radarkanal ${if (radarkanal != null) "offen" else "zu"} · Licht ${if (lichtBereit()) (if (lichtAn) "an" else "aus") else if (lichtkanal != null) "sucht" else "zu"} · Nachrichten $nachrichten (" +
+		val diagnose = "Suchkanäle ${suchkanaele.keys.sorted()} · Radarkanal ${if (radarkanal != null) "offen" else "zu"} · Licht ${if (lichtBereit()) (if (lichtAn) "an" else "aus") else if (lichtkanal != null) "sucht" else "zu"} · Lichtnummer $lichtIndex · Modus $lichtModus · Befehl $befehl · Licht bestätigt ${if (bestaetigt == 0xFF) "nichts" else "#$bestaetigt"} · Verbinden $verbindenGesendet× · Nachrichten $nachrichten (" +
 			arten.entries.sortedBy { it.key }.joinToString(", ") { "${it.key} ${it.value}" } + ") · mit Kennung $mitZusatz" +
 			(if (zuletztId.isNotEmpty()) " · Kennung $zuletztId" else "") + (if (zuletztSeite.isNotEmpty()) " · Seite $zuletztSeite" else "") +
 			(if (ereignis.isNotEmpty()) " · $ereignis" else "") + (if (fehler.isNotEmpty()) " · Fehler: $fehler" else "")
@@ -321,28 +321,42 @@ object VariaDirekt {
 	val lichtAn: Boolean
 		get() = lichtModus != 0
 
-	// Schaltet das Rücklicht: an mit der zuletzt genutzten Leuchtart, sonst Dauerlicht
+	// Schaltet das Rücklicht: an mit der zuletzt genutzten Leuchtart, sonst Dauerlicht.
+	// Ein Varia nimmt Befehle erst an, wenn ein Steuergerät es verbunden hat (Seite 33). Danach meldet es Lichtnummer 1.
 	fun licht(an: Boolean) {
 		val kanal = lichtkanal ?: return
-		folge = (folge + 1) and 0xFF
-		val befehl = byteArrayOf(
-			34,
-			lichtIndex.toByte(),
-			(0x08 or (lichtTyp shl 4)).toByte(),
-			folge.toByte(),
-			CONTROLLER,
-			0,
-			(if (an) (leuchtModus shl 2) or 2 else 1).toByte(),
-			0xFF.toByte(),
-		)
 		Thread {
 			try {
-				kanal.startSendAcknowledgedData(befehl)
+				if (lichtIndex == 0) {
+					val id = try {
+						kanal.requestChannelId().channelId
+					} catch (e: Exception) {
+						null
+					}
+					val nummer = id?.deviceNumber ?: (context?.let(Einstellungen::varia) ?: return@Thread)
+					val sendeart = id?.transmissionType ?: 0
+					kanal.startSendAcknowledgedData(Lichtbefehle.verbinden(lichtTyp, nummer, sendeart, CONTROLLER))
+					verbindenGesendet++
+					// Kurz warten, bis das Licht seine neue Nummer meldet
+					repeat(10) { if (lichtIndex == 0) Thread.sleep(200) }
+				}
+				folge = (folge + 1) and 0xFF
+				kanal.startSendAcknowledgedData(Lichtbefehle.schalten(lichtIndex, lichtTyp, folge, CONTROLLER, an, leuchtModus))
+				befehl = "#$folge ${if (an) "an" else "aus"} an Licht $lichtIndex"
 			} catch (e: Exception) {
-				fehler = "Licht: ${e.javaClass.simpleName}"
+				fehler = "Licht: ${e.javaClass.simpleName} ${e.message ?: ""}".trim()
 			}
 		}.start()
 	}
+
+	@Volatile
+	private var befehl = "keiner"
+
+	@Volatile
+	private var verbindenGesendet = 0
+
+	@Volatile
+	private var bestaetigt = 0xFF
 
 	private fun lichtOeffnen(quelle: AntChannelProvider, app: Context, nummer: Int) {
 		try {
@@ -363,6 +377,7 @@ object VariaDirekt {
 					lichtIndex = seite[1].toInt() and 0x3F
 					lichtTyp = (seite[2].toInt() shr 2) and 7
 					lichtModus = (seite[6].toInt() and 0xFF) shr 2
+					bestaetigt = seite[4].toInt() and 0xFF
 					if (lichtModus != 0) leuchtModus = lichtModus
 				}
 
@@ -575,4 +590,31 @@ object VariaDirekt {
 			haupt.postDelayed(this, 5_000)
 		}
 	}
+}
+
+// Befehle an ein ANT+-Fahrradlicht (Profil Bike Lights)
+object Lichtbefehle {
+	// Seite 33: verbindet das Licht als Hauptlicht 1 mit diesem Steuergerät, Leuchtart bleibt
+	fun verbinden(typ: Int, nummer: Int, sendeart: Int, steuergeraet: Byte) = byteArrayOf(
+		33,
+		1,
+		0,
+		steuergeraet,
+		((typ and 7) shl 5).toByte(),
+		(nummer and 0xFF).toByte(),
+		((nummer shr 8) and 0xFF).toByte(),
+		sendeart.toByte(),
+	)
+
+	// Seite 34: Licht aus (Strahl aus) oder an mit der gewünschten Leuchtart
+	fun schalten(index: Int, typ: Int, folge: Int, steuergeraet: Byte, an: Boolean, modus: Int) = byteArrayOf(
+		34,
+		index.toByte(),
+		(0x08 or ((typ and 0xF) shl 4)).toByte(),
+		folge.toByte(),
+		steuergeraet,
+		0,
+		(if (an) ((modus and 0x3F) shl 2) or 2 else 1).toByte(),
+		0xFF.toByte(),
+	)
 }
