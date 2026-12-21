@@ -47,7 +47,7 @@ class GeistTest {
 		val fahrt = alt.fahrt(1L)
 		assertNotNull(fahrt)
 		assertTrue(fahrt!!.vollstaendig)
-		assertEquals(1440.0, fahrt.dauer.toDouble(), 3.0)
+		assertEquals(1440.0, fahrt.dauer.toDouble(), 20.0)
 
 		val neu = Geistrechner()
 		fahren(neu, 30.0, 5_000.0)

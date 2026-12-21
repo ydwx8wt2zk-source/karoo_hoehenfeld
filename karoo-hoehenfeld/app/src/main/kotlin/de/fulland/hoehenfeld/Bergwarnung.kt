@@ -1,7 +1,7 @@
 /*
  * Datei: Bergwarnung.kt
  * Version: 1.3.0
- * Geändert: 21.12.2026 08:22
+ * Geändert: 21.12.2026 08:26
  */
 package de.fulland.hoehenfeld
 
