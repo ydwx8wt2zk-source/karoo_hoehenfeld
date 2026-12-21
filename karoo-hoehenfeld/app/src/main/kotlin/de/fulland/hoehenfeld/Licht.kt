@@ -1,7 +1,7 @@
 /*
  * Datei: Licht.kt
- * Version: 1.7.0
- * Geändert: 21.12.2026 08:35
+ * Version: 1.8.0
+ * Geändert: 21.12.2026 22:27
  */
 package de.fulland.hoehenfeld
 

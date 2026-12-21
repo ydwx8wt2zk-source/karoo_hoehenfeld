@@ -1,7 +1,7 @@
 /*
  * Datei: Radarverkehr.kt
- * Version: 1.2.0
- * Geändert: 20.12.2026 17:26
+ * Version: 1.3.0
+ * Geändert: 21.12.2026 22:27
  */
 package de.fulland.hoehenfeld
 
