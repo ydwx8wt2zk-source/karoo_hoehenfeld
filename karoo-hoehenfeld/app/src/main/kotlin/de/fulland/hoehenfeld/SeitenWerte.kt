@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenWerte.kt
- * Version: 1.13.0
- * Geändert: 20.12.2026 17:08
+ * Version: 1.14.0
+ * Geändert: 21.12.2026 08:22
  */
 package de.fulland.hoehenfeld
 
@@ -60,6 +60,8 @@ data class SeitenWerte(
 	val kalorien: Int? = null,
 	val wattSekunden: Int = 10,
 	val maxWatt: Double? = null,
+	val reserve: Double? = null,
+	val geist: Geiststand? = null,
 	val maxPuls: Double? = null,
 	val maxKadenz: Double? = null,
 ) {

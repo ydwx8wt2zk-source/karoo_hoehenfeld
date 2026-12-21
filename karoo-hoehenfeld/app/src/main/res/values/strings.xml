@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: strings.xml
-	Version: 1.38.0
-	Geändert: 21.12.2026 07:29
+	Version: 1.39.0
+	Geändert: 21.12.2026 08:22
 -->
 <resources>
 	<string name="app_name">KarooApp</string>
@@ -86,6 +86,29 @@
 	<string name="tour_ftp">FTP etwa %1$d W ansehen</string>
 	<string name="anstiegshinweis">Hinweis 500 m vor einem Anstieg</string>
 	<string name="lichtwarnung">Warnung bei Ankunft im Dunkeln</string>
+	<string name="geist_name">Geist</string>
+	<string name="geist_description">Abstand zur Bestzeit, letzten Fahrt oder einem Tempo, mit Höhenprofil</string>
+	<string name="menu_geist">Geist</string>
+	<string name="geist_gegen">Fahren gegen</string>
+	<string name="geist_bestzeit">Bestzeit</string>
+	<string name="geist_letzte">Letzte</string>
+	<string name="geist_tempo">Tempo</string>
+	<string name="geist_tempo_titel">Tempo des Geists</string>
+	<string name="geist_kmh">%1$d km/h</string>
+	<string name="geist_tempo_minus">Langsamer</string>
+	<string name="geist_tempo_plus">Schneller</string>
+	<string name="geist_haupt">Geist auf der Hauptseite</string>
+	<string name="geist_strecken">Gespeicherte Routen</string>
+	<string name="geist_leer">Noch keine Route gespeichert. Jede Fahrt mit Route ab 2 Kilometern wird gemerkt.</string>
+	<string name="geist_route">Route %1$s km</string>
+	<string name="geist_info">Mit Route merkt sich die App jede Fahrt und vergleicht an jeder Stelle. Fehlt eine vollständige Fahrt, gilt die letzte als Bestzeit. Ohne Route fährt der Geist das eingestellte Tempo. Pausen zählen nicht mit.</string>
+	<string name="geist_loeschen">Route löschen</string>
+	<string name="geist_sicher">Noch mal tippen zum Löschen</string>
+	<string name="wprime_titel">Reserve über der FTP (W′)</string>
+	<string name="wprime_wert">%1$d kJ</string>
+	<string name="wprime_minus">Weniger Reserve</string>
+	<string name="wprime_plus">Mehr Reserve</string>
+	<string name="wprime_info">Wie viel Kraft du über der FTP leisten kannst, typisch 15 bis 25 kJ. Gilt für die Reserve am Berg.</string>
 	<string name="taste_licht">Rücklicht Auto/An/Aus</string>
 	<string name="taste_verpflegung">Getrunken/Gegessen</string>
 	<string name="taste_sperre">Regensperre</string>

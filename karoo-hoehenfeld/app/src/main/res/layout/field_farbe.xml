@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: field_farbe.xml
-	Version: 1.4.0
-	Geändert: 20.12.2026 17:08
+	Version: 1.5.0
+	Geändert: 21.12.2026 08:22
 -->
 <FrameLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -72,13 +72,39 @@
 			android:layout_weight="110"
 			android:orientation="vertical">
 
-			<ImageView
-				android:id="@+id/f_strecke_text"
+			<FrameLayout
 				android:layout_width="match_parent"
 				android:layout_height="0dp"
-				android:layout_weight="96"
-				android:importantForAccessibility="no"
-				android:scaleType="fitXY" />
+				android:layout_weight="96">
+
+				<ImageView
+					android:id="@+id/f_strecke_text"
+					android:layout_width="match_parent"
+					android:layout_height="match_parent"
+					android:importantForAccessibility="no"
+					android:scaleType="fitXY" />
+
+				<LinearLayout
+					android:id="@+id/f_geist_reihe"
+					android:layout_width="match_parent"
+					android:layout_height="match_parent"
+					android:orientation="horizontal"
+					android:visibility="gone">
+
+					<TextView
+						android:layout_width="0dp"
+						android:layout_height="match_parent"
+						android:layout_weight="1" />
+
+					<ImageView
+						android:id="@+id/f_geist"
+						android:layout_width="0dp"
+						android:layout_height="match_parent"
+						android:layout_weight="1"
+						android:importantForAccessibility="no"
+						android:scaleType="fitXY" />
+				</LinearLayout>
+			</FrameLayout>
 
 			<ImageView
 				android:id="@+id/f_strecke_balken"

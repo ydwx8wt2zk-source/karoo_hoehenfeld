@@ -1,7 +1,7 @@
 /*
  * Datei: Einstellungen.kt
- * Version: 1.19.0
- * Geändert: 21.12.2026 07:29
+ * Version: 1.20.0
+ * Geändert: 21.12.2026 08:22
  */
 package de.fulland.hoehenfeld
 
@@ -61,6 +61,12 @@ object Einstellungen {
 	private const val LICHTWARNUNG = "lichtwarnung"
 	private const val NEBENWERT = "nebenwert_"
 	private const val LICHTSENSOR = "lichtsensor"
+	private const val GEIST_ART = "geist_art"
+	private const val GEIST_TEMPO = "geist_tempo"
+	private const val GEIST_HAUPT = "geist_haupt"
+	private const val W_PRIME = "w_prime"
+	val GEIST_TEMPI = (10..50).toList()
+	val W_PRIME_STUFEN = (5..40).toList()
 	private const val LICHT_LUX = "licht_lux"
 
 	// Unter dieser Helligkeit gilt es als dunkel, 50 entspricht etwa einem Tunnel oder später Dämmerung
@@ -278,6 +284,27 @@ object Einstellungen {
 	fun lichtwarnungSetzen(context: Context, an: Boolean) {
 		speicher(context).edit().putBoolean(LICHTWARNUNG, an).apply()
 	}
+
+	fun geistArt(context: Context): Geistart = Geistart.entries.getOrElse(speicher(context).getInt(GEIST_ART, 0)) { Geistart.BESTZEIT }
+
+	fun geistArtSetzen(context: Context, art: Geistart) {
+		speicher(context).edit().putInt(GEIST_ART, art.ordinal).apply()
+	}
+
+	fun geistTempo(context: Context): Int = speicher(context).getInt(GEIST_TEMPO, 27).takeIf { it in GEIST_TEMPI } ?: 27
+
+	fun geistTempoAendern(context: Context, schritt: Int) = stufe(context, GEIST_TEMPO, GEIST_TEMPI, geistTempo(context), schritt)
+
+	fun geistHaupt(context: Context): Boolean = speicher(context).getBoolean(GEIST_HAUPT, true)
+
+	fun geistHauptSetzen(context: Context, an: Boolean) {
+		speicher(context).edit().putBoolean(GEIST_HAUPT, an).apply()
+	}
+
+	// Kraft über der FTP in Kilojoule
+	fun wPrime(context: Context): Int = speicher(context).getInt(W_PRIME, 20).takeIf { it in W_PRIME_STUFEN } ?: 20
+
+	fun wPrimeAendern(context: Context, schritt: Int) = stufe(context, W_PRIME, W_PRIME_STUFEN, wPrime(context), schritt)
 
 	fun lichtsensor(context: Context): Boolean = speicher(context).getBoolean(LICHTSENSOR, true)
 

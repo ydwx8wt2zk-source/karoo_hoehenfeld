@@ -1,7 +1,7 @@
 /*
  * Datei: KomplettseiteDataType.kt
- * Version: 1.19.0
- * Geändert: 20.12.2026 17:08
+ * Version: 1.20.0
+ * Geändert: 21.12.2026 08:22
  */
 package de.fulland.hoehenfeld
 
@@ -15,6 +15,7 @@ import io.hammerhead.karooext.models.UpdateGraphicConfig
 import io.hammerhead.karooext.models.UserProfile
 import io.hammerhead.karooext.models.ViewConfig
 import timber.log.Timber
+import kotlin.math.roundToInt
 import java.util.concurrent.ConcurrentHashMap
 import java.util.concurrent.Executors
 import java.util.concurrent.TimeUnit
@@ -81,6 +82,8 @@ class KomplettseiteDataType(
 						pause = Verpflegungsstand.anzeige(context, speicher.werte.fahrzeit, jetzt),
 						// Nur die Anzeige zählt, sonst würde jede Sekunde neu gezeichnet
 						fahrzeit = null,
+						reserve = Kraftreserve.anteil(jetzt)?.let { (it * 100).roundToInt() / 100.0 },
+						geist = Geist.hauptseite(context),
 					)
 				}
 				val darstellung = Einstellungen.darstellung(context)

@@ -1,7 +1,7 @@
 /*
  * Datei: Bergwarnung.kt
- * Version: 1.2.0
- * Geändert: 20.12.2026 16:35
+ * Version: 1.3.0
+ * Geändert: 21.12.2026 08:22
  */
 package de.fulland.hoehenfeld
 
@@ -44,6 +44,8 @@ class Bergwarnung(private val context: Context, private val karooSystem: KarooSy
 
 	private fun pruefen(watt: Double?) {
 		if (!faehrt || watt == null || !Einstellungen.bergwarnung(context)) return
+		// Mit Leistung und FTP warnt die Kraftreserve genauer
+		if (Kraftreserve.anteil() != null) return
 		val restMeter = Abbiegen.restAnstieg()
 		// Kurz vor dem Gipfel lohnt die Warnung nicht mehr
 		val amBerg = (steigung >= 3 || restMeter != null) && (restMeter == null || restMeter > 400)

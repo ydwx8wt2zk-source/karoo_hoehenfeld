@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.28.0
- * Geändert: 21.12.2026 07:29
+ * Version: 1.29.0
+ * Geändert: 21.12.2026 08:22
  */
 package de.fulland.hoehenfeld
 
@@ -29,6 +29,10 @@ import io.hammerhead.karooext.KarooSystemService
 import io.hammerhead.karooext.models.OnLocationChanged
 import io.hammerhead.karooext.models.UserProfile
 import kotlin.math.roundToInt
+import android.view.Gravity
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
 
 class MainActivity : Activity() {
 	private val karooSystem by lazy { KarooSystemService(this) }
@@ -43,6 +47,9 @@ class MainActivity : Activity() {
 			uhr.postDelayed(this, 1_000)
 		}
 	}
+
+	private val geistTabs = listOf(R.id.geist_bestzeit to Geistart.BESTZEIT, R.id.geist_letzte to Geistart.LETZTE, R.id.geist_tempo to Geistart.TEMPO)
+	private var geistLoeschen: Int? = null
 
 	override fun onCreate(savedInstanceState: Bundle?) {
 		super.onCreate(savedInstanceState)
@@ -100,6 +107,15 @@ class MainActivity : Activity() {
 		schalter(R.id.reifenwarnung, Einstellungen.reifenwarnung(this)) { Einstellungen.reifenwarnungSetzen(this, it) }
 		knopf(R.id.halte_abstand_minus) { Einstellungen.halteAbstandAendern(this, -1) }
 		knopf(R.id.halte_abstand_plus) { Einstellungen.halteAbstandAendern(this, 1) }
+		for ((id, art) in geistTabs) findViewById<View>(id).setOnClickListener {
+			Einstellungen.geistArtSetzen(this, art)
+			anzeigen()
+		}
+		knopf(R.id.geist_tempo_minus) { Einstellungen.geistTempoAendern(this, -it) }
+		knopf(R.id.geist_tempo_plus) { Einstellungen.geistTempoAendern(this, it) }
+		schalter(R.id.geist_haupt, Einstellungen.geistHaupt(this)) { Einstellungen.geistHauptSetzen(this, it) }
+		knopf(R.id.wprime_minus) { Einstellungen.wPrimeAendern(this, -it) }
+		knopf(R.id.wprime_plus) { Einstellungen.wPrimeAendern(this, it) }
 		schalter(R.id.lichtsensor, Einstellungen.lichtsensor(this)) { Einstellungen.lichtsensorSetzen(this, it) }
 		knopf(R.id.licht_lux_minus) { Einstellungen.lichtLuxAendern(this, -it) }
 		knopf(R.id.licht_lux_plus) { Einstellungen.lichtLuxAendern(this, it) }
@@ -425,6 +441,11 @@ class MainActivity : Activity() {
 		findViewById<TextView>(R.id.reifen_hinten_wert).text = reifenziel(Reifen.HINTEN)
 		findViewById<TextView>(R.id.reifen_toleranz_wert).text = getString(R.string.reifen_toleranz, Format.dezimal(Einstellungen.reifenToleranz(this) / 10.0))
 		findViewById<TextView>(R.id.halte_abstand_wert).text = getString(R.string.halte_meter, Einstellungen.halteAbstand(this))
+		val art = Einstellungen.geistArt(this)
+		for ((id, wert) in geistTabs) findViewById<View>(id).setBackgroundResource(if (wert == art) R.drawable.menu_knopf else R.drawable.menu_zeile)
+		findViewById<TextView>(R.id.geist_tempo_wert).text = getString(R.string.geist_kmh, Einstellungen.geistTempo(this))
+		findViewById<TextView>(R.id.wprime_wert).text = getString(R.string.wprime_wert, Einstellungen.wPrime(this))
+		geistListe()
 		findViewById<TextView>(R.id.licht_lux_wert).text = getString(R.string.licht_lux, Einstellungen.lichtLux(this))
 		for (id in listOf(R.id.licht_lux_minus, R.id.licht_lux_plus)) findViewById<View>(id).isEnabled = Einstellungen.lichtsensor(this)
 		findViewById<TextView>(R.id.halte_umkreis_wert).text = getString(R.string.halte_kilometer, Einstellungen.halteUmkreis(this))
@@ -434,6 +455,63 @@ class MainActivity : Activity() {
 		spotifyStand(getString(if (angemeldet) R.string.spotify_an else R.string.spotify_aus))
 		findViewById<Button>(R.id.spotify_knopf).setText(if (angemeldet) R.string.spotify_abmelden else R.string.spotify_anmelden)
 		markieren()
+	}
+
+	// Je Route eine Zeile mit Papierkorb, gelöscht wird erst beim zweiten Tipp
+	private fun geistListe() {
+		val liste = findViewById<LinearLayout>(R.id.geist_liste)
+		liste.removeAllViews()
+		val dichte = resources.displayMetrics.density
+		val strecken = Geistspeicher.alle(this)
+		if (strecken.isEmpty()) {
+			liste.addView(TextView(this).apply {
+				setText(R.string.geist_leer)
+				setTextColor(getColor(R.color.menu_nebentext))
+				textSize = 14f
+				setPadding(0, 0, 0, (8 * dichte).toInt())
+			})
+			return
+		}
+		val datum = SimpleDateFormat("dd.MM.yyyy", Locale.GERMANY)
+		for (strecke in strecken) {
+			val zeile = LinearLayout(this).apply {
+				orientation = LinearLayout.HORIZONTAL
+				gravity = Gravity.CENTER_VERTICAL
+				setBackgroundResource(R.drawable.menu_zeile)
+				setPadding((12 * dichte).toInt(), (6 * dichte).toInt(), 0, (6 * dichte).toInt())
+				layoutParams = LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT).apply { bottomMargin = (6 * dichte).toInt() }
+			}
+			val beste = strecke.beste()
+			val text = TextView(this).apply {
+				val titel = getString(R.string.geist_route, Format.kilometer(strecke.laenge))
+				val zuletzt = strecke.letzte()?.let { datum.format(Date(it.datum)) } ?: ""
+				val bestzeit = beste?.let { " · Bestzeit " + Tourbild.dauer(it.dauer) } ?: ""
+				this.text = if (geistLoeschen == strecke.kennung) getString(R.string.geist_sicher) else "$titel\n${strecke.fahrten.size}× · zuletzt $zuletzt$bestzeit"
+				setTextColor(getColor(R.color.menu_schrift))
+				textSize = 15f
+				layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
+			}
+			val weg = ImageView(this).apply {
+				setImageResource(R.drawable.ic_trash)
+				setColorFilter(getColor(R.color.radar_rot))
+				contentDescription = getString(R.string.geist_loeschen)
+				val rand = (12 * dichte).toInt()
+				setPadding(rand, rand, rand, rand)
+				layoutParams = LinearLayout.LayoutParams((52 * dichte).toInt(), (52 * dichte).toInt())
+				setOnClickListener {
+					if (geistLoeschen == strecke.kennung) {
+						Geistspeicher.loeschen(this@MainActivity, strecke.kennung)
+						geistLoeschen = null
+					} else {
+						geistLoeschen = strecke.kennung
+					}
+					geistListe()
+				}
+			}
+			zeile.addView(text)
+			zeile.addView(weg)
+			liste.addView(zeile)
+		}
 	}
 
 	private fun minuten(id: Int, wert: Int) {

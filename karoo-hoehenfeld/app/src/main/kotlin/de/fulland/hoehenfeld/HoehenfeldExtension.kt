@@ -1,7 +1,7 @@
 /*
  * Datei: HoehenfeldExtension.kt
- * Version: 1.45.0
- * Geändert: 21.12.2026 07:29
+ * Version: 1.46.0
+ * Geändert: 21.12.2026 08:22
  */
 package de.fulland.hoehenfeld
 
@@ -17,7 +17,7 @@ import io.hammerhead.karooext.models.PlayBeepPattern
 import io.hammerhead.karooext.models.RideState
 import io.hammerhead.karooext.models.StreamState
 
-class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.44.0") {
+class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.45.0") {
 	private val karooSystem by lazy { KarooSystemService(this) }
 
 	private val akkuwarnung by lazy { Akkuwarnung(karooSystem) }
@@ -37,6 +37,7 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.44.0") {
 			HalteDataType(karooSystem, extension),
 			ReifenDataType(extension),
 			MusikDataType(karooSystem, extension),
+			GeistDataType(extension),
 		)
 	}
 
@@ -46,6 +47,8 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.44.0") {
 		Hinweisfenster.starten(this, karooSystem)
 		Gruppe.starten(this, karooSystem)
 		Licht.starten(this, karooSystem)
+		Geist.starten(this, karooSystem)
+		Kraftreserve.starten(this, karooSystem)
 		Radarverkehr.starten(karooSystem)
 		Radarton.starten(karooSystem)
 		Fahrtverlauf.starten(this, karooSystem)
@@ -68,6 +71,8 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.44.0") {
 			Verbindungen.fahrt(zustand)
 			Gruppe.fahrt(zustand)
 			Licht.fahrt(zustand)
+			Geist.fahrt(zustand)
+			Kraftreserve.fahrt(zustand)
 			Radarleiste.fahrt(this, zustand)
 			Fahrtverlauf.fahrt(zustand)
 			wetter.fahrt(zustand)
@@ -106,6 +111,8 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.44.0") {
 		Abbiegen.beenden()
 		Gruppe.beenden()
 		Licht.beenden()
+		Geist.beenden()
+		Kraftreserve.beenden()
 		Radarleiste.beenden()
 		Radarton.beenden()
 		Radarverkehr.beenden()

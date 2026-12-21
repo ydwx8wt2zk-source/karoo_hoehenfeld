@@ -1,7 +1,7 @@
 /*
  * Datei: FarbAnsicht.kt
- * Version: 1.6.0
- * Geändert: 20.12.2026 17:39
+ * Version: 1.7.0
+ * Geändert: 21.12.2026 08:22
  */
 package de.fulland.hoehenfeld
 
@@ -53,10 +53,13 @@ object FarbAnsicht {
 			if (abbiegen != null) {
 				setImageViewBitmap(R.id.f_hinweis, AbbiegeAnsicht.bild(context, spalte, zeile, abbiegen))
 			} else if (anstieg != null) {
-				bisOben(maler, anstieg)
+				bisOben(maler, anstieg, w.reserve)
 			} else {
 				strecke(maler, w)
 			}
+			val geist = w.geist?.takeIf { abbiegen == null && anstieg == null }
+			setViewVisibility(R.id.f_geist_reihe, if (geist == null) View.GONE else View.VISIBLE)
+			if (geist != null) geist(maler, geist)
 
 			val puls = w.puls.takeIf { it != null && it > 0 }
 			instrument(maler, w, Bereich.LEISTUNG, R.id.f_watt, R.id.f_watt_bild, R.id.f_watt_text, R.drawable.ic_bolt_filled, "W", w.watt, w.wattZonen, 0.0, nebentext(instrumente, Messfeld.WATT, "NP", w.np, w.maxWatt))
@@ -222,7 +225,7 @@ object FarbAnsicht {
 	}
 
 	// Im Anstieg steht hier, was bis zum Gipfel noch fehlt. Antippen holt Strecke und Schnitt zurück.
-	private fun RemoteViews.bisOben(maler: Maler, anstieg: Anstiegslage) = with(maler) {
+	private fun RemoteViews.bisOben(maler: Maler, anstieg: Anstiegslage, reserve: Double?) = with(maler) {
 		val stunden = (anstieg.sekunden ?: 0) >= 3600
 		val felder = listOf(
 			Triple(R.drawable.ic_mountain, "km hoch", Format.kilometer(anstieg.rest.toDouble())),
@@ -239,18 +242,50 @@ object FarbAnsicht {
 				zahl(this, wert, x + 80f, 92f, 64f, VOLL, 148f, klein = 0.7f)
 			}
 		}, Farbstil.schrift(nacht))
-		setImageViewBitmap(R.id.f_strecke_balken, bild(48f, 2f, Farbstil.grund(nacht)) {})
+		// Der Balken darunter zeigt die Kraftreserve
+		setImageViewBitmap(
+			R.id.f_strecke_balken,
+			if (reserve == null) {
+				bild(48f, 2f, Farbstil.grund(nacht)) {}
+			} else {
+				bild(480f, 14f, Farbstil.leer(nacht)) {
+					val farbe = if (reserve < 0.25) Farbstil.ROT else if (reserve < 0.5) Farbstil.ORANGE else Farbstil.gut(nacht)
+					kasten(this, 0f, 0f, 480f * reserve.toFloat(), 14f, farbe)
+				}
+			},
+		)
+	}
+
+	// Rechte Hälfte der Streckenzeile: Abstand zum Geist
+	private fun RemoteViews.geist(maler: Maler, geist: Geiststand) = with(maler) {
+		setInt(R.id.f_geist, "setBackgroundColor", GeistAnsicht.farbe(geist.lage, nacht))
+		maske(R.id.f_geist, maske(240f, 96f) {
+			symbol(this, R.drawable.ic_ghost_2, 21f, 20f, 26f, VOLL)
+			wort(this, geist.kurz, 40f, 29f, 23f, VOLL, maxBreite = 120f, lage = Paint.Align.LEFT)
+			wort(this, if (geist.lage > 0) "vor" else if (geist.lage < 0) "zurück" else "gleich", 230f, 29f, 21f, VOLL, maxBreite = 70f, lage = Paint.Align.RIGHT)
+			zahl(this, geist.zeit, 120f, 90f, 62f, VOLL, 224f, klein = 1f)
+		}, Color.WHITE)
 	}
 
 	// Große Steigung in ihrer Farbe, daneben der ganze Anstieg
 	private fun RemoteViews.berg(maler: Maler, w: SeitenWerte, anstieg: Anstiegslage, faktor: Float) {
 		val nacht = maler.nacht
-		val farbe = SeitenFarben.steigung(w.steigung) ?: Farbe(Farbstil.band(nacht), Farbstil.schrift(nacht))
+		val reserve = w.reserve?.takeIf { it < 0.25 }
+		val farbe = if (reserve != null) Farbe(Farbstil.ROT, Color.WHITE) else SeitenFarben.steigung(w.steigung) ?: Farbe(Farbstil.band(nacht), Farbstil.schrift(nacht))
 		setInt(R.id.f_berg_text, "setBackgroundColor", farbe.hintergrund)
 		maske(R.id.f_berg_text, with(maler) {
 			maske(184f, 136f) {
-				symbol(this, R.drawable.ic_percentage, 25f, 27f, 32f, VOLL)
-				zahl(this, Format.dezimal(w.steigung?.takeIf { it.isFinite() }), 92f, 116f, 92f, VOLL, 166f, klein = 0.6f)
+				if (reserve != null) {
+					// Ist die Reserve fast leer, ist sie wichtiger als die Steigung
+					symbol(this, R.drawable.ic_battery_charging, 23f, 27f, 30f, VOLL)
+					wort(this, "Reserve", 44f, 36f, 23f, VOLL, lage = Paint.Align.LEFT)
+					val zahl = (reserve * 100).roundToInt().toString()
+					zahl(this, zahl, 82f, 118f, 82f, VOLL, 120f)
+					wort(this, "%", 172f, 118f, 30f, VOLL, lage = Paint.Align.RIGHT)
+				} else {
+					symbol(this, R.drawable.ic_percentage, 25f, 27f, 32f, VOLL)
+					zahl(this, Format.dezimal(w.steigung?.takeIf { it.isFinite() }), 92f, 116f, 92f, VOLL, 166f, klein = 0.6f)
+				}
 			}
 		}, farbe.schrift)
 		setImageViewBitmap(R.id.f_berg_bild, Maler(maler.context, nacht, faktor * 0.85f).run {

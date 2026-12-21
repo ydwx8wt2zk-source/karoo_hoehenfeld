@@ -1,7 +1,7 @@
 /*
  * Datei: Abbiegen.kt
- * Version: 1.7.0
- * Geändert: 20.12.2026 17:26
+ * Version: 1.8.0
+ * Geändert: 21.12.2026 08:22
  */
 package de.fulland.hoehenfeld
 
@@ -135,7 +135,9 @@ object Abbiegen {
 
 	fun windstreifen(start: Double, laenge: Double): List<Windstueck> = rechner.windstreifen(start, laenge)
 
-	fun anstiegUmschalten() = rechner.anstiegUmschalten()
+	fun anstiegUmschalten(): Boolean = rechner.anstiegUmschalten()
+
+	fun hoehen(): List<HoehenPunkt> = rechner.hoehen()
 }
 
 class Abbiegerechner {
@@ -296,10 +298,15 @@ class Abbiegerechner {
 
 	// Antippen zeigt wieder Strecke und Schnitt, gilt nur für den laufenden Anstieg
 	@Synchronized
-	fun anstiegUmschalten() {
-		val (anstieg, _) = laufenderAnstieg() ?: return
+	// Falsch, wenn gerade kein Anstieg läuft
+	fun anstiegUmschalten(): Boolean {
+		val (anstieg, _) = laufenderAnstieg() ?: return false
 		ausgeblendet = if (ausgeblendet == anstieg.start) null else anstieg.start
+		return true
 	}
+
+	@Synchronized
+	fun hoehen(): List<HoehenPunkt> = hoehen
 
 	@Synchronized
 	fun restAnstieg(): Double? = laufenderAnstieg()?.let { (anstieg, position) -> anstieg.ende - position }
