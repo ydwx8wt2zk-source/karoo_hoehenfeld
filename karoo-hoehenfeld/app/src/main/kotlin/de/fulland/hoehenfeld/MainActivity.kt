@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.34.0
- * Geändert: 22.12.2026 06:18
+ * Version: 1.35.0
+ * Geändert: 22.12.2026 06:57
  */
 package de.fulland.hoehenfeld
 
@@ -519,6 +519,7 @@ class MainActivity : Activity() {
 		if (stand.zustand == Variazustand.VERBUNDEN) {
 			teile += Triple(getString(R.string.varia_licht_an), -1) { VariaDirekt.licht(true) }
 			teile += Triple(getString(R.string.varia_licht_aus), -1) { VariaDirekt.licht(false) }
+			for (nr in 1..4) teile += Triple(getString(R.string.varia_versuch, nr), -1) { VariaDirekt.lichtVersuch(nr) }
 		}
 		if (stand.zustand != Variazustand.SUCHT) teile += Triple(getString(R.string.varia_suchen), R.color.hinweis_trinken, VariaDirekt::suchen)
 		if (stand.nummer != null && stand.zustand != Variazustand.SUCHT) teile += Triple(getString(R.string.varia_vergessen), -1, VariaDirekt::vergessen)

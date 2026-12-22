@@ -1,7 +1,7 @@
 /*
  * Datei: Varia.kt
- * Version: 1.6.0
- * Geändert: 22.12.2026 06:37
+ * Version: 1.7.0
+ * Geändert: 22.12.2026 06:57
  */
 package de.fulland.hoehenfeld
 
@@ -398,6 +398,41 @@ object VariaDirekt {
 
 	@Volatile
 	private var sendeart_ = -1
+
+	// Versuchsreihe: verschiedene Wege, das Licht auszuschalten. Welcher wirkt, zeigt das Licht selbst.
+	fun lichtVersuch(nr: Int) {
+		val kanal = lichtkanal ?: return
+		lichtArbeiter.execute {
+			try {
+				val nummer = context?.let(Einstellungen::varia) ?: return@execute
+				val sendeart = if (sendeart_ > 0) sendeart_ else try {
+					kanal.requestChannelId().channelId.transmissionType.also { sendeart_ = it }
+				} catch (e: Exception) {
+					0
+				}
+				folge = (folge + 1) and 0xFF
+				val daten = when (nr) {
+					// Alle Lichter, jeder Lichttyp
+					1 -> byteArrayOf(34, 0, 0xF8.toByte(), folge.toByte(), CONTROLLER, 0, 1, 0xFF.toByte())
+					// Anmelden und dabei ausschalten, ohne Nebenlichter
+					2 -> byteArrayOf(33, 1, 0, CONTROLLER, ((lichtTyp shl 5) or (1 shl 3)).toByte(), (nummer and 0xFF).toByte(), ((nummer shr 8) and 0xFF).toByte(), sendeart.toByte())
+					// Anmelden und dabei ausschalten, ein Nebenlicht
+					3 -> byteArrayOf(33, 1, 1, CONTROLLER, ((lichtTyp shl 5) or (1 shl 3)).toByte(), (nummer and 0xFF).toByte(), ((nummer shr 8) and 0xFF).toByte(), sendeart.toByte())
+					// Als Rundsendung statt mit Quittung
+					else -> byteArrayOf(34, 0, 0xF8.toByte(), folge.toByte(), CONTROLLER, 0, 1, 0xFF.toByte())
+				}
+				val ergebnis = if (nr == 4) {
+					kanal.setBroadcastData(daten)
+					"rundgesendet"
+				} else {
+					senden(kanal, daten)
+				}
+				befehl = "Versuch $nr: ${daten.joinToString(" ") { "%02X".format(it.toInt() and 0xFF) }} $ergebnis"
+			} catch (e: Exception) {
+				fehler = "Licht: ${e.javaClass.simpleName} ${e.message ?: ""}".trim()
+			}
+		}
+	}
 
 	@Volatile
 	private var befehl = "keiner"
