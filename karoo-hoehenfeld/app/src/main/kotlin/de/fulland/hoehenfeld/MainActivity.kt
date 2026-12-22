@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.35.0
- * Geändert: 22.12.2026 06:57
+ * Version: 1.36.0
+ * Geändert: 22.12.2026 07:16
  */
 package de.fulland.hoehenfeld
 
@@ -477,6 +477,11 @@ class MainActivity : Activity() {
 	// Testbereich „Varia direkt“: neu gebaut nur, wenn sich etwas geändert hat, damit Tipps nicht verloren gehen
 	private var variaZuletzt = ""
 
+	override fun onRequestPermissionsResult(nummer: Int, rechte: Array<out String>, ergebnis: IntArray) {
+		super.onRequestPermissionsResult(nummer, rechte, ergebnis)
+		if (nummer == 7 && ergebnis.firstOrNull() == android.content.pm.PackageManager.PERMISSION_GRANTED) VariaBle.starten(this)
+	}
+
 	private fun variaAnzeigen() {
 		val bereich = findViewById<LinearLayout>(R.id.varia_bereich) ?: return
 		val stand = VariaDirekt.stand()
@@ -521,6 +526,16 @@ class MainActivity : Activity() {
 			teile += Triple(getString(R.string.varia_licht_aus), -1) { VariaDirekt.licht(false) }
 			for (nr in 1..4) teile += Triple(getString(R.string.varia_versuch, nr), -1) { VariaDirekt.lichtVersuch(nr) }
 		}
+		// Bluetooth-Test: funkt das Varia bei ausgeschaltetem Licht noch per Bluetooth?
+		teile += Triple(getString(R.string.varia_ble), -1) {
+			// Ohne Standortfreigabe liefert Android keine Suchergebnisse
+			if (checkSelfPermission(android.Manifest.permission.ACCESS_FINE_LOCATION) != android.content.pm.PackageManager.PERMISSION_GRANTED) {
+				requestPermissions(arrayOf(android.Manifest.permission.ACCESS_FINE_LOCATION), 7)
+			} else {
+				VariaBle.starten(this)
+			}
+		}
+		if (VariaBle.bericht.isNotEmpty()) teile += Triple(VariaBle.bericht, 0, null)
 		if (stand.zustand != Variazustand.SUCHT) teile += Triple(getString(R.string.varia_suchen), R.color.hinweis_trinken, VariaDirekt::suchen)
 		if (stand.nummer != null && stand.zustand != Variazustand.SUCHT) teile += Triple(getString(R.string.varia_vergessen), -1, VariaDirekt::vergessen)
 		if (stand.zustand != Variazustand.AUS) teile += Triple(stand.diagnose, 0, null)
