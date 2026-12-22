@@ -1,7 +1,7 @@
 /*
  * Datei: Varia.kt
- * Version: 1.4.0
- * Geändert: 21.12.2026 23:17
+ * Version: 1.5.0
+ * Geändert: 22.12.2026 06:29
  */
 package de.fulland.hoehenfeld
 
@@ -450,7 +450,8 @@ object VariaDirekt {
 			kanal.assign(ChannelType.BIDIRECTIONAL_SLAVE)
 			kanal.setRfFrequency(RF)
 			kanal.setPeriod(PERIODE)
-			kanal.setSearchTimeout(LowPrioritySearchTimeout.MAX, HighPrioritySearchTimeout.MAX)
+			// Nur im Hintergrund suchen: eine Suche mit Vorrang stört den Empfang des Radars, solange das Licht nicht sendet
+			kanal.setSearchTimeout(LowPrioritySearchTimeout.MAX, HighPrioritySearchTimeout.DISABLED)
 			kanal.setChannelId(ChannelId(nummer, LICHT, 0))
 			kanal.open()
 			lichtkanal = kanal
