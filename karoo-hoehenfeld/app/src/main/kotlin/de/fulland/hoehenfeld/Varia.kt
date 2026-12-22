@@ -1,7 +1,7 @@
 /*
  * Datei: Varia.kt
- * Version: 1.7.0
- * Geändert: 22.12.2026 06:57
+ * Version: 1.8.0
+ * Geändert: 22.12.2026 08:33
  */
 package de.fulland.hoehenfeld
 
@@ -275,7 +275,7 @@ object VariaDirekt {
 		val nummer = context?.let { Einstellungen.varia(it) }
 		val jetzt = System.currentTimeMillis()
 		val aktuell = if (zustand == Variazustand.VERBUNDEN && jetzt - letzte > 3_000) Variazustand.VERBINDET else zustand
-		val diagnose = "Suchkanäle ${suchkanaele.keys.sorted()} · Radarkanal ${if (radarkanal != null) "offen" else "zu"} · Licht ${if (lichtBereit()) (if (lichtAn) "an" else "aus") else if (lichtkanal != null) "sucht" else "zu"} · Lichtnummer $lichtIndex · Lichttyp $lichtTyp · Lichtseiten ${lichtSeiten.toSortedMap().values.joinToString(" | ")} · Modus $lichtModus · Befehl $befehl · zuletzt gesteuert von ${if (bestaetigt == 0xFF) "niemand" else "$bestaetigt"} (App ${CONTROLLER.toInt() and 0xFF}) · Verbinden $verbindenGesendet× · Funk zugestellt $zugestellt, nicht $nichtZugestellt · Sendeart $sendeart_ · Nachrichten $nachrichten (" +
+		val diagnose = "Suchkanäle ${suchkanaele.keys.sorted()} · Radarkanal ${if (radarkanal != null) "offen" else "zu"} · Licht ${if (lichtBereit()) (if (lichtAn) "an" else "aus") else if (lichtkanal != null) "sucht" else "zu"} · Lichtnummer $lichtIndex · Auto-Anmeldung ${autoAnmeldungen}× ab ${autoErste} s${if (verbundenNach >= 0) " · verbunden nach $verbundenNach s" else ""} · Lichttyp $lichtTyp · Lichtseiten ${lichtSeiten.toSortedMap().values.joinToString(" | ")} · Modus $lichtModus · Befehl $befehl · zuletzt gesteuert von ${if (bestaetigt == 0xFF) "niemand" else "$bestaetigt"} (App ${CONTROLLER.toInt() and 0xFF}) · Verbinden $verbindenGesendet× · Funk zugestellt $zugestellt, nicht $nichtZugestellt · Sendeart $sendeart_ · Nachrichten $nachrichten (" +
 			arten.entries.sortedBy { it.key }.joinToString(", ") { "${it.key} ${it.value}" } + ") · mit Kennung $mitZusatz" +
 			(if (zuletztId.isNotEmpty()) " · Kennung $zuletztId" else "") + (if (zuletztSeite.isNotEmpty()) " · Seite $zuletztSeite" else "") +
 			(if (ereignis.isNotEmpty()) " · $ereignis" else "") + (if (fehler.isNotEmpty()) " · Fehler: $fehler" else "")
@@ -388,6 +388,24 @@ object VariaDirekt {
 	private val lichtSeiten = ConcurrentHashMap<Int, String>()
 
 	@Volatile
+	private var lichtErsterEmpfang = 0L
+
+	@Volatile
+	private var lichtLetzterEmpfang = 0L
+
+	@Volatile
+	private var autoZuletzt = 0L
+
+	@Volatile
+	private var autoAnmeldungen = 0
+
+	@Volatile
+	private var autoErste = -1L
+
+	@Volatile
+	private var verbundenNach = -1L
+
+	@Volatile
 	private var letzterBefehl = 0L
 
 	@Volatile
@@ -480,6 +498,23 @@ object VariaDirekt {
 						lichtArbeiter.execute { lichtkanal?.let { k -> senden(k, Lichtbefehle.anfrage(lichtIndex, 18)) } }
 					}
 					if (lichtModus != 0) leuchtModus = lichtModus
+					// Wie ein Garmin-Tacho: sofort anmelden, sobald das Licht unverbunden auftaucht.
+					// Vermutlich nimmt das Varia die Anmeldung nur kurz nach dem Einschalten an.
+					if (jetzt - lichtLetzterEmpfang > 15_000) {
+						lichtErsterEmpfang = jetzt
+						autoAnmeldungen = 0
+						autoErste = -1L
+					}
+					lichtLetzterEmpfang = jetzt
+					if (lichtIndex == 0 && autoAnmeldungen < 8 && jetzt - autoZuletzt > 2_500) {
+						autoZuletzt = jetzt
+						autoAnmeldungen++
+						if (autoErste < 0) autoErste = (jetzt - lichtErsterEmpfang) / 1000
+						val sendeart = if (sendeart_ > 0) sendeart_ else 0x85
+						val nummer = context?.let(Einstellungen::varia)
+						if (nummer != null) lichtArbeiter.execute { lichtkanal?.let { k -> senden(k, Lichtbefehle.verbinden(lichtTyp, nummer, sendeart, CONTROLLER)) } }
+					}
+					if (lichtIndex != 0 && verbundenNach < 0) verbundenNach = (jetzt - lichtErsterEmpfang) / 1000
 				}
 
 				override fun onChannelDeath() {
