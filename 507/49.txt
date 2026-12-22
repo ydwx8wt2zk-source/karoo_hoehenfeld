@@ -1,0 +1,56 @@
+B|50.71354|9.95758|Pappert|
+B|50.71455|9.95619|Backhaus Nahrstedt|Mo-Fr 07:00-19:00; Sa,Su 07:00-17:00
+B|50.71538|9.95007|Faber|Tu-Fr 07:00-12:00,13:30-17:00; Sa 06:30-10:30; Mo off
+B|50.71624|9.89865|Pappert|Mo-Fr 06:00-18:00; Sa 06:00-16:00; PH,Su 07:00-17:00
+B|50.73808|9.85888|Bäckerei Kircher|
+B|50.78274|9.91696||
+C|50.71543|9.95006|Cafe Faber|
+C|50.71602|9.95604|Perilli Eis|Mo-Sa 10:00-21:00; Su 11:00-21:00
+C|50.73812|9.85598|Kaffeestübchen|
+C|50.75492|9.81823|Imkerei Keidel|Th,Fr 14:00-18:00; Sa 11:00-18:00; Su 14:00-18:00
+C|50.78316|9.91724|Ungefrorens Höfchen|
+F|50.70051|9.99150||
+F|50.70508|9.80160|Friedhof Kirchhasel|
+F|50.70623|9.92716|Gemeindefriedhof|
+F|50.70661|9.94542|Jüdischer Friedhof|
+F|50.71140|9.94861||
+F|50.72072|9.89972||
+F|50.73287|9.96539||
+F|50.73359|9.80429|Friedhof Malges|
+F|50.73689|9.91617|Friedhof Grüsselbach|
+F|50.73748|9.85680|Friedhof Großentaft|
+F|50.75249|9.81870|Friedhof Leibolz|
+F|50.75441|9.98898|Gemeindefriedhof|
+F|50.75552|9.95605|Maria Geburt|
+F|50.75839|9.89190|Friedhof Treischfeld|
+F|50.76151|9.93153||
+F|50.76454|9.89655||
+F|50.76471|9.89636|Wehrfriedhof|
+F|50.76762|9.87476||
+F|50.77065|9.87668|Friedhof Unterufhausen|
+F|50.77444|9.85847|Friedhof Ufhausen|
+F|50.78277|9.92459|Jüdischer Friedhof Mansbach|
+F|50.78314|9.81105|Friedhof Wölf|
+F|50.78493|9.90704||
+F|50.78567|9.89265|Friedhof Soislieden|
+F|50.79677|9.82692|Friedhof Unterweisenborn|
+F|50.79898|9.96662|Friedhof Pferdsdorf|
+M|50.71345|9.95778|Rewe Silke Kirsch|Mo-Fr 07:00-22:00; Sa 07:00-20:00; Su,PH off
+M|50.71361|9.94931|Regina's Lädchen|Mo-Fr 07:00-17:00; Sa,Su off
+M|50.71474|9.95599|tegut|Mo-Sa 07:00-20:00; Su,PH off
+M|50.71648|9.89902|Yobsti|24/7
+M|50.72147|9.95784|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|50.75781|9.80603|REWE Markt Braehler oHG|Mo-Sa 07:00-21:00
+M|50.75824|9.80809|Aldi|Mo-Sa 07:00-20:00; PH off
+M|50.78474|9.91304|Tante Enso|24/7
+T|50.71340|9.94977||
+T|50.71416|9.90343||
+T|50.71867|9.89712||
+T|50.72358|9.93193||
+T|50.73811|9.86050||
+T|50.75892|9.98804||
+T|50.76436|9.89642||
+T|50.76731|9.85192||
+T|50.77638|9.80794||
+T|50.77645|9.80852||
+T|50.79585|9.97197||

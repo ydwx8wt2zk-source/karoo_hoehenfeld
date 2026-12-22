@@ -1,0 +1,252 @@
+B|50.60194|5.78621|Boulangerie Lejeune|Sa-Mo 06:30-17:30; Th,Fr 06:30-18:00; Tu,We off
+B|50.60196|5.68567|La Pomme de pain|
+B|50.60257|5.63039|Boulangerie Jolet|
+B|50.60714|5.61490|Le Fournil de Michel|
+B|50.60827|5.71437||
+B|50.61037|5.66280||
+B|50.61069|5.61552|Raphaël Thonon|Mo,Tu,Th-Sa 07:00-18:00; We off; Su 07:00-14:00
+B|50.61115|5.60043|Michel/Louis|We-Su 06:30-17:00
+B|50.61143|5.74797|La Pat'isserier|
+B|50.61155|5.66932|Dany Viellevoye|
+B|50.61176|5.61529|Chez Blanche|Tu-Sa 07:00-18:00; Mo off; Su 07:00-16:00
+B|50.61178|5.74873|Boulangerie Titi & Meme|
+B|50.61271|5.74672|Boulangerie La Boite à Pains|Fr 06:30-18:00; Sa 06:30-17:00; Su 06:30-16:00; Mo-Th off
+B|50.61312|5.68187|La Gourmandine|
+B|50.61374|5.61666|Les Délices d'Orient|closed
+B|50.61449|5.68190|Boulangerie C&V Jolet|
+B|50.61449|5.68305|Chez Blanche|
+B|50.61450|5.68419|Dany Viellevoye|
+B|50.61464|5.68734|Point Chaud|Mo-Su 05:30-17:30; 2026 Dec 24,2026 Dec 31 05:30-17:00; 2026 Dec 25 07:00-16:00; 2027 Jan 01 off
+B|50.61924|5.60339|La fleur des blés|Mo, Tu, Th-Sa 07:00-15:00; Su 07:00-14:00
+B|50.61994|5.61803||
+B|50.62287|5.65572|Proumen Didier|
+B|50.62324|5.65120|C&V Jolet|
+B|50.62612|5.60417|La gourmandine|We-Sa 07:00-17:00; Su 07:30-13:00
+B|50.62821|5.62508|Boulangerie Wechseler|Mo,Th,Fr 07:00-18:00; Sa 07:00-17:30; Su 07:00-16:30
+B|50.62879|5.60322|Vercheval|Tu-Fr 06:30-18:00; Sa 06:30-17:30
+B|50.63004|5.69751|De Noël|
+B|50.63022|5.62426|Louise|Mo-Sa 07:30-19:00
+B|50.63101|5.73499|Veronique Reip|
+B|50.63239|5.73457|Riga chaud|
+B|50.63287|5.74042|Boulangerie Louise|Mo-Sa 07:30-19:00; Su 07:30-12:00
+B|50.63339|5.73363|Boulangerie-Pâtisserie Arts & fils|
+B|50.63728|5.60336|Croissant Doré|Mo-Fr 07:00-18:00; Sa 07:00-16:00; Su off
+B|50.63850|5.67573|La Briocherie|
+B|50.63878|5.79146|George/Michèle|Tu-Su 10:00-18:00; Th 13:00-18:00; Sa 10:00-17:00; Su off; Mo off
+B|50.63912|5.78264|Point Chaud|Mo-Su 05:30-18:00; 2026 Dec 24,2026 Dec 31 05:30-17:00; 2026 Dec 25 07:30-16:30; 2027 Jan 01 off
+B|50.63952|5.79419|Remacle|
+B|50.64494|5.62482|Aux délices d'Anaïs|Tu-Fr 06:00-17:00; Sa 07:00-16:00; Su 07:00-14:00
+B|50.64745|5.60775|André Destiné|
+B|50.64861|5.62460|Point Chaud|Mo-Fr 05:30-17:30; Sa-Su 05:30-17:00; 2026 Dec 24,2026 Dec 31 05:30-17:00; 2026 Dec 25 07:30-16:00; 2027 Jan 01 off
+B|50.65079|5.70653|La p'tite fournée|
+B|50.65289|5.68299||
+B|50.65504|5.60565|Les délices de Charlie|
+B|50.65591|5.67561|Boulangerie Simple et Bon|
+B|50.66168|5.62367|L'amie de pain|
+B|50.66559|5.63106|Point Chaud|Mo-Sa 05:30-18:00; Su 07:00-15:00; 2026 Dec 24,2026 Dec 31 05:30-17:00; 2026 Dec 25 07:30-15:00; 2027 Jan 01 off
+B|50.66618|5.61870|Boulangerie Ghysens|
+B|50.67028|5.63908|PELZER par Benjamin|
+B|50.67472|5.63109|Feytongs Olivier|
+B|50.67619|5.63469|Chez Blanche|Tu-Sa 07:00-18:00, Su 07:00-17:00
+B|50.67992|5.64122|Point Chaud|Mo-Su 05:30-17:00; 2026 Dec 24 05:30-16:00; 2026 Dec 25 07:30-15:00; 2026 Dec 31 05:30-16:30; 2027 Jan 01 off
+B|50.69256|5.69894|La Boulangerie|
+B|50.69949|5.65466|Smiling Baker|
+C|50.60078|5.63257|Pirnay|Mo-Su 14:00-22:00
+C|50.61021|5.61691|Le Sinatra|
+C|50.61162|5.61607|La Croissanterie|
+C|50.61178|5.61542|La glacerie Chênée|
+C|50.61424|5.68275|Saint Laurent|
+C|50.61460|5.67840|La Galéasse|
+C|50.61472|5.68102|Sonrisa Café|
+C|50.61975|5.61831|Au Bon Coin|
+C|50.62366|5.62050|Campolini|"dépend de la météo et de la quantité de clients"
+C|50.63069|5.60781|Le Bertina|Su-Th 10:30-22:00; Fr,Sa 10:00-23:30
+C|50.63154|5.73593|Taverne - La renaissance|
+C|50.63314|5.60463|Le Ballon|Su-Th 07:00-22:00, Fr,Sa 07:00-01:00
+C|50.63516|5.64093||
+C|50.63777|5.67720|Glacier Kohlen|
+C|50.64247|5.79130|Quai des Champs|
+C|50.64632|5.60302|Café le Parc|
+C|50.65989|5.65246|Le cercle Saint Roch|
+C|50.66575|5.61627|Glacier Diamante|
+C|50.66597|5.63013|Brunch|
+C|50.66735|5.69309|Le nicoli|
+C|50.67028|5.65811||
+C|50.67084|5.65663|Le Bistrot|
+C|50.67635|5.63379|Le Bar du Coin|
+C|50.69956|5.68971|Ô bois de la julienne|
+F|50.60010|5.66531||
+F|50.60392|5.77520|Cimetière de Xhendelesse|
+F|50.60615|5.63817|Cimetières de Vaux II, III et IV|
+F|50.60643|5.66675|Cimetière de Romsée|
+F|50.60928|5.60364|Cimetière d'Angleur-Diguette|
+F|50.60965|5.71625||
+F|50.61176|5.75385||
+F|50.61324|5.62077|Cimetière de Chênée-centre|
+F|50.61709|5.62460|Cimetière de Chênée-Sart-Moray|
+F|50.61866|5.68709|Cimetière de Fléron|
+F|50.61913|5.74429|Cimetière de Fond Leroy|
+F|50.61942|5.66690||
+F|50.62137|5.60740|Cimetière de Grivegnée-Centre|
+F|50.62307|5.79741|Cimetière des Bruyères|
+F|50.62452|5.65143||
+F|50.62731|5.63045|Cimetière de Grivegnée-Église|
+F|50.62764|5.74138|Cimetière de Fécher|
+F|50.62892|5.77322||
+F|50.63160|5.61065||
+F|50.63215|5.61283|Pelouse d'honneur des armées alliées|
+F|50.63254|5.62687|Cimetière de Grivegnée-Servais-Malaise|
+F|50.63305|5.60154||
+F|50.63373|5.69865||
+F|50.63395|5.61078|Cimetière de Robermont|
+F|50.63435|5.62035|Cimetière de Bure|
+F|50.63565|5.60649|Cimetière de Bressoux|
+F|50.63578|5.78620||
+F|50.63660|5.66879||
+F|50.64010|5.61895|Cimetière de Jupille-Bruyères|
+F|50.64203|5.70765|Cimetière d'Évegnée|
+F|50.64275|5.65855||
+F|50.64429|5.66571||
+F|50.64550|5.73260|Cimetière de Melen|
+F|50.64569|5.71726||
+F|50.64664|5.73656||
+F|50.64730|5.63305|Cimetière de Jupille-Saint-Amand|
+F|50.64917|5.70462|Cimetière de Tignée|
+F|50.65037|5.72920||
+F|50.65351|5.68262|Cimetière de Saive|
+F|50.65775|5.65416|Cimetière de Wandre-Souverain|
+F|50.65800|5.71262|Cimetière de Heuseux|
+F|50.66176|5.76246||
+F|50.66192|5.61921|Cimetière de Foxhalle|
+F|50.66393|5.66176|Cimetière de Wandre-Xhavée|
+F|50.66854|5.66168|Cimetière de Wandre-Centre|
+F|50.66866|5.69673|Cimetière de Barchon|
+F|50.67046|5.64050|Cimetière de Licourt|
+F|50.67061|5.72938||
+F|50.67115|5.66885|Cimetière de Wandre-Rabosée|
+F|50.67131|5.66700|Cimetière militaire belge de Rabosée 14-18|
+F|50.67431|5.71311||
+F|50.67798|5.66957||
+F|50.67827|5.69291||
+F|50.67911|5.69347||
+F|50.68007|5.74483||
+F|50.68100|5.61770|Cimetière de Rhées|
+F|50.68206|5.74369||
+F|50.68322|5.68400|Cimetière de Cheratte-Haut|
+F|50.68633|5.77169|Cimetière de Julémont|
+F|50.69519|5.75355||
+F|50.69579|5.68777||
+F|50.69628|5.70068||
+F|50.69775|5.65269||
+M|50.60085|5.63245|Chander superette|Mo-Sa 14:00-21:00; Su 12:00-21:00
+M|50.60147|5.63174|Selma day shop|
+M|50.60712|5.61203|Colruyt|Mo-Sa 08:00-20:00; Fr 08:00-21:00
+M|50.60729|5.62944|Comarché|Mo 12:30-19:30; Tu-Sa 08:00-19:30; Su 08:00-12:30; PH off
+M|50.60729|5.62944|Spar|Mo 12:30-19:30; Tu-Sa 08:00-19:30; Su 08:00-12:30
+M|50.60776|5.61219|Librairie Vidéo Night Lespagnard|
+M|50.60834|5.61415|Night&day|
+M|50.61087|5.61519|Librairie du Gravier|
+M|50.61091|5.60010|Super express angleur|
+M|50.61300|5.61445|Chez Lucienne|Tu-Sa 09:30-18:30
+M|50.61367|5.68786|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00; Su,PH off
+M|50.61392|5.61495|City Express|
+M|50.61406|5.68910|Proxy Delhaize|Mo 13:00-19:00; Tu-Sa 08:30-19:00; Su 08:30-12:30
+M|50.61478|5.61608|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00
+M|50.61483|5.61020|La Mariuta|Mo-Fr 09:00-14:30,16:00-20:00; Sa 09:00-19:00; Su 09:00-13:00
+M|50.61576|5.69521|Carrefour|Mo-Sa 08:30-20:00; Fr 08:30-21:00
+M|50.61653|5.67282|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.61722|5.67165|ALDI|Mo-Sa 08:30-19:00
+M|50.61872|5.60396|Serdar Market|Mo-Su 08:00-20:00
+M|50.61884|5.60441|B-Local|Mo,Tu,Th,Fr 08:45-15:00,16:00-19:00; We 08:45-12:00,13:00-19:00; Sa 09:00-17:00
+M|50.61992|5.61704|Chez Nols|
+M|50.62074|5.65652|Intermarché|
+M|50.62257|5.62195|Salade de Fruits|
+M|50.62290|5.60769|Belami shop|Mo-Su 10:00-00:00
+M|50.62381|5.65250||
+M|50.62541|5.64609||
+M|50.62646|5.63884|Louis Delhaize|Mo-Su,PH 06:00-20:00
+M|50.62776|5.72565|Pepinster primeur|
+M|50.62791|5.62086|Extra|
+M|50.62830|5.62102|Carrefour Market|Mo-Sa 08:00-19:00, Su 08:00-13:00
+M|50.62869|5.60358|Haddah Joseph|Tu-Sa 09:00-18:00
+M|50.62924|5.62452|King Market|Tu-Su 08:30-19:00
+M|50.62957|5.62332|Delhaize|Mo-Sa 08:00-20:00; Su,PH 08:00-18:00
+M|50.62962|5.60423|Eurospar|Tu-Sa 08:00-20:00; Mo 12:30-20:00; PH,Su 08:00-12:30
+M|50.62978|5.62452|Gul|Mo-Su 08:00-19:00
+M|50.62980|5.62504|ALDI|Mo-Sa 08:30-19:00
+M|50.62991|5.62449|Cash Express|Mo-Sa 10:00-18:00
+M|50.63000|5.61819|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00; Su off
+M|50.63064|5.60808|ASK Express|
+M|50.63204|5.74018|Carrefour Market|
+M|50.63229|5.73461|La bonbonnière|
+M|50.63255|5.73721|AD Delhaize|Mo 13:00-19:00; Tu-Sa 08:30-19:00; Su 08:30-13:00
+M|50.63273|5.73785|ALDI|
+M|50.63348|5.74011|Vibio|Mo-Sa 09:00-19:00
+M|50.63356|5.74084|Lidl|
+M|50.63652|5.60245|Navneet Scri|Tu-Su 18:00-24:00
+M|50.63697|5.77562|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.63701|5.60280|L'Agora|Tu-Sa 09:00-18:00
+M|50.63704|5.76997|Oh! Bio & Terroir|Tu-Sa 10:00-18:00
+M|50.63791|5.60058|Ronak shop|Mo-Su 15:00-03:00
+M|50.63791|5.67662|Spar|
+M|50.63996|5.78363|Delhaize|
+M|50.64057|5.79456|Magasin Bio + GAC|
+M|50.64160|5.63226|Delhaize|
+M|50.64194|5.60064|Lidl|
+M|50.64458|5.79742|Intermarché|
+M|50.64478|5.60625|Ezel Fresh|
+M|50.64553|5.63576|Lideur|Sa-Th 08:00-20:00; Fr 08:00-12:30,15:00-20:00
+M|50.64585|5.63466||
+M|50.64701|5.60299|Taaj|
+M|50.64803|5.63341|Mini Shop|
+M|50.64906|5.62363|Liège Cash|
+M|50.64991|5.61247|Sligro|
+M|50.65493|5.71073|Shell Select|
+M|50.65569|5.61721|Intermarché|Mo-Sa 08:30-20:00; Su 08:30-19:00
+M|50.65649|5.61515|Euro Italia|
+M|50.65938|5.65280||
+M|50.65953|5.65261||
+M|50.65955|5.62941|Colruyt|Mo-Sa 08:00-20:00; Fr 08:00-21:00
+M|50.66048|5.69562|Lidl|
+M|50.66064|5.69427|Delhaize|
+M|50.66083|5.63079|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00
+M|50.66103|5.62581|FRA VINO E PASTA|Tu-Fr 09:00-18:00, Sa 10:00-18:00
+M|50.66354|5.63537|ALDI|Mo-Sa 08:30-19:00
+M|50.66411|5.69193|Carrefour Market|Mo 13:00-19:30; Tu-Sa 08:30-19:30; Fr 08:30-20:00; Su 09:00-13:00
+M|50.66594|5.65749|ALDI|
+M|50.66622|5.63010|Proxy Delhaize|Mo-Sa 07:30-19:00; Su 09:00-18:00
+M|50.66999|5.60856|Le César|
+M|50.67096|5.61786|Carrefour|Mo 12:00-19:00; Tu-Sa 08:30-19:00; Su 09:00-12:00
+M|50.67379|5.63004|Jashan Shop|
+M|50.67496|5.64033|Delhaize Shop & Go|
+M|50.67711|5.63279|Ozkim|
+M|50.67818|5.62087|Spar|Mo-Sa 08:00-19:00; Su 08:00-13:30
+M|50.67928|5.69571|Louis Delhaize|
+M|50.68051|5.64190|Cash Italia|
+M|50.68059|5.60009|Louis Delhaize Milmort|
+M|50.68293|5.66752|Umut Market|
+M|50.68592|5.64777|Carrefour|Mo-Sa 08:30-20:00; Fr 08:30-21:00
+M|50.68671|5.64192|Delhaize|Mo-Sa 08:00-20:00; Fr 08:00-21:00
+M|50.68908|5.64455|Aldi|Mo-Sa 08:30-19:00
+M|50.69065|5.64603|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00; Su,PH off
+M|50.69384|5.62805|Station Piron|Mo-Fr 05:30-21:30; Sa 08:00-21:00; Su 09:00-18:00
+M|50.69598|5.62656|Delhaize Shop & Go|
+M|50.69749|5.65272|Night shop|
+T|50.61079|5.73409||
+T|50.61241|5.73396||
+T|50.61283|5.73660||
+T|50.63165|5.73221|Chemical toilets|
+T|50.64231|5.79107||
+T|50.65477|5.71037||
+T|50.68110|5.61936||
+T|50.68662|5.64743|Carrefour 35 c|
+T|50.68674|5.72265||
+W|50.60041|5.63306||
+W|50.62189|5.60743||24/7
+W|50.63158|5.61264||
+W|50.63414|5.60980||24/7
+W|50.63531|5.60632||24/7
+W|50.63616|5.60478||08:30-16:30
+W|50.64238|5.79080||
+W|50.65472|5.60395|Borne à boire - Morinval|
+W|50.69552|5.64403||

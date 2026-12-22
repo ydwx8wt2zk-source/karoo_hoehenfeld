@@ -1,0 +1,95 @@
+B|51.90725|9.25145|Bäckerei + Lebensmittel Wieneke|
+B|51.91293|9.28800|Bäckerei Marx|
+B|51.96024|9.24834|Bäckerei Engel|Mo-Sa 07:00-19:00; Su 07:30-11:00
+B|51.96628|9.23400|Bäckerei Engel|
+B|51.96673|9.25735|Krome|
+B|51.96893|9.35328|Hillert|Mo-Fr 07:00-10:00; Sa 07:00-11:00; PH,Su 07:30-10:00
+B|51.97827|9.26584|Bäckerei Engel|Mo-Fr 05:30-17:00; Sa 05:30-14:00; Su,PH 07:30-12:00
+B|51.97944|9.28447|Edeka backen & mehr|
+B|51.98372|9.37235|Steinofenbäckerei Kratsch|Sa 07:00-16:00
+B|51.98409|9.24130|Engel|Mo-Sa 07:00-22:00; Su 07:30-11:00
+B|51.98444|9.26116|Fröbich|
+B|51.98515|9.25992|Café und Bäckerei Engel|Mo-Fr 07:00-18:00; Sa 07:00-17:00; Su 07:30-17:00
+B|51.98543|9.25852|Schäfer's|Mo-Fr 07:00-18:00; Sa,Su,PH 07:00-17:00
+B|51.98583|9.25614|Fröbrich|Mo-Fr 08:00-18:00; Sa 08:00-15:00
+B|51.98710|9.23058|Engelke|
+C|51.91227|9.28811||
+C|51.91980|9.33898|Café Landlust|Sa, Su 14:00-18:00
+C|51.95418|9.24476|PS Café bei Ana|
+C|51.95760|9.24389|Ankerplatz|
+C|51.95854|9.24618|Café Kinkerlitzken|
+C|51.95936|9.25059|Café Tender|Mo-Tu off; We - Sa 09:00-22:00; Su 09:00-21:00
+C|51.95983|9.24821|Cafe Berlage|
+C|51.95996|9.24764|Eiscafe Dolomiti|
+C|51.96443|9.22427|Hotel Kempenhof|
+C|51.98065|9.25005|Pool Bar 13|
+C|51.98390|9.24837|Knopfbock im Schloss|
+C|51.98439|9.25410|Café Schneidewind|Mo-Su 09:00-18:00
+C|51.98487|9.24022|Eis Café Calvi|Mo-Sa 10:00-22:00; Su,PH 11:00-22:00
+C|51.98510|9.25786|Eis-Cafe Dolomiti|Mo-Su 13:00-18:00
+C|51.98512|9.26099|Wohnzimmer Café und Restaurant|Tu-Su 09:00-15:00
+C|51.98521|9.25416|Luna|
+C|51.98541|9.26020|Café Zeitlos|
+C|51.98547|9.24805|Teehaus im Kurpark|Fr-Su 14:00-17:30
+C|51.98574|9.25965|Café/Bistro Clichy|
+C|51.98594|9.25573|Otello|
+C|51.98601|9.25489|Eiscafé Venezia|Mo-Su 10:00-18:00; Th off
+C|51.98650|9.25416|Café|Mo-Su 11:00-18:00+
+C|51.98775|9.24964|Stephan's|
+C|51.99027|9.25584|Schröders Eventgastronomie|
+F|51.90629|9.24895|Friedhof Elbrinxen|
+F|51.90702|9.25043|Jüdischer Friedhof|
+F|51.90804|9.31145||
+F|51.91303|9.29194||
+F|51.91534|9.34486||
+F|51.94425|9.32467||
+F|51.95109|9.34690||
+F|51.95201|9.29736||
+F|51.95269|9.24570||
+F|51.95830|9.25356|Jüdischer Friedhof|
+F|51.95968|9.30228||
+F|51.96275|9.33228||
+F|51.96626|9.36206||
+F|51.98320|9.37295|Friedhof Lüntorf|
+F|51.98443|9.29345||
+F|51.98556|9.26649|Friedhof an der Lortzingstraße|
+F|51.98714|9.31388||
+F|51.98964|9.22609|Stadtfriedhof Bad Pyrmont|
+F|51.98990|9.25321|Jüdischer Friedhof|
+F|51.99008|9.25253|Friedhof der Quäker Gemeinschaft|
+F|51.99701|9.27070|Jüdischer Friedhof|
+F|51.99993|9.34967||
+M|51.96036|9.24799|REWE|Mo-Sa 07:00-22:00; Su,PH off
+M|51.96615|9.23400|Combi|Mo-Fr 08:00-20:00, Sa 07:00-20:00; PH off
+M|51.96755|9.25457|ALDI|Mo-Sa 07:00-20:00; PH off
+M|51.97024|9.26173|Mirschel|Mo-Fr 06:30-19:30; Sa 06:00-18:00; Su 09:00-13:00
+M|51.97822|9.26655|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|51.97931|9.26215|Pyrmonter Getränkemarkt|
+M|51.97937|9.28285|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.97945|9.28503|E-Center|Mo-Sa 08:00-21:00
+M|51.97972|9.26035|Penny|Mo-Sa 07:00-21:00; Su, PH off
+M|51.98324|9.24413|Shell|Su-Th 05:00-23:00; Fr-Sa 05:00-24:00
+M|51.98352|9.25961|Ökologica|Mo-Th 09:00-13:00, Mo-Th 15:00-18:00, Fr 09:00-18:00, Sa 08:00-13:00
+M|51.98388|9.24183|REWE|Mo-Sa 07:00-22:00
+M|51.99025|9.23472|Penny Holzhausen|Mo-Sa 07:00-21:00
+M|51.99028|9.24362|Mini Markt|Mo-Fr 09:00-12:00
+M|51.99091|9.23653|Aldi|Mo-Sa 07:00-20:00; PH off
+T|51.90879|9.32195|Heimat u. Verkehrsverein|
+T|51.95795|9.24615|Stadtverwaltung Lügde|Mo 07:30-12:45,14:00-18:00; Tu,We 07:30-12:45; Th 07:30-12:45,14:00-16:00; Fr 07:30-12:00; Sa,Su,PH off
+T|51.97448|9.27256||
+T|51.97947|9.28440||
+T|51.97973|9.25094||
+T|51.98075|9.25160|Infozentrum|Mar 31-Oct 30 Mo-Fr 06:00-22:00; Mar 31-Oct 30 Sa,Su 08:00-22:00; Oct 31-Mar 30 Mo-Fr 06:00-20:00; Oct 31-Mar 30 Sa,Su 08:00-20:00
+T|51.98337|9.26039||
+T|51.98385|9.24817||
+T|51.98471|9.25294||
+T|51.98619|9.25734||
+T|51.98626|9.24823||
+T|51.98667|9.25485||
+T|51.98960|9.22636||
+T|51.99107|9.23425||
+T|51.99581|9.27619||
+W|51.98048|9.25712||
+W|51.98494|9.25085|Trampelquelle|
+W|51.98657|9.25474|Brunnenausgabe|Apr-Sep: Mo-Fr 08:30-16:00, Sa 08:30-13:00, Su 10:00-12:00; Oct-Mar: Mo-Sa 08:30-13:00, Su 10:00-12:00
+W|51.98863|9.25304|Friedrichsquelle|

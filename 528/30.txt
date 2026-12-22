@@ -1,0 +1,57 @@
+B|52.80425|6.06318|Bakkerij Muis|
+B|52.87684|6.00390|Bakkerij Kruiper|
+B|52.89168|6.14007|De Bakkers van Verloop|
+C|52.80242|6.18373|Rustpunt De Kalverweide|
+C|52.80520|6.10132|Tuks Theehuisje|
+C|52.81798|6.11676|De Eese|Tu-Su 08:00-15:00; Sa 08:00-12:00
+C|52.82527|6.06210|Café de Steen|
+C|52.82805|6.06889|Rustpunt de Korenmolen|
+C|52.83202|6.12649|Rustpunt Weldadig Rustpunt|
+C|52.83285|6.13585|Theeschenkerij de Maartjestuin|Apr-Oct Mo-Fr 11:00-16:00
+C|52.83807|6.03358|Rustpunt Camperplaats Stoutenburght|
+C|52.86407|6.15354|Rustpunt Mei Chu botanische tuin|
+C|52.87588|6.00015|Soy Beso|
+C|52.87667|6.00240|Lunchroom Op 't Oost|
+C|52.87671|6.00191|Cafe De Huyskamer|
+C|52.88737|6.15058|Theetuin De Buytenplaats|
+C|52.89104|6.14258|Tramhalte Plein|Tu-Sa 10:00-17:00
+C|52.89318|6.10773|Rustpunt Ruiterschool Mary Crayé|
+F|52.80096|6.05901|RK Begraafplaats|
+F|52.80218|6.06998|Begraafplaats Thijhof|
+F|52.80396|6.06678|Begraafplaats Kerkbuurt|
+F|52.81336|6.01259||
+F|52.82118|6.14108|Begraafplaats IJpenhof|
+F|52.82588|6.08082|Joodse Begraafplaats|
+F|52.82654|6.07036|Begraafplaats Vredehof|
+F|52.82963|6.01453||
+F|52.84736|6.04830||
+F|52.85203|6.05711||
+F|52.85959|6.16319||
+F|52.86066|6.07845||
+F|52.86129|6.15756|Algemene Begraafplaats Wilhelminaoord|
+F|52.87134|6.00968||
+F|52.87158|6.01140||
+F|52.87451|6.11357||
+F|52.87686|6.01051||
+F|52.88789|6.08942||
+F|52.89061|6.06313||
+F|52.89489|6.14648||
+F|52.89503|6.05188||
+F|52.89644|6.05608||
+M|52.80413|6.06272|SPAR Hof|Mo-Fr 08:00-19:00; Sa 08:00-18:00
+M|52.80736|6.08002|OK Shop|Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 09:00-21:00
+M|52.84428|6.03938|AVIA De Blesse|
+M|52.87675|6.00653|Poiesz|Mo-Sa 08:00-21:00; Su 09:00-19:00
+M|52.87713|6.00685|Lidl|Mo-Sa 07:30-21:00; Su 09:00-18:00
+M|52.87733|6.00746|ALDI|
+M|52.87840|6.00586|Jumbo Pick-up point|
+M|52.87850|6.00542|Jumbo|Mo-Sa 08:00-21:00; Su 10:00-19:00
+M|52.88070|6.01930||Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 08:00-21:00
+M|52.89202|6.14129|Jumbo|Mo-Th 08:00-20:00, Fr 08:00-21:00, Sa 08:00-20:00, Su 10:00-18:00
+M|52.89315|6.14147|Lidl|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00; Su 10:00-18:00
+T|52.81371|6.11973||
+T|52.82635|6.09092||
+T|52.87986|6.00494||Mo-Su 08:00-20:00
+W|52.80034|6.05496||
+W|52.82629|6.09107||
+W|52.87971|6.00510||

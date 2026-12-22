@@ -1,0 +1,23 @@
+B|51.60207|4.10631||
+C|51.60069|4.10088|Koffiekamer|
+C|51.60206|4.10522|An de Sloove|
+C|51.60271|4.10870|An de Steiger|
+C|51.67051|4.01571|theetuin De Stokroos|Mo-Su 11:00-20:00
+F|51.60137|4.09990||
+F|51.61966|4.16707||
+F|51.62039|4.16482||
+F|51.64034|4.12528||
+F|51.64474|4.03632||
+F|51.64762|4.00042||
+F|51.65085|4.01011||
+F|51.65772|4.09051|Nieuwe Begraafplaats|
+F|51.65888|4.09055|Oude Begraafplaats|
+F|51.67565|4.03449|Algemene Begraafplaats|
+M|51.60208|4.10671|Jumbo Bert Slingerland|Mo-Fr 08:00-21:00; Sa 08:00-20:00; PH,Su off
+M|51.61500|4.16597|SPAR de Berg|Mo-Sa 08:00-20:00; Su off
+M|51.64981|4.03795|Gewoon Coop Compact|Mo-Fr 08:00-19:00; Sa 08:00-16:00; Su off
+M|51.66038|4.09326|Albert Heijn|Mo-Sa 08:00-21:00; Su 09:00-20:00
+M|51.67121|4.08342|Supermarkt Jachthaven Bruinisse|Mo-Fr 08:30-13:00; Sa,Su 08:30-15:00
+T|51.60557|4.10698||
+T|51.67106|4.08319||
+T|51.68702|4.08440||

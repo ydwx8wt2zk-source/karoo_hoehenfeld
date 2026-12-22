@@ -1,0 +1,106 @@
+B|49.71300|9.49728|Bäckerei Steinruck|
+B|49.74862|9.57061|Bäckerei Göpfert|Mo-Fr 05:30-18:00; Sa 05:30-13:00; Su 08:00-11:00
+B|49.75161|9.49129|Göpfert Bäckerei|Mo-Fr 06:00-18:00; Sa 07:00-13:00; Su 08:00-11:00
+B|49.75185|9.49877|Göpfert backt's|Mo-Fr 06:00-13:30,14:30-17:00;Sa 07:00-13:00;Su 08:00-11:00
+B|49.75825|9.49540|Webers Bäckerladen|Mo-Sa 07:00-20:00; Su 08:00-12:00
+B|49.75953|9.51408|Häfner|Mo-Fr 06:00-18:00; Sa,Su,PH off
+B|49.76014|9.51769|Göpfert|Mo-Fr 06:30-17:00; Sa 06:30-13:00; Su 08:00-11:00
+B|49.76487|9.54328|Bäckerei Kachel|
+B|49.76655|9.51604|Göpfert|Mo-Fr 06:45-12:30; Sa 06:45-12:00
+B|49.77178|9.52594|Fuchs|Mo-Sa 07:00-20:00
+B|49.77183|9.56092|Bäckerei Kachel|Mo-Fr 06:15-12:30; Sa 06:45-12:00
+B|49.78356|9.50028|Göpfert|
+B|49.78383|9.50041|Frischmuth|
+B|49.78419|9.41732|Roland Rücker Bäckerei|Fr,Sa 07:00-11:00
+B|49.79140|9.43355|Bäcker / Metzger Winkler|
+B|49.79308|9.53077|Stefans Tortenwerkstatt|
+C|49.72563|9.59140|Hof-Café am Wassersteinchen|Su 14:00-18:00
+C|49.75920|9.51756|Amici am Engelsbrunnen|
+C|49.75924|9.51677|Café Alba|
+C|49.75958|9.51685|Café Hahn|Mo-Sa 10:00-18:00; Su 11:00-18:00
+C|49.75970|9.51670|Amici Gelato|Mo-Su 10:00-18:00
+C|49.75970|9.51707|Fritz Frischmuth|Mo-Fr 06:00-18:00; Sa 06:00-14:00; PH,Su closed
+C|49.75976|9.51651|Stadtcafé|Mo-Su 08:00-18:00
+C|49.75993|9.51688|Café Klitzeklein|
+C|49.75999|9.51552|Il Gelato Eismanufaktur|12:00-20:00
+C|49.76084|9.51596|KaffeeRaum|Mo-Fr 09:00-18:00; Sa 09:00-14:00
+C|49.76106|9.51489|Da Barista|Tu-Fr 09:00-17:00; Sa 09:30-18:00; Mo,Su,PH off
+C|49.76263|9.53324|Wiener Café Stübchen|Fr-Su 14:00-17:00
+C|49.77181|9.58712|ÜberKopfCafé|
+C|49.77224|9.58503|HomE of Mobility GmbH|Mo-Su,PH 09:00-19:00
+C|49.77514|9.57790|Coffee Corner Ice Cream|
+C|49.77519|9.58925|CAFE UBER|
+C|49.77532|9.57803|The Coffee Corner|
+C|49.77600|9.57743|Elaine's Takeaway|
+C|49.77659|9.57703|Gelato Mon Amour|
+C|49.78735|9.41365|Burgschänke Henneburg|
+C|49.78741|9.43771|mach mal Pause|
+F|49.70661|9.40082|Friedhof Neunkirchen|
+F|49.71270|9.54900|Klosterfriedhof|
+F|49.71440|9.50480|Friedhof Dörlesberg|
+F|49.71900|9.43904|Friedhof Sonderriet|
+F|49.72922|9.53665|Friedhof Reicholzheim|
+F|49.73014|9.40956|Friedhof Wesseltal|
+F|49.73308|9.49188|Friedhof Sachsenhausen|
+F|49.73781|9.44962|Friedhof Nassig|
+F|49.74430|9.52049||
+F|49.74705|9.57265|Friedhof Urphar|
+F|49.75140|9.48753|Friedhof Vockenrot|
+F|49.75656|9.58229|Friedhof Lindelbach|
+F|49.75885|9.51165|Bergfriedhof Wertheim|
+F|49.75966|9.52340|Jüdischer Friedhof|
+F|49.76454|9.54507||
+F|49.76522|9.54442||
+F|49.76759|9.51861|Friedhof Kreuzwertheim|
+F|49.77204|9.56309|Friedhof Bettingen|
+F|49.77330|9.47201|Friedhof Grünenwört|
+F|49.77997|9.44557||
+F|49.78048|9.49747|Waldfriedhof Bestenheid|
+F|49.78163|9.40693|Friedhof|
+F|49.78562|9.41916|Friedhof Mondfeld|
+F|49.79197|9.41374|RuheForst Südspessart Stadtprozelten|
+F|49.79361|9.52759|Friedhof Wiebelbach|
+F|49.79481|9.49314||
+F|49.79905|9.54857||
+F|49.79922|9.44435||
+F|49.79994|9.44417|Friedhof Breitenbrunn|
+M|49.72488|9.53622|Tante-M|Mo-Su 05:00-23:00
+M|49.73191|9.49166|Biolandhof Klein|Tu,Fr 17:00-19:00, Sa 09:00-11:30
+M|49.73465|9.44656|Edeka|
+M|49.75817|9.49526|REWE|Mo-Sa 07:00-21:00
+M|49.75875|9.49350|Mix Markt|Mo-Sa 09:00-20:00
+M|49.75948|9.49576|ALDI Süd|Mo-Sa 08:00-20:00
+M|49.75990|9.51584|Al Farah|
+M|49.75997|9.51809|naturkost|
+M|49.76006|9.51794|Bio-Natürlich|
+M|49.76045|9.51878|Dolce Vita Concept Store|
+M|49.76515|9.54349|Norma|Mo-Sa 08:00-20:00
+M|49.76711|9.50924|Kaufland|Mo-Sa 07:00-20:00
+M|49.77047|9.52535|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.77135|9.57668|MAXI Autohof Wertheim|PH,Mo-Su 00:00-24:00
+M|49.77177|9.52617|Rewe Wild|Mo-Sa 07:00-20:00
+M|49.78092|9.50301|Lidl|Mo-Sa 07:00-21:00
+M|49.78178|9.50342|Aral|Mo-Fr 05:00-22:00; Su 07:00-22:00; Sa 06:00-22:00
+M|49.78183|9.50437|NORMA|Mo-Sa 07:00-22:00
+M|49.78332|9.41010|NORMA|
+M|49.78354|9.48954|EDEKA E-Center Wertheim|Mo-Sa 07:00-20:00
+M|49.78399|9.49923|Balkan Soul Market|
+M|49.78453|9.45129|Edeka|
+M|49.79150|9.43283|Penny|
+T|49.70639|9.40063||
+T|49.71212|9.40134||
+T|49.71244|9.54877||
+T|49.71267|9.54666||
+T|49.75918|9.51954||
+T|49.75960|9.51794||
+T|49.75974|9.51644||
+T|49.76180|9.51296||Mo-Fr 08:00-18:00; Sa 08:00-12:00
+T|49.76184|9.51531||
+T|49.76279|9.51780||
+T|49.77401|9.57807||
+T|49.77621|9.57831||
+T|49.77692|9.57440||
+T|49.78715|9.41316||
+W|49.76126|9.51601||
+W|49.77402|9.57804||
+W|49.77694|9.57440||

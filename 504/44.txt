@@ -1,0 +1,62 @@
+B|50.40570|8.96992|Bäckerei Wagner|
+B|50.42327|8.85582|Hinnerbäcker|
+B|50.45838|8.89545|Bäckerer Ulrich|
+B|50.47526|8.90588|Hinnerbäcker|Mo-Fr 06:30-18:00;Sa 06:30-13:00
+B|50.47638|8.89449|Hinnerbäcker|Mo-Fr 06:00-18:00, Sa 06:00-13:00
+B|50.47680|8.90135|Künkel|
+B|50.47741|8.88920|Pappert|
+B|50.49304|8.85453|Essmer|
+C|50.41513|8.98088|Cafe und Pension Haus Ira|Su 13:00-18:00; Tu 13:00-18:00
+C|50.41633|8.98500|Villa Gina, Eiscafé|
+C|50.41672|8.98530|Café Bistro Salzbach|
+C|50.47569|8.89678|Kilian|
+F|50.40171|8.81810|Jüdischer Friedhof|
+F|50.40444|8.81649|Friedhof Wölfersheim|
+F|50.40633|8.96429|Friedhof Geiß-Nidda|
+F|50.41423|8.90860|Friedhof Grund-Schwalheim|
+F|50.42411|8.99475|Friedhof Bad Salzhausen|
+F|50.42624|8.93117|Friedhof Ober-Widdersheim|
+F|50.42636|8.86967|Friedhof Berstadt|
+F|50.42720|8.99377|Friedhof Harb|
+F|50.43002|8.82503|Friedhof Wohnbach|
+F|50.43210|8.97102|Friedhof Borsdorf|
+F|50.43334|8.91831|Friedhof Unter-Widdersheim|
+F|50.43730|8.88940|Friedhof Utphe|
+F|50.44100|8.83031|Friedhof Obbornhofen|
+F|50.44546|8.90304|Friedhof Trais-Horloff|
+F|50.44551|8.92469|Friedhof Steinheim|
+F|50.44583|8.82693|Jüdischer Friedhof|
+F|50.45116|8.94433|Friedhof Rodheim|
+F|50.45357|8.84009|Friedhof Bellersheim|
+F|50.45855|8.97685|Friedhof Rabertshausen|
+F|50.45955|8.89788|Friedhof Inheiden|
+F|50.47180|8.89870|Jüdischer Friedhof Hungen|
+F|50.47271|8.94973|Friedhof Langd|
+F|50.47438|8.89671|Friedhof Hungen|
+F|50.48214|8.83315|Friedhof Bettenhausen|
+F|50.49489|8.81268|Friedhof Birklar|
+F|50.49579|8.85373|Friedhof Langsdorf|
+M|50.40271|8.81969|Rewe To Go|
+M|50.42140|8.85427|EDEKA Pfeiffer|Mo-Sa 07:00-20:00
+M|50.42176|8.85554|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.43024|8.97331|Eierautomat|Mo-Su 07:00-21:00
+M|50.43380|8.99022|Herkules|Mo-Sa 08:00-21:00
+M|50.44695|8.89719|nahkauf|
+M|50.47058|8.91054|Lidl|
+M|50.47675|8.90125|PENNY|
+M|50.47759|8.88917|REWE Familie Nies|Mo-Sa 07:00-21:00
+T|50.40215|8.81029||
+T|50.40463|8.81710||
+T|50.41450|8.98290||
+T|50.41507|8.98302||
+T|50.43184|8.97085||
+T|50.44926|8.90827||
+T|50.45584|8.89971||
+T|50.45606|8.90643||
+T|50.47699|8.89977||
+W|50.43729|8.88987||
+W|50.43731|8.88945||
+W|50.44556|8.90310||
+W|50.45977|8.89733||
+W|50.47436|8.89685||
+W|50.48220|8.83331||

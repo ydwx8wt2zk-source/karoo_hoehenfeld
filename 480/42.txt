@@ -1,0 +1,186 @@
+B|48.00629|8.46871|Oberföll|
+B|48.02109|8.53107|Fischerkeller|Mo-Fr 06:30-18:15; Sa 06:30-12:30; PH,Su 07:30-10:30
+B|48.02249|8.52965|Kutmühle Bad Dürrheim Friedrichstraße|Mo-Fr 06:30-18:00; Sa 06:30-13:00
+B|48.03647|8.53238|Markt-Bäckerei|
+B|48.04762|8.46748|Kutmühle|
+B|48.05471|8.46045|Kutmühle|Mo-Fr 06:00-12:30,13:30-18:00; Sa 05:30-12:30
+B|48.05495|8.52095|Bäckerei Tritschler|
+B|48.05821|8.46035|Waldkircher|Mo-Fr 08:00-18:00; Sa 08:00-14:30
+B|48.05979|8.45934|Backwerk|Mo-Sa 07:00-19:00
+B|48.05982|8.45221|Hettich|
+B|48.05998|8.45192|Yasmins Tortenwelt|
+B|48.06021|8.45919|Kutmühle Villingen Münsterplatz|Jan-Apr,Oct-Dec Mo-Fr 07:00-18:15; Jan-Apr,May-Sep,Oct-Dec Sa 06:00-13:00; May-Sep Mo-Fr 07:00-18:15; May-Sep We 06:00-18:15
+B|48.06067|8.45697|Beha|Mo,Su off; Tu-Fr 06:30-18:15; Sa 06:00-12:30
+B|48.06102|8.51809|Kutmühle|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su,PH off
+B|48.06225|8.53239|Schneckenburger|Mo-Fr 06:30-18:00; Sa 06:30-17:00; Su, PH 07:00-17:00
+B|48.06232|8.51969||
+B|48.06281|8.53282|Balkan Spezialitäten|
+B|48.06285|8.53609|Balkan Bäckerei|Mo-Su 08:00-20:00
+B|48.06313|8.44290|Krachenfels|Mo-Sa 07:00-19:00; Su 08:00-11:00
+B|48.06319|8.55727|Krachenfels|Mo-Sa 06:30-19:00; Su,PH 08:00-16:00
+B|48.06324|8.53439|Meisterbäckerei Schneckenburger|
+B|48.06474|8.46220|Kutmühle|Mo-Sa 06:00-12:30
+B|48.06596|8.47476|Bäckerei Hilsenbeck|
+B|48.06627|8.53068|Bäckerei Link|Mo-Fr 06:00-18:30; Sa 06:00-13:00; Su 07:30-10:30
+B|48.06635|8.53989|Armbruster|Mo-Sa 07:00-20:00; Su 08:00-12:00
+B|48.06796|8.44782|Krachenfels|Mo-Sa 07:00-20:00; PH off
+B|48.07080|8.44734|Meisterbäckerei Schneckenburger|Mo-Sa 07:00-20:00; PH off
+B|48.07121|8.45605|Feinkost Ado|
+B|48.07129|8.45494|Kutmühle|Mo-Fr 06:30-18:00; Sa 06:15-13:00
+B|48.07298|8.54055|Bäckerei Kurz|
+B|48.08144|8.49906|Bäckerei Schneckenburger|Mo-Sa 09:00-20:00; PH off
+B|48.08837|8.55004|Fleig|
+B|48.09833|8.42464|Brantner|Mo-Fr 06:30-12:30,14:00-18:00; Sa 06:30-12:30; Su 08:00-11:00
+C|48.01497|8.54384|Schlosscafe Sonnenbühl|
+C|48.01803|8.54034|Waldeck|
+C|48.01876|8.53135|Park-Cafe Konditorei Röder|Mo-Sa 09:30-18:00; Sa 10:00-18:00; PH closed
+C|48.01903|8.53061|Eiscafè Cortina|Mo-Sa 09:30-21:00; Su 09:30-20:00
+C|48.01944|8.53118|Café Flair|Mo-Su 09:30-23:00
+C|48.02031|8.53153|Walz|We-Su 09:30-18:00+
+C|48.02050|8.53160|Eiscafe Rimini|
+C|48.02213|8.53126|Krachenfels|Mo-Fr 07:00-18:00; Sa 07:00-16:00; Su,PH 08:00-16:00
+C|48.02345|8.52935|Meisterbäckerei Schneckenburger|Mo-Fr 06:00-18:00; Sa 06:00-13:00; PH,Su 07:00-11:00
+C|48.03674|8.53904|Cafeteria|
+C|48.05553|8.53049|Cafe Biwakschachtel|We-Mo 10:00-19:00
+C|48.05666|8.46124|Rebstock|
+C|48.05668|8.46092|Namos|
+C|48.05738|8.45947|Soul|Tu-Fr 11:30-22:00; Sa 09:30-24:00
+C|48.05748|8.52569|Salinen Cafe|Mo-Fr 05:30-14:00; Sa 05:30-13:00; Su 07:00-17:00
+C|48.05759|8.46464|Meisterbäckerei Schneckenburger|Mo-Sa,PH 05:30-18:30; Su,PH 07:00-17:00
+C|48.05760|8.46133|Paradies Café|
+C|48.05768|8.46088|Café Törtchen Hilsenbeck|Tu-Fr 07:30-17:00; Sa 07:00-16:00; Su,Mo off
+C|48.05768|8.46528|Bäckerei Cafe Armbruster|Mo-Fr 05:30-19:00; Sa 05:30-18:30; Su 06:30-18:30
+C|48.05779|8.46053|Café Rösch|closed
+C|48.05848|8.45936|das kaffeehaus Villa|Mo - Fr 08:30 - 19:00; Sa 08:30 -17:00
+C|48.05855|8.46052|Wally's|Mo-Fr 08:00-19:00; Sa 09:00-17:00
+C|48.05922|8.45647|Cafe im Franziskaner|Tu-Fr 13:00-17:00; Sa 09:00-17:00; Su 14:00-17:00
+C|48.05936|8.45987|Eis-Café Venezia|
+C|48.05960|8.51918|Eiscafé Cortina|Mo-Su 09:00-22:30
+C|48.05962|8.45904|Eiscafé Cremagelato|
+C|48.05971|8.45710|Eis-Café Zampolli|Mo-Sa 10:00-21:00; Su 13:00-21:00
+C|48.05976|8.53618|Eiscafé Cristallo|
+C|48.05990|8.45695|Dammert|Mo-Fr 08:30-19:00; Sa 08:30-18:00; Su 10:00-18:00
+C|48.05991|8.45591|Café am Riettor|Mo-Fr 09:00-18:00; Sa 09:00-15:00; Su,PH off
+C|48.06065|8.52377|Cafe Feiss|Tu-Fr 07:00-13:00,14:00-17:00; Sa,Su 07:00-17:00
+C|48.06112|8.45529|Meisterbäckerei Schneckenburger|Mo-Sa 07:00-19:00; PH off
+C|48.06148|8.52673|Café Acerbi|Mo,Th-Fr 08:00-18:00; Sa 07:30-17:00; Su,PH 08:00-17:00
+C|48.06155|8.53422|Kira|
+C|48.06197|8.53407|Cafe Bistro Vau|Tu-Fr 09:30-14:30, Sa 09:30-24:00, Su 10:00-13:30
+C|48.06267|8.53394|Gelateria Gianotti|Mo-Sa 09:00-19:00; Su,PH 10:00-19:00
+C|48.06268|8.53401|Cafe Dammert|Mo-Su 09:00-17:00
+C|48.06351|8.53657|Gianotti|Mo-Fr 09:30-22:30; Sa 09:30-23:00; Su 11:00-22:30
+C|48.06355|8.53991|The Gas Station|Tu,We,Th,Su 16:00-22:00; Fr,Sa 16:00-24:00; Mo off
+C|48.06517|8.49929|Krachenfels im Klinikum|Mo-Fr 08:00-18:00; Sa,Su 09:00-17:30
+C|48.06546|8.46161|City Café|
+C|48.06922|8.44545|Meisterbäckerei Schneckenburger|Mo-Sa,PH 06:00-19:00; Su,PH 07:00-17:00
+C|48.07007|8.45555|Hilsenbeck|Tu-Fr 06:00-18:00; Sa 06:00-13:00; Su 13:00-17:00
+C|48.07160|8.44983|Bistro Boulevard-Café|
+C|48.07334|8.54020|STULLE three26|Mo-Fr 07:00-17:00
+C|48.08011|8.50175|oni&lu|Tu-Sa 08:30-18:00; Su 08:30-13:00
+C|48.08466|8.45585|Cafe Dammert|PH,We-Mo 09:00-18:00
+C|48.09901|8.45319|Schwarzwälder Stübchen|Th 15:00-20:00; Fr 15:00-20:00; Sa 15:00-20:00; Su 15:00-20:00
+F|48.00277|8.40695|Friedhof Tannheim|
+F|48.00763|8.59270||
+F|48.01899|8.47160|Friedhof Kirchdorf|
+F|48.02292|8.52408|Friedhof Bad Dürrheim|
+F|48.03071|8.45500|Friedhof Rietheim|
+F|48.03230|8.41861|Friedhof Pfaffenweiler|
+F|48.03305|8.57304|Friedhof Hochemmingen|
+F|48.05258|8.58368|Friedhof Mühlhausen|
+F|48.05261|8.47006|Friedhof Villingen|
+F|48.05725|8.54409|Waldfriedhof Schwenningen|
+F|48.07146|8.53315||
+F|48.08736|8.55491||
+F|48.09468|8.42799||
+F|48.09786|8.50092|Friedhof Weilersbach|
+M|48.01141|8.46950|EDEKA|Mo-Sa 07:00-20:00
+M|48.02088|8.47180|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|48.02204|8.53167|CAP-Markt|Mo-Fr 08:00-19:00; Sa 08:00-16:00; PH off
+M|48.02251|8.53057|Nahkauf|Mo-Fr 08:00-19:00; Sa 08:00-18:00
+M|48.03065|8.52553|Kaufland|Mo-We 07:00-20:00; Th-Sa 07:00-21:00; PH off
+M|48.03137|8.52790|Mix Markt|Mo-Sa 09:00-20:00
+M|48.03199|8.53126|Lidl|Mo-Sa 07:00-21:00; PH off
+M|48.03250|8.52774|Aldi Süd|Mo-Sa 08:00-20:00
+M|48.03253|8.53283|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|48.03279|8.53298|Denns BioMarkt|Mo-Sa 08:00-20:00; Dec 24,Dec 31 Mo-Sa 08:00-14:00; PH off
+M|48.03655|8.53276|E-Center Haas|Mo-We 08:00-20:00; Th-Sa 08:00-21:00; PH off
+M|48.04468|8.46605|Aldi Süd|Mo-Sa 08:00-20:00
+M|48.04530|8.53776|Haisch|Mo-Fr 05:00-22:00; Sa 06:00-22:00; Su,PH 07:00-22:00
+M|48.04610|8.46429|Edeka|Mo-Sa 08:00-20:00; PH off
+M|48.05278|8.51730|Kalinka|
+M|48.05285|8.51750|Ranno|Mo-Fr 09:00-19:00; Sa 09:00-17:00; PH off
+M|48.05300|8.45414|Edeka|Mo-Sa 08:00-20:00; PH off
+M|48.05336|8.45563|BIOWELT Natur und fein|Mo-Fr 09:00-19:00; Sa 09:00-14:00; PH off
+M|48.05350|8.52267|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|48.05542|8.46864|Lidl|Mo-Sa 08:00-21:00
+M|48.05762|8.46090|Lins Asia Markt|Mo-Fr 09:30-13:00,13:30-18:00; Sa 09:30-14:00
+M|48.05839|8.44391|REWE To Go|Mo-Fr 06:00-22:00; Sa,Su 07:00-22:00; PH 06:00-22:00
+M|48.05849|8.46024|Reformhaus Schrempp|Mo-Fr 08:30-18:30; Sa 08:00-16:00
+M|48.05861|8.43529|Lidl|Mo-Sa 07:00-21:00; PH off
+M|48.05941|8.46199|Sham Markt|
+M|48.05972|8.53795|Asia Kim|Mo,We-Fr 10:00-18:00; Tu 12:00-18:00; Sa 09:30-14:30; PH off
+M|48.05973|8.46067|Khan's Bazaar|Mo-Sa 09:00-20:00
+M|48.06086|8.45969|CAP-Markt|Mo-Fr 08:00-19:00; Sa 08:00-15:00; PH off
+M|48.06108|8.45976|Fußabdruck – Villingen Unverpackt|Mo,Su,PH off; Tu,Th-Fr 09:30-12:30,14:00-18:00; We 09:00-18:00; Sa 09:00-14:00
+M|48.06116|8.53257|Aldi Süd|Mo-Sa 08:00-20:00; Dec 24 Mo-Sa 08:00-14:00; PH off
+M|48.06159|8.53131|Aksa Hantat Supermarkt|Mo-Fr 08:30-19:00; Sa 08:30-18:00; PH off
+M|48.06207|8.53828|Taiba Market|
+M|48.06214|8.53221|Späti Kiosk VS|Mo-Sa 11:00-22:00; Su,PH off
+M|48.06233|8.51285|Lidl|Mo-Sa 07:00-21:00; PH off
+M|48.06234|8.51974|REWE|Mo-Sa 07:00-22:00; PH off
+M|48.06236|8.53197|Norma|Mo-Sa 07:00-21:00; PH off; Dec 24 Mo-Sa 07:00-14:00
+M|48.06301|8.44307|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|48.06309|8.55737|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|48.06311|8.53144|Alfursan|Mo-Sa 09:30-19:30; Su,PH off
+M|48.06313|8.53167|Yaman Markt|Mo-Th,Sa 08:30-19:30; Fr 08:30-13:00,14:00-19:30; Su,PH off
+M|48.06314|8.51299|Shell Select|05:00-22:00; Sa,Su 07:00-22:00
+M|48.06328|8.54271|Lidl|Mo-Sa 07:00-21:00; PH off
+M|48.06371|8.53224|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|48.06397|8.53982|Giesel Schaschlick und Partyservice|Tu-Fr 09:00-12:30,14:30-18:00; Sa 09:00-14:00; Su,Mo,PH off
+M|48.06456|8.46100|Netto Marken-Discount|Mo-Sa 07:00-22:00; Su, PH off
+M|48.06592|8.53633|City Markt|Mo-Sa 07:00-19:00; Su,PH off
+M|48.06602|8.52604|PENNY Schwenningen|Mo-Sa 07:30-22:00; PH off
+M|48.06607|8.53956|Culinara|Mo-Sa 08:00-20:00; PH off
+M|48.06802|8.44814|REWE|Mo-Sa 07:00-24:00; Dec 24 Mo-Sa 07:00-14:00; PH off
+M|48.06817|8.46624|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|48.06855|8.45064|Lidl|Mo-Sa 07:00-21:00; PH off
+M|48.06968|8.44620|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|48.07142|8.45589|E center|Mo-Sa 08:00-22:00; PH off
+M|48.07541|8.52977|Schillerhof|
+M|48.07594|8.49074|REWE To Go|24/7
+M|48.07787|8.46361|Nahkauf|Mo-Sa 07:00-20:00; PH off
+M|48.08081|8.49974|Kaufland|Mo-Sa 07:00-22:00; PH off
+M|48.08143|8.49979|Lidl|Mo-Sa 07:00-21:00; PH off
+M|48.08412|8.54510|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|48.09490|8.43094|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+T|48.00473|8.58288|Sanitätshaus 1|
+T|48.00642|8.58369|Sanitätshaus 2|
+T|48.01721|8.53135||
+T|48.02010|8.53114||
+T|48.02351|8.52399||
+T|48.02385|8.52970||
+T|48.03167|8.52653||
+T|48.04190|8.48856||
+T|48.04272|8.48864||
+T|48.05400|8.53140||Mo-Su 08:30-21:00
+T|48.05786|8.45076||
+T|48.05796|8.46529||unknown "24/7 or late nights closed?"
+T|48.05919|8.45659||Mo-Sa 09:00-17:00; Su 11:00-17:00 // "+Events im Franziskaner Kulturzentrum"
+T|48.05954|8.53514||Mo-Su 06:00-00:00
+T|48.05989|8.45917||Mo-Fr 08:00-20:00; We off; Sa 06:00-20:00; Su 08:00-18:00; Jan 01-Mar 31 We 08:00-20:00; Apr 01-Dec 31 We 07:00-20:00
+T|48.06350|8.53450||Mo-Fr 09:30-19:00; Sa 09:30-18:00; PH off
+T|48.06362|8.53486||24/7
+T|48.06721|8.43702||
+T|48.08131|8.49886||
+T|48.08184|8.49840||
+T|48.09005|8.55111||Mo-Su 09:00-21:00
+T|48.09390|8.56193||
+W|48.01496|8.53564||
+W|48.03686|8.53887||
+W|48.04068|8.43540||
+W|48.05982|8.43145||
+W|48.06149|8.52272||
+W|48.07050|8.42207||
+W|48.07051|8.40155|Romäusquelle|
+W|48.07533|8.41628||
+W|48.07804|8.47251|St. Jakob Brunnen|

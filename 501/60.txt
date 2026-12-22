@@ -1,0 +1,54 @@
+B|50.11769|12.03845|Bäckerei Stöhr|
+B|50.16182|12.14148|Backhaus Kutzer|Mo-Sa 06:00-20:00
+B|50.16393|12.13700|Bäckerei Popp|Mo-Fr 06:00-17:00; We 06:00-14:00; Sa 06:00-12:00; PH off
+B|50.16690|12.13182|Vogel Philipp Bäckerei|
+B|50.16707|12.11893|Backhaus Kutzer|Mo-Sa 06:00-20:00; Su off
+B|50.16731|12.13149|Hermann Vogel Bäckerei|
+B|50.16987|12.13077|Bäckerei Brunner|
+B|50.17022|12.13157|Ihr Beck ums Eck Selb|
+B|50.17114|12.15119|Brommer Bäckerei|
+B|50.17159|12.12831|Karlheinz Benker|
+B|50.17211|12.13247|Backhaus Kutzer|Mo-Sa 06:00-20:00; Su 07:30-10:30
+B|50.17348|12.12267|STADTBÄCKEREI SCHALLER|
+C|50.10664|12.10256|Dorfladen|Mo-Fr 06:30-18:00; Sa 06:30-12:00
+C|50.12876|12.07983|Café Egertal|easter-Oct 31 Sa,Su,PH 14:00-18:00
+C|50.16260|12.16845|Cafe Schwimmbad-Langerteich|
+C|50.16814|12.12117|Selber Kaffeerösterei|
+C|50.17030|12.13177|Bäslers Haus Café|
+C|50.17063|12.13247|Das Hatzel|Mo-Fr 07:00-18:00; Sa 07:00-15:00; Su 08:00-12:00
+C|50.17116|12.13316|Eis Punto|
+C|50.17402|12.12621|Schwarzer Peter|
+C|50.19727|12.09248|Cafe-Bistro-Bar Stone|
+C|50.19891|12.08784|Cafe am Rathaus|
+C|50.19918|12.08741|bavistro.|
+F|50.10356|12.08778|Friedhof Höchstädt|
+F|50.10586|12.16309||
+F|50.11075|12.10357||
+F|50.14551|12.01269||
+F|50.16409|12.04511|Friedhof Spielberg|
+F|50.17082|12.13843||
+F|50.19330|12.14876|Friedhof Erkersreuth|
+M|50.10207|12.09247|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.12843|12.07954|Bienenschwarm|
+M|50.13061|12.00147|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|50.16080|12.14262|Lidl|Mo-Sa 07:00-20:00
+M|50.16181|12.14200|E-Center|Mo-Sa 07:00-20:00
+M|50.16690|12.11826|E center Egert|Mo-Sa 07:00-20:00
+M|50.16901|12.10838|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|50.17019|12.13119|King.Markt.Selb|
+M|50.17025|12.13360|Kornblume Naturkost|
+M|50.17118|12.12501|Lindt Store|Mo-Sa 10:00-19:00
+M|50.17225|12.13238|NORMA|Mo-Sa 07:00-20:00
+M|50.17355|12.12246|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|50.17450|12.13478|Spanische Spezialitäten Luis Martinez|
+M|50.19734|12.09165|diska|
+M|50.19909|12.08731|Schönwald Markt|
+T|50.16505|12.12464||
+T|50.16924|12.13125||
+T|50.16945|12.12494||
+T|50.17251|12.13015|Öffentliche Toilette|
+T|50.18378|12.03143||
+W|50.13182|12.16556|Wasser, fliessend|24/7
+W|50.16626|12.12576||
+W|50.16945|12.12486||
+W|50.17110|12.13328||

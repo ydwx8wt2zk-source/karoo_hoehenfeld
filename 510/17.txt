@@ -1,0 +1,66 @@
+B|51.00801|3.47780|Bakkerij Chris|
+B|51.01295|3.58420|Van Hecke|Mo-Su,PH 06:00-18:00; Th off
+B|51.03246|3.55028|Brood en Banket Welvaert|
+B|51.03261|3.54943|Van Hecke|Mo-Sa 06:00-19:00; Su,PH 06:00-18:00
+B|51.05659|3.57323|Aristo|We-Fr 06:45-12:30,13:00-18:00; Sa 07:00-16:00; Su 07:00-13:00
+B|51.06402|3.43053|Bakkerij Aernoudt Aalter|Mo-Fr 06:00-18:30, Sa-Su 06:00-18:00
+B|51.07095|3.53695|Bakkerij Deolet|Tu-We, Fr-Sa 07:00-18:00
+B|51.08197|3.45093|Bakkerij Delice|Tu-Fr 06:30-18:30; Sa 07:00-18:00; Su 07:00-16:00
+B|51.08315|3.44276|Bakkerij Arickx|We, Fr-Mo 07:00-19:00
+B|51.08404|3.44937|Gozin|Mo-We, Fr 07:00-12:15, 13:15-18:30; Sa 07:00-13:00; Su 07:00-12:30
+B|51.08852|3.44775|Lievens|
+B|51.09069|3.48931|Atelier Pien|
+B|51.09893|3.44140|Patisserie Kris|Mo-Sa 07:00-19:00
+C|51.03351|3.55309|Extra Time|
+C|51.03781|3.44699|Hoeveijs De Beekhoeve|
+C|51.04343|3.40052|'t Fonteintje|Mo 00:00-01:00; We-Th 16:00-24:00; Fr 09:00-13:00,16:00-24:00; Sa 00:00-03:00,10:00-15:00; Su 09:00-24:00
+C|51.07401|3.44309|Il Cavallo|
+C|51.07771|3.57671|De Valk|
+C|51.08397|3.44821|'t Koffieboontje|
+C|51.08437|3.44864|Wijs IJs|
+C|51.09320|3.45001|Cafetaria|
+F|51.00756|3.48097||
+F|51.00900|3.57947||
+F|51.01345|3.58362||
+F|51.01423|3.40119|Begraafplaats Kanegem|
+F|51.02625|3.55550||
+F|51.03309|3.54909|Begraafplaats Nevele|
+F|51.03393|3.51670||
+F|51.03421|3.55414|Begraafplaats Nevele|
+F|51.04160|3.44424||
+F|51.04275|3.40111|Begraafplaats Ruiselede|
+F|51.05100|3.45352|Begraafplaats Lotenhulle|
+F|51.05873|3.57291|Begraafplaats Landegem|
+F|51.07730|3.53402|Begraafplaats Hansbeke|
+F|51.08051|3.58216|Begraafplaats Merendree|
+F|51.08256|3.44573|Begraafplaats Aalter-Centrum|
+F|51.08767|3.49096|Begraafplaats Bellem|
+M|51.00832|3.47569|Spar Express|
+M|51.01359|3.58498|Caroline|
+M|51.03024|3.55798|ALDI|Mo-Sa 08:30-19:00
+M|51.03269|3.54714|Carrefour Market|Mo-Su 08:00-20:00; Tu off
+M|51.03505|3.54873|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|51.03860|3.54836|OHNE|Tu-Sa 10:00-18:00
+M|51.04402|3.40306|Albert Heijn|Mo 13:00-20:00; Tu-Sa 08:00-20:00; Su 08:00-12:00; PH off
+M|51.04897|3.46153|Spar|Tu-Fr 08:00-18:30, Sa 08:00-18:00, Su 08:00-12:00
+M|51.05301|3.57194|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|51.07567|3.53485|Miekes Superetje|Mo, We-Fr 08:00-12:15, 14:00-18:30; Sa 08:00-12:15, 14:00-18:00; Su 07:30-12:15
+M|51.07703|3.57549|Spar Merendree|Mo 12:00-18:30; Tu-Sa 08:00-18:30; Su 08:00-12:00
+M|51.07796|3.44920|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|51.07887|3.45082|ALDI|Mo-Sa 08:30-19:00
+M|51.07949|3.45012|Eurospar Van Laecke|Mo 13:30-19:00; Tu-Fr 08:30-19:00; Sa 08:30-18:00; Su 09:00-12:00
+M|51.08812|3.44789|Gezondheidswinkel|
+M|51.08857|3.44795|Wereldwinkel Aalter|We 09:00-12:00,14:00-17:30; Sa 09:00-12:00,14:00-17:30; Fr 14:00-18:30
+M|51.08981|3.44599|Carrefour Market Aalter|Mo-Th,Sa 08:30-19:00; Fr 08:30-20:00
+M|51.09060|3.44710|Nachtplaneet|
+M|51.09181|3.44839|Knoopsschat|
+M|51.09273|3.44930|C-Press Aalter|
+M|51.09371|3.44849|Delhaize|Mo-Sa 07:30-20:00; Su 07:30-18:00
+T|51.00370|3.57325||
+T|51.00500|3.57262|Jeugbeweging Djemba|
+T|51.07395|3.53538||
+T|51.07827|3.44410||
+T|51.09227|3.44926||
+T|51.09328|3.44981||
+W|51.03425|3.55327||
+W|51.08175|3.43882||PH off

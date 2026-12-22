@@ -1,0 +1,155 @@
+B|50.22180|10.98545|Bäckerei Gagel|Mo-Sa 07:00-20:00; PH off
+B|50.22633|10.91233|Schoder|
+B|50.23032|10.97959|Feiler|
+B|50.23695|10.95366|Bäckerei Schoder|Mo-Fr 05:00-18:00; Sa 05:00-12:00
+B|50.23774|10.91226|spasstorte|
+B|50.24712|10.97102|Fuchs|
+B|50.24861|10.96406|Beiersdorfer Landbrot|Mo-Fr 06:00-18:00; Sa 07:00-16:00
+B|50.24882|10.94503|Beiersdorfer Landbrot|
+B|50.24895|10.94591|Bäckerei Feiler|
+B|50.24964|10.96268|Bäckerei Gagel|Mo-Fr 05:30-19:00; Sa 05:30-17:00; PH off
+B|50.25630|10.96328|Backhaus Nahrstedt|Mo-Fr 07:00-18:00; Sa 07:00-17:00; Su 07:00-11:00
+B|50.25647|10.88258|Bäckerei Schoder|Mo-Fr 05:30-18:00; Sa 05:30-12:00; PH off
+B|50.25722|10.97382|Bäckerei Feiler|
+B|50.25778|10.96367|Feyler Brot- und Feingebäck|Mo-Fr 08:30-17:00; Sa 08:00-13:00; Su off
+B|50.25785|10.96484|Beiersdorfer Landbrot Bäckereicafé|Mo-Fr 06:00-18:00; Sa 05:30-14:00; Su off
+B|50.25794|10.96530|Kerlings Backwerkstatt|Mo-Fr 09:00-14:30, 15:00-17:00; Sa 09:00-13:00; Su, PH off
+B|50.25847|10.96304|Boulangerie|
+B|50.25865|10.96501|Beiersdorfer Landbrot|Mo-We 07:00-18:00; Th-Fr 07:00-18:30; Sa 07:00-14:00
+B|50.25873|10.95811|Bio-Bäckerei Postler|Mo-Sa 07:00-19:00
+B|50.25885|10.88819|Bäckerei Fuchs|
+B|50.25955|10.96499|Ditsch|Mo-Fr 09:00-19:00; Sa 09:00-16:00
+B|50.26043|10.96423|Bäckerei Fuchs|Mo-Fr 06:30-19:00; Sa 06:30-17:00; Su off
+B|50.26178|10.96176|Café und Konditorei Schubart|Mo-Fr 07:30-17:00; Su,PH 09:30-17:00; Sa 08:00-17:00
+B|50.26454|10.91259|Bäckerei Gagel|Mo-Sa 05:30-20:00; Su 07:00-12:00
+B|50.26749|10.95802|Höreder Beck|Mo-Sa 07:00-20:00; Su 07:00-17:00
+B|50.27212|10.98320|Bäckerei Feiler|Mo-Fr 06:00-18:00; Sa 06:00-13:30, Su,PH 07:00-10:00
+B|50.27229|10.96408|Beiersdorfer Landbrot|Mo-Fr 06:00-18:00; Sa 06:00-13:00; PH,Su 06:00-11:00
+B|50.27317|10.97163|Schorsch & Schack|Mo-Fr 07:00-19:00; Sa 07:00-18:00
+B|50.28035|10.97441|Gagel|Mo-Sa 07:00-20:00; PH off
+B|50.28590|10.92577|Beiersdorfer Landbäckerei|
+B|50.28793|10.98350|Bäckerei Fuchs|Mo-Sa 07:00-20:00
+B|50.28811|10.98230|Backhaus Nahrstedt|Mo-Sa 07:00-19:00
+C|50.22446|10.84411||
+C|50.24649|10.94497|Haus am See - Bürgerhaus|Mo-Fr 13:30 - 16:30, Th off
+C|50.25595|10.96424|Beiersdorfer Landbrot Bäckereicafé|Mo-Fr 06:00-14:00; Sa 06:30-13:00; Su 07:00-10:30
+C|50.25634|10.96340|San Geladona Eis-Shop|Mo-Su 10:00-22:00
+C|50.25653|10.96416|Café Prinz Albert|Mo-Fr 07:30-18:00; Sa 08:00-18:00; Su,PH off
+C|50.25669|10.96363|Queens|We-Su 09:30-18:00
+C|50.25730|10.96343|Café Siebträger|Mo-Fr 08:00-19:00; Sa 09:00-19:00; Su 10:00-16:00
+C|50.25790|10.96659|Hallo Dolly|Tu-Sa 11:00-19:00; Su,PH 13:00-19:00; Mo off
+C|50.25792|10.96494|Eis-Cafe Panciera|"Frühjahr bis Herbst"
+C|50.25799|10.96714|Museums-Cafe|
+C|50.25818|10.96519|Kaffeehaus Cappucino|Mo-Sa 09:00-17:00; Su,PH 12:00-18:00
+C|50.25839|10.96529|Café Pfannküchle|Mo-Sa 08:30+; Su,PH 09:00+
+C|50.25854|10.96624|EisCenter Coburg|"Ende Februar bis Anfang Oktober geöffnet"
+C|50.25861|10.96314|Café M|Mo-Fr 09:30-18:30; Sa 09:30-17:30
+C|50.25896|10.81026|Bürgercafe|Sa-Su 14:00-19:00
+C|50.25915|10.96594|Das Johann|Tu-Th,Su 09:30-19:00; Fr,Sa 09:30-24:00
+C|50.25924|10.81153|Bäckerei und Marktcafé Ummerstadt|Mo-Sa 06:00-10:00
+C|50.25956|10.96599|Cafe "kleiner" Feiler|
+C|50.25980|10.96615|Café Feiler|Mo-Fr 06:00-18:00; Sa 06:00-18:00; Su 08:00-18:00
+C|50.25983|10.96339|Café Sorgenfrei|Mo-Sa 09:00-19:00
+C|50.25991|10.96587|Schubart's Kaffeebohne|Mo-Fr 06:30-18:00; Sa 07:00-17:00; Su,PH off
+C|50.26017|10.96484|Stadtcafé|Mo-Th 08:30-23:00; Fr,Sa 08:30-24:00; Su 09:00-23:00
+C|50.26040|10.96383|Mickey Tea|Mo-Sa 10:30-19:00; Su 12:00-18:00
+C|50.26048|10.96526|Eiscafé Cortina|Mo-Sa 10:00-22:00; Su 10:30-22:00
+C|50.26069|10.96378|Moehre 27|Mo-Su 10:00-18:00; Tu,We 10:30-17:00; Th 10:30-21:00
+C|50.26070|10.96528|Café 10|
+C|50.26078|10.96502|Café Docia|Mo-Sa 09:00-18:00; Su,PH 10:00-18:00
+C|50.26172|10.96500|Shanti Oriental Café|Tu-Th 19:00-24:00; Fr,Sa 18:00-01:00
+C|50.26193|10.96152|Rösthirsch|
+C|50.26350|10.96510|Eiscafé Adria|Mo-Th 11:00-18:00; Fr-Su 11:00-19:00
+C|50.26623|10.96970|EsCoffee|
+C|50.26626|10.95762|stop café|
+C|50.26858|10.95067|Gabi's Softeis|"bei Sonnenschein ab Februar"
+C|50.27067|10.96992|Café Q|Mo-Su 16:00-00:00
+C|50.27285|10.98303|Cortendorfer Stadel|
+F|50.20084|10.95190||
+F|50.21915|10.82146||
+F|50.22155|10.82350||
+F|50.22222|10.98730|Historischer Friedhof der ev.-luth. Kirchengemeinde zu Niederfüllbach|
+F|50.22283|10.90233||
+F|50.22442|10.80471||
+F|50.22559|10.84373||
+F|50.22931|10.91446|Friedhof Eicha|
+F|50.23302|10.98103||
+F|50.23473|10.86722||
+F|50.23790|10.94560||
+F|50.24141|10.88391||
+F|50.24927|10.92686|Friedhof Scheuerfeld|
+F|50.25230|10.99999||
+F|50.25323|10.97339|Friedhof am Glockenberg|
+F|50.25473|10.87864||
+F|50.25555|10.88615||
+F|50.25860|10.85779|Ruhewald Schloss Tambach|
+F|50.26059|10.81322||
+F|50.26344|10.90960||
+F|50.26985|10.92643|Herzöglicher Hundefriedhof|
+F|50.27530|10.94981||
+F|50.27597|10.92049|Herzoglicher Friedhof|
+F|50.27703|10.94645|Friedhof Neuses|
+F|50.27993|10.92150|Herzoglicher Tierfriedhof Callenberg|
+F|50.28370|10.81127||
+F|50.28380|10.81158||
+F|50.28385|10.92621|Friedhof Beiersdorf|
+F|50.28611|10.99409|Kommunaler Friedhof|
+F|50.29021|10.82033||
+F|50.29927|10.98021|Friedhof Lautertal|
+M|50.22203|10.98568|E-Center Schleicher|Mo-Sa 07:00-20:00
+M|50.22683|10.80486|EDEKA|Mo-Fr 06:00-19:30; Sa 06:00-14:00; PH off
+M|50.22972|10.97836|ALDI Süd|Mo-Sa 08:00-20:00
+M|50.23435|10.91771|diska|
+M|50.24186|10.97199|Lidl|Mo-Sa 07:00-20:00
+M|50.24445|10.97185|Edeka Brehm|Mo-Sa 07:00-20:00
+M|50.24850|10.96375|Norma|Mo-Sa 07:00-20:00
+M|50.24903|10.94607|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|50.25003|10.96212|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|50.25048|10.96177|tegut|Mo-Sa 07:00-20:00
+M|50.25730|10.92793|Grüne Welt|Tu-Fr 09:00-18:00
+M|50.25738|10.96434|Snikas Store 24/7|24/7
+M|50.25855|10.96347|Reformhaus Hofmann|Mo-Fr 09:00-18:00; Sa 08:00-13:00
+M|50.25865|10.96243|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|50.25868|10.95820|ebl-Naturkost|Mo-Sa 08:00-19:00
+M|50.25891|10.88851|Rewe|Mo-Sa 07:00-20:00
+M|50.26081|10.96314|Tayyib|
+M|50.26101|10.96629|Wegwarte|
+M|50.26146|10.96525|Reformhaus Hofmann|Mo-Fr 09:00-18:00; Sa 08:00-14:00
+M|50.26163|10.96157|NORMA|Mo-Sa 08:00-20:00
+M|50.26222|10.96563|Babylon Lebensmittel|
+M|50.26282|10.95797|Yorma's|Mo-Fr 05:00-20:00; Sa 07:00-20:00; PH,Su 08:00-20:00
+M|50.26467|10.91252|EDEKA Klinner|Mo-Sa 07:00-20:00; PH off
+M|50.26473|10.91305|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|50.26547|10.96204|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.26567|10.96065|Denns BioMarkt|Mo-Sa 08:00-20:00
+M|50.26747|10.96236|Lidl|Mo-Sa 07:00-20:00
+M|50.26785|10.95781|Edeka|Mo-Sa 07:00-20:00
+M|50.27050|10.95259|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|50.27251|10.96358|Mix Markt|Mo-Sa 09:00-20:00; PH off
+M|50.27334|10.97172|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|50.27592|10.98452|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|50.27686|10.98467|Nazar Markt|
+M|50.27947|10.98943|Kaufland|Mo-Sa 07:00-20:00
+M|50.28028|10.97421|Rewe|Mo-Sa 07:00-20:00; PH off
+M|50.28744|10.98397|Aldi Süd|Mo-Sa 07:00-20:00
+M|50.28783|10.98362|Edeka|Mo-Sa 07:00-20:00
+M|50.29043|10.98153|EDEKA C+C Großhandel GmbH|
+T|50.22531|10.90268||Su 11:00-14:00, We-Su 17:00 - 22:00
+T|50.25175|10.96507||
+T|50.25736|10.96673||
+T|50.25864|10.96512||
+T|50.26063|10.96578||
+T|50.26207|10.95806||24/7
+T|50.26229|10.96100||
+T|50.26264|10.96523||
+T|50.26345|10.96816||
+T|50.26367|10.98104||
+T|50.26415|10.98170||
+T|50.26439|10.98357||
+T|50.28190|10.93230||
+T|50.28824|10.98271||
+W|50.23121|10.86602||
+W|50.25591|10.96401|Ketschentorbrunnen|
+W|50.25718|10.96441||
+W|50.26848|10.90912||
+W|50.27475|10.98588||

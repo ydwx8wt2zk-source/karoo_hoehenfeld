@@ -1,0 +1,49 @@
+B|47.90806|11.84428|Kuhn|
+B|47.92450|11.99022|Beyharting's Laderl|Mo-Sa 06:30-10:30; PH off
+B|47.92635|11.89925|Krinner Backstüberl|
+B|47.97533|11.95795|Bäckerei Steidle|
+B|47.98769|11.86549|Herrmannsdorfer Brotladen|Mo-Fr 06:00-18:00; Sa,Su 07:00-12:30
+B|47.98834|11.86415|Kreitmaier|Mo-Fr 05:30-18:00; Sa 06:00-17:00; Su,PH 07:00-17:00
+C|47.90899|11.84590|Eiscafe Venezia|
+C|47.90925|11.84332|Satt und Glücklich|Tu-Su,PH 08:00-17:00; Mo off
+C|47.92628|11.89921|Krinner Backstüberl|
+C|47.98654|11.86735|Bäckerei - Konditorei - Restaurant Schwaiger|Mo-Fr 06:30-22:00; Sa 07:30-22:00; Su,PH 07:30-18:00
+C|47.98827|11.86634|Steinbergers Marktblick|Tu-Sa 08:30-24:00, Su 09:00-22:00; Mo off
+C|47.98968|11.99377|Jugend- & Internetcafé|We 15:00-18:00; Th 15:00-19:00; Fr 14:00-19:00; PH off
+C|47.99290|11.88115|Klostercafé und Klosterladen Schloß Zinneberg|Tu-Fr 10:00-17:00; Mo,Sa,Su,PH off;2026 Aug 14-2026 Sep 08 off
+C|47.99684|11.89177|Almcafé West|Th-Mo,PH 08:00-19:00
+F|47.91001|11.84719|Friedhof St. Laurentius|
+F|47.91088|11.84683|Gemeindlicher Friedhof am Grieblweg|
+F|47.92434|11.99086|Friedhof Beyharting|
+F|47.92753|11.89861||
+F|47.94031|11.86364||
+F|47.94304|11.80465||
+F|47.94918|11.96840||
+F|47.95187|11.90503||
+F|47.95240|11.91473||
+F|47.96246|11.85621||
+F|47.97104|11.83640||
+F|47.97617|11.99185||
+F|47.97773|11.95726||
+F|47.97968|11.91697||
+F|47.98017|11.86888|Waldfriedhof Glonn|
+F|47.98399|11.84551||
+F|47.98773|11.86654||
+F|47.99181|11.97276|Friedhof Dorfen|
+M|47.90644|11.85174|Edeka|Mo-Sa 07:00-20:00
+M|47.90756|11.84026|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|47.90880|11.84648|Eine-Welt-Laden|We 10:00-12:00, Fr 14:30-17:00, Sa 09:30-12:00
+M|47.92599|11.89899|nah und gut|Mo 06:30-12:00; Tu-We 06:30-12:00,14:00-18:00; Th 06:30-12:00; Fr 06:30-12:00,14:00-18:00; Sa 08:00-12:00
+M|47.95161|11.91317|Bäckerei Theresia Gasteiger|
+M|47.95452|11.91508|Tankstelle Eierstock|24/7
+M|47.98677|11.86128|Penny|Mo-Sa 07:00-20:00; Su, PH off
+M|47.98704|11.87252|Edeka Simmel|Mo-Sa 07:00-20:00; PH off
+M|47.98751|11.86816|Glonner Tisch|Th 10:00-11:30
+M|47.99220|11.89816|Herrmannsdorfer Hofmarkt|Tu-Fr 09:00-18:00; Sa 08:30-14:00
+T|47.91798|11.84259||
+T|47.92987|11.81302||
+T|47.93007|11.81393||
+T|47.98805|11.86635||
+T|47.99291|11.88098||
+T|47.99712|11.80743||
+W|47.91814|11.84336||

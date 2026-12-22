@@ -1,0 +1,119 @@
+B|50.91931|3.93891|Aernoudt|Mo-Fr 06:00-18:30; Sa-Su 06:00-18:00
+B|50.92022|3.85734|Aernoudt|Mo-Fr 06:00-18:30; Sa-Su 06:00-18:00
+B|50.92074|3.85565|Ponnet|Tu-Fr 07:30-18:00; Sa 07:00-18:00; Su 07:00-12:30
+B|50.92246|3.96785|François|
+B|50.92377|3.96629|De Keyser Mere|
+B|50.92409|3.84866|De Pauw|
+B|50.94180|3.95638|De Keyser|Mo,We-Fr 04:30-18:00; Sa 04:30-17:00; Su 04:30-14:00; PH 04:30-13:00
+B|50.94446|3.86153|Casteur|
+B|50.94541|3.80596|Bakkerij Bulthé|We-Fr 07:00-18:00; Sa 06:45-17:00
+B|50.94648|3.96074||
+B|50.95414|3.98099|Aernoudt|Mo-Fr 06:00-18:30; Sa-Su 06:00-18:00
+B|50.95670|3.90107|Van De Bossche|
+B|50.95713|3.90268|De Koornbloem|
+B|50.96146|3.89883|Mertens|
+B|50.96649|3.98452|Verleysen|
+B|50.98108|3.85221|Briek's Broodhoek|
+B|50.98489|3.84626|Aernoudt|Mo-Fr 06:00-18:30; Sa-Su 06:00-18:00
+B|50.98846|3.93045|Tartan|
+C|50.90329|3.92274|Delicioso|
+C|50.90664|3.89847|Joke's cosy house|
+C|50.91429|3.92108|De Pastorie|We, Fr, Sa 12:00-22:00; Su 10:00-22:00
+C|50.92091|3.85449|Zoete genot|
+C|50.92111|3.97565|Kantine petanque|
+C|50.92202|3.97284|Kantine FC Mere|
+C|50.92296|3.97206|Acanthus|
+C|50.92373|3.94215|Cafetaria Steenberg De Flamingo|
+C|50.94612|3.95773||
+C|50.95304|3.83683||
+C|50.95425|3.80929|Sambar|
+C|50.95674|3.90100|Damass|
+C|50.95760|3.89906|The Plank|
+C|50.96566|3.97812|Bistro Lee|
+C|50.96572|3.97783|BarOlo|
+C|50.96621|3.94275|Lotte’s homemade ice cream and more|
+C|50.97097|3.84550|Starbucks|Mo-Fr 06:00-20:30; Sa 07:00-20:30; Su 08:00-20:30
+C|50.97494|3.95695|Hoop in de toekomst|
+C|50.98115|3.87361|Coeur De Boeuf|
+C|50.98991|3.87950|De Blekerij|
+C|50.99102|3.92504|Den Eirekluts|
+C|50.99486|3.89995|Bloemenlust|
+C|50.99559|3.80672||
+C|50.99590|3.95291|De Kapelle|Su 10:00-12:00+
+C|50.99841|3.86957|Café De Goudmijn|
+F|50.90856|3.89270|Begraafplaats Borsbeke|
+F|50.91452|3.92186|Begraafplaats Burst|
+F|50.91639|3.97284|Begraafplaats Mere|
+F|50.91847|3.92731|Begraafplaats Bambrugge|
+F|50.92053|3.85943||
+F|50.92075|3.86021|Begraafplaats Sint-Lievens-Houtem|
+F|50.92444|3.91013|Begraafplaats Zonnegem|
+F|50.92549|3.87053|Begraafplaats Letterhoutem|
+F|50.92686|3.90871||
+F|50.92695|3.88064||
+F|50.92779|3.99811|Begraafplaats Nieuwerkerken|
+F|50.92855|3.98496|Nieuwe Begraafplaats Erpe|
+F|50.93136|3.89278|Begraafplaats Vlierzele|
+F|50.93176|3.97434|Oude Begraafplaats Erpe|
+F|50.93424|3.94726||
+F|50.93577|3.93070||
+F|50.93879|3.95498|Begraafplaats Erondegem|
+F|50.94329|3.86904|Begraafplaats Bavegem|
+F|50.94454|3.86604||
+F|50.94460|3.80335|Begraafplaats Oosterzele|
+F|50.95705|3.90846|Begraafplaats Oordegem|
+F|50.96228|3.94719|Begraafplaats Impe|
+F|50.96324|3.97242|Begraafplaats Lede|
+F|50.96790|3.92735|Begraafplaats Smetlede|
+F|50.96959|3.86189|Begraafplaats Westrem|
+F|50.97124|3.81561|Begraafplaats Gijzenzele|
+F|50.97792|3.95624|Begraafplaats Wanzele|
+F|50.98115|3.87174|Begraafplaats Massemen|
+F|50.98482|3.86619|Begraafplaats Massemen|
+F|50.98682|3.83755|Begraafplaats Kwatrecht|
+F|50.98931|3.93063|Begraafplaats Serskamp|
+M|50.90276|3.88460|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30; PH off
+M|50.91061|3.98763|Carrefour Express|
+M|50.91604|3.85328|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|50.91941|3.86033|Proxy Delhaize|
+M|50.92148|3.92902|Proxy Delhaize|Mo 12:30-19:00; Tu-Fr 08:30-19:00; Sa 08:30-18:30; Su 08:30-12:30
+M|50.92198|3.96849|Mini Market Mere|
+M|50.92245|3.94682|wel'come|
+M|50.92420|3.95198||
+M|50.92433|3.95232|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|50.92568|3.95648|Carrefour Market|
+M|50.92909|3.96063|ALDI|Mo-Sa 08:30-19:00
+M|50.94208|3.99396|Delhaize Shop & Go|24/7
+M|50.94208|3.99965|Delitraiteur|Mo-Su 07:00-22:00
+M|50.94242|3.99751|Bio-Planet|Mo-Th,Sa 09:00-19:30; Fr 09:00-20:00
+M|50.94309|3.99596|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00; Su,PH off
+M|50.94315|3.82080|Aldi|
+M|50.94540|3.80494|Delhaize|Mo-We 08:00-19:00; Fr-Sa 08:00-19:00; Su 08:00-18:00
+M|50.95688|3.89988|Comarkt|Mo 12:30-19:30; Tu-Sa 08:00-19:30; Su 08:00-12:30
+M|50.96005|3.97762|ALDI|Mo-Sa 08:30-19:00
+M|50.96345|3.97783|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.96559|3.98135|Nachtwinkel|
+M|50.96590|3.97732|Shop & More|
+M|50.96647|3.97722|Carrefour market|
+M|50.97077|3.84512|Shell Select|
+M|50.97972|3.97361|AD Delhaize|
+M|50.98094|3.84147||
+M|50.98167|3.87357|De Loor|
+M|50.98233|3.84354|Spar|
+M|50.99787|3.88294|Carrefour Market|
+M|50.99959|3.80641|Carrefour|
+M|50.99983|3.87159|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00; Su,PH off
+M|50.99998|3.87308|Colruyt|Mo-Sa 08:00-20:00; Fr 08:00-21:00; PH off
+T|50.95578|3.91939||
+T|50.95818|3.97848||08:30-23:30; PH open
+T|50.96558|3.97725||
+T|50.97049|3.98579||
+T|50.97086|3.84519||
+T|50.99546|3.80694||
+T|50.99600|3.80684||07:00-23:30
+W|50.90795|3.89295||24/7
+W|50.92449|3.90961||
+W|50.94356|3.86852||
+W|50.99534|3.80699||
+W|50.99551|3.80627||24/7
+W|50.99741|3.88337||

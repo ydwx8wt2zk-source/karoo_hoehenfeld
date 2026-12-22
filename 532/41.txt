@@ -1,0 +1,27 @@
+B|53.20514|8.24576|Schultze-Mühlenfeld|Tu-Fr 06:00-18:00; Sa 06:00-17:00; Su,PH 08:00-17:00
+B|53.20705|8.24188|Müller & Egerer|Mo-Fr 06:00-19:00; Sa 06:00-18:00; Su 07:00-11:00
+B|53.23322|8.20414|Janssen|Mo-Fr 07:00-18:00; Sa 07:00-13:00; Su 07:30-15:30
+B|53.23654|8.20062|Behrens-Meyer|Mo-Fr 07:00-19:00; Sa 07:00-18:00; Su 07:30-11:30
+B|53.28961|8.24331|Bäcker Delfshausen|Mo,Tu,Th,Fr,Sa 06:30-12:00; Su 08:00-10:30
+C|53.20098|8.25145||Su 14:00-18:00
+C|53.20544|8.32657|Melkhus-Diele|Apr-Sep: Fr 14:00-18:00; Sa, Su,PH 11:00-18:00
+C|53.20560|8.32659|Melkhus Fuchsberg|Apr 15-Oct 03: Tu-We 14:00-18:00; Th-Su 11:00-18:00 // "Individuelle Öffnungszeiten nach Absprache"
+C|53.22826|8.21339|Handwerk & Kunst|We-Su 14:00-18:00
+C|53.23319|8.20591|Glup|Sa, Su 11:00-17:00
+C|53.23618|8.36810|Moorriemer Landcafe|Th-Su,PH 14:00-18:00
+C|53.24413|8.24742||
+C|53.24781|8.35061|KlecksKlause|
+C|53.24807|8.20681|Café am Park|
+C|53.29567|8.38065||
+F|53.20600|8.24784||
+F|53.22777|8.37481||
+F|53.24485|8.20031|St.-Ulrichs-Friedhof|
+F|53.24569|8.20174||
+F|53.24589|8.20041|St.-Ulrichs-Friedhof|
+F|53.24914|8.34988|St.-Nikolai-Kirche - Evangelisch-lutherische Kirchengemeinde Neuenbrok|
+F|53.26419|8.30977|Friedhof Großenmeer|
+F|53.26465|8.31082||
+M|53.20706|8.24220|NP|Mo-Sa 07:00-21:00; PH off
+M|53.25948|8.30783|Netto Marken-Discount|
+T|53.24695|8.20531||
+T|53.24774|8.20972||

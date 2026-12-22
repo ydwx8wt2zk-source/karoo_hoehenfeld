@@ -1,0 +1,56 @@
+B|49.80445|9.69560|Bäckerei Kachel|Mo 06:15-12:30, Tu-Fr 06:15-12:30,15:00-18:00, Sa 06:15-12:30
+B|49.80831|9.60961|Rösner Backstube|Mo-Sa 07:00-20:00; Su 08:00-17:00
+B|49.82805|9.61701|Kachel Bäckerei|
+B|49.84376|9.60173|Maxl Bäck|
+B|49.84827|9.61750|Pappert|Mo-Sa 07:00-18:00; Su 07:00-12:00
+B|49.85228|9.60054|Maxl Bäck|Mo-Fr 05:45-18:30; Sa 06:00-17:00; Su 07:00-17:00
+B|49.85279|9.60066|Pappert|Mo-Sa 07:00-18:00
+B|49.86408|9.79921|Bäckerei Kachel|
+B|49.87000|9.60400|Fischer|Mo-Fr 06:00-18:00; Sa 06:00-12:30
+B|49.89546|9.62442|Backstube Reifezeit|
+B|49.89889|9.66516|Bäckerei Otter|Mo-Fr 06:00-18:00; Sa 06:00-12:00
+C|49.84362|9.60172|Eis-Cafe Venezia|
+C|49.84421|9.60049|Eiscafé La Gondola|
+C|49.84584|9.60055|Wiener Café Stübchen|
+C|49.84596|9.60043|Bistro Madeleine|
+C|49.84739|9.61059|Café - Bistro Montfort|Mo-We 08:00-19:00; Th-Fr 08:00-22:00; Su 11:00-18:00
+C|49.86538|9.79866|CAFEeinzigartig|
+F|49.80657|9.69765||
+F|49.81159|9.60484||
+F|49.81302|9.65908|Friedhof Tiefenthal|
+F|49.81644|9.76549||
+F|49.82036|9.62937|Friedhof Erlenbach b. Marktheidenfeld|
+F|49.84265|9.60164|Alter Friedhof|
+F|49.84383|9.61442|Neuer Friedhof|
+F|49.85714|9.68995|Friedhof Birkenfeld|
+F|49.86191|9.63418|Judenfriedhof Karbach|
+F|49.86819|9.63835||
+F|49.87024|9.60186||
+F|49.87214|9.71790||
+F|49.87275|9.71876||
+F|49.89712|9.62407||
+M|49.80823|9.61001|EDEKA Kühhirt|Mo-Sa 07:00-20:00
+M|49.81454|9.76553|DORFGUT memo 24/7 Laden|24/7
+M|49.81822|9.79493|Hofladen Gut Terra Nova|
+M|49.82797|9.61676|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|49.82848|9.62191|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.84617|9.60124|Lotto-Lädle|
+M|49.84625|9.60256|Taha Supermarkt|
+M|49.84689|9.61306|E-Center Weidenhammer|Mo-Sa 07:00-20:00
+M|49.84744|9.60216|EDEKA Kühhirt|Mo-Sa 07:00-20:00
+M|49.84854|9.61784|NORMA|
+M|49.84868|9.60523|Intakt Gebraucht-Waren-Zentrum|
+M|49.84902|9.61501|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|49.85234|9.60091|Penny|Mo-Sa 07:30-20:00
+M|49.85322|9.60135|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.85404|9.60095|Lidl|Mo-Sa 07:00-20:00
+T|49.80065|9.61599||
+T|49.80486|9.69955||
+T|49.80870|9.60572||
+T|49.81482|9.76452||
+T|49.81998|9.76285||
+T|49.84431|9.60315||
+T|49.84492|9.60078|Öffentliche Toilette am "Alten Rathaus"|
+T|49.84973|9.61690||
+W|49.80732|9.60047||
+W|49.84492|9.60069||

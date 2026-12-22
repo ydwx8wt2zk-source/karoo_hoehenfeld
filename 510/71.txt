@@ -1,0 +1,57 @@
+B|51.02349|14.21598|Bäckerei Jens Beyer|
+B|51.02462|14.23170|Gnaucks Backhaus|Mo-Fr 06:30-18:00; Sa 06:30-12:00; Su,PH off
+B|51.02470|14.21432|Bäckerei Gierig|Tu-Fr 05:30-17:30, Sa 05:30-11:00; Mo,Su,PH off
+B|51.02503|14.24263|Bäckerei & Stehcafé Beyer|Sa 06:00-10:30; Tu-Fr 06:00-18:00; Su,Mo,PH off
+B|51.02556|14.21596|Thomschke|
+B|51.02706|14.21541|Bäckerei + Konditorei Thomschke|
+B|51.02808|14.21895|Landbäckerei Schmidt|
+B|51.02973|14.20448|Mehnert|
+B|51.04891|14.22235|Beyer|
+B|51.05409|14.38760|Feinbäckerei Burkhardt|Mo-Fr 07:00-12:00, 14:00-17:00, Sa 07:00-10:00; PH off
+B|51.05999|14.34422|Bäckerei Vetter|
+B|51.06193|14.34538|Bäckerei Keul|Tu-Fr 05:30-12:30, 14:30-17:30; Sa 05:30-11:30; Mo,Su,PH off
+B|51.06499|14.21241|Thomschke|
+B|51.06803|14.34462|Bäckerei Glatte|
+B|51.07666|14.36221|Feinbäckerei Burkhardt|Mo-Fr 05:00-12:00, 14:00-18:00; Sa 05:00-10:00; Su,PH off
+B|51.09188|14.31981|Bäckerei Marx|
+B|51.09278|14.32094|Bäckerei Andreas Gnauck|Mo-Fr 06:00-18:00; Sa 06:00-10:00
+B|51.09375|14.31862|Bäckerei Marx|Mo-Sa 07:00-20:00; Su,PH off
+B|51.09551|14.30926|Himmelsbäckerei Hultsch|Tu-Fr 06:00-18:00; Sa 06:00-11:00; Su, PH off
+B|51.09612|14.30854|Bäckerei & Konditorei Jannasch|
+B|51.09649|14.28362|Feinbaeckerei Burkhardt|Mo-Fr 08:00-12:00,14:00-18:00; Sa 07:00-12:00; Su,PH off
+B|51.09753|14.38743|Feinbäckerei Burkhardt|
+B|51.09801|14.23547|Bäckerei Konditorei Thomschke|Mo-Fr 06:30-18:00; Sa 06:30-11:00; Su,PH off
+B|51.09861|14.36079|Bäckerei Lerche|
+C|51.09663|14.29019|Ton&Tasse – Kreativ Café|Mo-Fr 14:00-20:00; Sa 10:00-18:00; Su 11:00-16:00
+C|51.09688|14.39227|Eiscafe Besold|Mo-Fr 11:00-19:00; Sa-Su,PH 13:00-19:00
+F|51.00690|14.27962||
+F|51.02992|14.22039|Neuer Friedhof Neustadt|
+F|51.05628|14.38433||
+F|51.06273|14.34523||
+F|51.06621|14.21349||
+F|51.07370|14.38176||
+F|51.09414|14.30800||
+M|51.02364|14.20464|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|51.02401|14.21428|Naturraum Unverpacktladen|
+M|51.02404|14.21482|Tinten Toner Schmieder|Mo-Fr 09:00-18:00, Sa 10:00-12:00
+M|51.02465|14.23159|Aldi|Mo-Sa 07:00-20:00; Su,PH off
+M|51.02589|14.21656||
+M|51.02614|14.21451|Conny´s Container|Mo-Fr 08:30-18:00; Sa 08:30-12:00
+M|51.02631|14.21007|Neustädter Tafel|
+M|51.02756|14.21369|Lidl|Mo-Sa 07:00-20:00; PH off
+M|51.02845|14.21892|Kaufland|Mo-Sa 07:00-22:00; PH off
+M|51.02978|14.20464|REWE|Mo-Sa 06:00-22:00
+M|51.06499|14.34548||
+M|51.09190|14.31941|Lidl|Mo-Sa 07:00-21:00; PH off
+M|51.09385|14.39193|Aldi|Mo-Sa 08:00-20:00; PH off
+M|51.09394|14.31854|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|51.09571|14.39144|EDEKA|Mo-Sa 07:00-20:00; PH off
+M|51.09650|14.28325|Nahkauf|Mo-Fr 07:00-20:00; Sa 07:00-16:00; Su,PH off
+M|51.09754|14.39975|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+T|51.00057|14.25547||
+T|51.01837|14.22445||
+T|51.02299|14.23260||
+T|51.02757|14.21548||
+T|51.02813|14.21920||
+W|51.02987|14.22005||
+W|51.03045|14.22109||

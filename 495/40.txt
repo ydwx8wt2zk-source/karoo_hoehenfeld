@@ -1,0 +1,112 @@
+B|49.53082|8.06540|Grillen der Bäcker|
+B|49.53128|8.06736|Bäcker Görtz|
+B|49.53518|8.07125|Babarosa|
+B|49.54207|8.18324|Café Léla Café & Bäckerei|Mo-Fr 06:30-16:00; Sa,Su 06:30-14:30
+B|49.54702|8.15887|Barbarossa Bäckerei|
+B|49.55873|8.07146|Barbarossa|
+B|49.55906|8.07100||
+B|49.56245|8.08372|Barbarossa Bäckerei|Mo-Sa 08:00-21:00
+B|49.56282|8.16335|Bäckerei Spangenberger|Mo-Fr 05:30-12:30,14:00-18:00; Sa 05:30-12:00
+B|49.56504|8.16383|Otto Schall - La Panaderia|Mo-Fr 07:00-19:00; Sa 07:00-18:00; Su 08:00-18:00
+B|49.56754|8.10645|Bäckerei Schmidt|Mo-Fr 05:30-12:00,14:00-18:00; Sa 05:30-12:00
+B|49.57541|8.16568|Bäcker Görtz|
+B|49.57591|8.06049|Bäckerei Schmidt|Mo-Sa 05:30-12:15, Mo,We-Fr 14:00-18:00
+B|49.59356|8.03857|Bäckerei Theurer|Mo-Sa 06:00-18:00; Su 07:30-11:00
+C|49.50791|8.07578|Cafe Altleiningen|Su,Mo,We 09:00-18:00; Th-Sa 09:00-22:00
+C|49.51116|8.15574|Eisblume|
+C|49.51135|8.08308|Burgschänke|
+C|49.51396|8.15333|Charme du Sud|We-Fr 12:00-19:00; Sa,Su 10:00-19:00
+C|49.53494|8.05342|Parkcafe|
+C|49.55501|8.17259|GreenRoast|
+C|49.55801|8.17285|Bäcker Görtz|Mo-Sa 07:00-22:00
+C|49.55868|8.07199|Stadtcafé Ferraris|
+C|49.55917|8.07081|Eiscafe Cortina|
+C|49.56176|8.16484|Rialto|
+C|49.56393|8.16971|Integrationsbetrieb und Bistro Lebensreich der Lebenshilfe Grünstadt-Eisenberg GmbH|
+C|49.56404|8.16451|Dolomiti Eis|
+C|49.56429|8.16525|Stadt-Cafe-Pension|
+C|49.56443|8.16434|Eckbar|
+C|49.56468|8.16484|Barbarossa Bäckerei|Mo-Fr 07:00-18:00; Sa 07:00-14:00; Su 07:30-18:00
+C|49.56775|8.16329|Eiscafe Cocktail Lounge & Snackbar Dolce Salato|
+F|49.50627|8.04267||
+F|49.50810|8.07144||
+F|49.51048|8.06308|Jüdischer Friedhof|
+F|49.51067|8.18213|Friedhof Herxheim|
+F|49.51139|8.14945|Friedhof Weisenheim am Berg|
+F|49.52149|8.06601|Friedhof|
+F|49.52187|8.18863||
+F|49.52371|8.14668||
+F|49.52844|8.17891|Jüdischer Friedhof Kirchheim|
+F|49.53346|8.14242||
+F|49.53625|8.06903|Friedhof|
+F|49.53638|8.19795|Friedhof Bissersheim|
+F|49.53655|8.15051|Kleinkarlbacher Friedhof|
+F|49.53716|8.17925|Friedhof Kirchheim an der Weinstraße|
+F|49.53807|8.09049|Jüdischer Friedhof|
+F|49.53877|8.10629||
+F|49.53999|8.01537||
+F|49.54019|8.01551|Aussegnungshalle|
+F|49.54379|8.14197|Friedhof Neuleiningen|
+F|49.54611|8.15923|Friedhof|
+F|49.55408|8.03187||
+F|49.55501|8.07466||
+F|49.55950|8.01380|Mennonitischer Friedhof Rosenthal|
+F|49.56005|8.01330|Friedhof Kerzenheim|
+F|49.56515|8.17854|Historischer Jüdischer Friedhof Grünstadt|
+F|49.56886|8.10715||
+F|49.56995|8.13225||
+F|49.57138|8.16100|Grünstädter Friedhof|
+F|49.57544|8.10517|Friedhof Rodenbach|
+F|49.57887|8.05923||
+F|49.58485|8.15868||
+F|49.58524|8.18011||
+F|49.58663|8.04105|Jüdischer Friedhof Göllheim|
+F|49.58810|8.12445||
+F|49.58823|8.15810||
+F|49.58961|8.09785||
+F|49.59614|8.04334|Friedhof - Gemeinde Göllheim - Historische Bausubstanz|
+F|49.59825|8.18052|Friedhof Süd|
+M|49.50906|8.07674|MS Dorfladen|Mo,Tu 06:30-12:00; We-Fr 06:30-12:30; Sa 07:00-12:00; Su,PH off
+M|49.52759|8.07335||
+M|49.53066|8.06521|Penny|Mo-Sa 07:30-21:00
+M|49.53141|8.06757|REWE|Mo-Sa 07:00-22:00
+M|49.53703|8.00898|Ramosa-Markt|Mo-We,Fr 07:00-12:30,14:00-18:00; Th 07:00-12:30; Sa 07:00-12:00; Su,PH off
+M|49.54060|8.07724|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|49.55413|8.18563|Total|
+M|49.55574|8.18154|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.55703|8.08291|Lidl|Mo-Sa 07:00-21:00; Su off; PH off
+M|49.55723|8.07282|REWE|Mo-Sa 07:00-22:00
+M|49.55766|8.18282|Globus|Mo-Fr 08:00-22:00; Sa 07:00-22:00; Su,PH off
+M|49.55809|8.17107|PENNY|
+M|49.55819|8.17281|REWE|Mo-Sa 08:00-22:00; Su,PH off
+M|49.55832|8.08641|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.56085|8.16851|Kaufland|Mo-Sa 07:00-22:00; Su,PH off
+M|49.56257|8.08335|HIT|Mo-Sa 07:00-22:00
+M|49.56278|8.17279|Lidl|Mo-Sa 07:00-21:00; Su off; PH off
+M|49.56343|8.07624|Schäfer-Markt|
+M|49.56370|8.06396|PENNY|Mo-Fr 08:00-22:00; Sa 07:00-22:00; Su,PH off
+M|49.57537|8.16450|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|49.57539|8.16603|REWE|Mo-Sa 07:00-22:00; Su,PH off
+M|49.59348|8.03846|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.59494|8.03922|Wasgau|Mo-Sa 07:00-21:00
+T|49.50008|8.12202||
+T|49.52759|8.07188||
+T|49.54006|8.01554||
+T|49.54173|8.12437||
+T|49.54252|8.14029||
+T|49.54772|8.07405||
+T|49.55517|8.07339||
+T|49.55626|8.05677||
+T|49.55851|8.06975||
+T|49.55965|8.07253||
+T|49.56008|8.01274||
+T|49.56455|8.16856||Mo-Su 09:00-18:00
+T|49.56495|8.16721||
+T|49.56607|8.16345||
+T|49.56879|8.15314||
+T|49.57653|8.02963||
+T|49.59334|8.04901||
+W|49.52173|8.14448|Bettelbrunnen|
+W|49.52248|8.06472||
+W|49.56526|8.16796||
+W|49.56606|8.16336||

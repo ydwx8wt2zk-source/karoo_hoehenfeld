@@ -1,0 +1,261 @@
+B|48.40577|7.99672|Flammkuchenbäckerei Platz GmbH|
+B|48.41353|7.89071|Bäckerei Günter|
+B|48.42435|7.90793|Baeckerei Heitzmann|Mo-Fr 06:00-18:00; Sa 07:00-13:00; Su 08:00-17:00
+B|48.42485|7.94980|Bäckerei Möschle|
+B|48.43059|7.81278|Kiefer-Beck|Mo 05:30-14:00; Tu-Fr 05:30-16:00; Sa 05:45-12:00; Su,PH 08:00-11:00
+B|48.43139|7.99403|Bäckerei Martin|We-Sa 05:30-12:30, We-Fr 14:00-18:00
+B|48.43901|7.94792|Lang's Backstube|Mo-Fr 07:00-18:30; Sa 07:00-12:30; PH off
+B|48.44289|7.93222|Bäckerei Rieger|Mo-Fr 05:30-18:00; Sa 06:00-12:00
+B|48.44845|7.97131|Lang's Backstube|Mo-Fr 06:00-18:00; Sa 06:00-12:30; Su,PH 08:00-11:00
+B|48.45351|7.88466|Siegwart|Mo-Fr 05:30-18:00; Sa 05:30-13:00; Su off
+B|48.45498|7.89498|Markt-Bäckerei|Mo-Sa 07:00-21:00
+B|48.45505|7.96733|Lang's Backstube|Mo-Sa 07:00-19:00
+B|48.46098|7.92596|Siegwart|Mo-Fr 05:30-18:00; Sa 05:30-13:00
+B|48.46281|7.92893|Lang's Backstube|Mo-Sa 06:30-19:00; Su,PH 08:00-11:00
+B|48.46308|7.80047|Bäckerei Marzluf|
+B|48.46564|7.88192|Bäckerei Armbruster|Mo-Fr 05:30-18:00, Sa 05:30-12:30, Su 08:00-11:00
+B|48.46599|7.80258|Kiefer-Beck|Mo-Fr 06:00-12:30; Sa 06:00-12:00; Su,PH 08:00-11:00
+B|48.46667|7.95269|Dreher|Mo-Fr 07:00-11:30; Sa 06:30-13:00; Su 07:00-14:00
+B|48.46676|7.95155|Langs Backstube|Mo-Sa 08:00-19:00
+B|48.46758|7.94997|Glatz|Su 08:00-11:00; Mo-Sa 06:00-13:00
+B|48.46815|7.88139|Armbruster|
+B|48.46854|7.95337|Café Müller|Mo,Tu,Th,Fr 06:30-18:30, Sa 06:00-12:00
+B|48.46893|7.94656|Armbruster|
+B|48.46917|7.94508|Backwerk|Mo-Fr 07:00-19:00; Sa 07:00-18:00
+B|48.46978|7.94613|Lang's Backstube|Mo-Fr 07:00-18:00; Sa 07:00-16:00
+B|48.47007|7.93685|Bäckerei Dreher|Mo-Sa 07:00-19:30
+B|48.47013|7.94804|Bäckerei Ockenfuß|Mo-Fr 06:00-14:00; Sa 07:00-13:00
+B|48.47023|7.92537|Lang's Backstube|Mo-Sa 08:00-19:00
+B|48.47207|7.92980|Armbruster|Mo-Sa 07:00-20:00
+B|48.47358|7.94927|Cafe Kochs|Tu-Fr 06:45-18:00, Sa 06:45-12:30, Su 08:00-11:30
+B|48.47430|7.95339|Siegwart|Sa 05:15-12:00; Tu-Fr 05:15-17:00
+B|48.47553|7.98537|Armbruster|Mo-Fr 06:00-12:00, Sa 06:30-12:00, Su 08:00-11:00
+B|48.47590|7.94563|Armbruster|Mo-Fr 05:00-19:00; Sa 06:00-18:30; Su 07:00-18:30
+B|48.47599|7.94051|Backhaus Dreher|
+B|48.47602|7.95463|Armbruster|
+B|48.47657|7.94600|Armbruster|Mo-Fr 07:00-18:00; Sa,Su 09:00-14:00
+B|48.47808|7.98409|Lang's Backstube|Mo-Fr 07:00-18:00; Su,PH 08:00-11:00; Sa 07:00-13:00
+B|48.47936|7.94149|Rieger|Mo-Fr 05:30-18:00; Sa 05:30-12:00
+B|48.47999|7.97511|Cafe Müller Offenburg-Rammersweier|
+B|48.48077|7.95754|Bäckerei Dreher|Mo-Sa 08:00-18:00
+B|48.48166|7.94670|Peters gute Backstube|
+B|48.49579|7.93210||
+B|48.49893|7.94619|Bäckerei Maier|
+B|48.49918|7.94656|Bäckerei Maier|
+C|48.41581|7.98599|Marktscheune|Mo-Su 09:00-19:00
+C|48.42324|7.90661|Bäckerei Kiefer Beck|Sa 05:30-13:00; Su 06:30-17:00; Mo-Fr 05:30-17:00
+C|48.43227|7.99387||Mo, Tu off; We-Th 15:00-23:00; Fr 10:30-23:00; Sa 15:00-20:00; Su 11:00-20:00
+C|48.43330|7.98436|Bäckerei Rieger|
+C|48.43959|7.94751|Eisfreude Elgersweier|
+C|48.43959|7.94751|Eisfreunde Elgersweier|Tu-Su 12:00-19:00
+C|48.45077|7.97162|Eiszeit|We-Mo 11:00-20:00; Tu off
+C|48.45859|7.94130|Cafeteria|Mo-Fr 09:00-14:00
+C|48.45881|7.88756|Eis Cafe Europa|Mo-Sa 10:00-21:00; Su,PH 10:00-20:30
+C|48.45932|7.91712|Fink Cafe-Bar-Lounge|We-Fr 12:00-18:00; Sa 09:00-18:00; Su 10:00-20:00
+C|48.46431|7.80986|Blumencafé im Ried|We-Fr 14:00-18:00; Sa 09:00-13:00; Su 09:00-18:00; Mo, Tu off
+C|48.46719|7.81329|Badische Eismanufaktur Manufactura LS GmbH|
+C|48.46786|7.93824|Armbruster|Su 08:00-17:00; Mo-Fr 07:00-17:30; Sa 07:00-13:00
+C|48.46830|7.94368|Radio Gaga & Kreidezeit|Mo,Fr 10:00-22:00; Tu-Th 10:00-15:00
+C|48.46843|7.94346|Arnolds Kaffeemanufaktur|Mo-Fr 09:30-18:00; Sa 09:30-16:00
+C|48.46898|7.93579|FOXX Deli & Cafe|Mo-Fr 08:00-16:00; Sa 09:00-16:00; Su,PH off
+C|48.46907|7.94387|Gmeiner|Mo-Fr 08:30-18:30; Tu 07:30-18:30; Sa 07:00-18:00; Sep 01-May 31: Su 13:00-18:00
+C|48.46939|7.94323|Café und Bäckerei Armbruster|Mo-Fr 07:00-18:00; Sa 07:00-16:00; Su 08:00-12:00
+C|48.46951|7.94621|Eiscafé Palazzo|Mo-Th 08:00-23:00; Fr,Sa 08:00-24:00; Su 13:00-22:00
+C|48.46960|7.94189|The Square|Mo-Th,Su 15:00-24:00; Fr 12:00-01:00; Sa 12:00-02:00
+C|48.46962|7.94169|Unico|Tu-Sa 17:00-23:00
+C|48.46970|7.94658|Case del Gelato|
+C|48.46988|7.94705|Z-Café|Mo-Fr 07:30-18:00; Sa,Su,PH 08:30-18:00
+C|48.46992|7.94242|Diyars Laufsteg|Su-Th 08:00-23:00, Fr,Sa 08:00-01:00
+C|48.46994|7.94601|Cafe Barbier|Su-Th 11:00-21:00; Fr 11:00-23:00; Sa 10:00-23:00
+C|48.47002|7.94299|Bistro|Mo-Sa 09:00-21:00; Su 11:00-20:00
+C|48.47002|7.94299|Café unter den Pagoden|Mo-Th 09:00-21:00; Fr-Sa 09:00-23:00; Su 10:00-00:00
+C|48.47017|7.94167|Wichtelwelt|We-Fr 09:00-12:00, Th,Fr 15:00-18:00
+C|48.47017|7.94323|Eiscafé Zampolli|
+C|48.47026|7.94320|Le Petit Dreher|Mo-Sa 06:30-17:00; Su off
+C|48.47035|7.94495|Schlosserei|Mo-Fr 10:30-18:00; Sa 10:00-17:00; Su off; PH "Wenn auf, dann auf. Wenn zu, dann zu."
+C|48.47037|7.93954|Alte Weberei|We-Sa 10:00-17:00; Su 12:00-17:00; Mo,Tu off
+C|48.47046|7.94234|Café Zentral|Su-Th 09:00-22:00; Fr,Sa 09:00-24:00
+C|48.47047|7.94208|Niki's Cafe|Tu-Su 09:30-20:00
+C|48.47060|7.94969|Café Oststadtliebe|Tu-Fr 11:00-14:00,15:00-21:00; Sa 09:00-17:00
+C|48.47063|7.94411|Café Leyla|Mo-Su 10:00-01:00
+C|48.47087|7.94428|Couture & Cupcakes|We,Sa 11:00-16:00; Th,Fr 11:00-18:00
+C|48.47095|7.94306|Sicht.bar|Mo 12:00-23:00, Tu-Th,Su 10:00-23:00, Fr,Sa 10:00-01:00
+C|48.47150|7.94151|Café am Marienplatz|Tu,Th,Fr 11:30-13:00; We,Sa,Su,PH 11:30-13:00, 14:00-16:30; Mo off
+C|48.47191|7.94346|Top Tea|May-Oct: Mo-Sa 12:00-20:00; Nov-Apr: Mo-Sa 12:00-19:00; May-Oct: Su 13:00-18:00
+C|48.47241|7.94370|Dreher 1959|Mo-Sa 07:00-18:00; Su 07:30-17:00
+C|48.47263|7.94454|Eisbox|
+C|48.47387|7.97914|Café Häffner|
+C|48.47506|7.94510|Café & Co.|Mo-Fr 07:00-18:00; Sa 10:00-14:00
+C|48.47573|7.94497|Cafe Voyage|Mo-Fr 09:30-21:00; Sa 08:00-20:00; Su 00:00-24:00
+C|48.47702|7.94547|Sport Shisha Lounge|
+C|48.47794|7.94416|MamaMaria - Blumen & Café|Tu-Sa 09:30-14:00; Su, Mo off
+C|48.48127|7.95592|cafemüller|Mo,Tu,Th,Fr 07:00-17:00; We off; Sa 07:00-12:30,Su off
+C|48.48526|7.96001|Strux Café|Mo-Fr 08:00-15:00
+F|48.40060|7.93399||
+F|48.40084|7.83831|Friedhof Schutterzell|
+F|48.40611|7.98472||
+F|48.41016|7.89743||
+F|48.41573|7.83938|Bestattungswald Täuferwald|
+F|48.42050|7.91278||
+F|48.42270|7.95048|Friedhof Zunsweier|
+F|48.42938|7.99785||
+F|48.43172|7.80851|Friedhof Ichenheim|
+F|48.44076|7.95100|Friedhof Elgersweier|
+F|48.45057|7.81230|Friedhof Dundenheim|
+F|48.45493|7.97589|Bühlweg-Friedhof|
+F|48.45746|7.89288||
+F|48.46277|7.80719|Friedhof Altenheim|
+F|48.46806|7.96886|Grabfeld 19 B|
+F|48.46816|7.96853|Grabfeld 19 I|
+F|48.46820|7.97031|Jüdischer Friedhof|
+F|48.46828|7.96935|Grabfeld 18|
+F|48.46848|7.96997|Grabfeld 17|
+F|48.46848|7.97092|Grabfeld 16 A|
+F|48.46858|7.96879|Grabfeld 19|
+F|48.46867|7.97074|Grabfeld 16|
+F|48.46872|7.96833|Grabfeld 20|
+F|48.46876|7.97173|Grabfeld 13 A|
+F|48.46894|7.96975|Grabfeld 14 B|
+F|48.46894|7.97042|Grabfeld 15|
+F|48.46898|7.97149|Grabfeld 13|
+F|48.46923|7.97012|Grabfeld14 A|
+F|48.46927|7.97259|Grabfeld 10 A|
+F|48.46928|7.97112|Grabfeld 12|
+F|48.46928|7.97220|Grabfeld 10|
+F|48.46935|7.96936|Grabfeld 5|
+F|48.46952|7.97043|Stadtfriedhof Weingarten|
+F|48.46954|7.97067|Grabfeld 11|
+F|48.46964|7.96881|Grabfeld 4|
+F|48.46969|7.97192|Grabfeld 9|
+F|48.46984|7.97247|Grabfeld 9 A|
+F|48.46986|7.97263|Grabfeld 1U|
+F|48.46990|7.97118|Grabfeld 7|
+F|48.46996|7.96855|Grabfeld 3|
+F|48.46999|7.97278|Grabfeld 1|
+F|48.47020|7.97164|Grabfeld 8|
+F|48.47026|7.97239|Grabfeld 2G|
+F|48.47027|7.97284|Grabfeld 4|
+F|48.47042|7.97242|Grabfeld 2|
+F|48.47044|7.97252|Friedhof Zell-Weierbach|
+F|48.47058|7.83912||
+F|48.47064|7.97196|Grabfeld 6|
+F|48.47089|7.97219|Grabfeld 3|
+F|48.47095|7.97261|Neuer Friedhof Zell-Weierbach - Grabfeld 5|
+F|48.47101|7.95770|Grabfeld 21|
+F|48.47102|7.95470|Grabfeld 1|
+F|48.47104|7.95523|Grabfeld 2|
+F|48.47104|7.95717|Grabfeld 20c|
+F|48.47106|7.95577|Grabfeld 3|
+F|48.47106|7.95628|Grabfeld 4|
+F|48.47130|7.95681|Gedenkort gegen Gewaltherrschaft|
+F|48.47131|7.95663|Neuer jüdischer Friedhof|
+F|48.47136|7.95761|Grabfeld 20a|
+F|48.47143|7.95465|Grabfeld 5|
+F|48.47144|7.95522|Grabfeld 6|
+F|48.47147|7.95715|Grabfeld 20b|
+F|48.47149|7.95576|Grabfeld 7|
+F|48.47150|7.95630|Grabfeld 8|
+F|48.47160|7.95753|Grabfeld 19|
+F|48.47164|7.95619|Historischer Waldbachfriedhof|
+F|48.47179|7.95764|Grabfeld 18B|
+F|48.47182|7.95745|Grabfeld 18A|
+F|48.47184|7.95521|Grabfeld 10|
+F|48.47184|7.95576|Grabfeld 11|
+F|48.47184|7.95631|Grabfeld 12|
+F|48.47185|7.95462|Grabfeld 9|
+F|48.47185|7.95679|Grabfeld 17|
+F|48.47188|7.95720|Grabfeld 18|
+F|48.47213|7.95631|Grabfeld 16|
+F|48.47215|7.95574|Grabfeld 15|
+F|48.47219|7.95519|Grabfeld 14|
+F|48.47224|7.95462|Grabfeld 13|
+F|48.47313|7.91914|Tierfriedhof|
+F|48.48242|7.97192|Friedhof Rammersweier|
+F|48.48553|7.91735||
+F|48.49301|7.93177|Friedhof Bühl|
+F|48.49667|7.85733|Friedhof|
+F|48.49705|7.91631|Friedhof Weier|
+F|48.49994|7.94755||
+M|48.40065|7.85969||
+M|48.40349|7.89237|PENNY Oberschopfheim|Mo-Sa 07:30-21:00; Su,PH off
+M|48.40735|7.98786|Bitt'schön|
+M|48.41038|7.88794|Edeka Kohler|Mo-Sa 07:00-21:00
+M|48.41387|7.88221|Mühlenladen Huber Mühle|Tu-Sa 09:00-13:00; Mo,PH off
+M|48.42429|7.94841|Edeka|Mo-Sa 07:30-12:30, Mo-Fr 14:30-18:30
+M|48.42502|7.90322|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|48.43792|7.81190|PENNY Ichenheim|Mo-Sa 07:30-21:00; Su,PH off
+M|48.43917|7.94783|Edeka Thiem|Mo-Fr 06:30-18:30; Sa 06:30-12:30; PH off
+M|48.45489|7.89514|EDEKA Oberle|Mo-Sa 07:00-21:00
+M|48.45498|7.96714|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|48.45880|7.93326|Eska|
+M|48.46072|7.81757|EDEKA Kohler|Mo-Sa 07:00-21:00
+M|48.46208|7.92419|Mix Markt|Mo-Fr 08:00-20:00; Sa 08:00-18:00; PH off
+M|48.46264|7.92904|Norma|Mo-Sa 07:00-21:00
+M|48.46344|7.94696|Edeka CJD Ausbildungsmarkt|Mo-Fr 07:30-13:00, Mo,Tu,Th,Fr 14:30-18:00; Sa 07:30-12:00
+M|48.46470|7.92832|PENNY Burdastraße|Mo-Sa 07:30-21:00; Su,PH off
+M|48.46533|7.95600|Esso|Mo-Sa 04:00-23:30; Su 05:00-23:30
+M|48.46574|7.88019|Bonjour|Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 08:00-21:00
+M|48.46612|7.95540|PENNY Moltkestraße|Mo-Sa 07:30-21:00; Su,PH off
+M|48.46643|7.95135|Edeka Schirmann|Mo-Sa 08:00-20:00
+M|48.46790|7.95322|CanMarket|
+M|48.46794|7.88135|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|48.46842|7.94638|Thaifood|Mo-Fr 09:00-13:30,14:30-18:30; Sa 09:00-14:00
+M|48.46880|7.93296|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|48.46959|7.92743|Irina. Russische Lebensmittel|Mo-Fr 09:00-19:00; Sa 09:00-16:00
+M|48.46982|7.92478|Kaufland|Mo-Sa 08:00-22:00; Su,PH off
+M|48.47022|7.95178|Bereket Market|
+M|48.47172|7.94402|Safity Markt|
+M|48.47222|7.94496|Alnatura Super Natur Markt|Mo-Sa 08:00-20:00
+M|48.47275|7.92723|Bonjour|Mo-Fr 06:00-22:00; Sa 07:00-22:00; Su,PH 09:00-20:00
+M|48.47287|7.92407|EDEKA|Mo-Sa 07:00-21:00
+M|48.47353|7.94423|Fanta's Afro Corner Global Food & Cosmetics|Mo-Sa 10:00-19:00
+M|48.47430|7.93611|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|48.47474|7.94762|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|48.47537|7.94135|Shell Select|24/7
+M|48.47592|7.98572|Postagentur Junker|Mo-Fr 08:30-12:00, 14:30-18:00; Sa 08:30-12:00
+M|48.47598|7.94085|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|48.47644|7.95023|Pamir Persische Spezialitäten|Mo-Sa 10:00-19:00
+M|48.47796|7.98378|PENNY An der Weinstraße|Mo-Sa 07:30-20:00; Su,PH off
+M|48.48098|7.95761|Edeka Timm-Zinth|Mo-Fr 08:00-20:00; Sa 08:00-18:00
+M|48.48150|7.94712|Kaufland|Mo-Sa 07:00-22:00; Su,PH off
+M|48.48169|7.93685|Laden|
+M|48.48523|7.95994|struxbio|Mo-Fr 08:00-19:00; Sa 09:00-16:00
+M|48.48562|7.94142|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|48.49055|7.95059|REWE To Go|
+T|48.40013|7.85939||
+T|48.40115|7.85830||
+T|48.40234|7.85682||
+T|48.40290|7.85489||
+T|48.41348|7.83610||
+T|48.41720|7.86138||
+T|48.42420|7.98253||
+T|48.44435|7.97304||Apr-Oct: Mo-Su 09:00-18:00
+T|48.45030|7.94246||
+T|48.45370|7.93641||Mo-Su,PH 00:00+
+T|48.45936|7.91113||
+T|48.46265|7.93352||"Offen, wenn Messe ist."
+T|48.46301|7.93320||"Offen, wenn Messe ist."
+T|48.46380|7.93496||
+T|48.46403|7.93292||
+T|48.46493|7.93484||
+T|48.46555|7.93465||
+T|48.46599|7.95990||24/7
+T|48.46692|7.99620||
+T|48.46898|7.94378|Toilette für alle|
+T|48.46995|7.94299||Mo-Su 00:00-00:00
+T|48.47033|7.96996||
+T|48.47075|7.97132||
+T|48.47612|7.94577||Mo-Sa 06:15-23:00; Su 06:15-22:30
+T|48.49915|7.90301||
+T|48.49955|7.90519||
+W|48.40211|7.96479||
+W|48.40358|7.89519|Mittelbachbrunnen|
+W|48.44924|7.94302||
+W|48.45422|7.99572||
+W|48.45767|7.93751||
+W|48.46708|7.99688||
+W|48.46949|7.94279||
+W|48.46962|7.94636||
+W|48.46989|7.94176||
+W|48.47027|7.93905||
+W|48.47204|7.94402||

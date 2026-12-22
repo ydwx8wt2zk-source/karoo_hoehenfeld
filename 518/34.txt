@@ -1,0 +1,109 @@
+B|51.80968|6.90563|Terschluse|Mo-Fr 06:00-18:00; Sa 06:00-16:00; Su 07:30-17:00
+B|51.82466|6.94435|Ebbing|
+B|51.82614|6.93266|Cafe Jägers|Mo-Fr 05:15-18:30; Sa 05:30-17:00; Su 07:00-17:00
+B|51.82696|6.93190|Bäckerei Becker|
+B|51.83545|6.83127|Jägers - Bäckerei mit Café|
+B|51.84155|6.86660|Ebbing|
+B|51.84167|6.85915|Ebbing|
+B|51.84275|6.87577|Spangemacher|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-11:00
+B|51.84334|6.85856|Bäckerei Thebing|Mo-Fr 06:30-18:00, Sa 06:30-13:00
+B|51.84428|6.85067|Niehoff|Mo-Fr 06:45-12:30, Tu-Fr 14:30-18:00, Sa 06:00-12:30
+B|51.84663|6.86148|Bäckerei Büsch|Mo-Sa 07:00-20:00
+B|51.84934|6.85254|Bäckerei Mensing|
+B|51.84984|6.84782|Eckmann|
+B|51.85036|6.89050|Backstube Jägers|Mo-Fr 05:00-18:30; Sa 05:00-17:00; Su 07:00-17:00
+B|51.85528|6.86787|Eckmann|
+B|51.86035|6.86414|Jägers|Mo-Fr 06:00-18:00; Sa 06:00-12:00; Su 07:30-11:00,13:30-17:00
+B|51.86122|6.86268|Feinbäckerei Späker Filiale Gemen|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:30-12:00
+B|51.86516|6.85751|Jägers|
+B|51.88656|6.91671|Mensing|Mo-Fr 07:00-20:00; Sa 07:00-19:00
+B|51.88721|6.91995|Mensing|Mo-Fr 06:30-18:00; Sa 06:30-17:00; Su 07:30-17:00
+B|51.88724|6.91916|Ludger's Stadtbäckerei|
+B|51.89435|6.98567|Mensing|Mo-Fr 05:00-18:00, Sa 05:00-17:00, Su 07:30-17:00
+B|51.89441|6.98743|Kremer|
+C|51.82481|6.93350|Café L’antje|
+C|51.82641|6.93393|Charlottes Café|Tu-Fr 09:00-18:00; Sa 09:00-16:00
+C|51.82706|6.93414|Eiscafé Cortina|
+C|51.83784|6.80879|Hermann's Bistro|Mo-We 15:00+; Su 11:00-18:00; Th-Sa off
+C|51.83805|6.80313|Bootshaus am Pröbstingsee|
+C|51.84058|6.85861|Café Becher & Levi’s – Genuss-Stopp in Borken|Tu-Su 08:00-23:00
+C|51.84144|6.86768|Baran|
+C|51.84266|6.85900|Eiscafé San Remo|Mo-Su 10:00-20:00
+C|51.84268|6.87555|Opera|Mo off, Tu-Su 13:30-21:00
+C|51.84269|6.85913|Manu’s Kaffeebar|Mo-Sa 09:00-17:00
+C|51.84326|6.85827|Café Jägers|Mo-Fr 07:00-18:30, Sa 07:00-17:00, Su 08:30-18:00
+C|51.84368|6.85768|Kalles Café & Bar|
+C|51.84401|6.85754|Klatsch|
+C|51.84405|6.85736|Eiscafé Venezia|Mo-Su,PH 11:00-21:00
+C|51.86004|6.87584|DRK-Kreisverband Borken e.V.|
+C|51.86016|6.86330|Pizza Blitz Eisdiele|
+C|51.88437|6.90624|Drönings Landcafé|Th,Fr 14:00-18:00; Sa 09:30-18:00; PH,Su 12:00-18:00; Mo-We off
+C|51.88676|6.91883|San Remo|
+C|51.89390|6.98804|Eis Cafe Venezia|Mo -Su 10:00 - 21:00
+F|51.80331|6.89644|Waldfriedhof Marbeck|
+F|51.82467|6.93884||
+F|51.84035|6.85491|Friedhof|
+F|51.84427|6.88671|Waldfriedhof|
+F|51.84863|6.85605|Jüdischer Friedhof Borken|
+F|51.85650|6.87541|Jüdischer Friedhof|
+F|51.85944|6.86172|Alter Friedhof von Gemen|
+F|51.86555|6.86623|Friedhof|
+F|51.88573|6.80868||
+F|51.88965|6.91898||
+F|51.89806|6.98530|Alter Friedhof|
+M|51.82463|6.94426|K+K|
+M|51.82494|6.94580|Lidl|
+M|51.82761|6.93371|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.83470|6.83160|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.83516|6.83168|Aldi|Mo-Sa 07:00-21:00
+M|51.83975|6.84874|K+K|Mo-Sa 08:00-21:00; PH closed
+M|51.84189|6.86723|Aldi|Mo-Sa 07:00-21:00
+M|51.84284|6.87607|Engel-Markt|
+M|51.84428|6.85857|Reformhaus Arndt|Mo-Fr 09:00-18:30, Sa 09:00-16:00
+M|51.84466|6.85389|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.84466|6.85869|Ninive International Food|
+M|51.84666|6.86165|Kaufland|Mo-Sa 07:00-22:00; PH off
+M|51.84895|6.85405|PENNY|Mo-Sa 07:00-21:00
+M|51.84951|6.85356|K+K|Mo-Sa 08:00-22:00
+M|51.84966|6.84753|Edeka-Center Wilger|Mo-Sa 07:00-20:00; PH closed
+M|51.85224|6.86569|Lidl|Mo-Sa 07:00-21:00; PH off
+M|51.85529|6.86819|Edeka|
+M|51.85544|6.86965|K+K|
+M|51.85546|6.87056|Aldi|
+M|51.86015|6.84661|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|51.86070|6.86410|Naturkost Schmidt|Mo-Fr 07:30-13:00; Sa 08:00-12:30
+M|51.88607|6.91922|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.88657|6.91626|K+K|Mo-Sa 07:00-21:00
+M|51.89365|6.98922|Aldi|Mo-Sa 08:00-19:30; PH off
+M|51.89368|6.98991|Lidl|Mo-Sa 08:00-19:30
+M|51.89619|6.98719|Rewe|Mo-Sa 07:00-21:45
+T|51.81092|6.90227||
+T|51.82782|6.88752||
+T|51.83707|6.85990||
+T|51.83966|6.88199||
+T|51.84023|6.86561||
+T|51.84148|6.86000||
+T|51.84162|6.85582||
+T|51.84179|6.85901|Behindertengerechte Toiletten|
+T|51.84196|6.85948||
+T|51.84338|6.86432|Behindertengerechte Toilette|
+T|51.84378|6.86048|Behindertengerechte Toilette|
+T|51.84428|6.85816|Behindertengerechte Toiletten|
+T|51.84451|6.84230|Behindertengerechte Toiletten|
+T|51.84460|6.85758||
+T|51.84637|6.85680||
+T|51.84678|6.86108||
+T|51.84699|6.88077||
+T|51.84813|6.86521||Mo-Fr 05:00-23:30; Sa 07:00-22:30; Su,PH 07:30-23:30
+T|51.85113|6.84280|Behindertengerechte Toilette|
+T|51.85174|6.84267|Behindertengerechte Toilette|
+T|51.85664|6.86584|Behindertengerechte Toiletten|
+T|51.86011|6.87612||
+T|51.86273|6.86640||
+T|51.86418|6.89841||
+T|51.86448|6.84010|Öffentliche Toilette|
+W|51.82671|6.88851||
+W|51.83619|6.86088||
+W|51.83941|6.88212|Wasseranschluss|
+W|51.84396|6.85811||
+W|51.89418|6.98361||

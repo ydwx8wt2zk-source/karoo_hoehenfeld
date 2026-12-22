@@ -1,0 +1,72 @@
+B|51.30360|8.30351|Franzes|Mo-Fr 07:00-12:00,14:30-18:00, Sa 07:00-12:00, Su 08:00-10:30
+B|51.34680|8.28308|Sommer|Mo-Fr 07:00-18:00; Sa 08:00-15:00; Su 08:00-17:00
+B|51.34734|8.28273|Bäckerei Franzes|
+B|51.34770|8.28470|Franzes|
+B|51.34808|8.29910|Sommer|Mo-Sa 07:00-20:00; Su 08:00-11:00
+B|51.34873|8.28083|Bäckerei Becker|
+B|51.35065|8.28059|Becker|
+B|51.35259|8.27202|Bäckerei Kremer|
+B|51.35434|8.24970|Tismes|Mo-Fr 05:00-18:00 ;Sa 05:00-13:00; Su 07:00-10:30
+B|51.35659|8.28875|Mühlenbäckerei Vielhaber|Mo-Sa 08:00-20:00; Su, PH off
+B|51.35687|8.37857|Bäckerei Adolph|
+B|51.35849|8.29191|Adolph|Mo-Fr 05:30-18:00; Sa 06:00-14:00, Su 07:00-11:00
+B|51.35855|8.38764|Knusperhäuschen|Mo-Fr 05:30-17:30; Sa 05:30-12:30; Su 07:00-11:00
+B|51.36029|8.27954|Sommer|Mo-Sa 07:00-19:00; Su 08:00-11:00
+B|51.36126|8.39701|Bäckerei Kremer|
+B|51.36231|8.29250|Bäckerei Franzes|
+B|51.36653|8.33681|Bäckerei Hahne|
+C|51.30360|8.30357|Franzes|Mo-Fr 07:00-12:00, 14:30-18:00; Sa 07:00-12:00; Su 08:00-10:30
+C|51.33687|8.27356|Chillin|"Bei über 15 Grad und Trockenheit: Zwischen Oster- und Herbstferien: täglich 14-18 Uhr, Sommerferien : täglich 12-20 Uhr"
+C|51.34598|8.28391|Eiscafe Vernezia|
+C|51.34736|8.28450|Coffee Vibes|
+C|51.34774|8.28250|Eiscafe Cortina|
+C|51.34788|8.28146|Schröjahrs|Mo-Th 09:00-21:00; Fr 09:00-23:00; Sa 09:00-23:00; Su 14:00-20:00
+C|51.34933|8.27964|Bahnhofscafé|
+C|51.35859|8.38776|Eiscafé Schoko-Vanille|Jun-Aug: Mo-Su 11:00-20:00
+F|51.30378|8.30601|Friedhof Remblinghausen|
+F|51.32750|8.34553||
+F|51.33647|8.21540|Friedhof Calle|
+F|51.33993|8.28112|Südfriedhof|
+F|51.34169|8.28493|Jüdischer Friedhof|
+F|51.34740|8.30054|Evangelischer Friedhof|
+F|51.34814|8.33714||
+F|51.35412|8.27902|Abteifriedhof|
+F|51.35554|8.37872||
+F|51.35578|8.20082|Friedhof Wennemen|
+F|51.36166|8.28304|Nordfriedhof|
+F|51.36304|8.28090|Waldfriedhof Fulmecke|
+F|51.36612|8.33848|Friedhof Eversberg|
+F|51.36778|8.29900|Kriegsgräberstätte Meschede- Eversberg|
+M|51.30294|8.30215|Fleischerei und Lebensmittel Kappel|Mo, Tu, Sa 07:00-12:30; We, Th, Fr 07:00-12:30, 15:00-18:00
+M|51.34593|8.28419|Euro Market|
+M|51.34781|8.28196|Familienmarkt|
+M|51.34782|8.28409|Beit al Aeileh|
+M|51.34809|8.29871|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|51.34926|8.27942|Bahnhofskiosk|Mo-Sa 07:00-21:00; Su 10:00-21:00
+M|51.34948|8.28149|SEMA Selbstbedienungsmarkt|Mo-Sa 00:00-24:00; Su off
+M|51.35630|8.26458|Combi|Mo-Sa 08:00-19:00; Su, PH off
+M|51.35644|8.28811|HIT|Mo-Sa 08:00-20:00, Dec 30 07:00-21:00
+M|51.35751|8.28982|Aldi|Mo-Sa 07:00-21:00
+M|51.36032|8.39340|Teka Ihr Tiefkühlmarkt|Mo-Fr 09:00-18:00, Sa 09:00-13:00
+M|51.36042|8.29708|Lidl|
+M|51.36047|8.27957|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|51.36051|8.28663|Raiffeisen|
+M|51.36429|8.33526|nah+gut Dröge|Mo 07:30-12:30; Tu-Fr 07:30-12:30,14:30-18:00; Sa 07:30-12:30
+T|51.30366|8.26128||
+T|51.33330|8.25588||
+T|51.33690|8.27362||
+T|51.34708|8.28405||
+T|51.34908|8.28074||
+T|51.35609|8.28621||
+T|51.35657|8.28549||
+T|51.35678|8.28836||
+T|51.36162|8.29551||
+T|51.36175|8.39821||Mo-Su,PH 00:00-00:00
+T|51.36192|8.29504||
+T|51.36352|8.33535||
+W|51.32265|8.22190||
+W|51.32699|8.21656||
+W|51.33505|8.27574||
+W|51.34814|8.28272||
+W|51.35846|8.38470||
+W|51.35855|8.25448||Mo-We 08:00-16:00; Th 08:00-18:00; Fr 08:00-13:00

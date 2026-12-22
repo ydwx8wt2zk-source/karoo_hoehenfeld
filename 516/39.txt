@@ -1,0 +1,150 @@
+B|51.61701|7.95607|Neuhaus|Mo-Fr 06:00-18:00, Sa 06:00-13:00, Su 07:30-11:00
+B|51.61760|7.95686|Dördelmann|Mo-Fr 06:30-18:00; Sa 06:30-12:00; Su 08:00-11:00
+B|51.62950|7.85915|Dördelmann|Mo-Sa 06:30-18:00
+B|51.62989|7.85689|Bäckerei Erdmann|Mo-Fr 05:30-12:30,14:30-18:30; Sa 06:00-12:00; Su 07:00-11:00
+B|51.65095|7.86054|Dördelmann|Mo-Fr 06:00-12:30; Sa 06:00-12:00; Su 08:00-11:00
+B|51.65298|7.84996|Potthoff|Mo-Fr 06:00-13:00, 14:30-18:30; Sa 06:00-13:00; Su 08:00-11:30
+B|51.65849|7.85365|Bäckerei Potthoff|
+B|51.66206|7.82221|Bäckerei Dördelmann|Mo-Sa 06:30-12:00; Su 08:00-11:00
+B|51.66350|7.83366|Bäckerei Erdmann|Mo-Fr 05:30-12:00; Sa 05:30-12:00; Su 07:00-11:00
+B|51.67131|7.82389|Hosselmann|Mo-Fr 07:00-20:00, Su 08:00-11:00
+B|51.67252|7.86652|Dördelmann|
+B|51.67369|7.81472|Bäckerei Erdmann|Mo-Sa 06:30-13:00; Su 08:00-11:00; PH 08:00-11:00
+B|51.67459|7.80137|Karadeniz Ekmek Fırını|
+B|51.67796|7.81025|Gutes von gestern|Tu-Fr 11:00-16:00; Sa 11:00-14:00
+B|51.67809|7.80758|Kamps|
+B|51.67834|7.80890|Kamps|Mo-Fr 05:00-20:00; Sa-Su,PH 06:00-18:00
+B|51.68012|7.81416|Backwerk|Mo-Fr 07:00-19:00; Sa 07:00-17:00; Su off
+B|51.68117|7.81740|Bäckerei Geiping|Mo-Sa 08:00-18:00; Su off
+B|51.68179|7.81963|Potthoff|Mo-Fr 06:30-18:30; Sa 06:30-15:00; Su off
+B|51.68208|7.81458|Hosselmann|Mo-Sa 08:00-20:00; Su,PH off
+B|51.68217|7.81459|Niehaves|Mo-Sa 08:00-20:00; Su,PH off
+B|51.68238|7.86189|Hosselmann|Mo-Fr 07:00-20:00; Sa 07:00-16:00
+B|51.68330|7.84076|Geiping|Mo-Sa 07:00-21:00; Su 08:00-15:30
+B|51.68753|7.89060|Bäckerei Niehaves|Mo-Fr 06:00-18:00; Sa 06:00-15:00; Su 07:00-15:00; PH 07:00-15:00
+B|51.68775|7.88570|Bäckerei Büsch|
+B|51.68914|7.88384|Bäckerei Hosselmann|
+B|51.69003|7.87931|Dördelmann|Mo-Sa 06:00-12:00; Su 08:00-11:00
+B|51.69095|7.85503|Bäckerei Ridder|Mo-Fr 06:00-13:00,14:30-18:00; Sa 06:00-13:00; Su 08:00-11:00
+B|51.69183|7.86626|Potthoff|Mo-Fr 07:00-18:00; Sa 07:00-14:00; Su 07:30-10:30
+B|51.69224|7.94780|Dördelmann|Mo-Sa 07:00-21:00
+B|51.69521|7.82130|Dördelmann|Mo-Sa 07:00-19:00
+C|51.60159|7.82848|Golfcafe Gut Drechen|
+C|51.62976|7.85960|Eis Oase|
+C|51.62996|7.87323|Coffee Fellows|
+C|51.63204|7.87395|Coffee Fellows|24/7
+C|51.64338|7.84566|Dördelmann|
+C|51.67020|7.82716|Cafeteria|Mo-Fr 08:00-16:00
+C|51.67059|7.82781|Eis Oase|10:00-22:00; Sep-Mar: We off
+C|51.67209|7.83070|Cafeteria|
+C|51.67524|7.80212|Cukur Musik Bar|
+C|51.67593|7.83985|Stadtlicht Café|Mo 18:00-21:00;We,Fr 14:30-18:00
+C|51.67728|7.82677|Eis De Bona|Mo-Su 10:00-21:00
+C|51.67866|7.81140|Heinrich|Mo-Su 09:00-22:00
+C|51.67967|7.81943|Eis Oase|Tu-Su 09:00-18:00; Mo off
+C|51.68023|7.81349|Bistro Shop Kaymaz|
+C|51.68075|7.81706|Cafe Extrablatt|Mo-Sa 08:30-24:00; Su; PH 09:00-24:00
+C|51.68115|7.81431|Café Mittendrin|Tu,Th,Fr 15:30-20:00; Sa 10:00-13:00; Su 15:00-19:00; Mo,We off
+C|51.68124|7.81765|Eis Venezia Remor|
+C|51.68161|7.81287|Moéna Espressobar|
+C|51.68178|7.81360|Firenze|Mo-Sa 09:00-20:00; Su,PH off
+C|51.68182|7.81974|Bar e gelateria Martina|Th-Tu 09:00-20:00
+C|51.68187|7.81340|Glücksstation|
+C|51.68193|7.82106|Nine Daily|Mo-Sa 09:00-18:00, Su 09:00-16:00
+C|51.68206|7.81410|Eis Cafe Firenze|
+C|51.68447|7.81775|R-Café-Hamm|
+C|51.68600|7.84665|Loni|Th-Su 10:00-18:00
+C|51.68727|7.83524|Café Mare|
+C|51.68831|7.88594|Eis Oase|
+F|51.60198|7.92858||
+F|51.60241|7.83915|Evangelischer Friedhof Drechen|
+F|51.60388|7.90706|Friedhof Wambeln|
+F|51.62502|7.96769||
+F|51.62521|7.96647||
+F|51.62795|7.86047|Evangelischer Friedhof Rhynern|
+F|51.62991|7.85935||
+F|51.63019|7.86089|Ehrenfriedhof "An der Lohschule"|
+F|51.63187|7.86095|Katholischer Friedhof St. Regina Rhynern|
+F|51.63796|7.91815|Katholischer Friedhof Süddinker|
+F|51.64298|7.96314|Friedhof Dinker|
+F|51.64348|7.96472||
+F|51.64979|7.82445||
+F|51.65254|7.83537|Friedhof Berge|
+F|51.65293|7.83596||
+F|51.65403|7.86594|Friedhof Westtünnen|
+F|51.66484|7.84894|Haus Caldenhof alter Privatfriedhof|
+F|51.66511|7.87639|Katholischer Friedhof Kreuzkamp|
+F|51.66959|7.83148|Südenfriedhof|
+F|51.67011|7.88466|Evangelischer Friedhof Braam-Ostwennemar|
+F|51.67066|7.86186|Kommunalfriedhof Birkenallee|
+F|51.67881|7.92067|Katholischer Friedhof Geithe|
+F|51.68428|7.80389|Nordenfriedhof|
+F|51.68570|7.84926|Evangelischer Friedhof Mark|
+F|51.68647|7.83241|Ostenfriedhof|
+F|51.69378|7.94700|Evangelischer Friedhof Uentrop|
+F|51.69895|7.88944|Friedhof Lippestraße|
+M|51.61476|7.95518|Penny|Mo-Sa 07:00-22:00
+M|51.61575|7.96480|ALDI Nord|Mo-Sa 08:00-20:00
+M|51.61597|7.96209|EDEKA Sauer|Mo-Sa 08:00-20:00
+M|51.61676|7.84905|REWE To Go|PH,Mo-Su 00:00-24:00
+M|51.61685|7.84891|Truckstop Hamm|
+M|51.62965|7.84921|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|51.63735|7.85167|Asian-House Himalaya|Mo-Fr 09:00-18:30; Sa 09:00-14:00
+M|51.64318|7.84458|Shell|24/7
+M|51.64340|7.84605|REWE Räker|Mo-Sa 07:00-21:00; Su,PH off
+M|51.65405|7.80478|Dies&Mehr|
+M|51.65829|7.85346|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH,Su off
+M|51.66096|7.83358|Aldi|Mo-Sa 07:00-21:00; PH closed
+M|51.66501|7.82754|Kaufland|Mo-Sa 07:00-22:00; Su off
+M|51.66797|7.81795|Aldi|Mo-Sa 07:00-21:00
+M|51.67049|7.83901|Manu's Lädchen|Mo-Fr 06:00-14:00; Sa 06:00-12:30
+M|51.67107|7.82380|Rewe|Mo-Sa 07:00-22:00
+M|51.67207|7.81472|ARAL|24/7
+M|51.67291|7.81220|Penny|Mo-Sa 07:00-22:00; Su, PH off
+M|51.67465|7.84006|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|51.67541|7.82265|Ghimirea|Mo-Sa 10:00-12:30,14:00-19:00
+M|51.67658|7.81127|Paradiese Kiosk|
+M|51.67752|7.87626|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.67806|7.81269|Ali's Asia Store|Mo-Sa 09:00-20:30
+M|51.67852|7.81175|Arabisches Haus|Mo-Sa 09:00-20:00; Su,PH off
+M|51.68035|7.81373|k kiosk|Mo-Fr 07:00-18:00
+M|51.68054|7.81293|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|51.68074|7.81986|Edeka Bösel|Mo-Sa 07:00-21:00
+M|51.68082|7.81151|Lemmi Markt|Tu-Fr 09:00-19:00; Sa 09:00-16:00; Mo,Su,PH off
+M|51.68112|7.81530|PAK Asien Shop|Mo-Sa 09:00-21:00
+M|51.68126|7.81347|DEPO Hamm|Mo-Fr 09:00-19:00; Sa 08:00-18:00; Su,PH off
+M|51.68206|7.82091|FUgE Weltladen|Mo-Fr 10:00-13:00,15:00-18:00; Sa 09:30-13:00; Su,PH off
+M|51.68239|7.86209|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.68352|7.84085|Edeka Weber|Mo-Sa 07:00-21:00
+M|51.68452|7.85705|Hofladen Wilms|Tu,Th 10:00-12:00,15:00-18:00
+M|51.68767|7.88579|EDEKA|Mo-Sa 07:00-21:00
+M|51.68838|7.88599|Lidl|Mo-Sa 07:00-21:00; PH, Su off
+M|51.68864|7.80170|Penny Hammer Norden|Mo-Fr 07:00-22:00
+M|51.68876|7.88626|Aldi|Mo-Sa 07:00-20:00; PH,Su off
+M|51.68908|7.88379|Rewe Gilke|Mo-Sa 07:00-22:00
+M|51.69187|7.86621|PENNY|Mo-Sa 07:00-22:00
+M|51.69204|7.94775|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.69214|7.80331|Mix Markt|Mo-Fr 09:00-19:00; Sa 09:00-18:00; Su,PH off
+M|51.69368|7.80724|Lidl|Mo-Sa 07:00-21:00
+M|51.69511|7.82123|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|51.69870|7.83001|Erdemli Megastore|Mo-Sa 08:00-20:00
+T|51.62987|7.87140||24/7
+T|51.63001|7.87331||24/7
+T|51.63203|7.87370||24/7
+T|51.66261|7.81519||
+T|51.66407|7.81666||
+T|51.67812|7.80878|rail & fresh WC|Mo-Su,PH 06:00-22:00
+T|51.68035|7.81770||
+T|51.68084|7.81317||
+T|51.68186|7.81279||
+T|51.68190|7.81411||
+T|51.68273|7.88105||
+T|51.68284|7.88475||
+T|51.69199|7.89550||
+T|51.69315|7.97011||
+T|51.69355|7.96983||
+T|51.69913|7.91555||
+W|51.61688|7.95552||
+W|51.68158|7.82013||
+W|51.68825|7.88562||
+W|51.69268|7.94729||

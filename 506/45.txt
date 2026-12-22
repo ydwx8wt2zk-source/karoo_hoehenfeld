@@ -1,0 +1,45 @@
+B|50.61631|9.11374|Bäckerei-Konditorei Richter|
+B|50.62167|9.08880||
+B|50.64646|9.03292|Vulkan Bäker|Mo-Sa 05:30-12:30, We-Fr 14:30-17:30, Su 07:30-10:30
+B|50.65022|9.17138|Richter|Mo 06:00-12:30, Tu-Fr 06:00-12:30, 14:30-17:30, Sa 06:30-12:30, Su 07:30-10:30
+C|50.61628|9.02739|Eiscafe Italia da Roberto e Sabrina|Tu-Fr,Su 12:00-20:00; Sa 12:00-19:00
+C|50.64579|9.03291|Eis Cafe Capri|We-Su 11:30-19:00; Tu 12:00-19:00; Mo off
+F|50.60533|9.14484|Friedhof Unter-Seibertenrod|
+F|50.60684|9.04402||
+F|50.61120|9.02515|Friedhof Flensungen|
+F|50.61183|9.04176|Friedhof Ilsdorf|
+F|50.61316|9.18014|Friedhof Stumpertenrod|
+F|50.61688|9.11452|Friedhof Ober-Ohmen|
+F|50.62489|9.08240|Friedhof Ruppertenrod|
+F|50.62933|9.05867|Friedhof Wettsaasen|
+F|50.62972|9.02780|Friedhof Merlau|
+F|50.63383|9.04938|Friedhof Kirschgarten|
+F|50.63858|9.15891|Friedhof Klein-Felda|
+F|50.63858|9.15892||
+F|50.64018|9.15099|Friedhof Zeilbach|
+F|50.64180|9.02908||
+F|50.64671|9.17471|Judenfriedhof Kestrich|
+F|50.64706|9.02574|Friedhof Nieder-Ohmen|
+F|50.65052|9.18941|Friedhof Kestrich|
+F|50.65413|9.13962|Friedhof Ermenrod|
+F|50.65509|9.17132|Friedhof Groß-Felda|
+F|50.66159|9.14925|Schellnhäuser Friedhof|
+F|50.66624|9.08114|Friedhof Elpenrod|
+F|50.66878|9.10152|Friedhof Hainbach|
+F|50.68462|9.03491|Friedhof Burg-Gemünden|
+F|50.69384|9.01825|Friedhof Bleidenrod|
+F|50.69412|9.09096|Friedhof Otterbach|
+F|50.69589|9.05587|Friedhof Nieder-Gemünden|
+M|50.61468|9.18229|Edeka|
+M|50.61469|9.11438|Nahkauf|
+M|50.61625|9.02537|Penny|Mo-Sa 07:30-20:00
+M|50.61659|9.02512|Rewe|Mo-Sa 07:00-22:00
+M|50.61968|9.02956|EDEKA Sohl|Mo-Sa 08:00-20:00
+M|50.63695|9.02996|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su off
+M|50.64902|9.17756|Tante Enso|Mo-Sa 08:00-20:00
+M|50.68920|9.04690|Netto Marken-Discount|Mo-Sa 07:00-21:00
+T|50.60776|9.03533||
+W|50.62449|9.08302||
+W|50.62477|9.08258||
+W|50.68461|9.03471||
+W|50.69573|9.05562||

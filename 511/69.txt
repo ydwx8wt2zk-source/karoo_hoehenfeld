@@ -1,0 +1,77 @@
+B|51.10512|13.90568|Bäckerei Eisold|Mo-Fr 06:30-13:30; Sa 07:00-10:00
+B|51.10533|13.92139|Bäckerei Raddatz|Mo-Fr 07:00-20:00
+B|51.11210|13.89861|Eisold|Mo-Fr 06:30-19:00; Sa 06:30-18:00
+B|51.11232|13.91816|Ottendorfer Mühlenbäcker|
+B|51.11681|13.92050|Bäckerei Päßler|Mo-Fr 06:30-18:00; Sa 06:30-11:00
+B|51.12009|13.92151|Ottendorfer Mühlenbäcker|Mo-Sa 06:30-20:00; Su 07:00-18:00
+B|51.12581|13.84105|Bäckerei & Konditorei Fiedler|Mo 06:30-13:00; Tu-Fr 06:30-18:00; Sa 06:30-11:00
+B|51.13002|13.91649|Ottendorfer Mühlenbäcker|Mo-Sa 07:00-19:00; PH off
+B|51.15333|13.96275|Bäckerei Kunath|Mo-Fr 05:00-18:00; Sa 05:00-10:00; Su,PH off
+B|51.15519|13.90769|Bäckerei Kunath|Mo-Fr 07:00-11:00,14:00-17:00; Sa 07:00-10:00
+B|51.16260|13.84462|Bäckerei Jacobi|Tu-Fr 06:00-18:00; Sa 05:30-11:00
+B|51.17826|13.82412|Bäckerei Raddatz|Mo-Fr 07:00-19:00; Sa 07:00-16:00
+B|51.17913|13.82663|Ottendorfer Mühlenbäcker|
+B|51.18410|13.84350|Konditorei Gnauck|Mo 05:00-12:00; Tu-Fr 05:00-18:00; Sa 05:00-10:00
+B|51.18551|13.82868|Bäckerei und Konditorei Hofmann|
+B|51.18794|13.83389|Brot- und Feinbäckerei Roland Krafczyk|Mo-Fr 06:00-12:30; Tu 15:00-17:30; We-Fr 15:00-17:30; Sa 06:00-10:30
+B|51.19057|13.83361|Bäckerei & Konditorei Gnauck|
+C|51.11856|13.92265|Konditorei Röthig|Mo-Sa 06:00-18:00; Su 13:30-18:00
+C|51.12313|13.92777|Café "Flair" & Biergarten|Mo off; Tu-Sa 08:00-18:00; Su,PH 13:00-18:00
+C|51.12343|13.93020|cafeteria|
+C|51.12751|13.97325|Almas Hof|May-Oct
+C|51.13720|13.90121|Das Cafè am Dorfladen|Tu-Su 13:00-18:00
+C|51.15554|13.96998|Café Leppersdorf|Mo-Fr 06:00-18:00; Sa,Su 06:00-17:00; PH off
+C|51.18290|13.81730|Giovanna-Eiscafe|
+C|51.18484|13.82013|Ottendorfer Mühlenbäcker|Mo-Sa 06:00-18:00; Su 06:00-17:00; PH off
+C|51.18532|13.82964|Ottendorfer Mühlenbächer|Mo-Fr 06:00-18:00; Sa 06:00-12:00; Su; PH off
+C|51.18893|13.83645|Café Kühnmühle|Mo-Su 13:00-17:00
+C|51.18954|13.83566|Eiscafe "Eisstübchen"|Fr-Su 14:00-18:00
+F|51.11289|13.95543|Friedhof Wallroda|
+F|51.12046|13.91392||
+F|51.12884|13.97436||
+F|51.13254|13.84116|Langebrücker Friedhof|
+F|51.14817|13.86703|Schönborner Friedhof|
+F|51.15060|13.95889|Friedhof Leppersdorf|
+F|51.15155|13.80801||
+F|51.15493|13.80957|Friedhof Weixdorf|
+F|51.15787|13.90482|Friedhof Wachau|
+F|51.16003|13.88048||
+F|51.16264|13.84274|Friedhof Grünberg|
+F|51.17777|13.97052||
+F|51.18627|13.83341||
+F|51.18715|13.83378||
+F|51.18966|13.90046||
+M|51.10539|13.92121|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.11214|13.89889|Netto|Mo-Sa 08:00-20:00
+M|51.11223|13.91934|Norma|Mo-Sa 08:00-20:00; PH off
+M|51.11248|13.91814|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|51.11354|13.89642|Star Shop|
+M|51.11949|13.92050|Lidl|Mo-Sa 07:00-20:00
+M|51.12029|13.92170|Edeka Scheller|Mo-Sa 07:00-20:00
+M|51.12889|13.84561|Aldi|Mo-Sa 07:00-20:00
+M|51.12915|13.91668|Aldi|Mo-Sa 07:00-20:00; PH off
+M|51.12928|13.84620|diska|Mo-Sa 07:00-20:00; PH off
+M|51.13001|13.91686|Edeka Scheller|Mo-Sa 07:00-20:00; PH off
+M|51.13023|13.91689|Bio Welt|
+M|51.15537|13.97030|NORMA|Mo-Sa 08:00-20:00; Su,PH off
+M|51.17449|13.95992|PETZ nahkauf Box|24/7
+M|51.17828|13.82606|Penny|Mo-Sa 07:00-21:00
+M|51.17847|13.82426|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.17900|13.82674|REWE|Mo-Sa 06:00-22:00
+M|51.18491|13.82927|Netto Marken-Discount|Mo-Sa 07:00-21:00
+T|51.10969|13.83225||
+T|51.11204|13.91253||
+T|51.11911|13.92495||
+T|51.11916|13.92248||
+T|51.12928|13.91636||
+T|51.14117|13.80672||
+T|51.14233|13.90247||
+T|51.14296|13.80704||
+T|51.15076|13.88079||
+T|51.15499|13.97786||
+T|51.16274|13.84242||24/7
+T|51.16320|13.81987||
+T|51.17073|13.84164||
+T|51.17208|13.84040||
+T|51.18724|13.83248||
+W|51.17635|13.97099||

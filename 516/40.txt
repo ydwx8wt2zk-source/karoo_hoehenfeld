@@ -1,0 +1,38 @@
+B|51.63354|8.10030|Bäckerei Christiani|
+B|51.63394|8.09765|Stehcafe Christiani|Mo-Fr 06:00-18:30; Sa 07:00-13:00; Su 08:00-11:30,14:00-17:00
+B|51.65130|8.05363|Bäckerei Lippling|Mo-Sa 05:30-12:30; Su,PH off
+B|51.65847|8.05031|Bäckerei Lippling|
+B|51.66326|8.14288|Hosselmann|Mo-Fr 07:30-20:00; Sa 07:00-18:00; Su 08:00-11:00
+B|51.66356|8.14096|Bäckerei Hölkemann|Mo-Fr 06:00-19:00; Sa 07:00-15:00; Su 08:00-10:30
+B|51.66437|8.04078|Bäckerei Dördelmann|
+C|51.60439|8.04722|Cafe Steinhoff|
+C|51.63024|8.12783|Antik Cafe|Sa,Su 14:00-18:00
+C|51.63813|8.16140|Cafe Humbrechting|
+C|51.66370|8.14354|Cafe Twin|Oct-Apr Tu-Su 06:00-18:00; May-Sep Tu-Su 06:00-21:00
+C|51.66445|8.10922|Landhof Kesseler|
+C|51.66649|8.03502|Café HerzStück bei Nadia|Mo-Fr 09:00-18:00; Sa,Su 09:00-16:00
+C|51.67598|8.00582|Tigges Scheune|
+F|51.60148|8.08199||
+F|51.60217|8.04126||
+F|51.62293|8.16677||
+F|51.62656|8.04234||
+F|51.63253|8.19469|Friedhof Ostinghausen|
+F|51.63552|8.10123|Friedhof Oestinghausen|
+F|51.63827|8.09611|Jüdischer Friedhof|
+F|51.65065|8.04787||
+F|51.65444|8.13928||
+F|51.65547|8.16480||
+F|51.66322|8.15423|Jüd. Friedhof|
+F|51.66399|8.14972|Friedhof Herzfeld|
+F|51.66676|8.03680|Friedhof Lippborg|
+M|51.62266|8.19684|nah & gut|Mo-Fr 07:30-12:30,14:30-17:30; Th,Sa 07:30-12:30
+M|51.63006|8.10002|Tanken und Shoppen|
+M|51.63344|8.09785|Aldi|Mo-Sa 07:00-21:00
+M|51.66297|8.13986|Penny|Mo-Sa 07:00-22:00
+M|51.66318|8.14289|Rewe|Mo-Sa 06:00-21:00
+M|51.66455|8.04080|Elli|Mo-Sa 07:00-20:00; Su,PH off
+T|51.63392|8.09842|Toilettenhäuschen|Mo-Su 07:00-21:00
+T|51.66383|8.14365||
+T|51.66530|8.03841||
+T|51.66646|8.03470||
+W|51.63485|8.19747|Schneiders Quell|

@@ -1,0 +1,23 @@
+B|53.05829|12.01984|Landbäckerei Schulz|Tu-Fr 06:30-11:00, Sa 07:00-10:00
+C|53.00075|12.06331|Café Honigstübchen|
+F|53.00081|12.00076|Friedhof Grube|
+F|53.01074|12.16411|Friedhof Krams|
+F|53.01252|12.08653|Friedhof Groß Welle|
+F|53.01493|12.03056|Friedhof Viesecke|
+F|53.01539|12.00440|Friedhof Groß Werzin|
+F|53.03044|12.16399|Friedhof Vettin|
+F|53.03268|12.13134|Friedhof Lindenberg|
+F|53.03877|12.06409|Friedhof Hoppenrade|
+F|53.04171|12.00377||
+F|53.04233|12.08850|Friedhof Garz|
+F|53.04492|12.18879|Friedhof Kehrberg|
+F|53.05758|12.02000|Friedhof Krampfer|
+F|53.06368|12.09868||
+F|53.06906|12.08442||
+F|53.07545|12.18850||
+F|53.07959|12.14812||
+F|53.08948|12.01882||
+F|53.09219|12.04312||
+F|53.09232|12.19595||
+F|53.09560|12.13478|Friedhof Mesendorf|
+F|53.09617|12.00554||

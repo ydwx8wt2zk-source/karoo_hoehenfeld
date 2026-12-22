@@ -1,0 +1,29 @@
+B|49.85303|5.25695|Boulangerie Hardy|Mo-Sa 06:00-12:30
+B|49.85409|5.39991|La Ferme de l'abreuvoir|
+B|49.85426|5.25681|Boulangerie Gilson|Mo-Sa 06:00-12:00,13:30-18:30; Su 06:00-12:30
+B|49.85488|5.25378|Hardy|
+B|49.85533|5.25310||
+C|49.85818|5.37292|Café de la Jeunesse|
+F|49.80090|5.20895|Ancien cimetière de Mortehan|
+F|49.80307|5.36027|Cimetière de Martilly|
+F|49.81652|5.32689|Cimetière de Saint-Médard|
+F|49.82653|5.38874|Cimetière de Warmifontaine|
+F|49.82689|5.39048|Vieux cimetière|
+F|49.83627|5.30409|Cimetière d'Orgeo|
+F|49.84110|5.32451|Cimetière de Biourge|
+F|49.84810|5.33428|Cimetière de Rossart|
+F|49.84964|5.39651|Cimetière de Tournay|
+F|49.85340|5.25024|Cimetière de Bertrix|
+F|49.85392|5.39767||
+F|49.85867|5.37118|Cimetière de Grandvoir|
+F|49.87904|5.21109||
+F|49.88518|5.26551|Cimetière militaire de Luchy|
+F|49.89919|5.36056|Cimetière de Neuvillers|
+M|49.84145|5.25366|L'épicerie du Cellier|We-Th 13:30-19:00; Fr-Sa 09:30-12:30,13:30-19:00; Su 09:00-12:00
+M|49.85567|5.25170|Carrefour|
+M|49.85729|5.25746|L'épicerie Bio|
+M|49.86319|5.25173|Aldi|
+M|49.87067|5.37937||
+M|49.87432|5.24784|Lidl|Mo-Fr 09:30-20:00; Sa 08:30-19:00; PH off
+M|49.87464|5.24936|Delhaize|Mo-Sa 08:00-20:00; Su 08:00-19:00
+T|49.85274|5.26764||

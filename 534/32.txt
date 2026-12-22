@@ -1,0 +1,5 @@
+B|53.40043|6.45538|Stoet&Ainvoud|Th-Fr 14:00-17:00
+B|53.40111|6.47654|Brood Depot|
+F|53.40080|6.47637||
+F|53.40094|6.42574|Begraafplaats Wierhuizen|
+F|53.40246|6.47736|Gemeentelijke begraafplaats Westernieland|

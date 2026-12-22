@@ -1,0 +1,40 @@
+B|50.63107|13.49357|Bäckerei Schmieder|Mo,Sa 06:00-10:00; Tu-Fr 06:00-17:00; Su,PH off
+B|50.64530|13.46420|Bäckerei & Konditorei Walther|
+B|50.64773|13.44763|Bäckerei Schmieder|Mo 07:00-10:00; Tu-Th 07:00-17:00; Fr 06:30-17:00; Sa 06:30-10:00; Su,PH off
+B|50.64826|13.45213|Bäckerei Schmieder|Mo 07:00-10:00; Tu-Th 07:00-17:00; Fr 06:30-17:00; Sa 06:30-10:00; Su,PH off
+B|50.64832|13.45077|Bäckerei Barthel - Der Holzbackofen|
+B|50.64853|13.45010|Bäckerei + Konditorei Barthel|Mo-Sa 06:30-17:30; PH,Su 13:00-17:30
+B|50.64969|13.45072|Schellenberger|
+B|50.65204|13.44984|Bäckerei & Konditorei Walther|Mo-Fr 07:00-20:00; Sa 07:00-18:00; Su,PH off
+B|50.66275|13.41712|Bäckerei Schellenberger|Mo-Fr 07:00-17:00; Sa 07:00-11:00; Su,PH off
+B|50.67339|13.46001|Erzgebirgische Landbäckerei Drebach|
+B|50.67410|13.46469|Bäckerei & Konditorei Heinz Gehmlich|Th,Fr 11:00-17:30; Sa 07:00-11:30
+C|50.64512|13.46193|Seiffener Nussknackerhaus|Mo-Sa 09:30-18:00; Su 10:00-18:00
+C|50.64782|13.44813|Holzwurm|Mo-Su,PH 12:00-17:00
+C|50.64819|13.45387|Caféchen Seiffen|Mo-Su,PH 11:30-17:00
+C|50.64854|13.45015|Café Barthel|Mo-Sa 06:30-17:30; PH,Su 13:00-17:30
+C|50.67676|13.46696||
+C|50.69107|13.48971|Lösermühle mit Eisgarten-Sonnenschein|
+F|50.63177|13.49419|Friedhof Deutscheinsiedel|
+F|50.63338|13.45311|Friedhof Oberseiffenbach|
+F|50.64664|13.45159||
+F|50.65092|13.43672||
+F|50.67049|13.44964||
+F|50.67485|13.46116||
+F|50.67517|13.40735||
+M|50.60608|13.43729|Mini Market|
+M|50.61006|13.43284|F1 free|
+M|50.65218|13.44987|Penny|Mo-Sa 07:00-20:00; Su,PH off
+M|50.67345|13.45995|Edeka|
+M|50.67781|13.40373|Bärbel's Party-Service|
+M|50.68458|13.47424|Am Hanfgarten - Fam. Fischer|
+T|50.60338|13.46468||
+T|50.63255|13.49244||
+T|50.64745|13.45154||
+T|50.64820|13.44821||
+T|50.64981|13.45056||09:00-18:00
+T|50.65374|13.44511||
+T|50.67511|13.46603||
+W|50.64423|13.41515|Tipp'l-Quelle|
+W|50.67070|13.48943||
+W|50.69922|13.55348||

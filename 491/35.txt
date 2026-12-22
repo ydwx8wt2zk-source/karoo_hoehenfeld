@@ -1,0 +1,108 @@
+B|49.10456|7.05773|L'instant gourmand G&A|Tu-Fr 06:00-13:30; Sa-Su 06:00-12:30
+B|49.10781|7.07009|Woirgard|Mo-Fr 06:00-18:30; Sa 06:00-15:00; Su,PH 06:00-12:30
+B|49.10918|7.06401|Boulangerie Balkan|
+B|49.11008|7.06794|Boulangerie Behr|
+B|49.11040|7.06907|Boulangerie Froehlich|Mo-Sa 06:30-18:30
+B|49.11338|7.04713|Pain-Patisserie Salon de thé|Mo 05:30-18:00; Tu-Fr 05:00-19:00; Sa 06:30-18:00; Su, PH 06:30-12:00
+B|49.11435|7.09743|Marie Blachère|Mo-Sa 06:30-20:00
+B|49.11525|7.18115||
+B|49.11801|7.09672|Boulangerie Pâtisserie O. Blé d'Or|Tu-Th 05:00-16:00; Fr 05:00-18:00; Sa 05:00-13:00; Su 06:00-12:00
+B|49.11909|7.06186|Bäckerei Mischo|Mo-Sa 07:00-20:00
+B|49.11982|7.08921|Stenger Boulangerie Pâtisserie|Mo-Su 06:30-12:30; Mo-Fr 14:00-18:30; Sa 14:00-17:30
+B|49.13399|7.04276|Marie Blachère|Mo-Sa 06:30-19:30; PH,Su closed
+B|49.13698|7.12811|La Fournée du Château|Mo, Su 07:00-12:00; Tu, We, Fr, Sa 06:00-17:30; Th 06:00-13:00, 14:00-17:30
+B|49.13723|7.18124|Bäckerei Mischo|Mo-Su 05:30-10:00
+B|49.13829|7.18231|Bäckerei Couturier|
+B|49.14375|7.05284|Bäckerei Jung & Dieudonné|
+B|49.15178|7.11555|Dorfbäckerei Ackermann|Tu,Th,Fr 06:00-12:30,14:00-18:15; We 06:00-12:30; Sa 06:00-13:00
+B|49.15695|7.03496|Brot & Sinne|Mo-Tu,Th-Fr 06:00-17:30; We 06:00-14:30; Sa 07:30-14:00; PH,Su closed
+B|49.15804|7.02784|Boulangerie Russo|Mo-Fr 04:30-18:00; Sa 04:30-17:30; Su 04:30-17:00
+B|49.15832|7.02714|Boulangerie Colasse|Tu-Sa 04:30-18:00; Su 06:00-17:00
+B|49.17876|7.03668|Brot und Sinne|Mo-Fr 06:00-13:30; Sa 07:30-14:00; Su 08:00-12:00
+B|49.19533|7.18342|Bäckerei Lenert|
+C|49.10972|7.06737|Chez Luc|
+C|49.11026|7.07027|Brasserie de la Mairie|Mo 00:00-01:00,09:00-19:00; Tu 09:00-14:00; We 09:00-24:00; Th-Fr 00:00-01:00,09:00-24:00; Sa 00:00-01:00,10:00-24:00; Su 00:00-01:00,15:00-24:00; PH off
+C|49.11082|7.06897|Café chez Alex|
+C|49.11091|7.06501|La Crèperie|
+C|49.11108|7.06456|Café de Paris|
+C|49.11122|7.06951|Le Bounty|
+C|49.11156|7.06685|Au Café des Délices|Tu, Th 09:00-18:00; We 10:30-18:00; Fr 09:00-21:00; Sa 10:30-21:00
+C|49.11634|7.06641|VCafe Bar de la Frontiere|
+C|49.11667|7.06757|Am Alten Zoll|
+C|49.11755|7.06399|Ragno d'Oro|
+C|49.13567|7.18485|Café Fräulein Ida|Sa 12:00-18:00; Su 13:00-18:00
+C|49.15567|7.03570|Eiscafé Kaos|
+C|49.17414|7.00534|Café THIL|
+C|49.18087|7.14978|Haus Lochfeld|
+C|49.18135|7.03912|Don Carlo|Mo-Su 11:00-20:30
+C|49.19895|7.02848||
+F|49.11302|7.04539|Cimetière de Welferding|
+F|49.11765|7.17471||
+F|49.11819|7.09305|Cimetière de Neunkirch|
+F|49.12063|7.05069||
+F|49.12378|7.14244||
+F|49.12864|7.11509|Cimetière de Folpersviller|
+F|49.13171|7.19991||
+F|49.13253|7.13760||
+F|49.13290|7.13035|Cimetière juif|
+F|49.13310|7.07356|Friedhof Sitterswald|
+F|49.13808|7.12545||
+F|49.13822|7.17788||
+F|49.14244|7.05318|alter Friedhof|
+F|49.14279|7.05015||
+F|49.14630|7.11181|Friedhof Bliesmengen-Bolchen|
+F|49.14797|7.12559|Soldatenfriedhof Bliesmengen – Bolchen|
+F|49.14968|7.02845|Cimetière israélite|
+F|49.15103|7.08828|Cimetière de Blies-Guersviller et Blies-Schweyen|
+F|49.15346|7.10533||
+F|49.15755|7.03008||
+F|49.15793|7.04869|Waldfriedhof Kleinblittersdorf|
+F|49.15882|7.03786|Friedhof Kleinblittersdorf|
+F|49.15918|7.02951|Cimetière de Grosbliederstroff|
+F|49.16469|7.09260||
+F|49.16603|7.15899||
+F|49.17576|7.13290|Waldruhestätte|
+F|49.17834|7.00010||
+F|49.18224|7.03978|Friedhof Bübingen|Nov-Feb: Mo-Su,PH 08:00-17:00; Mar: Mo-Su,PH 08:00-18:00; Apr: Mo-Su,PH 07:00-19:00; May-Aug: Mo-Su,PH 07:00-20:00; Sep: Mo-Su,PH 07:00-19:00; Oct: Mo-Su,PH 08:00-18:00; Nov 01 08:00-19:00 open "Allerheiligen"; Nov 20-26 Su 08:00-17:00 open "Totensonntag"
+F|49.18616|7.16473|Friedhof Wittersheim|
+F|49.18886|7.10031||
+F|49.19816|7.18962||
+F|49.19939|7.14133|Friedhof Ormesheim|
+M|49.10383|7.07234|Intermarché des Faïenceries|Mo-Sa 08:00-20:00
+M|49.11071|7.06930|Carrefour City|Mo-Sa 07:00-19:00; Su 09:00-13:00
+M|49.11175|7.06884|E.Leclerc|Mo-Sa 08:00-19:00
+M|49.11348|7.10013|ALDI|Mo-Sa 08:30-20:00
+M|49.11413|7.09639|Grand Frais|Mo-Sa 09:00-19:00
+M|49.11506|7.09074|EcoFresh|Mo-Sa 08:30-19:30
+M|49.11687|7.08569|La Vie Claire|Mo-Sa 09:30-19:00
+M|49.11692|7.06552|BM Market|Mo-Fr 08:30-19:00; Sa 08:00-19:00
+M|49.11706|7.09345|Carrefour|Mo-Fr 08:30-20:30; Sa 08:30-20:00
+M|49.11736|7.08821|Lidl|Mo-Sa 08:00-20:00
+M|49.11933|7.06206|EDEKA Lonsdorfer|Mo-Sa 08:00-20:00
+M|49.12005|7.06114|Netto Marken-Discount|Mo-Sa 06:30-20:00
+M|49.13430|7.04161|NORMA|Mo-Sa 08:00-20:00; PH,Su closed
+M|49.13522|7.04542|Carrefour|Mo-Sa 08:00-20:00; PH,Su closed
+M|49.13976|7.13153|EDEKA|Mo-Sa 07:00-20:00
+M|49.14164|7.05450|AuersMarkt|
+M|49.15276|7.03872|Lidl|Mo-Sa 07:00-20:00; PH,Su closed
+M|49.15336|7.03793|REWE|Mo-Sa 07:00-20:00; PH,Su closed
+M|49.15352|7.03765|Aldi Süd|Mo-Sa 08:00-20:00; PH,Su closed
+M|49.15417|7.02722|Carrefour Express|Mo-Sa 08:00-20:00; Su 08:00-12:00
+M|49.15722|7.03460|Samos Welt|Mo,Tu,Th,Fr 08:30-12:30,14:30-18:00; We,Sa 08:30-12:30
+M|49.16456|7.08931|Bliestal-Markt|Mo-Fr 07:00-18:30; Sa 07:00-13:30; Su, PH off
+M|49.18164|7.03902|CAP-Markt|Mo-Sa 07:00-20:00; Su,PH closed
+M|49.19535|7.02381|REWE To Go|24/7
+M|49.19752|7.01963|Bonjour|Mo-Fr 06:00-19:00; Sa 07:00-18:00; Su 08:00-18:00
+T|49.10730|7.06909||
+T|49.11026|7.07082||Mo-Su,PH 00:00-23:00
+T|49.11103|7.06582||
+T|49.12579|7.18210||
+T|49.12963|7.05214||
+T|49.13312|7.17883||
+T|49.13689|7.13021||
+T|49.15306|7.03050||
+T|49.15869|7.02977||
+T|49.19119|7.02966||
+T|49.19209|7.02801||
+T|49.19743|7.01961||
+W|49.11153|7.06530||

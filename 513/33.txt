@@ -1,0 +1,221 @@
+B|51.30094|6.73896|Schuster|Mo-Fr 06:30-19:00; Sa 06:30-18:00; Su,PH 08:00-13:00
+B|51.30102|6.74048|Bolten|Mo-Fr 06:30-18:30; Sa 06:30-17:00; Su 08:00-17:00
+B|51.30127|6.73611|Wunderhaus & Terbuyken|Mo-Fr 08:00-18:30; Sa 08:00-16:00
+B|51.30349|6.68042|Wilhelm Bölte Bäckerei und Konditorei|Sa 07:00-13:00; Tu-Fr 08:00-13:00
+B|51.31297|6.75531|Bäckerei Bolten|Mo-Sa 06:00-17:00; Su 08:00-17:00
+B|51.31894|6.74602|Bäckerei Wittlaer|Mo-Fr 07:00-19:00; Sa 07:00-18:00; Su 07:00-14:00
+B|51.32184|6.74099|Bäckerei Bolten|Mo-Fr 06:30-17:00; Sa 06:30-13:00,07:00-12:00
+B|51.32301|6.74121|Bäcker Schüren|
+B|51.32753|6.67144|Pesch|
+B|51.32899|6.61490|Büsch|
+B|51.32910|6.61161|Backhaus Krefeld|
+B|51.33269|6.78806|Kamps|Mo-Fr 07:00-19:00; Sa 07:00-17:00; Su 07:30-13:00
+B|51.33277|6.78829|Mehr als Brot|Mo-Sa 06:30-19:00; Su 06:30-17:00
+B|51.33291|6.61248|Bäckermeister Hendker|Mo-Fr 06:30-14:00; Sa 06:30-13:00; Su 08:00-12:00
+B|51.33620|6.64314|Bäckerei Hendker|Mo-Sa 06:00-20:00
+B|51.34703|6.61840|Bäckerei Röttges|
+B|51.34728|6.61841|Bäckerei Sommer|Mo-Fr 06:30-18:30; Sa 06:30-14:00; Su 08:00-12:00
+B|51.34866|6.64685|Bäckerei Hoenen Café Bar|
+B|51.35068|6.78611|Bäckerei Sieveneck|Mo-Fr 06:00-17:00; Sa 06:00-13:00; Su 08:00-17:00
+B|51.35082|6.60252|Bäckermeister Hendker|Mo-Fr 06:30-18:30; Sa 06:30-14:00; Su 08:00-16:30
+B|51.35523|6.64901|Landbäckerei Stinges|
+B|51.35798|6.68352|Bäckerei & Cafe Döbbe|
+B|51.35832|6.63380|Bäckerei Hoenen Mühlencafé|Mo-Fr 05:30-18:00; Sa 05:30-13:00; Su 08:00-16:00
+B|51.35901|6.78017|Schollin|
+B|51.36187|6.74890|Malzers|Mo-Sa 08:00-20:00
+B|51.36364|6.61398|Bäckermeister Hendker|Mo-Fr 05:30-18:30; Sa 05:30-13:00; Su 08:00-12:00
+B|51.36417|6.77828|Bäckerei Döbbe|Mo-Fr 06:00-18:00; Sa 06:00-16:00; Su 07:00-14:00
+B|51.36595|6.75173|Bäckerei Brockerhoff|Mo-Sa 06:30-13:00, Mo,Tu,Th,Fr 15:00-18:00
+B|51.36732|6.77850|Bäckerei Bolten|Mo-Fr 06:30-18:00; Sa 06:30-14:00; Su 07:30-14:00
+B|51.36756|6.62091|Bäckerei Hoenen|Mo-Sa 06:30-18:30; Su 08:00-16:30
+B|51.36936|6.75215|Bäckerei Bolten|Mo-Fr 05:30-18:00; Sa 05:30-13:00; Su 08:00-12:00
+B|51.36963|6.73723|Hosselmann|
+B|51.37057|6.74936|Döbbe|Mo-Fr 05:00-18:00; Sa 06:00-15:00; Su 07:00-14:00
+B|51.37141|6.76699|Bäckerei Bolten|Mo-Fr 05:00-18:00; Sa 05:00-13:00; Su 08:00-12:00
+B|51.37272|6.78543|Büsch|
+B|51.37527|6.76069|Bäckerei Bolten|Mo-Fr 06:00-18:00; Sa 06:00-16:00; Su 07:30-16:30
+B|51.38191|6.76014|Büsch|Mo-Sa 07:00-22:00; Su 07:30-12:00
+B|51.38267|6.74766|Aldi Süd|Mo-Sa 08:00-21:00
+B|51.38394|6.76149|Potthast|Mo-Fr 05:15-18:30; Sa 05:15-14:00
+B|51.38405|6.76401|Bolten|Mo-Fr 06:00-18:00; Sa 06:00-14:00; Su 07:30-14:00
+B|51.38882|6.75876|Schollin|Mo-Fr 05:00-19:00; Sa 05:00-17:00; Su 06:00-17:00
+B|51.38990|6.70724|Müller's Bäckerladen|Mo-Fr 06:00-18:30; Sa 06:00-18:30; Su 07:00-17:00
+B|51.39095|6.75221|Döbbe|
+B|51.39104|6.70727|Bertram|Mo-Fr 06:00-18:00; Sa 06:00-13:00
+B|51.39107|6.64560|Wiedemann|
+B|51.39232|6.79707|Alte Dorfbäckerei|Mo-Sa 06:00-13:00, Mo-Th 15:00-18:00
+B|51.39328|6.65655|Wiedemann|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 14:00-16:00
+B|51.39731|6.75337|Malzers|
+B|51.39753|6.66130|Malzers|
+B|51.39758|6.66878|Bäckerei Schollin|Mo-Fr 06:00-17:00; Sa 06:00-14:00; Su 07:00-14:00
+B|51.39927|6.71087|Döbbe|Mo-Fr 06:00-18:00; Sa 06:00-15:00; Su 07:00-13:00
+C|51.30081|6.73897|Cafe Schuster / K5|Mo-Fr 08:30-19:00; Sa 08:00-18:00; Su,PH 08:00-19:00
+C|51.30090|6.73898|Schuster|
+C|51.30135|6.73755|Ponte Gelato|
+C|51.30138|6.74026|Eiscafé Boutique|
+C|51.30144|6.73729|Wunderhaus deli&friends|Mo-Sa 08:00-20:00; Su 09:00-18:00
+C|51.30212|6.68059|La Pähd|
+C|51.30255|6.68110|Eiscafe Cortina|
+C|51.30420|6.67928|Löffelgold|Mo,Tu,Fr,Sa 09:30-18:00; Su 14:00-18:00; We,Th off
+C|51.31159|6.63220|Segafredo|
+C|51.32128|6.60250|Bäckerei Hoenen|
+C|51.32898|6.78079|Café.komm|Mo 11:00-12:30,15:00-18:00; Tu 15:00-18:00; We 10:00-12:30,15:00-18:00; Th 15:00-18:00
+C|51.33027|6.61174|Juliano's Gelateria|
+C|51.33143|6.61179|Konditorei Leven|Mo-Tu off; We-Sa 09:00-17:30; Su 10:00-17:00
+C|51.33280|6.78839|Eiscafe Rose|11:00-19:00
+C|51.33448|6.63660|Nettes Eiscafe|Tu-Fr 13:00-18:00,Sa-Su 12:00-18:00
+C|51.34022|6.65385|BackKultur|Mo-Fr 05:00-18:00; Sa 07:00-13:00
+C|51.34087|6.60166|Zoocafé|
+C|51.34644|6.61835|Sylter Eiscafe|Mo-Fr 11:00-18:00; Su 12:00-18:00
+C|51.34739|6.77856|Café Liebelein|Mo-Th 09:30-12:30
+C|51.34781|6.61014|Salut! das EigenARTbistro|Mo-Sa 11:00-15:00,17:00-21:00
+C|51.34800|6.61967|Café Exquisit|Tu-Fr 09:00-18:30; Sa 09:00-18:00; Su 10:00-18:00
+C|51.35206|6.64793|Café am Eulenturm|Mo-Fr 08:00-20:00; Sa-Su 09:00-18:00
+C|51.35282|6.68285|Bauerncafé Ellerhof|
+C|51.35431|6.65018|Markt Café|Mo-Fr 09:00-18:00; Sa 09:00-18:00; Su, PH 10:00-18:00
+C|51.35493|6.64951|Passage Cafe|
+C|51.35546|6.64920|CaféIN Uerdingen (Coffee/Bar/IceLounge)|Mo-Sa 09:00-19:00; Su 10:00-19:00
+C|51.35634|6.64878||
+C|51.35646|6.64871|Beans & Sweets|Mo-Fr 09:30-18:00, Sa 09:30-18:00, Su 12:00-16:00
+C|51.36174|6.74877|La Cup|Mo-Sa 08:00-20:00
+C|51.36404|6.75534||
+C|51.36525|6.78122|Bistro|Mo-Th 08:00-23:00, Fr,Sa 08:00-24:00, Su 08:00-23:00
+C|51.36530|6.77850|Eiscafé Florenz|Mo-Su 11:00-20:00
+C|51.36657|6.72376|Cafe Dostlar|
+C|51.36926|6.75217|Da Pian 2|We-Mo 10:00-20:00
+C|51.36971|6.64512|Cafe Ambiente|
+C|51.37053|6.78116|Eiscafe La Fina|Mo-Fr 12:00-19:00, Sa-Su 11:00-19:00
+C|51.37169|6.77894|DOLCE Café da Pino|Tu-Sa 09:00-17:00; Su 10:00-17:00
+C|51.37286|6.78022|Baguette Liebe|Mo-Fr 08:00-17:00; Sa 10:00-15:00
+C|51.37667|6.75930|Eiscafe Da Pian|Mo-Su,PH 11:00-20:00
+C|51.37670|6.63068|Cafe am Elfrather See|Mo-Sa 11:00-18:00; Su,PH 10:00-18:00; Tu off
+C|51.38077|6.78533||
+C|51.38370|6.76058|Inizio EspressoBar|Mo off; Tu-Th 09:30-18:00; Fr 09:30-18:00; Sa,Su 10:00-14:00
+C|51.38382|6.76519|Viola|
+C|51.38401|6.76286|Macaronist|Mo,Tu,Th,Fr 08:00-18:00; Sa 09:00-17:00; Su 09:00-16:00; We off
+C|51.38630|6.74225|Eiscafe Rialto|
+C|51.38947|6.79525|Seebüdchen|Mo-Su,PH 10:00-20:30
+C|51.39163|6.70760|Eis-Café Romeo|Mar-Oct: Mo-Su 10:00-22:00
+C|51.39243|6.79098|Bolten|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:30-17:00
+C|51.39250|6.79831|RheinEis|Tu-Su 11:00-20:00
+C|51.39256|6.79086|Konditorei Dobbelstein|Tu-Fr 08:30-18:00; Sa,Su 09:00-18:00
+C|51.39691|6.78343|Kanne Café|
+C|51.39951|6.60257|Hofcafé Apfelparadies|Mo-Fr 09:00-18:00; Sa 09:00-14:00; Su off
+F|51.30042|6.74069|Katholischer Friedhof Kaiserswerth|
+F|51.30083|6.73979||
+F|51.30097|6.74652|Fronbergfriedhof|
+F|51.30201|6.66962|Ehem. Jüdischer Friedhof Lank|
+F|51.30332|6.76057|Friedhof Kalkum|
+F|51.30537|6.68359|Lanker Friedhof|
+F|51.30680|6.69414|Friedhof Lank II|
+F|51.31609|6.75455|Katholischer Friedhof St. Remigius|
+F|51.32221|6.74190|Friedhof Wittlaer|
+F|51.32430|6.67922|Friedhof Gellep-Stratum|
+F|51.32493|6.61923|Oppumer Friedhof|
+F|51.33542|6.79128|Friedhof Angermund|
+F|51.33871|6.64154|Friedhof Linn|
+F|51.35161|6.78184|Katholischer Friedhof St. Hubertus Am Rahmer Bach|
+F|51.35305|6.71526||
+F|51.35351|6.68680||
+F|51.35389|6.61804|Bockumer Friedhof|
+F|51.36368|6.75621||
+F|51.36425|6.70071|Friedhof Ehingen|
+F|51.36569|6.64943|Alter Friedhof|
+F|51.36967|6.74437|Gemeindefriedhof St. Peter und Paul|
+F|51.37033|6.66552|Friedhof Hohenbudberg|
+F|51.37190|6.64622|Friedhof Uerdingen|
+F|51.37571|6.61792|Elfrather Friedhof|7:00-sunset
+F|51.37632|6.62038||
+F|51.37861|6.77161|Friedhof Buchholz|
+F|51.37874|6.73851|Evangelischer Friedhof Wanheim|
+F|51.38099|6.60108|Friedhof Traar|
+F|51.38176|6.60077||
+F|51.38314|6.67469|Zentralfriedhof|
+F|51.38724|6.70104|Friedhof Friemersheim|
+F|51.39421|6.76657|Waldfriedhof|
+F|51.39882|6.66005|Friedhof Rumeln-Kaldenhausen|
+M|51.30099|6.73700|Rewe|Mo-Sa 07:00-22:00; Su,PH off
+M|51.30361|6.68023|Netto Marken-Discount|Mo-Sa 07:00-22:00; PH off
+M|51.30404|6.67900|Edeka|Mo-Sa 07:00-22:00
+M|51.31648|6.60296|Partyservice Schroers|
+M|51.31890|6.74634|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|51.32194|6.60536|PENNY Oppum|Mo-Sa 07:00-21:00; PH off
+M|51.32235|6.60422|Lidl|Mo-Fr 08:00-17:00, Sa 08:00-12:00
+M|51.32295|6.60650|Aldi Süd|Mo-Sa 07:00-21:00; PH off
+M|51.32297|6.74115|Nahkauf|Mo-Fr 08:00-19:00; Sa 08:00-14:00
+M|51.32355|6.76939|LIDL Angermund|Mo-Sa 07:00-21:00
+M|51.32755|6.61499|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.32916|6.61599|Aldi Süd|Mo-Su 08:00-21:00
+M|51.32917|6.61520|EDEKA|Mo-Sa 06:30-21:00
+M|51.32963|6.66993|Rewe Rippers|Mo-Sa 08:00-20:00
+M|51.32971|6.78135|Aldi Süd|Mo-Sa 08:00-21:00; PH off
+M|51.33261|6.78787|Edeka Steinert|Mo-Sa 08:00-20:00
+M|51.33629|6.64316|PENNY|Mo-Sa 07:00-21:00
+M|51.33653|6.62655|Aldi Süd|Mo-Sa 08:00-20:00
+M|51.34074|6.65557|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|51.34683|6.61839|Netto City|Mo-Sa 07:00-22:00; Su off
+M|51.35455|6.64106|Aldi Süd|Mo-Sa 08:00-20:00
+M|51.35473|6.64698|Edeka-Center|Mo-Sa 07:00-21:00
+M|51.35563|6.64067|Nahkauf|
+M|51.35621|6.62530|REWE Center|Mo-Sa 07:00-22:00; Su off
+M|51.35839|6.69156|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.35853|6.65000|Museumshop Dujardin|
+M|51.35887|6.64245|Lidl|Mo-Sa 07:00-21:00
+M|51.35915|6.78016|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|51.36151|6.62383|Nahkauf Wider|Mo-Sa 08:00-20:00
+M|51.36172|6.74894|Edeka Center Angerbogen|Mo-Sa 08:00-20:00
+M|51.36380|6.77839|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.36754|6.62115|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.36797|6.72832|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.36904|6.73700|Aldi Süd|Mo-Sa 07:00-21:00
+M|51.36933|6.77820|Lidl|Mo-Sa 07:00-21:00
+M|51.36938|6.73243|Lidl|Mo-Sa 07:00-21:00
+M|51.36975|6.73708|Rewe|Mo-Sa 07:00-21:00
+M|51.37123|6.77902|Aldi Süd|Mo-Sa 08:00-21:00
+M|51.37221|6.61431|Penny|Mo-Sa 08:00-21:00; Su, PH off
+M|51.37273|6.78535|Edeka Nah & Gut Jähnke|Mo-Fr 08:00-19:00; Sa 07:00-16:00
+M|51.37576|6.76056|Penny|Mo-Sa 07:00-22:00
+M|51.38187|6.76005|Edeka|Mo-Sa 07:00-22:00
+M|51.38282|6.74780|Aldi Süd|Mo-Sa 08:00-21:00
+M|51.38363|6.75924|ARTI MARKT|Mo-Sa 08:00-20:00
+M|51.38599|6.65404||
+M|51.39013|6.70725|PENNY|Mo-Sa 07:00-22:00
+M|51.39184|6.79745|Netto City|Mo-Sa 07:00-20:00
+M|51.39214|6.65669|Edeka Laudage|Mo-Sa 07:00-21:00; Su,PH off
+M|51.39718|6.71657|ALDI Süd|Mo-Sa 08:00-20:00
+M|51.39719|6.75459|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|51.39733|6.75300|Rewe|Mo-Sa 07:00-21:00
+M|51.39770|6.66163|Rewe|Mo-Sa 06:30-21:00
+M|51.39789|6.66459|Lidl|Mo-Sa 07:00-21:00
+M|51.39820|6.66375|Aldi Süd|Mo-Sa 08:00-20:00
+M|51.39911|6.66842|Lagerverkauf|We-Fr 10:00-18:00; Sa 10:00-14:00
+M|51.39993|6.75849|Lienda Market|
+T|51.30032|6.73256||
+T|51.30136|6.73945||
+T|51.30485|6.68439||
+T|51.31032|6.63490|Raststätte Geismühle Ost|
+T|51.31150|6.63210|Raststätte Geismühle West|
+T|51.31989|6.78410||
+T|51.32527|6.62108||
+T|51.32669|6.68491||
+T|51.33043|6.79526|City Toilet|
+T|51.33248|6.60469||Apr 01-Oct 31 08:00-18:00; Nov 01-Mar 31 Mo-Th 09:00-15:00, Fr 09:00-12:00, Sa-Su off
+T|51.33689|6.60462||
+T|51.35315|6.65286|Rhine Side Toilettenwagen (Mai-Aug)|May-Aug:Mo-Th 16:00-21:00; May-Aug:Fr 16:00-22:00; May-Aug:Sa 15:00-22:00; May-Aug:Su,PH 13:00-21:00
+T|51.37232|6.64706||
+T|51.37649|6.63095||
+T|51.37667|6.66018||
+T|51.37680|6.65939||
+T|51.37803|6.77209||
+T|51.37976|6.75099||
+T|51.38546|6.67650||
+T|51.38550|6.63067||
+T|51.38685|6.78432||
+T|51.39276|6.79179||
+T|51.39395|6.76710||
+T|51.39466|6.73017||
+T|51.39808|6.78797||
+W|51.33481|6.63626||24/7
+W|51.35612|6.65097||
+W|51.36159|6.63835||24/7
+W|51.36508|6.77807||24/7

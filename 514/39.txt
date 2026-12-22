@@ -1,0 +1,96 @@
+B|51.40138|7.99822|Bäckerei Franzes|Mo-Fr 05:30-18:00, Sa 06:00-14:00, Su 07:30-14:00
+B|51.40637|7.82147|Tillman|
+B|51.41722|7.82707|Niehaves|Mo-Fr 07:00-19:00; Sa 07:00-18:00; Su 08:00-11:30
+B|51.41740|7.84134|Bäckerei Tillmann|
+B|51.42147|7.96629|Bäckerei Jürgens|
+B|51.42686|7.99232|Balkan Bäckerei Cafe Grill|
+B|51.42810|7.99346|Café Kneer|
+B|51.42837|7.99368|Vielhaber|
+B|51.43040|7.80126|Goldbäckerei Grote|
+B|51.44348|7.96767|Vielhabers BrotCafé|Mo-Fr 06:00-19:00; Sa 07:00-17:00; Su 07:30-17:00
+B|51.44457|7.97629|Bäckerei Jürgens|
+B|51.44596|7.96481|Mühlen Bäcker Vielhaber|Mo-Fr 07:00-18:00; Sa 07:00-17:00
+B|51.44809|7.80363|Bäckerei Tillmann|Mo-Fr 07:00-18:00; Sa 07:00-12:00; Su 08:00-11:00
+B|51.45014|7.96867|Manubacktur KLAPP1910 Bäckerei Konditorei Café|Mo-Fr 06:30-18:00; Sa 06:30-12:30; Su 08:00-11:00
+B|51.45064|7.96581|Niehaves|Mo-Fr 07:00-18:00; Sa 07:00-17:00; Su,PH 08:00-13:00
+B|51.45072|7.97351|Vielhaber|
+B|51.45197|7.96454|Bäckerei Niehaves|Mo-Fr 07:00-18:00; Sa 06:00-16:00; Su,PH 07:00-16:00
+B|51.45211|7.96195|Bäckerei Junker|
+B|51.45258|7.96489|Bäckerei Truernit|Mo-Fr 06:00-18:00; Sa 06:00-12:00; Su 07:00-10:30
+B|51.45410|7.96659|Bäckerei Jürgens|Mo-Fr 06:30-13:00; Sa 06:30-12:00; Su 08:00-11:00
+B|51.45563|7.93754|Vielhaber|Mo-Sa 07:00-19:30; Su, PH 08:00-11:00
+B|51.45782|7.96159|Bäckerei-Konditorei Niehaves GmbH & Co. KG|Mo-Fr 06:00-16:00; Sa-Su 07:00-12:00
+B|51.48446|7.97310|Bäckerei Jürgens|
+B|51.48483|7.81945|Bäckerei Konditorei Jens Klein|
+B|51.48807|7.86031|Bäckerei Konditorei Niehaves|
+B|51.49049|7.99978|Jürgens|
+B|51.49386|7.86620|Hosselmann|
+B|51.49397|7.86911|Bäckerei Klapp|
+C|51.40142|7.99816|Franzes|Mo-Fr 05:30-18:00; Sa 06:00-14:00; Su 07:30-14:00
+C|51.41240|7.83327|Eismanufaktur Nino&Sarah|Mo-Th 12:00-18:00; Sa, Su 12:00-18:00
+C|51.42960|7.99443|San Marco|
+C|51.43922|7.97158||
+C|51.44895|7.96413|Café Prütt|
+C|51.45030|7.96627|Mirko am Brunnen|
+C|51.45060|7.96587|Cais Gelato e Caffé|Tu-Sa 09:30-22:00; Su 09:00-22:00,10:00-22:00
+C|51.45068|7.96570|Niehaves|
+C|51.45123|7.96451|Jürgens|Mo-Fr 07:30-18:00; Sa 07:30-13:30; Su off
+C|51.45327|7.96132|Cafe am Dom|
+C|51.45342|7.96098|Eiscafe Venezia|Mo-Sa 09:00-23:00; Su 10:00-23:00
+C|51.46522|7.90915|Coerdt Bäckerei|Mo-Fr 05:15-18:00; Sa 06:00-12:00; Su 08:00-10:30
+C|51.49439|7.86950|Eiscafé Cortina|Mo-Sa 09:00-21:00, Su 11:00-21:00
+F|51.40760|7.99895|Friedhof Müschede|
+F|51.41188|7.91815|Friedhof Holzen|
+F|51.41437|7.84003|Friedhof Lendringsen|
+F|51.41456|7.94612||
+F|51.41679|7.97176|Herdringer Friedhof|
+F|51.42486|7.99886|St. Petri-Friedhof|
+F|51.42648|7.99400||
+F|51.43001|7.82249|Waldfriedhof Am Limberg|
+F|51.43774|7.95644|Friedhof Rumbecker Holz|
+F|51.44129|7.80066|Katholischer Friedhof|
+F|51.44336|7.84668|Friedhof|
+F|51.45474|7.97710|Friedhof Möhnestraße|
+F|51.45567|7.95698|Jüdischer Friedhof|
+F|51.45785|7.80339|Schwittener Friedhof|
+F|51.45998|7.90677||
+F|51.46275|7.84536|Menden-Barge|
+F|51.46537|7.92584||
+F|51.46735|7.90867|Alter Friedhof|
+F|51.48290|7.81097||
+F|51.49252|7.99284||
+F|51.49291|7.89563||
+F|51.49645|7.87319||
+F|51.49828|7.86459|Katholischer Friedhof|
+M|51.41472|7.91592|Bäckerei Jürgens|
+M|51.41632|7.82912|REWE|Mo-Sa 07:30-20:00
+M|51.41636|7.82797|Aldi|Mo-Sa 07:00-21:00; Su,PH off
+M|51.41719|7.82778|Lidl|Mo-Sa 07:00-21:00
+M|51.42072|7.96683|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.42398|7.98805|REWE|Mo-Sa 07:00-22:00
+M|51.42886|7.99380|Lidl|
+M|51.43057|7.80126|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.43363|7.97982|Aldi|Mo-Sa 08:00-20:00
+M|51.43653|7.97642|EDEKA Weber|Mo-Sa 07:00-21:00
+M|51.44548|7.96492||
+M|51.44615|7.96532|Lidl|Mo-Sa 07:00-21:00
+M|51.44913|7.96817|Mini Mix|
+M|51.45084|7.97377|Netto Marken-Discount|Mo-Sa 06:30-24:00
+M|51.45351|7.96071|Reformhaus Mommertz|Mo-Fr 09:00-18:30, Sa 08:30-16:00
+M|51.45365|7.95941|Edeka|
+M|51.45558|7.93782|Combi|Mo-Sa 07:00-20:00; PH off
+M|51.45772|7.97760|Lux Markt|Su 10:00-15:00
+M|51.45819|7.97945|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|51.46020|7.95121|Aldi|Mo-Sa 07:00-21:00
+M|51.48924|7.99636|Edeka|
+M|51.49332|7.86498|Aldi|Mo-Sa 07:00-21:00
+M|51.49374|7.86666|EDEKA Heder|
+T|51.41570|7.85284||
+T|51.42796|7.99539||
+T|51.43142|7.82254||
+T|51.43830|7.97087||
+T|51.43944|7.97198||
+T|51.45339|7.96198||
+T|51.45367|7.95979|Toilette|
+T|51.45757|7.88383||
+T|51.49123|7.86620||

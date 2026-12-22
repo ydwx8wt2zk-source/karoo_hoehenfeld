@@ -1,0 +1,139 @@
+B|50.80532|6.27619|Bäckerei Hendrix|
+B|50.81418|6.37526|Moss|
+B|50.81666|6.36761|Kuckertz|
+B|50.81667|6.37151|Karduck|
+B|50.81675|6.37495|Nobis|Mo-Sa 07:00-20:00; Su 07:30-11:30
+B|50.81744|6.26549|Genuss Werk|Mo-Fr 06:00-20:00; Sa,Su 06:00-18:00
+B|50.81766|6.36057|Bäckerei & Conditorei Kuckertz|
+B|50.81863|6.35617|Peters Landbrot|Mo,We 14:30-17:30; Fr 12:30-17:30
+B|50.81989|6.26763|Moss|Mo-Fr 07:00-18:30; Sa 07:00-14:00; Su 08:00-14:00; Oct 03 off
+B|50.82025|6.29785|Kamps|Mo-Sa 06:00-19:00; Su,PH off
+B|50.82071|6.26574|Back Shop Pristina|
+B|50.82479|6.25137|Kamps|
+B|50.82493|6.25420|Leo|Mo-Fr 08:00-18:00; Sa 08:00-18:00; Su off
+B|50.82748|6.31940|Kaminiarz|Mo-Fr 06:00-17:00; Sa 06:00-13:00; Su off
+B|50.83124|6.27286|Nobis|
+B|50.83839|6.27347|Moss|
+B|50.84638|6.35772|Weisweiler|
+B|50.85772|6.20254|Leo|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-13:00
+B|50.85876|6.20531|Nobis|Mo-Sa 07:00-21:00; Su 07:30-11:30
+B|50.86650|6.20991|Leo|Mo-Fr 05:00-18:00; Sa 05:00-14:00; Su 06:00-17:00
+B|50.86773|6.21258|Leo|Mo-Fr 05:30-19:00; Sa 05:30-18:00; Su,PH off
+B|50.89084|6.27639|Bäckerei Schneider|Mo-Fr 06:00-18:00; Sa 06:00-15:00; Su 07:00-12:00
+B|50.89148|6.27457|Büsch|Mo-Sa 07:00-21:00; Su,PH 07:00-11:00
+B|50.89523|6.28408|Backshop Ak|Mo-Sa 05:00-14:00; Su 05:00-12:00
+B|50.89894|6.23429|Bäckerei Schneider|Mo-Fr 06:00-18:00; Sa 07:00-16:00; Su 07:00-12:00
+C|50.80424|6.28330|Eis Italia|
+C|50.81681|6.36253|Eisbar Cappuccino|Mo-Su 12:00-21:00
+C|50.81699|6.21633|Coffee Fellows|
+C|50.81709|6.26580|Das Bistro|
+C|50.81745|6.26379|Ambiente baguette-cafe|Mo-Fr 09:00-18:00; Sa 09:00-14:00; Oct 03 off
+C|50.81750|6.26708|Das Barbarella Café|Mo-Fr 08:30-19:00; Sa 08:00-16:00
+C|50.81758|6.26592|Eiscafé Capri|Mo-Fr 08:30-19:00; Sa 08:30-18:00; Su off
+C|50.81793|6.21494|Segafredo|
+C|50.81884|6.26678|Konditorei & Café Birfeld|
+C|50.81911|6.27037|Eiscafé Amalfi|Mo-Su 09:00-22:00
+C|50.82355|6.20572|Bauern-Cafe Gut Merzbrück|Mo-Fr 09:00-18:00; Sa 09:00-15:00
+C|50.83694|6.28151|La Sera|
+C|50.83895|6.27393|Eis Soccol 2.0|
+C|50.87123|6.20848|Eiscafé Cortina|
+C|50.89484|6.28187|Cafe Anno 1661|
+C|50.89592|6.28255|San Remo|
+C|50.89677|6.28257|Cafe Bremen|Mo-Fr 06:30-17:30; Sa 06:30-13:00; Su 08:00-16:30
+F|50.80517|6.28113|Friedhof Bergrath|
+F|50.80544|6.24986|Waldfriedhof|
+F|50.80800|6.29456|Friedhof Eschweiler-Nothberg|
+F|50.81136|6.37943|Friedhof Pier|
+F|50.81192|6.27187|Jüdischer Friedhof Eschweiler|
+F|50.81457|6.35508|Friedhof Langerwehe|
+F|50.81732|6.27978|Friedhof Dürener Straße, Pfarre St. Peter & Paul|
+F|50.82119|6.34596|Jüdischer Friedhof|
+F|50.82182|6.23302|Friedhof Röhe|
+F|50.82490|6.26994|Evangelischer Friedhof|
+F|50.82564|6.23626|Evangelischer Friedhof Röhe|
+F|50.82576|6.32734|Jüdischer Friedhof Weisweiler|
+F|50.82956|6.32139||
+F|50.83065|6.32250|Friedhof Weisweiler|
+F|50.83476|6.33428|Gedenkstätte Jüdischer Friedhof Frenz|
+F|50.83712|6.23488|Ehrenfriedhof Hehlrath|
+F|50.83818|6.20667|Sankt Jöris Friedhof|
+F|50.84010|6.24024|Friedhof Hehlrath|
+F|50.84081|6.33866|Friedhof Frenz|
+F|50.84201|6.35193|Friedhof Inden/Altdorf|
+F|50.84300|6.27913|Friedhof Dürwiß|
+F|50.84450|6.37173|Alter Friedhof Lucherberg|
+F|50.84462|6.22465|Friedhof Kinzweiler|
+F|50.84673|6.37495||
+F|50.84704|6.37019|Friedhof Lucherberg|
+F|50.85144|6.35323|Friedhof Lamersdorf|
+F|50.85335|6.21158|Friedhof Begau|
+F|50.85441|6.21150|Alter Jüdischer Friedhof|
+F|50.85461|6.29524|Friedhof Neu-Lohn|
+F|50.85714|6.22217|Friedhof Warden|
+F|50.86762|6.20981|Friedhof Hoengen|
+F|50.87709|6.39724|Friedhof Schophoven|
+F|50.88066|6.26859|Friedhof|
+F|50.88436|6.24427||
+F|50.89375|6.22064||
+F|50.89403|6.34551|Ehrenfriedhof Kirchberg|
+F|50.89460|6.34611|Friedhof Jülich-Kirchberg|
+F|50.89840|6.28020|Friedhof Aldenhoven|
+M|50.81087|6.25363|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|50.81105|6.25479|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|50.81261|6.27057|Penny|
+M|50.81383|6.27887|Happy Markt|Th-Fr 09:00-18:00; Sa 09:00-13:00
+M|50.81385|6.37628|NORMA|
+M|50.81406|6.37524|REWE|
+M|50.81520|6.36314|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|50.81558|6.37471|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|50.81666|6.37464|Edeka|Mo-Sa 07:00-21:00; PH off
+M|50.81754|6.37478|Lidl|Mo-Sa 07:00-21:00; PH off
+M|50.81760|6.26994|Merhaba|Mo-Th,Sa 08:00-19:00; Fr 08:00-13:00, 14:30-19:00; Su off
+M|50.81856|6.35768|Naturkost Simons|Tu,Fr 09:00-18:30; Sa 09:00-13:00
+M|50.81857|6.28599|HIT|Mo-Sa 08:00-21:00; Su,PH off
+M|50.81867|6.26023|PENNY|Mo-Sa 07:00-21:00; Su,PH off
+M|50.81878|6.28835|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|50.81879|6.28199|TotalEnergies|
+M|50.81909|6.28034|PENNY|Mo-Sa 07:00-22:00; Su,PH off
+M|50.81911|6.28936|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|50.81956|6.26825|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.81960|6.29215||Mo-Fr 04:30-23:00; Sa 06:30-23:00; Su 07:30-23:00
+M|50.82325|6.25076|Lidl|Mo-Sa 07:00-21:00
+M|50.82404|6.32286|REWE|Mo-Sa 07:00-21:30
+M|50.82457|6.26744||
+M|50.82482|6.25203|Kaufland|Mo-Sa 07:00-22:00, Su,PH off
+M|50.82521|6.24698|REWE To Go|24/7
+M|50.82873|6.31682||Mo-Fr 05:00-23:00; Sa 06:00-23:00; Su 07:00-23:00
+M|50.83093|6.27240|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|50.83102|6.27296|EDEKA Storost|Mo-Th 07:00-20:00; Fr,Sa 07:00-21:00; Su,PH off
+M|50.83126|6.27131|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|50.84652|6.36314|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su off
+M|50.84690|6.36167|Rewe|
+M|50.84721|6.36359|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|50.85467|6.20111||
+M|50.85669|6.20129||
+M|50.85690|6.20228||
+M|50.85770|6.20403|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|50.85871|6.20548|Edeka|Mo-Sa 07:00-21:00; Su,PH off
+M|50.85891|6.20472|Aldi Süd|Mo-Sa 07:00-20:00; Su,PH off
+M|50.86757|6.21256|Penny|Mo-Sa 07:00-22:00; Su,PH off
+M|50.89072|6.27650|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|50.89112|6.27636|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|50.89124|6.27444|EDEKA|Mo-Sa 07:00-21:00
+M|50.89328|6.27983|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|50.89694|6.28274|Azim Market|Mo-Fr 07:30-19:30; Sa 07:30-18:30
+M|50.89881|6.23423|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|50.89944|6.29497|Norma|Mo-Sa 08:00-20:00; Su,PH off
+T|50.81365|6.25234||
+T|50.81507|6.26344||
+T|50.81678|6.21502||
+T|50.81710|6.26592||
+T|50.81711|6.26676||
+T|50.81811|6.21521||
+T|50.81908|6.26912||
+T|50.84991|6.36691||
+T|50.85023|6.36763||
+T|50.85052|6.36704||
+T|50.85233|6.26755||
+W|50.81947|6.27022||
+W|50.85029|6.36662||

@@ -1,0 +1,39 @@
+B|50.90324|8.72311|Bäckerei - Konditorei Junk|
+B|50.90369|8.72518|Schäfers Backstuben|Mo-Fr 05:30-18:00; Sa 06:00-13:00; Su 07:30-17:00
+B|50.97905|8.73066|Bäcker Müller GmbH & Co KG|Mo-Sa 07:00-21:00
+B|50.98516|8.73909|Bäcker Müller GmbH & Co KG|
+C|50.90253|8.72282||
+C|50.90393|8.72559|Eis-Café Dolomiti|
+C|50.91106|8.78014|Cafe im Dorfmuseum|Sa,Su 14:00-18:00
+C|50.91316|8.78531|Hässliches Haus|Fr, Sa 12:00-22:00
+C|50.99630|8.62447|Cafe im Park|
+F|50.90298|8.67362|Friedhof Oberndorf|
+F|50.91167|8.68810|Friedhof Amönau|
+F|50.91301|8.77911|Friedhof Oberrosphe|
+F|50.91722|8.65276|Friedhof Treisbach|
+F|50.92526|8.60915|Friedhof Engelbach|
+F|50.92663|8.70576|Friedhof Todenhausen|
+F|50.92702|8.75372|Friedhof Mellnau|
+F|50.94102|8.70420|Friedhof Simtshausen|
+F|50.94465|8.66776|Friedhof Niederasphe|
+F|50.95468|8.74898|Friedhof Christenberg|
+F|50.95921|8.65900|Jüdischer Friedhof Oberasphe|
+F|50.96137|8.65158|Friedhof Oberasphe|
+F|50.96409|8.62713|Friedhof Frohnhausen|
+F|50.96598|8.61793|Jüdischer Friedhof Frohnhausen (Battenberg)|
+F|50.97126|8.67936||
+F|50.97297|8.68557|Friedhof Wollmar|
+F|50.97825|8.78787|Friedhof Roda|
+F|50.98625|8.74022|Friedhof Ernsthausen|
+F|50.98890|8.60201|Friedhof Holzhausen|
+F|50.99719|8.63632|Friedhof Laisa|
+M|50.90294|8.72277|Edeka|
+M|50.90402|8.72213|REWE|Mo-Sa 06:00-23:59; PH off
+M|50.90448|8.72848|Shell|Mo-Su 05:00-22:00
+M|50.90481|8.72359|Aldi|Mo-Sa 08:00-21:00; PH off
+M|50.97872|8.73040|Edeka|Mo-Sa 07:00-20:00
+T|50.91112|8.77887||
+T|50.95486|8.74772||
+T|50.99571|8.63273||
+W|50.95971|8.74891||
+W|50.96237|8.79031|Einfassung Landgrafenborn|

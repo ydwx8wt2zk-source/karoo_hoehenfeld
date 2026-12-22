@@ -1,0 +1,57 @@
+B|52.63336|7.97826|Heitmann|Mo-Fr 05:30-20:00; Sa 05:30-18:00; Su 07:00-11:00
+B|52.63510|7.98180|Herkenhoff|Mo-Fr 06:30-12:00, 14:30-18:00; Sa 06:30-12:00; Su,PH off
+B|52.65440|7.95210|Lenas Tortenzauber|
+B|52.66611|7.84486|Bio-Backstube Wieruper Hof|We-Fr 17:00-19:00; PH off
+B|52.67061|7.93539|Bäckerei Schröder-Herkenhoff|Mo-Fr 06:30-17:30; Sa 06:30-12:00; Su 08:00-11:00; PH off
+B|52.67382|7.95683|Bäckerei Behrens-Meyer|Mo-Sa 06:00-18:00; Su 07:30-11:00
+B|52.67535|7.94868|Bäckerei Wolke|Mo-Fr 06:00-19:00; Sa 06:00-17:00; Su,PH 07:30-17:30
+B|52.67821|7.95785|Cafe' & Konditorei Brinkmann|Tu-Fr 06:30-18:00; Sa 06:30-17:00; Su 09:00-17:00
+B|52.68155|7.95778|Wolke Back & Snack GmbH|Mo-Sa 08:00-19:00; PH off
+B|52.68162|7.94692|Stadtbäckerei Frerker|Mo-Fr 07:00-18:00; Sa 07:00-16:00; Su 08:00-11:00; PH off
+B|52.68320|7.94676|Bäckerei Wilgen|Mo-Fr 06:00-13:00,14:30-18:00; Sa 06:00-13:00; Su 08:00-11:30; PH off
+C|52.60090|7.87922|Café Welp|Su 14:00-18:00; We,Th 15:00-18:00; Sa off
+C|52.63296|7.98065|Café am Markt|We-Su 09:00-19:00; Mo,Tu off
+C|52.63303|7.95007|Eltings Backhaus - Café & Restaurant|
+C|52.65305|7.87978|Mühlencafé Oma Plüsch|
+C|52.67014|7.93996|Café Vielfalt|Th 14:30-17:00; Su 14:30-17:00
+C|52.67386|7.95234|Belantte|Mo,We,Th,Sa,Su 12:00-21:00; Tu,Fr 14:00-21:00
+C|52.67558|7.95609|Bäckerei Wolke|Mo-Fr 07:30-18:00; Sa-Su,PH 07:30-17:30
+C|52.67576|7.95608|Bellante Eiscafe $La Veneziana|
+C|52.67608|7.95260|Bistro Bajazzo|
+C|52.67617|7.94695|Hase Café|Mo-Sa 07:00-18:30; Su,PH off
+C|52.67715|7.95799|Quak Café|We-Su 08:00-12:00,14:30-19:00; Mo,Tu,PH off
+F|52.62470|7.96707|Tierfriedhof|
+F|52.63225|7.98340||
+F|52.63334|7.98252||
+F|52.63465|7.97950||
+F|52.64983|7.95587|Judenfriedhof|
+F|52.66834|7.96080|Anonyme Gräber|
+F|52.66841|7.96102|Kommunaler Friedhof|
+F|52.66847|7.96057|Jüdischer Friedhof|
+F|52.66847|7.96118|Muslimische Gräber|
+F|52.66977|7.96096||
+F|52.67511|7.81609||
+F|52.67518|7.95857|Sankt-Marien-Friedhof|
+F|52.67558|7.81678|Kriegsgräberstätte Menslage|
+F|52.68997|7.94477|Waldfriedhof|
+M|52.63342|7.97796|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH,Su off
+M|52.63520|7.98181|Regionalregal Badbergen|Mo-Fr 06:30-12:00, 14:30-18:00; Sa 06:30-12:00; Su,PH off
+M|52.63548|7.98184|Magazin Ardealul|Mo-Sa 10:00-19:00; Su,PH off
+M|52.64984|7.97741|Bio.Laden Badbergen|Mo-Fr 09:00-18:00; Sa 09:00-13:00; Su,PH off
+M|52.67258|7.94487|Rumänische Spezialitäten|
+M|52.67371|7.94576|Aldi|Mo-Sa 07:00-20:00; Su,PH off
+M|52.67382|7.95651|K+K|Mo-Sa 07:30-22:00; Su off; PH off
+M|52.67399|7.82425|Tankstelle Menslage|
+M|52.67412|7.94452||
+M|52.67541|7.94886|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|52.67614|7.94716|E-Center|Mo-Sa 08:00-21:00; Su,PH off
+M|52.67648|7.95689|Gül Kiosk|Mo-Th 07:00-23:00; Fr-Su 07:00-24:00
+M|52.67946|7.95617|Globomarkt Quakenbrück|
+M|52.68007|7.94879|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|52.68052|7.94902|Shell|24/7
+M|52.68140|7.95907|Aldi|Mo-Sa 07:00-20:00; Su,PH off
+M|52.68174|7.95751|famila|Mo-Fr 08:00-21:00; Sa 08:00-20:00; PH off
+M|52.68176|7.94702|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+T|52.67392|7.94840||
+T|52.67551|7.95754||
+T|52.68717|7.81849||

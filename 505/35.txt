@@ -1,0 +1,139 @@
+B|50.53917|7.08712|Die Lohner's|Mo-Sa 07:00-20:00; Su 08:00-11:00
+B|50.53980|7.11037|Bäckerei Schmitz|
+B|50.54088|7.13938|Bäckerei Brand|Mo-Fr 05:30-18:00, Sa 05:30-13:00
+B|50.54264|7.09551|Bäckerei Schmitz|Mo-We,Fr,Sa 06:00-17:00; Su 07:30-17:00
+B|50.54295|7.17590|Bäckerei Simon|
+B|50.54330|7.13632|Bäckerei Simon|
+B|50.54350|7.17373|Heimersheimer Backes|
+B|50.54366|7.09837|Bäckerei Heinrichs|Mo-Fr 06:30-18:30; Sa 06:30-14:00; Su 07:30-10:30
+B|50.54529|7.13998|Brand|
+B|50.54544|7.13010|Balkan Bäckerei|
+B|50.54556|7.10488|Schäfer Dein Bäcker|Mo-Fr 06:00-17:00; Sa 06:00-14:00; Su,PH 08:00-11:00
+B|50.54593|7.10931|Kamps|Mo-Fr 08:00-20:00; Sa 08:00-18:00
+B|50.54599|7.14021|Die Lohner's|Su-Fr 08:00-17:00; Sa 08:00-12:00
+B|50.54605|7.13719|Die Lohner's|Mo-Fr 07:00-18:30; Sa, Su 07:00-17:00
+B|50.54647|7.11174|Nelles – Die Backmanufaktur|Mo-Sa 06:00-19:00; Su 08:00-18:00
+B|50.54663|7.14102|Kamps|Mo-Fr 06:30-18:30; Sa 06:30-17:00; Su 06:30-16:30
+B|50.54697|7.13443|Die Lohner's|Mo-Sa 07:00-19:00
+B|50.55840|7.16656|Bäckerei Mattern|
+B|50.56458|7.11304|Eberhard Valder Bäckerei|
+B|50.57066|7.09172|Die Lohner's|
+B|50.58519|7.02801|Bäckerei Konditorei Lennartz|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:00-17:00
+C|50.53324|7.07085|Waldcafé Teufenbach|off
+C|50.53328|7.04573|Dagernova|
+C|50.53499|7.04864|Eiscafé Giuseppe|
+C|50.53548|7.04292|Kaffeehaus St. Quirinus|Sa-Mo 14:00-18:00
+C|50.54074|7.09717|Dolci & Amor|
+C|50.54131|7.09664|Café Schragen|Tu-Sa 07:00-18:00; Su 08:00-18:00; Mo off
+C|50.54140|7.08022|Cafe Dokumentationsstätte Regierungsbunker|
+C|50.54141|7.09446|RöstAhroma|Th-Su 10:00-18:00
+C|50.54143|7.09611|:KERIT Café Casa Blankert|Mo,Th,Fr 08:00-17:00; Tu 08:00-15:00; We 08:00-19:00; Sa 10:00-15:00
+C|50.54159|7.09622|Kiosk Lopa|
+C|50.54162|7.09618|Cafe Lahrvie|09:30-18:00
+C|50.54165|7.09491|Kaffeemühle|09:00-17:00; Th-Sa off
+C|50.54170|7.09589|hoffnungswerk Begegnungsort Ahrweiler|Tu,Th 14:00-18:00; We 15:00-17:00
+C|50.54174|7.09576|Stil Blüte Café|
+C|50.54194|7.09493|Café i-Tüpfelchen|Mo,We-Su 09:00-18:00
+C|50.54210|7.13692|Ora|
+C|50.54214|7.09501|Taormina|
+C|50.54216|7.09545|Eiscafé Lopa|We-Mo 11:00-20:00
+C|50.54223|7.09367|San Remo|
+C|50.54297|7.09698||
+C|50.54306|7.13629|Carpe Diem|
+C|50.54314|7.13697|Eiscafé Sofia|
+C|50.54336|7.13658|Da Jerry Café Eissalon|
+C|50.54339|7.14004|Cafe Renaissance|We-Su 11:00-18:00
+C|50.54383|7.14288||
+C|50.54400|7.19493|Zehnthof Café Bistro|
+C|50.54434|7.13658|Café Mina|
+C|50.54438|7.09833|EISweiler – Das Eis fürs Ahrtal!|12:00-18:00
+C|50.54451|7.13805||
+C|50.54451|7.13892|:KERIT Café Rastplatz|Mo-Fr 11:00-16:00
+C|50.54467|7.13461|Begegnungscafé|
+C|50.54483|7.13805|Gelateria Da Renato|
+C|50.54495|7.12370|Domcafé|
+C|50.54498|7.14457|Eiscafé Dolce Vita|
+C|50.54635|7.13947|Eiscafé Cortina|Th-Tu 10:00-18:00
+C|50.54846|7.13142|Bistro Lucullus|Mo-Fr 10:00-14:00
+C|50.57192|7.18805|Zur Straußenfarm|Sa 14:00-17:00; Su 14:00-17:00
+C|50.59539|7.00748|stück Heimat|Apr-Oct, Sa, 14:00-19:00; Apr-Oct, So, 12:00-18:00;
+F|50.50293|7.17723|Jüdischer Friedhof Königsfeld|
+F|50.51205|7.03321|Friedhof Rech|
+F|50.52443|7.02285|Friedhof Mayschoss|
+F|50.53264|7.10108|Bergfriedhof Ahrweiler|
+F|50.53602|7.04518|Friedhof Dernau|
+F|50.53706|7.03656|Jüdischer Friedhof Dernau|
+F|50.53720|7.14655|Jüdischer Friedhof|
+F|50.53804|7.13810||
+F|50.53810|7.14044|Friedhof Bad Neuenahr|
+F|50.53986|7.09875|Friedhof am Ahrtor|
+F|50.54206|7.10745|Jüdischer Friedhof Ahrweiler|
+F|50.54317|7.17588||
+F|50.54325|7.18111|Friedhof Heimersheim|
+F|50.55121|7.00275|Waldfriedhof Kalenborn|
+F|50.55290|7.16439|Friedhof Heppingen|
+F|50.56142|7.04944|Friedhof Holzweiler|
+F|50.56302|7.11349|Friedhof Karweiler|
+F|50.56362|7.11405||
+F|50.56705|7.05644|Friedhof Vettelhoven|
+F|50.56995|7.13354|Friedhof Bengen|
+F|50.56998|7.09772|Friedhof Ringen|
+F|50.57220|7.16581|Friedhof Kirchdaun|
+F|50.58103|7.14737|Friedhof Nierendorf|
+F|50.58427|7.13203|Friedhof Leimersdorf|
+F|50.58558|7.03465||
+F|50.58568|7.03211|Friedhof Gelsdorf|
+F|50.58768|7.03516|Jüdischer Friedhof|
+F|50.59173|7.05865|Friedhof|
+F|50.59295|7.05606|Friedhof Eckendorf|
+F|50.59309|7.01055|Friedhof Altendorf/Ersdorf|
+F|50.59574|7.09025||
+M|50.52957|7.19792|Fuchs|off
+M|50.53938|7.08706|Edeka Rudolphi|Mo-Sa 08:00-20:00; Su,PH off
+M|50.54256|7.09479||Mo-Sa 09:00-19:00; Su 10:00-19:00
+M|50.54354|7.17546|nah & gut Müller|
+M|50.54462|7.13692|Shona|
+M|50.54518|7.09774|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.54580|7.14008|Supermarkt Der König|
+M|50.54584|7.11214|REWE To Go|
+M|50.54602|7.10634|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.54607|7.10904|HIT|Mo-Sa 07:30-21:00
+M|50.54680|7.11382|Lidl|Mo-Sa 07:00-21:00
+M|50.54703|7.13460|Rewe|Apr-Sep Mo-Sa 07:00-21:00; Oct-Mar Mo-Sa 07:00-20:00
+M|50.54739|7.13635|Lidl|Mo-Sa 07:00-21:00
+M|50.54766|7.14779|PENNY|Mo-Sa 07:00-21:45; Su off
+M|50.54862|7.14390|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|50.54953|7.13080||Mo-Fr 06:00-22:00, Sa 07:00-22:00, Su 08:00-22:00
+M|50.54955|7.11846|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.57073|7.09176|Rewe|Apr-Sep Mo-Sa 07:00-21:00; Oct-Mar Mo-Sa 07:00-20:00
+M|50.58076|7.14928||
+M|50.58496|7.02852|Norma|Mo-Sa 07:00-21:00
+T|50.51928|7.02082||
+T|50.52584|7.11636||
+T|50.52873|7.01493||
+T|50.52908|7.07761||
+T|50.53973|7.09762||
+T|50.54087|7.11013||
+T|50.54116|7.13513||
+T|50.54136|7.08017||
+T|50.54163|7.09124||
+T|50.54176|7.09331||
+T|50.54181|7.15368||
+T|50.54238|7.00175||
+T|50.54322|7.18212||
+T|50.54355|7.12549||Mo-Su 07:00-22:00
+T|50.54356|7.09441||
+T|50.54416|7.09830||
+T|50.54452|7.13988||
+T|50.54741|7.14368||
+T|50.54952|7.13065||
+T|50.56216|7.07528|Migitorium|
+T|50.57069|7.13491||
+T|50.57186|7.16713||
+W|50.54059|7.09686||24/7
+W|50.54138|7.09638||
+W|50.54343|7.09824||
+W|50.54878|7.15410||
+W|50.55589|7.08415|Wasserwerk Lantershofen|
+W|50.57224|7.16548||
+W|50.57226|7.16589||

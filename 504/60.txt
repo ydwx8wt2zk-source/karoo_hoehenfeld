@@ -1,0 +1,135 @@
+B|50.40569|12.16598|Bäckerei Schiller|
+B|50.41374|12.16369|Bäckerei Renz|
+B|50.41522|12.17117|Börner Bäkerei|
+B|50.41583|12.17190|Helm|
+B|50.41592|12.17026|Wunderlichs Backstuben|Mo-Fr 07:00-18:00; Sa 07:00-13:00; Su,PH off
+B|50.41704|12.17512|Bäckerei Trauer|Tu-Fr 07:00-16:00; Sa 06:30-10:00; Mo,Su,PH off
+B|50.41799|12.17782|Bäckerei Müller|
+B|50.41957|12.17739|Bäckerei Herold|
+B|50.42531|12.17143||
+B|50.43814|12.11438|Bäckerei Troll|Tu-Th 06:00-17:00; Fr 05:00-18:00; Sa 05:00-11:00; PH,Su,Mo off
+B|50.43821|12.09114|Snackinsel|
+B|50.44674|12.05976|Bäckerei Müller|Mo-Fr 05:00-18:00; Sa 05:00-10:00; Su,PH off
+B|50.44699|12.05855|Stangengrüner Mühlenbäckerei|
+B|50.44950|12.05792|Bäckerei Trauer|
+B|50.47141|12.17760|Bäckerei Paul Stöckigt|Tu-Fr 06:00-17:00; Sa 06:00-11:00; Su,PH off
+B|50.47626|12.08507|Bäckerei Trauer|
+B|50.47976|12.13709|Martinas Backstube|
+B|50.48012|12.13991|Stangengrüner Mühlenbäckerei|
+B|50.48997|12.14431|Bäckerei Hörning|
+B|50.49231|12.14343|Stangengrüner Mühlenbäckerei|Mo-Sa 07:00-20:00
+B|50.49311|12.13690|klein & fein Pâtisserie|Tu-Fr 11:00-18:00; Sa 11:00-17:00; Mo,Su,PH off
+B|50.49514|12.12888|Bäckerei Müller|Mo-Fr 06:30-18:00; Sa 06:30-11:00; Su,PH off
+B|50.49518|12.10453|Bäckerei Kropfgans|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su,PH off
+B|50.49527|12.12686|Bäckerei Wunderlich|Mo-Sa 07:00-20:00
+B|50.49538|12.10036|Bäckerei und Konditorei Müller|
+B|50.49574|12.11860|Bäckerei Hüttner|Tu-Fr 06:30-16:00; Sa 06:30-10:00; Su,Mo off
+B|50.49575|12.13659|Wunderlichs Backstuben|Mo-Sa 08:00-19:00; Su,PH off
+B|50.49576|12.11781|Bäckerei Kropfgans|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su,PH off
+B|50.49595|12.17116|Plaback|
+B|50.49602|12.13680|Ditsch|Mo-Sa 09:30-19:00; Su,PH off
+B|50.49650|12.14122|Bäckerei Winter|Th-Sa 05:30-11:00; Su,PH off
+B|50.49751|12.13637|Bäckerei Forbriger|Mo-Su 07:00-20:00
+B|50.49837|12.13563|Wunderlichs Backstuben|Mo-Fr 07:00-18:00; Sa 08:00-13:00; Su,PH off
+B|50.49852|12.13829|Goldbrötchen-Bäckerei|Tu-Fr 06:00-17:00; Sa 06:00-11:00
+B|50.49871|12.16420|Bäckerei Wunderlich|
+C|50.41254|12.17288|Wunderlichs Backstuben|Mo-Sa 06:00-17:00; Su 06:00-13:00
+C|50.41401|12.17155|Cafe Viereck|
+C|50.41561|12.17492|Goldene Sonne|
+C|50.41562|12.17425|Bäckerei und Café Müller|
+C|50.41698|12.17232|Bacio & Caffe|
+C|50.43367|12.12980|Coffee Fellows|
+C|50.46687|12.18501|Coffee Fellows|
+C|50.49205|12.12008|Café Glück|Mo-Sa 12:30-16:30
+C|50.49254|12.15314||
+C|50.49334|12.13576|SinnWerk|off
+C|50.49366|12.15767|Eiscaffe Ebert|Mo-Fr 11:00-18:00
+C|50.49384|12.13541|Janny's|Mo-Su,PH 11:00-18:00
+C|50.49434|12.13479|Kaffeehaus Müller|Mo,Su,PH off; Tu-Fr 07:30-18:00; Sa 07:30-18:00
+C|50.49492|12.13083|Café Moné|Mo-Th 11:00-14:00
+C|50.49505|12.13329|Neue Kaffeerösterei Plauen|Tu-Fr 11:00-18:00; Sa 11:00-14:00
+C|50.49506|12.13623|Cafe Trömel|Mo-Sa 09:00-22:00; Su 11:00-20:00
+C|50.49568|12.13660|la vista|Mo-Sa 09:30-19:00; Su,PH off
+C|50.49645|12.13612|The Bubble Tea Shop|Mo-Sa 09:30-19:00; Su,PH off
+C|50.49683|12.13553|Theatercafé Plauen|
+C|50.49691|12.13688|Stehcafé am Tunnel|Mo-Th 06:00-22:00; Fr 06:00-23:00; Sa 08:00-23:00; Su 09:00-22:00
+C|50.49823|12.13872|Café Olinda|Mo off; Tu-Fr 08:00-17:00; Su 09:00-15:00
+C|50.49944|12.12426|Cafeteria|
+F|50.40080|12.06286||
+F|50.40398|12.13005||
+F|50.40485|12.18555|Hauptfriedhof Oelsnitz|
+F|50.40752|12.04305||
+F|50.41687|12.03163|alte Grabstätte von Nauendorff|
+F|50.42049|12.06794|Grabstätte Pirk Fam. Hüttner|
+F|50.42095|12.10044||
+F|50.42745|12.04002|neue Grabstätte "von Nauendorff"|
+F|50.42775|12.03783||
+F|50.43409|12.00941||
+F|50.43528|12.07337|Grabstätte Oberweischlitz Fam. Kasten|
+F|50.44791|12.14523|Grabstätte der Familie Weyse|
+F|50.45844|12.07260||
+F|50.46051|12.15887||
+F|50.46454|12.11443||
+F|50.47675|12.08670||
+F|50.48842|12.17138|Hauptfriedhof|
+F|50.49315|12.16384||
+F|50.49894|12.08694|Friedhof Neundorf|
+M|50.40199|12.15427|Norma|
+M|50.41424|12.16649|REWE|Mo-Sa 06:00-21:30; Su,PH off
+M|50.41529|12.17123|Pfennig-Insel|
+M|50.41589|12.17011|Edeka|Mo-Sa 07:00-20:00; Su,PH off
+M|50.41610|12.16655|Dagmar Röder|
+M|50.41772|12.17475|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.42497|12.17133|Aldi|
+M|50.42712|12.17656|Lidl|
+M|50.42715|12.17254|PENNY. Oelsnitz|Mo-Sa 07:00-20:00; PH off
+M|50.43833|12.09132|Globus|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00; Su,PH off
+M|50.44684|12.05870|diska|Mo-Sa 07:00-20:00; Su,PH off
+M|50.46715|12.18536|Tankstelle Vogtland Nord|24/7
+M|50.48014|12.13972|Penny Markt|
+M|50.48500|12.13896|Agip|24/7
+M|50.48689|12.14857|Bierkasten|
+M|50.49019|12.13064|Aral Shop|Mo-Sa 05:00-22:00; Su 06:00-22:00
+M|50.49042|12.13162|Penny|Mo-Sa 07:00-20:00
+M|50.49057|12.12423|Norma|
+M|50.49140|12.14225|Lidl|Mo-Sa 07:00-21:00
+M|50.49173|12.17198|diska|Mo-Sa 07:00-20:00
+M|50.49229|12.14310|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|50.49238|12.14921|diska|
+M|50.49287|12.12891|Star|24/7
+M|50.49393|12.09725|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|50.49440|12.10030|Aldi|Mo-Sa 07:00-20:00; Su,PH off
+M|50.49442|12.13706|NaturFlocke|Mo-Fr 09:30-18:30, Sa 09:30-14:00
+M|50.49513|12.12682|Edeka Voigt|Mo-Sa 08:00-20:00; PH off
+M|50.49521|12.10469|Penny|Mo-Sa 07:00-20:00
+M|50.49571|12.12618|ALEX Russische Spezialitäten|
+M|50.49572|12.12635|Dalal Market|
+M|50.49572|12.17102|Kaufland|Mo-Sa 07:00-22:00; Su,PH off
+M|50.49573|12.17251|Aldi|Mo-Sa 07:00-20:00
+M|50.49577|12.11764|diska|Mo-Sa 07:00-20:00; Su, PH off
+M|50.49613|12.13650|Frida|Mo-Sa 08:30-19:00; Su,PH off
+M|50.49618|12.12436|Denns BioMarkt|Mo-Sa 08:00-20:00; PH,Su off
+M|50.49814|12.13681||
+M|50.49815|12.13659|Regionalware|Mo-Fr 06:00-10:00 open "mit Bankkarte", 10:00-14:00 open "Kaffee, Snacks, Bistro", 14:00-21:00 open "mit Bankkarte"; Sa,Su,PH 06:00-21:00 open "mit Bankkarte"
+M|50.49839|12.13609|Norma|
+M|50.49877|12.16437|REWE|Mo-Sa 06:00-22:00
+M|50.49969|12.14714|Aral|Mo-Su 05:00-21:00
+T|50.40751|12.02656||
+T|50.40975|12.03834||
+T|50.41501|12.17311||
+T|50.43168|12.10332||
+T|50.43282|12.11032||
+T|50.43372|12.12950||
+T|50.46696|12.18491||
+T|50.49371|12.14198||
+T|50.49462|12.13494||
+T|50.49553|12.17103||
+T|50.49582|12.13630||Mo-Sa 08:00-19:00; Su,PH off
+T|50.49615|12.13676||Mo-Sa 08:00-19:00; Su,PH off
+T|50.49633|12.13474||
+T|50.49903|12.08903||
+W|50.41528|12.17165|Euro-Trinkbrunnen|
+W|50.43142|12.11105||
+W|50.43758|12.11737||
+W|50.47671|12.08669||
+W|50.49558|12.13466||

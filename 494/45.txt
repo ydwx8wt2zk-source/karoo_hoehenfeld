@@ -1,0 +1,40 @@
+B|49.40028|9.13738|Bäckerei Mayer|Tu-Fr 06:00-12:00,14:00-18:00; Mo,Sa 06:00-12:00; Su 07:30-10:30; PH off
+B|49.40086|9.07062|Vitus Lorenz|Mo-Fr 06:00-12:30,14:00-18:30; Sa 06:00-13:00
+B|49.42999|9.14998|Lorenz|
+B|49.44018|9.16723|Zettl's Backstube|Mo-Sa 05:30-12:00; Fr 14:30-17:30
+B|49.45164|9.05889|Landbäckerei Walter|Mo-Sa 07:00-21:00
+B|49.46525|9.05838|Bäckerei Haas|Tu-Sa 05:30-12:30, Th,Fr 14:30-18:00
+C|49.43221|9.15668|Cafe G'mütlich|
+C|49.46472|9.09933|Gerhardt Weiß|Th-Tu 14:00-18:00
+F|49.40095|9.14284|Friedhof Lohrbach|
+F|49.41212|9.17344|Friedhof Sattelbach|
+F|49.41506|9.04568|Friedhof Zwingenberg|
+F|49.41741|9.01145|Neuer Friedhof Lindach|
+F|49.43193|9.08184|Friedhof Schollbrunn|
+F|49.43382|9.15120|Friedhof Fahrenbach|
+F|49.44279|9.15775|Friedhof Trienz|
+F|49.44421|9.15667|Friedhof Robern|
+F|49.44864|9.05773|Friedhof Oberdielbach|
+F|49.44884|9.09965|Friedhof Weisbach|
+F|49.45603|9.17985|Friedhof Krumbach|
+F|49.46291|9.05453|Friedhof Waldkatzenbach|
+F|49.46325|9.07470|Friedhof Strümpfelbrunn|
+F|49.46719|9.09881|Friedhof Mülben|
+F|49.47343|9.16267|Friedhof Balsbach/Wagenschwend|
+M|49.40056|9.06821|Penny|
+M|49.41906|9.03997|Shop Gisela|Mo-Fr 06:00-13:00; Sa 06:00-11:00
+M|49.42548|9.15721|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|49.45176|9.05875|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.45268|9.18180|Rolf vor Ort|Mo-Sa 06:30-13:00; Mo, We-Fr 14:30-18:00
+M|49.45361|9.16104|Sarah's Dorflädle|
+M|49.46379|9.08387|PENNY|Mo-Sa 07:30-20:30
+M|49.46457|9.08760|Edeka Arlt|Mo-Sa 08:00-20:00; PH off
+T|49.40005|9.07075||07:00-19:00
+T|49.45664|9.17747||
+W|49.41130|9.10898||
+W|49.41821|9.02972||
+W|49.44300|9.00344||
+W|49.44500|9.16919|Alter-Stein-Brunnen|
+W|49.46409|9.09860||
+W|49.47241|9.03898||
+W|49.49918|9.02529|Heuselsbrunnen|

@@ -1,0 +1,39 @@
+B|50.11166|9.36538|Bäckerei Robert Büdel|Mo-Sa 07:00-10:00
+B|50.11488|9.24138|Bäckerei Biebrich|
+B|50.11809|9.20094|Pappert|Mo-Fr 07:00-19:00; Sa 07:00-12:00; Mo, Su, PH off
+B|50.15889|9.32697|Der Meister Bäcker|Mo-Fr 05:00-18:00; Sa 06:00-13:00; Su 07:00-11:00
+B|50.17932|9.23351|Bäckerei Biebrich|
+B|50.19337|9.20102|Bäckerei Happ|Mo-Sa 07:00-20:00; Su 07:00-12:00
+C|50.10734|9.27457|Café und Imbiss im Dorfladen Kleinkahl|
+C|50.12626|9.24283|Kapellencafé am Forsthaus|May 01-Nov 01 Sa,Su,PH 14:00-19:00
+C|50.16009|9.32828|Unser Cafe|closed
+C|50.16097|9.29532|Cafe Koller|Mo-Su 12:00+
+C|50.19299|9.20556|Das Paradieschen BioBistro|
+F|50.10487|9.27494||
+F|50.11058|9.36234|Friedhof|
+F|50.11531|9.24408||
+F|50.12157|9.20167||
+F|50.15907|9.32920||
+F|50.16079|9.28889|Friedhof Roßbach|
+F|50.16238|9.33277||
+F|50.16699|9.26227|Friedhof Breitenborn/Lützel|
+F|50.16908|9.21143|Friedhof Geislitz|
+F|50.17938|9.27520|Friedhof Lanzingen|
+F|50.18364|9.20166|Neuer Friedhof Altenhasslau|
+F|50.18512|9.23216|Friedhof Eidengesäß|
+M|50.10739|9.27451|Dorfladen Kleinkahl|Mo-Fr 06:00-13:30,15:00-18:30, Sa 07:30-13:00
+M|50.10828|9.21665|Hofstädter Dorfladen|Mo-Fr 06:00-18:00; Sa 07:00-12:00
+M|50.10845|9.27639|Brennerei Elsässer|
+M|50.11209|9.36404|Dorfladen|Mo-Sa 07:00-12:30, Mo,We,Fr 14:00-18:00
+M|50.11801|9.20118|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.16009|9.32749|Tante Enso|Mo-Sa 08:00-20:00
+M|50.19311|9.20177|Aldi Süd|Mo-Sa 07:00-20:00
+M|50.19314|9.20562|Paradieschen|Mo-Fr 08:00-19:00; Sa 08:00-16:00; Su off
+M|50.19343|9.20078|REWE Scholl|Mo-Sa 07:00-21:00; Su,PH off
+T|50.16021|9.31895||
+T|50.16056|9.31785||
+T|50.17307|9.39434||
+T|50.19529|9.21085||
+T|50.19870|9.30448||
+W|50.15897|9.32679||
+W|50.16520|9.26014|Samersborn|

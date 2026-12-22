@@ -1,0 +1,40 @@
+B|48.40490|10.77439|Vollwertbäcker Schneider|Mo-Fr 06:00-18:00; Sa 06:00-12:00; Su 08:00-11:00
+B|48.42507|10.71444|Hofladen-Bäckerei Furnier|We,Fr 05:30-12:00; Su 08:00-11:00
+B|48.42536|10.71362|Filiale Kraus ehemals Guggemos|Mo-Fr 06:30-12:00; Sa 06:30-11:00
+B|48.43830|10.70953|Egger|
+B|48.45150|10.66221|Cafe Haferl im Edeka|
+B|48.45777|10.66223|Bäckerei Reiser|
+B|48.46177|10.65502|Furnier|Mo,Tu off; We-Th 06:00-14:00; Fr 06:00-15:00; Sa 07:00-15:00; Su 08:00-11:00
+B|48.49011|10.67264|Bäckerei Dums|
+C|48.44885|10.66246|Joseph Maria|Mo-We off; Th-Su 09:00-21:00
+C|48.46345|10.79340|GeNuss Cafe Lützelburg|Mo-Th off; Fr-Su 14:00-18:00
+F|48.40338|10.76552|Friedhof Aystetten|
+F|48.41609|10.67881|Friedhof Streitheim|
+F|48.42760|10.71487||
+F|48.43653|10.60172|Kommunaler Friedhof Wörleschwang|
+F|48.44052|10.70418|Parkfriedhof Bonstetten|
+F|48.44988|10.63434|Friedhof Reutern|
+F|48.45477|10.64929|Friedhof Welden|
+F|48.45985|10.74033||
+F|48.46386|10.78938|Friedhof Lützelburg|
+F|48.47277|10.71894||
+F|48.48106|10.60890||
+F|48.48677|10.74116||
+F|48.48776|10.67299|Friedhof Emersacker|
+F|48.49114|10.62151||
+M|48.40483|10.77669|Nah & Gut Schmid|Mo-Fr 08:00-12:30, Mo,We-Fr 15:00-19:00, Sa 08:00-13:00
+M|48.42209|10.71898|Lidl|Mo-Sa 07:00-20:00
+M|48.43831|10.70969|Reiser|
+M|48.45180|10.66230|EDEKA|Mo-Sa 07:30-20:00
+M|48.46159|10.65483|PENNY|Mo-Sa 07:00-20:00
+M|48.46279|10.65599|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|48.46380|10.79205|Unser Dorfladen|
+T|48.40356|10.76880||
+T|48.40952|10.63992||
+T|48.41240|10.64836||
+T|48.41476|10.72477||Su 09:30-11:30, 13:30-19:00
+W|48.42155|10.62686|Erlenbrünnle|
+W|48.43927|10.70627||
+W|48.44394|10.68198|Ganghofer Quelle|
+W|48.46486|10.65483||
+W|48.48454|10.73818||

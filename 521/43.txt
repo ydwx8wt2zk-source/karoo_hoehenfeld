@@ -1,0 +1,188 @@
+B|52.10164|8.70117|FeinBäcker Brante|Mo-Sa 07:00-19:00; PH off
+B|52.10322|8.64275|Karlchen's Backstube GmbH|
+B|52.10339|8.69310|Peters Backwelt|
+B|52.10535|8.68034|Hensel|Mo-Sa 07:00-20:00;PH,Su 08:00-11:00
+B|52.10765|8.66574|Hensel|
+B|52.11028|8.70299|Hensel|
+B|52.11306|8.65835|Brotzeit|Mo-Sa 08:00-20:00; PH off
+B|52.11350|8.67274|Café Kleine|Mo-Fr 08:00-17:00, Sa 08:00-16:00, Su 08:00-17:00; PH 08:00-17:00
+B|52.11396|8.67133|Hensel|Mo-Fr 06:00-18:00, Sa 06:00-17:00; PH off
+B|52.11409|8.67337|Lechtermann|
+B|52.11470|8.67290|Back-Factory|Mo-Fr 07:00-18:30, Sa 07:00-18:00, Su 08:00-18:00; PH 08:00-18:00
+B|52.11529|8.66534|Krumme|Mo-Fr 07:00-18:00; Sa 07:00-17:00; Su 08:00-17:00
+B|52.11783|8.65534|Hensel|
+B|52.11786|8.67691|Al Qasr|Mo-Sa 11:00-22:00, Su 11:00-21:00; PH 11:00-21:00
+B|52.11944|8.66451|Pollmeier|Mo-Fr 06:00-19:00; Sa 06:00-18:00; Su,PH 08:00-18:00
+B|52.11985|8.65214|Hensel|Mo-Sa 07:00-21:00
+B|52.12025|8.70476|Hensel GmbH|
+B|52.12044|8.65309|Karlchens Backstube|
+B|52.12362|8.63611|Hensel|Mo-Sa 06:30-20:00, Su 08:00-11:00
+B|52.12396|8.66839|Schäfer|
+B|52.12570|8.68302|Hensel|Mo-Sa 06:00-18:00; Su,PH 07:00-18:00
+B|52.12788|8.62723|Bäckerei Schnarre|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su 07:00-10:30
+B|52.12926|8.70412|Krumme|
+B|52.13876|8.65014|Bäckerei Hensel|Mo-Sa 06:15-19:00; Su 08:00-11:00
+B|52.13930|8.64862|Gemeinschaftskonditorei|Mo-Th 07:00-16:00; Fr 07:00-12:00
+B|52.14224|8.61543|Bäckerei Hensel|Mo-Fr 06:00-18:00, Sa 06:00-14:00, Su 08:00-11:00
+B|52.15467|8.64291|Bürenkemper|Mo-Fr 07:00-20:00; Sa 07:00-18:00; Su 08:00-11:30
+B|52.15693|8.67208|Froböses Backhaus|
+B|52.16123|8.66541|Karlchen's Backstube|
+B|52.16132|8.66466|Bäckerei und Konditorei Hensel|Mo-Fr 06:30-19:00; Sa 06:30-19:00; Su 08:00-11:00
+B|52.16592|8.63223|Bäckerei Cafe Hensel|Mo-Fr 05:45-18:00; Sa 05:45-18:00; Su 07:00-17:00
+B|52.17976|8.79953|Seeger Brot|
+B|52.17990|8.68847|Westfälisches Backhaus Krumme|Mo-Fr 05:00-14:00; Sa 05:00-13:00; Su 07:00-12:00
+B|52.18291|8.65801|Karlchens Backstube|Mo-Fr 05:30-18:00; Sa 07:00-14:00; Su 08:00-17:00
+B|52.18980|8.71298|Bäckerei Schmidt|Mo-Fr 07:00-20:00, Sa 07:00-18:00
+B|52.19034|8.68981|Karlchen's Backstube|
+B|52.19055|8.61215|Karlchens Backstube|
+B|52.19462|8.71761|Backshop Löhne|
+B|52.19617|8.76769|Bäckerei Simon|Mo-Fr 06:00-18:00; Sa 06:00-12:30
+B|52.19770|8.71276|Yummy Bakery|Mo-Fr 06:30-18:00, Sa 12:00-17:00; PH off
+B|52.19794|8.75812|Naturbrotbäckerei Krumme|
+B|52.19882|8.64257|Bäckerei Schmidt|Mo-Fr 07:00-18:00
+C|52.10153|8.79054|Eiscafe Bella Roma|
+C|52.10376|8.69105|Platz 3|
+C|52.11185|8.67174|Hudl Café|
+C|52.11303|8.67057|Bitter|Tu 18:00-00:00, Mo,We-Su 18:00-01:00
+C|52.11324|8.65826|Marktzeit|
+C|52.11345|8.67226|Martinelli|Mo-Fr 13:00-19:00, Sa 12:30-19:00, Su 14:30-18:30; PH 14:30-18:30
+C|52.11353|8.66845|Café in der Frieda|
+C|52.11390|8.67150|Hensel|Mo-Fr 06:30-18:00, Sa 06:30-17:00, Su 13:00-18:00; PH 13:00-18:00
+C|52.11396|8.67185|Cafe Extrablatt|Mo-Sa 08:30-24:00; Su,PH 09:00-24:00
+C|52.11409|8.67030|Lilly's Barista con Amore|Mo-Sa 09:00-18:00, Su 14:00-18:00
+C|52.11442|8.67168|Piccoli|Mo-Su 09:00-24:00
+C|52.11450|8.66907|Kaffäre|Mo-Sa 10:00-17:00, Su 12:00-16:00; PH 12:00-16:00
+C|52.11465|8.67346|Kontor Kaffee|Mo-Fr 07:00-19:00, Sa 08:00-18:00, Su 08:30-18:00; PH 08:30-18:00
+C|52.11506|8.67392|Charlie's Cafe|Mo-Sa 08:00-18:00; PH off
+C|52.11574|8.67307|Cafe Leselust in der Stadtbibliothek|Tu-Fr 11:00-18:00; Sa 10:00-14:00
+C|52.11577|8.66586|Kurz.Eis.Bar|Tu-Su 12:00+
+C|52.11578|8.67535|Burgas - Bulgarische Spezialitäten|
+C|52.11580|8.66521|Café Jach|Mo,We-Sa 10:00-17:00; Su,PH 14:00-17:00
+C|52.11601|8.67451|Kronprinz|
+C|52.11612|8.66496|Herzwerk|
+C|52.11642|8.67494|La Piazza|
+C|52.11685|8.64799|Çay Café|Tu-Su 09:00-14:00
+C|52.11753|8.67708|Cerdo Café • Gelato • Lounge|Apr-Oct 09:30-20:00, Nov-Mar Th-Tu 09:30-17:00
+C|52.11797|8.66117|Cafe & Kneipe Fla Fla|
+C|52.11827|8.67739|Café Midu|
+C|52.12076|8.66852|kupferbar im Marta|Tu-Su,PH 10:00-18:30
+C|52.12564|8.67395|Brante|
+C|52.12643|8.70089|Die Wohlfühl-Oase|Mo-Fr 08:00-18:00, Sa-Su 12:00-17:00; PH 12:00-17:00
+C|52.12702|8.68572|Piccoli|
+C|52.13011|8.69732|Calimero|
+C|52.14295|8.62097|Gartencafe|
+C|52.15237|8.63891|Café Miteinander|We 14:30-17:00
+C|52.15438|8.67540|Lädchen mit Biss|Mo-Th 09:00-13:00,14:30-16:30
+C|52.15474|8.67579|Cafeteria|
+C|52.16785|8.61559|Cafe in der alten Werkstatt|Su 14:00-17:00
+C|52.18177|8.79338|Café Sonnenschein Pension|Mo-Fr 12:00-20:00, Sa 10:00-20:00, Su 09:30-20:00
+C|52.19437|8.75792|Simeon Café|
+C|52.19624|8.64156|Roma|
+C|52.19828|8.78525|Café & Bistro Kaffeemühle|
+C|52.19848|8.71767|Sieveking|Mo-Fr 09:00-16:30; Sa 08:00-13:00; Su 13:00-16:30
+C|52.19863|8.71765|Eiscafé Tomea|
+F|52.10354|8.79449|Friedhof Wüsten|
+F|52.10937|8.66819|Jüdischer Friedhof|
+F|52.11023|8.66516|Friedhof Hermannstraße|
+F|52.11170|8.66797|Alter Friedhof|
+F|52.11270|8.62272|Friedhof Diebrock|
+F|52.11565|8.70419|Erika-Friedhof|
+F|52.11603|8.68710||
+F|52.11926|8.68197|Marienfriedhof|Oct-Mar 08:00-18:00, Apr-Sep 07:00-21:00; sunset-sunrise off
+F|52.13140|8.73453|Tierfriedhof|
+F|52.13814|8.68538|Friedhof „Zum Ewigen Frieden“|
+F|52.13894|8.60914|Friedhof Herringhausen|
+F|52.14065|8.78056||
+F|52.14307|8.65513|Friedhof Sundern|
+F|52.14513|8.62092||
+F|52.14727|8.70837|Friedhof Falkendiek / Schwarzenmoor|
+F|52.14984|8.66212|Hauptfriedhof Schweicheln-Bermbeck|
+F|52.15027|8.65435|Erbbegräbnisstätte|
+F|52.15132|8.64421|Friedhof Lippinghausen|
+F|52.15250|8.66727||
+F|52.15387|8.64880||
+F|52.16281|8.63788||
+F|52.16646|8.61875|Friedhof Hiddenhausen|
+F|52.16720|8.66639||
+F|52.17176|8.60053|Friedhof Bustedt|
+F|52.17366|8.74500|Friedhof Wittel|
+F|52.17689|8.78951||
+F|52.18052|8.65322||
+F|52.18249|8.65168|Privatfriedhof Familie von Borries|
+F|52.18256|8.63612|Friedhof Rüter|
+F|52.19062|8.68285||
+F|52.19138|8.61750|Friedhof Südlengern|
+F|52.19195|8.62971|Friedhof Südlengern|
+F|52.19226|8.72114||
+F|52.19717|8.75414||
+F|52.19951|8.63775|Friedhof Kirchlengern|
+M|52.10324|8.69295|E-Center Wehrmann|Mo-Sa 07:00-21:00; PH off
+M|52.10529|8.67796|Lidl|Mo-Sa 07:00-21:00; PH off
+M|52.10559|8.68029|Rewe|Mo-Sa 07:00-22:00; PH off
+M|52.10754|8.69050||
+M|52.10761|8.66543|Penny Markt|Mo-Sa 07:00-21:00; PH off
+M|52.11016|8.68736||
+M|52.11249|8.65813|MARKTKAUF|Mo-Sa 08:00-22:00; PH off
+M|52.11301|8.67297|Orient Store|
+M|52.11315|8.67492|Hilal Markt|Mo-Sa 09:00-20:00; PH off
+M|52.11402|8.67335|Combi|Mo-Sa 08:00-20:00; PH off
+M|52.11655|8.66511|Hozain|Mo-Fr 09:00-19:00, Sa 09:00-18:00; PH off
+M|52.11655|8.69941|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|52.11699|8.67653|Amalia Supermarket|Mo-Sa 09:00-20:00; PH off
+M|52.11745|8.65398|Lidl|Mo-Sa 08:00-21:00; Su,PH off
+M|52.11820|8.65426|Aldi|Mo-Sa 07:00-21:00; PH off
+M|52.11863|8.67831|Asia-Linh Supermarkt|Mo-Fr 09:30-18:00, Sa 09:30-17:00; PH off
+M|52.11922|8.67884|Sinem|Mo-Fr 08:00-19:30, Sa 08:00-19:00; PH off
+M|52.11949|8.66526|Afro Asia Center|Mo-Sa 09:30-19:30; PH off
+M|52.11983|8.65199|Penny|Mo-Fr 06:00-17:00; Sa 06:00-13:00
+M|52.12011|8.68302||
+M|52.12362|8.63573|Rewe|Mo-Sa 07:00-22:00; PH off
+M|52.12366|8.66815|E-Center Wehrmann|
+M|52.12488|8.68384|denns Biomarkt|Mo-Fr 08:00-19:00; Sa 08:00-18:00; Su,PH off
+M|52.12515|8.68257|Lidl|Mo-Sa 07:00-21:00; PH off
+M|52.12530|8.68343||
+M|52.12547|8.67445|Kaufland|Mo-Sa 07:00-22:00; Su,PH off
+M|52.12673|8.68367|Aldi|Mo-Sa 08:00-20:00; PH off
+M|52.12930|8.70418|Markant Näthe|Mo-Sa 07:00-21:00
+M|52.13017|8.69854|Polski Sklep|
+M|52.13441|8.69528|Niedrig Preis|Mo-Fr 08:00-20:00, Sa 07:00-20:00; PH off
+M|52.13577|8.69543|MIX Markt|Mo-Fr 09:00-19:00; Sa 09:00-15:00; PH off
+M|52.13621|8.77763|Edeka Wilke|Mo-Fr 07:30-20:00, Sa 07:00-16:00; Su,PH off
+M|52.13826|8.65066|Aldi|Mo-Sa 07:00-20:00; PH,Su off
+M|52.13867|8.64988|Nahkauf|Mo-Sa 07:00-21:00; PH off
+M|52.14223|8.61573|NP|Mo-Sa 07:00-20:00
+M|52.14883|8.65001|Tanken und Waschen Hempelmann|24/7
+M|52.15482|8.64318|PENNY|Mo-Sa 07:00-21:00
+M|52.15634|8.64380|Lidl|Mo-Sa 07:00-21:00
+M|52.16123|8.66655||
+M|52.16143|8.66432|EDEKA Dräger|Mo-Sa 07:00-20:00; PH off
+M|52.16832|8.63290|Edeka|Mo-Sa 07:00-21:00
+M|52.17433|8.74322|Schäferei Stücke|Fr 17:00-19:00
+M|52.17984|8.79922|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|52.18396|8.68852|Combi|Mo-Sa 08:00-20:00
+M|52.18941|8.71310|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.19030|8.71324|Edeka Brinkmann|
+M|52.19310|8.63169|PENNY|
+M|52.19790|8.63985|PENNY|Mo-Sa 07:00-21:00
+M|52.19797|8.71448|Lidl|Mo-Sa 07:00-21:00
+M|52.19827|8.78130|WEZ|Mo-Sa 07:00-22:00
+T|52.10141|8.71992||
+T|52.10259|8.71933||
+T|52.11050|8.66837||
+T|52.11331|8.65830||
+T|52.11384|8.67157||Mo,We,Fr 09:00-18:00; Tu,Th 08:00-18:00; Sa 08:00-16:00
+T|52.11393|8.76064||
+T|52.11536|8.66978||Mo,We,Fr,Su,PH 09:00-18:00, Tu,Th,Sa 07:00-18:00
+T|52.11579|8.67312||
+T|52.11948|8.66430|Bahnhof Herford|24/7
+T|52.12089|8.66697||
+T|52.12459|8.66922||
+T|52.12636|8.70076||
+T|52.13063|8.70497||
+T|52.13643|8.68651||
+T|52.16295|8.63665||
+T|52.19465|8.78362||
+T|52.19753|8.79972||Summer We 07:00-13:00; Winter We 08:00-13:00
+T|52.19802|8.79758||
+W|52.15270|8.63866|Trinkwasserbrunnen auf dem Platz der Begegnung|
+W|52.19816|8.71623|Trinkwasserspender Findeisen-Platz|

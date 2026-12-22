@@ -1,0 +1,39 @@
+B|50.46031|5.65131|La Maison des Saveurs|
+B|50.47359|5.67328|Aux Saveurs du Pain|
+B|50.47777|5.69558|Le Pain d'Antan|Mo-Sa 07:00-18:30; Su 07:00-17:00
+B|50.47919|5.79887|La boulange vivante|Tu 14:00-18:00; Mo,We-Su off
+B|50.48205|5.70712|Boulangerie Pâtisserie Verviétoise|
+B|50.48761|5.78883|Boulangerie - Pâtisserie O. Cortin|Mo,Th-Sa 07:00-18:00; Su 07:00-16:30; Tu-We off
+C|50.40037|5.60732|La Renaissance|We-Su 08:00-21:00
+C|50.40044|5.60648|Café des Sports|Tu 16:00-20:00+; We-Su 11:00-20:00+
+C|50.43723|5.66577|Café Maurille Lespagnard|
+C|50.47558|5.67910|La Cafet|Mo-Su 10:00-17:30
+C|50.47778|5.69477|Coffee Corner Illy|Mo-Fr 07:00-19:30; Sa 08:00-19:00
+C|50.47828|5.68927|Taverne de Dieupart|
+C|50.47997|5.71168|Au Gout du Jour|
+C|50.48698|5.76983|Les Délices de la Ferme de Belva|
+C|50.49834|5.74377|Observatoire des Girafes|
+F|50.40117|5.66598||
+F|50.41724|5.73534||
+F|50.44416|5.66297|Cimetière de Harzé|
+F|50.46147|5.65694|Cimetière d'Awan|
+F|50.46687|5.73010|Cimetière de Nonceveux|
+F|50.47409|5.60410||
+F|50.47595|5.68815||
+F|50.48300|5.70621||
+F|50.48832|5.60078||
+F|50.49063|5.78415|Cimetière de La Reid|
+F|50.49243|5.66617||
+M|50.46867|5.67937|Lidl|
+M|50.47402|5.67425|Au marché local by kev's cook|
+M|50.47494|5.67580|Carrefour|
+M|50.47705|5.69085|AD Delhaize|Mo-Sa 08:00-20:00; Fr 08:00-21:00
+M|50.47955|5.69741|Aldi|Mo-Sa 08:30-19:00
+M|50.48006|5.69875|Carrefour Market|Mo-Fr 08:30-20:00; Sa 08:00-20:00; Su 09:00-18:00
+M|50.48073|5.71030|La Petite Gatte|
+T|50.42016|5.66696||
+T|50.47420|5.67552||
+T|50.47577|5.67719||
+T|50.49816|5.74477||
+W|50.46700|5.73054||
+W|50.46700|5.73886||

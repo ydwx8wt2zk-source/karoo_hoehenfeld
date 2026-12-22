@@ -1,0 +1,92 @@
+B|51.21158|5.42421|De Oude Markt|
+B|51.21811|5.42070|Kwanten & Vanesch (Pelt)|
+B|51.22198|5.43674|The Food|
+B|51.22286|5.47927|Molentje|
+B|51.22400|5.42902|Bakkerij Luys|
+B|51.22687|5.48319|Broodhuys|
+B|51.23002|5.42728|Bakker Puts|
+B|51.24492|5.43805|Brood en banket Bakkerij Luys|Mo-Tu, Th-Fr 08:30-12:30, 13:30-18:00; Sa 08:00-16:00; Su 09:00-13:00
+B|51.24683|5.54542||
+B|51.25150|5.54709|'t Korfje|
+B|51.25153|5.54539|Van Hout|
+B|51.25421|5.48213|Bakkerij Kwanten-Vanesch|
+B|51.27435|5.57416|Bakkerij Broekmans|
+C|51.20869|5.41752|De Lou|
+C|51.21330|5.42378|Bananasplit|Th-Tu 10:00-23:00
+C|51.21890|5.40643|Ezelsbrugske|
+C|51.22696|5.49706|Fransiscushof|
+C|51.22723|5.43092|'tkoffieboontje|
+C|51.22723|5.43229|Milise|
+C|51.22913|5.43181|De Potter|
+C|51.24878|5.41639|De Wulp|We 13:00-17:00; Sa,Su 14:00-18:00
+C|51.25094|5.54402|Olijfje|
+C|51.25158|5.54722|Koffiekarma|
+C|51.27255|5.49875|Hoeve-ijs 't Mulke|
+C|51.28371|5.58854|Bie De Por|Mo-Su 19:00-03:00
+C|51.29810|5.44343|De Woeste Hoeve|Tu,Th 11:30-01:00; Fr 11:30-02:00; Sa 10:00-02:00; Su 10:00-01:00
+F|51.20305|5.56250|Begraafplaats Lozen|
+F|51.22086|5.45376|Begraafplaats Neerpelt De Roosen|
+F|51.22542|5.48504|Begraafplaats Sint-Huibrechts-Lille|
+F|51.22864|5.40066|Begraafplaats Overpelt|
+F|51.23156|5.43741|Begraafplaats Neerpelt|
+F|51.23283|5.54355||
+F|51.23959|5.58856|Oorlogsgraven van het Gemenebest|
+F|51.25221|5.56535||
+F|51.25356|5.54388|Begraafplaats Hamont|
+F|51.25583|5.48248|Begraafplaats Achel-Centrum|
+F|51.25855|5.51527|BosBegraafplaats Hamont|
+F|51.25997|5.57155|Algemene begraafplaats Grootschoterweg|
+F|51.27610|5.57638||
+F|51.27675|5.57548||
+F|51.28896|5.56064||
+F|51.29850|5.44517|Parochiekerkhof Sint Servatius|
+F|51.29948|5.48921||
+M|51.21064|5.42177||
+M|51.21068|5.42182|Dag en nachtwinkel|
+M|51.21160|5.42413|Filipijnse winkel|
+M|51.21164|5.42421|Sarap Food Shoop|
+M|51.21257|5.42220|Peltri|Mo-Fr 08:30-18:30; Sa 08:30-18:00
+M|51.21526|5.42296|Bioplaza|Mo-Fr 09:00-18:30, Sa 09:00-17:00
+M|51.21639|5.42560|Nachtwinkel Global|
+M|51.21682|5.42678|Aldi|Mo-Sa 08:30-19:00
+M|51.21719|5.42592|Nachtwinkel|
+M|51.21721|5.58405||Mo-Fr 07:00-19:00; Sa 08:00-18:00
+M|51.21781|5.42801|Albert Heijn|Mo 12:00-20:00; Tu-Sa 08:00-20:00; Su 09:00-12:00
+M|51.21796|5.42894|Jumbo|
+M|51.21864|5.42791|Lidl|
+M|51.22205|5.43666|Paco Tabacco|
+M|51.22623|5.42957|BBQ Shop|
+M|51.22711|5.43075|Delhaize|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|51.22714|5.48139|Spar|
+M|51.22770|5.43223|Nacht express|
+M|51.22826|5.43943|Alvo|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00; Su 08:00-18:00
+M|51.22922|5.44029|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|51.22924|5.43139|1 Tour en Afrique|Tu-Sa 10:00-18:00
+M|51.22961|5.43710|Nacht wacht|
+M|51.23867|5.55076||
+M|51.24742|5.54443|Carrefour Market|
+M|51.24806|5.56595|PLUS|Mo-Sa 08:00-21:00; Su 08:00-18:00
+M|51.24960|5.54396|Polski Baltic Food|Mo-Su 09:00-20:00; Tu off
+M|51.25091|5.53817|ALDI|Mo-Sa 08:30-19:00
+M|51.25328|5.47821|Spar|
+M|51.25401|5.54727|Delhaize|
+M|51.26294|5.59848|Buulangerie|
+M|51.27502|5.57720|Albert Heijn|Mo-Sa 08:00-21:00; Su 09:00-18:00
+M|51.27530|5.57662|Jumbo|Mo-Sa 08:00-21:00; Su 08:00-18:00
+T|51.22148|5.43701||
+T|51.22383|5.49555||
+T|51.23066|5.42094||
+T|51.23093|5.42182||
+T|51.23114|5.42402||
+T|51.23220|5.42336||
+T|51.23226|5.40419||
+T|51.23336|5.43363||
+T|51.24889|5.41634||Mo-Su sunrise-sunset
+T|51.25154|5.49883||
+T|51.25596|5.48192||
+T|51.29798|5.48799||
+W|51.22381|5.49549||
+W|51.23334|5.43453||
+W|51.23727|5.58045||
+W|51.25134|5.55000||24/7
+W|51.29834|5.44412||

@@ -1,0 +1,168 @@
+B|50.50280|7.28186|Bäckerei Paulsen|Mo off; Tu-Fr 05:00-12:30,14:00-18:30; Sa 05:00-13:00; Su 05:00-11:00
+B|50.50939|7.29749|Paulsen|Tu-Fr 06:00-18:00; Sa 06:00-13:00; Su off
+B|50.51145|7.29601|Ulrike's Kulturbackhaus|Mo-Fr 06:00-18:00; Sa 07:00-15:00; Su, PH 07:30-17:00
+B|50.51220|7.29689|Hoefer|Mo-Fr 07:00-20:00; Sa 07:00-20:00; Su 07:30-11:30
+B|50.51502|7.31135|Die Lohner's|Mo-Fr 07:00-22:00; Sa 07:00-22:00; Su 08:00-11:00
+B|50.51595|7.30630|Markt Bäckerei Schmidt|Mo-Fr 07:00-13:00; We,Sa 07:00-12:30; Su 08:00-11:00
+B|50.51604|7.29192|Schäfer Dein Bäcker|Mo-Fr 06:00-18:00; Sa,Su 08:00-17:00
+B|50.51666|7.30994|Bäckerei Geisen|Mo-Fr 06:00-18:00; Sa 06:00-12:30; Su 08:00-11:00
+B|50.53039|7.20214|Schmickler|
+B|50.53672|7.23040|Krahe|
+B|50.54028|7.24737|Die Lohner's|Mo-Sa 07:00-21:00; Su 08:00-11:00
+B|50.54468|7.24967|Hippchen|Mo,Tu,Th 05:30-17:00; Fr 05:30-17:30; Sa 05:30-13:00; We off
+B|50.54503|7.24753|Bäckerei Frank Schmickler|Mo-Fr 06:00-13:00,14:00-18:30; Sa 06:00-16:00; Su 07:30-16:30
+B|50.54651|7.25685|Höfer|Mo-Fr 06:00-18:00; Sa 06:00-13:30; Su 08:00-17:00
+B|50.54679|7.24532|Ulrike's Kulturbackhaus|Mo-Sa 07:00-20:00; Su 08:00-11:00
+B|50.54765|7.29236|Bäckerei Konditorei Café Nowak|
+B|50.56019|7.27120|Bäckerei Etscheid|Mo-Fr 06:15-11:00; Sa 06:15-10:15
+B|50.56030|7.26913|Ulrike´s Kulturbackhaus|Mo-Fr 06:00 -18:00; Sa 06:30-12:00; Su 07:00-17:00
+B|50.56596|7.28049|Amiri Baklava|08:00-20:00
+B|50.56804|7.28320|Nelles - Die Backmanufaktur|
+B|50.57060|7.28804|Gilgen's|Mo-Fr 06:30-19:00; Sa,Su 07:00-18:00
+B|50.57202|7.23570|Schäfer Dein Bäcker|Mo-Fr 08:00-18:00; Sa 08:00-13:00; Su 08:00-11:00
+B|50.57706|7.24281|Nelles - Die Backmanufaktur|Mo-Sa 07:00-21:00; Su, PH 08:00-11:00
+B|50.57820|7.23244|Bäckerei Hoefer|Mo-Fr 06:30-18:00; Sa,Su 06:30-17:00
+B|50.57861|7.23076|Bäckerei Müller|
+B|50.58274|7.23784|Hamacher|Fr-Sa 06:00-18:00; Su 07:30-18:00
+B|50.58935|7.34131|Bäckerei Nowak|
+B|50.59318|7.22274|Nelles - Die Backmanufaktur|Tu-Fr 06:00-19:00; Sa 07:00-18:00; Su 07:30-17:00
+B|50.59393|7.21940|E & S Backparadies|
+B|50.59471|7.21764|Voigt|
+C|50.51004|7.30881|Das Lädchen am Rhein|
+C|50.51015|7.29953|Eiscafe Molin|Mo-Su 10:00-19:00
+C|50.51027|7.29953|Mode und Kunstcafe Calla Beatrice|Mo,Tu off; We-Su 14:00-18:00
+C|50.51047|7.30755|Kristall Rheinblick|Apr-Oct We-Su 10:00-19:00
+C|50.51065|7.30097|Eismariechen|Mo off; Tu-Sa 13:00-19:00; Su 12:00-19:00
+C|50.51450|7.29004||Apr-Jun: Sa,Su,PH 10:00-18:00; Jul-Aug Mo-Su 10:00-18:00; Sep-Oct Sa,Su,PH 10:00-18:00
+C|50.51454|7.30606|Café Engels|
+C|50.51507|7.30787|Gelateria Café Ferraro|
+C|50.51577|7.30706|Bleib noch Café Bistro|
+C|50.51583|7.30781|Eiscafé Geimer's|
+C|50.54128|7.22769|Waldschenke zum Ännchen|We, Th, Sa 14:00+
+C|50.54402|7.24900|Kanpa's|Mo-Su 08:30-19:00
+C|50.54463|7.24939|Café am Markt Vallazza|10:00-21:00; Feb 21-Mar 14 10:00-19:00; Oct 01-Feb 20 Sa off
+C|50.54671|7.25805|Stadtcafé|
+C|50.55809|7.21961|Ahrtal-Café|
+C|50.56391|7.27897|Ciao Ciao|
+C|50.56566|7.27799|Gelateria Sul Reno|
+C|50.56568|7.27868|Café Leber|Mo-Sa 10:30-18:00; Su 11:00-18:00
+C|50.56571|7.28075|Café Restaurant Am Markt|
+C|50.56576|7.27945|Café Kitsch|Tu-Fr 10:00-13:00,15:00-18:00; Sa 10:00-15:00
+C|50.56577|7.28076|Italienische Eisdiele Am Markt|
+C|50.56583|7.27938|Café Reinartz|Mo-Fr 07:00-18:00; PH,Sa,Su 07:30-18:00
+C|50.56586|7.28020|Café Tomorrow|Mo,Tu 12:00-18:00; We-Su 10:00-18:00
+C|50.56593|7.28001|Eiscafé Dolimiten|
+C|50.56632|7.28084|Café Wahnsinn|
+C|50.56659|7.28114|Die Lohner's|Mo-Fr 06:30-18:30; Sa 06:30-18:00; Su 07:30-18:00
+C|50.57775|7.22968|Stehcafé Remagen|
+C|50.57785|7.22921|Snackcafé|
+C|50.57785|7.23015|Eis Café Venezia|Mo,We-Sa 09:00-20:00; PH,Su 10:00-22:00; Tu off
+C|50.57817|7.23244|Café Hoefer|Mo-Fr 06:30-18:00; Sa,Su 06:30-17:00
+C|50.57865|7.23069|Eis Café Panciera|
+C|50.57898|7.23001|KAFFEEHAUS|Tu-Su 10:00-17:00
+C|50.57983|7.22998|Eis Café Panciera 2|
+C|50.57992|7.22952|Café Friuli|
+C|50.58274|7.23773|Rathaus-Cafe|
+C|50.59091|7.34484|Kuttis Dorfladen|
+C|50.59404|7.21934|E & S Backparadies|
+C|50.59962|7.21593|Café am Markt|Mo-Sa 06:00-18:00; Th off; Su 08:00-18:00
+F|50.50074|7.30255|RheinRuhe|
+F|50.50254|7.29326|Waldfriedhof|
+F|50.50260|7.23290|Friedhof Franken|
+F|50.50502|7.28340|Friedhof Oberbreisig|
+F|50.50516|7.34171|Jüdischer Friedhof|
+F|50.51637|7.28822|Jüdischer Friedhof|
+F|50.51998|7.31018|Friedhof Bad Hönningen|
+F|50.53022|7.20553|Friedhof Löhndorf|
+F|50.53877|7.22871|Friedhof Westum|
+F|50.53994|7.24504|Friedhof Sinzig|
+F|50.54164|7.29257|Jüdischer Friedhof Leubsdorf|
+F|50.54529|7.29326|Neuer Friedhof|
+F|50.54569|7.36717|Ruheforst Bad Hönningen Girgenrath|
+F|50.55112|7.22530|Kriegsgräberehrenstätte Bad Bodendorf|
+F|50.55413|7.29733|Friedhof Dattenberg|
+F|50.55593|7.21504|Friedhof Bad Bodendorf|
+F|50.55793|7.26485|Friedhof Kripp|
+F|50.55900|7.35733||
+F|50.56625|7.22601|Alter Judenfriedhof|
+F|50.56832|7.36896||
+F|50.56858|7.27985|Evangelischer Friedhof|
+F|50.56955|7.28975|Jüdischer Friedhof Linz am Rhein|
+F|50.57376|7.29710|Waldfriedhof|
+F|50.57381|7.24480|Neuer Jüdischer Friedhof Remagen|
+F|50.57481|7.24472|Neuer Friedhof Remagen|
+F|50.57707|7.23777||
+F|50.57739|7.23876|Ehrenfriedhof|
+F|50.57985|7.27615|Friedhof Ockenfels|
+F|50.58037|7.26132|Friedhof Kasbach|
+F|50.58097|7.22060||
+F|50.58178|7.30000||
+F|50.58562|7.23523|Friedhof Erpel|
+F|50.58664|7.24358|Jüdischer Friedhof|
+F|50.58874|7.28120|Friedhof Ohlenberg|
+F|50.59215|7.34526|Friedhof St. Katharinen|
+F|50.59628|7.21702|Jüdischer Friedhof Unkel|
+F|50.59630|7.21643|Städtischer Friedhof Unkel|
+F|50.59724|7.21385|Neuer Katholischer Friedhof Unkel|
+F|50.59728|7.39597|Friedhof Strauscheid|
+F|50.59808|7.21363||
+F|50.59969|7.25231|Friedhof Bruchhausen|
+M|50.50351|7.32215|Lidl|Mo-Sa 07:00-21:00
+M|50.50469|7.30520|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|50.51090|7.29629|MD Markt|Mo-Fr 08:30-18:00; Sa 09:00-16:00; Su,PH off
+M|50.51099|7.29610|Apaydin Markt|Mo-Fr 08:30-18:00; Sa 09:00-16:00; Su,PH off
+M|50.51243|7.29677|EDEKA Fett|Mo-Sa 08:00-20:00; Su off; PH off
+M|50.51482|7.31084|REWE|Mo-Sa 07:00-22:00
+M|50.51535|7.29237|Aldi Süd|Mo-Sa 08:00-20:00; PH,Su off
+M|50.51624|7.30887|Asia Lebensmittel und Geschenke|Mo-Fr 10:00-12:30,14:30-18:00; Sa 10:00-12:30
+M|50.51627|7.31187|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.51644|7.29052|Lidl|Mo-Sa 07:00-21:00; Su off; PH off
+M|50.54003|7.24723|REWE|Mo-Sa 07:00-21:45
+M|50.54250|7.24996|Gänseblümchen - Naturkost im Fachwerkhaus|Tu 09:00-13:00; We 09:00-13:00; Th,Fr 09:00-13:00,14:30-18:30; Sa 09:00-13:00; Mo off; Su,PH off
+M|50.54440|7.25790|ED|
+M|50.54499|7.26630|Te Baci|Mo-Sa 09:00-19:00; PH off
+M|50.54694|7.24553|EDEKA|Mo-Sa 07:00-20:00; Su, PH off
+M|50.54728|7.25600|PENNY|Mo-Sa 07:00-22:00
+M|50.54743|7.25852|Kaufland|Mo-Sa 07:00-22:00
+M|50.55523|7.24535|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|50.55640|7.21786|Reformhaus Pothmann Bad Bodendorf|Tu-Fr 09:00-13:00,14:30-18:30; Sa 09:00-13:00
+M|50.56027|7.26903|Mini-Markt 16/7 - Remagen Kripp|Mo-Su 06:00-22:00
+M|50.56769|7.24554|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|50.56823|7.28345|Edeka Fett|Mo-Sa 08:00-20:00
+M|50.56838|7.28097|Norma|Mo-Sa 08:00-20:00
+M|50.57146|7.28879|Rewe Florian Weller|
+M|50.57214|7.28921|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|50.57696|7.24321|EDEKA|Mo-Sa 08:00-20:00
+M|50.57706|7.24186|Norma|Mo-Sa 08:00-21:00
+M|50.57780|7.23057|Markthalle Remagen|Mo-Fr 09:00-18:30, Sa 09:00-15:00
+M|50.58331|7.23651|Stegers Dorfladen|Mo-Fr 07:30-13:00,14:30-18:00; Sa 08:00-14:00
+M|50.59208|7.34814|CAP-Markt|Mo-Fr 08:00-20:00; Sa 08:00-18:00
+M|50.59347|7.21763|Lidl|Mo-Sa 08:00-21:00
+M|50.59414|7.21743|Aldi Süd|Mo-Sa 08:00-20:00
+T|50.50261|7.29312||
+T|50.50871|7.30149||
+T|50.50951|7.30947||
+T|50.51203|7.29584||
+T|50.51276|7.30831||
+T|50.51301|7.30672||May-Oct
+T|50.51520|7.20170||zurzeit geschlossen (Stand 09/2026)
+T|50.51545|7.30636||
+T|50.51575|7.20329||
+T|50.51585|7.20322|Toilette|
+T|50.54707|7.25866||
+T|50.55382|7.29790||
+T|50.55653|7.21741||
+T|50.56384|7.28006||08:30-18:20
+T|50.56526|7.28107||
+T|50.56553|7.27862||
+T|50.56608|7.28394||
+T|50.56809|7.28226||off
+T|50.57933|7.22874||Mo-Su 08:00-20:00
+T|50.58044|7.22010||off
+T|50.59594|7.22135||
+T|50.59824|7.21861||
+W|50.53549|7.38664||
+W|50.54854|7.21952|St. Josef-Quelle|
+W|50.56096|7.27325||
+W|50.57093|7.22777||
+W|50.57916|7.22908||

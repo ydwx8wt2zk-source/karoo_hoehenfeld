@@ -1,0 +1,78 @@
+B|49.10131|8.89970|Bäckerei Deusch|Mo-Fr 06:00-13:00, Sa 06:00-12:00, Su 07:30-10:30
+B|49.10343|8.85684|Bäckerei Krauß|
+B|49.10415|8.85759|Bäckerei Konditorei Finck|Tu-Fr 06:00-13:00,14:30-18:00;Sa 06:00-13:00
+B|49.10723|8.81652|Schäfer|
+B|49.13064|8.91432|Feinbäckerei Café Müller|Tu-Fr 06:30-18:30; Sa 06:30-15:00; Su,Mo off
+B|49.13502|8.91245|Back-Snack-Point|Mo-Sa 05:30-18:00; Su 05:30-11:00
+B|49.13684|8.91533|Mitterer / Härdtner|
+B|49.13732|8.91159|Bäckerei Stier|Tu-Fr 05:30-12:15,14:30-18:00; Sa 05:30-12:30
+B|49.14608|8.96263||Mo-Tu 06:00-12:00; We 06:00-10:30; Th-Sa 06:00-12:00; Su 07:30-10:30
+B|49.15658|8.98308||
+B|49.16824|8.89127|Bäckerei Deusch|Mo-Th 06:00-12:00; Fr 06:00-12:00, 15:00-18:00; Sa 06:00-12:00
+B|49.17011|8.93974|Backmanufaktur Hockenberger|Mo-Fr 06:00-18:00; Sa 06:00-12:00
+B|49.17115|8.84283|Thollembeek|
+B|49.19199|8.93360|Backmanufaktur Hockenberger|
+B|49.19683|8.86416|Seppls Backstube|
+C|49.10436|8.85672|Cafe Filu|Th-Su 09:00-17:00
+C|49.13358|8.90597|Thollembeek|Mo-Fr 07:00-20:00; Sa 06:00-19:00; Su 07:00-18:00
+C|49.13494|8.90534|Eiscafe Portofino|
+C|49.13595|8.91049|Kaffehaus Geier|Tu-Th 11:00-21:00; Fr 11:00-24:00; Sa 10:00-24:00; Su 14:00-19:00; Mo off
+C|49.13620|8.91440|Bistro Am Gleis 1|Mo-Th 08:30-15:00
+C|49.13678|8.90902|Café Müller am Marktplatz|Mo-Fr 08:00-18:00;Sa- Mo off
+C|49.13684|8.91437|Weiherbistro Eppingen|Apr-Oct Th-Su 11:00-21:30
+C|49.13713|8.90977|Kaffeefaktur|Tu,We 10:00-18:00; Th 11:00-19:00; Fr 10:00-18:00; Sa 10:00-16:00
+C|49.13719|8.90919|Eiscafe Europa|
+C|49.17551|8.83509|Elsenzer Kaffeestube|
+C|49.19231|8.93345|Rathauscafè Ristorante "Da Nino"|
+F|49.10020|8.90252|Friedhof Mühlbach|
+F|49.10035|8.97236|Friedhof Kleingartach|
+F|49.10275|8.85706||
+F|49.10637|8.86302|Friedhof Sulzfeld|
+F|49.10651|8.82099||
+F|49.10651|8.86001|Friedpark Sulzfeld|
+F|49.11376|8.98275|Friedhof Niederhofen|
+F|49.12878|8.90449|Jüdischer Friedhof Eppingen|
+F|49.13256|8.91193|Friedhof Eppingen|
+F|49.13842|8.85399||
+F|49.13844|8.85339||
+F|49.13858|8.85335||
+F|49.13867|8.85397||
+F|49.14506|8.96268|Friedhof Stebbach|
+F|49.14887|8.80468|Friedhof Landshausen|
+F|49.15315|8.98074|Friedhof Gemmingen|
+F|49.16640|8.88820|Friedhof Adelshofen|
+F|49.17204|8.93896|Friedhof Richen|
+F|49.17555|8.83734||
+F|49.18470|8.97988|Friedhof|
+F|49.18620|8.81077|Friedhof Eichelberg|
+F|49.18624|8.99004|Jüdischer Friedhof Berwangen|
+F|49.19083|8.93079||
+F|49.19589|8.86085|Friedhof Hilsbach|
+M|49.10184|8.85537|Regiohütte Sulzfeld|24/7
+M|49.10760|8.81789|Landmarkt|
+M|49.10826|8.85570|Rewe|Mo-Sa 08:00-22:00
+M|49.13272|8.90353|Lidl|Mo-Sa 07:00-21:00
+M|49.13315|8.90460|Edeka|Mo-Sa 08:00-21:00
+M|49.13363|8.90098|Penny|
+M|49.13382|8.90296|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.13653|8.90762|ECHT! Bio-Markt|Mo-Fr 09:00-19:00, Sa 09:00-14:00
+M|49.13716|8.91508|Kaufland|Mo-Sa 07:00-22:00; PH off
+M|49.15310|8.98788|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|49.15446|8.98061|Willig|
+M|49.16349|8.88931|Asia-Shop Mongkol|
+M|49.17117|8.84274|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su, PH off
+M|49.17869|8.83466|Weingut Thomas Hockenheimer|
+M|49.18406|8.98107|Dorfladen|
+M|49.19203|8.93362|nah und gut|
+M|49.19308|8.93823|Norma|
+M|49.19686|8.86440|Netto Marken-Discount|Mo-Sa 07:00-21:00
+T|49.10364|8.98180||
+T|49.10654|8.86191||
+T|49.10775|8.81676||
+T|49.13199|8.91235||
+T|49.13592|8.91375||24/7
+T|49.13694|8.91563||Mo-Sa 07:00-22:00; PH off
+T|49.13705|8.90842||
+T|49.17453|8.83109||Mo-Su 11:00-21:00
+T|49.17710|8.87029||
+W|49.13724|8.91255||

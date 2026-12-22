@@ -1,0 +1,69 @@
+B|50.90459|9.74445|Bäckerei Gerlach|Mo-Sa 07:00-20:00; Su 07:30-10:30
+B|50.95710|9.78499|Bäckerei u. Lebensmittel|Mo-Sa 05:30-11:30
+B|50.96827|9.79442|Outlet Gerlach|Tu-Sa 10:00-13:00
+B|50.96935|9.79380|pappert|Mo-Sa 07:00-19:00; Su 07:00-12:00; PH 07:00-12:00
+B|50.96938|9.79324|Landbäckerei Brack|
+B|50.98997|9.73601|Landbäckerei Brack|
+B|50.99150|9.77525|Landcafe Brack|
+B|50.99222|9.77396|Backshop Heinzerling|
+B|50.99408|9.72687|Inacker|
+B|50.99590|9.72574|Traumcafe twentyseven|Th-Tu 08:00-17:00
+B|50.99674|9.72394|Guter Gerlach|
+B|50.99794|9.73075|Guter Gerlach Outlet Vortag|Tu-Sa 10:00-13:00
+B|50.99974|9.73179|Apel|Mo-Fr 07:00-20:00; Sa 07:00-20:00
+C|50.96587|9.79506|Guter Gerlach|Mo-Sa 06:00-18:00, Su 07:30-17:00
+C|50.96911|9.79357|Eiscafe Venezia|
+C|50.96942|9.79371|nado Café · Bowls · Dessert|Mo-Sa 09:00-18:30, Su 09:00-16:00, PH 09:00-16:00
+C|50.96945|9.79660|Cafe am Bahnhof|Mo-Fr 06:00-13:30
+C|50.96954|9.79300|Biber Café|
+C|50.99513|9.72695|House Adell|
+C|50.99586|9.72581|Traumcafe twentyseven|Th-Tu 08:00-17:00
+C|50.99607|9.72770|Caféteria-Gelateria Zulian|
+C|50.99698|9.72974|Emanuele De Fanti|
+C|50.99705|9.72802|Neustadt Eckchen|
+F|50.90102|9.73910|Friedhof Friedlos|
+F|50.90253|9.74746||
+F|50.90739|9.73590|Friedhof Reilos|
+F|50.91045|9.71757|Friedhof Rohrbach|
+F|50.91512|9.76365|Friedhof Mecklar|
+F|50.91913|9.78922||
+F|50.92247|9.65217|Friedhof Biedebach|
+F|50.92478|9.69793|Friedhof Tann|
+F|50.93271|9.68499|Friedhof Gerterode|
+F|50.93668|9.76916|Friedhof Blankenheim|
+F|50.94327|9.62293|Friedhof Oberthalhausen|
+F|50.94823|9.64392|Friedhof Niederthalhausen|
+F|50.95427|9.77595|Friedhof Breitenbach|
+F|50.96093|9.76351|Friedhof Lüdersdorf|
+F|50.96423|9.62729|Friedhof Beenhausen|
+F|50.96470|9.79867|Alter Jüdischer Friedhof|
+F|50.97933|9.79949|Friedhof Bebra|
+F|50.97949|9.72036|Friedhof Mündershausen.|
+F|50.98129|9.74822|Friedhof Altstadt|
+F|50.98709|9.68704|Friedhof Atzelrode|
+F|50.99469|9.76921|Friedhof Lispenhausen|
+F|50.99928|9.73632|Friedhof Neustadt|
+M|50.90441|9.74533|NORMA|
+M|50.90442|9.74434|Rewe|Mo-Sa 07:00-21:00
+M|50.96272|9.79075|EDEKA Herkules|Mo-Sa 08:00-21:00
+M|50.96544|9.79633|Lidl|Mo-Sa 07:00-21:00
+M|50.96972|9.79542|ALDI Nord|Mo-Fr 07:00-20:00; Sa 07:00-20:00; PH off
+M|50.97008|9.79301|Safran Markt|
+M|50.97023|9.79287|Bebra City Markt|Mo-Sa 08:00-20:00
+M|50.97066|9.79210|Annes Sonderpostenladen|Mo-Fr 09:00-17:00, Sa 09:00-14:00
+M|50.97156|9.79056|Orientmarkt|
+M|50.98792|9.73716|Edeka|
+M|50.99136|9.77550|NORMA|Mo-Sa 07:00-20:00
+M|50.99644|9.72300|Aldi|Mo-Fr 07:00-21:00
+M|50.99963|9.73165|Edeka|Mo-Sa 07:30-20:00
+T|50.91119|9.70923||
+T|50.96461|9.63173||
+T|50.96938|9.79669||
+T|50.96946|9.79452||
+T|50.96972|9.79751||Mo-Su,PH 06:00-20:00
+T|50.97451|9.79784||
+T|50.97501|9.79706||
+T|50.99379|9.73209||
+T|50.99467|9.72609||
+T|50.99787|9.73349||
+W|50.91499|9.76347||

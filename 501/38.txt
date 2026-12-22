@@ -1,0 +1,87 @@
+B|50.10054|7.73840|Die Lohner's|Mo-Sa 07:00-20:00; Su 08:00-11:00
+B|50.10818|7.72552|Bäckerei Poss|Tu-Fr 05:15-18:00; Sa 06:00-13:00; Su 07:00-10:00
+B|50.12757|7.76633|Backhaus Becker|
+B|50.14600|7.70566|Bäckerei Stein|Tu-Fr 06:00-09:30; Sa 06:00-10:30; Su 08:00-10:00
+B|50.15171|7.71243|Bäckerei Konditorei Café Krechel|Mo-We, Fr, Sa 07:00-13:00
+B|50.15570|7.71389|Backhaus Laquai|Mo-Fr 07:00-18:30; Sa 07:00-12:30; Su 08:00-11:00
+B|50.15678|7.71445|Scheffels Backstuben|Mo-Sa 07:00-21:00; Su,PH off
+B|50.16868|7.74465|Heidi's Backstube|Mo-Sa 06:30-11:00
+C|50.10144|7.72393|Hofcafe|
+C|50.10711|7.72695|Pension Café Bonsch|Sa 13:30-18:00; Su 13:30-18:00; Mo,We-Fr 14:00-18:00
+C|50.10832|7.72530|La Dolce Vita|
+C|50.10847|7.72512|Bistro Salamander|Mo,Tu 15:00-18:00+; Th-Su 11:00-18:00+
+C|50.14218|7.73277|Café Bistro Mittelrhein|
+C|50.15079|7.71546|Bistro-Cafe-Goar|Mo-Su 12:00-22:00
+C|50.15140|7.71365|Café St. Goar|Mo-Sa 08:00-18:00; PH,Su 10:00-18:00
+C|50.15147|7.71384|Point Eiscafe|
+C|50.15151|7.71325|Eiscafe Milano bei Rocco|Tu-Su 13:00-18:30; Mo off
+C|50.15157|7.72195|Café Restaurant Loreley|Tu-Su 11:30-21:00
+C|50.15190|7.71230|Eiscafe Italia|
+C|50.15335|7.71841|Café Rose|
+C|50.15364|7.71810|Café am Rheinsteig|Tu-Su 08:00-18:00; Mo off
+C|50.15572|7.71384|Kaffee Pause|Mo-Fr 07:00-18:30; Sa 07:00-12:30; Su 08:00-11:00
+C|50.18229|7.66210|Uschis Wanderstation|09:00-20:00
+F|50.10329|7.68039|Damscheid|
+F|50.10398|7.73051||
+F|50.10421|7.72956||
+F|50.10581|7.76296|Friedhof Dörscheid|
+F|50.10622|7.71444|K. D. Jüdischer Friedhof (Oberwesel)|
+F|50.10962|7.71869||
+F|50.10983|7.71972||
+F|50.11002|7.72077||
+F|50.11526|7.61995||
+F|50.11776|7.69843||
+F|50.12154|7.63538||
+F|50.12879|7.76802|Friedhof Bornich|
+F|50.13099|7.63667||
+F|50.13145|7.72159||
+F|50.14536|7.77616||
+F|50.14820|7.70354||
+F|50.15179|7.70995||
+F|50.15274|7.73846|Friedhof Patersberg|
+F|50.15302|7.78596|Friedhof Reitzenhain|
+F|50.15571|7.60281||
+F|50.15596|7.76031|Friedhof Reichenberg|
+F|50.15769|7.71535|Friedhof St. Goarshausen|
+F|50.15897|7.68817||
+F|50.16345|7.65184|Friedhof Holzfeld|
+F|50.17142|7.69132|Friedhof Wellmich|
+F|50.17203|7.65199|Jüdischer Friedhof Hirzenach|
+F|50.17210|7.75232|Friedhof Lierschied|
+F|50.17256|7.77351|Friedhof Auel|
+F|50.17474|7.62573|Friedhof Rheinbay|
+F|50.17753|7.64257|Friedhof Hirzenach|
+F|50.17905|7.71223|Jüdischer Friedhof|
+F|50.17911|7.72411|Friedhof Nochern|
+F|50.18525|7.78831|Friedhof Bogel|
+F|50.18604|7.66353|Kriegsgräberstätte|
+F|50.18723|7.64962|Friedhof Kestert|
+F|50.19237|7.63419||
+F|50.19476|7.73151|Friedhof Weyer|
+F|50.19597|7.68702|Friedhof Prath|
+M|50.10045|7.73854|REWE|Apr-Oct: Mo-Sa 07:00-22:00; Nov-Mar: Mo-Sa 07:00-21:00
+M|50.10112|7.73741|Lidl|Mo-Sa 07:00-21:00
+M|50.10328|7.73369||
+M|50.15174|7.71284|Stadtladen St. Goar|Tu,Th,Fr 08:00-18:00; We,Sa 08:00-13:00; Mo 08:00-12:00,13:30-18:00
+M|50.15664|7.71424|REWE|Mo-Sa 07:00-22:00; Su,PH off
+M|50.15701|7.68395|Finnkiosk|Th,Fr 14:00-18:00; Sa 11:00-15:00
+T|50.10398|7.66684|Trobolo|
+T|50.10694|7.72831||
+T|50.10774|7.72842||
+T|50.10794|7.72568||
+T|50.13977|7.72972||
+T|50.14219|7.73177||Mo-Fr 08:30-19:30; Sa 10:00-18:00; Su 10:00-15:00; Jul 17-19 off; Jul 25 off; Jul 31 off; Aug 01-02 off; Aug 07-08 off; Aug 22 off; Aug 29-30 off; Sep 04-05 off
+T|50.14232|7.73280||
+T|50.14252|7.73044||11:30-21:30
+T|50.14842|7.72177||
+T|50.14865|7.71512|Toilette|
+T|50.14935|7.71935||
+T|50.15223|7.71141||
+T|50.15400|7.70554||
+T|50.15511|7.71597||09:30-18:00
+T|50.16215|7.70751||Mo-Su 06:00-20:00
+T|50.18403|7.60324||
+W|50.11789|7.69472||
+W|50.13817|7.74166|Abraham-Brunnen|
+W|50.14933|7.71928|Öffentliche Toilette|
+W|50.18620|7.65360|Kühtränke|

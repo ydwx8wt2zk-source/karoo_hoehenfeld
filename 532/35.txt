@@ -1,0 +1,13 @@
+C|53.20265|7.04561|De Twee Oldambten|
+C|53.20825|7.04154|Hangar 28|
+C|53.21368|7.16195|Rustpunt Kostverloren 11|
+C|53.27419|7.02926|Rustpunt Dorpswinkel Woldendorp|
+F|53.20056|7.04442|Gemeentelijke Begraafplaats Oostwold|
+F|53.20389|7.04148||
+F|53.27170|7.02736||
+F|53.27374|7.02689||
+F|53.29705|7.02855||
+F|53.29798|7.04671||
+F|53.29885|7.04286|Begraafplaats Termunten|
+F|53.29891|7.01201||
+M|53.27407|7.02909|Coop|

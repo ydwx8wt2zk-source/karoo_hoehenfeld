@@ -1,0 +1,19 @@
+B|53.10093|11.82770|Landbäckerei Koppitz|
+B|53.16274|11.91426|Bäckerei Reinike|Mo-Fr 07:00-13:00,15:00-17:00; PH off
+F|53.10074|11.82888|Friedhof Quitzow|
+F|53.10591|11.89691||
+F|53.11945|11.90163|Friedhof Groß Linde|
+F|53.12073|11.87968|Friedhof Groß Buchholz|
+F|53.12332|11.81649|Friedhof Schönfeld|
+F|53.15335|11.93079|Friedhof Strigleben|
+F|53.15336|11.99829|Friedhof Seddin|
+F|53.15470|11.88195|Friedhof Gulow|
+F|53.16262|11.96017||
+F|53.16343|11.80948|Friedhof Blüthen|
+F|53.17011|11.90857|Friedhof|
+F|53.17506|11.95516||
+F|53.18105|11.87323|Friedhof Reetz|
+F|53.18449|11.92222|Friedhof|
+F|53.18622|11.99348||
+F|53.19955|11.97083|Friedhof Gülitz|
+T|53.10155|11.83202||

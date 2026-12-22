@@ -1,0 +1,17 @@
+B|53.92214|12.35266||
+B|53.92816|12.34582|Marktbäckerei Hornung|
+B|53.92849|12.34551|Bäckerei, Cafe und Pension Stern|Mo-Su 07:00-21:00
+B|53.92966|12.35415|Stadtbäckerei Kühl|Mo-Sa 06:30-20:00; Su 07:00-10:00
+C|53.91423|12.28665|Runway|
+C|53.92585|12.34785|Eiscafe Eis Zeit Laage|
+C|53.92844|12.34541|Bäckerei, Cafe und Pension Stern|Mo-Su 07:00-21:00
+F|53.91907|12.34404||
+F|53.92473|12.34448||
+F|53.98998|12.35609||
+M|53.92173|12.34257|Netto|Mo-Sa 08:00-20:00; PH off
+M|53.92236|12.35244|Edeka Zöllick|Mo-Sa 08:00-20:00
+M|53.92959|12.35391|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|53.93060|12.31165|Penny|Mo-Sa 07:00-20:00; Su, PH off
+T|53.92042|12.36170||
+T|53.92319|12.35013||
+W|53.92855|12.34616||

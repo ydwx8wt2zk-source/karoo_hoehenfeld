@@ -1,0 +1,73 @@
+B|52.43217|6.07260|Bakkerij Schuld|Mo-Sa 08:00-17:00
+B|52.47461|6.06908|Bakker Blom|Mo-Fr 07:30-17:00; Sa 07:30-16:30
+B|52.48291|6.11007|Délifrance|
+B|52.48333|6.11177|MultiVlaai|Mo-Fr 09:00-17:30; Sa 09:00-17:00
+B|52.48354|6.11195|Erdem|
+B|52.48371|6.11241|Wim Blom|
+B|52.49722|6.09408|Wim Blom|
+C|52.40218|6.06531|Cooperatie De Eendracht|
+C|52.41359|6.14208|Rustpunt de Luilak|
+C|52.42427|6.08585|Scheer's Hoeve|
+C|52.43219|6.07442|Vita|
+C|52.44311|6.07443|Rustpunt Klooster Hulsbergen|
+C|52.44805|6.13120||
+C|52.45608|6.17955|Natuurlijk Marjolein|Fr-Su 11:00-17:00
+C|52.47164|6.06782|Zoethout|Tu-Fr 10:00-16:00
+C|52.47425|6.06965|Spaetels & co|Jan-Feb off; Mar,Oct unknown "bij mooi weer"; Apr,Sep Tu-Th,Su 11:30-20:00; Apr,Sep Fr,Sa 11:30-21:00; May-Jun 11:30-21:00; Jul-Aug 10:00-21:00; Nov-Dec off
+C|52.47448|6.07103|Bakkerijmuseum|Mo-Fr 11:00-16:00; Sa 10:00-17:00; PH off
+C|52.47473|6.06767||
+C|52.47496|6.06832|Mevrouw de Buurvrouw|Mo off; Tu-Fr 10:00-17:30; Sa 10:00-17:00; Su off
+C|52.47505|6.06968|Eetcafé De Kruusing|Tu-Sa 11:00+; Su,Mo off
+C|52.47517|6.06973|Everyday Bread... & Coffee Hattem|Mo-Sa 08:00-16:00
+C|52.47645|6.02554|Rustpunt Nagelhout Klompen|
+C|52.48183|6.04202|Rustpunt IJsboerderij IJscowd|
+C|52.48231|6.10848|Grand Cafe Zuijdt|Tu-Th 10:00-22:00; Fr-Sa 10:00-24:00; Su 12:00-21:00; Mo off
+C|52.48246|6.12706|Theehuis De Oude Mars|We-Fr 10:00-16:00; Sa-Su 10:00-17:00
+C|52.48306|6.11236|Wijkcentrum de Pol|Mo-We 08:00-20:00; Th,Fr 08:00-21:00; Sa 08:00-20:00
+C|52.49936|6.07932|Sportcafé|Mo-Tu,Fr 08:00-20:30; We-Th 08:00-23:30
+C|52.49948|6.10467|Wild Bean Cafe|24/7
+C|52.49974|6.08060|Coffee & Co|
+F|52.40113|6.15145|Gemeentelijke Begraafplaats Rust Zacht|
+F|52.42892|6.06692|Begraafplaats Wapenveld|
+F|52.43588|6.19218||
+F|52.44879|6.13059||
+F|52.45725|6.00059|Begraafplaats Oude Wapenveldseweg|
+F|52.46927|6.07526|Algemene Begraafplaats|
+F|52.46933|6.07596|Joodse Begraafplaats|
+F|52.49241|6.04835|R.K. Begraafplaats|
+F|52.49640|6.16078||
+M|52.43216|6.07465|Albert Heijn|
+M|52.43273|6.07022|ALDI|
+M|52.45567|6.04037|Broodnodig|
+M|52.46163|6.00008|PLUS|Mo-Sa 07:00-22:00
+M|52.46544|6.07209|Lidl|Mo-We 07:30-20:00; Th-Sa 07:30-21:00
+M|52.47546|6.06522|Nettorama|Mo-We 08:00-20:00; Th-Sa 08:00-21:00
+M|52.47774|6.05464|Albert Heijn|Mo-Sa 07:30-21:00; Su off
+M|52.48077|6.05760|TotalEnergies de Hilst|Mo-Fr 06:30-21:00; Sa 07:00-21:00; Su 09:00-21:00
+M|52.48297|6.11024|ALDI|
+M|52.48338|6.11094|Albert Heijn|Mo-Sa 07:00-22:00; Su 09:00-20:00
+M|52.48378|6.11364|Lidl|Mo-We 07:00-21:00; Th,Fr 07:00-22:00; Sa 07:00-21:00; Su 09:00-19:00
+M|52.48775|6.11711|Jumbo|Mo-Sa 08:00-21:00; Su 10:00-19:00
+M|52.49102|6.10709|OK Shop|Mo-Fr 07:00-20:00; Sa 08:00-20:00; Su 10:00-18:00
+M|52.49696|6.09418|Albert Heijn|Mo-Sa 07:30-21:00; Su 09:00-20:00
+M|52.49944|6.10473|OK Shop|24/7
+T|52.40024|6.01214||
+T|52.40176|6.01302||
+T|52.40368|6.01179||
+T|52.46851|6.07572||
+T|52.49588|6.14970||
+T|52.49697|6.15910||
+T|52.49803|6.14798||
+W|52.40022|6.01211||
+W|52.40178|6.01303||
+W|52.40366|6.01179||
+W|52.43191|6.07453||
+W|52.43805|6.08893||
+W|52.43898|6.07213||
+W|52.45369|6.00303||
+W|52.45552|6.04028||
+W|52.45688|6.07710||
+W|52.46098|6.00032||
+W|52.47492|6.06648||
+W|52.49595|6.14964||
+W|52.49996|6.08123||

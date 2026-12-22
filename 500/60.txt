@@ -1,0 +1,97 @@
+B|50.00281|12.07573|Brunner Bäcker|
+B|50.00317|12.08765|Bäckerei Berek|Mo-Sa 06:00-12:00
+B|50.00433|12.10097|Brunner Bäcker|
+B|50.00646|12.10821|Backhaus Kutzer|Mo-Sa 06:00-18:00
+B|50.00653|12.07700|Backhaus Kutzer|
+B|50.00797|12.08919|Backhaus Kutzer|Mo-Sa 07:00-20:00
+B|50.00870|12.10721|Brunner Bäcker & Café im Hagebaumarkt|Mo-Sa 08:30-18:00
+B|50.00958|12.07666|Bäckerei Schaller|
+B|50.01523|12.14275|Bäckerei Gollner (Filiale)|
+B|50.03965|12.00465|Backhaus Kutzer|Mo-Sa 07:00-20:00
+B|50.04166|12.01416|Kuhn's Backstube|Mo-Sa 07:00-20:00
+B|50.04417|12.00702||
+B|50.05495|12.17719|Backhaus Kutzer|
+B|50.05788|12.18491|Bäckerei Gollner und Sohn|
+B|50.07569|12.12280|Bäckerei Schöffel|
+B|50.07633|12.12810||
+C|50.00041|12.08431|Eisdiele Il gelato da Francesco|Su-Th 10:30-20:30; Fr,Sa 10:30-21:00
+C|50.00046|12.08135|Phönix Shisha Bar & Lounge|
+C|50.00049|12.08744|Eiscafe Dolce Vita|
+C|50.00058|12.08447|P2|
+C|50.00082|12.08813|Café Brunner Bäcker|
+C|50.00093|12.08646|Bairischer Hof|"einfach läuten oder anrufen: 0160 9191 4030"
+C|50.00125|12.08677|Eiscafé La Serenissima|
+C|50.00127|12.08657|Café Markt 31|
+C|50.00133|12.08790|Café ReNi|Tu-Fr 08:30-12:00; Sa 09:00-12:00
+C|50.00148|12.08283|Geladeria Al Parco|
+C|50.00408|12.09566|Museumscafé|Tu-Su 09:00-17:00
+C|50.00612|12.09082|Hallenbad Café|
+C|50.00695|12.09129|Cafe - Bistro M. GmbH|
+C|50.01585|12.00724|Am Forst|Su 14:00-18:00
+C|50.01648|12.01820|Café - Restaurant Furtwängler|
+C|50.02067|12.01987|Das Logierhaus|
+C|50.02133|12.10720|Cafe Blüte|
+C|50.03456|12.00441|Molo Rouge|
+C|50.03663|12.00273|Eiscafe Dolomiten|
+C|50.03666|12.00435|Zboros Cafe|closed
+C|50.03688|12.00442|Backhaus Kutzer|Mo-Fr 06:00-18:00; Sa 06:00-12:00; Su 08:00-11:00
+C|50.03703|12.00253|Fichtelkaffee|
+C|50.03713|12.00255|Horst Küspert Cafe|Mo-Fr 07:00-18:00; Sa 07:00-12:00
+C|50.03753|12.00252|Eisoase|
+C|50.03795|12.00174|Cafe' Luitpold - Konditorei|
+C|50.03796|12.00338|Shisha Café El Ikram|
+C|50.03896|12.00323|Ingrid Besold Museumscafe|
+C|50.05552|12.18579|Mamma Mias|
+C|50.05615|12.18568|Eis Pino|
+C|50.05658|12.18647|Stadt-Café|
+C|50.06602|12.08852|Kleehof Stub'n|
+C|50.07602|12.12371|Vorstadteis|
+F|50.00862|12.10054||
+F|50.01373|12.01016||
+F|50.01831|12.14404|Friedhof Brand|
+F|50.03090|12.15358||
+F|50.03874|12.00731|Stadtfriedhof|
+F|50.06041|12.18897|Friedhof|
+F|50.07420|12.05901||
+F|50.07710|12.12307||
+M|50.00052|12.08550|Frische Markt Arabische, türkische Lebensmittel|
+M|50.00117|12.08402|Maksl (Marktredwitzer Stadtladen)|24/7
+M|50.00130|12.08745|Tasnim Markt|
+M|50.00137|12.08762|Olga's Biomarkt und Reformhaus|Mo,We-Fr 09:30-18:00; Tu,Sa 09:30-13:00; Su,PH off
+M|50.00177|12.08434|Nikolausladen|
+M|50.00304|12.07557|Edeka|Mo-Sa 07:00-20:00
+M|50.00422|12.10147|E-Center|Mo-Sa 07:00-20:00
+M|50.00546|12.06309|Julia Verena Albrecht Gesundheitsförderung|
+M|50.00579|12.10672|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.00617|12.10852|Ludmilla Topolski TOPO Schnäppchen-Mix|
+M|50.00669|12.07646|Norma|Mo-Sa 07:00-20:00
+M|50.00677|12.10775|Lidl|Mo-Sa 07:00-20:00
+M|50.00816|12.08926|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|50.00931|12.07656|Kaufland|Mo-Sa 07:00-20:00
+M|50.01560|12.14545||
+M|50.01612|12.14225|Topo|
+M|50.03750|12.00123|Ekrem Özcan Sarigöl Lebensmittelhandel|
+M|50.03753|12.00108|Sarigül türkische Lebensmittel|
+M|50.03945|12.00501|E-Center|Mo-Sa 07:00-20:00
+M|50.04227|12.01878|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su, PH off
+M|50.04280|12.02131|Lidl|
+M|50.04358|12.01982|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.05475|12.19096|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|50.05507|12.17713|EDEKA|Mo-Sa 07:00-20:00
+M|50.07564|12.12534|Tante-M|Mo-Su 05:00-23:00
+T|50.00056|12.08778||
+T|50.00108|12.08610||Mo-Sa 08:30-18:30; Su,PH 09:30-16:30
+T|50.00126|12.08910|KEC-Parkhaus (Ebene D)|
+T|50.00448|12.08301||Mo-Fr 06:00-18:30; Sa 07:00-17:00; Su 08:00-17:00; PH off
+T|50.02740|12.11739||
+T|50.02881|12.11844||
+T|50.03313|12.00985||
+T|50.03401|12.00356||
+T|50.03728|12.00245||
+T|50.03964|12.00052||
+T|50.05530|12.18920||
+W|50.00103|12.08585||
+W|50.01289|12.19458||
+W|50.01315|12.00101|reines Quellwasser|
+W|50.01688|12.01999|Luisenquelle|
+W|50.03259|12.15648||

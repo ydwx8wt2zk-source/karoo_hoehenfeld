@@ -1,0 +1,41 @@
+B|50.50598|9.47828|Pappert|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:00-17:00
+B|50.54802|9.51557|Gregor's|Tu,Th,Fr 06:30-12:00,14:00-18:00; We 06:30-12:00; Sa 07:00-12:00
+B|50.57434|9.57361|papperts|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-12:00
+B|50.59051|9.54019|Bäckerei Happ|Mo-Fr 06:00-18:30; Sa 06:00-13:00; Su 07:00-11:00
+B|50.59261|9.53123|Bäckerei Happ|
+C|50.54090|9.49725|Landbäckerei Möller|
+C|50.55574|9.55630|Körbelshütte|May-Oct We-Sa 14:00-18:00; May-Oct Su 12:00-18:00; Nov-Apr Fr,Sa 14:00-18:00; Nov-Apr Su 12:00-18:00; 2026 Oct We,Th off; Dec 25,Dec 26,Jan 01 off
+C|50.58940|9.54177|Pappert|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su,PH 07:00-17:00
+C|50.58985|9.54086|Perilli Eis|
+C|50.59167|9.50397|Bäckerei Herbert|
+F|50.50182|9.57380|Friedhof Giesel|
+F|50.50192|9.57478|neuer Friedhof Giesel|
+F|50.50568|9.47419|Friedhof Hosenfeld|
+F|50.50957|9.42612|Friedhof Zahmen|
+F|50.51476|9.41322|Friedhof Heisters|
+F|50.51991|9.49697|Friedhof Schletzenhausen|
+F|50.52625|9.40783|Friedhof Steinfurt|
+F|50.52906|9.53504||
+F|50.53835|9.59295|Friedhof Oberrode|
+F|50.53839|9.42640|Friedhof Schlechtenwegen|
+F|50.54380|9.49371|Friedhof Hainzell|
+F|50.54563|9.47379|Friedhof Blankenau|
+F|50.55127|9.51945|Friedhof Kleinlüder|
+F|50.55684|9.58278|Friedhof Malkes|
+F|50.56143|9.43499||
+F|50.56178|9.43068||
+F|50.56528|9.44623|Friedhof Stockhausen|
+F|50.56918|9.57240|Friedhof Bimbach|sunrise-sunset
+F|50.57013|9.41578|Friedhof Schadges|
+F|50.58846|9.54401|St. Georgs Park|
+F|50.58997|9.52993|Neuer Friedhof|
+F|50.59123|9.49476|Friedhof Müs|
+F|50.59686|9.59196||
+F|50.59696|9.42566|Friedhof Rudlos|
+M|50.56276|9.44559|tegut... Lädchen für alles|
+M|50.58161|9.54258|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|50.59062|9.54053|Nahkauf|Mo-Fr 06:30-18:30; Sa 06:30-14:00
+M|50.59200|9.50297|Gutkauf|
+M|50.59256|9.53152|Rewe|Mo-Sa 07:00-20:00
+T|50.54914|9.51088||
+T|50.58875|9.53966||

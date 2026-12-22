@@ -1,0 +1,37 @@
+B|52.41611|8.66538|Bäckerei Kölling|
+B|52.42067|8.74281|Bäckerei Schmidt|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:30-17:00
+B|52.42126|8.73882|Bäckerei Kölling|Mo-Sa 05:30-13:00; Su 08:00-11:00
+B|52.42187|8.74152|Ferdinands|Mo-Sa 07:00-20:00; Su 07:00-11:00
+B|52.43402|8.61788|Schmidt|
+B|52.43407|8.60648|Bäckerei Schmidt|Mo-Fr 05:30-18:00; Sa 06:00-15:00; Su 07:30-16:00
+B|52.43430|8.61757|Karlchen´s Backstube|Mo-Sa 07:00-19:00; Su 08:00-12:00
+B|52.46042|8.65241|Backshop Wiegmann|
+C|52.42186|8.74125|Ferdinands in Lavesloh|Mo-Sa 07:00-20:00; Su 08:00-17:00
+C|52.43058|8.66572|Eiscafe|
+C|52.43252|8.61492|Creativ Cafe|Su,Mo-Fr 08:00-18:00; Sa 07:00-17:00
+C|52.43291|8.61322|Eiscafe Ottimo|
+F|52.40685|8.61082||
+F|52.40879|8.60826|Jüdischer Friedhof|
+F|52.41604|8.66909|Friedhof Tonnenheide|
+F|52.41844|8.73688|Friedhof Lavelsloh|
+F|52.42370|8.74920|Jüdischer Friedhof Lavelsloh|
+F|52.43181|8.74404|"Franzosengrab"|
+F|52.43426|8.60924|Friedhof Rahden|
+F|52.45420|8.73161|Friedhof Nordel|
+F|52.45676|8.66640||
+F|52.45818|8.74898||
+F|52.48324|8.73301||
+F|52.49962|8.64902|Friedhof Preußisch Ströhen|
+M|52.42041|8.71457|Birgits Spezialitaeten Laden|
+M|52.42168|8.74134|Edeka|Mo-Sa 07:00-21:00; Su off
+M|52.42416|8.73956|Neitz Andreas Fleischerei|Tu,Th,Fr 08:00-12:00,14:30-18:00; We 08:00-13:00; Sa 07:30-13:00; Mo off
+M|52.42909|8.62255|Lidl|Mo-Sa 07:00-21:00; PH off
+M|52.43043|8.62244|Aldi|Mo-Sa 07:00-20:00; Su,PH off
+M|52.43357|8.61612|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|52.43384|8.60641|Penny|Mo-Sa 07:30-20:00; Su, PH off
+M|52.43435|8.61710|Combi|Mo-Sa 07:00-22:00
+M|52.43502|8.62216|Neise|
+M|52.43548|8.60486|WEZ|Mo-Sa 07:00-22:00
+M|52.46052|8.65240|Wiegmann Agrarhandel|
+T|52.43284|8.62358||
+T|52.43298|8.61515||

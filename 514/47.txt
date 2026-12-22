@@ -1,0 +1,35 @@
+B|51.42864|9.46901|Bäckerei Amthor|Mo-Fr 08:00-20:00; Sa 08:00-19:00
+B|51.44864|9.41322|Bäckerei Plücker|Mo-Fr 07:00-18:00; Sa 07:00-16:00
+B|51.49446|9.45760|Mühlenbäckerei Ernst|
+C|51.40077|9.47059|Schweitzers Hofcafé & Lädchen|Su 14:00-18:00
+C|51.40287|9.57849||
+C|51.40933|9.40308|Bäckerei Döhne|Mo,Sa 04:00-13:00, Tu-Fr 04:00-18:00, Su 06:00-11:00, 13:00-18:00
+C|51.40962|9.40225|Eiscafé da Fabio|Mo-Sa 10:30-20:00; Su 10:30-20:30
+C|51.42720|9.47887|Bistro & Eiscafé Taranto|Mar,Apr,Sep,Oct 11:00-19:00; May,Jun,Jul,Aug 10:00-21:00; Nov-Feb off
+C|51.42766|9.47599|Café Kraftstoff|Tu-Su 18:00+; Mo off
+C|51.44665|9.41480|Café im Hochzeitshaus|Mo-Th 13:00-18:00; Su 08:00-18:00
+C|51.44733|9.41458|Eiscafé Dolomiten|Mo-Su 09:30-20:00
+F|51.40518|9.57368|Friedhof Wilhelmshausen|
+F|51.41560|9.53740|Friedhof Holzhausen|24/7
+F|51.42452|9.43531|Friedhof Burguffeln|
+F|51.42574|9.48064|Friedhof Immenhausen (Alter)|
+F|51.42646|9.47633|Friedhof Immenhausen (Neuer)|
+F|51.44352|9.41869|Jüdischer Friedhof Grebenstein|
+F|51.45173|9.41159|Friedhof Grebenstein|
+F|51.45414|9.49042|Friedhof Mariendorf|
+F|51.46655|9.46323|Friedhof Udenhausen|
+F|51.48699|9.42712|Friedhof Carlsdorf|
+F|51.49124|9.45490|Friedhof Hombressen|
+F|51.49160|9.59742|Friedhof Veckerhagen|
+M|51.41845|9.53610|Mein Markt um's Eck|24/7
+M|51.42856|9.46900|Edeka|Mo-Sa 08:00-20:00
+M|51.42906|9.46831|Edeka Getränkemarkt|Mo-Sa 08:00-20:00
+M|51.44794|9.41733|REWE|Mo-Sa 07:00-22:00
+M|51.44876|9.41306|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.49348|9.59836|Edeka|Mo-Sa 07:00-20:00
+T|51.40323|9.58074||
+T|51.40529|9.57364||
+T|51.41101|9.43962||
+T|51.42724|9.48109||
+T|51.42725|9.48007||
+W|51.40175|9.53462|Reinknechtsbrunnen|

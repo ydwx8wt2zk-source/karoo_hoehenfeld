@@ -1,0 +1,61 @@
+B|49.53649|10.76721|Dünisch|Mo-Fr 06:00-17:00, Sa 06:45-12:00
+B|49.55087|10.71812|Bäckerei Fuhrmann|Mo-Fr 06:00-18:00; Sa 06:00-14:00
+B|49.55489|10.70986|Fuhrmann|
+B|49.56367|10.73830|Bäckerei Leibner|Mo 05:30-13:00; Tu-Fr 05:30-13:00,14:00-18:00; Sa 05:30-14:00
+B|49.57831|10.60568|Backstube Merkel|Mo-Fr 06:30-18:00, Sa 06:30-12:00, Su 07:30-11:30
+B|49.57920|10.60172|Bäckerei Bräuninger|Mo-Fr 07:00-19:00, Sa 07:00-18:00; PH off
+B|49.57921|10.60735|Markt Bäckerei Fuchs|
+B|49.57979|10.61751|BrotHaus|Mo-Sa 06:00-20:00; Su 07:30-10:30
+B|49.59004|10.62354|Grammetbauer|
+B|49.59007|10.76900||
+B|49.59256|10.71521|Comebeckdesigns|
+C|49.54815|10.71701|Der Beck|Mo-Sa 07:00-20:00; Su,PH 07:00-17:30; Jan 01,Dec 25-26 off
+C|49.55059|10.71829|Café Dünisch|Mo-Fr 05:30-18:00; Sa 06:00-12:00; Su,PH off
+C|49.55197|10.71816|Eislie Eiscafé|We-Sa 14:00-18:30; Su 13:00-18:30
+C|49.55490|10.70970|Kaffee und Pralinen in LesBar Emskirchen|Mo 08:30-12:30; Tu-Fr 08:30-12:30,13:30-18:00; Sa 09:00-12:30
+C|49.57465|10.63117||
+C|49.57820|10.60512|Venezia|
+C|49.57853|10.72901|Dorfscheune Oberalbach|
+C|49.57979|10.60808|Paldinos|Tu-Th 10:00-23:00, Fr,Sa 10:00-01:00, Su 11:00-23:00
+C|49.57991|10.60920|Eiscafe Il Centro|Mo-Sa 09:30-21:00,Su,PH 10:30-21:00
+C|49.58017|10.60818|Eis Cafe Italia|
+C|49.58067|10.60919|Café Nova|
+C|49.58140|10.63782|Der Beck|
+C|49.58170|10.62218|Park-Café|
+C|49.58207|10.60842|Museumscafé|Fr-We 14:00-18:00; Th off
+F|49.51797|10.72356||
+F|49.52353|10.69259||
+F|49.53601|10.77019||
+F|49.54795|10.66295||
+F|49.54799|10.63385|Friedhof Herrnneuses|
+F|49.54978|10.71291||
+F|49.56270|10.73685||
+F|49.56330|10.60910|Waldfriedhof|
+F|49.57310|10.71446||
+F|49.58096|10.60047||
+F|49.59039|10.76841||
+F|49.59041|10.76249||
+F|49.59610|10.64325|ehem. jüdischer Friedhof|
+F|49.59766|10.62926||
+M|49.50718|10.78890|Zieglers Bauernladen|Mo Off; Tu-Fr 09:00-12:00, 14:00-18:00; Sa 09:00-12:00; Su Off
+M|49.54812|10.71733|REWE Matthias Zwingel|Mo-Sa 07:00-20:00; Su,PH off
+M|49.55092|10.71502|Norma|Mo-Sa 07:00-20:00; PH off
+M|49.55211|10.71896|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|49.57856|10.60534|Weltladen|
+M|49.57926|10.60193|Lidl|Mo-Sa 08:00-20:00; PH off
+M|49.57962|10.60264|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.57986|10.61755|Edeka E-Center|Mo-Sa 07:00-20:00
+M|49.58121|10.63729|Kaufland|Mo-Sa 07:00-20:00; PH off
+M|49.58173|10.62720|Peter Gabor Pferdesport|
+M|49.58337|10.60780|REWE|
+M|49.58983|10.62350|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+T|49.54753|10.66241||
+T|49.55482|10.71025|Öffentliche Toilette Bahnhof Emskirchen|24/7
+T|49.57484|10.63165||
+T|49.57809|10.60544||
+T|49.58006|10.60932||
+T|49.58131|10.63767||
+T|49.58205|10.60617||
+T|49.59058|10.76093||Mo-Fr 17:00-21:00 open "bei schönem Wetter ab 15 Grad Celsius", Sa 15:00-21:00 open "bei schönem Wetter ab 15 Grad Celsius", PH,Su 12:00-20:00 open "bei schönem Wetter ab 15 Grad Celsius"
+T|49.59390|10.63464||
+W|49.57998|10.60881||

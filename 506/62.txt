@@ -1,0 +1,101 @@
+B|50.60739|12.41776|Bäckerei Münzberg|
+B|50.61136|12.54003|Rico Leistner|Th-Fr 05:30-17:00; Sa 05:30-11:00
+B|50.61410|12.42801|Bäckerei Münzberg|Tu-Fr 06:00-17:00; Sa 06:30-10:30; Mo,Su,PH off
+B|50.61541|12.53760|Theodor Reinstein|
+B|50.61975|12.51115|Mühlenbäckerei Clauß|Mo-Sa 06:30-20:00; Su,PH off
+B|50.62248|12.53082|Stangengrüner Mühlenbäckerei|
+B|50.62303|12.46187|Bäckerei Heiko Hendel|Tu-Fr 04:30-18:00; Sa 03:30-11:00
+B|50.62331|12.52521|Stangengrüner Mühlenbäckerei|
+B|50.64974|12.43468|Bäckerei Kunze|Tu-Fr 06:30-17:00; Sa 06:00-11:00; Mo,Su,PH off
+B|50.66124|12.55228|Bäckerei Pecher|Tu-Fr 06:00-18:00; Sa 06:00-11:00; Mo,Su,PH off
+B|50.67075|12.50982|Stangengrüner Mühlenbäckerei|Mo-Sa 07:00-20:00; Su,PH off
+B|50.67203|12.48625|Bäckerei Möckel|Tu-Fr 05:30-17:00; Mo off; Sa 05:00-10:00
+B|50.67246|12.48207|Feinbäckerei Wutzler|Mo-Fr 06:30-12:00; Sa 05:30-10:00
+B|50.67328|12.51894|Franke|Tu-Fr 06:15-17:00; Sa 05:15-11:00
+B|50.67347|12.51645|Konditorei Streit|Tu-Sa 10:00-17:00; Su 13:00-17:00; Mo off
+B|50.67352|12.46972|Stangengrüner Mühlenbäckerei AG|
+B|50.67378|12.52532|Stangengrüner Mühlenbäckerei|Mo-Sa 07:00-20:00
+B|50.67524|12.50844|Planitzer|Mo-Fr 05:00-17:00; Sa 05:00-11:00
+B|50.67578|12.40900|Möbius|Mo-Fr 07:00-19:00; Sa 07:00-18:00
+B|50.67778|12.53842|Mende Bäck|Mo-Fr 07:00-17:00; Sa 06:00-11:00
+B|50.67822|12.47775|Bäckerei und Schnellimbiss Nebe|
+B|50.67911|12.51561|Bäckerei Schneidenbach|Tu-Fr 06:30-18:00; Sa 05:30-11:00
+B|50.68002|12.43174|Feinbäckerei Keßler|Tu-Fr 07:00-12:00,14:00-18:00; Sa 06:00-10:00; Mo,Su,PH off
+B|50.68017|12.56170|Bäckerei Nötzold|Mo-Tu 06:30-12:00; We-Fr 06:30-12:00, 14:00-17:00; Sa 06:30-10:30
+B|50.68342|12.54613|Bäckerei Kunze|Mo-Fr 07:00-20:00; Sa 07:00-18:00
+B|50.68505|12.51223|Brückner|Mo 06:30-12:00,14:00-15:30, We 06:30-12:30, Fr 06:30-12:00,14:00-16:00, Sa 06:30-11:00
+B|50.68563|12.53875|Bäckerei Geßner|
+B|50.68719|12.49802|Bäckerei Vogel|
+B|50.69252|12.47844||
+B|50.69262|12.47237|Harald Liebold Bäckerei|Tu-Fr 05:15-17:00,Sa 05:00-10:00
+B|50.69343|12.54252|Konditorei Nötzold|Mo-Fr 06:00-18:00; Sa 06:00-10:30
+B|50.69356|12.47267|Bäckerei & Konditorei Tauscher|Tu-Fr 05:00-17:00, Sa 05:00-11:30
+B|50.69400|12.54093|Bäckerei Dittes|
+B|50.69486|12.46302|Mühlenbäckerei Clauß|
+B|50.69627|12.55682|Lutz Dittes|
+B|50.69707|12.41609|Feinbäckerei Kessler|Tu-Fr 07:00-17:00; Sa 06:00-10:00; Mo,Su,PH off
+B|50.69884|12.48635|Stangengrüner Mühlenbäckerei|
+C|50.62065|12.52690|Café Marie|Th-Fr 08:00-17:00; Sa-Su 14:00-17:00
+C|50.67353|12.51638|Cafe Streit|Tu-Su 14:00-17:00; Mo off
+C|50.67376|12.51230|Café Mug|Tu-Th 10:00-17:00
+C|50.68114|12.47497|Eisbar „Da lacht der Bär“|Feb-Oct: Tu-Su,PH 13:00-18:00
+C|50.68304|12.48100|Unger Café|
+F|50.61085|12.42931||
+F|50.61921|12.53047||
+F|50.62124|12.46285||
+F|50.62636|12.54041||
+F|50.62746|12.58462||
+F|50.63914|12.49557||
+F|50.65336|12.43807|Friedhof Eberbrunn|
+F|50.65377|12.51042|Friedhof Culitzsch|
+F|50.65735|12.46972||
+F|50.65789|12.57275||
+F|50.66891|12.51078|Michaelisfriedhof|
+F|50.67350|12.40220||
+F|50.67854|12.52328|Lutherfriedhof|
+F|50.67893|12.49295|Friedhof Cainsdorf|
+F|50.68055|12.56538|Friedrichsgrün|
+F|50.68146|12.43228|Friedhof der Auferstehungskirchgemeinde Stenn|
+F|50.68326|12.50589|Gemeindefriedhof St. Marien Zwickau|
+F|50.68384|12.54219|Friedhof Vielau|
+F|50.68468|12.47752|Gemeindefriedhof Planitz|
+F|50.69688|12.42682|Friedhof der Christuskirchgemeinde Lichtentanne|
+F|50.69990|12.55872||
+M|50.61943|12.51115|EDEKA|Mo-Sa 07:00-20:00; Su,PH off
+M|50.61948|12.50996||
+M|50.61978|12.51147|Aldi|Mo-Sa 07:00-20:00; PH off
+M|50.62127|12.52270|Norma|Mo-Sa 07:00-20:00
+M|50.62178|12.52509|Unverpacktgeschäft|
+M|50.62257|12.53052|REWE|Mo-Sa 06:00-22:00; Su,PH off
+M|50.62343|12.52518|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.67071|12.51015|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|50.67246|12.46320|Shell|24/7
+M|50.67312|12.46416|Aldi|Mo-Sa 07:00-20:00; PH off
+M|50.67346|12.46985|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.67384|12.52559|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|50.67439|12.51455|diska|Mo-Sa 07:00-20:00; Su,PH off
+M|50.67561|12.40914|NORMA|Mo-Sa 07:00-20:00
+M|50.67786|12.50866|REWE|Mo-Sa 07:00-22:00
+M|50.67833|12.50787|Lidl|Mo-Sa 07:00-21:00
+M|50.68017|12.56271|Lebensmittel Marschner|Tu-Fr 08:00-12:00; Sa 08:00-11:00
+M|50.68150|12.50834|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|50.68243|12.47449|NORMA|
+M|50.68340|12.54636|nah und gut|Mo-Fr 07:00-19:00; Sa 07:00-18:00
+M|50.68738|12.49796|Aldi|Mo-Sa 08:00-20:00; PH off
+M|50.69020|12.46790|EDEKA|Mo-Sa 08:00-20:00
+M|50.69127|12.46271|Second Hand Shop , Neuplanitz|Mo-Fr 08:00-13:00,13:30-16:00
+M|50.69410|12.54085|diska|
+M|50.69478|12.47916||
+M|50.69499|12.46299|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.69527|12.48036|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.69847|12.41408|PENNY|Mo-Sa 07:00-20:00; Su,PH off
+T|50.61951|12.53029||
+T|50.61980|12.51130||
+T|50.62238|12.52413||
+T|50.64921|12.48915||Mo-Su,PH 00:00-00:00
+T|50.65041|12.48824||
+T|50.67222|12.51092||
+T|50.68223|12.47218||
+T|50.68312|12.46666||
+W|50.68394|12.47927||
+W|50.69971|12.55869||

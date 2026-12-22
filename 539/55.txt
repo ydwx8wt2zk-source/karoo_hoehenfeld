@@ -1,0 +1,33 @@
+B|53.96729|11.16499|Backshop Im Kaufmann|Mo-Fr 06:00-18:00; Sa 06:00-12:00; PH off
+B|53.98811|11.19610|Bäcker Freytag|Mo-Sa,PH 07:00-18:00; Su 12:00-16:00
+C|53.92988|11.15187|Altes Feuerwehrhaus|Tu-Sa 08:00-13:00
+C|53.95892|11.02056|Gutscafe Neuhagen|Jul-Aug 14:00+
+C|53.96733|11.16513|Softeis|Mar-Oct: Mo-Su 11:00 - 18:00
+C|53.96891|11.17380|Palmencafé|
+C|53.96929|11.04100||
+C|53.97907|11.07308|Café Landliebe|Mo-Su 12:00-17:00
+C|53.99469|11.18397|Bauernmarkt Boltenhagen|Mo-Su 11:00-17:00; Tu off; We off
+C|53.99724|11.13924|Steinbecker Café|Apr-Oct Tu-Su 10:00-18:00; Apr-Oct Mo off; Nov-Mar We-Sa 10:00-17:00; Nov-Mar Su 11:00-17:00; Nov-Mar Mo,Tu off; Jan off
+C|53.99906|11.09219|Café im Stall|Sa,Su 14:00-18:00
+C|53.99966|11.04770|Hofladen und Hofcafé Gut Brook|Fr-Su 11:00-17:00
+F|53.91516|11.06743||
+F|53.92785|11.15235|Friedhof Damshagen|
+F|53.93989|11.06441|Friedhof Rankendorf|
+F|53.95993|11.16555|Friedhof Klütz|
+F|53.96416|11.16811|Alter Friedhof|
+F|53.96784|11.04690||
+F|53.99445|11.10387||
+M|53.96736|11.16499|Ihr Kaufmann|Mo-Fr 06:00-18:00; Sa 06:00-12:00; PH off
+M|53.96788|11.17186|Lidl|Nov-Feb: Mo-Sa 07:00-20:00; PH off; Mar-Oct: Mo-Sa 07:00-21:00; Su 12:00-18:00; PH off
+M|53.96956|11.17334|PENNY|Apr-Oct: Mo-Sa 07:00-21:00; PH off; Nov-Mar: Mo-Sa 07:00-21:00; Su 12:00-18:00; PH off
+M|53.98764|11.19700|Aldi|Mo-Sa 07:00-21:00; Su 12:00-18:00; PH off
+M|53.98821|11.19579|Markant|Mar-Oct: Mo-Sa 07:00-21:00; Mar-Oct: Su 12:00-18:00; Nov-Feb: Mo-Fr 07:00-19:00; Nov-Feb: Sa 07:00-18:00; PH off
+T|53.90058|11.14210||
+T|53.90440|11.00329||
+T|53.95842|11.15831||
+T|53.96640|11.16332||
+T|53.96906|11.17111||"geöffnet während der Geschäftszeiten"
+T|53.99139|11.19991||
+T|53.99321|11.00461||
+T|53.99757|11.19463||Mo-Su,PH 00:00-00:00
+W|53.96601|11.16255||

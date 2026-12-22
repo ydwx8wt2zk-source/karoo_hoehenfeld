@@ -1,0 +1,27 @@
+B|52.45383|8.95571|Gourmet-Art Backhaus 69|Sa, Su 07:00-14:00
+B|52.49862|8.90554|Bäckerei Schmidt|Mo-Fr 06:30-18:00; Sa 07:00-17:00; Su 07:30-15:00
+B|52.49920|8.90445|Cafe Nocevento|Mo-Sa 07:00-20:00
+B|52.49998|8.90321|Bertermann|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:00-17:00
+C|52.42541|8.99683|Hofcafé Holthöfer|Sa,Su,PH 12:00-18:00
+C|52.48283|8.99992|Antique Brocante Café|
+C|52.49759|8.90398|Cortina|
+F|52.40772|8.97392|Friedhof Ovenstädt|
+F|52.40884|8.87853||
+F|52.41906|8.97393||
+F|52.42112|8.93960|Friedhof Westenfeld|
+F|52.42273|8.80412|Friedhof Bohnhorst|
+F|52.42707|8.99956|Friedhof Hävern|
+F|52.43731|8.94446|Friedhof Harrienstedt|
+F|52.45306|8.95192||
+F|52.45821|8.84890|Friedhof Warmsen|
+F|52.45954|8.92674|Friedhof Jenhorst|
+F|52.47140|8.97005||
+F|52.49825|8.91387||
+M|52.45479|8.84966|Tante Enso Warmsen|
+M|52.49892|8.90410|Lidl|Mo-Sa 07:00-21:00
+M|52.49931|8.98765|Tante Enso|
+M|52.49942|8.90457|WEZ|Mo-Sa 07:00-22:00
+M|52.49953|8.90574|Aldi|Mo-Sa 07:00-20:00
+T|52.40984|8.97324||
+T|52.41020|8.97501||
+T|52.49701|8.90680||

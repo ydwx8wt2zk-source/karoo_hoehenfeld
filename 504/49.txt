@@ -1,0 +1,36 @@
+B|50.40758|9.95141|Bäckerei Lebensmittel R. Heil|Tu 06:15-11:00; We 06:15-11:00,13:15-15:45; Fr 06:15-10:00; Sa 06:30-11:30; Mo,PH off
+B|50.45138|9.91019|Bäckerei Happ|Mo-Sa 06:00-20:00; Su 07:00-17:00
+B|50.48814|9.86829|Pappert|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su,PH 07:00-17:00
+C|50.44930|9.91995|Cafe Gersfeld|Mo-Fr 11:00-17:30; Sa,Su,PH off
+C|50.45037|9.81464|Die Eisheiligen|Sa,Su 12:00-17:00; 2026 Nov 16-2027 Mar 31 off
+C|50.45067|9.91916|Gelateria Venezia|PH,Mo-Su 12:00-20:00
+C|50.45070|9.91900|MandelRose® Café am Marktplatz|Mo-We,Fr 12:00-17:30; Th off; Sa 09:00-18:00; Su,PH 12:00-18:00
+C|50.48996|9.86933|Gästehaus Elisabeth|Fr,Sa,Su,PH 15:00-18:00
+C|50.49910|9.87610|Biohof und Brotzeitstuben Gensler|Fr 13:00-17:00; May-Sep Sa,Su 08:00-12:00,14:00-16:00; Oct-Apr Sa 08:00-12:00
+F|50.40627|9.95290||
+F|50.41061|9.98749||
+F|50.42020|9.82563|Friedhof Dalherda|
+F|50.45121|9.81717|Friedhof Hettenhausen|
+F|50.45286|9.91547|Friedhof Gersfeld|
+F|50.48563|9.80512|Friedhof Weyhers|
+F|50.48617|9.80591||
+F|50.48947|9.87770|Gemeindefriedhof|
+F|50.49011|9.87344|kirchlicher Friedhof|
+M|50.40758|9.95140|Bäckerei Lebensmittel R. Heil|Tu 06:15-11:00; We 06:15-11:00,13:15-15:45; Fr 06:15-10:00; Sa 06:30-11:30; Mo,PH off
+M|50.45145|9.92245|Edeka|Mo-Th 06:30-19:00; Fr-Sa 06:30-20:00
+M|50.45153|9.91037|Rewe|Mo-Sa 07:00-20:00
+M|50.45185|9.90932|Norma|Mo-Sa 07:00-20:00
+M|50.49016|9.83000|Milchautomat|
+M|50.49040|9.86867|Tante Enso|Mo-Sa 07:00-20:00
+M|50.49867|9.94626|Regionalladen Rhöner Durchblick|Mo-Su 11:00-18:00
+M|50.49940|9.94485|Bauernladen Richter|
+T|50.40556|9.95955||
+T|50.45044|9.92003||
+T|50.45633|9.88703||
+T|50.46043|9.98641||
+T|50.46227|9.91998||
+T|50.48325|9.94427||
+T|50.49723|9.90886||
+T|50.49805|9.94646||
+W|50.41042|9.98724||
+W|50.46057|9.94477||

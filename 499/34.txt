@@ -1,0 +1,81 @@
+B|49.90922|6.98747|Bäckerei Fleury|Mo-Fr 06:00-18:30; Sa 06:00-14:00; Su 07:00-12:00; PH 07:00-12:00
+B|49.92257|6.83753|Bäckerei Beicht|Mo-Sa 06:00-21:00; Su,PH off
+B|49.94044|6.81529|Bäckerei Flesch|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 06:30-11:00
+B|49.95628|6.91081|Eifel|
+B|49.96632|6.94556|Ambrosius Mühlenbäckerei Lüxem|Mo-Fr 05:30-17:30; Sa 07:00-11:30
+B|49.96692|6.94345|Wildbadmühle Bäckerei|Mo-Fr 05:30-17:30; Sa-Su 06:00-13:00
+B|49.97615|6.88825||
+B|49.98344|6.99903|Bäckerei Wilhelm Beicht|
+B|49.98543|6.89196|Überbrot|Mo-Sa 07:00-18:00
+B|49.98563|6.89115|Mühlenbäckerei Ambrosius|Mo-Fr 06:30-18:00; Sa 06:30-16:00
+C|49.90512|6.88261|Cafe im Dorfladen|Mar-Sep: Mo 07:30-12:30, Tu-Sa 07:30-18:00, Su 07:30-12:00,14:00-18:00; Oct-Feb: Mo,Sa 07:30-12:30, Tu-Fr 07:30-18:00, Su 07:30-12:00,14:00-18:00
+C|49.92220|6.83629|Die Lohner´s|Mo-Fr 07:00-19:00, Sa 07:00-18:00, Su 08:00-18:00
+C|49.95169|6.94850|Winzerhofcafé Görgen|
+C|49.95632|6.91087|Eifeltürmchen|
+C|49.97737|6.88883|Die Lohner's|Mo-Fr 06:30-18:00, Sa 06:30-18:00, Su 08:00-17:00
+C|49.98375|6.89613|Billard-Café Royal|Mo-Th 09:00-24:00; Fr 09:00-24:00; Sa 00:00-03:00,10:00-24:00; Su 00:00-03:00,10:00-24:00
+C|49.98531|6.88584|Café im Pavillon|Fr-Tu 09:00-19:00; Su 10:30-19:00
+C|49.98538|6.88673|Eis Café Da Beppo|Mo-Su 09:00-22:00
+C|49.98571|6.88645|Salvas Ice Cream Store|
+C|49.98573|6.88832|Eiscafé Livan|
+C|49.98599|6.88790|Die Lohner's|
+C|49.98635|6.88741|Café am Markt|Mo-Th 10:00-21:00; Fr-Sa 10:00-23:00; Su 14:00-20:00
+C|49.98670|6.88941|Z Café|Mo-Fr 09:00-16:00; Sa 09:00-14:00; Su 10:00-16:00
+F|49.90256|6.97244||
+F|49.90407|6.88340||
+F|49.90420|6.83793||
+F|49.90774|6.95735||
+F|49.90975|6.99319|Friedhof Brauneberg|
+F|49.92046|6.95527||
+F|49.92366|6.83587||
+F|49.92434|6.93774|Jüdischer Friedhof|
+F|49.92816|6.98727||
+F|49.92862|6.84733||
+F|49.94171|6.81292||
+F|49.95341|6.96119|Friedhof Platten|
+F|49.95779|6.91177||
+F|49.96511|6.82535||
+F|49.97383|6.92993|Friedhof Wengerohr|
+F|49.97667|6.87828|Friedhof Trierer Landstraße|
+F|49.98797|6.88871|Friedhof Burgstraße|
+F|49.98798|6.86604|Jüdischer Friedhof|
+F|49.98842|6.93830|Friedhof Bombogen|
+F|49.99619|6.83354||
+M|49.90510|6.88265|Dorfladen|Mar-Sep: Mo 07:30-12:30, Tu-Sa 07:30-18:00, Su 07:30-12:00; Oct-Feb: Mo,Sa 07:30-12:30, Tu-Fr 07:30-18:00, Su 07:30-12:00
+M|49.92254|6.83921|Lidl|
+M|49.92275|6.83741|EDEKA Fau|Mo-Sa 07:30-21:00; Su,PH off
+M|49.92371|6.98569|ED-Tankstelle Maring-Noviand|Mo-Sa 06:00-21:00; Su,PH 07:00-21:00
+M|49.97548|6.88709|ALDI Süd|Mo-Sa 08:00-20:00; PH off
+M|49.97638|6.88819|E-Center|Mo-Sa 08:00-22:00; PH off
+M|49.97780|6.88756|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|49.98051|6.90326|ALDI Süd|Mo-Sa 08:00-20:00; PH closed
+M|49.98113|6.90856|Globus|Mo-Sa 08:00-20:00; Su,PH off
+M|49.98293|6.90009|Lidl|Mo-Sa 07:00-22:00; Su,PH off
+M|49.98542|6.88746|Baustelle Wohnen in Wittlich|Mo-Fr 08:00-18:30; Sa 08:00-16:00
+M|49.98579|6.88928|Spar-Max Home|Mo-Sa 10:00-18:00
+M|49.98660|6.88958|Der Frischemarkt Schultes|Mo-Sa 08:00-18:00
+M|49.98674|6.88911|Eine Weltladen am 50°|Mo-Th 10:00-13:00,15:00-17:30; Fr 10:00-17:30; Sa 10:00-13:00
+M|49.98760|6.89785|NORMA|
+M|49.98828|6.90262|Netto Marken-Discount|Mo-Sa 07:00-22:00; Su,PH off
+T|49.90432|6.88259|Pilgertoiletten|
+T|49.90774|6.95713||
+T|49.90841|6.98306||
+T|49.92295|6.99923||
+T|49.96858|6.83589||
+T|49.97306|6.94284||Mo-Su,PH 00:00-24:00
+T|49.98566|6.88530||24/7
+T|49.99469|6.92630||
+W|49.95786|6.93436||
+W|49.96459|6.92819||
+W|49.96751|6.96562|Pegelbrunnen 6|
+W|49.96873|6.96604|Pegelbrunnen 2|
+W|49.97184|6.95993|Pegelbrunnen 7|
+W|49.97196|6.96447|Pegelbrunnen 1|
+W|49.97212|6.95592|Pegelbrunnen|
+W|49.97363|6.96723|Pegelbrunnen 3|
+W|49.97385|6.96911|Pegelbrunnen 4|
+W|49.97390|6.96400|Brunnen 3|
+W|49.97454|6.96993|Pegelbrunnen|
+W|49.98705|6.97274|Pegelbrunnen 8|
+W|49.99133|6.97484||
+W|49.99637|6.97742||

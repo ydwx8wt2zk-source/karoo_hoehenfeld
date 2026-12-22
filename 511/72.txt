@@ -1,0 +1,125 @@
+B|51.10042|14.40437|Bäckerei Thonig|Tu-Fr 05:30-17:30, Sa 05:30-10:00; PH off
+B|51.10123|14.52005|Feinbäckerei Nikol|Mo-Fr 07:15-18:00; Sa 07:15-15:00; PH off
+B|51.11519|14.44288|Bäckerei Haufe|
+B|51.14859|14.57140|Bäckerei Bläsche|
+B|51.16349|14.51060|Bäckerei Richter|Tu-Fr 06:00-17:30; We 06:00-16:00; Sa 06:00-11:00
+B|51.16681|14.42694|Bäckerei Fehrmann|Mo-Sa 06:00-18:00; Su 07:00-18:00
+B|51.16964|14.45199|Bäckerei Bäns|Tu-Fr 07:00-13:00,14:30-17:30, Sa 06:30-11:00; Su,PH off
+B|51.16973|14.42357|René Jacob|
+B|51.17020|14.43589|Bäcker Panitz|
+B|51.17138|14.43530|Fehrmann|Mo-Sa 06:30-20:00; Su 07:30-10:00
+B|51.17285|14.43731|Bäckerei Katzer|
+B|51.17340|14.42462|Bäckerei Pech|Mo-Sa 07:00-18:00
+B|51.17474|14.45270|Bäckerei Marx|
+B|51.17533|14.46282|Landbäckerei Menzel|Mo-Fr 07:00-19:00; Sa 07:00-12:00
+B|51.17543|14.45398|Bäckerei Richter|Mo-Fr 06:00-17:00; Sa 06:00-11:00; Su,PH off
+B|51.17692|14.44154|Pech|Mo-Fr 07:00-19:00; Sa 07:00-13:00
+B|51.17697|14.43373|Bäckerei und Stehcafé Rieß|Mo-Fr 06:00-17:00; PH off
+B|51.17720|14.45864|Bäcker Fehrmann|Mo-Sa 06:30-20:00; Su 07:00-10:00; PH off
+B|51.17782|14.42865|Café Marx|
+B|51.17854|14.42574|Bäckerei Jeremias|Mo-Fr 06:00-18:00; Sa 06:30-11:00; Su,PH off
+B|51.17911|14.40726|Bäckerei Knobloch|
+B|51.17930|14.41802|Bäckerei - Konditorei - Café Marx|Mo-Fr 06:00-18:00; Sa 06:00-12:00; Su 14:00-17:30; PH off
+B|51.17987|14.42760|Dreißig|Mo-Sa 07:00-16:30; Su 06:30-17:00
+B|51.17988|14.42610|Ditsch|Mo-Fr 09:30-20:00; Sa 09:30-18:00
+B|51.17991|14.41131|Bäcker Fehrmann|Mo-Sa 06:30-20:00; Su 07:00-10:00,13:30-17:00
+B|51.18002|14.42515|Reimann|Mo-Fr 09:00-20:00; Sa 09:00-18:00
+B|51.18026|14.42787|Bäckerei Drechsel|Sa 07:00-13:00; Mo-Fr 07:00-18:00
+B|51.18048|14.44014|Rieß|Mo-Fr 05:00-18:00; Sa 04:30-11:00; Su 13:30-16:00
+B|51.18107|14.42820|Feinbäckerei Bresan|Mo-Fr 06:30-18:00; Sa 06:30-14:00
+B|51.18185|14.42828|Marx|Tu-Fr 05:00-17:00; Sa 05:00-11:00
+B|51.18216|14.43317|Bäckerei Neumann|Tu-Fr 06:00-17:30, Sa 06:00-11:00; PH off
+B|51.18242|14.44320|Bäckerei Elle|Mo-Fr 04:00-17:00; Sa 04:00-10:00; Su,PH off
+B|51.18246|14.42849|Christian Richter|Mo-Th 05:45-17:45; Fr 05:45-17:15; Sa 05:45-11:15
+B|51.18484|14.43656|Bäns|Mo-Fr 05:30-17:00; Sa 05:00-10:00
+B|51.18642|14.44142|Bäckerei Marx|Mo-Fr 07:00-21:00; Sa 07:00-20:00; Su 07:00-10:00; PH off
+B|51.19457|14.59705|Tortenzauber Nechern|Mo,Tu 06:30-12:30,14:00-17:00; Th,Fr 06:30-12:30,14:00-18:00; Sa 06:30-11:00; We,Su,PH off
+C|51.10131|14.44571|Schwerdtner|Mo-Fr 06:00-18:00, Sa 07:00-13:00; PH off
+C|51.12421|14.44091|EisEcke 2.0|Su-Fr 11:00-18:00
+C|51.12943|14.41178|Kuchenhäusel|
+C|51.14185|14.40013|Eiscafé Petrik|
+C|51.16654|14.57837|Das kleine Gartencafé|Sa-Su 14:00-17:30
+C|51.16693|14.42692|Cafe Fehrmann|Mo-Sa 06:00-19:00; Su 07:00-19:00
+C|51.17336|14.42921|Dreißig|Mo-Th 06:00-17:00; Fr 06:00-15:00; Sa,Su 07:00-13:00
+C|51.17393|14.43498|Eisgarten|Th-Su 14:00-18:00
+C|51.17525|14.45372|Eiscafe Valentini|Mo-Fr 09:00-18:00, Sa-Su 11:00-18:00
+C|51.17769|14.42540|Eisdealer|
+C|51.17778|14.42864|Café Marx|
+C|51.17843|14.42332|Nähcafé Lotte|Tu "Nähkurstag (nach Vereinbarung)"; Th 09:00-17:00; We,Fr 09:00-18:00; Sa 09:30-13:00
+C|51.17852|14.42573|Jeremias|
+C|51.17911|14.42795|Schwerdtners Café Jannasch|Mo-Sa 07:00-18:00; Su 07:30-18:00
+C|51.17983|14.42444||
+C|51.17988|14.42676|Eiscafé Italia|
+C|51.18000|14.42587|Schwerdtner|Mo-Fr 08:00-19:00, Sa 08:00-18:00; PH off
+C|51.18002|14.42522|Reimann|
+C|51.18059|14.43940|Betty's Nasch-Kaffee|
+C|51.18065|14.42072|Alte Wasserkunst|Sa-Th,PH 10:00-16:00; Fr off
+C|51.18106|14.42568|Frozen Candy Shop|Mo-Fr 13:00-17:00; Sa 11:00-17:00; PH off
+C|51.18106|14.42589|Bistro Adria|Mo-Sa 11:00-21:00; PH off
+C|51.18106|14.42688|Evis Deko & Café|Mo-Sa 09:00-18:00; PH off
+C|51.18107|14.42645|Caffé Creme VENEZIA|Feb 01-Dec 15 Mo-Su,PH 09:30-20:00
+C|51.18108|14.42482|The Woodroom|Mo-Fr 08:30-14:30; PH off
+C|51.18110|14.42748|Eismanufaktur|
+C|51.18111|14.42454|Cafe Coffee Time Kaffeerösterei|Mo-Fr 12:00-17:00; Sa 11:00-18:00; PH,Su 13:00-18:00
+C|51.18126|14.42474|Schwerdtner|Mo-Sa 07:00-18:00; Su 08:00-18:00; PH off
+C|51.18314|14.42989|Café im Ärztehaus|
+C|51.18876|14.45662|Schwerdtner|Mo-Sa 07:00-19:00; PH off
+F|51.10089|14.50245||
+F|51.10159|14.40102||
+F|51.11896|14.43971|Großpostwitzer Kirchhof|
+F|51.11971|14.44278||
+F|51.12505|14.40947|Friedhof Mönchswalde|
+F|51.12670|14.43432||
+F|51.13286|14.40630||
+F|51.13754|14.40693|Friedhof Singwitz|
+F|51.14828|14.57407|Neuer Friedhof|
+F|51.14910|14.57056|Alter Friedhof|
+F|51.16929|14.50110|Friedhof Kubschütz|
+F|51.18260|14.43920|Taucherfriedhof|
+F|51.18342|14.43513|Soldatenfriedhof der Roten Armee|
+F|51.18386|14.42229|Nicolaifriedhof|
+F|51.18417|14.44072|Michaelisfriedhof|
+F|51.18509|14.41641|Friedhof Protschenberg|
+F|51.18897|14.45030|Marienfriedhof|
+F|51.19249|14.45226|Jüdischer Friedhof Bautzen|
+F|51.19634|14.41825|Friedhof Teichnitz|
+M|51.10120|14.52022|Nahkauf Schaaf|Mo-Fr 08:00-19:00; Sa 08:00-18:00; Su,PH off
+M|51.11892|14.44467|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.15538|14.43389|Edeka|Mo-Sa 07:00-20:30; PH off
+M|51.16486|14.50494|nah und gut|
+M|51.16917|14.42632|Lidl|Mo-Sa 08:00-21:00; PH off
+M|51.16927|14.43202|Getränkevertrieb Nuck|
+M|51.17104|14.43623|Aldi Nord|Mo-Sa 08:00-20:00; PH off
+M|51.17109|14.43528|EDEKA|Mo-Fr 07:00-21:00; Sa 07:00-21:00
+M|51.17329|14.42472|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|51.17424|14.42729|PENNY. Am Bahnhof|Mo-Sa 07:00-20:00; PH off
+M|51.17457|14.45264|nah und gut|Mo-Sa 07:00-20:00; PH off
+M|51.17518|14.46261|PENNY. Am Carolagarten|Mo-Sa 07:00-20:00
+M|51.17704|14.44128|Kaufhalle Ost|Mo-Fr 07:00-19:00; Sa 07:00-13:00; PH off
+M|51.17727|14.45889|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.17997|14.41158|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.18023|14.40370|Aldi|Mo-Sa 07:00-20:00; PH off
+M|51.18025|14.42938|Bautzener Minimarkt|
+M|51.18027|14.42808|EDEKA|Mo-Sa 07:00-20:00; PH off
+M|51.18056|14.43296|Lidl|Mo-Sa 08:00-21:00; PH off
+M|51.18184|14.42334|Bautzner Senfladen|Mo-Sa 10:00-18:00; Su off
+M|51.18190|14.43379|Casa Milazzo|
+M|51.18200|14.43233|Vorwerk Podemus Bio-Stadtmarkt Bautzen|Mo-Fr 09:00-19:00; Sa 08:00-14:00; Su,PH off
+M|51.18550|14.44269|Norma|Mo-Sa 07:00-20:00; PH off
+M|51.18657|14.44053|Aldi|Mo-Sa 07:00-20:00; PH off
+M|51.18657|14.44144|Netto Marken-Discount|Mo-Sa 06:30-21:00; Su,PH off
+M|51.18816|14.45662|MARKTKAUF|Mo-We,Sa 07:00-20:00; Th-Fr 07:00-21:00; Su,PH off
+M|51.19166|14.44499|Kaufland|Mo-Sa 07:00-22:00; PH off
+T|51.11330|14.41249||
+T|51.17212|14.45778||
+T|51.17336|14.42881||
+T|51.17980|14.42527||
+T|51.18013|14.40259||
+T|51.18119|14.42744||Mo-We,Fr,Sa 09:00-18:00; Th 08:00-18:00; Su,PH 09:00-18:00
+T|51.18177|14.41486||
+T|51.18178|14.42400||Mo-Su,PH 09:00-18:00
+T|51.18993|14.45167||
+T|51.19534|14.44950||
+W|51.11082|14.49465||
+W|51.18155|14.42382||
+W|51.18174|14.41548||

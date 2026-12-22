@@ -1,0 +1,14 @@
+B|53.40087|8.35601|Backstube Ahlers|
+B|53.40350|8.35703|Bäckerei Meier|
+C|53.41336|8.28280|Cafè To"n Diek|
+C|53.41521|8.33804|Melkhus Theerkorn|May-Sep
+C|53.45742|8.34720|Seefelder Mühlencafe|Mo-Fr 12:00-18:00; Sa,Su 10:00-18:00
+C|53.46122|8.32881|Melkhus Augustgroden|
+F|53.40366|8.35567||
+F|53.45759|8.35830||
+M|53.40044|8.35661|Edeka Öltjen|
+M|53.42503|8.31040|Tante Emma Laden|
+M|53.45739|8.35732|Tante Enso|
+T|53.43711|8.29631||
+W|53.45630|8.35770||
+W|53.45752|8.35832||

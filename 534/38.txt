@@ -1,0 +1,39 @@
+B|53.41215|7.73245|Lorenz-Bäcker-Victorbur GmbH|
+B|53.41565|7.73685|Bäckerei Schuirmann|Mo-Sa 07:00-18:00; Su 07:30-10:30
+B|53.41772|7.73840|Bäckerei Hoppmann|Mo-Sa 08:00-19:00
+B|53.41954|7.74381|Bäckerei Ripken|Mo-Sa 08:00-20:00
+C|53.41043|7.71904|Lüttje Haven|
+C|53.41106|7.72963|Eiscafe Italia|
+C|53.41371|7.73563|moor fiev kaffee, kunst & mehr|Tu-Fr 09:00-12:00
+C|53.41486|7.71015|Strand Café am Ottermeer|
+C|53.41487|7.72690|blööm. café & bistro|Th-Su 11:00-18:00; PH 11:00-18:00
+C|53.41708|7.73886|Cafe & Restaurant Behrends|
+C|53.41774|7.73830|Hoppmann|Mo-Sa 08:00-19:00
+C|53.42256|7.63633|Glashaus Blumen Cafe|
+F|53.40109|7.60470|Friedhof Großefehn-Mühle zu KG Aurich Oldendorf|
+F|53.40319|7.66936||
+F|53.40740|7.64611||
+F|53.40816|7.77117|Friedhof Mullberg|
+F|53.40840|7.69440|Friedhof Pollerstraße|
+F|53.41466|7.60243||
+F|53.41710|7.73423|Friedhof Wiesmoor|
+F|53.42277|7.69635|Friedhof Wiesmoor Hauptwieke|
+F|53.42287|7.63571||
+F|53.42949|7.76045|Friedhof Wiesederfehn|
+F|53.44941|7.61315|Friedhof Akelsbarg|
+F|53.45365|7.79114|Friedhof Wiesede|08:00-20:00
+F|53.45378|7.79377|Gedächtniswald|
+F|53.46346|7.71049|Friedhof Marcardsmoor|
+F|53.48152|7.63083||
+M|53.40035|7.60544|Lidl|
+M|53.40209|7.60112|Combi|Mo-Sa 08:00-21:00; PH off
+M|53.40408|7.60254|EDEKA|Mo-Sa 07:00-21:00
+M|53.40512|7.60319|ALDI Nord|Mo-Sa 07:00-21:00
+M|53.41570|7.73647|Netto Marken-Discount|Mo-Sa 07:00-22:00; PH off
+M|53.41742|7.73832|EDEKA Behrends|Mo-Sa 08:00-20:00; PH off
+M|53.41897|7.73901|Aldi Nord|Mo-Sa 07:00-21:00; PH off
+M|53.41904|7.73706|Lidl|Mo-Sa 07:00-21:00
+M|53.41932|7.74426|Combi|Mo-Sa 08:00-20:00; PH off
+T|53.41049|7.72965||
+T|53.41318|7.73475||
+T|53.41782|7.73783||

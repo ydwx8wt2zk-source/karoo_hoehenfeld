@@ -1,0 +1,25 @@
+B|52.67009|8.96610|Landbäckerei Niemeyer|Mo-Sa 07:00-20:00; Su 07:30-10:00
+B|52.68215|8.81250|Landbäckerei Niemeyer|Mo-Sa 07:00-18:00
+B|52.68267|8.80806|Bertermann|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su 08:00-17:00
+B|52.68286|8.81718|Bäckerei & Konditorei Schumacher Teerling|Mo-Fr 05:30-18:00; Sa 05:30-13:00; Su 08:00-11:00
+B|52.68531|8.83346|Landbäckerei Niemeyer|Mo-Sa 07:00-20:00
+B|52.69296|8.94034|Natur- & Schaubäcker Siedenburg|Mo off; Tu off; We, Th 06:00-14:00; Fr 06:00-18:00; Sa 06:00-12:00; Su 07:00-10:00
+C|52.61323|8.93782|Zur Spinnstube|
+C|52.68256|8.80990|Voss Döring|
+C|52.68257|8.81003|San Marco|
+C|52.68263|8.80665|Landbäckerei Niemeyer|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 08:00-17:00
+F|52.62542|8.80098||
+F|52.66960|8.97562|Friedhof Borstel|
+F|52.67697|8.81334|Wald der Ruhe|
+F|52.67747|8.81410|Stadtfriedhof|
+F|52.68499|8.80267||
+F|52.68655|8.94663||
+M|52.66998|8.96595|Combi|Mo-Sa 08:00-20:00
+M|52.68158|8.80655|E-Center|Mo-Sa 08:00-21:00
+M|52.68192|8.81258|K+K|Mo-Sa 08:00-20:00; PH off
+M|52.68252|8.80967|Peter's Hofladen|
+M|52.68274|8.80909|Bioladen Likedeeler|We-Fr 08:00-18:00; Sa 08:00-13:00; PH,Su-Tu off
+M|52.68274|8.82200|Lidl|Mo-Sa 08:00-21:00
+M|52.68531|8.83380|REWE|Mo-Sa 07:00-22:00
+M|52.68545|8.81165|ALDI Nord|Mo-Sa 08:00-20:00; Su off
+M|52.68950|8.94493|Tante Enso|

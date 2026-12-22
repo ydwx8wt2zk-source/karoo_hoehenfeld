@@ -1,0 +1,46 @@
+B|51.50315|10.81488|Helbing|
+B|51.50369|10.82084|Bäckerei Triebel|
+B|51.51182|10.80138|Plätzchenmanufaktur Herzberg|Th [1,3] 13:00-18:00
+B|51.51525|10.80116|Bäckerei Helbing|Mo-Fr 07:00-20:00; Sa 07:00-19:00; Su 07:00-11:00
+B|51.51686|10.94467|Bäckerei Bokrant|Mo-Fr 06:00-18:00; Sa 06:00-12:00
+B|51.52518|10.94365|Bäckerei Triebel|Mo-Fr 06:00-19:00; Sa 06:00-18:00
+B|51.56136|10.83492|Konditorei König|Tu-Fr 11:00-17:00; Sa 07:00-11:00,14:00-17:00; Su,PH 14:00-17:00; Mo off
+B|51.57388|10.95598|Bäckerei Ließmann|Mo,We-Sa 08:00-16:00; Tu 08:00-13:00
+C|51.50062|10.86776|Eiscafe am Rosenberg|
+C|51.55522|10.80634|Landcafé Kubath|Sa,Su 14:00-18:00
+C|51.56129|10.83487|Bäckerei-Konditorei König|
+C|51.56351|10.83409|Pension "Haus Ibe"|
+C|51.57215|10.95622|Café Friwi|Mo,Su 11:00-18:00; Tu-Sa 10:00-18:00
+C|51.57280|10.95525|Cafe Alt|Tu-Su 12:00+; Mo closed "Ruhetag"; Tu[1] closed "Ruhetag"
+C|51.57301|10.95557|Eiscafé Feuer & Eis|Tu-Su 13:00-17:00
+C|51.57315|10.95460|Cafe Hohenzollern|Mo-Tu, Fr-Sa 15:00-17:00
+C|51.57365|10.95324|Freie Ritterschaft zu Stolberg|
+C|51.57433|10.95690|Cafe Sander|"Ruf vorher an"; Mo-Th 13:00-17:00; Sa-Su 13:30-18:00
+C|51.57449|10.95224|Sonjas Café|Mo-Tu 14:00-16:00; PH 13:00-16:00 open; Sa-Su 13:00-17:00 open "Samstag und Sonntag geschlossene Gesellschaft. Nur Außenbereich geöffnet."
+F|51.51451|10.94370|Friedhof Rottleberode|
+F|51.51842|10.87430||
+F|51.52564|10.92502||
+F|51.52733|10.82543||
+F|51.53790|10.91964||
+F|51.53953|10.86417|Evangelischer Friedhof|
+F|51.54265|10.81578||
+F|51.54426|10.88101||
+F|51.55638|10.81336||
+F|51.55855|10.83941||
+F|51.56401|10.81626||
+F|51.57611|10.96043||
+F|51.57727|10.92302||
+M|51.50297|10.81464|EDEKA Kühlewind|Mo-Fr 08:00-20:00; Sa 07:00-20:00
+M|51.50382|10.82091|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|51.51481|10.80375|Aldi|Mo-Sa 07:00-20:00
+M|51.51540|10.80150|EDEKA Schäfer|Mo-Fr 07:30-20:00; Sa 07:30-18:00
+M|51.52356|10.94446|NP|
+M|51.52535|10.94352|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|51.57343|10.95402|Cash-Markt|Mo-Fr 10:00-18:00; Sa 10:00-16:00; Su 11:00-16:00
+T|51.51157|10.95385||
+T|51.51999|10.86569||
+T|51.53733|10.92790||
+T|51.55940|10.83324||
+T|51.57398|10.95570||
+T|51.57597|10.95508||
+T|51.57607|10.94601||

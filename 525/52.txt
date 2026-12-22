@@ -1,0 +1,29 @@
+B|52.51276|10.58181|Café Magie Triangel|Mo-Fr 06:00-19:00; Sa 06:00-16:00; Su 07:30-17:00
+B|52.51438|10.54217|Heidebäckerei Schäfer|
+B|52.52142|10.53734|Bäckerei Jörn Lüdde|
+B|52.59026|10.53333|Heide-Bäckerei Meyer|Mo-Sa 05:00-19:00; Su 06:00-14:00
+B|52.59285|10.53811|Leifert|Mo-Fr 06:00-18:00; Sa 06:00-16:00; Su 07:30-10:30
+B|52.59312|10.54048|Bäckerei Cadera|Mo-Sa 07:00-18:00; Su off
+C|52.51139|10.58036|Café Rynek 5|Mo-Tu off; We-Su 09:00-12:00; We-Sa 14:00-18:00; Su 13:30-18:00
+C|52.51277|10.58175|Heidebäckerei Meyer|Mo-Fr 06:00-19:00; Sa 06:00-16:00; Su 07:30-17:00
+C|52.51441|10.54216|Heidebäckerei Meyer - Café und Bistro|
+C|52.59088|10.44111|Eiscafe|Mo off; Tu-Sa 10:00-22:00; Su 08:00-22:00
+F|52.51214|10.48664|Friedhof Wilsche|
+F|52.52734|10.52253|Friedhof Kästorf|
+F|52.53808|10.50975|Waldfriedhof|
+F|52.55179|10.41221|Hahnenhorn|
+F|52.55530|10.52413|Friedhof Wagenhoff|
+F|52.59285|10.41987|Friedhof Ummern|
+F|52.59384|10.57067|Friedhof Westerholz|
+F|52.59460|10.52073|Friedhof Wesendorf|
+M|52.50108|10.54287|Intermarkt|
+M|52.51275|10.58219|Penny-Markt - Zum Holzplatz|Mo-Sa 07:00-21:00
+M|52.51446|10.54230|Edeka center|Mo-Sa 08:00-21:00
+M|52.52096|10.53787||
+M|52.59036|10.53368|EDEKA Eisbrenner|Mo-Sa 07:00-21:00
+M|52.59055|10.43151|Tante Enso|
+M|52.59270|10.53791|Lidl|Mo-Sa 08:00-20:00
+M|52.59283|10.53878|R-Markt|
+M|52.59323|10.54027|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.59377|10.54448|Aldi|
+T|52.50256|10.48433||

@@ -1,0 +1,44 @@
+B|50.20004|5.31772|Boulangerie Pihart|Mo,Th off
+B|50.20018|5.31631|Boulangerie Delhaye|Tu off
+B|50.20063|5.22604|Le Fournil du loup|
+B|50.20064|5.22603|Le fournil du Loup|
+B|50.22536|5.34349|Delhaye|
+B|50.22670|5.34545|Boulangerie Sylvain Poncelet|
+B|50.22734|5.34505|Boulangerie Delhaye|Mo-Sa 07:00-18:30; Su 07:30-12:30, 13:30-18:30
+B|50.22736|5.28994||
+B|50.24073|5.33897|Boulangerie Pâtisserie Delhaye|
+B|50.24972|5.20151|Borlon Philippe|Tu,We,Fr 07:00-13:00,14:00-18:00; Sa 07:15-18:00; Su 07:15-15:00
+C|50.22774|5.34420|Les glaces de Lalie|
+F|50.20016|5.32121|Cimetière de Marloie|
+F|50.20326|5.23279||
+F|50.21079|5.34578|Cimetière de Waha|
+F|50.21658|5.20239|Cimetière de Buissonville|
+F|50.21682|5.38070||
+F|50.21927|5.29473|Ancien cimetière de Aye|
+F|50.22008|5.29474|Aire de dispersion|
+F|50.22058|5.29463|Cimetière paysager de Aye|
+F|50.22930|5.34698||
+F|50.23070|5.34600||
+F|50.23207|5.23437|Cimetière de Serinchamps|
+F|50.23428|5.39730|Zone mémorielle|
+F|50.23438|5.39701|Cimetière de Verdenne|
+F|50.23449|5.39734|Aire de dispersion|
+F|50.24761|5.39783||
+F|50.25038|5.28195||
+F|50.26065|5.30707|Cimetière de Waillet|
+F|50.27447|5.25746|Cimetière de Sinsin|
+F|50.28785|5.33728||
+F|50.29167|5.26267||
+F|50.29346|5.29616||
+M|50.20095|5.31760|Spar|Mo-Sa 08:00-19:00; Su 08:00-17:00
+M|50.20225|5.22314|Au Panier de la Bergère|Tu-Fr 10:00-18:30; Sa 08:30-18:30; Su,PH 08:30-12:30
+M|50.22085|5.33128|Lidl|
+M|50.22294|5.29202|Spar|
+M|50.22305|5.33079|Intermarché|
+M|50.22551|5.34334|Carrefour Market|
+M|50.22706|5.33823|Delhaize|Mo-Sa 08:30-19:30; Su 08:30-12:30
+M|50.23220|5.34357|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.23330|5.34393|ALDI|
+M|50.23468|5.34631|Hypermarché Carrefour Marche|
+T|50.20237|5.31376||
+T|50.29543|5.29488||

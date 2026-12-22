@@ -1,0 +1,55 @@
+B|51.01806|12.36733|Stangengrüner Mühlenbäckerei|Mo-Sa 07:30-20:00; Su 07:00-11:00
+B|51.02838|12.26448|Bäckerei Füßler|Tu,Th,Fr 06:30-12:00,14:30-16:00, Tu 06:30-12:00, Sa 06:30-10:00
+B|51.03663|12.31404|Backhaus Hennig|Mo-Fr 07:00-19:30; Sa 07:00-17:00; Su,PH off
+B|51.04215|12.29748|Bäckerei Füßler|
+B|51.04274|12.30103|Wiener Feinbäcker Heberer|Mo-Fr 06:30-17:30; Sa 06:30-11:00; Su,PH off
+B|51.04752|12.29182|Stangengrüner Mühlenbäckerei|
+B|51.04894|12.35140|Bäckerei Gerth|
+B|51.05518|12.35182|Bäckerei Kriebitzsch|Mo 05:30-08:30; Tu-Fr 05:30-16:30
+B|51.06172|12.21712|Bäckerei Eisenschmidt|Tu-Fr 05:00-17:30; Sa 05:00-10:00; Mo,Su,PH off
+B|51.09209|12.33520|Bäckerei Just - Filiale Lucka|
+B|51.09301|12.33398|Backhaus Hennig|Mo-Fr 07:00-19:00; Sa 07:00-16:00; Su,PH off
+C|51.01649|12.36997|Eis-Cafe Rositz|Tu-Sa 11:00-18:00; Su,PH 09:30-18:00; Mo off
+C|51.04270|12.29736|Kaffeestübchen|Fr,Sa 14:00-22:00; Su 14:00-20:00; Mo-Th off
+C|51.04291|12.29960|Schaf auf Eis|We,Fr 08:30-11:00,13:00-18:00; Th,Sa,Su,PH 13:00-18:00; Mo,Tu off
+C|51.05808|12.21447|Töpfercafe|
+C|51.08806|12.25752|Quippini|Fr,Sa 11:00-18:00; Su 14:00-18:00
+C|51.09462|12.32964|Cafe "Nocheinmal"|Th-Su,PH 13:00-18:00; Mo-We off
+C|51.09580|12.33194|Eis- & Cafébar Eiswelten|Tu-Su 10:30-17:30; PH 11:00-17:30; Mo off
+F|51.00721|12.22562|Friedhof Lobas|
+F|51.00771|12.22693||
+F|51.01905|12.27675||
+F|51.01912|12.37024|Friedhof|
+F|51.02070|12.33069||
+F|51.02708|12.26001||
+F|51.02957|12.22284|Autofriedhof|
+F|51.03010|12.22129||
+F|51.03855|12.30854|Friedhof Meuselwitz|
+F|51.04693|12.28138||
+F|51.05000|12.27920||
+F|51.05342|12.35571||
+F|51.06170|12.26475||
+F|51.06218|12.21280||
+F|51.07431|12.30149||
+F|51.08315|12.31942|Friedhof Breitenhain|
+F|51.08823|12.30814||
+F|51.08999|12.26007||
+F|51.09292|12.37785|Friedhof Ramsdorf|
+F|51.09729|12.33031|Friedhof Lucka|
+M|51.01807|12.36702|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|51.02283|12.29805|Bio-Esel - Rund um Gesund|Th 12:00-18:00; Fr 10:00-17:00; Mo-We,Sa,Su,PH off
+M|51.03660|12.31396|Netto Marken-Discount|Mo-Fr 07:00-20:00; Sa 07:00-20:00; Su,PH off
+M|51.03896|12.31273|Aldi|Mo-Sa 07:00-20:00; PH,Su off
+M|51.04308|12.30138|Lidl|Mo-Sa 07:00-20:00; Su,PH off
+M|51.04756|12.29159|REWE|Mo-Fr 06:00-22:00; Sa 06:00-20:00; PH,Su off
+M|51.04897|12.35119|Nahkauf|Mo-Fr 08:30-18:00; Sa 08:00-12:00; Su,PH off
+M|51.08801|12.32338|Norma|Mo-Sa 07:00-20:00; Su,PH off
+M|51.09289|12.33381|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|51.09335|12.33218|Einzelhandel mit Obst, Gemüse, Textilien etc.|
+T|51.07315|12.39292||
+T|51.07913|12.38371||
+T|51.08761|12.39267||
+T|51.08812|12.32363||
+T|51.09207|12.33551||
+W|51.01977|12.23109||
+W|51.03048|12.22091||

@@ -1,0 +1,41 @@
+B|53.94677|9.13918|Bäckerei Jacobsen|
+B|53.94991|9.01368|Balzers Bistro|Mo-Fr 05:00-17:00;Sa 05:00-12:00; Su 05:00-11:30
+B|53.95185|9.01275|Kalle-Bäcker|Mo-Su 07:00-18:00
+B|53.95649|9.00778|Kalle-Bäcker|Mo-Fr 06:00-18:00; Su 07:00-11:00; Sa 06:00-13:00
+B|53.95778|9.01646|Kalle Bäcker|Mo-Th 06:00-17:00; Fr 06:00-13:00;Sa 06:00-12:00
+B|53.98829|9.11374|Schlemmerland Jacobsen|Mo-Fr 05:00-18:00;Sa 05:00-14:00;PH off
+B|53.98907|9.11488|Bäckerei Konditorei Andreä|Mo-Sa 04:00-18:00;Su 06:00-11:00
+B|53.99343|9.11756|Schlemmerland Jacobsen|Mo-Fr 05:30-18:00; Sa 05:30-12:00,14:00-17:00; Su 07:30-10:00,14:00-17:00
+B|53.99424|9.12006|Bäckerei Andreä|Mo-Fr 05:00-17:00;Sa 05:00-12:00;Su 07:00-11:00
+C|53.92127|9.04490|Dielenzauber Hofcafé & Dekoscheune|Fr 14:00-18:00; Sa 10:00-18:00; Su 12:00-18:00
+C|53.94601|9.13778|Suhr´s|Su 09:00-12:00,14:00-17:00
+C|53.95417|9.00842|Anna's Eiscafe'|Mo, We-Su 12:00-20:00
+C|53.95445|9.02007||
+C|53.95694|9.01927|Holzland Jacobsen Gartenzeit - Café|Mo-Fr 09:00-17:00; Sa 10:00-14:00; Su off
+C|53.97781|9.14705|Fliegerklause|
+C|53.99280|9.11400|Cafe Creativ|Mo-Sa 09:00-12:00,14:00-18:00
+C|53.99312|9.11666|Anna’s EisCafé ToGo|
+F|53.90374|9.14229|Paulusfriedhof|
+F|53.94761|9.13421|Friedhof Eddelak|
+F|53.95433|9.01577|Friedhof Marne|
+F|53.98018|9.11620||
+F|53.98356|9.11375||
+F|53.99817|9.17894|Sternenwald Christianslust|
+M|53.90034|9.12530|Lidl|Mo-Sa 07:00-21:00; PH off
+M|53.90057|9.12320|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|53.94966|9.00832|LIDL|Mo-Sa 07:00-21:00;PH off
+M|53.95090|9.00810|Frischemarkt Frauen|Mo-Sa 07:00-20:00;PH off
+M|53.95127|9.01155|Rewe|Mo-Sa 07:00-22:00; PH off
+M|53.95179|9.01374|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|53.95214|9.01215|AnMas Magazin|Mo-Fr 10:00-13:00,15:00-19:00; Sa 10:00-18:00
+M|53.95275|9.15700|Nahkauf|Mo-Sa 06:00-20:00; PH off
+M|53.95621|9.00662|Aldi|Mo-Sa 07:00-20:00; PH off
+M|53.98829|9.11166|REWE|Mo-Sa 07:00-22:00; PH off
+M|53.98890|9.11141|Aldi|Mo-Sa 07:00-20:00; PH off
+M|53.99343|9.11956|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+T|53.90634|9.01862||
+T|53.95299|9.00808||Mo-Th 07:00-15:30;Fr 07:00-11:30;PH off
+T|53.95349|9.01077||Mo-Th 07:00-15:30;Fr 07:00-11:30;PH off
+T|53.98558|9.11331||
+T|53.98847|9.11182||Mo-Sa 07:00-22:00; PH off
+T|53.98980|9.11715||

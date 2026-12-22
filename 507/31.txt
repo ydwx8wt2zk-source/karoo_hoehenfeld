@@ -1,0 +1,99 @@
+B|50.71797|6.25765|Landbäckerei Berzborn|
+B|50.71868|6.39464|Karduck|
+B|50.71987|6.39307|Bäckerei Kleins|
+B|50.73048|6.21499|Nobis|Mo-Sa 07:00-20:00; Su 07:00-11:00
+B|50.73117|6.21782|Moss|Mo-Fr 06:00-18:00; Sa 06:00-14:00; Su 07:30-16:00
+B|50.73167|6.21314|Heidbüchel|Mo,Tu 06:00-13:00,15:00-18:00; We-Fr 06:00-18:00; Sa 06:00-16:00; Su 08:00-11:00
+B|50.73237|6.21294|Landbäckerei & Café Berzborn|Mo-Sa 06:30-12:00; Su 07:30-11:00
+B|50.75575|6.21571|Nobis|Mo-Fr 06:00-18:00; Sa 06:00-14:00; Su 07:00-12:00
+B|50.75787|6.27511|Moss|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:30-11:30
+B|50.75840|6.21520|Tempelmann|
+B|50.76319|6.28517|Leo|
+B|50.76631|6.23266|Cafe Weber|
+B|50.77079|6.29622|Fuchs|
+B|50.77112|6.22818|Café Sahneschnitte|Mo-Fr 08:00-17:30; Sa 08:00-13:30; Su 13:00-17:00
+B|50.77150|6.22740|Bäckerei und Café Prishtina|Mo-Su 06:00-21:00, Su 08:00-21:00
+B|50.77432|6.22486|Moss|Mo-Fr 05:30-18:30; Sa 06:00-14:00; Su 08:00-13:00
+B|50.78103|6.23649|Moss|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:30-12:00
+B|50.78571|6.20928|Moss|
+C|50.73147|6.21311|Eiscafé Heidbüchel|Mo-Fr 14:00-19:00; Sa 13:00-19:00; Su 12:00-19:00
+C|50.75543|6.21678|Eiscafe Il Gelatone|
+C|50.75701|6.21596|Gelateria Da Melina|
+C|50.75740|6.27545|Eiscafé Liva|
+C|50.76434|6.31185|Auenland Farm|"Nach Vereinbarung"
+C|50.76514|6.27064|Konditorei Madame Gâteaux|
+C|50.76527|6.23247|„Schanghai des Südens“|
+C|50.76602|6.32731|op de Hött - Wehebacher Hof|We-Fr 13:00-20:00
+C|50.76603|6.23152|Krone|
+C|50.76721|6.23125|Nicole's Dinner / Bistro & Catering|Mo off; Tu off; We-Fr 10:00-17:00; Sa off; Su off
+C|50.76993|6.22991|Eiscafé Rovere|
+C|50.77002|6.22976|Eiscafé „ECK“|
+C|50.77578|6.22466|Konditorei Balim|
+C|50.78573|6.20931||
+C|50.78628|6.21026|Eis Taxi Stolberg|Tu-Su 11:30-21:00
+F|50.70420|6.35906|Ehrenfriedhof Hürtgen|
+F|50.70930|6.37930|Friedhof Hürtgen|
+F|50.71282|6.20012||
+F|50.71372|6.21341|Friedhof Venwegen|
+F|50.71824|6.25395|Katholischer Friedhof Zweifall|
+F|50.72021|6.25519|Evangelischer Friedhof Zweifall|
+F|50.72678|6.21597|Friedhof Stolberg - Breinig|
+F|50.73056|6.22042|Alter Friedhof|
+F|50.73295|6.39411|Friedhof Großhau|
+F|50.73695|6.20407|Friedhof Stolberg - Dorff|
+F|50.74258|6.26163|Friedhof Stolberg - Vicht|
+F|50.74296|6.26300||
+F|50.75075|6.21192|Friedhof Stolberg - Büsbach|
+F|50.75636|6.28176|Friedhof|
+F|50.75663|6.27967|Friedhof|
+F|50.76576|6.23454|Kupfermeisterfriedhof|
+F|50.76840|6.21136|Stolberg Münsterbusch Friedhof|
+F|50.77053|6.32317|Friedhof Schevenhütte|
+F|50.77084|6.23822|Jüdischer Friedhof|
+F|50.77353|6.29873|Friedhof Gressenich|
+F|50.77375|6.23433|Friedhof Bergstraße|
+F|50.77417|6.29840|Friedhof Gressenich|
+F|50.77960|6.24164||
+F|50.77987|6.20313||
+F|50.78047|6.20444|Friedhof Atsch|
+F|50.78282|6.28737||
+F|50.78331|6.39739|Friedwald Meroder Wald|
+F|50.78889|6.38235|Ehrenfriedhof Marienbildchen, Meroder Wald|
+F|50.78894|6.32528|Heistern|
+F|50.79010|6.33542|Friedhof Wenau|
+F|50.79267|6.28316|Friedhof Hastenrath|
+M|50.71876|6.39440|Aldi Süd|
+M|50.71907|6.39397|Lidl|
+M|50.71992|6.39336|REWE|
+M|50.73035|6.21015|Penny|Mo-Sa 08:00-21:00
+M|50.73050|6.21537|REWE|Mo-Sa 07:00-22:00
+M|50.74355|6.26316|Vichter Dorfladen und Cafe|Mo-Sa 07:00-19:00; Su 08:00-11:00
+M|50.75647|6.21568|Nahkauf|Mo-Sa 08:00-19:00; Su,PH off
+M|50.76052|6.28061|Obst u. Gemüse|
+M|50.76311|6.28458|Aldi Süd|Mo-Th 08:00-20:00; Fr,Sa 08:00-21:00; Su,PH off
+M|50.76339|6.28502|Rewe|Mo-Sa 07:00-22:00
+M|50.76361|6.23094|Kaufland|Mo-Sa 07:00-22:00; Su,PH off
+M|50.76679|6.21962|Lidl|Mo-Sa 08:00-20:00; Su,PH off
+M|50.76933|6.21589|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|50.77066|6.29621|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.77087|6.22570||
+M|50.77153|6.21372|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|50.77281|6.21240|E-Center|Mo-Sa 07:00-21:00
+M|50.77320|6.22625||
+M|50.77475|6.24630|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|50.77709|6.22202|Huzur|
+M|50.77739|6.22349|GÜVEN Market Stolberg|Mo-Sa 08:00-19:00
+M|50.78226|6.22056|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|50.78267|6.22054|Lidl|Mo-Sa 09:00-21:00
+M|50.78503|6.23573|Edeka|Mo-Sa 08:00-21:00
+M|50.78568|6.21542|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|50.78599|6.21602|EDEKA|Mo-Sa 07:00-21:00; Su,PH off
+M|50.79506|6.23081|Norma|Mo-Sa 08:00-20:00; Su,PH off
+M|50.79509|6.23235|Rewe|Mo-Sa 07:00-22:00; Su,PH off
+M|50.79991|6.28176|Rewe|Mo-Sa 07:00-22:00
+T|50.70513|6.35965||
+T|50.70564|6.36367||
+T|50.70773|6.39776||
+T|50.75527|6.33769||
+T|50.79475|6.21857||
+W|50.75739|6.27684||

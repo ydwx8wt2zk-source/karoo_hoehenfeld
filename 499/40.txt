@@ -1,0 +1,133 @@
+B|49.90390|8.06678|Doll|Sa 07:00-11:30
+B|49.91056|8.12910|Die Lohners|
+B|49.91092|8.12817|Lüning|Mo-Sa 06:00-18:00; Su 07:00-11:00
+B|49.92806|8.15000|Werner's|Mo-Sa 06:00-19:00; Su,PH 07:00-11:00
+B|49.94314|8.19079|Die Lohner’s|Mo-Sa 08:00-20:00
+B|49.95687|8.01587|Werners Backstube|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su,PH 07:00-11:00
+B|49.95941|8.19942|Werner's Backstube|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-11:00
+B|49.96301|8.05697|Bäckerei Finkenauer|Mo,Su off; Tu,Fr 06:00-13:00,14:30-18:00; We 06:00-14:00; Th 06:00-15:00; Sa 06:00-13:00
+B|49.97324|8.03618|Bäckerei Grünewald|Mo-Sa 06:00-18:00; Su 07:30-10:30
+B|49.97479|8.05630|MetzBäck Werners Backstube|Mo-Fr 06:00-17:00; Sa 06:00-13:00; Su 07:00-11:00
+B|49.97524|8.05485|Backhaus Lüning|Mo-Sa 07:00-22:00
+B|49.98074|8.02792|Werner's Backstube|Mo-Fr 07:00-18:30; Sa 07:00-18:00
+B|49.98156|8.02999||
+B|49.98231|8.16767|Schäfer Dein Bäcker|Mo-Fr 06:00-19:00; Sa 06:00-18:00; Su 07:00-17:00
+B|49.98268|8.07551|Backhaus Lüning|Mo-Fr 07:00-20:00; Sa 07:00-17:00; Su 08:00-11:00
+B|49.98388|8.17680|Werners Backstube|Mo-Fr 06:00-18:30; Sa 06:00-13:00; Su 07:00-11:00
+B|49.98603|8.17490|Werners Backstube|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-11:00
+B|49.98762|8.17697|Bäckerei Pfaff|Mo-Fr 06:30-13:00,14:00-18:00; Sa 06:30-13:00
+B|49.98983|8.02449|Soonwald Bäckerei Grünewald|
+B|49.99263|8.00121|Bäcker Dries|Mo-Sa 06:30-20:00; Su 07:30-11:00
+B|49.99503|8.11331|Bäckerei Mario Berg|Mo-Fr 06:00-18:30; Sa 06:00-13:30; Su 07:00-13:00
+B|49.99786|8.00908||Mo-Sa 08:00-21:00; Su 08:00-11:00
+B|49.99789|8.00621|Bäckerei Aulmann|Mo-Fr 06:30-18:00, Sa 06:30-17:00, Su 07:30-12:00
+C|49.90385|8.06655|Dalleslädche|Fr-Su 07:30-10:00, Tu 15:00-20:00, We-Su 15:00-22:00; Mo off
+C|49.91441|8.12446|Eisdiele fior di Gelato|Mo-Su 11:00-22:00
+C|49.91831|8.12526|Café Ma|Mo-Su 08:30-18:30; Sa off
+C|49.95683|8.01595|Pastis - Café & Bistro|Mo,We-Su 09:00-17:00; Tu off; "gelegentlich auch während der Öffnungszeit geschlossen"
+C|49.95696|8.01556|Eiscafe Napolitano|Mo off; Tu-Su 11:00+
+C|49.95855|8.03506|Brauser's Bergschänke|Sa 15:00-20:00; Su 14:00-20:00 "Pause: Fastnacht, Pfingsten, 1. Rotweinfest-Wochenende, Mitte November bis Ende Dezember"
+C|49.95905|8.01262|Werners Backstube|Mo-Fr 06:00-18:30; Sa 06:00-17:00; Su 08:00-17:00
+C|49.95944|8.19951|Eiscafé Cortina|
+C|49.95966|8.01482|Eisbar Maxim|
+C|49.96418|8.06030|La Gondola|
+C|49.97339|8.05524|Eiscafe Napolitano|
+C|49.97395|8.15263|Mainzer Kaffeemanufaktur|Mo-Fr 10:00-18:00
+C|49.97509|8.05471|Purer Genuss|Mo-Fr 09:00-19:00; Sa 09:00-18:00
+C|49.97517|8.05373|Teekännchen|Mo-Fr 10:00-18:00; Sa 09:00-14:00
+C|49.97554|8.05398|EisCafé La Gondola|Mo-Fr 10:00-17:00
+C|49.97617|8.05856|Café DIA|
+C|49.97627|8.07043|Kunst statt Kuchen|Tu,Th,Fr,Su 14:00-17:00
+C|49.97651|8.07139|Museumscafe|
+C|49.97693|8.07106|Kunstforum Ingelheim|
+C|49.97860|8.05449|Backhaus Lüning|Mo-Fr 06:00-17:00; Sa 06:00-17:00; Su 07:00-17:00
+C|49.98582|8.17489|Vadirito|Apr-Sep: Mo-Su 12:00-19:00
+C|49.99020|8.02429|vadirito|
+C|49.99161|8.02339|Café Rose|
+C|49.99481|8.11314|AWO Cafeteria|Fr 17:00-22:00
+C|49.99557|8.17683|Cool Rolls|
+C|49.99658|8.11906|Gelato Eissalon|
+F|49.90251|8.06393|Friedhof Engelstadt|
+F|49.91029|8.13684|Friedhof Stadecken|
+F|49.91036|8.19916||
+F|49.91601|8.04573|Friedhof Nieder-Hilbersheim|
+F|49.91907|8.12188|Friedhof Elsheim|
+F|49.92345|8.07897|Friedhof Bubenheim|
+F|49.93160|8.03200|Friedhof Appenheim|
+F|49.93229|8.15305||
+F|49.93322|8.09547|Friedhof Schwabenheim|
+F|49.93328|8.15715|Friedhof Essenheim|
+F|49.93805|8.03237|Jüdischer Friedhof (Appenheim)|
+F|49.93881|8.19019|Friedhof Ober-Olm|
+F|49.94054|8.18678|Jüdischer Friedhof|
+F|49.94166|8.06788|Judenfriedhof|
+F|49.94250|8.08484|Friedhof Großwinternheim|
+F|49.95592|8.02090|Friedhof Gau-Algesheim|
+F|49.95593|8.01633||
+F|49.96430|8.02612|Jüdischer Friedhof Gau-Algesheim|
+F|49.96849|8.06452|Friedhof Ober-Ingelheim|
+F|49.97119|8.05820|jüdischer Friedhof|
+F|49.97431|8.06159|Friedhof Nieder-Ingelheim|
+F|49.97694|8.18940|Friedhof Mainz-Drais|
+F|49.97730|8.07148|Jüdischer Friedhof|
+F|49.97895|8.12371|Friedhof Wackernheim|
+F|49.97988|8.18827|Bezirksfriedhof Mainz-West|
+F|49.98898|8.16647|Friedhof Finthen|
+F|49.99194|8.03190|Friedhof Frei-Weinheim|
+F|49.99416|8.10057||
+F|49.99656|8.12403||
+F|49.99766|8.11295|Friedhof Heidesheim|
+F|49.99955|8.00828|Friedhof Winkel|
+M|49.90807|8.19876|REWE|Mo-Sa 07:00-22:00
+M|49.91041|8.12932|REWE|Mo-Sa 08:00-21:00
+M|49.91301|8.17660|ALDI Süd|Mo-Sa 08:00-20:00; PH off
+M|49.91335|8.17829|Lidl|Mo-Sa 07:00-21:00; Su off; PH off
+M|49.91341|8.17905|Edeka Lich|Mo-Sa 08:00-22:00
+M|49.91520|8.04362|Kathrins Dorfladen und Cafe|Mo,We-Sa 06:30-12:00; Tu 06:30-17:00; Su,PH off
+M|49.92431|8.09239|PENNY|Mo-Sa 07:30-20:00
+M|49.92829|8.15013|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|49.94295|8.19053|REWE|Mo-Sa 08:00-22:00; PH closed
+M|49.94365|8.19101|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|49.95574|8.01664|Weltladen Haus Bernardin|Tu-Fr 16:00-18:00; We off; Su 11:00-12:00
+M|49.95967|8.19975|Lerchenberger Obst- & Gemüselädchen|Tu-Fr 08:30-18:00; Sa 08:00-12:30
+M|49.96004|8.01417|Regine‘s Biomarkt|Mo-Fr 09:00-12:30,14:30-18:00; Sa 09:00-13:00; Su off
+M|49.96335|8.01353|EDEKA aktiv markt|Mo-Fr 08:00-21:00; PH off
+M|49.96360|8.01430|PENNY|Mo-Sa 07:30-20:00
+M|49.96442|8.05992|Obst Und Gemüseladen|Mo-Sa 09:00-12:00 open "service" // Mo-Sa 06:00-22:00; PH off
+M|49.97064|8.02294|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.97210|8.18891|Edeka|Mo-Sa 08:00-21:00; Su,PH off
+M|49.97313|8.05569|Edeka|
+M|49.97341|8.03673|Lidl|Mo-Sa 07:00-22:00; PH off
+M|49.97509|8.12182|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.97540|8.05492|REWE|Mo-Sa 07:00-22:00
+M|49.97576|8.06617|Natürlich|Mo-Fr 08:00-19:00; Sa 08:00-16:00
+M|49.97884|8.05530|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.97915|8.05418|Aral Rewe to go|Mo-Su,PH 00:00-23:59
+M|49.98124|8.02942|Denns BioMarkt|Mo-Sa 08:00-20:00; Su, PH off
+M|49.98149|8.02919|Kaufland|
+M|49.98275|8.07565|REWE|Mo-Sa 07:00-22:00
+M|49.98410|8.17687|Penny|Mo-Sa 08:00-21:00
+M|49.98497|8.17550|Rewe|Mo-Sa 08:00-21:30
+M|49.98665|8.18209|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.98761|8.02804|PENNY|
+M|49.98824|8.02164|Norma|Mo-Sa 08:00-20:00
+M|49.99273|8.00110|REWE|Mo-Sa 07:00-22:00; PH off
+M|49.99417|8.18437|EDEKA Engelhard|Mo-Sa 08:00-21:00
+M|49.99532|8.11598|Weltladen am Brunnen|We,Sa 09:30-12:30; Fr 15:00-18:00
+M|49.99803|8.00897|EDEKA Haller|Mo-Sa 07:00-21:00; PH off
+M|49.99884|8.17766|Aldi Süd|Mo-Sa 08:00-21:00; Su,PH off
+T|49.90639|8.19302||
+T|49.93155|8.15618||
+T|49.95630|8.01600||
+T|49.95779|8.01781||
+T|49.96130|8.01622||24/7
+T|49.96832|8.06358||
+T|49.97345|8.05510||
+T|49.97877|8.07184||
+T|49.98418|8.05685||
+T|49.98537|8.17278||
+T|49.99190|8.02283||
+T|49.99803|8.11354||
+W|49.90401|8.14624||
+W|49.97397|8.05358||
+W|49.97565|8.05674||

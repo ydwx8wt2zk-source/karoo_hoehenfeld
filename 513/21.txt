@@ -1,0 +1,70 @@
+B|51.32948|4.36903|Bakkerij Cannaerts|Mo-Th 05:00-18:00; Fr off; Sa 06:30-17:00; Su 07:00-17:00
+B|51.33154|4.36436|Manus|Tu-Fr 06:30-18:00; Sa-Su,PH 07:00-18:00; Mo off
+B|51.33248|4.36761|Van Kampen - Gabriëls|We-Su 08:00-19:00; Mo,Tu off
+B|51.34513|4.31917|La Casa De Schutter|Tu-Su 07:00-14:00 open "bakkerij" // Tu-Fr 17:00-21:00 // Sa,Su 15:00-22:00 open "pizza, pasta"; Mo off
+B|51.34571|4.32143|Roxanne Brood & Banket|Mo,Tu,Fr 05:00-16:00; We,Sa,Su 05:00-13:00; Th off
+B|51.35348|4.39643|De Schutter|Mo,Tu,Fr 07:00-13:30,13:30-18:00; Th 07:00-14:00; Sa 07:00-17:00; Su,PH 07:00-14:00; We off
+B|51.35551|4.39515|Bakkerij Wouters|Mo off; Tu-Fr 07:00-17:00; Sa 07:00-14:00; Su 07:00-13:00
+B|51.35906|4.31728|'t Brood Huys|Mo-Fr 07:00-18:00; Sa 07:00-15:00; Su, PH 07:00-14:00; Tu off
+B|51.35988|4.30952|De Schutter|Tu-Fr 07:00-14:00; Mo,Sa,Su,PH off
+B|51.39148|4.33720|Wilbrink|Mo,We,Fr 08:00-16:30; Tu,Th 08:00-13:00; Sa 07:30-15:00; Su off
+C|51.30463|4.28973|Marktje 7|Jun-Sep Fr-Su 13:00-18:00; Oct-May off
+C|51.30474|4.28999|'t Pleintje|Mo,Tu off; We-Su 10:00-22:00
+C|51.30848|4.26805|de Spuikom|
+C|51.31083|4.26570|Doel 5|Su,Mo; Tu-Sa off
+C|51.31220|4.26403|de Doolen|Su 14:00-18:00
+C|51.33253|4.36574|Bakkerij Wouters|Mo,We-Fr 06:30-17:00; Tu,Su,PH 07:00-15:00; Sa 07:00-17:00
+C|51.33593|4.36760|Sportcafé De Chalet|Mo-We,Fr-Su 10:00-22:00+, Th 17:00-22:00+; Oct 01-Mar 31 Th off
+C|51.33961|4.38166|De Neus|Mo,Th-Su 10:00-22:00; Tu,We off; Jan 1 off
+C|51.34074|4.38497|Kabberdoes|Mo,Tu off; We-Su 11:00-23:00
+C|51.34542|4.31958|Celle's ontbijt & lunch|Mo-Fr 08:00-15:30; Sa,Su off
+C|51.35004|4.39872|E-Voilà|Mo-Fr 06:30-14:00; Sa 09:00-14:00; Su,PH off
+C|51.35062|4.31283|Eetcafé De Molen|Mo,Tu off; We-Sa 11:00-23:00; Su 09:30-22:00
+C|51.35411|4.38622|'t Koetshuis|Mo,Tu,Th-Su 10:00-22:00; We off
+C|51.35591|4.39445|Café Restaurant Grenszicht|
+C|51.35648|4.39414|Café De Roskam|
+C|51.35749|4.39386|Mientjes ijs, thee & zoet|
+C|51.35988|4.30962|De Zandwich Bar|Mo,Tu,Th,Fr 07:00-14:00; Sa 07:00-13:00; We,Su,PH off
+C|51.39559|4.32750|Cafetaria 't Ossekopke|
+C|51.39567|4.32906|Boulevard|Tu off, Mo 13:00-01:00, We-Sa 11:00-01:00, Su 11:00-22:00
+F|51.30253|4.39589|Kerkhof Hoevenen|sunrise-sunset
+F|51.30994|4.26244|Begraafplaats Doel O.L.V.-Hemelvaartkerk|
+F|51.32564|4.21484||
+F|51.33924|4.39040|Begraafplaats Stabroek|sunrise-sunset
+F|51.34060|4.31549|Kerkhof Berendrecht|Mar Su[-1]-Oct Su[-1] Mo-Su 08:00-20:00; Oct Su[-1]-Mar Su[-1] Mo-Su 08:00-17:30
+F|51.35186|4.39567|Begraafplaats Putte-Stabroek|
+F|51.36000|4.30735|Kerkhof Zandvliet|
+F|51.36517|4.38706||
+F|51.36536|4.38888||
+F|51.37200|4.38862|Joodse begraafplaats Shomre Hadass|
+F|51.37562|4.38557|Joodse begraafplaats Frechie stichting|
+F|51.37618|4.38946|Joodse begraafplaats Machsike Hadass|
+F|51.39411|4.32676||
+M|51.32921|4.36351|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00; Su off
+M|51.32977|4.36497|Albert Heijn|Mo 12:30-20:00; Tu-Sa 08:00-20:00; Su 08:00-12:30
+M|51.33295|4.36208|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00; PH off
+M|51.33351|4.36909|Oxfam Wereldwinkel|Mo-We,Fr 09:30-12:30, Tu,We 14:00-17:00, Fr 14:00-17:30; Th 18:00-20:00; Sa 10:00-16:00; Su off
+M|51.33498|4.37425|Aldi|Mo-Sa 08:30-19:00; Su off; PH off
+M|51.34722|4.32948|Carrefour Market|Mo 12:00-20:00;Tu-Sa 08:00-20:00;Su 08:00-12:00
+M|51.34861|4.39973|AD Delhaize|
+M|51.35104|4.32873|Polder Deli|Tu-Th,Sa,Su 07:00-17:30; Mo,Fr off
+M|51.35333|4.39651|Nachtwinkel|
+M|51.35607|4.39384|Albert Heijn|Mo-Sa 08:00-20:00; Fr 08:00-19:00; Su 09:00-18:00
+M|51.35836|4.39318|Jumbo|Mo-Sa 08:00-21:00; Su 08:00-20:00
+M|51.35885|4.31575|Proxy Delhaize Zandvliet|Mo-Fr 08:30-19:00; Sa 08:30-18:00; Su off; PH off
+M|51.39374|4.32947|Krówka XL|Mo-Sa 09:00-21:00; Su 10:00-20:00
+M|51.39532|4.32843|PLUS Suijkerbuijk|Mo-Fr 08:00-20:00; Sa 08:00-18:00; Su 10:00-18:00
+T|51.31323|4.39484||
+T|51.33182|4.36833||
+T|51.33483|4.36937||
+T|51.34055|4.31565||
+T|51.34154|4.28496||
+T|51.35669|4.25601||
+T|51.35706|4.25694||
+T|51.38292|4.33658||
+W|51.30415|4.28936||
+W|51.32434|4.34728||
+W|51.34122|4.35022||
+W|51.34596|4.32347||
+W|51.34733|4.33115||
+W|51.35676|4.31765||

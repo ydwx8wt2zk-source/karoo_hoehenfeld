@@ -1,0 +1,99 @@
+B|50.33554|4.52903|Boulangerie-pâtisserie du Moulin|Tu-Su 06:30-18:00
+B|50.33676|4.52776|Gourmandise de la Halle|Th-Tu 07:00-18:00
+B|50.33736|4.52773|Sandwicherie du Perron|Mo-Fr 07:30-08:30, 11:30-13:00
+B|50.35306|4.41339|Le Fournil|
+B|50.35601|4.41513|Ma Campagne|
+B|50.37841|4.46640|Schamp|
+B|50.38467|4.46503|Boulangerie Louise|
+B|50.38833|4.40403|Vandamme|
+B|50.38842|4.43508|Richard|
+B|50.38850|4.43447|Boulangerie Louise|
+B|50.38871|4.40454|Le pain d'autrefois|Tu-Sa 07:00-18:00;Su 07:00-13:00;Mo off
+B|50.38905|4.40509|Schamp|
+B|50.39006|4.40749|Leonet|
+B|50.39653|4.44409|Panzarella|Mo 06:30-18:00; Tu off; We-Su 06:30-18:00
+B|50.39688|4.44449|Aux Délices de Marcinelle|Mo-Fr 06:00-20:00; Sa-Su 07:00-20:00
+B|50.39991|4.44804|Schamp|
+C|50.30873|4.54264|Taverne Saint-Oger|10:30-01:00
+C|50.33655|4.52817|Dolcy|
+C|50.33722|4.52618|Chez Cabu|Mo-Su 10:00-00:00
+C|50.33733|4.52629|En face|
+C|50.34365|4.48632|Thé ou café Brunardi|Mo-Sa 09:30-18:00
+C|50.35238|4.41225|Tonton Charles|
+C|50.38132|4.44418||
+C|50.38782|4.40599|Café du Musée|Tu-Fr 09:00-16:45; Sa-Su 10:00-17:45
+C|50.38815|4.40363|Café des Sports|
+C|50.38847|4.43324|Cafétaria du XII|
+C|50.39068|4.40537|Cercle Saint-Paul|
+C|50.39197|4.41028|Taverne de l'étoile|
+C|50.39217|4.46788|Le Bergerac|
+C|50.39385|4.44112|Le Garda|
+C|50.39399|4.44127|Le Mascaux Café|
+C|50.39616|4.44372|L'hotel de ville|Mo-Tu 10:00-21:00; Fr-Su 10:00-23:00
+C|50.39865|4.44603|Pin's Taverne|
+C|50.39876|4.44655|Le Postillon|
+C|50.39963|4.44712|La Lanterne|
+C|50.39979|4.44731|Café 44|Mo-Su 09:00-02:00
+C|50.39987|4.44820|Le Pittsburg Café|Mo-Su 09:00-01:00
+F|50.30940|4.50142||
+F|50.31139|4.53977||
+F|50.32320|4.54116||
+F|50.32629|4.44531|Cimetière de Nalinnes-Centre|
+F|50.32974|4.57451||
+F|50.33071|4.40186|Cimetière de Beignée|
+F|50.33429|4.51852|Nouveau cimetière|
+F|50.33783|4.52636|Vieu cimetière|24/7
+F|50.33997|4.49495||
+F|50.34748|4.44129||
+F|50.35307|4.51328||
+F|50.35413|4.41457|Cimetière de Jamioulx|
+F|50.35502|4.55169||
+F|50.35800|4.57889||
+F|50.35819|4.52351|Cimetière de Acoz|24/7
+F|50.35850|4.52308||
+F|50.37572|4.47328||
+F|50.37741|4.59895||
+F|50.37747|4.44258|Marcinelle New Communal Cemetery, Commonwealth Plot|
+F|50.37750|4.44315|Cimetière de Marcinelle|
+F|50.38312|4.41047|Cimetière de Mont-sur-Marchienne|
+F|50.38544|4.47957|Cimetière de Couillet-Fiestaux|
+F|50.38695|4.46935|Cimetière de Couillet-Centre|
+F|50.38809|4.57839||
+F|50.38901|4.51027||
+F|50.39858|4.47689|Cimetière de Montignies - Centre|
+M|50.32813|4.47702|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.33491|4.52974|Proxy Delhaize Gerpinnes|Mo-Su 07:30-20:00
+M|50.34014|4.49056|Chez Oli et Marie - Sandwicherie|
+M|50.34426|4.47411|Lidl|
+M|50.34465|4.47236|Intermarché Super|Mo-Su 08:00-20:00
+M|50.35152|4.50823|Le Joncret|
+M|50.35378|4.41249|Jamioulx Express|
+M|50.35381|4.57764|Alimentation générale Gougnies|
+M|50.36573|4.50596||Mo-Fr 08:00-19:00
+M|50.38017|4.42578||
+M|50.38045|4.48329|Big up Corner|
+M|50.38046|4.42644|Carrefour Market|
+M|50.38211|4.47162|Toldi alimentation|Mo-Su 09:00-20:00
+M|50.38430|4.46532|Intermarché Super|
+M|50.38753|4.43231|La Vie Claire|Mo-Sa 09:00-19:00; Su 09:00-12:00
+M|50.38821|4.43494|Night & Day Presse|
+M|50.38833|4.43272|Spar|Mo 13:00-20:00; Tu-Sa 08:00-20:00; Su 08:00-13:00
+M|50.38858|4.43430|Les délicesesToscane|
+M|50.38890|4.40539|Louis Delhaize|
+M|50.38927|4.43522||
+M|50.39182|4.41275|Carrefour Market|
+M|50.39188|4.43837|Lukoil|Mo-Fr 06:00-20:30; Sa 07:00-20:00; Su 08:00-20:00
+M|50.39228|4.41231|Trafic|
+M|50.39239|4.41254||
+M|50.39328|4.43907|ALDI Marcinelle|
+M|50.39347|4.45854|Lidl|
+M|50.39538|4.45742|Bio-Planet|Mo-Th,Sa 09:00-19:30; Fr 09:00-20:00
+M|50.39542|4.45572|Carolo Store|Tu-Fr 10:00-19:00; Sa 09:00-18:00
+M|50.39574|4.45674|ALDI|Mo-Sa 08:30-19:00
+M|50.39715|4.52186|Lidl|
+M|50.39779|4.45288|Delhaize|
+M|50.39786|4.44706|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.39824|4.52022|AD Delhaize|
+M|50.39937|4.53511|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+T|50.36099|4.53437||
+T|50.38128|4.44415||

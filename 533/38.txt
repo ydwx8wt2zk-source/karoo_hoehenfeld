@@ -1,0 +1,36 @@
+B|53.30411|7.74329|Hoppmann Bäckerei Stammhaus|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su 08:00-11:00
+B|53.30436|7.74718|Bäckerei Ripken im Combi|
+B|53.30511|7.74930|Bio Bäckerei|
+B|53.30557|7.75313|Hoppmann Bäckerei|
+B|53.31315|7.74785|Bäckerei Hoppmann KG|
+B|53.32588|7.64119|Klosterbäckerei Ludwig Ackermann|
+B|53.34269|7.60702||"Nach Vereinbarung"
+B|53.35100|7.79966|Bäckerei Behmann|
+B|53.39511|7.70494|de Beer|
+C|53.33664|7.76689|Bauernhofcafé Ostendorf|
+C|53.36591|7.61821|Bahnhof Strackholt 1900|Mo-We off; Th-Fr 13:30-19:00; Sa-Su 10:00-19:00
+F|53.30261|7.75348||
+F|53.30557|7.75139|Friedhof Remels|
+F|53.30977|7.66039|Friedhof Schwerinsdorf|
+F|53.32794|7.62407|Friedhof Neuemoor|
+F|53.32893|7.66229||
+F|53.34244|7.76038|Friedhof Neudorf|
+F|53.34399|7.69872|Friedhof Neufirrel|
+F|53.34698|7.79000||
+F|53.34985|7.60894||
+F|53.35251|7.67726|Friedhof Fiebing|
+F|53.36347|7.67849|Friedhof Zwischenbergen|
+F|53.36880|7.64032||
+F|53.37095|7.64020||
+F|53.37397|7.73229|Friedhof Hinrichsfehn|
+F|53.38176|7.60830|Friedhof Spetzerfehn-Untenende|
+F|53.38668|7.69371|Friedhof Voßbarg|
+F|53.39558|7.63808|Friedhof Spetzerfehn-Hauptwieke|
+M|53.30332|7.74624|EDEKA|
+M|53.30417|7.74580|Aldi|Mo-Sa 07:00-20:00
+M|53.30431|7.74745|Combi|Mo-Sa 08:00-21:00
+M|53.30434|7.74829|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|53.30680|7.75419|Lidl|Mo-Sa 07:00-21:00
+M|53.36810|7.63859|Dorfladen Strackholt|Mo,Tu,Th,Fr 07:00-13:00,15:00-18:00; We,Sa 07:00-13:00
+M|53.38139|7.73036|De Hinrichsfentjer Dörploden|
+T|53.30903|7.78934||

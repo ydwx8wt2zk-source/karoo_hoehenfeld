@@ -1,0 +1,86 @@
+B|50.56653|6.76243|Lennartz|
+B|50.56790|6.76292||
+B|50.59019|6.65421|Bäckerei Schneider|Mo-Sa 07:00-20:00; 07:00-11:00
+B|50.59041|6.65463|Schäfer Dein Bäcker|Mo-Fr 07:00-18:00; Sa 07:00-14:00; Su 08:00-11:00; PH 08:00-11:00
+B|50.59135|6.64968|Bäckerei & Café Hofmann & Hoffmann|Mo-Fr 06:30-18:00; Sa 06:00-12:00; Su 08:00-15:00
+B|50.59321|6.64314|Klein's Backstube|Mo-Sa 07:00-20:00
+B|50.59436|6.79107|Bäckerei Eversheim|
+B|50.59668|6.78485|Klein's Backstube|Mo-Sa 07:00-19:00; Su 07:30-16:30
+C|50.52474|6.60699|Em Höhnerstall|Oct-Apr: We-Fr 14:00-17:30; Oct-Apr: Sa,Su,PH 09:30-17:30; May-Sep: We-Fr 14:00-18:30; May-Sep: Sa,Su,PH 09:30-18:30
+C|50.54432|6.66214|Hauserbachmühle|Mo-Su 10:00-18:00; Tu off; We off
+C|50.54438|6.65941|Café Land-Gebuss|Mar-Sep: Mo off, Tu-Fr 11:00-18:00, Sa-Su 11:00-18:00, PH 11:00-18:00; Oct-Mar: Mo-Tu off, We-Su 11:00-17:00
+C|50.54898|6.72996|Deutsch-Französische Bäckerei-Konditorei|We-Fr 09:00-17:00; Sa 07:00-12:00; Su 08:00-11:00; Mo,Tu off
+C|50.54899|6.72983|Kaffeeterrasse|
+C|50.55225|6.76306|das Eiswerk|Mo-Sa 10:00-19:00, Su 12:00-19:00
+C|50.55328|6.76210|Café & Bar / 4* Boutique Hotel Marielle|Mo,Tu 08:30-12:00; We-Sa 08:30-22:00; Su 08:30-18:00
+C|50.55346|6.76327|Cafesito|Mo-Fr 08:00-18:00; Sa 10:00-17:00; Su off
+C|50.55353|6.76299|Café Erftgold|Tu-Su 10:00-18:30
+C|50.55477|6.76394|Printenhaus Café Portz|Mo 08:00-18:00; Tu-Su 08:00-18:30
+C|50.55586|6.76487|Eismanufaktur Solo Quis|
+C|50.55622|6.76488|Eiscafé Bella Italia|
+C|50.55669|6.76527|Café T|
+C|50.59044|6.65475|Vlora|
+C|50.59051|6.65543|Boutique del Gelato|
+C|50.59115|6.65293|Rathaus-Bistro|Mo off; Tu-Sa 08:30-23:00; Su 09:30-21:30; PH 09:00-21:30 open; Sa 09:00-23:00
+C|50.59145|6.65303|Eiscafé La-Rosá|Nov-Feb closed; Feb-Nov Mo-Su,PH 10:00+
+C|50.59452|6.79166|Kalt und Süß|
+F|50.50901|6.77718|Friedhof Schönau|
+F|50.51100|6.65987||
+F|50.51968|6.73405||
+F|50.52394|6.72505|Gotteswald Nöthen|
+F|50.53135|6.68560||
+F|50.53184|6.74709|Friedhof Kolvenbach|
+F|50.54283|6.65052||
+F|50.54922|6.68468||
+F|50.55009|6.72138|Friedhof Nöthen|
+F|50.55250|6.65797||
+F|50.55261|6.77452|Friedhof Rodert|
+F|50.55432|6.77107|Grabstätte|
+F|50.55693|6.76775|Jüdischer Friedhof|
+F|50.55735|6.61958||
+F|50.55759|6.61842||
+F|50.56148|6.76522|Ehrenfriedhof|
+F|50.56468|6.66711|Vussem|
+F|50.56620|6.69856|Holzheim|
+F|50.57176|6.77501|FriedWald Bad Münstereifel|
+F|50.57203|6.73962|Friedhof Eschweiler|
+F|50.57585|6.77367|Friedhof Hettner|
+F|50.57951|6.67964||
+F|50.58275|6.62212||
+F|50.58296|6.77249|Friedhof Iversheim|
+F|50.59223|6.62676||
+F|50.59338|6.79726|Jüdischer Friedhof|
+F|50.59366|6.66290|Jüdischer Friedhof|
+F|50.59574|6.65716||
+F|50.59749|6.77264|Friedhof Kalkar|
+M|50.50817|6.65951|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|50.54939|6.76286|Aldi Süd|Mo-Sa 08:00-20:00; Su, PH off
+M|50.55755|6.76496|Grass-Natur|
+M|50.56324|6.76288|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.56599|6.76302|ALDI Süd|Mo-Sa 08:00-20:00
+M|50.56613|6.76229|Edeka-Center Thiele|Mo-Sa 08:00-21:00
+M|50.56989|6.76316|Rewe|Mo-Sa 08:00-22:00; PH, Su off
+M|50.58817|6.64724|Aral Store|
+M|50.58876|6.66566|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|50.58903|6.62031|Shell Select|Mo-Fr 04:30-22:30; Sa 07:00-22:30; Su 08:00-22:30
+M|50.58959|6.66655|Netto Marken-Discount|Mo-Sa 07:00-21:00;Su,PH off
+M|50.59013|6.65553|Penny|Mo-Sa 07:00-21:00; PH off
+M|50.59018|6.65414|Rewe André Schäfer|Mo-Sa 07:00-22:00;Su,PH off;Dec 24 07:00-14:00
+M|50.59096|6.66481|Lidl|Mo-Sa 07:00-21:00;Su off; PH off
+M|50.59127|6.65576|Orientalischer Supermarkt|
+M|50.59143|6.65085|Naturkost die Tomate|Mo-Fr 09:00-18:00; Sa-Su off; PH off
+M|50.59152|6.65209|Haferflöckchen unverpackt|Tu,Th 10:00-18:00; We 10:00-14:00; Fr 09:30-18:00; Sa 10:30-12:00
+M|50.59328|6.64282|Rewe Leyla El Hamdani|Mo-Sa 07:00-22:00;Su,PH off
+M|50.59422|6.79145|Frischemarkt Schmitz|Mo-Fr 08:00-12:00,13:45-18:00; Sa 08:00-13:00
+M|50.59654|6.78500|Netto Marken-Discount|Mo-Sa 07:00-21:00
+T|50.54438|6.65948||
+T|50.54438|6.65952||
+T|50.55176|6.76189||
+T|50.55218|6.76365||Mo-Sa 10:00-19:00
+T|50.55442|6.76189||
+T|50.55513|6.76268||
+T|50.55806|6.76491||Mo-Su 08:30-22:00
+T|50.56460|6.66827||
+T|50.57447|6.77692||
+T|50.59079|6.65497||Mo-Fr 07:00-18:30; Sa 08:00-18:30
+T|50.59218|6.72929||

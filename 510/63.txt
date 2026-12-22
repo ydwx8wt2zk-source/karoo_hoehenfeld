@@ -1,0 +1,63 @@
+B|51.01762|12.60457|Bäckerei Reiße|Sa,Mo 06:00-11:00; Th-Fr 06:00-17:00; Su,PH off
+B|51.04598|12.79898|Landbäckerei Dietrich|Mo off; Tu-Sa 07:00-17:00; Su 13:00-17:00
+B|51.04749|12.79992|Bäckerei Stölzel|Mo-Fr 07:00-20:00; Sa 07:00-18:00
+B|51.05156|12.70796|Bäckerei Stölzel|Mo-Sa 07:00-20:00; Su,PH off
+B|51.05383|12.69702|Bäckerei & Konditorei Claus|Mo,Su,PH off; Tu-Fr 06:00-18:00; Sa 05:30-11:30
+B|51.05449|12.69487|Bäckerei Sachse|Mo,Su,PH off; Tu-Fr 06:15-17:30; Sa 05:30-11:30
+B|51.05563|12.70058|Backhaus Hennig|Mo-Fr 07:00-18:00; Sa 07:00-16:00; Su,PH off
+B|51.05650|12.79090|Bäckerei Stölzel|Mo-Sa 06:00-18:00; Su 07:00-18:00
+B|51.05949|12.75808|Bäckerei Wolfgang Saupe|
+C|51.00420|12.60856|Mühlenladen|Sa,Su 11:00-17:00
+C|51.00471|12.77389|Eis Krause|
+C|51.00513|12.77317|Café am Markt|Mo off; Tu-Fr 06:00-17:00; Sa 06:30-10:00,14:00+; Su 14:00+
+C|51.01841|12.60470|Eiscafe "Am Töpferbrunnen"|Tu-Su 13:00-18:00
+C|51.01861|12.60284|Terrassencafé|
+C|51.02467|12.77025|Waldschlösschen|Fr-Tu,PH 13:00-17:00; We,Th off
+C|51.02920|12.79304|Bieserner Aue|Sa-Su
+C|51.04542|12.79278|Blümchen Café|Mo-Fr 11:00-17:00; Sa,Su,PH 11:00-18:00
+C|51.04589|12.79568|Nonchalance|
+C|51.04599|12.79910|Schlosscafé|Mo off; Tu-Sa 07:00-17:00; Su 13:00-17:00
+C|51.04603|12.79961|Mr. Expresso Coffee-Shop|Mo off; Tu 10:00-19:00; We,Th 10:00-19:30; Fr 10:00-22:00; Sa 10:00-19:00; Su 13:00-19:00
+C|51.05302|12.69697|Kaffeehaus Otto|Th,Fr 06:30-17:00; Sa 06:00-11:00; Su 07:30-10:30,13:30-17:00
+C|51.05476|12.69317|Friseur Café Marcus Senf|Mo,Su,PH off; Tu-We 08:00-18:00; Th-Fr 08:00-19:00; Sa 07:30-12:00
+C|51.05602|12.69124|Cafeteria "Am Stadtpark"|Mo-Su 14:00-18:00; Th off; Fr off
+C|51.05789|12.68704||
+F|51.00364|12.67999||
+F|51.00371|12.78083||
+F|51.00564|12.60033||
+F|51.02002|12.60910||
+F|51.02483|12.66764||
+F|51.02545|12.66462||
+F|51.02809|12.73430||
+F|51.03771|12.63958||
+F|51.04877|12.61382||
+F|51.04948|12.70516|Wickershainer Friedhof|
+F|51.05594|12.65006||
+F|51.05702|12.68828|Friedhof Geithain|
+F|51.06287|12.75350||
+F|51.07320|12.62790||
+F|51.08224|12.65285||
+F|51.08719|12.76758||
+F|51.08796|12.68891||
+F|51.08946|12.73508||
+F|51.09981|12.69629||
+M|51.00420|12.77482|Lebensmittelgeschäft Züllmann|
+M|51.01746|12.60372|Tante Enso|24/7 open "mit Tante Enso-Karte"; Mo,Fr open "mit Tante Enso-Karte", 08:00-12:00,15:00-18:00 open "mit Personal"; Tu,Th open "mit Tante Enso-Karte", 08:00-12:00 open "mit Personal"; PH open "mit Tante Enso-Karte"
+M|51.04753|12.79969|EDEKA Bellmann|Mo-Fr 07:00-20:00; Sa 07:00-18:00; Su off; PH off
+M|51.05144|12.70694|Total Station|Mo-Sa 05:00-21:00; Su,PH 06:00-21:00
+M|51.05164|12.70794|Edeka Nagler|Mo-Sa 07:00-20:00; Su,PH off
+M|51.05464|12.70070|Aldi|Mo-Sa 08:00-20:00; PH,Su off
+M|51.05528|12.65325|Hofladen Obstbau Lorenz|
+M|51.05540|12.70067|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|51.05606|12.79169|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|51.05626|12.68256|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|51.05769|12.78557|Aldi|Mo-Sa 08:00-20:00
+M|51.05965|12.69017|Lidl|PH,Su off; Mo-Sa 07:00-20:00
+T|51.00522|12.77095||
+T|51.01695|12.60407||
+T|51.02707|12.77155||
+T|51.04531|12.79199||
+T|51.05409|12.69966||24/7
+T|51.05801|12.69724||
+W|51.00344|12.78154||
+W|51.00478|12.77311||

@@ -1,0 +1,36 @@
+B|50.70198|13.22883|Bäckerei Weber|Sa 06:30-10:00; Tu, Th, Fr 06:30-12:00, 14:00-15:30; We 06:30-12:00
+B|50.70393|13.22565|Bäckerei Morgenstern|Mo-Fr 06:30-17:00; Sa 06:30-11:00
+B|50.70580|13.35011|Bäckerei Rigo Spiegelhauer KG|Mo-Fr 06:30-12:30,14:00-17:00; Sa 06:30-10:30
+B|50.71135|13.22078|Annaberger Backwaren GmbH|
+B|50.75925|13.25609|Uhlich|
+B|50.76352|13.26096|Vogel|Tu-Fr 08:00-12:30,14:30-16:00; Sa 06:30-09:30
+B|50.79703|13.22702|Bäckerei Schneider|Tu-Th 07:00-16:00; Fr 07:00-17:00; Sa 06:30-10:00; Mo,Su,PH off
+B|50.79811|13.23435|Annaberger Backwaren|Mo-Fr 07:00-17:00; Sa 07:00-13:00; Su 07:30-10:00; PH off
+B|50.79871|13.22602|Bäckerei und Konditorei Roscher|Mo-Fr 07:00-19:00; Sa 06:30-18:00; Su,PH off
+B|50.79909|13.22901|Bäckerei Illgen|Mo-Fr 07:00-19:00; Sa 07:00-17:00; Su,PH off
+C|50.70541|13.22388|Café Mauersberger|Mo,Th,Fr 14:00+; Sa,Su 13:00+
+C|50.73815|13.21115|sapana|
+C|50.79921|13.22748|Backstube Karli 2|We-Su 13:00-17:00
+F|50.70208|13.22740||
+F|50.70641|13.21113|Friedhof der Gemeinschaft in Christo Jesu|
+F|50.71730|13.27963||
+F|50.73626|13.21314||
+F|50.73754|13.35751||
+F|50.75381|13.39749||
+F|50.75899|13.25816||
+F|50.76238|13.30579||
+F|50.77822|13.38267|Friedhof Zethau|
+F|50.78435|13.26989||
+F|50.79635|13.31655||
+F|50.79675|13.31756||
+M|50.71140|13.22090|Netto Marken-Discount|Mo-Sa 07:00-20:00;Su,PH off
+M|50.75205|13.39928|Frischemarkt Rudolph|
+M|50.79706|13.31885|Bäckerei Schneider|
+M|50.79833|13.23435|PENNY|Mo-Sa 07:00-20:00; Su,PH off
+M|50.79878|13.22579|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|50.79923|13.22889|EDEKA|Mo-Sa 07:00-20:00; Su,PH off
+T|50.76283|13.21444|DonnerbalKen|
+T|50.76617|13.20470|Scheißhäusl|
+T|50.77634|13.20219||
+T|50.79597|13.23106||
+W|50.76703|13.20468||

@@ -1,0 +1,51 @@
+B|52.50210|7.94954|Wolke|Mo-Fr 08:00-19:00; Sa 07:00-19:00; PH off
+B|52.54036|7.87183|Bäckerei Berens|
+B|52.54129|7.86761|Bäckerei Josef Remke|Mo-Fr 07:00-19:00, Sa 07:00-18:00, Su 07:30-11:00
+B|52.54159|7.87499||
+B|52.54304|7.86860||
+B|52.54481|7.88638|Bäckerei Wolke|Mo-Fr06:00-18:00; Sa 06:00-13:00; Su 07:30-11:00
+B|52.54695|7.95179|Wolke|Mo-Fr 06:00-19:00; Sa 06:00-17:00; Su 07:30-11:00
+B|52.55422|7.94151|Behrens-Meyer|Mo-Sa 06:00-19:00; Su 08:00-11:00
+B|52.55462|7.94318|Bäckerei Overmeyer|
+B|52.55556|7.93486|Anne's Backstube|
+B|52.56533|7.81658|Stehcafé Meyer|Mo,Tu,Th,Fr 06:45-12:30, 14:00-18:00; We 06:45-12:30; Sa 06:00-12:30; Su 08:00-11:00
+B|52.58484|7.82917|Bäckerei Herkenhoff|
+B|52.58909|7.83128|Bäckerei Wolke|
+B|52.59909|7.87069|Wolke|Mo-Sa 06:00-20:00; Su 07:30-11:00
+C|52.54160|7.87445|Belluno|Mo-Su,PH 09:00-19:00
+C|52.54230|7.86998|Eiscafé am Artländer Dom|
+C|52.54392|7.86805|Café-Konditorei Wilke GmbH|
+C|52.55441|7.94856|Café Herkenhoff|Mo-Fr 06:00-18:00; Sa 06:00-12:00; Su 08:00-17:00
+C|52.55544|7.94783|Eiscafe Am Markt|
+C|52.55723|7.90021|Sitter Landcafe|We,Th,Sa,Su 14:00-18:00
+C|52.56874|7.81461|Eggerstübchen|
+F|52.54281|7.87139|Soldatenfriedhof für die Gefallenen des 2.Weltkrieges|
+F|52.54315|7.87397|Friedhof Ankum|
+F|52.55537|7.95059||
+F|52.55934|7.94905||
+F|52.56006|7.95202||
+F|52.56902|7.81060||
+F|52.58985|7.82158||
+F|52.59769|7.86806||
+F|52.59906|7.88175|Katholischer Friedhof Nortrup|
+M|52.50085|7.95295|Die kleine Emma|
+M|52.50208|7.94928|Combi|Mo-Sa 07:00-20:00; PH off
+M|52.54104|7.86658|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|52.54147|7.86123|Aldi|Mo-Sa 07:00-20:00; Su,PH off
+M|52.54160|7.86332|Edeka|
+M|52.54181|7.87008|Domschatten|Mo-Sa 09:00-13:00, Tu-Fr 14:30-18:00,09:00-13:00
+M|52.54333|7.86869|Kalinka|
+M|52.54995|7.94982|Aldi|Mo-Sa 07:00-20:00; Su,PH off
+M|52.55447|7.94162|Combi|Mo-Sa 08:00-22:00; Su,PH off
+M|52.55475|7.94314|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.55545|7.93630|Lidl|Mo-Sa 07:00-20:00
+M|52.55591|7.93507|Kaufland|Mo-Sa 07:00-22:00
+M|52.55597|7.93832|Globo Markt|Mo-Fr 08:00-19:00; Sa 08:00-16:00
+M|52.56696|7.81466|Tante Enso Eggermühlen|
+M|52.58578|7.82903||
+M|52.58905|7.83148|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|52.59923|7.87022|Combi|Mo-Sa 07:00-20:00; Su,PH off
+M|52.59933|7.86824|NP|Mo-Sa 07:00-20:00
+T|52.54241|7.87010||
+T|52.55422|7.94172||
+T|52.55559|7.93534||

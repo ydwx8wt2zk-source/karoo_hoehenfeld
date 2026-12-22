@@ -1,0 +1,67 @@
+B|49.70013|8.33505|Görtz|
+B|49.70228|8.24813|Bäckerei Weber|Mo-Fr 06:30-11:00, Fr 15:00-18:00, Sa 06:30-12:00
+B|49.70332|8.31262|Bäckerei Tempel|
+B|49.70346|8.25559|Görtz|
+B|49.70388|8.32155|Bäckerei Weber|
+B|49.70412|8.32352|Bäcker Görtz|Mo-Fr 05:30-18:00; Sa 05:30-17:00; Su 07:30-17:00
+B|49.72778|8.29139|Bäckerei Tempel|
+B|49.74102|8.24458|Jörg Weber|
+B|49.74304|8.38444|Bäcker Görtz|Mo-Sa 06:30-19:00; Su 07:30-12:00
+B|49.74444|8.22612|Harald Weber|
+B|49.76734|8.34156|Bäckerei Beny|Tu-Fr 06:00-12:30,14:30-18:00; Sa 06:00-12:30; Su 07:30-10:30
+B|49.77270|8.25517|Reuther|
+B|49.77829|8.28193|Bäckerei Mike Beny|Tu-Sa 06:30-12:30
+B|49.78010|8.37472|Bäckerei Reuther|Mo-Fr 06:00-12:00,14:30-18:00; Sa 06:00-12:00; Su 08:30-10:30
+B|49.79693|8.34560|Bäckerei Reuther|Mo-Fr 06:00-12:00,14:30-18:00; Sa 06:00-12:00; Su 08:00-10:30
+C|49.70393|8.32394|Eis Nonno|Mo-Su 11:00-21:00
+C|49.70528|8.32583|Eis-Café Amalfi|Mo-Su 10:00-22:00
+C|49.74327|8.23684|Frau Emmis Nostalgie-Café|We,Th 09:00-13:00; Fr,Sa 09:00-17:00; Su 09:00-18:00
+C|49.76663|8.34129|Bäckerei Reuther|Mo-Fr 06:00-12:30,14:30-18:00; Sa 06:00-12:30; Su 08:00-10:30
+C|49.76678|8.33685|Café Zuckerkuss|Th 14:00-17:30; Fr-Su 09:00-12:00, 14:00-17:30
+C|49.77809|8.37565|Eishorn|
+C|49.79478|8.34719|Café Mai|Mo-Sa 08:30-17:00; Su[1] 15:00-18:00
+F|49.70149|8.31779|Bergfriedhof|
+F|49.70233|8.35326|Friedhof|
+F|49.70860|8.24837|Friedhof Westhofen|
+F|49.71167|8.32014|Alter Judenfriedhof|
+F|49.71911|8.39735||
+F|49.72246|8.23136||
+F|49.72293|8.20025||
+F|49.72488|8.28790|Friedhof|
+F|49.74104|8.24897|Friedhof Heßloch|
+F|49.74194|8.32824|Historischer Friedhof Mettenheim|
+F|49.74231|8.32749||
+F|49.74316|8.22927|Friedhof Dittelsheim|
+F|49.74449|8.25284||
+F|49.75888|8.24366|Friedhof|
+F|49.76321|8.33368||
+F|49.76716|8.35152|Jüdischer Friedhof Alsheim|
+F|49.76737|8.34279||
+F|49.77128|8.34055|Friedhof Alsheim|
+F|49.77222|8.27014|Friedhof Dorn-Dürkheim|
+F|49.77640|8.27729|Friedhof Wintersheim|
+F|49.77656|8.25851|Friedhof Hillesheim|
+F|49.78064|8.33553||
+F|49.78164|8.37145|Friedhof Gimbsheim|
+F|49.78644|8.25783||
+F|49.79429|8.28670|Alter Friedhof|
+F|49.79560|8.29831|Neuer Friedhof|
+F|49.79768|8.25799|Friedhof Dolgesheim|
+M|49.70078|8.33375|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|49.70097|8.33515|Lidl|Mo-Sa 07:00-21:00; Su off; PH off
+M|49.70267|8.25578|PENNY|Mo-Sa 08:00-22:00
+M|49.70325|8.25531|REWE|Mo-Sa 07:00-22:00;PH off
+M|49.70767|8.25155|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.74246|8.38327|Aldi Süd|Mo-Sa 08:00-20:00; PH,Su off
+M|49.74324|8.38453|Rewe|Mo-Sa 07:00-21:00; Su,PH off
+M|49.74383|8.38589|Penny|Mo-Sa 07:30-20:00; Su,PH off
+M|49.76800|8.35107|Creativ-Werkstatt im Turm|
+M|49.76956|8.35117|Lidl|Mo-Sa 07:00-21:00; Su off; PH off
+M|49.77027|8.35107|EDEKA|Mo-Sa 07:00-21:00
+M|49.77256|8.25521|Netto Marken-Discount|Mo-Sa 07:00-20:00
+T|49.70551|8.32573||24/7
+T|49.75735|8.39687||
+T|49.76563|8.34208||
+T|49.77382|8.38549||
+W|49.72669|8.30804|Schwefelquelle|
+W|49.73888|8.31955|Wasserhaus|

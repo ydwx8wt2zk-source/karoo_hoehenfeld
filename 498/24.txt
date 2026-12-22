@@ -1,0 +1,31 @@
+B|49.84155|4.96940|Delogne|Mo-Fr 08:00-12:30,14:00-18:00; We off; Sa 07:30-12:30,14:00-18:00; Su 07:30-12:30
+B|49.86363|4.88497|D. Arnould|
+B|49.88309|4.84155|La Rivière Gourmande|Mo-Tu, Th-Sa 06:00-19:00; Su 06:00-13:00
+C|49.86268|4.92945|Brasserie du Simonis|
+C|49.89701|4.93050|Bison Ranch|
+F|49.80853|4.87331||
+F|49.81252|4.99899||
+F|49.81666|4.89962|Cimetière de la Fosse au Loup|
+F|49.82286|4.87174|Cimetière derrière les Granges|
+F|49.84419|4.97459|Cimetière d'Alle-sur-Semois|
+F|49.85395|4.96172||
+F|49.86184|4.94701|Cimetière de Chairière Grande|
+F|49.86237|4.99497||
+F|49.86459|4.92954|Cimetière - Laforêt|
+F|49.86746|4.88036||
+F|49.86804|4.90024|Cimétière de Membre|
+F|49.86955|4.98388||
+F|49.86960|4.93177|Cimetière sur la Sartelle|
+F|49.88397|4.84421||
+F|49.89259|4.89072|Cimetière d'Hérisson|
+F|49.89759|4.92720|Cimetière d'Orchimont|
+M|49.81413|4.90229|Chez Bernadette|
+M|49.84127|4.96970|Spar|Mo-Sa 08:30-12:30, 13:30-18:30; Su 08:30-12:30
+M|49.86195|4.92865|Épicerie du serpolet|Sa,Su,SH 11:00-22:00
+M|49.86377|4.88531|Delhaize|Tu-Sa 09:00-18:30; Mo 09:00-12:00; Su 09:00-12:00,14:30-18:30; SH Mo 09:00-18:30
+M|49.88359|4.84140|Cocinelle Express|
+T|49.87104|4.93377||
+T|49.87246|4.93322||
+T|49.87322|4.88295||
+W|49.86501|4.90134||
+W|49.86559|4.88640|Robinet|

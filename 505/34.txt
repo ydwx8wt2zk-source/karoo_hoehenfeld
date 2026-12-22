@@ -1,0 +1,29 @@
+B|50.50868|6.97676||
+B|50.54097|6.88192|Schäfer Dein Bäcker|Mo-Fr 06:00-18:30; Sa 06:00-17:00; Su 08:00-16:00
+C|50.50049|6.81998|Wasserscheide|
+C|50.51663|6.98639|nur mut begegnungscafé|Tu-Th 16:00-20:00; Fr 13:00-18:00; Sa 09:00-17:00
+C|50.56416|6.96675|Cafe in der alten Scheune|Tu-Fr 10:00-19:00; Sa-Su 10:00-19:00
+F|50.51034|6.80430||
+F|50.51614|6.86870|Friedhof Effelsberg|
+F|50.51616|6.98594|Friedhof Altenahr|
+F|50.52306|6.89861|Friedhof Kirchsahr|
+F|50.52580|6.94209|Friedhof Krälingen|
+F|50.54032|6.90534|Friedhof Houverath|
+F|50.54169|6.96574|Friedhof Vischel|
+F|50.55354|6.93884|Friedhof Berg|
+F|50.56532|6.96569||
+F|50.58995|6.97199|Jüdischer Friedhof|
+F|50.59394|6.89198||
+F|50.59429|6.93022|Friedhof Irlenbusch|
+F|50.59884|6.99327|Ipplendorfer Friedhof|
+F|50.59958|6.99307|Ipplendorfer Friedhof|
+M|50.51596|6.98654|Jörgs nahkauf Box|24/7
+M|50.54073|6.88213|Norma|Mo-Sa 08:00-20:00
+T|50.51588|6.98932||
+T|50.51778|6.87629||
+T|50.52309|6.88106||Apr 01-Oct 31: Tu-Sa 10:00-17:00; PH off
+T|50.56046|6.96598||
+T|50.58606|6.82985||
+W|50.50497|6.85541||
+W|50.51725|6.99235||
+W|50.58846|6.83125||

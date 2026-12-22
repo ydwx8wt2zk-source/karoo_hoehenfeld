@@ -1,0 +1,83 @@
+B|51.00338|7.58797|Gießelmann|Mo-Sa 07:00-20:00
+B|51.00373|7.57661|PanPan Brotmanufaktur|Mo-Fr 06:00-18:00; Sa 06:30-17:00; Su 07:30-17:00
+B|51.00389|7.57071|Bäckerei Lange|Mo-Fr 05:00-18:00; Sa 05:00-13:00; Su 07:00-11:00
+B|51.02277|7.52816|Bäckerei Kelm|
+B|51.02409|7.55182||
+B|51.02430|7.56547|Dornseifers Café|Mo-Fr 10:00-19:00
+B|51.02498|7.56737|Backwerk|Mo-Fr 06:00-19:30; Sa 06:30-19:30; Su 07:00-18:00
+B|51.02517|7.56500|Landbäckerei Sommer|Mo-Sa 07:00-20:00
+B|51.02579|7.56729|Back Company|Mo-Fr 06:00-19:00; Sa 07:00-19:00; Su 08:00-12:30
+B|51.02626|7.56646|Lange|Mo-Fr 07:00-18:00; Sa 07:30-17:00
+B|51.02717|7.56590|Café - Konditorei Hecker (Die Chocolatiers)|Mo-Sa 09:00-18:00; Su 10:00-18:00
+B|51.02737|7.56457|Sondermann-Brot (EG)|
+B|51.02875|7.56871|Lange|Mo-Fr 06:00-15:00
+B|51.03028|7.57660|Bäckerei Lange|Mo-Fr 07:00-14:00; Sa 07:00-13:30; Su 07:30-13:30
+B|51.04374|7.42530|Schneider's Bäckerei|Mo-Sa 07:00-20:00; Su 08:00-11:00
+B|51.04481|7.42505|Schmidt's Backstübchen|Mo-Fr 06:00-12:30,14:30-18:30; Sa 06:00-13:00; Su 07:00-11:00
+B|51.04556|7.54887|Bäckerei-Konditorei|
+B|51.08030|7.53110|Bäckerei Hesse|
+B|51.08284|7.53091|Schmidt's Backstübchen|Mo-Sa 06:00-18:30; Su 07:00-18:30
+C|51.00312|7.57473|Schneider's Bäckerei|Mo-Sa 07:00-21:30
+C|51.00329|7.59355|Hotel Restaurant Bodden|
+C|51.00569|7.57265|Eiscafè Da Tos|Mo-Sa 10:00-20:00; Su 11:00-20:00
+C|51.01858|7.44151|Café Gießelmann|
+C|51.02321|7.56207|Kaffeebar Gummersbach|Mo-Fr 08:30-15:15
+C|51.02423|7.56524|Pika Boba|
+C|51.02488|7.56530|Eiscafé Martini|
+C|51.02550|7.56754|Martini (Gelato & Caffè)|
+C|51.02557|7.59664|Bäckerei Lange|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-11:00
+C|51.02573|7.56690|Gießelmann (Kaffeerösterei / Bäckerei)|Mo-Fr 08:00-18:00; Sa,Su 08:00-17:00
+C|51.02655|7.56660|Eiscafé Martini|Mo-Sa 09:00-22:00; Su 11:00-21:30
+C|51.02721|7.56538|Gelateria Giovanni's (Bistro, Café, Eis)|Mo-Fr 10:00-18:00; Sa 10:00-18:00; Su 12:00-18:00
+C|51.02760|7.56565|Martini|
+C|51.02852|7.55556|Cafe Berges|
+C|51.03620|7.52709|Bauernhofcafé "Im Alten Haus"|
+C|51.03860|7.59193|Eiscafé Dolomiti|
+C|51.05013|7.57603|Cafe Lebenskunst|
+C|51.08245|7.53211||
+C|51.08311|7.53117|Ice Dealer|
+C|51.09788|7.55628|Hofcafé Kaffeekännchen|Th-Fr 14:00-18:00; Sa,Su 13:00-18:00
+C|51.09791|7.52864|Kaffeerösterei Pagnia|Mar-Oct Fr-Su 12:00-18:00; Nov-Feb Fr-Su 12:00-17:00
+F|51.00017|7.52327|Friedhof Lobscheid|
+F|51.00200|7.57711||
+F|51.00941|7.45116|Friedhof Schnellenbach|
+F|51.01365|7.47653||
+F|51.02040|7.53237|Friedhof Strombach|
+F|51.02158|7.55148|Westfriedhof|
+F|51.03001|7.56403|Alter Friedhof|
+F|51.03299|7.49690|Friedhof Hülsenbusch|
+F|51.03402|7.49659||
+F|51.03437|7.57314|Friedhof Grotenbach|
+F|51.04042|7.45995|Waldfriedhof Berghausen|
+F|51.05133|7.43104|Neuer Friedhof|
+F|51.06074|7.47418|Friedhof Gimborn|
+F|51.06533|7.58007|Friedhof Müllenbach|
+F|51.08066|7.52310|Friedhof Hermannsberg|
+F|51.08479|7.53298||
+F|51.09645|7.42370||
+M|51.00292|7.57455|REWE|Mo-Sa 07:00-21:30
+M|51.00330|7.58735|HIT|Mo-Sa 08:00-22:00
+M|51.00371|7.57292|Aldi|Mo-Sa 07:00-21:00
+M|51.00600|7.57218|African Blessings (Afro/Asia-Shop)|Mo-Sa 10:30-15:30,16:30-18:00
+M|51.02071|7.57248|Rewe|Mo-Sa 07:00-22:00
+M|51.02113|7.52692|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.02188|7.57328|Lidl|Mo-Sa 07:00-21:00
+M|51.02290|7.57599|Mix Markt|Mo-Fr 08:00-19:00; Sa 08:00-18:00
+M|51.02398|7.56587|Dornseifers Frischemarkt|Mo-Sa 10:00-20:00
+M|51.02408|7.55173|Nahkauf|Mo-Sa 07:00-20:00
+M|51.02546|7.56711|Panpan (frische Supermarkt)|Mo-Sa 08:00-20:00
+M|51.02553|7.54005|nah & frisch|
+M|51.02781|7.46719|Aldi|Mo-Sa 07:00-20:00
+M|51.03333|7.40064|Der Hofladen Biolandhof Althoff|
+M|51.03789|7.59161|ALDI|Mo-Sa 07:00-20:00
+M|51.04385|7.42539|REWE|Mo-Sa 07:00-21:45
+M|51.05413|7.54494|Aldi|Mo-Sa 07:00-21:00; PH off
+M|51.06627|7.55933|Rewe|Mo-Sa 07:00-22:00
+M|51.06630|7.55967|Lidl|Mo-Sa 07:00-21:00
+M|51.07993|7.53068|HIT|Mo-Sa 07:00-22:00
+M|51.08004|7.53576|Netto Marken-Discount|07:00-20:00
+M|51.08021|7.53589||
+T|51.00671|7.53312||
+T|51.02555|7.56502|Öffentliche Toiletten|Mo-Sa 07:00-20:00
+T|51.06689|7.57999||
+T|51.08035|7.55552||Apr-Oct: Mo-Su 05:30-22:00; Nov-Mar: Mo-Su 07:00-20:30

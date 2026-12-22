@@ -1,0 +1,100 @@
+B|52.10414|6.05849|Roos Bakings|
+B|52.10481|6.06582|Bakkerij Koenen|Mo 10:00-16:00; Tu-Fr 08:30-17:00; Sa 08:00-16:30; Su 08:30-11:30
+B|52.10502|6.06501|Mevrouw van de taart|
+B|52.12515|6.19882|De lekkere bakker|Mo-Fr 08:00-17:30; Sa 08:00-16:00; Su,PH off
+B|52.14072|6.19535|Nienke's Kleine Keuken|Mo-We off; Th 09:00-14:30; Fr 09:00-16:30; Sa 10:00-16:30
+B|52.14081|6.19538|Van Rooijens Bakkerij|Mo-Fr 07:30-18:00; Sa 07:00-17:00; Su off
+B|52.14105|6.19938|Jolink Banketbakkerij|Mo 09:30-18:00; Tu-Fr 08:30-18:00; Sa 08:30-17:00
+B|52.14107|6.19517|Driekant Ambachtscentrum|Mo-Fr 07:30-18:00; Sa 07:00-17:00
+B|52.14109|6.19805|Bakkerij Nijkamp|Mo-Fr 08:00-18:00; Sa 07:30-17:00
+B|52.14147|6.19577|Bakker Bart|Mo 09:30-17:30; Tu-Fr 08:30-17:30; Sa 08:00-17:00
+B|52.14438|6.19749|Bakkerij Andeweg|Tu-Fr 09:00-17:30; Sa 08:30-16:00
+B|52.14540|6.19309|Driekant Brood & Koffie|Mo-Sa 08:30-17:00; Su off
+B|52.17101|6.02666|Go Fresh Bakery|
+B|52.19545|6.00588|Schreuder|Mo-Fr 08:30-17:00; Sa 08:00-16:30
+B|52.19555|6.00421|MultiVlaai|Mo-Fr 08:30-17:30; Sa 08:30-16:30
+B|52.19590|6.00619|Maassen|
+C|52.10543|6.06507|IJssalon Zoet|
+C|52.10889|6.05256|Rustpunt Dorpsboerderij de Kiboe|
+C|52.11348|6.13274||
+C|52.11365|6.10030|Rustpunt Picknicktuin Henderhútte|
+C|52.11697|6.02495|Rustpunt Paard en taart|
+C|52.11793|6.09191|Rustpunt 't Veld|
+C|52.12245|6.03562|Rustpunt Minicamping Molenallee|
+C|52.12555|6.02047|De Groote Modderkolk|
+C|52.12825|6.03105|Central Park|
+C|52.13820|6.19994|Koffiehuis Sparkle|Tu-Fr 10:00-16:30; Sa 10:00-16:00
+C|52.13845|6.15529|Rustpunt B&B Alana Care|
+C|52.13854|6.14250|Rustpunt Het Jodink|
+C|52.13946|6.19825|de Pelikaan Koffie en Thee|Mo-Fr 08:45-18:00; Sa 08:30-17:00
+C|52.14109|6.19609|Volkshuis Koffiehuis|Tu-Su 09:00-17:00
+C|52.14120|6.19523|Een Pure Nootzaak|Tu,We,Fr 09:00-17:30; Th 08:00-17:30; Sa 09:00-17:00
+C|52.14129|6.19549|IDOLO|
+C|52.14200|6.19636|Lunchroom Hollandia Zutphen|Mo-Th 09:00-18:00; Fr 09:00-20:00; Sa 09:00-17:30
+C|52.14205|6.19571|Lunchroom de France|Tu-Sa 09:00-17:00; Mo 10:00-17:00
+C|52.14233|6.19611|Kattencafe 't Visje|We-Sa 10:00-17:00; Su,Mo-Tu off
+C|52.14293|6.09985|Rustpunt de Bijkerhoeve|
+C|52.14977|6.00187|Rustpunt Minicamping De Bosrand|
+C|52.15139|6.05204|Rustpunt Buitenplaats Klarenbeek|
+C|52.15348|6.00185|Rustpunt|24/7
+C|52.15969|6.03616|Rustpunt Minicamping Ut Grûne Veld|
+C|52.16244|6.10448|Rustpunt Koffie- en Theeschenkerij Kafoep|
+C|52.16686|6.12359|Rustpunt De Haverkamp|
+C|52.18318|6.13536|Ambachtelijke bakkerij Bril|Mo-Th 07:30-17:30; Fr 07:30-19:00; Sa 07:30-17:00
+C|52.19471|6.00486|Brouwer|"closed during winter months"
+C|52.19540|6.00539|Q-Tea House|Mo-Tu,Th-Sa 11:00-19:00; We 11:00-18:30; Su 12:00-18:00
+C|52.19564|6.00393|Cha&Co|Mo off; Tu-Th 15:00-23:00; Fr-Sa 13:00-24:00; Su 13:00-23:00
+C|52.19600|6.00491|Sillies|Mo-Th,Sa 09:00-18:00; Fr 09:00-20:00; Su off
+C|52.19928|6.19990|Zo en nu|
+F|52.10664|6.09292|Algemene begraafplaats Hall|
+F|52.11094|6.10418|Oude begraafplaats Hall|
+F|52.11749|6.01646||
+F|52.12185|6.02097||
+F|52.16922|6.07365||
+F|52.17161|6.07450|Het Heidepark|
+F|52.19705|6.13105||
+M|52.10409|6.06575|Agunzade Supermarkt|
+M|52.10432|6.06685|PLUS|
+M|52.10469|6.05924|DekaMarkt|
+M|52.10539|6.06137|Jumbo|
+M|52.11441|6.02012|SPAR|Mo-Fr 08:00-19:00; Sa 08:00-18:00; Su 12:00-16:00
+M|52.12521|6.19839|Albert Heijn|08:00-21:00
+M|52.13835|6.19937|Odin|Mo-Fr 08:00-19:00; Sa 08:00-18:00; Su 12:00-18:00
+M|52.14023|6.00309|ParkShop|Mo 08:00-18:00; Tu-Th,Sa,Su 08:00-17:00; Fr 08:00-19:00
+M|52.14132|6.19395|Super Natuur|Mo-Sa 07:00-19:00; Su 12:00-18:00
+M|52.14413|6.19845|De Koehoorn natuurvoeding|Mo-Fr 08:30-18:00; Sa 08:30-17:00; Su off
+M|52.14414|6.19490|SPAR city|Mo-Fr 07:00-22:00; Sa 08:00-22:00; Su 09:00-22:00
+M|52.16648|6.02552|Shell Select|Mo-Fr 05:00-24:00; Sa-Su 06:00-24:00
+M|52.16946|6.06623|PLUS Versluis|Mo-Sa 08:00-20:00; Su 10:00-18:00
+M|52.17007|6.14316|PLUS Versluis|Mo-Fr 08:00-20:00; Sa 08:00-19:00; Su 10:00-18:00
+M|52.17103|6.02652|SPAR express|24/7
+M|52.18827|6.00046|PLUS|
+M|52.19460|6.00558|Jumbo|Mo-Sa 08:00-21:00; Su 12:00-18:00
+M|52.19514|6.00534|DekaMarkt|
+M|52.19581|6.00600|Albert Heijn|
+T|52.13199|6.00478||
+T|52.14084|6.19842||Fr-Sa 23:00-06:00
+T|52.14188|6.19238||
+T|52.14283|6.19842||24/7
+T|52.14384|6.19662||Fr-Sa 23:00-06:00
+T|52.14463|6.19443||24/7
+T|52.15759|6.14421||24/7
+T|52.16650|6.02541|2theloo|
+T|52.16680|6.12398||
+T|52.17800|6.08410||
+T|52.19138|6.09436||
+T|52.19637|6.10100||
+T|52.19723|6.09399||
+T|52.19944|6.11836||
+W|52.10873|6.01150||
+W|52.14095|6.19686||
+W|52.14185|6.19071|Join The Pipe|
+W|52.14268|6.19860|Join The Pipe|
+W|52.14313|6.19613||
+W|52.14446|6.19423||
+W|52.14616|6.19372||
+W|52.15754|6.14408|Join the pipe|
+W|52.16731|6.12251||
+W|52.16913|6.06840||
+W|52.17802|6.08407||
+W|52.17835|6.14223||

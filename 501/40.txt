@@ -1,0 +1,112 @@
+B|50.10233|8.07351|Wingenbach|Mo-Fr 06:00-12:30,15:00-18:00; Sa 06:00-12:30; Su 08:00-11:30
+B|50.13703|8.13790|Bäckerei Huth|Mo-Fr 06:00-18:00; Sa 06:00-13:00
+B|50.13918|8.15328||
+B|50.14220|8.15451|Kaiser|
+B|50.14233|8.07278|Huth|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su off
+B|50.14310|8.04489||Mo-Sa 07:00-21:00; Su 08:00-11:00
+B|50.14363|8.15413|Huth|Mo-Fr 06:00-18:30; Sa 06:00-13:00
+B|50.14609|8.07841|Bäcker Dries|Mo-Sa 06:00-20:00; Su 07:00-11:00
+B|50.14898|8.08173|Schäfer Dein Bäcker|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:00-17:00
+B|50.15192|8.19889|Bäckerei Driess|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su 07:30-12:00
+B|50.15334|8.18112|Schrank|Mo,We-Fr 06:30-13:00,14:30-18:30; Sa 06:30-13:00, Su 13:30-17:00; Tu off
+B|50.15524|8.18412|Bäckerei Schäfer|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-11:30
+B|50.16204|8.02083||
+B|50.19442|8.09866|Bäckerei Huth|Mo-Sa 06:00-13:00; Su 06:00-11:00
+C|50.12757|8.07405||
+C|50.13684|8.06166|Cafe Margarete|Mo-Fr 18:00-22:30; Sa 15:00-23:30; Su 15:00-22:30
+C|50.13694|8.07033|Fortuna|
+C|50.13847|8.06936|Café Wagner|Mo-Fr 14:00-18:00; Sa,Su 11:30-18:00
+C|50.13928|8.06960|Horst's Brunnencafé|Mo-Su 09:00-19:30
+C|50.14002|8.06943|Kirch 1|Tu,Th 12:00-21:00; We 15:00-21:00; Fr 12:00-22:00; Sa,Su 10:00-22:00
+C|50.14010|8.06927|Dolce Vita|
+C|50.14012|8.14135|Bäcker Dries|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su 07:30-11:00
+C|50.14037|8.06979|Cortina|
+C|50.14055|8.14314|Eis-Café Venezia|
+C|50.14139|8.07171|Paradiso|
+C|50.14324|8.16010|Eiszeit|Mo-Su 13:00-21:00
+C|50.14327|8.16018|EISZEIT|Mo-Su 13:00-19:00
+C|50.15331|8.18108|Schrank|Mo,We-Fr 08:30-18:00; Su 10:00-18:00; Sa,Tu off
+C|50.15557|8.18510|Manufactur Rösterei am Taunus|Mo-Sa 09:00-18:00
+C|50.15566|8.18425|Capesco Coffee Lounge & Wine|We-Mo 09:15-17:30
+C|50.15579|8.18576|Eiscafe Venezia|Feb-Nov 10:00-22:00
+F|50.10515|8.07793|Friedhof Bärstadt|
+F|50.10929|8.08881|Friedhof Wambach|
+F|50.10951|8.02879||
+F|50.12126|8.01825|Friedhof Langenseifen|
+F|50.12814|8.12418|Friedhof Seitzenhahn|
+F|50.13452|8.09121|Friedhof Hettenhain|
+F|50.13484|8.00916|Friedhof Watzelhain|
+F|50.13928|8.03106|Friedhof Ramschied|
+F|50.14315|8.14175|Friedhof Bleidenstadt|
+F|50.14555|8.14941|Friedhof Hahn|
+F|50.14579|8.08205|Jüdischer Friedhof Bad Schwalbach|
+F|50.14610|8.19168|FriedWald Hirschwiese|
+F|50.14707|8.07432|Friedhof Bad Schwalbach|
+F|50.14812|8.18738|Friedhof Wehen|
+F|50.15505|8.03987|Friedhof Heimbach|
+F|50.15721|8.18243|ehemaliger jüdischer Friedhof Wehen|
+F|50.16089|8.10601|Friedhof Born|
+F|50.16123|8.12750|Friedhof Watzhahn|
+F|50.16199|8.07703||
+F|50.16377|8.06303|Friedhof Lindschied|
+F|50.16451|8.14596|Friedhof Wingsbach|
+F|50.16689|8.01022|Friedhof Kemel|
+F|50.17256|8.00156|Friedhof Mappershain|
+F|50.18300|8.08782|RuheForst Hohenstein|
+F|50.18300|8.18450|Friedhof Orlen|
+F|50.18834|8.12516|Friedhof Steckenroth|
+F|50.19195|8.05870|Friedhof Burg-Hohenstein|
+F|50.19393|8.00015|Friedhof Huppert|
+F|50.19424|8.05324||
+F|50.19547|8.17690|Friedhof Hambach|
+F|50.19975|8.09917|Friedhof Breithardt|
+M|50.10901|8.09748|Dams|Mo-Fr 08:00-13:00,15:00-18:30; Th,Sa 08:00-13:00
+M|50.13409|8.03418|Dorfladen Ramschied|
+M|50.13904|8.06939|Thai Asia Markt Prapaipat|Tu-Th 10:00-15:30; Fr 10:00-17:00; Sa 10:00-14:00
+M|50.13942|8.15403|Rewe Center|Mo-Sa 07:00-22:00; PH off
+M|50.14030|8.15622|Istanbul Markt|Apr-Sep Mo-Sa 09:00-20:00, Oct-Mar Mo-Sa 09:00-19:00
+M|50.14061|8.15720|Aldi Süd|Mo-Fr 08:00-20:00; PH off
+M|50.14139|8.07107|Casa Culinaria|Mo-Fr 09:00-13:00,15:00-18:00; Sa 09:00-13:00
+M|50.14151|8.15708|Lidl|Mo-Sa 07:00-21:00; PH off
+M|50.14215|8.15457|Terra Verde Biomarkt|Mo-Fr 09:00-20:00; Sa 08:30-18:00
+M|50.14326|8.04535|EDEKA|Mo-Sa 08:00-20:00; Su,PH off
+M|50.14391|8.04289|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.14592|8.07853|REWE Familie Stjepic|Mo-Sa 07:00-22:00
+M|50.14847|8.08399|Lidl|Mo-Sa 07:00-21:00; PH off
+M|50.14909|8.08209|Tankstation Bad Schwalbach|
+M|50.15073|8.08138|ALDI Süd|Mo-Sa 08:00-20:00; PH off
+M|50.15585|8.18751|Edeka Pessios|Mo-Sa 07:00-20:00
+M|50.16218|8.02118|REWE|Mo-Sa 06:30-21:30
+M|50.16912|8.01276|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.19381|8.08614|Steinheimer|Mo-Sa 08:00-20:00
+T|50.10295|8.19275||
+T|50.12730|8.07439||
+T|50.13021|8.04933||
+T|50.13735|8.06777||
+T|50.13961|8.06334||
+T|50.14003|8.06499||
+T|50.14027|8.06773||
+T|50.14135|8.07246||
+T|50.14308|8.15960||
+T|50.14433|8.07419||
+T|50.15470|8.18515|Taunusstein-Wehen, Schloßhof|
+T|50.19466|8.07965||
+W|50.10355|8.07187||
+W|50.10516|8.07785||
+W|50.10836|8.10005|Bürgerbrunnen|
+W|50.10927|8.08877||
+W|50.13142|8.06562|Schwalbenbrunnen|
+W|50.13184|8.06271|Ehe-Brunnen|
+W|50.13203|8.08903||
+W|50.13746|8.06778|Weinbrunnen|
+W|50.13874|8.03478|Sauerborn|
+W|50.13883|8.06953||
+W|50.13998|8.06539|Stahlbrunnen|
+W|50.14217|8.07265|Lindenbrunnen|
+W|50.14442|8.07588|Brodelbrunnen|
+W|50.15977|8.10232|Brunnen|
+W|50.16065|8.06501||
+W|50.16116|8.06425||
+W|50.16154|8.12605||
+W|50.16649|8.00977||
+W|50.16723|8.01055||

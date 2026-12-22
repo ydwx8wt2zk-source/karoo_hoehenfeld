@@ -1,0 +1,57 @@
+B|50.73121|9.74170||
+B|50.76105|9.79874|Bäckerei Bock|
+B|50.76213|9.79783|Bäckerei Happ|Mo-Fr 05:30-18:00; Sa 05:30-17:00; Su 07:00-17:00
+B|50.77474|9.69945|Pappert|Mo-Fr 07:00-20:00; Sa 07:00-20:00; Su,PH 07:00-12:00
+C|50.71167|9.66171|Segafredo|
+C|50.71391|9.66179|Segafredo|
+C|50.75631|9.71356|Land-Café Gänsehöfchen|
+C|50.76115|9.77721|Café Schnürsenkel|Mo-Fr 07:00-18:00, Sa 07:00-16:00
+C|50.76123|9.79800|Perilli|
+C|50.78059|9.76680|Ritterstube|
+F|50.70458|9.78049|Friedhof Roßbach|
+F|50.70912|9.65800|Friedhof Großenmoor|
+F|50.71536|9.63482|Friedhof Langenschwarz|
+F|50.72390|9.63879||
+F|50.72506|9.70893|Friedhof Rothenkirchen|
+F|50.72660|9.74226|Friedhof Steinbach|
+F|50.72934|9.77499|Friedhof Betzenrod|
+F|50.73044|9.74678||
+F|50.73886|9.67215|Friedhof Wehrda|
+F|50.74408|9.66574||
+F|50.74649|9.79020|Friedhof Leimbach|
+F|50.74732|9.67294|Jüdischer Firedhof Wehrda|
+F|50.74995|9.71034||
+F|50.75344|9.68349|Jüdischer Friedhof Rhina|
+F|50.75401|9.76947|Friedhof Körnbach|
+F|50.75638|9.74981||
+F|50.75819|9.71230|Friedhof Oberstoppel|
+F|50.75840|9.64226|Friedhof Schletzenrod|
+F|50.75909|9.68248||
+F|50.75946|9.62665|Friedhof Wetzlos|
+F|50.76250|9.79371|Friedhof Eiterfeld|
+F|50.76273|9.74090|Friedhof Giesenhain|
+F|50.76432|9.77559|Friedhof Arzell|
+F|50.76577|9.63333|Friedhof Stärklos|
+F|50.77160|9.69870|Friedhof Neukirchen|
+F|50.77168|9.69529|Historischer Friedhof|
+F|50.77237|9.65238|Friedhof Kruspis|
+F|50.77928|9.76717|Friedhof Buchenau|
+F|50.77939|9.76719||
+F|50.78157|9.66582|Friedhof Holzheim|
+F|50.79233|9.61670|Friedhof Mengshausen|
+F|50.79812|9.71939|Friedhof Odensachsen|
+M|50.70830|9.72249|REWE|Mo-Sa 07:00-21:00; PH off
+M|50.71308|9.65974|Serways|
+M|50.71321|9.66236||
+M|50.76255|9.79102|NORMA|Mo-Sa 07:00-20:00
+M|50.77469|9.69925|EDEKA Fürstenberg|Mo-Sa 07:00-20:00
+M|50.79913|9.60027|Rewe|Mo-Tu 06:00-21:00; We 08:00-21:00; Th-Sa 06:00-21:00
+T|50.70133|9.73485||
+T|50.71163|9.66166||
+T|50.71301|9.65984||
+T|50.71331|9.66222||
+T|50.71407|9.66153||
+T|50.72301|9.73498||
+T|50.73152|9.62144||
+W|50.72910|9.70513|Salzborn|
+W|50.72910|9.70513||

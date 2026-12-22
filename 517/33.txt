@@ -1,0 +1,23 @@
+B|51.77456|6.61193|Wanders|
+C|51.70242|6.75058|Café Lühlerheide|We-Su 12:00-18:00; PH
+C|51.70995|6.69952|Café Ehra|Fr-Su 13:00-16:30
+C|51.71136|6.65904|Hagemanns Hofcafé|We,Sa,Su,PH 09:30-12:30; Tu-Su,PH 13:00-18:00
+C|51.73190|6.73552|Thalias süße Kurve|We-Fr 13:30-18:00; Sa,Su 11:30-18:00
+C|51.73468|6.64629|Café-Gerwershof|Mo-Su 09:30-18:00; Tu off; We off; Th off
+C|51.74248|6.61420|Alpakas am Schloss|Tu-Sa 11:00-18:00; We off; Th off
+C|51.76880|6.61169|Eiscafe Venezia|
+C|51.76938|6.61007|Le Café Crème|closed
+C|51.77072|6.61365|Cafe Winkelmann|Mo-Fr 05:30-18:30; Sa 05:30-17:00; Su 08:00-18:00
+C|51.77259|6.63257|Cafeteria der Akademie|
+F|51.72400|6.67960|Friedhof Brünen|
+F|51.73192|6.73783||
+F|51.74011|6.60972|Friedhof Ringenberg|
+F|51.77022|6.63135|Waldfriedhof am Bokern|
+F|51.77218|6.61629|Friedhof Dingden|
+M|51.72533|6.67917|K+K|Mo-Sa 08:00-22:00
+M|51.76806|6.61869|Norma|Mo-Sa 08:00-20:00
+M|51.76822|6.61786|K+K|Mo-Sa 08:00-21:00
+M|51.77087|6.61226|Rewe|Mo-Sa 07:00-22:00
+T|51.70498|6.64011||
+T|51.72386|6.61556||
+T|51.73154|6.73795||

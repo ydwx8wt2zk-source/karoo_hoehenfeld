@@ -1,0 +1,138 @@
+B|51.90227|8.61640|Bäckerei Goeken backen Schloß Holte-Stukenbrock|Mo-Sa 07:00-17:00
+B|51.90308|8.63807|Schuhmacher's Backstube|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 08:00-11:00
+B|51.90372|8.63667|Schenke Bäckerei|Mo-Sa 07:00-20:00
+B|51.90742|8.60778|Wölke|
+B|51.90747|8.72818|Bäckerei Karlchen's Backstube|Mo-Fr 07:00-19:00; Sa 07:00-18:00
+B|51.90870|8.73594|Rossmann|
+B|51.90964|8.73592|Bäckerei Wilhelm Middelberg GmbH|
+B|51.91026|8.60814|Bäckerei Schumacher|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-10:30
+B|51.91253|8.65739|Hosselmann|Mo-Sa 07:00-21:00; Su 07:00-11:00
+B|51.91660|8.76010|Wißbrock's|
+B|51.94493|8.65371|Cafe Kriemelmann|Mo-Fr 07:00-20:00; Sa 07:00-18:00; Su,PH 08:00-11:30
+B|51.94596|8.65493|Hosselmann|Mo-Sa 07:00-22:00; Su 08:00-11:00
+B|51.94668|8.78383|Kriemelmann|
+B|51.95995|8.66512|Brinkmanns Backstube|Mo-Fr 06:30-17:00; Sa 06:30-13:00; Su,PH off
+B|51.96646|8.77247|Bäckerei Karlchen's Backstube|Mo-Sa 07:00-20:00; Su 08:00-11:00
+B|51.97599|8.66604|Hensel Backhaus Asemissen|Mo-Sa 06:00-18:00; Su 07:00-18:00
+B|51.97608|8.73863|Brinkmanns Backstube, dein Bäcker an der Route 66|
+B|51.97680|8.71216|Brinkmann’s Backstube|Mo-Sa 07:00-20:00; Su 08:00-11:00
+B|51.98401|8.67194|Kriemelmann Handwerksbäckerei GmbH & Co. KG|
+B|51.98553|8.67409|Brinkmann's Backstube|Mo-Sa 07:00-20:00
+B|51.98766|8.67435|Bäckerei & Konditorei Hensel GmbH|
+B|51.98957|8.79513|Bäckerei Felmer|Mo-Fr 07:00-18:00; Sa 07:00-13:00; Su 08:00-16:00
+B|51.99017|8.79418|Brinkmann's Backstube|Mo-Fr 07:30-14:00; Sa 07:30-13:00; PH,Su off
+B|51.99080|8.79104|Kriemelmann|Mo-Sa 07:00-22:00; PH,Su 08:00-11:30
+B|51.99223|8.60581|Bürenkemper|Mo-Fr 07:00-19:00; Sa 07:00-18:00; Su 08:00-11:30
+B|51.99275|8.60798|Bäckerei Rolf|Mo-Fr 05:30-17:00; Sa 05:30-14:00; Su 07:00-14:00
+B|51.99317|8.60395|Lechtermann|Mo-Fr 07:00-18:00; Sa 07:00-17:00; Su,PH 08:00-12:00
+C|51.90207|8.61587|Finanz Café|Mo-Su 10:00-20:00
+C|51.90216|8.61493|La Luna|Mo-Su 10:00-21:00
+C|51.90226|8.61631|Bäckerei Strunz|
+C|51.90381|8.61451|Eiscafé Gianni|
+C|51.90848|8.61023|Wilmas Kaffeeschuppen|
+C|51.91148|8.60893|Villa Meyer|
+C|51.91206|8.65702|richhome Café|We-Fr 10:00-18:00; Sa 10:00-14:00
+C|51.91208|8.65739|Gelateria La Luna|
+C|51.91288|8.65663|Brunnen-Café Wölke|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:30-17:00
+C|51.91341|8.65719|The T Rooms|Tu-Sa 09:00-13:00
+C|51.93057|8.66817|Cafeteria|
+C|51.93247|8.78012|Beach & Bistro|
+C|51.94514|8.78029|Eiscafé Tropea|
+C|51.95406|8.74374|Haus Berkenkamp|
+C|51.95945|8.65800|Café Martina Becker|
+C|51.95950|8.66293|Kriemelmann|Mo-Fr 07:00-18:30; Sa 07:00-17:30; Su 08:00-17:30
+C|51.95962|8.65811|barista|
+C|51.96048|8.66510|Eiscafé Italia und Eismanufaktur da Pasquale|Mo-Su 11:00-20:00
+C|51.97169|8.72023|Eiscafe Venezia|
+C|51.97587|8.71308|Eiscafé Roma|
+C|51.97597|8.66630||
+C|51.97816|8.66870|Melba|
+C|51.97864|8.66604|Café-Bistro Fahrzeit|Su off; Tu, We 09:00-17:30; Th 09:00-13:00; Fr, Sa 09:00-13:00, 15:00-18:00; Su 09:00-17:00
+C|51.98471|8.67247|Eis da Carlo|
+C|51.98772|8.62968|Café Am Regenbogen|
+C|51.98936|8.79618|Checkpoint|Tu,We,Fr 15:00-20:00
+C|51.99094|8.79278|Cafe und Bäckerei Fellmer|Mo-Fr 08:00-18:00; Sa 08:00-17:00; Su,PH 09:00-17:00
+C|51.99117|8.79254|Café Süße Ecke|Tu,We,Sa 10:00-14:00;Fr 09:00-14:00;Su 11:00-16:00
+C|51.99125|8.79289|Gelato di Manu|PH,Mo-Su 10:00-18:00
+C|51.99340|8.60622|Eiscafe Martini|
+F|51.90236|8.73967|Waldfriedhof Augustdorf|
+F|51.90427|8.61924|Waldfriedhof St. Ursula|
+F|51.91205|8.65281|Kommunalfriedhof Stukenbrock|
+F|51.91754|8.61225|Evangelischer Friedhof|
+F|51.92994|8.76863|Ehrenfriedhof Dörenschlucht|
+F|51.93710|8.64459|Friedhof Oerlinghausen - Lipperreihe|
+F|51.94635|8.78097||
+F|51.94744|8.74128|Friedhof Stapelage/Hörste|
+F|51.95398|8.78476|Städtischer Friedhof Pivitsheide Vogtei Lage|
+F|51.95515|8.61455|Waldfriedhof Sennestadt|
+F|51.95764|8.78818|Friedhof Müssen|
+F|51.95862|8.66065|Jüdischer Friedhof Oerlinghausen|
+F|51.96205|8.66736||
+F|51.96623|8.74907|Friedhof Billinghausen|
+F|51.96731|8.68016|Mausoleum|
+F|51.96909|8.71455|Friedhof Helpup|
+F|51.97204|8.62948|Friedhof Lämershagen|
+F|51.98272|8.69381||
+F|51.98427|8.63359|Friedhof Ubbedissen|
+F|51.98463|8.79466|Alter Ehrentruper Friedhof|
+F|51.98903|8.73214|Friedhof Ohrsen|
+F|51.99247|8.77817|Zentralfriedhof Lage (Bereich Weiße Brede)|
+F|51.99286|8.68348|Waldfriedhof Dahlhausen|
+F|51.99310|8.78441|Friedhof Hasselbruch|
+F|51.99378|8.77942|Zentralfriedhof|
+F|51.99595|8.78021|Zentralfriedhof|
+M|51.90171|8.61920|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.90254|8.63696|Aldi|Mo-Sa 07:00-21:00; PH,Su off
+M|51.90347|8.63625|Marktkauf Schenke|Mo-Sa 08:00-21:00; PH off
+M|51.90572|8.64116|Le.Picant|Fr 10:00-15:00
+M|51.90745|8.72786|REWE - Krumbach|Mo-Sa 07:00-21:00
+M|51.90783|8.65268|Lidl|Mo-Sa 07:00-21:00; PH,Su off
+M|51.90800|8.72599|Magowsky|Mo,We,Th,Fr 09:00-18:30; Sa 09:00-14:00
+M|51.90980|8.73646|Aldi|08:00-20:00
+M|51.91025|8.60800|PENNY|Mo-Sa 07:00-22:00
+M|51.91121|8.74015|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.91148|8.60820|"Istanbul" Frisch- und Fleischmarkt|Mo-Sa 00:00-20:00
+M|51.91257|8.65766|REWE|Mo-Sa 07:00-22:00; Su,PH off
+M|51.93702|8.77846||
+M|51.94051|8.65451|Mix Markt|Mo-Fr 09:00-19:00; Sa 09:00-17:00
+M|51.94495|8.65401|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.94570|8.78393|ALDI Nord|Mo-Sa 08:00-20:00
+M|51.94579|8.65466|REWE|Mo-Sa 07:00-22:00
+M|51.94640|8.78380|Combi|
+M|51.94720|8.75498||
+M|51.94769|8.65764|ALDI Nord|Mo-Sa 07:00-20:00
+M|51.95958|8.65914|Lolla rossa - Bioladen|Mo-Fr 10:00-17:00; Sa 10:00-14:00
+M|51.96069|8.66469|Combi|Mo-Sa 07:00-20:30
+M|51.96633|8.77231|Rewe|Mo-Sa 07:00-22:00
+M|51.97093|8.71506||
+M|51.97408|8.71192|nahkauf|Mo-Sa 06:00-22:00
+M|51.97682|8.71252|EDEKA Brinkmann|Mo-Sa 07:00-20:00
+M|51.98548|8.67421|Edeka|Mo-Sa 07:00-20:00
+M|51.98590|8.67462|Magowsky|Mo-Fr 09:00-18:30; Sa 09:00-14:00
+M|51.98679|8.62827|Frischmarkt|Mo-Sa 08:00-19:00
+M|51.98723|8.79882|ALDI Nord|Mo-Sa 07:00-21:00; PH,Su off
+M|51.98776|8.67449|REWE|Mo-Sa 07:00-21:30
+M|51.98808|8.67468|Aldi|Mo-Sa 07:00-20:00
+M|51.98976|8.79522|Afrin Markt|
+M|51.99041|8.79093|Nahkauf|Mo-Sa 06:00-22:00
+M|51.99071|8.61506|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|51.99209|8.60607|Rewe|PH off; Mo-Fr 07:00-21:30; Oct 03 off
+M|51.99251|8.79077|Lidl|Mo-Sa 07:00-21:00
+M|51.99253|8.60557|Aldi|Mo-Sa 07:00-21:00
+M|51.99349|8.60405|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|51.99430|8.79976|A&N-Markt|Mo-Fr 09:00-19:00; Sa 09:00-16:00; PH,Su off
+M|51.99503|8.78955||24/7
+M|51.99699|8.78785|Netto Marken-Discount|Mo-Sa 07:00-21:00
+T|51.90157|8.72481||
+T|51.90685|8.72752||
+T|51.90778|8.73658||Mo-Tu, Th-Fr 08:00-12:30; Tu 14:00-17:00
+T|51.90856|8.61028||
+T|51.95402|8.61223||
+T|51.99081|8.79305|Toilette|
+T|51.99233|8.73190||
+T|51.99435|8.79530||
+W|51.90310|8.63339||
+W|51.95877|8.65837||
+W|51.96015|8.66471||
+W|51.98634|8.63556||
+W|51.98687|8.64811|Fahrrad Hilfe|

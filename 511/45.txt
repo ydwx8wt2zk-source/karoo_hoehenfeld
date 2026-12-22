@@ -1,0 +1,129 @@
+B|51.11587|9.12181|Apel|Mo-Fr 07:00-20:00; Sa 07:00-20:00
+B|51.11754|9.11826|Schwälmer Brotladen|Mo-Fr 07:00-18:00; Sa 07:00-17:00; Su 07:00-11:00
+B|51.11814|9.11885|Metz|Mo-Fr 07:00-18:00; Sa 07:00-13:00
+B|51.11833|9.12102|Bäcker Müller|Mo-Fr 08:00-18:00; Sa,Su 08:00-17:00
+B|51.11942|9.13253|Bäckerei Plücker|Mo-Sa 05:00-19:00; Su 07:00-10:00
+B|51.12086|9.13596|Backwerkstatt Schwarz|Mo-Fr,Su 07:00-18:00; Sa 07:00-17:00
+B|51.12143|9.12402|Altstadt Bäckerei Manfred Noll|
+B|51.16874|9.13115|Schumann|Tu-Fr 06:30-18:00; Mo,Sa 06:30-12:30; Su 08:00-12:00
+C|51.10274|9.09963|Jägersruh|
+C|51.10941|9.07886|Café Klak|Mo-Su 08:00-11:45,12:15-17:30,18:00-20:00; Sa 08:00-12:00,12:30-17:30,18:00-20:00
+C|51.11078|9.08132|Café anno 1984 in der Wandelhalle|Mo-Su 10:00-12:00,15:00-17:00
+C|51.11173|9.07447|Bäckerei Cafe Metz|Mo-Fr 06:30-17:30; Sa 06:30-17:00; Su 08:00-17:00
+C|51.11188|9.07374|Cafe Pinoccio|Th-Tu,PH 09:00-20:00; We off
+C|51.11190|9.07680|Eiscafe Bar La Luna|10:00-22:30
+C|51.11206|9.07686|Café Pinocchio|Oct-Feb Mo-Su 10:00-18:00; Mar-Sep Mo-Su 09:00-22:00
+C|51.11228|9.10163|Quellencafé|Tu-Su 14:00-18:00
+C|51.11408|9.07909|Haus Café Seifart|
+C|51.11423|9.10853|MegCafeBar|Su-Tu,Th 12:00-18:00; Fr,Sa 12:00-19:00; We off
+C|51.11464|9.10999|Wintergarten|
+C|51.11479|9.11082|Café Bach|We-Mo 10:00-18:00; Tu off
+C|51.11544|9.11258|Café Schwarze|Tu-Su 09:00-23:45; Mo off
+C|51.11592|9.11384|La Dolce Vita|May-Sep: Mo-Su 09:00-22:00; Oct-Apr: Mo-Su 09:00-18:00
+C|51.11601|9.11453|Café Hirschberg|Mo-Su 11:00-20:00
+C|51.11664|9.11582|Chez Martin|Tu 14:00-18:00; We-Sa 10:00-20:00; Su 09:30-18:00
+C|51.11787|9.11784|Alfredo‘s Eiscafe|
+C|51.11900|9.12275|Eiscafé Sagui|
+C|51.11901|9.12321|Café unterm Kirchplatz|"I'm Sommer auch länger"
+C|51.11944|9.12299|Café am Kirchplatz|
+C|51.11969|9.12480|Markt Kaffee|Su,PH 10:30-18:00; Mo,We-Sa 10:30-18:00
+C|51.12025|9.12627|EFE'S|Mo-Su 06:00-05:00
+C|51.12417|9.12822|Aurora|Tu-Th 09:00-22:00; Fr-Su 09:00+
+C|51.12636|9.10102|Das Waffelhaus|Tu-Fr 12:00-20:00; Sa 11:30-20:00; Su 11:00-20:00; Mo off
+C|51.12710|9.10116|Knusperhäuschen|Mo 13:00+; We-Su 13:00+
+C|51.12832|9.17550|Dusty Boots|
+C|51.17838|9.01664|Cafedrale|
+C|51.17850|9.05646|Pension Haus Talblick|
+C|51.17924|9.01709|liegewiese|
+C|51.18102|9.05786|Lecko Mio|"ab 12"
+C|51.18512|9.06039||
+C|51.19798|9.03921|Haus am See|
+C|51.19996|9.04701|Ahoi|
+C|51.19996|9.04704|Griesel's Milchhof|
+F|51.11586|9.12817|Friedhof Bad Wildungen|
+F|51.11618|9.07155|Friedhof Reinhardshausen|
+F|51.11645|9.05516||
+F|51.11663|9.07074||
+F|51.12493|9.10378|Friedhof Reitzenhagen|
+F|51.12495|9.12162|Jüdischer Friedhof|
+F|51.12740|9.13129|Friedhof Altwildungen|
+F|51.12952|9.01355|Friedhof Gellershausen|
+F|51.13308|9.17554|Friedhof Wega|
+F|51.14223|9.14468|Friedhof Anraff|
+F|51.14479|9.06191|Friedhof Kleinern|
+F|51.14510|9.17965|Friedhof Wellen|
+F|51.15732|9.12223|Friedhof Giflitz|
+F|51.16239|9.10548|Friedhof Mehlen|
+F|51.16752|9.09043|Friedhof Affoldern|
+F|51.16972|9.13411|Friedhof Bergheim|
+F|51.17039|9.04934|Friedhof Hemfurth-Edersee|
+F|51.17052|9.13513|Jüdischer Friedhof|
+F|51.18110|9.05313|Friedhof Hemfurth-Edersee|
+F|51.18618|9.08256|Friedhof Buhlen|
+F|51.19481|9.14931|Friedhof Königshagen|
+F|51.19980|9.12811|Friedhof Böhne|
+M|51.11160|9.07532|Regional.Zeit|Tu-Sa 11:00-20:00
+M|51.11166|9.07562|EDEKA|Mo-Fr 07:45-18:00; Sa 07:45-14:00
+M|51.11611|9.12209|Herkules|Mo-Fr 08:30-20:00
+M|51.11750|9.11818|Edeka|Mo-Fr 07:45-18:00; Sa 07:45-17:00; Su,PH off
+M|51.11888|9.12350|Al-Akssa|Mo-Fr 10:00-19:00
+M|51.11935|9.13702|Aldi|Mo-Sa 08:00-21:00
+M|51.11941|9.12407|Weltladen|Sa 10:00-14:00; We-Fr 10:00-18:00
+M|51.11945|9.11934|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|51.11946|9.12368|Asian Store|
+M|51.11972|9.13283|Lidl|Mo-Sa 07:00-21:00
+M|51.11987|9.12442|Kleeblatt Bioladen|Mo-Fr 09:00-18:00, Sa 09:00-13:00
+M|51.13193|9.12264|EDEKA|Mo-Sa 08:00-20:00
+M|51.13379|9.17656|Hermann Wagener|
+M|51.14242|9.06057|Edeka / Dorfladen|
+M|51.16177|9.13012|Tegut|Mo-Sa 07:00-20:00
+M|51.16698|9.08632|Honsel|
+M|51.17226|9.05379|Edersee Elli 2.0|Mo-Sa 06:00-23:00
+M|51.18197|9.00940|Gutkauf|
+M|51.18234|9.02199|Strand-Markt|Mo-Su 08:00-16:00
+T|51.10065|9.11504||
+T|51.11123|9.07491||
+T|51.11218|9.07717|Bürgerhaus|
+T|51.11323|9.07928||
+T|51.11488|9.10715||
+T|51.11599|9.11333||
+T|51.11684|9.10968|WC Goldene Gärten|
+T|51.11824|9.11822||
+T|51.11936|9.11618||
+T|51.11971|9.13694||Mo-Su 06:00-21:00
+T|51.11981|9.12043|WC Breiter Hagen|
+T|51.12174|9.13146|Königsquellenpark Aqua - Choros|
+T|51.12503|9.12775||
+T|51.12637|9.10264||
+T|51.13935|9.05644||
+T|51.16239|9.19070||
+T|51.16758|9.04616||
+T|51.16849|9.07612||
+T|51.16946|9.10685||
+T|51.17800|9.05617||
+T|51.18143|9.01039||
+T|51.18164|9.05885||
+T|51.18236|9.02164||
+T|51.18256|9.02186||
+T|51.18281|9.02301||
+T|51.18339|9.04417||
+T|51.18696|9.05921||
+T|51.18754|9.03038||
+T|51.18825|9.00919||
+T|51.19632|9.14995||
+T|51.19658|9.03762||
+T|51.19770|9.03983||
+T|51.19989|9.04703||
+W|51.11071|9.08181|Naturquelle|
+W|51.11072|9.08182|Reinhardsquelle|
+W|51.11176|9.10141|Waldquelle|
+W|51.11176|9.10144|Georg - Viktor - Quelle|
+W|51.11592|9.07405|Prozessquelle|
+W|51.12243|9.13046|Königsquelle|
+W|51.12621|9.09931|Bilsteinquelle|
+W|51.13739|9.06312|Mühlenbrunnen|
+W|51.13765|9.05358||
+W|51.13872|9.06491|Dorfbrunnen|
+W|51.13872|9.06492|Mühlenbrunnen|
+W|51.14465|9.06205||
+W|51.18369|9.04430||

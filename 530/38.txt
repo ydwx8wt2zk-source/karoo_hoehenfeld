@@ -1,0 +1,20 @@
+B|53.00915|7.76606|Dorfbäckerei Engbers|Mo,Tu,Th,Fr 06:30-12:00, 15:00-18:00; We 06:30-12:00; Sa 07:00-12:30
+B|53.04170|7.73942|Bäckerei Otten|Mo-Sa 06:30-12:00; Su 08:00-11:00
+B|53.04322|7.73738|Glup|Mo-Fr 07:30-18:00; Sa 07:30-13:00; Su 08:00-11:00
+B|53.06870|7.70903|Bäckerei Behrends-Meyer|Mo-Sa 06:00-18:00; Su 08:00-11:00
+B|53.07448|7.69006|Schulte Vollkornbäckerei|
+C|53.00868|7.64033|Cafe in der Gedenkstätte Esterwegen|
+C|53.06018|7.70133|Landcafe "Uders Huus"|
+C|53.09396|7.64717|Seelter Molkstoowe|
+F|53.00809|7.76566||
+F|53.04400|7.74119|Kriegsgräberstätte|
+F|53.04420|7.74039||
+F|53.06836|7.70188|Scharreler Friedhof|
+F|53.09226|7.79364|Friedhof|
+F|53.09928|7.78056|Baptistischer Friedhof Barßel-Reekenfeld|
+M|53.04324|7.73753|Markant|Mo-Sa 08:00-20:00; Su,PH off
+M|53.06873|7.70912|nah und gut|Mo-Fr 08:00-19:00; Sa 08:00-18:00
+M|53.09202|7.78894|Uns lüttje Laden|Mo-Sa 05:30-19:00; Su 08:00-11:00
+M|53.09875|7.68496|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+T|53.07058|7.69725||
+W|53.07056|7.69736||

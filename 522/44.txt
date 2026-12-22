@@ -1,0 +1,208 @@
+B|52.20279|8.87160|Tante Emma Bäckerei|
+B|52.21061|8.81277|Bertermann, Zweite Liebe|
+B|52.21265|8.81255|Bäckerei Karlchen's Backstube|Mo-We,Fr,Sa 08:00-20:00; Th 08:00-22:00
+B|52.21277|8.99545|Bäckerei Stein|Sa 06:00-13:00; Tu-Fr 07:30-18:00
+B|52.21374|8.81226|Ditsch|
+B|52.21709|8.80462|Bäckerei Hensel|Mo-Fr 06:00-18:00; Sa 06:00-18:00; Su 06:30-18:00
+B|52.23330|8.94171|Bäckerei Simon|Mo-Fr 06:00-17:00; Sa 06:00-12:00; Su 07:00-16:00
+B|52.23641|8.83674|Karlchen's Backstube|
+B|52.23926|8.92249|Bertermann|Mo-Fr 06:00-08:00; Sa,Su 07:00-17:00
+B|52.23977|8.92010|19hundert cafe novecento|Mo-Sa 07:00-20:00; PH off
+B|52.24662|8.91276|Schmidt|Mo-Fr 05:30-18:00; Sa 07:00-18:00; Su 07:30-18:00
+B|52.25657|8.90889|Bäckerei Bertermann|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 08:00-17:00
+B|52.25844|8.93540|Bäckerei Bertermann|Mo-Sa 06:00-12:00; Su 08:00-11:00
+B|52.26088|8.90228|Bäckerei Schmidt|Mo-Sa 07:00-18:00; Su 07:00-14:00; PH closed
+B|52.26162|8.90000|Bäckerei Cafe Wilhelm|Mo-Sa 08:00-20:00
+B|52.26360|8.90090|Bäckerei Bertermann|Mo-Sa 08:00-18:00
+B|52.26680|8.88165|Bäckerei Simon|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-11:00
+B|52.27237|8.86604|Bäckerei Schäfer's|Mo-Sa 07:00-20:00; Su 08:00-11:00
+B|52.27246|8.87319|Bäckerei Bertermann|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:00-17:00
+B|52.27268|8.88566|Bäckerei Cafe Novecento|Mo-Sa 07:00-19:00
+B|52.27269|8.85574|Bäckerei Bio-Vollwert-Bäckerei Nolte|Mo-Fr 08:30-18:00; Sa 07:30-13:00
+B|52.27337|8.90157|Bäckerei Zeyneb|Mo-Fr 08:00-19:30; Sa 08:00-19:00; PH off
+B|52.28577|8.89901|Bäckerei Redeker|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-11:00
+B|52.28606|8.95074|Café Novecento|Mo-Sa 07:00-20:00
+B|52.28639|8.89261|Rahlmeyer|Mo-Fr 06:30-17:00; Sa 06:30-12:00
+B|52.28709|8.94330|Bäckerei Schmidt|Mo-Sa 07:00-12:00
+B|52.28722|8.90884|Lider Bäckerei|
+B|52.28747|8.91786|Bäckerei Bertermann|Mo-Fr 06:00-17:00; Sa 07:00-11:00
+B|52.28816|8.91712|Back-Factory|Mo-Sa 06:30-19:00; Su,PH 08:00-18:00
+B|52.28897|8.91646|Bäckerei Bertermann|Mo-Sa 08:00-18:00; PH,Su off
+B|52.28957|8.93818|Bäckerei Bertermann|Mo-Sa 07:00-19:00; Su 07:00-12:00
+B|52.28962|8.91581|Bäckerei Bertermann|Mo-Sa 10:00-18:00
+B|52.28995|8.91826|Bäckerei Schmidt|Mo-Sa 07:00-18:00; Su 08:00-14:00
+B|52.29016|8.91484|Bäckerei Bertermann|Tu-Sa 08:00-13:00; Su off
+B|52.29031|8.93420|Bäckerei Schmidt|Mo-Fr 05:30-19:00; Sa 06:00-19:00; Su 07:00-18:00
+B|52.29129|8.90931|Bäckerei Bertermann|Mo-Fr 07:30-14:00
+B|52.29198|8.90291|Bäckerei Cafe Novecento|Mo-Sa 07:00-20:00
+B|52.29222|8.88615|Bäckerei Café Königstor|Mo-Sa 07:00-22:00
+B|52.29254|8.94657|Bäckerei Rippin|Mo-Fr 06:00-13:00,15:00-18:00; Sa 06:00-13:00; Su off
+B|52.29474|8.92338|Bäckerei Schlomann|Mo-Fr 06:00-18:00; Sa 06:00-13:00
+B|52.29513|8.87029|Bäckerei Schlomann|Mo-Fr 06:15-18:00; Sa 06:15-13:00; Su off
+B|52.29730|8.96752|Bäckerei Rippin|Mo-Fr 07:00-18:00; Sa 06:45-13:00; Su 08:00-11:00
+B|52.29822|8.91175|Balkan Bäckerei|Mo-Su 06:00-21:00
+B|52.29839|8.89447|Haus der feinen Backwaren|
+B|52.29875|8.91049|Bäckerei Schmidt|Sa 06:30-16:00; Su 07:30-15:00; Mo-Fr 05:30-18:00
+C|52.20518|8.82112|vis-á-vis|
+C|52.21298|8.80303|Oma Brücke|
+C|52.21339|8.82285|Eiscafé Piccola Milano|
+C|52.21341|8.81181|Das Eiswerk|Mo-Th 13:00-19:00; Fr,Sa 13:00-20:00
+C|52.21441|8.81419|BoboQ|
+C|52.21443|8.81436|Eiscafé Florenz|Mo-Sa 10:00-20:00; Su off
+C|52.21535|8.83566|Altes Fährhaus|
+C|52.22942|8.90295|Bäckerei Hensel|Mo-Sa 06:00-18:00; Su 07:00-18:00
+C|52.23417|8.83361|Café Bonjour|
+C|52.23757|8.84663|das Mauerwerk|We-Su 09:00-18:00
+C|52.23845|8.91908|Eiscafé Rialto|
+C|52.23959|8.92329|Eiscafe Cortina|Mo-Su 11:00-20:00
+C|52.24075|8.80740|Rodopi|Mo-Su, PH 16:00-17:00
+C|52.24796|8.98682|Laurentius-Lädchen|
+C|52.25310|8.90970|café bonjour|
+C|52.26165|8.90030|Piccoli Eis|
+C|52.26370|8.99847|Café Engelsdür|Sa,Su 14:00-18:00
+C|52.27328|8.88806|Bäckerei Schmidt|Mo-Fr 05:30-18:00; Sa 06:00-17:00; Su 07:30-17:00
+C|52.28178|8.90252|Bäckerei Bertermann|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 08:00-17:00
+C|52.28360|8.91594|Café Prinz Friedrich|Mo-Fr 14:30-17:30; PH,Su 14:00-18:00; Sa off
+C|52.28402|8.88424|Eiscafé Venezia|Mo-Su 10:00-22:00
+C|52.28607|8.91395|Café Hoffnungsvoll Minden|Th 18:00-21:00; Sa 13:00-17:00
+C|52.28656|8.91075|Café Klee|Tu,We,Fr,Sa 15:00-20:00; Su 12:00-18:00
+C|52.28661|8.91132|Internationaler Treffpunkt|
+C|52.28751|8.91606|Das Lykke|
+C|52.28751|8.91640|Classico Espressobar & Weinbar|Tu-We 10:30-23:00; Th-Sa 10:30-24:00; Su-Mo off
+C|52.28760|8.91640|Die Zuckerschmiede|Tu-Fr 12:00-18:00; Sa 11:00-18:00; Su,Mo,PH off
+C|52.28773|8.91586|Ritas søde sage & hygge|
+C|52.28786|8.91647|Paulètte Paris|Mo-Su 10:00-22:00
+C|52.28792|8.90237|Das Mauerwerk|Mo-Su,PH 09:00-19:00
+C|52.28806|8.91711|Cafe Extrablatt|Mo-Sa 08:30-24:00; Su,PH 09:00-24:00
+C|52.28813|8.91417|Kofi Museumscafé|Tu-Sa 09:00-17:00; Su,Mo off
+C|52.28837|8.91658|Café M|Tu-Sa 10:00-18:00; Su 13:00-18:00; Mo off
+C|52.28843|8.91658|Piccolini Minden|Mo-Fr 10:00-21:00; Sa 10:00-23:00; Su 10:00-21:00
+C|52.28855|8.91611|Martini Bar|Th 19:00-22:00, Sa 10:00-16:00, Mo-Fr 09:00-16:00
+C|52.28886|8.89629|Café 107|Mo-Fr 07:00-22:00; Sa 08:00-23:00; Su 09:00-22:00
+C|52.28886|8.91462|Mellifluus|
+C|52.28928|8.89588|Erste Sahne Backbistro|Mo-Fr 06:00-18:30; Sa 06:30-12:00; Su 07:00-12:00
+C|52.28929|8.91675|Jasmin's Tea House|
+C|52.28939|8.91707|Brüh|Mo,We-Sa 10:00-18:00; Su 13:00-18:00; Tu off
+C|52.28949|8.91676|Eiscafe San Remo|Mar Su[-1]-Oct Su[-1] -1 day: 10:00-22:00; Oct Su[-1]-Mar Su[-1] -1 day: 10:00-19:30
+C|52.28991|8.91643|Pano|Mo-Sa 09:30-19:00
+C|52.29001|8.92191|Eiscafe Piccoli|Mo-Su 09:00-21:00
+C|52.29004|8.92076|Bubble Tea|Mo-Sa 11:00-19:00; Su,PH 13:00-19:00
+C|52.29055|8.91496|Mavi|Tu-Sa 09:00-16:00; Su,Mo off
+C|52.29063|8.91571|Kofi|Mo-Sa 09:00-17:00; Su off
+C|52.29075|8.91657|Giovanni L.|Tu-Th 10:00-19:00, Fr-Sa 10:00-20:00, Su 11:00-19:00
+C|52.29190|8.91495|Casa Culinaria|Mo,We,Th 11:30-19:00; Fr 11:30-22:00; Sa 11:00-17:00; Su,Tu off
+C|52.29418|8.92254|E-Werk|
+C|52.29427|8.90196|Grimaldi|Mo off; Tu-Th 11:30-15:30, 17:30-21:30; Fr-Sa 11:30-15:30, 17:30-22:30; Su 15:30-20:00
+F|52.20006|8.96134|Friedhof Veltheim|
+F|52.20383|8.87192||
+F|52.20463|8.83219|Friedhof Mooskamp|
+F|52.20870|8.91855||
+F|52.21511|8.82071|Friedhof Rehme|
+F|52.22055|8.87794|Friedhof Vennebeck|
+F|52.22502|8.95778|Friedhof Lohfeld|
+F|52.22863|8.87456||
+F|52.22899|8.90597||
+F|52.22952|8.83024||
+F|52.23546|8.92193||
+F|52.23683|8.92509|Jüdischer Friedhof|
+F|52.23741|8.92387|Friedhof Hausberge|
+F|52.24491|8.88360|Erbbegräbnis Ströver-Wedigenstein|
+F|52.24938|8.99278||
+F|52.25214|8.94049||
+F|52.25365|8.90836||
+F|52.25960|8.85937|Friedhof Häverstädt|
+F|52.25984|8.87245|ehemaliger Friedhof Häverstädt Mitte|
+F|52.26098|8.91230|Neuer Friedhof Barkhausen|
+F|52.26504|8.85302|Friedhof Dützen|
+F|52.26528|8.81668|Friedhof Haddenhausen|
+F|52.26528|8.95715|Friedhof Meißen|
+F|52.26869|8.88088|Friedhof Bölhorst|
+F|52.27133|8.86316|Friedhof Dützen Mitte|
+F|52.27331|8.89724|Jüdischer Friedhof Minden|
+F|52.27336|8.85448|Erbbegräbnis|
+F|52.27593|8.87912||
+F|52.27894|8.89186|Südfriedhof|
+F|52.28209|8.89749||
+F|52.29465|8.97246|Friedhof Dankersen|
+M|52.21081|8.81307|NP|Mo-Sa 07:00-20:00
+M|52.21131|8.81308|AY Markt|Mo-Sa 09:00-19:00
+M|52.21186|8.81221|Edeka|Mo-Sa 09:00-20:00
+M|52.21434|8.87769|Penny|
+M|52.21686|8.80306|Lidl|
+M|52.21759|8.80421|Aldi|Mo-Sa 07:00-21:00
+M|52.21802|8.80039|Spar Express|
+M|52.21807|8.80061|Jet Tankstelle|Mo-Fr 05:00-24:00; Sa 06:00-24:00; Su,PH 07:00-24:00
+M|52.22203|8.83815|Mini Shop|
+M|52.22700|8.82526|Penny|Mo-Sa 07:00-21:00
+M|52.22767|8.89913|Nah + Gut Preuss|Mo-Sa 07:00-21:00
+M|52.23826|8.91444|Aldi|Mo-Sa 07:00-21:00
+M|52.23966|8.91986|WEZ|Mo-Sa 07:00-22:00; PH off
+M|52.25154|8.92990|Lidl|Mo-Sa 07:00-21:00
+M|52.25577|8.93245|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.25908|8.90028|Denns BioMarkt|Mo-Sa 08:00-20:00
+M|52.25977|8.93658|Edeka Thielking|Mo-Sa 08:00-20:00
+M|52.26177|8.89891|EDEKA Center Hawig|Mo-Sa 08:00-21:00
+M|52.26402|8.90662|Lidl|Mo-Sa 07:00-21:00
+M|52.27226|8.86649|E-Center Röthemeier|Mo-Sa 07:00-22:00
+M|52.27254|8.88537|WEZ|Mo-Sa 07:00-22:00
+M|52.27276|8.88747|Aldi|Mo-Sa 07:00-21:00
+M|52.27321|8.90155|Sinem|Mo-Fr 08:00-19:30; Sa 08:00-19:00
+M|52.27516|8.88874|Lidl|Mo-Sa 07:00-21:00
+M|52.27957|8.88134|Rodenbecker Kauflädchen|
+M|52.28518|8.89413||
+M|52.28585|8.95166|Aldi|PH off; Mo-Sa 07:00-20:00
+M|52.28625|8.89313|Mix Markt|Mo-Fr 09:00-19:00; Sa 09:00-15:00
+M|52.28625|8.95074|WEZ|Mo-Sa 07:00-21:00; PH off
+M|52.28630|8.91430|Kandahar Market|Mo-Sa 08:00-20:00
+M|52.28642|8.91330|Nab Supermarkt|Mo-Sa 10:00-18:00
+M|52.28647|8.89251|Layan Markt|
+M|52.28659|8.90022|PENNY|Mo-Sa 07:00-22:00
+M|52.28687|8.91528|Hung Asia Supermarkt|Mo-Sa 09:30-18:00
+M|52.28707|8.94317|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.28721|8.90922|König Market|Mo-Fr 08:30-19:00; Sa 08:30-19:30
+M|52.28804|8.94405|Lidl|
+M|52.28860|8.92669|Damaskus Haus|
+M|52.28918|8.93658|Lai Thai Asia Shop|Mo-Sa 09:30-18:30
+M|52.28918|8.94036|Can Markt|
+M|52.28958|8.93862|Rewe|Mo-Sa 07:00-22:00
+M|52.29041|8.93044||
+M|52.29123|8.89971|Türkuaz Market|
+M|52.29199|8.90319|WEZ|Mo-Sa 07:00-22:00
+M|52.29217|8.88348|Aldi|Mo-Sa 07:00-21:00
+M|52.29235|8.88440|Lidl|Mo-Sa 07:00-21:00
+M|52.29252|8.88657|Edeka Center Minden|Mo-Sa 07:00-22:00
+M|52.29298|8.90256|Denns BioMarkt|Mo-Sa 08:00-20:00; Su off; PH off
+M|52.29815|8.91066|Lidl|Mo-Sa 07:00-21:00
+T|52.20983|8.87241||Mo-Su,PH 00:00-24:00
+T|52.21086|8.93432||
+T|52.21129|8.93188||
+T|52.21351|8.81269||
+T|52.22198|8.83750||
+T|52.22395|8.83870||
+T|52.23918|8.92001||Su open
+T|52.24140|8.80790||
+T|52.24147|8.93613||
+T|52.24540|8.90616||
+T|52.24646|8.91888||
+T|52.24650|8.90145||
+T|52.24653|8.90129||
+T|52.25090|8.92814||
+T|52.26369|8.84178||
+T|52.27950|8.89341||
+T|52.28693|8.91743||Mo-Su 06:00-21:45
+T|52.28735|8.92542||
+T|52.28914|8.91877||
+T|52.29017|8.93542||
+T|52.29067|8.93465||24/7
+W|52.22284|8.83772||
+W|52.22284|8.83867||
+W|52.22335|8.83952||
+W|52.22356|8.83832||
+W|52.22445|8.83651||
+W|52.22479|8.83675||
+W|52.22496|8.83868||
+W|52.22578|8.83874||
+W|52.23852|8.92142||
+W|52.24134|8.80728||
+W|52.28762|8.91756|Trinkwassersäule Markt|
+W|52.28878|8.91665|Wasserspender am Scharn|

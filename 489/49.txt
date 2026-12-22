@@ -1,0 +1,18 @@
+B|48.91441|9.89003|Maier|
+B|48.93383|9.99170|Bäckerei Schürle|
+B|48.93440|9.99156|Bäckerei Berroth|
+B|48.96639|9.84491|Bäckerei Sanwald|
+C|48.90002|9.93758|Café Höfler|
+F|48.91045|9.96686||
+F|48.91568|9.88918||
+F|48.91853|9.88992||
+F|48.93490|9.99394||
+F|48.94719|9.85767|Friedhof Laufen|
+F|48.95742|9.96345||
+F|48.96206|9.99857||
+F|48.96814|9.84480|Friedhof Sulzbach am Kocher|
+F|48.98495|9.90652|Kinderfriedhof Gantenwald|
+M|48.91724|9.89397|Gröninger-Markt|
+M|48.96500|9.83446|Netto Marken-Discount|Mo-Sa 07:00-20:00
+W|48.90756|9.99310||
+W|48.99731|9.86584|Heiligenbrunnen|

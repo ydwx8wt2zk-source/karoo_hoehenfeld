@@ -1,0 +1,136 @@
+B|50.51496|5.40792|Boulangerie Pâtisserie Degard|
+B|50.53074|5.56685|Boulangerie Rousselle|
+B|50.53355|5.56597|Julien Pâtissier|We,Fr-Su 07:00-17:00
+B|50.53859|5.47981|Bara|
+B|50.54058|5.57876|Boulangerie Labasse-Jacques|We-Su 07:30-18:30; PH 07:30-17:00; PH +1 day off
+B|50.54236|5.47479|Délices d'Anges|
+B|50.54360|5.52591|Fournil de Michel|
+B|50.54799|5.59030|Dim|
+B|50.55165|5.44991|Boulangerie-Patisserie de La Pavée|We-Sa 08:30-18:00; Su 08:30-16:00
+B|50.56717|5.54699|Chez Blanche|
+B|50.56774|5.55097|Point Chaud|Mo-Su 05:30-18:00; 2026 Dec 24,2026 Dec 31 05:30-17:00; 2026 Dec 25 07:00-16:00; 2027 Jan 01 off
+B|50.56814|5.58336|Mignolet|
+B|50.56917|5.54665|Le Délice du Pain|Mo-Sa 07:00-17:30; Su 07:00-16:00
+B|50.57948|5.49975|Humblet|Mo,Th-Sa 06:30-17:30; Su 06:30-16:00
+B|50.58106|5.50687|L'Alliance du Pain|Tu-Fr 06:30-18:00; Sa 07:00-17:00; Su 07:00-16:00
+B|50.58201|5.40517|Boulangerie Tartempion|
+B|50.58363|5.42621|Le nuage gourmand|
+B|50.58401|5.43591||
+B|50.58523|5.50638|Point Chaud|Mo-Fr 05:30-17:30; Sa 06:30-17:30; Su 06:30-17:00; 2026 Dec 24,2026 Dec 31 05:30-16:30; 2026 Dec 25 07:30-16:30; 2027 Jan 01 off
+B|50.58698|5.54304|Les Capucines|Mo-Fr 06:30-13:00,14:00-17:00; Th off; Sa 06:30-17:00; Su 06:30-15:00
+B|50.58906|5.46493|La Cerise sur le Gâteau|Mo 09:00-17:00; Th,Fr 07:00-18:00; Sa,Su 08:00-17:00
+B|50.59047|5.49541|L'Alliance du Pain|
+B|50.59168|5.57119|La récré des gourmands|Mo-Fr 07:00-17:00; Sa 07:00-14:00
+B|50.59274|5.57601|L'écureuil|
+B|50.59402|5.49248|Champ des Saveurs|Mo 07:30-17:00; We-Sa 07:30-17:00; Su 08:00-16:00
+B|50.59707|5.51119|Boulangerie Firat|Mo-Su 06:30-18:30
+B|50.59962|5.51124|Plenevaux|Tu-Fr 08:00-17:30; Sa 08:00-17:00
+B|50.59974|5.44818|Point Chaud|Mo-Su 05:30-17:00; 2026 Dec 24,2026 Dec 31 05:30-16:30; 2026 Dec 25 07:00-16:00; 2027 Jan 01 off
+C|50.50154|5.47774|Kilomètre Zéro|Sa,Su 10:00-17:00; Fr 11:00-17:00; Th 15:00-21:00; Mo-We off
+C|50.52569|5.59483|Buvette FC Fontin|
+C|50.53057|5.59154|La Ferme Requier|We-Su 14:00-18:00
+C|50.53149|5.57199|La Charlotte aux Fraises|
+C|50.53314|5.56695|Bar laitier|Tu-Su 14:00-21:00
+C|50.54295|5.48894|Avalanche de Saveurs Artisan Glacier|Mo-Su,PH 14:00-22:00
+C|50.55527|5.57791|Oscar wine and concept store|
+C|50.56915|5.58418|Glacier La Boule|We-Su 14:00-22:00
+C|50.56974|5.58410|SNÖ|Tu 14:00-19:00; We-Sa 11:00-19:00; Su 10:00-19:00
+C|50.57300|5.53692|Glacier Fasoli|Mo,We-Su 13:30-22:00
+C|50.58152|5.50745|Les Salons Ranieri|
+C|50.58870|5.46299|Glacier Yola|
+C|50.59000|5.57109|Le Campus|Mo-Fr 11:30-22:30; Su 10:30-22:30
+C|50.59719|5.44971||
+F|50.50039|5.50913|Cimetière de Villers-aux-Tours|
+F|50.50799|5.58391||
+F|50.50988|5.41893||
+F|50.52638|5.58867||
+F|50.52997|5.40411|Cimetière de Saint-Séverin|
+F|50.53001|5.41273||
+F|50.53377|5.48623|Cimetière de Rotheux|
+F|50.53492|5.58057|Esneux II|
+F|50.53636|5.58412||
+F|50.54341|5.52686||
+F|50.54385|5.58020|Cimetière de Hony|
+F|50.54748|5.46545||
+F|50.54958|5.53564||
+F|50.55649|5.44958||
+F|50.55969|5.57549|Cimetière de Tilff 2|
+F|50.56574|5.58633|Cimetières de Tilff 1 et 3|
+F|50.57156|5.53369|Cimetière de Boncelles|
+F|50.57451|5.54345|Cimetière militaire de Boncelles|
+F|50.58324|5.40525|Ancien cimetière d'Engis|
+F|50.58386|5.54872|Cimetière du Gros Hêtre|
+F|50.58421|5.45167|Cimetière d'Ivoz-Ramet|
+F|50.58564|5.49070|Cimetière de la Bergerie|
+F|50.58724|5.55534|Cimetière de la Cense rouge|
+F|50.58846|5.50864|Cimetière des Biens Communaux|
+F|50.59615|5.44122||
+F|50.59617|5.53955|Cimetière des Communaux|
+F|50.59747|5.40935||
+F|50.59869|5.40807||
+M|50.51871|5.41287|Proxy Delhaize Saint-Séverin|
+M|50.52235|5.42112|Intermarché|
+M|50.52340|5.42025|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|50.53004|5.57163|AD Delhaize|Mo-Sa 08:30-19:00; Su 08:30-18:00
+M|50.53300|5.56700|Épicurieux|Tu-Sa 10:00-18:30
+M|50.53350|5.56601|Night shop Esneux|
+M|50.53713|5.48969|Proxy Delhaize|
+M|50.53999|5.46288|Bio Fagnes|
+M|50.54096|5.57793|Al Bètchète|
+M|50.54166|5.47348|Bonjour|
+M|50.54253|5.47704|Bonjour|
+M|50.56376|5.54805|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00
+M|50.56391|5.57511|Intermarché|Mo-Sa 08:30-20:00; Su 08:00-12:00
+M|50.56435|5.54948|Epice'riz|Tu-Fr 10:00-20:00; Sa-Su 10:00-19:00
+M|50.56560|5.55064|Delhaize|
+M|50.56630|5.54753|Fou d'Italie|Tu-Sa 10:30-18:30
+M|50.56701|5.58021|Le blé en herbe|Mo 13:00-18:30; Tu-Fr 09:30-18:30; Sa 09:30-18:00
+M|50.56707|5.58026|Les Tentations vosgiennes|
+M|50.56723|5.55089|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.56828|5.54790|Aldi|
+M|50.56897|5.58354|Tilff Alimentation|
+M|50.57020|5.54997|Carrefour|
+M|50.57527|5.53637|Au vert G|Tu,We,Fr 09:30-18:30; Th 09:30-20:00; Sa 09:30-18:00; Su 09:30-13:00
+M|50.57541|5.53609|Soeurs Saveur|
+M|50.58151|5.40315|Delhaize|
+M|50.58314|5.50393||
+M|50.58504|5.50679|Imran Shop|Tu-Su 18:00-22:00
+M|50.58529|5.50674||Tu-Su 10:30-17:00
+M|50.58562|5.41454|total|
+M|50.58647|5.41991|Shop Total|
+M|50.58690|5.50495|Louis Delhaize|Mo-Fr 07:00-20:00; Sa 09:00-18:00; Su 10:00-19:00
+M|50.58729|5.50672|Zenab Market|Mo-Sa 06:00-23:00; Su 08:00-23:00
+M|50.58743|5.50432|Delhaize|
+M|50.58872|5.46267|Spar|Mo 12:00-19:30; Tu-Sa 08:00-19:30; Su 08:00-13:00
+M|50.58977|5.49654|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00
+M|50.59103|5.57172|Uhoda l'Épicerie|Mo-Su 07:00-20:00
+M|50.59275|5.49799|Press Shop|
+M|50.59335|5.45313|Fermette Godelaine|Tu-Fr 09:30-18:30; Sa 09:30-17:00
+M|50.59363|5.49407|Meto|Mo-Su 09:00-21:00
+M|50.59492|5.49944|Nuri Baba|
+M|50.59537|5.50166|Intermarché|Mo 12:00-19:00; Tu-Sa 08:30-19:00; Su 08:30-12:00
+M|50.59538|5.50990|Euro Press Shop|Mo 08:00-20:00; We-Su 08:00-20:00
+M|50.59565|5.53793|Carrefour|Mo 13:00-19:00; Tu-Sa 08:00-19:00; Su 08:00-13:00
+M|50.59610|5.50177|MF Concorde Shop|
+M|50.59620|5.46400|Lidl|
+M|50.59632|5.46539|Aldi|
+M|50.59823|5.51144|Akwaba chez Souary|Mo-Sa 11:00-20:30
+M|50.59884|5.46782|AD Delhaize|
+M|50.59928|5.51100|Superette Cosmat|Mo,Tu,Th,Sa 08:30-18:30; Fr 08:00-19:30; Su 09:30-20:00
+M|50.59954|5.50370|Night & Day|Mo 08:00-23:00; Tu-Fr 06:00-23:00; Su 07:00-24:00
+M|50.59958|5.44809|Carrefour Market|
+T|50.50484|5.42221||
+T|50.50505|5.42266||
+T|50.58162|5.56524||
+T|50.58189|5.56608||
+T|50.58319|5.56769||
+T|50.58400|5.56924||
+T|50.58414|5.56955||
+T|50.58480|5.56641||
+T|50.58883|5.54217||
+T|50.59475|5.44050||24/7
+W|50.54149|5.55862|Fontaine publique de Ham|
+W|50.55980|5.57491||
+W|50.58439|5.56977||
+W|50.58458|5.56672||
+W|50.58613|5.56015||

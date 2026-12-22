@@ -1,0 +1,34 @@
+B|50.71281|9.44837|Udenhausener Bauernbrot|
+B|50.72106|9.41732|Bauernbrotbäckerei Rüffer|
+B|50.74063|9.46647|Bäckerei Lind|Mo,Tu,We,Th,Fr 06:30-13:00; Mo,Tu,Th,Fr 14:00-18:00; Sa 06:00-13:00; Su 08:00-11:00
+B|50.77547|9.51505|Backerei Reitd|
+C|50.71000|9.53827|Dorfkrug|
+C|50.79313|9.47404|Lavazza|
+F|50.71070|9.53576||
+F|50.71393|9.54108|Schlitzerländer Waldfriedhof|
+F|50.71576|9.57655|Friedhof Queck|
+F|50.71602|9.44861|Friedhof Udenhausen|
+F|50.72344|9.42686|Friedhof Schwarz|
+F|50.72960|9.57368|Friedhof Rimbach|
+F|50.73629|9.45253|Friedhof Eulersdorf|
+F|50.73953|9.48263||
+F|50.74256|9.43122|Friedhof Reimenrod|
+F|50.74343|9.47187|Stadtfriedhof|
+F|50.74351|9.47173|Friedhof Grebenau|
+F|50.74707|9.57743|Friedhof Ober-Wegfurth|
+F|50.74909|9.48383|Friedhof Wallersdorf|
+F|50.75364|9.43528|Friedhof Bieben|
+F|50.75811|9.50606|Friedhof Hatterode|
+F|50.75859|9.40134|Friedhof Lingelbach|
+F|50.76733|9.59149|Friedhof Solms|
+F|50.77248|9.52592|Jüdische Friedhof Breitenbach|
+F|50.77314|9.51756|Friedhof Breitenbach|
+F|50.77667|9.55038|Friedhof Oberjossa|
+F|50.77692|9.56853|Friedhof Niederjossa|
+F|50.78038|9.47379|Friedhof Gehau|
+M|50.71386|9.44951|Neeb´s Bauernladen|
+M|50.74046|9.46643|Netto Marken-Discount|closed
+M|50.74258|9.47380|Edekamarkt Köhler|
+M|50.77545|9.51509|Gutkauf|
+T|50.79305|9.47387||
+W|50.74268|9.43092||

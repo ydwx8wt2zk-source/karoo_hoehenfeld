@@ -1,0 +1,26 @@
+B|49.68431|5.37760|Boulangerie Just'un Chocolat SRL|
+B|49.69792|5.30803|Piquard|
+B|49.69802|5.30897|Poncelet-Bouillon|Tu-Su 06:45-18:45
+C|49.69787|5.31000|Les Chocolats d'Edouard|
+C|49.69868|5.31127|L’Auberge des Aventuriers|Th-Tu 08:00-20:00; Fr 08:00-22:00; Sa 10:00-22:00; Su 10:00-22:00; PH off
+F|49.60258|5.33759||
+F|49.61247|5.35194||
+F|49.61635|5.28938||
+F|49.61930|5.33171|Ancien Cimetière de Villers-devant-Orval|
+F|49.61947|5.33571|Nouveau Cimetière de Villers-devant-Orval|
+F|49.64095|5.34942||
+F|49.66966|5.30695||
+F|49.68502|5.37601|Cimetière de Pin|
+F|49.69491|5.37280|Cimetière d'Izel|
+F|49.69689|5.32708|Nouveau Cimetière de Florenville|
+F|49.69993|5.31987|Ancien Cimetière de Florenville|
+M|49.61882|5.33149|Le comptoir de Villers|
+M|49.69720|5.30345||
+M|49.69725|5.31967|Delhaize|Mo-Th, Sa 08:30-19:00; Su 08:30-18:30; Fr 08:30-18:30
+M|49.69804|5.29923|Trafic|
+M|49.69804|5.30932|Épicerie Paysanne|We-Sa 10:00-18:00
+M|49.69808|5.31516|Carrefour Market|Sa-Th 08:30-19:00; Fr 08:30-19:30
+M|49.69821|5.29863|ALDI|
+T|49.63638|5.34686||
+T|49.63908|5.34807||
+W|49.67228|5.23980||

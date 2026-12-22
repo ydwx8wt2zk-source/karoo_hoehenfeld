@@ -1,0 +1,49 @@
+B|52.27389|9.36814|Calenberger Backstube|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-11:00
+B|52.27833|9.35179|MAXI Backstube|
+B|52.29297|9.33410|Stummeyer & Helle|
+B|52.29297|9.33412|Knöpchen Bäcker und Kiosk|
+C|52.20073|9.38412|Cafe im Freibad Fischertal|Mo-Fr 14:00-20:00; Sa,Su,PH 13:00-20:00
+C|52.20171|9.24763|Cafe Rohdeneck|Sa-Mo 14:00-17:00
+C|52.20461|9.28809|Landfrauencafé Schillathöhle|Sa,Su,PH 11:00-18:00; Nov Sa 13:00-18:00; Dec,Jan off
+C|52.22370|9.22243|Segafredo|
+C|52.22634|9.23241|Coffee Fellows|
+C|52.25816|9.30750|Segafredo|
+C|52.27370|9.37070|Eisdiele Dolomiti|We-Mo 11:00-21:00
+C|52.27403|9.36756|Eiscafé Eismädels|Mo-Su 13:00-18:00; We,Th off
+C|52.27724|9.36900|Café Crema|Tu-Fr 06:30-18:00; Sa 06:30-13:00; Su 11:30-17:00; Mo off
+C|52.27828|9.35188|MAXI|Mo-Su 14:00-22:00
+F|52.20786|9.39490|Friedhof Bakede|
+F|52.21134|9.28972|Friedhof Langenfeld|
+F|52.21231|9.24304|Friedhof Rannenberg|
+F|52.22389|9.38048||
+F|52.22598|9.25016|Kriegsgräberstätte Am Horn|
+F|52.22633|9.37696||
+F|52.22968|9.27985|Jüdischer Friedhof Auetal-Hattendorf|
+F|52.23004|9.23959|Friedhof Rehren|
+F|52.23585|9.20679|Friedhof Kathrinhagen|
+F|52.23622|9.28116|Friedhof Hattendorf|
+F|52.23848|9.28219||
+F|52.24639|9.32039||
+F|52.24857|9.35450||
+F|52.25199|9.24885|Friedhof Westerwald|
+F|52.26082|9.39338||
+F|52.26364|9.28044|Friedhof Altenhagen|
+F|52.26928|9.30947||
+F|52.27578|9.36496|Jüdischer Friedhof Lauenau|
+F|52.27620|9.36021||
+F|52.28366|9.37571||
+F|52.28659|9.33966||
+F|52.28843|9.28212||
+F|52.29034|9.21104|Friedhof Wendthagen|
+F|52.29178|9.23968||
+M|52.26727|9.36920|Aldi|Mo-Sa 07:00-21:00
+M|52.26786|9.36916|PENNY|Mo-Sa 07:30-20:00
+M|52.27151|9.37042|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|52.27407|9.36963|EDEKA|Mo-Fr 07:30-19:00; Sa 07:30-18:00
+T|52.22363|9.22241||24/7
+T|52.22541|9.22986||
+T|52.22658|9.23248||
+T|52.25819|9.30728||
+T|52.26196|9.31407||
+T|52.27469|9.35483|Dixi|
+W|52.28348|9.22120|Schwefelquelle|

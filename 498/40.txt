@@ -1,0 +1,80 @@
+B|49.83405|8.01328|Bäckerei Grünewald|Mo-Fr 06:00-17:00; Sa 06:00-14:00; Su 07:30-10:30
+B|49.84036|8.11480|Bäckerei Kindlmann|
+B|49.84465|8.11303|Bäcker Görtz|Mo-Sa 06:00-20:00; Su 07:30-12:00
+B|49.84491|8.11181|Bäckerei Kindlmann|
+B|49.84569|8.17401|Steinis Backshop|
+B|49.86511|8.17108||
+B|49.87192|8.14654|Werner's Backstube|Mo-Sa 06:00-19:00; Su 07:00-11:00
+B|49.87466|8.15062|Kindlmann|
+B|49.87604|8.16441|Werner's Backstube|Mo-Sa 06:00-20:00; Su 07:00-13:00
+C|49.80817|8.05647|Eiscafé Emrich|
+C|49.83470|8.05072|KaffeeStübche|Th-Mo 09:00-10:00, 11:00-12:00
+C|49.83488|8.05941|Nachtigallenhof|Fr-Su,PH 14:00-18:00
+C|49.83739|8.11438|Grünewald|
+C|49.83806|8.11647|Eis Café CO-COO|Mo-Su 11:00-21:00
+C|49.83809|8.11659|Dolomiti|
+C|49.83874|8.11489|Lucky Bubble Tea|Tu-Sa 10:00-18:00; Mo,PH off
+C|49.86747|8.07064|Winzerkaffee Wetzler|
+C|49.87348|8.15359|Restaurant de la rue|
+C|49.87470|8.15063|Eiscafe Dolomiti|
+C|49.87577|8.14762||
+C|49.89993|8.02880|Dorfcafé|Fr 14:00-17:00; Sa 11:00-17:00
+F|49.80192|8.19345||
+F|49.80477|8.11774||
+F|49.80649|8.06361||
+F|49.81088|8.13287||
+F|49.82096|8.06042||
+F|49.82153|8.08209|Historischer Judenfriedhof|
+F|49.82285|8.08604||
+F|49.83003|8.17478||
+F|49.83417|8.02429|Friedhof Gau-Bickelheim|
+F|49.83516|8.02493||
+F|49.83523|8.05788||
+F|49.83578|8.04542|Jüdischer Friedhof|
+F|49.83654|8.06429|Jüdischer Friedhof ab 1840|
+F|49.83746|8.11929||
+F|49.84254|8.11857|Alter jüdischer Friedhof|
+F|49.84383|8.17551||
+F|49.84423|8.17549|Jüdischer Friedhof Schornsheim|
+F|49.84495|8.08873||
+F|49.84787|8.04629||
+F|49.86151|8.17366||
+F|49.86178|8.17257|Friedhof Udenheim|
+F|49.86301|8.14186|Friedhof Ober-Saulheim|
+F|49.86639|8.06470||
+F|49.87051|8.01651|Friedhof Sankt Johann|
+F|49.87083|8.04382|Friedhof Wolfsheim|
+F|49.87465|8.14673|Jüdischer Friedhof Saulheim|
+F|49.87493|8.14636|Friedhof Nieder-Saulheim|
+F|49.88334|8.07510||
+F|49.88350|8.08500|Friedhof|
+F|49.89022|8.09074|Jüdischer Friedhof|
+F|49.89651|8.09016|Friedhof Jugenheim i. Rhh.|
+F|49.89896|8.02534|Friedhof Ober-Hilbersheim|
+M|49.80677|8.19339|EHLEGO Landmarkt|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su,PH 07:30-17:00
+M|49.81393|8.05798|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.83394|8.01306|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|49.83558|8.02062|Ihre Kette|Mo, We-Fr 07:30-12:30, 14:30-18:00; Tu 07:30-12:30; Sa 07:00-13:00
+M|49.83742|8.11417|PENNY|Mo-Sa 07:30-21:00
+M|49.83821|8.11692|bioladen*|
+M|49.84437|8.11303|REWE|Mo-Sa 07:00-22:00; PH off
+M|49.84489|8.11150|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|49.85045|8.12104|Lidl|Mo-Sa 07:00-21:00; Su off; PH off
+M|49.85105|8.12238|BIN1 Türkischer Lebensmittelmarkt|
+M|49.85270|8.12195|ALDI Süd|Mo-Sa 08:00-20:00
+M|49.85313|8.12228|Umut Markt|
+M|49.87213|8.14668|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|49.87590|8.16448|Rewe|Mo-Sa 07:00-22:00
+M|49.87668|8.16709|Norma|Mo-Sa 08:00-20:00
+M|49.87672|8.16447|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.88432|8.07671|Lisabeth’s|Sa-Su 08:00-12:00
+M|49.89282|8.08746|JenTi-Markt|
+T|49.80501|8.05113||
+T|49.80528|8.05331||
+T|49.83528|8.05688||
+T|49.83667|8.11640||
+T|49.84769|8.04554||
+T|49.86204|8.17241||
+T|49.86719|8.17662||
+T|49.89058|8.08353|Am Spielplatz der Nieder-Ramstädter Diakonie|
+W|49.84020|8.14262||

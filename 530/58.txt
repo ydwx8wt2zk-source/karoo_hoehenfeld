@@ -1,0 +1,37 @@
+B|53.00051|11.73179|Bäcker Armster|Mo-Fr 07:00-19:00; Sa 07:00-14:00
+B|53.00261|11.75633|Bäckerei Erfert|Mo-Fr 07:00-12:00,14:00-17:00
+B|53.00408|11.75452||
+B|53.00843|11.75465|Grünberg|
+B|53.01017|11.74317|Götz|
+C|53.00032|11.78574|Eiscafe Breese|Tu-Su 14:00-19:00
+C|53.00228|11.76272|Ha Jani|Mo-Fr 07:00-18:00
+C|53.00935|11.65207|Das kleine Hofcafe|Su 13:30-17:30
+C|53.02286|11.78023|Cafe Eisbär|Mar-Oct Mo-Su 13:00-18:00
+C|53.02359|11.68027|Auengärtchen Boutique Bistro I Hofladen|"Öffnungszeiten bitte über Insta oder Facebook prüfen @auengaertchen"
+F|53.00403|11.73935|Friedhof Wittenberge|
+F|53.01264|11.78664|Friedhof Breese|
+F|53.02887|11.67717|Friedhof Wentdorf|
+F|53.03034|11.78496|Friedhof Weisen|
+F|53.03251|11.66099|Friedhof Cumlosen|
+F|53.03664|11.73013||
+F|53.03752|11.68490|Friedhof Motrich|
+F|53.04432|11.62002||
+F|53.05217|11.77755|Friedhof Schilde|
+F|53.05919|11.62744|Friedhof Bernheide|
+F|53.07606|11.60096|Friedhof Lanz|
+F|53.07817|11.76388|Friedhof Dergenthin|
+F|53.08088|11.64687|Friedhof Lenzersilge|
+F|53.09841|11.68768|Friedhof Laaslich|
+M|53.00064|11.73181|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|53.00282|11.76262|avec|Mo-Fr 05:00-20:00; Sa,Su 07:00-20:00
+M|53.00303|11.72166|E-Center|
+M|53.00360|11.71933|Aldi|Mo-Sa 07:00-20:00
+M|53.00411|11.75422|NORMA|Mo-Sa 08:00-20:00; PH off
+M|53.00528|11.75803|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|53.00836|11.75442|Penny|Mo-Sa 07:00-20:00
+M|53.01029|11.75953||
+M|53.01767|11.74156|Lidl|
+T|53.00019|11.75491||
+T|53.00182|11.74332||
+T|53.00263|11.76145||Mo-Su 06:00-22:00
+T|53.00520|11.73248||

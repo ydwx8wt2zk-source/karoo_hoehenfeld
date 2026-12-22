@@ -1,0 +1,67 @@
+B|49.80193|6.72100|Die Lohner's|Mo-Fr 06:30-18:00, Sa 06:30-14:00; Su,PH 08:00-11:00
+B|49.80826|6.68411|Die Lohner's|Mo-Sa 07:00-22:00
+B|49.80906|6.76452|Bäckerei Dietz|Mo-Fr 06:00-18:30; Sa 06:00-18:00; Su 07:00-17:00
+B|49.81504|6.61547|Bäckerei Heckmann|Mo-Th 05:00-14:00; Sa, Su 06:00-12:00; PH 06:00-12:00; Fr 05:00-12:00
+B|49.81599|6.69585|Bäckerei Dietz|Mo-Fr 06:00-18:00; Sa 06:00-12:00; Su 08:00-11:00
+B|49.81669|6.75119|Biebelhausener Mühle|Mo-Sa 08:00-22:00; PH off
+B|49.81982|6.74950|Wildbadmühle|Mo-Fr 05:30-18:00; Sa 05:30-14:00; Su 06:00-14:00
+B|49.82030|6.74195|Gillen|Mo-Sa 06:30-20:00; PH off
+B|49.82055|6.75254|Bäckerei Wintrich|
+B|49.82175|6.75316|Backwaren Peters|
+B|49.82247|6.75315|Kenner Bäcker|
+B|49.89208|6.69672|Hans Reichertz|
+B|49.89765|6.70434|Café Flesch|Mo-Fr 06:00-18:30; Sa 06:00-17:00; Su 07:00-11:00,13:30-17:00
+C|49.80639|6.68600|Bistro|
+C|49.81024|6.68644|Café International|
+C|49.81694|6.75243|Eiscafé Cortina|PH,Mo-Su 10:00-22:00
+C|49.82002|6.75094|Stadt-Café Brunnenzentrum|Mo-Fr 09:00-17:00; Sa off; Su 09:00-18:00
+C|49.82130|6.74234|Die Lohner's|Mo-Fr 07:00-19:00; Sa 07:00-18:00; Su 08:00-18:00
+C|49.82411|6.75338|Eiscafé Siena|
+C|49.82718|6.74214|Süß & Salzig|
+F|49.80895|6.76958||
+F|49.81033|6.68103|Alter Pastorenfriedhof|
+F|49.81323|6.61735|Ehemaliger Jüdischer Friedhof|
+F|49.81338|6.61771|Ehemaliger Jüdischer Friedhof|
+F|49.81362|6.61669||
+F|49.81387|6.67338||
+F|49.81560|6.62280|Jüdischer Friedhof|
+F|49.81694|6.73699||
+F|49.82228|6.75764||
+F|49.82431|6.70899|Friedhof der Familie Adolf Heinrich Kraemer|
+F|49.82596|6.70140|Friedhof Quint|
+F|49.82732|6.75225|Jüdischer Friedhof|
+F|49.83909|6.62882|Jüdischer Friedhof|
+F|49.84355|6.63978||
+F|49.85488|6.76540||
+F|49.86523|6.66325||
+F|49.86895|6.61811||
+F|49.88094|6.66089||
+F|49.88156|6.74970||
+F|49.89028|6.68994||
+F|49.89181|6.61908||
+F|49.89489|6.75436||
+M|49.80395|6.71605|Rewe|Mo-Sa 07:00-22:00; Su, PH off
+M|49.80410|6.71703|Aldi|Mo-Sa 08:00-20:00; Su, PH off
+M|49.80825|6.68443|Rewe|Mo-Sa 07:00-22:00
+M|49.80919|6.76426|Norma|Mo-Sa 07:00-21:00; PH off
+M|49.81665|6.75101|EDEKA Center|Mo-Sa 08:00-22:00; PH closed
+M|49.81909|6.74406|Lidl|Mo-Sa 07:00-22:00; PH off
+M|49.81946|6.74643|Aldi Süd|Mo-Sa 07:00-21:00; PH off
+M|49.82019|6.74872|Schweicher Bioladen|Mo-Fr 09:00-19:00; Sa 08:30-13:00
+M|49.82023|6.74194|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|49.83639|6.63384|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|49.85770|6.77347|REWE|Mo-Sa 07:00-21:45
+M|49.85788|6.76301|Eine-Welt-Laden|Tu-Th 15:00-18:00; Fr 10:00-12:00,15:00-18:00; Sa 09:00-12:00
+M|49.89779|6.70420|Netto Marken-Discount|Mo-Sa 07:00-20:00
+T|49.80054|6.72603||
+T|49.80408|6.76522||
+T|49.80435|6.77886||
+T|49.80736|6.68548||
+T|49.80897|6.76886||
+T|49.81554|6.74754||
+W|49.80855|6.76910||
+W|49.80975|6.77021||
+W|49.81973|6.75045|Trinkwasserspender|
+W|49.82078|6.75548|Trinkwasserspender|
+W|49.82100|6.75259|Trinkwasserspender|
+W|49.82171|6.75340||

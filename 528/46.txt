@@ -1,0 +1,32 @@
+B|52.84678|9.22551|Backstube Schröder|Mo-Sa 07:00-20:00; Su 08:00-11:00
+B|52.88817|9.30600|Landbäckerei Meyer|Mo-Fr 05:30-18:30; Sa 06:00-12:30; Su 07:30-10:30
+C|52.84065|9.30624|Erzählcafé|Th,Fr 12:00-17:00; Sa,Su 12:00-18:00
+C|52.84366|9.34641|Aller Café|May-Oct Su,PH 14:00-17:00
+C|52.85020|9.23324|Baalk Backbord|Mo-Fr 05:30-18:00; Sa 06:30-16:00; Su 07:30-17:00
+F|52.81082|9.39321||
+F|52.81431|9.32384|Friedhof Hülsen|
+F|52.81910|9.26079|Friedhof Diensthop|
+F|52.83585|9.31139|Friedhof Westen|
+F|52.83739|9.22666|Waldfriedhof Dörverden|
+F|52.84260|9.35187|Friedhof Otersen|
+F|52.85050|9.23252|Alte Friedhof|
+F|52.85478|9.24097|Friedhof Stedorf|
+F|52.85562|9.35205|Friedhof Wittlohe|
+F|52.87707|9.30853|Friedhof Hohenaverbergen|
+F|52.88288|9.27064|Ahneberger Friedhof|
+F|52.88610|9.22588|Friedhof Stedebergen|
+F|52.88819|9.36253|Friedhof Neddenaverbergen|
+F|52.89598|9.33822|Friedhof Armsen|
+F|52.89655|9.30528|Friedhof Luttum|
+F|52.89711|9.23102|Wahneberger Friedhof|
+M|52.81681|9.32617|Lada|
+M|52.83965|9.30305|Rosenbrock|Tu,Sa 06:30-12:00; Mo,We-Fr 06:30-12:00,14:30-18:00; Su 08:30-10:00; PH off
+M|52.84370|9.34638|Dorfladen Otersen|We 06:30-13:00; Mo-Tu, Fr 15:00-18:00; Th 15:00-18:00; Sa 07:00-13:00; Su 08:00-10:00
+M|52.84704|9.22538|EDEKA Schröder|Mo-Sa 07:00-20:00
+M|52.84748|9.22601|Aldi|Mo-Sa 07:00-20:00; PH off
+M|52.85277|9.23508|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|52.88747|9.36512|nah und gut|Mo-Sa 06:30-13:00, Mo,Tu,Th,Fr 15:00-20:00; Su 07:00-10:00
+M|52.88815|9.30595|nah und gut|Mo-Fr 05:30-18:30; Sa 06:00-12:30; Su 07:30-10:30
+T|52.82672|9.20019||
+T|52.84385|9.22638||
+W|52.81074|9.32726||

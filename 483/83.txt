@@ -1,0 +1,73 @@
+B|48.31629|16.63631|Ideenbäckerei Geier|
+B|48.31724|16.63544|Geier. Die Bäckerei|
+B|48.33972|16.72738|Geier|Mo-Sa 06:00-19:00; Su 07:00-19:00; PH 07:00-19:00
+B|48.34018|16.72529|Bäckerei & Konditorei Hirschmann-Thaler|Mo-Fr 05:30 - 18:30, Sa 05:30 - 13:00
+B|48.34319|16.71989|Thaler|
+B|48.37274|16.64061|Bäckerei Hirschmann-Thaler|Mo-Sa 06:00-12:00; 2026 Jul 01-31 closed "Renovierung nach Brand"; 2026 Aug 01-31 closed "Renovierung nach Brand"
+B|48.38545|16.73983|Bäckerei Stanzl|Mo-Fr 05:30-12:00; Sa 06:30-12:00; Su,PH off
+C|48.31631|16.63643|Café - Konditorei Geier|
+C|48.31663|16.64168|Eis-Cafe GIna|Mo-Su,PH 09:00-19:30
+C|48.31675|16.63441|Cafe Relax|Mo-Sa 07:00-02:00, Su,PH 09:00-24:00
+C|48.33389|16.71558|Bäckerei Konditorei Café|
+C|48.33829|16.72812|No Limit - Cafe Pub|Mo-Fr 09:00-04:00, Sa 17:00-05:00, Su 17:00-02:00
+C|48.33972|16.72734|Geier|
+C|48.33987|16.72771|Eissalon Fausti|
+C|48.34042|16.71726|Cafe Ente Pub|
+C|48.37155|16.68632|Café-Konditorei Haferl|Mo off; Tu-Sa 08:00-20:00; Su 09:00-20:00
+C|48.37191|16.64372|Cafe im Dorf|Mo-Fr 07:30-12:30, Mo,Th 16:00-20:00, Sa[1] 08:00-12:00
+C|48.38592|16.73859|Cafe-Pub Kinsky|
+C|48.39872|16.69636|Cafe Optimum|
+F|48.30611|16.63586|Friedhof der Marktgemeinde Strasshof an der Nordbahn|
+F|48.33339|16.70484|jüdischer Friedhof|
+F|48.33566|16.70798|katholischer Friedhof Gänserndorf|
+F|48.34114|16.79258||
+F|48.34350|16.77430|Friedhof Weikendorf|
+F|48.35911|16.78190||
+F|48.36161|16.70400|Friedhof Schönkirchen|
+F|48.36178|16.60682||
+F|48.37135|16.63510|Friedhof Auersthal|
+F|48.37257|16.68194||
+F|48.38855|16.74392||
+F|48.39677|16.65914|Friedhof Raggendorf|
+F|48.39786|16.70172|Matzen im Weinviertel|
+M|48.30626|16.68776|Spar|Mo-Fr 07:15-19:30; Sa 07:30-18:00
+M|48.31593|16.63409|Billa|Mo-Fr 07:00-19:15; Sa 07:15-18:00; Su,PH off
+M|48.31666|16.64101|Gözde Supermarkt|
+M|48.32021|16.66482|Raiffeisen-Lagerhaus Marchfeld|Mo-Fr 08:00-18:00; Sa 08:00-12:00; Su,PH off
+M|48.32055|16.65212|Hofer|Mo-Fr 07:15-19:30; Sa 07:15-18:00
+M|48.32113|16.65449|Billa|Mo-Fr 07:15-19:30; Sa 07:15-18:00; PH,Su off
+M|48.32113|16.66877|Bioladen des Biohof Bubenicek Meiberger|Mar-Dec: Th-Sa 10:00-18:00; PH off
+M|48.32117|16.65573|Penny Markt|
+M|48.32122|16.66551|Billa Plus|Mo-Th 07:20-19:30; Fr 07:20-20:00; Sa 07:20-18:00
+M|48.33404|16.70779|Billa|Mo-Fr 07:15-19:30; Sa 07:15-18:00
+M|48.33428|16.71172|Lidl|Mo-Fr 07:40-19:00; Sa 07:40-18:00
+M|48.33475|16.71361|Interspar|
+M|48.33545|16.71367|Hofer|
+M|48.33578|16.71701|Billa Plus|Mo-Fr 07:15-19:30; Sa 07:15-18:00; PH off
+M|48.33984|16.72790|Penny Markt|Mo-Fr 07:15-19:00; Sa 07:15-18:00; PH off
+M|48.34021|16.72609|Minimarkt Rosa|Mo-Fr 08:00-19:00, Sa 08:00-18:00
+M|48.34114|16.71842|Billa|Mo-Fr 07:15-19:30; Sa 07:15-18:00
+M|48.34803|16.72390|Hofer|
+M|48.36053|16.61513|Spar|Mo-Fr 06:15-18:30; Sa 06:15-17:00; Su, PH off
+M|48.36492|16.69892|Dorfladen Schönkirchen-Reyersdorf|Mo-Su 05:00-23:00
+M|48.37364|16.63716|KastlGreissler Auersthal|Mo-Sa 06:00-18:00
+M|48.37395|16.63671|Spar|Mo-Fr 06:15-18:30; Sa 06:15-17:00
+M|48.38443|16.74008|ADEG|Mo-Fr 07:00-12:30; Mo-We 15:00-18:00; Fr 15:00-18:00; Sa 07:00-12:30
+M|48.39573|16.79601|Leonhardimarkt|05:00-23:00
+M|48.39742|16.69470|Billa|Mo-Fr 07:15-19:30, Sa 07:15 - 18:00
+T|48.30157|16.71347||
+T|48.31794|16.63481||
+T|48.33548|16.70928||
+T|48.33992|16.73230||
+T|48.34271|16.72149||
+T|48.36645|16.69733||
+T|48.37219|16.63523||
+T|48.37343|16.63741||
+T|48.37632|16.62575||
+T|48.38692|16.73491||
+T|48.39276|16.74016||"Sommer"
+W|48.32969|16.67958||
+W|48.34044|16.72389||
+W|48.35839|16.61338||
+W|48.38653|16.73871||
+W|48.39650|16.65880||

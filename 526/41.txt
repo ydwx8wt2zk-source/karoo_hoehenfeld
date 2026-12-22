@@ -1,0 +1,65 @@
+B|52.60572|8.38322|Bäckerei Kiepenkerl|Mo-Sa 07:00-19:00
+B|52.60578|8.37055|Kiepenkerl Café / Bäckerei|Mo-Fr 07:00-18:00; Sa 07:00-16:00; Su 07:30-16:00
+B|52.60682|8.36584|Karlchens Backstube|Mo-Sa 07:00-19:00
+B|52.60729|8.37921|Heitmann|
+B|52.60787|8.36532|Schmidt Bäckerei|Mo-Fr 06:30-18:00; Sa,Su 06:30-17:00
+B|52.60793|8.37388|Landbäckerei Diekhaus|
+B|52.60936|8.37060|Härtel , A.|
+B|52.61476|8.26633|Overmeyer|Mo-Sa 05:45-12:00; Su 08:00-11:00
+B|52.61486|8.36456|Bäckerei Diepholzer Cafe|
+B|52.61726|8.21294|Bäckerei Overmeyer|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-11:00
+B|52.61755|8.21191|Krogmann|
+B|52.66034|8.24262|Hentemann|
+B|52.66176|8.26005|Overmeyer|Mo-Sa 06:15-18:00
+B|52.66368|8.21995|Stadtbäckerei Frerker|Mo-Fr 05:30-19:00; Sa 05:30-18:00; Su 07:30-11:00
+B|52.66553|8.23595|Landbäckerei Diekhaus|Mo-Fr 07:00-17:00; Sa 07:00-13:00; Su,PH 07:30-11:30
+B|52.66693|8.23112|Schäfer|
+B|52.66784|8.24991|Walter Sieverding Bäckerei - Lebensmittel Inh.: Adrian Stempfle|Mo-Fr 05:00-13:00; Sa 05:00-12:00; Su 07:30-11:00
+B|52.66875|8.21580|Heitmann|Mo-Fr 05:00-18:00; Sa 05:00-12:30; Su 07:00-11:00
+B|52.66904|8.25940|Behrens-Meyer|Mo-Fr 06:30-19:00; Sa 06:30-18:30; Su 08:00-10:00
+B|52.67315|8.22798|Heitmann|Mo-Sa 05:00-12:30; Su 07:00-11:30
+B|52.67446|8.25550|Wolke|Mo-Fr 06:00-19:00; Sa 06:00-17:00; Su 07:30-11:00
+C|52.60722|8.37015|Eiscafé De Martin|Mar-Nov Mo-Su 09:30-21:00
+C|52.60770|8.37105|Luis Eiscafé|Tu-Su 10:00-20:00
+C|52.62046|8.38937|Museumscafé|Su 14:00-17:00
+C|52.62543|8.25481|Café am Königsstuhl|
+C|52.66561|8.23711|Gaststätte Heinz|Tu,We 10:00-24:00, Th 08:30-01:00, Fr 10:00-03:00, Sa 08:30-03:00, Su 09:00-23:00; Mo off
+C|52.66633|8.23941|Eiscafé Venezia|PH,Mo-Su 10:30-20:00
+C|52.66638|8.24001|Wolke|Mo-Fr 06:00-18:00; Sa 06:00-14:00; Su 07:30-17:30
+C|52.67073|8.21875|Cafe Moorkamps Mühle|
+F|52.61464|8.26436|Kroger Friedhof Herz Jesu|
+F|52.61523|8.37179||
+F|52.61599|8.20936||
+F|52.62233|8.38922||
+F|52.65075|8.36975||
+F|52.66468|8.24379|Evangelischer Friedhof|
+F|52.66608|8.24341|Katholischer Friedhof|
+M|52.60601|8.38344|famila|Mo-Sa 07:00-20:00
+M|52.60653|8.36607|Combi|Mo-Sa 07:00-21:00
+M|52.60712|8.36245|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|52.60723|8.37957|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|52.60815|8.36658|Aldi|Mo-Sa 07:00-20:00; Su,PH off
+M|52.61471|8.36443|E-Center|Mo-Sa 08:00-21:00
+M|52.61720|8.21292|Frischmarkt Mühlen|
+M|52.61829|8.36534||
+M|52.61846|8.38196|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.65167|8.35500|Tante Enso Aschen|
+M|52.65869|8.24057|K+K|Mo-Sa 08:00-22:00; Su off
+M|52.66198|8.26023|Netto|Mo-Sa 07:00-21:00
+M|52.66354|8.22525|Thomas Philipps Lohne|
+M|52.66377|8.23997|Sino-Market|
+M|52.66379|8.21983|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.66521|8.23503|Lora Markt|Mo-Fr 09:30-17:00; Sa 09:00-15:00; Su,PH off
+M|52.66632|8.23240|Kauver|Mo-Sa 08:00-19:00; PH off
+M|52.66693|8.23066|E-Center|Mo-Sa 08:00-21:00; PH off
+M|52.66724|8.23336|Lidl|Mo-Sa 07:00-21:00; PH off
+M|52.66768|8.23476|famila|Mo-Sa 07:00-21:00; PH off
+M|52.66911|8.25922|EDEKA|Mo-Sa 07:30-20:00
+M|52.67074|8.22833|Markant|Mo-Fr 06:00-18:30; Sa 06:00-16:00; PH off
+M|52.67449|8.25566|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|52.67509|8.25406|Aldi|Mo-Sa 07:00-20:00; PH off; Dec 24 07:00-13:00
+T|52.60497|8.37109||Mo-Su 09:00-21:30
+T|52.60740|8.36862||Mo-Fr 07:00-18:00; Sa-Su 08:00-18:00
+T|52.64330|8.24611||
+T|52.65102|8.35482||
+T|52.66622|8.23645||

@@ -1,0 +1,120 @@
+B|51.03393|6.21594|Kamps|Mo-Sa 07:00-22:00, Su 08:00-12:00
+B|51.03587|6.22006|Bäckerei Norbert Sieberichs|Mo 06:00-11:00; Tu-Fr 06:00-12:30,14:30-18:00; Sa 06:00-13:00; Su 07:30-11:00
+B|51.03969|6.21925||
+B|51.04955|6.24793|Bäckerei Bremer|Mo,Sa 05:30-13:00; Tu-Fr 05:30-13:00,14:00-18:00; Su 07:00-11:00
+B|51.05038|6.21744||
+B|51.05251|6.22323|Peter's Brot|
+B|51.05519|6.22160|Oebel|
+B|51.05531|6.22292|Kamps|Mo-Fr 06:00-17:30; Sa 06:00-14:00
+B|51.05657|6.21931|Stinges|Mo-Fr 07:00-18:00; Sa 07:00-17:00; Su,PH off
+B|51.06442|6.33924|Stinges|Mo-Fr 06:00-18:00; Sa 06:00-15:30; Su,PH off
+B|51.06813|6.31690|Feinbäckerei Otten GmbH & Co Kg|
+B|51.06891|6.30813|Stinges|Mo-Fr 06:00-18:00; Sa 06:00-15:00; Su 07:30-11:00
+B|51.07516|6.30574|Kamps|
+B|51.07684|6.30461|Stinges|Mo-Fr 06:00-18:00; Sa 06:30-16:00
+B|51.07841|6.31791|Kamps|Mo-Fr 06:00-18:00; Sa 06:00-14:00; Su 07:00-11:00
+B|51.07873|6.30663|Bäckerei Schneider|
+B|51.07917|6.31723||
+B|51.07923|6.31520|Bäckerei Schneider|
+B|51.07923|6.31949|Stinges|
+B|51.07969|6.31513|Goertz|
+B|51.08086|6.31803|Schneider|Mo-Fr 05:00-18:00; Sa 06:00-14:00; Su,PH 06:30-14:00
+B|51.08833|6.31390|Bäckerei Hinzen|Tu 06:30-14:00; Th,Fr 06:30-17:30; Sa 07:00-13:00; Su 08:00-11:00; Mo,We off
+B|51.09708|6.21631|Hoffmann|
+B|51.09711|6.21016|Stinges|Mo-Fr 06:30-17:00; Sa 06:30-14:00; Su,PH off
+C|51.03434|6.27872|Windlicht|
+C|51.03471|6.27877|Gelato Lounge|Tu, We 12:00-19:00; Th-Su 12:00-21:00
+C|51.04011|6.28222|Coffee Jungle|
+C|51.04533|6.22740|Cheers|
+C|51.05492|6.22319|Bistro "Le Clou"|
+C|51.05556|6.22353|Eiscafé La Piazza|
+C|51.05688|6.22172|Café Lune|Mo-Su 09:00-19:00; Tu off
+C|51.06806|6.27783|Klostercafé Haus Hohenbusch|Th-Su 09:00-21:00; Mo-We off
+C|51.07000|6.30223|Coffee Jungle|24/7
+C|51.07113|6.32733|Elisabeth's Genuss Manufaktur|Mo-Fr 09:00-18:30; Sa 09:00-16:00; PH off
+C|51.07357|6.39031|Cafe Nr 5|week 14-47 Su[-1] 11:00-16:00 "Cafe an der Kante"; PH off // "auf Anfrage"
+C|51.07756|6.31874|Eiscafe Salvadori|
+C|51.07816|6.31183|Eiscafé Dolomiti|Mo-Su 10:00-22:00
+C|51.07855|6.31323|Erkelenzer Bier- und Caféhaus|Tu-Su 12:00-23:00
+C|51.07936|6.31630|Eis Cafe Teza|
+C|51.07939|6.31655|Café Markt 13|
+C|51.07965|6.31683|PatRicks Cafe Bistro|
+C|51.08070|6.31449|Chocolats Desforges Cafe|
+C|51.08112|6.31492|Kuss und Kaffee|Tu-Fr 07:30-17:00; Mo 07:30-18:00; Sa 09:00-14:30
+C|51.08347|6.24701|Cafe Schnittstelle|Mo,Th-Fr 09:00-12:00,15:00-18:00; Tu-We off; Sa 15:00-18:00; Su 09:00-12:00
+F|51.00341|6.27885|Friedhof Körrenzig|
+F|51.00364|6.31801|Friedhof Kofferen|
+F|51.00382|6.23797|Friedhof Brachelen|
+F|51.00661|6.36679|Friedhof Ralshoven|
+F|51.01169|6.38764|Friedhof Gevelsdorf|
+F|51.01499|6.27246||
+F|51.02987|6.27184|Friedhof Baal|
+F|51.03119|6.32998|Friedhof Lövenich|
+F|51.03154|6.33011|Ehrenfriedhof|
+F|51.03163|6.21746||
+F|51.03526|6.22075||
+F|51.03652|6.35426|Friedhof Katzem|
+F|51.05033|6.24751|Ehrenfriedhof|
+F|51.05049|6.24565||
+F|51.05055|6.24702|Ehrenfriedhof|
+F|51.05266|6.31532|Friedhof Tenholt|
+F|51.05360|6.23827|Friedhof Hückelhoven|
+F|51.05545|6.29602|Alter Friedhof Granterath|
+F|51.05575|6.29742|Neuer Friedhof Granterath|
+F|51.05659|6.27564|Alter Friedhof Hetzerath|
+F|51.05725|6.34105|Städtischer Friedhof Immerath|
+F|51.05754|6.34080|Ehrengräber|
+F|51.05967|6.26789|Neuer Friedhof Hetzerath|
+F|51.06267|6.34765|Friedhof Kückhoven|
+F|51.06443|6.34724|Friedhof Kückhoven Thingstraße|
+F|51.06867|6.20838|Friedhof Schaufenberg|
+F|51.06988|6.24817|Friedhof Houverath|
+F|51.07335|6.22024|Friedhof Kleingladbach|
+F|51.07705|6.32330|Jüdischer Friedhof|
+F|51.08219|6.32192|Alter Friedhof|Oct-Mar 09:00-18:00; Apr-Sep 09:00-20:00
+F|51.08481|6.30726|Zentralfriedhof Erkelenz|
+F|51.08492|6.39301|Friedhof Kuckum|
+F|51.08529|6.24654|Friedhof Golkrath|
+F|51.08579|6.31016|Zentralfriedhof Erkelenz|
+F|51.08996|6.37172|Friedhof Venrath|
+F|51.09142|6.20856|Waldfriedhof Gerderath|
+F|51.09171|6.33105|Friedhof Borschemich|
+F|51.09577|6.26881|Jüdischer Friedhof|
+F|51.09578|6.21526|Alter Friedhof Gerderath|
+F|51.09596|6.21566|Ehrengräber|
+M|51.00872|6.24147|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|51.03392|6.21567|REWE|Mo-Sa 07:00-22:00
+M|51.03442|6.21551|Norma|Mo-Sa 08:00-21:00
+M|51.03597|6.27921|Netto Marken-Discount|Mo-Sa 07:00-22:00; PH off
+M|51.04003|6.28221|Shell|
+M|51.04418|6.22698||
+M|51.05340|6.22260|EDEKA Plum|Mo-Sa 07:00-21:00
+M|51.05344|6.22191|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|51.05565|6.22100|Kaufland|Mo-Sa 07:00-22:00
+M|51.05589|6.22228|Asiatischer Markt|Mo-Fr 09:00-13:00,14:00-19:00; Sa 09:30-19:00
+M|51.05661|6.22090|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|51.05719|6.21875|Netto Marken-Discount|Mo-Sa 07:00-22:00; PH off
+M|51.06441|6.33849|Aldi Süd|Mo-Sa 08:00-20:00
+M|51.07063|6.30464|Lidl|Mo-Sa 07:00-21:00; PH off
+M|51.07110|6.32742|Elisabeth’s Genuss Manufaktur|Mo-Fr 09:00-18:30; Sa 09:00-16:00; PH off
+M|51.07514|6.30529|REWE|
+M|51.07550|6.30551|PENNY|
+M|51.07633|6.30425|Mix Markt|Mo-Fr 09:00-19:00; Sa 09:00-18:00
+M|51.07653|6.30365|Aldi Süd|Mo-Sa 08:00-21:00; Su, PH off
+M|51.07708|6.31800|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.07865|6.30723|Kaufland|Mo-Sa 07:00-22:00; Su off; PH off
+M|51.07930|6.31730|Kaufhaus Martini|Mo-Fr 10:00-18:00; Sa 10:00-14:30
+M|51.08150|6.31839|Bioladen Verde|
+M|51.08948|6.31987|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.09057|6.32003|EDEKA Esser|Mo-Sa 07:00-21:00
+M|51.09550|6.21890|REWE Steiniger OHG|Mo-Sa 07:00-22:00
+M|51.09716|6.21055|NORMA|Mo-Sa 07:00-20:00
+T|51.05791|6.21557||24/7
+T|51.07985|6.31604||
+T|51.09112|6.20900||
+T|51.09857|6.36205||
+T|51.09981|6.36094||
+W|51.05164|6.21168||
+W|51.05304|6.22342||
+W|51.05527|6.22361||
+W|51.07981|6.31606||

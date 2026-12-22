@@ -1,0 +1,95 @@
+B|51.00577|6.55125|Bäckerei Schneider|Mo-Fr 05:30-18:00; Sa 05:30-16:00; Su 06:00-16:00
+B|51.00654|6.55270|Bäckerei Boveleth|Mo closed; Tu-Fr 05:30-18:00; Sa 05:30-12:30; Su 07:30-17:00
+B|51.00827|6.48516|Boveleth|
+B|51.03878|6.59510|Bodewig|
+B|51.07001|6.56575|Thomas Spitz|Mo-Th 05:00-13:00; Fr 05:00-16:00; Sa 06:00-12:00; Su,PH off
+B|51.07460|6.59137|Bäckerei Schneider|Mo-Fr 06:00-19:00; Sa 06:00-18:00; Su 07:00-15:00
+B|51.08382|6.41232|Bäckerei Laumanns|We-Fr 08:00-13:00; Sa 07:00-13:00; Mo-Tu off
+B|51.08767|6.57614|Bäckerei Schneider|Mo-Fr 05:30-18:00; Sa 06:00-13:00; Su 07:00-16:00
+B|51.08864|6.58945|Stinges|Mo-Fr 07:00-18:30; Sa 07:30-14:30; Su 08:00-11:00
+B|51.08888|6.58785|Konditorei und Café Kames|Tu-Fr 08:00-18:30; Sa 08:00-16:00; Su 10:00-18:00
+B|51.08927|6.57746|Bäckerei Büsch|Mo-Sa 07:00-22:00; Su,PH 07:00-12:00
+B|51.09913|6.50769|Bäckerei Weyers|
+C|51.00444|6.52046|Coffee Fellows|
+C|51.00537|6.52166|Coffee Fellows|
+C|51.00640|6.55242|Eiscafé Cielo|Mo-Sa 10:00+; Su,PH 13:00+
+C|51.00713|6.55392|Merzenich|Mo-Sa 06:00-20:00; Su 07:00-12:00
+C|51.04721|6.40272|Cafe Alte Schule|Fr 15:00-17:00; Su[2] 14:00-18:00
+C|51.06357|6.57266|Café Mühlenstube|We-Sa 11:30+ ; Su,PH 10:00+
+C|51.06898|6.56468|Eiscafe Sila|
+C|51.07226|6.56718|Das kleine Radcafe|Mo-Fr 08:30-18:00; Sa 08:30-13:00
+C|51.07262|6.59235|Eiscafé Milano 2.0|
+C|51.08783|6.59273|Cafe Vintage|
+C|51.08783|6.59285||
+C|51.08787|6.59274|Cafe Vintage 47|Mo-Fr 08:30-18:30; Sa 08:30-16:00
+C|51.08789|6.59287|Eiscafe Roma|Mo-Su 09:00-22:00
+C|51.08806|6.59054|Cafe Breiden|Mo-Fr 06:30-18:30; Sa 06:30-16:00
+C|51.08810|6.58803|Cafe Pause|Mo-Fr 08:00-19:00; Tu off; Sa 09:00-18:00; Su 10:00-18:00
+C|51.08838|6.58982|Eiscafe Toto|Mo-Sa 10:00-20:00; Su,PH 11:00-20:00
+C|51.08839|6.58922|café oelgasse|Tu-Fr 11:00-17:00; Sa[1] 10:00-14:00
+C|51.08858|6.58983||
+C|51.08882|6.59402|Eiscafé Milano|Mo-Fr 09:30-19:00; Sa 09:30-17:00
+C|51.08896|6.58862|Bäckerei Herter|
+C|51.08899|6.59048|Café Kultus|
+C|51.08919|6.58956|Cafe Extrablatt|Mo-Sa 08:30-24:00; Su,PH 09:30-24:00
+C|51.08923|6.58777|Eiscafé Orli|
+C|51.09176|6.57619|Derman|
+C|51.09962|6.50830|Eiscafe Stasi|
+F|51.00373|6.57773|Friedhof Broich|
+F|51.00602|6.48723|Friedhof Kirchherten|
+F|51.00691|6.42598|Alter Friedhof Titz|
+F|51.00756|6.48258||
+F|51.00846|6.54001|Friedhof Königshoven|
+F|51.00916|6.42604|Friedhof Titz|
+F|51.01030|6.55442|Friedhof Kaster|
+F|51.01694|6.44785|Friedhof Mündt|
+F|51.01775|6.44691||
+F|51.03275|6.45372|Friedhof Jackerath|
+F|51.03786|6.59020|Friedhof Neurath|
+F|51.03969|6.59562|Alter Friedhof Neurath|
+F|51.04157|6.57546|Städtischer Friedhof Frimmersdorf (Erweiterung)|
+F|51.04307|6.57653|Städtischer Friedhof Frimmersdorf|
+F|51.04715|6.40990|Friedhof Holzweiler|
+F|51.06518|6.59244|Städtischer Friedhof Neuenhausen|
+F|51.07109|6.56624|Friedhof Gustorf|
+F|51.07236|6.57476|Waldfriedhof Gustorf|Apr-Sep 08:00-20:00; Oct-Mar 08:00-17:00
+F|51.07404|6.59287|Alter Friedhof|
+F|51.08280|6.41625|Friedhof Keyenberg|
+F|51.08860|6.56858|Friedhof Elsen|
+F|51.09018|6.56745|Friedhof Elsen|
+F|51.09064|6.59570|Historischer jüdischer Friedhof Grevenbroich|
+F|51.09116|6.59932|Friedhof Stadtmitte|
+F|51.09434|6.41882|Städtischer Friedhof Wanlo|
+F|51.09780|6.46073|Friedhof Hochneukirch|
+F|51.09844|6.50605|Städtischer Friedhof Jüchen|
+F|51.09899|6.50635|Evangelischer Friedhof Jüchen|
+F|51.09978|6.49870|Jüdischer Friedhof|
+M|51.00529|6.48563|Ihr Frischmarkt Kirchherten|Mo-Fr 08:00-20:00; Sa 08:00-16:00
+M|51.00688|6.55383|Rewe|Mo-Sa 07:00-22:00; PH off
+M|51.03906|6.58877|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|51.04134|6.58395|REWE|Mo-Sa 07:00-22:00
+M|51.06302|6.56937|Aldi Süd|Mo-Sa 08:00-20:00
+M|51.06404|6.57081|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.07493|6.59138|Norma|Mo-Sa 07:00-20:00; Su, PH off
+M|51.08578|6.57455|Aldi Süd|Mo-Sa 08:00-20:00
+M|51.08702|6.59126|Pop-Up Lidl|
+M|51.08831|6.58929|Kornelias-Handarbeitsstübchen & Computerstickerei|Mo-Fr 09:30-18:15; Sa 09:30-14:00
+M|51.08888|6.58903|Almer Feinkost|
+M|51.08939|6.57475|Lidl|Mo-Sa 08:00-21:00; Su off
+M|51.08946|6.57796|Edeka|Mo-Sa 07:00-22:00
+M|51.09174|6.57983|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.09176|6.58044||
+M|51.09184|6.58137|Naturkost Graswurzel|Mo-Th 09:00-12:30,14:30-18:30; Fr 09:00-18:30; Sa 09:00-14:30
+M|51.09327|6.58062|ServiceStore DB|
+M|51.09440|6.56597|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|51.09880|6.50754|Rewe|Mo-Sa 08:00-22:00
+M|51.09962|6.50675|Aldi Süd|Mo-Sa 08:00-20:00
+T|51.00453|6.52002||24/7
+T|51.00524|6.52210||
+T|51.00805|6.55364||
+T|51.01781|6.42683||
+T|51.08711|6.59161|Coensgalerie|
+T|51.08864|6.59469||
+T|51.08928|6.58993||
+T|51.09071|6.59301|KKH -Grevenbroich|
+W|51.08914|6.58978||

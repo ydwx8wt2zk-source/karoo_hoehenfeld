@@ -1,0 +1,66 @@
+B|51.10082|3.76660|Hemelsoet|We-Su 06:30-16:00
+B|51.10102|3.76192|Moeraert|Th 07:00-12:30,13:30-18:30; Fr 07:00-12:30,13:30-18:00; Sa 07:00-18:00; Su 07:00-13:00
+B|51.10239|3.61450|Lierman|We-Fr 07:00-18:30; Sa 07:00-18:00; Su 07:00-13:00
+B|51.10297|3.66926|De Dapper|We-Sa 06:30-18:00; Su 06:30-14:00
+B|51.10557|3.62354|Aernoudt|Mo-Fr 06:00-18:30; Sa-Su 06:00-18:00
+B|51.11066|3.69857|Van Hecke|Mo-Su,PH 06:00-19:00
+B|51.11850|3.72325|Aernoudt|
+B|51.12364|3.73640|Kris|
+B|51.13854|3.67835|Van Hecke|Mo-Sa 06:00-19:00; Su,PH 06:00-18:00
+B|51.13895|3.73210|Almey - De Jaeger|
+B|51.14106|3.60270|Van Hecke|Mo-Su,PH 06:00-19:00
+B|51.14144|3.76376|Den Dries|
+B|51.15259|3.60405|Formesyn - Van Bever|We, Fr 06:10-17:30; Sa 07:00-17:00; Su 07:00-12:00
+B|51.15262|3.61205|Kris|
+B|51.15367|3.60514|Bakkerij Lanckriet|
+B|51.17881|3.74865|Bekaert|Tu-Fr 07:00-18:00; Sa 07:00-16:00
+B|51.17889|3.74481|Bral-Blomme|
+B|51.18636|3.62636|Loneville|
+B|51.19767|3.79390|Van Vlaenderen|
+C|51.10879|3.70831|Plaza Cafe|
+C|51.16401|3.62676|Kwadenbos|Sa 14:00-19:00; Su 14:00-20:00
+C|51.17874|3.75227|Samovar|
+C|51.18338|3.60082|TC Fairplay|
+C|51.19072|3.75455|Café De Linde|
+F|51.10083|3.77115|Begraafplaats Oostakker|
+F|51.10108|3.71922|Begraafplaats Wondelgem (Viaduct)|
+F|51.11215|3.70233|Begraafplaats Evergem|
+F|51.12012|3.74253|Begraafplaats Langerbrugge|
+F|51.12232|3.78097||Apr-Sep 07:00-20:00; Oct-Mar 08:00-17:30
+F|51.12403|3.71416||
+F|51.12757|3.67760|Begraafplaats Sleidinge|
+F|51.14275|3.76478|Begraafplaats Doornzele|
+F|51.14839|3.60913|Begraafplaats Waarschoot|
+F|51.15492|3.73354|Begraafplaats Kluizen|
+F|51.18109|3.75649|Begraafplaats Ertvelde Engelenhof|Mo-Su 08:00-22:00
+F|51.18205|3.74626|Begraafplaats Ertvelde|
+F|51.19270|3.62940|Begraafplaats Lembeke|
+F|51.19491|3.69766|Begraafplaats Oosteeklo|
+M|51.10023|3.76325|Carrefour Market|Mo-Su,PH 08:00-20:00
+M|51.10110|3.61181|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|51.10332|3.61420|AD Delhaize|Mo 12:00-19:00; Tu-Fr 08:30-19:00; Sa 08:30-12:00
+M|51.10682|3.63221|Carrefour Express|PH 07:30-18:30;Tu-Su 07:30-18:30
+M|51.11036|3.70600|Evergem Market|Mo-Su,PH 08:30-19:30
+M|51.11057|3.61277||
+M|51.11099|3.70418|Oxfam-Wereldwinkel Evergem|Tu-Fr 10:00-12:00,13:30-18:00; Sa 09:30-12:30,14:00-17:00
+M|51.11372|3.70557|ALDI|Mo-Sa 08:30-19:00
+M|51.11613|3.68907|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|51.11786|3.72067|Carrefour Market|Mo-Sa 08:00-19:00
+M|51.11821|3.72551|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|51.12233|3.67753|Spar|Mo-Sa 08:00-19:30; Su,PH 08:00-12:30
+M|51.13576|3.67939|Carrefour|
+M|51.14484|3.60280|Proxy Delhaize|Mo,We-Su 08:00-19:00
+M|51.14856|3.60157|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|51.15151|3.60803|Chahal Krantenwinkel|
+M|51.15300|3.61341|Chahal Nachtwinkel|
+M|51.15304|3.61156|Carrefour Market|
+M|51.17419|3.74570|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|51.17745|3.75444|ALDI|Mo-Sa 08:30-19:00
+M|51.17819|3.75111|Carrefour Market|
+M|51.19578|3.79548||
+M|51.19630|3.63394|Proxy Delhaize|
+M|51.19867|3.79101|Jumbo|Mo 13:00-20:00; Tu-Sa 08:00-20:00; Su 08:00-18:00
+M|51.19921|3.79115|Wel'come|Mo-Fr 07:00-18:00; Sa 08:00-15:00
+T|51.10947|3.70760||
+T|51.15117|3.60661|Openbare wc's gemeentehuis|
+T|51.16985|3.67088||

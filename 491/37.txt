@@ -1,0 +1,45 @@
+B|49.11635|7.55755|Bäckerei und Café Ernst und Postfiliale|
+B|49.15472|7.55325|Bäckerei Donker|
+B|49.15581|7.54780|Bäckerei Ernst|
+B|49.18885|7.56850|Wasgau Bäckerei|Mo-Fr 06:00-18:00; Sa 06:00-14:00; Su 07:30-10:30
+B|49.19157|7.45438|Sonjas Lädchen|Mo-Sa 05:00-12:00; Su 07:00-11:00; PH closed
+B|49.19227|7.59920|Barbarossa Bäckerei|Mo-Sa 06:00-17:30
+B|49.19330|7.59053|Wasgau Bäckerei|Mo-Sa 06:30-21:00; Su 08:00-11:00
+C|49.18879|7.59323|Blocksberg Stehcafé|
+C|49.19221|7.59039|Eiscafe Felder|Tu-Su 12:00-18:00
+F|49.10078|7.50731||
+F|49.11468|7.56173|Friedhof Eppenbrunn|
+F|49.11745|7.55771||
+F|49.12012|7.49779||
+F|49.12382|7.53176||
+F|49.13042|7.50836||
+F|49.13577|7.59482||
+F|49.13833|7.57632|Friedhof Hochstellerhof|
+F|49.14228|7.54530|Friedhof Trulben|
+F|49.14943|7.48226||
+F|49.15080|7.52376|Friedhof Kröppen|
+F|49.15392|7.53957|Prot. Friedhof Luthersbrunn|
+F|49.15619|7.44597||
+F|49.15808|7.55526|Gemeindlicher Friedhof|
+F|49.16238|7.57776|Friedhof Obersimten|
+F|49.17299|7.43937||
+F|49.17738|7.45031||
+F|49.18330|7.49969||
+F|49.18450|7.41258||
+F|49.18866|7.45808|Großsteinhauser Friedhof|
+F|49.18881|7.45721|Ehrenfriedhof|
+F|49.19176|7.56836||
+F|49.19714|7.55537|Neuer Friedhof|
+F|49.19896|7.56307|Alter Friedhof|
+M|49.11341|7.56741|Tante Enso Eppenbrunn|
+M|49.14842|7.52881|EDEKA Kissel|Mo-Sa 08:00-20:00
+M|49.18893|7.56871|Wasgau|Mo-Fr 08:00-18:00; Sa 08:00-14:00
+M|49.19223|7.59953|Penny|Mo-Sa 07:30-21:00
+M|49.19349|7.59089|Wasgau|Mo-Sa 08:00-21:00
+M|49.19486|7.58936|Lidl|Mo-Sa 08:00-20:00; PH off
+M|49.19488|7.58888|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|49.19563|7.59280|Netto Marken-Discount|Mo-Sa 07:00-20:00
+T|49.11566|7.55793||
+T|49.13955|7.54527||
+T|49.18239|7.50817||
+W|49.17757|7.45029||

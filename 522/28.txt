@@ -1,0 +1,76 @@
+B|52.23278|5.71321|Schreuder|Mo-Fr 08:00-17:00; Sa 08:00-16:00; Su off
+B|52.25687|5.78096|Schreuder|Mo-Fr 08:00-17:00; Sa 08:00-16:00; Su off
+B|52.25879|5.60782|Harrie van Looijengoed|
+B|52.25957|5.60271|Schreuder|Mo-Fr 08:00-18:00; Sa 08:00-16:00
+B|52.26031|5.60368|Limburgia|
+B|52.26048|5.60571|Bakker Bart|Mo 10:00-17:30; Tu-Th 08:30-17:30; Fr 08:30-20:00; Sa 08:30-17:00
+B|52.26064|5.60931|Bakkerij Van Dongen|Mo-Th, Sa 08:00-16:00; Fr 08:00-17:30
+B|52.26084|5.60936|Van Dongen|Mo-Fr 08:00-17:30; Sa 08:00-16:00
+B|52.26110|5.60925|Bakkerij Schuld|Mo-Fr 07:00-17:00; Sa 07:00-16:00
+B|52.28656|5.78820|Bakker Piet|Mo-Th 07:00-19:00; Fr 07:00-20:00; Sa 07:00-19:00
+B|52.29907|5.62077|Bakkerij Wegerif|
+C|52.21372|5.62748|Rustpunt LandHuus|
+C|52.21986|5.73861|Boerderij het Molentje|
+C|52.23141|5.75088|Rustpunt Camping/Kampeerboerderij Meerveld|
+C|52.23196|5.60272|Rustpunt Geitenboerderij Dekker|
+C|52.23466|5.71202|IJstijd|
+C|52.23797|5.60924|IJssalon 't Melkmeisje|
+C|52.24587|5.76796|Rustpunt Kroonheim Adullam zorg|
+C|52.24806|5.74955|Het Terras|
+C|52.25893|5.60743|Lekker Blauw|
+C|52.25954|5.60287|IJstijd|Mo-Sa 13:00-17:00
+C|52.25988|5.60780|Lunchroom Ons Plekje|
+C|52.25992|5.60760|De Parel|
+C|52.26276|5.61068||
+C|52.27562|5.61328|Theehuis Oud Groevenbeek|We,Sa,Su 10:00-17:00
+C|52.29194|5.78543|Chafé Elspeet|Mo-Th,Sa 10:00-18:00; Fr 10:00-21:00
+C|52.29399|5.72154|Rustpunt Hoeve Kerkenerf|
+C|52.29510|5.60471|King's Cafetaria|
+C|52.29992|5.61826|IJssalon Torino|
+F|52.23323|5.71891|Craatshof|
+F|52.23376|5.71850|Craatshof|
+F|52.25744|5.60341|Nieuwe Algemene Begraafplaats (Engweg Zuid)|
+F|52.25828|5.60428|Oude Algemene Begraafplaats (Engweg Noord)|
+F|52.26194|5.78966||
+F|52.26283|5.60756|R.K. Kerkhof|
+F|52.26663|5.60456|Schootmanshof|
+F|52.28390|5.73376||
+F|52.28510|5.78539|Algemene Begraafplaats Elspeet|
+F|52.28539|5.78633||
+F|52.29729|5.63152|De Kruiskamp|
+F|52.29952|5.64000|Gemeentelijke begraafplaats Koningsvaren|
+M|52.21845|5.78734|Landal supermarkt|
+M|52.23296|5.71549|SPAR|Mo-Th 08:30-19:00; Fr 08:30-20:00; Sa 08:00-17:00; Su off
+M|52.23451|5.71241|Coop|Mo-Th,Sa 08:00-18:00; Fr 08:00-20:00; Su off
+M|52.24593|5.60962||
+M|52.25478|5.61700|Gulf Store|Mo-Fr 06:00-20:00; Sa 07:00-20:00; Su 09:00-18:00
+M|52.25890|5.60543|DekaMarkt|Mo-Sa 08:00-20:00; Th,Fr 08:00-21:00
+M|52.25908|5.78064|Boon's Markt|Mo-Fr 08:00-20:00; Sa 07:00-18:00
+M|52.25948|5.60383|Lidl|Mo 07:00-21:00; We-Sa 07:00-21:00
+M|52.25963|5.60307|PLUS Wilmink|Mo-Sa 07:00-21:00
+M|52.26001|5.60176|Nettorama|Mo-Sa 08:00-20:00
+M|52.26020|5.60997|Albert Heijn|
+M|52.26033|5.61081|Jumbo|Mo-Sa 08:00-21:00
+M|52.26037|5.60510|POLOmarket|
+M|52.26542|5.78312|Boon's Markt|Mo-Fr 08:00-20:00; Sa 07:00-18:00; Su off
+M|52.27297|5.61765|BP Shop|
+M|52.28673|5.78902|PLUS|Mo-Th 07:00-20:00; Fr 07:00-21:00; Sa 07:00-20:00
+M|52.29187|5.60981|Nettorama|Mo-Sa 08:00-21:00; Su 12:00-18:00
+M|52.29484|5.62127|Gulf Store|Mo-Fr 06:00-21:00; Sa 07:00-20:00; Su 09:00-18:00
+M|52.29500|5.60490|PLUS|Mo-Sa 08:00-20:00
+M|52.29981|5.61942|ALDI|Mo-Sa 08:30-18:00; Th,Fr 08:30-20:00
+M|52.29987|5.62511|Lidl|Mo-Sa 08:00-21:00; Su 12:00-18:00
+T|52.21625|5.79450||
+T|52.22034|5.72108||
+T|52.22070|5.72160||
+T|52.22086|5.72101||
+T|52.22767|5.72739||
+T|52.22907|5.72810||
+T|52.28456|5.73687||
+T|52.28790|5.60072||
+T|52.29945|5.64107||
+W|52.21695|5.79307||
+W|52.21708|5.79388||
+W|52.26061|5.60759|Join The Pipe|
+W|52.26140|5.60720|Join The Pipe|
+W|52.29996|5.61807|Join The Pipe|

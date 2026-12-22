@@ -1,0 +1,19 @@
+B|53.01111|9.51605|Tamke|
+B|53.07573|9.50230|Tamkes Bäckerei Shop|Mo-Fr 06:00-18:00, Sa 06:00-12:30, Su 07:30-10:30
+C|53.06870|9.41285|Hartmannshof|We-Su 13:00-17:00, Fr,Sa 09:00-12:00
+C|53.07382|9.50050|Hofcafé Unter den Eichen|May-Sep:Su 10:30-18:00; PH 10:30-18:00
+F|53.00452|9.55842|Friedhof|
+F|53.00637|9.47545||
+F|53.00937|9.51831||
+F|53.03098|9.46524|Friedhof Riekenbostel|
+F|53.04546|9.51394|Friedhof|
+F|53.06747|9.46081|Heidefriedhof Hassel|
+F|53.07925|9.49832|Friedhof Bothel|
+F|53.08298|9.45083|Friedhof Hastedt/Worth|
+F|53.09212|9.45869|Friedhof Hemsbünde|
+F|53.09458|9.52716|Friedhof|
+M|53.07585|9.50212|Edeka|Mo-Fr 08:00-20:00, Sa 07:30-18:00
+M|53.08621|9.59942|EDEKA Lieder (Broocks)|
+M|53.09545|9.52171|Netto Marken-Discount|Mo-Sa 07:00-20:00
+T|53.05478|9.41871||Apr-Oct 08:00-20:00
+W|53.07020|9.49766||Mo 08:00-12:00, 14:30-18:00; Tu-Fr 08:00-12:00

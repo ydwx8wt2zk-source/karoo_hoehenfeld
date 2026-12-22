@@ -1,0 +1,56 @@
+B|51.92027|6.58065|Bakkerij Tonnie Knippenborg|Mo 08:30-13:00; Tu-Fr 08:30-18:00; Sa 08:00-16:00
+B|51.92674|6.57982|Heyerman de bakker|Tu-Sa 08:00-13:00
+B|51.92723|6.58001|Brood en banketbakkerij Vaags|Tu-Fr 08:00-17:30; Sa 07:30-16:00
+B|51.92768|6.58182|Banketbakkerij Kasper Paul|Mo 13:00-17:30; Tu-Fr 08:45-17:30; Sa 08:00-17:00
+B|51.94271|6.46394|Brood en banket Heijerman|
+B|51.98607|6.56713|Bakkerij Tonnie Knippenborg|
+B|51.98683|6.56778|Brood- en Banketbakkerij Doppen|
+B|51.98737|6.56583|Heyerman|
+B|51.98799|6.56855|Bakker Jos|
+C|51.90359|6.45261|Rustpunt SVR camping De Biezenhof|
+C|51.91302|6.54286|Theetuin Rensink|
+C|51.91314|6.42420|Natuurlijk BUITEN|
+C|51.91821|6.58308|De Smulhoek|Tu-Sa 11:30-22:00; Su 12:00-21:00
+C|51.91974|6.52708|Rustpunt De Maote|
+C|51.92646|6.43979|Koffieboerderij Groot-Nibbelink|
+C|51.92722|6.57934|Banketcafe - Kasper Paul|Tu-Sa 09:30-17:30
+C|51.93035|6.40189|Cafe Halfweg|
+C|51.93706|6.50582|Theetuin 't Lerinkshof|May-Sep: Th-Su 10:00-18:00
+C|51.94493|6.46591|D'olde molle|
+C|51.96768|6.58211|Rustpunt Motorette scooter Velorette fietsverhuur|
+C|51.97832|6.51649|de Boer|
+C|51.98653|6.57662|Cafe Hogenkamp|
+C|51.98664|6.56630|Kasper Paul|Mo-Fr 13:00-21:00; Sa,Su 12:00-21:00
+C|51.98697|6.56791|Markt 5|
+C|51.98716|6.56800|Markant|
+F|51.90315|6.44967||
+F|51.92172|6.57783|R.K. Begraafplaats|
+F|51.92518|6.59893|Joodse Begraafplaats|
+F|51.92829|6.57753|Oude begraafplaats|
+F|51.93460|6.57589|Algemene begraafplaats Berkenhove|
+F|51.93634|6.57234|De Akker|
+F|51.93987|6.46331|Begraafplaats Rentinkkamp|
+F|51.97762|6.59470|Joodse begraafplaats|
+F|51.97947|6.51628||
+F|51.98749|6.57655||
+F|51.98862|6.59785||
+F|51.99028|6.56537||
+F|51.99248|6.42535||
+M|51.92406|6.57602|Jumbo Leussink|Mo-Sa 08:00-21:00; Su 09:00-19:00
+M|51.92421|6.57593|ALDI|Su 10:00-18:00; Mo-Sa 08:00-20:00
+M|51.92722|6.57919|Albert Heijn|Mo-Sa 07:00-22:00; Su 09:00-19:00
+M|51.94130|6.46439|ALDI|
+M|51.94311|6.46209|PLUS|
+M|51.94344|6.46433|Koop van Jou|
+M|51.94460|6.45790|Gulf Store|Mo-Sa 06:30-20:00; Su 06:30-19:00
+M|51.94501|6.46479|Jumbo Bennink|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00; Su 09:00-18:00
+M|51.98420|6.55504|Gulf Store|Mo-Fr 07:00-20:00; Sa 08:00-20:00; Su 09:30-20:00
+M|51.98584|6.56709|Lidl|Mo-Fr 08:00-21:00; Sa 08:00-20:00; Su 10:00-18:00
+M|51.98587|6.56169|Jumbo Bennink|
+M|51.98711|6.55002|Star Market|24/7
+M|51.98848|6.56822|Albert Heijn|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00
+M|51.98978|6.58976|ALDI|Mo-Sa 08:00-20:00
+T|51.90961|6.41490||
+T|51.97569|6.56433||
+W|51.93736|6.45869||
+W|51.94370|6.46294||

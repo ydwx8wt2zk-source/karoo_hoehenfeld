@@ -1,0 +1,27 @@
+B|49.71899|5.58391|Atelier Ponsard|We-Sa 07:30-15:00; Su 07:30-13:00; Mo,Tu off
+B|49.79184|5.49964|Les Gaufres De Pat Et Isa|
+B|49.79939|5.53660|Au chant du pain|Mo 07:00-18:00; We-Sa 07:00-18:00; Su 07:00-12:30
+C|49.78125|5.48000||
+F|49.70108|5.56176|Cimetière de Villers-sur-Semois|
+F|49.70355|5.45537|Cimetière de Termes|
+F|49.70907|5.42250|Cimetière de Les Bulles|
+F|49.71336|5.48341|Cimetière de Rossignol|
+F|49.71606|5.52118|Cimetière d'Orsinfaing|
+F|49.71756|5.58040|Cimetière de Houdemont|
+F|49.72008|5.56531||
+F|49.72010|5.56536|Cimetière de Rulles|
+F|49.72831|5.53734|Cimetière de Marbehan|
+F|49.72999|5.48116|Cimetière militaire français de l’Orée de la Forêt|
+F|49.73848|5.48093|Cimetière Militaire Français du Plateau (1918)|
+F|49.76420|5.40443|Cimetière de Suxy|
+F|49.76554|5.52350|Cimetière de Mellier|
+F|49.76822|5.51904|Cimetière des Âmes|
+F|49.77712|5.54968|Cimetière de Thibessart|
+F|49.78770|5.48694|Cimetière de Les Fossés|
+F|49.78849|5.55191||
+M|49.71763|5.48652|Le Ptit Cabas|We-Fr 08:30-13:00, 15:30-18:00; Sa 08:00-13:00, 15:30-18:00
+M|49.72465|5.53688|Stop & Go|
+T|49.71748|5.48500||
+T|49.72562|5.52991||
+T|49.72745|5.53946||24/7
+W|49.76555|5.52321||24/7

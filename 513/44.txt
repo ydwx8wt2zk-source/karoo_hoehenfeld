@@ -1,0 +1,30 @@
+B|51.31275|8.90991|Plücker|Mo-Sa 07:00-20:00
+B|51.32715|8.82590|Bäckerei Lamm|
+B|51.36057|8.80166|Plücker|
+B|51.36520|8.98729|Clement|
+B|51.37158|8.99159|Plücker|Mo-Fr 07:00-20:00; Sa 07:00-18:00
+C|51.32890|8.82593|Cafe Walter|
+F|51.30400|8.96626|Friedhof Ober-Waroldern|
+F|51.31188|8.90591|Friedhof Berndorf|
+F|51.32270|8.87311|Friedhof Helmscheid|
+F|51.32576|8.82318|Friedhof Flechtdorf|
+F|51.33269|8.90919|Friedhof Mühlhausen|
+F|51.33748|8.96867|Friedhof Twiste|
+F|51.34612|8.82753|Friedhof Wirminghausen|
+F|51.35400|8.90036|Friedhof Gembeck|
+F|51.36146|8.80080|Friedhof Adorf|
+F|51.36272|8.80625|Alter Jüdischer Friedhof|
+F|51.36806|8.98730|Friedhof Mengeringhausen|
+F|51.38514|8.89713|Friedhof Vasbeck|
+F|51.38911|8.94871|Friedhof Massenhausen|
+F|51.39753|8.92109|Friedhof Canstein|
+M|51.31285|8.90976|Rewe|Mo-Sa 07:00-21:00
+M|51.35893|8.80108|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|51.36036|8.80155|EDEKA|Mo-Sa 07:00-20:00
+M|51.37168|8.99183|Elli|Mo-Sa 07:00-20:00
+M|51.38056|8.99941|Aldi|Mo-Sa 07:00-20:00
+M|51.38869|8.95137|Heinemann Lebensmittel|
+T|51.30350|8.91020||
+T|51.35741|8.81220||
+T|51.36355|8.98300||
+T|51.38158|8.99794||Mo-Fr 06:15-16:15; Sa-Su 08:00-18:30

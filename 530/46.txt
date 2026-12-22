@@ -1,0 +1,19 @@
+B|53.02194|9.39461|Bäckerei Rotermundt|
+B|53.06059|9.31292||Mo-Fr 07:00-18:00; Sa 07:00-13:00; Su 07:30-10:30
+B|53.07368|9.23857|Bäckerei Holste|
+C|53.02934|9.21601|Hofcafé Haberloh|Fr-Su 13:30-18:00
+C|53.06717|9.31095|Geschlossen Café Kränzchen|
+C|53.07279|9.22894|Café Eichenhof|Sa,Su 09:00-13:00
+C|53.07454|9.24004|Schloh's Spargelhof|Mo-Su 08:00-18:00
+F|53.00601|9.36501|Friedhof Süderwalsede|
+F|53.02135|9.38860|Friedhof Kirchwalsede|
+F|53.03206|9.37096|Friedhof Westerwalsede|
+F|53.04077|9.33121|Friedhof Eversen|
+F|53.06255|9.31265|Friedhof Ahausen|
+F|53.06910|9.24166||
+F|53.07188|9.35382||
+F|53.07197|9.35355|Urnenfeld|
+M|53.00324|9.23165|Dorfladen Völkersen|
+M|53.01949|9.39358|nah und gut|Mo-Sa 08:00-12:00, Tu-Fr 14:00-18:00
+M|53.06062|9.31285|nah und gut|Mo-Fr 07:00-18:00; Sa 07:00-13:00
+M|53.09827|9.38220|Lidl|Mo-Sa 07:00-21:00; Su,PH off

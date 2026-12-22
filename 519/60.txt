@@ -1,0 +1,25 @@
+B|51.95733|12.08355||
+B|51.96478|12.08498|Bäckerei Ohle|
+B|51.96596|12.08463|Schäfer|
+C|51.96044|12.09371|Steinecke|Mo-Su 07:00-18:00
+C|51.96261|12.08561|Eiscafe by anne|
+C|51.96435|12.08515|Schlosskonditorei|
+F|51.91933|12.11008||
+F|51.92602|12.08543||
+F|51.93753|12.13179||
+F|51.96489|12.09639|Frauentor-Friedhof|
+F|51.97118|12.09500|Heidetorfriedhof|
+F|51.97206|12.07222|Jüdischer Friedhof|
+F|51.98475|12.19682||
+F|51.99588|12.11232|Kriegsgrabstätte Muchelfriedhof|
+F|51.99660|12.02735||
+M|51.95393|12.10183|Aldi|Mo-Sa 07:00 - 20:00
+M|51.95734|12.08380|nah und gut|Mo-Sa 07:00-20:00
+M|51.95946|12.09542|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|51.96123|12.09976|Star|
+M|51.96350|12.09754|Lidl|Mo-Sa 08:00-20:00
+M|51.96613|12.08623|Kaufland|Mo-Fr 07:00-22:00; Sa 07:00-20:00; PH off
+M|51.97040|12.08456|nah und gut|Mo-Fr 08:00-20:00; Sa 07:00-20:00
+M|51.97216|12.07026|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|51.97323|12.09080|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+T|51.96637|12.08893||

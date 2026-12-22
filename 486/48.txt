@@ -1,0 +1,135 @@
+B|48.60003|9.79533|Bek|Mo-Fr 06:00-18:00; We 06:00-13:00; Sa 06:00-12:30; Su 08:00-11:00
+B|48.60103|9.79664|Filiale Bäckerei Bopp|
+B|48.60626|9.76381|Tälesbäck|Mo-Th 06:00-13:00; Fr 06:00-17:00; Sa 06:30-12:00
+B|48.61667|9.73550|Bäckerei Bopp|Mo-Fr 06:00-18:00; Sa 06:00-12:30; Su 08:00-17:00; PH 08:00-11:00
+B|48.64042|9.63528|Bäckerei Böhringer|Mo-Fr 06:00-18:00; Sa 06:00-12:30
+B|48.64090|9.65076|Herb Bäckerei|
+B|48.64614|9.79088|MayerS Bäckerei|Mo-Sa 07:30-19:00
+B|48.65277|9.78318|Bäckerei und Konditorei Kauderer|Mo-Fr 05:15-18:00; Sa 06:00-17:00; Su 07:30-18:00
+B|48.65432|9.64892|Kauderer|Mo-Fr 05:30-19:00; Sa 08:00-17:00; Su 09:00-17:00
+B|48.65501|9.78187|Mayer´s Bäckerei|Mo-Sa 07:00-19:30
+B|48.65728|9.78051|Bäckerei-Café Edinger|Tu, Sa 06:00-12:00; Mo-Fr 14:00-18:00; Mo, We-Fr 06:00-12:30; Su 07:30-10:30
+B|48.65822|9.67428|MayerS|Mo-Sa 06:00-19:30; Su 08:00-11:00
+B|48.65948|9.78067|Bäckerei Korn|
+B|48.66037|9.64527|Bäckerei Kauderer|
+B|48.66079|9.65099|Bäckerei Herb|
+B|48.66721|9.61552|Bäckerei Gehrer|
+B|48.67466|9.75768|Bäckerei Vesenmaier|
+B|48.67811|9.75680|Bäckerei Biegert|
+B|48.67832|9.74679|Mayers Bäckerei|Mo-Fr 05:30-17:30; Sa 06:00-12:00; Su 08:00-11:00
+B|48.67937|9.76259||Mo-Sa 08:00-21:00
+B|48.68091|9.75868|Bäckerei Café Thurner|Mo-Fr 05:00-19:00; Sa 05:00-17:00; Su,PH 07:30-17:00
+B|48.68153|9.75946|Mayers|
+B|48.68226|9.75752|Bäckerei Schweiss|Mo-Fr 06:30-17:00; Sa 06:30-12:00
+B|48.68282|9.73544|Bäckerei Mayers|Mo-Fr 05:30-18:00; Sa 06:00-12:30
+B|48.68315|9.76009|Simit Café&Bakery|
+B|48.68648|9.68677|Mayers Bäckerei|
+B|48.68662|9.73482|Kauderer|Mo-Fr 05:30-13:00; Sa 05:30-12:00; Su 07:30-11:30
+B|48.68684|9.68631|Germania Bäckerei & Grill|Mo-Fr 06:00-20:00, Sa 07:00-20:00, Su 08:00-18:00
+B|48.69243|9.70497|Bäckerei Kauderer|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:30-17:00
+B|48.69376|9.69994|Grüne Brezel|Mo-Fr 06:00-18:00; Sa 06:00-12:00; Su 07:30-11:00
+B|48.69520|9.68654||Mo-Sa 08:00-22:00
+B|48.69722|9.67821|Bäckerei Albrecht Kauderer|Mo-Fr 07:30-20:00; Sa 08:00-20:00; Su 08:15-17:00
+B|48.69725|9.70601|Bäckerei Kauderer|Mo-Sa 06:00-19:00; Su 08:00-17:00
+B|48.69817|9.70475|Edinger|Mo-Fr 06:00-12:30; Mo-Th 14:30-18:00, Fr 14:00-18:00, Sa 06:00-12:15, Su,PH off
+B|48.69881|9.70705|Grüne Brezel|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 08:00-17:00
+B|48.69986|9.70729|MayerS Bäckerei|Mo-Fr 05:00-18:30; Sa 06:00-14:00; Su 08:00-16:00
+C|48.60130|9.79598|Bistro im Park|Tu-Sa 11:30-21:00; Su,PH 10:00-20:00
+C|48.60544|9.63208|Segafredo|
+C|48.63794|9.60141|Café Heuss|
+C|48.63837|9.79481|Kauderer|
+C|48.63974|9.61747|Tanzcafe Nagel|
+C|48.64003|9.61673|Reformhaus Café Krüger|
+C|48.64037|9.61680|Cafe Linde|
+C|48.64051|9.61625|Eiscafé „Fratelli Gelato Naturale“|
+C|48.65279|9.78330|Bäckerei und Konditorei Kauderer|Mo-Fr 05:15-18:00; Sa 06:00-17:00; Su 07:30-18:00
+C|48.66000|9.64533|Cafe-Bistro Amadeus|Oct-Feb Mo-Su 09:00-17:30; Mar-Sep Mo-Su 09:00-19:00
+C|48.68303|9.75932|Cafe 77|Mo-Sa 10:00-23:00; Su 10:00-22:00
+C|48.68662|9.62852|Café Moccalino|
+C|48.69000|9.73813|Albtraufcafé am Marktplatz|Tu-Su 09:00-16:00
+C|48.69059|9.73890|Mayer's Café|
+C|48.69468|9.70570|Cafe City Bistro Sowieso|Tu-Th 16:00-22:00, Fr,Sa 16:00-03:00, Su 16:00-22:00
+C|48.69524|9.70570|Internet Cafe|
+C|48.69740|9.69189|Karo Kauer Café|
+C|48.69803|9.70668|Patisserie Da Damiano|Tu-Fr 09:00-17:30; Sa 09:00-16:30; Su 10:00-17:30; Mo off
+C|48.69819|9.70667|Eiscafe Ros|
+F|48.60799|9.76287||
+F|48.61775|9.67858||
+F|48.61807|9.73677||
+F|48.61930|9.78020||
+F|48.63217|9.76072|Friedhof Bad Überkingen|
+F|48.63521|9.65100|Friedhof Gammelshausen|
+F|48.63673|9.61671|Friedhof Bad Boll|
+F|48.63910|9.63685|Friedhof Dürnau|
+F|48.64589|9.79801|Friedhof Kuchen|
+F|48.65370|9.70776||
+F|48.65415|9.66881|Eschenbacher Friedhof|
+F|48.65739|9.65145|Friedhof Heiningen|
+F|48.66105|9.77597|Friedhof Gingen an der Fils|
+F|48.66809|9.61719||
+F|48.67240|9.68611||
+F|48.67978|9.75097||
+F|48.68113|9.76039|Friedhof an der alten Marienkirche|
+F|48.68514|9.62346|Jebenhäuser Friedhof|
+F|48.68520|9.62478|Jebenhäuser Friedhof|
+F|48.68826|9.69481|Friedhof Holzheim|
+F|48.68945|9.63516|Jüdischer Friedhof|
+F|48.69159|9.70557|Friedhof Süd|
+F|48.69288|9.74198||
+F|48.69796|9.71251||
+M|48.63772|9.61225|Hofladen Georg Straub|Mo-Th 09:00-12:00; Fr 09:00-12:00, 15:00-18:00; Sa-Su 09:00-12:00
+M|48.63928|9.61683|Bad Boller Dorfladen|Mo-Fr 08:00-18:30; Sa 07:30-14:30
+M|48.64106|9.63275|Edeka|
+M|48.64448|9.64901|Aldi Süd|Mo-Sa 08:00-20:00
+M|48.64627|9.79065|Rewe|Mo-Sa 08:00-22:00
+M|48.64721|9.78980|Lidl|Mo-Sa 08:00-21:00
+M|48.64806|9.61203|Lidl|
+M|48.65273|9.70504|SB Markt Häcker & Messerle|Mo-Su 06:00-22:00
+M|48.65487|9.64969|PENNY|Mo-Sa 07:30-21:00
+M|48.65494|9.78195|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|48.65749|9.64990|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|48.65834|9.67448|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|48.66576|9.67854|Süddeutsche Imkergenossenschaft eG|
+M|48.66754|9.61510||
+M|48.66878|9.69335|Edeka Staufers|Mo-Sa 08:00-21:00; PH,Su off
+M|48.67463|9.76647|FaMa|
+M|48.67596|9.75476|NORMA|Mo-Sa 07:00-21:00
+M|48.67919|9.76442|Aldi Süd|Mo-Sa 08:00-20:00
+M|48.67935|9.76299|Gebauer|Mo-Sa 08:00-22:00; Su,PH off
+M|48.67977|9.76092|Lidl|Mo-Sa 07:00-21:00
+M|48.68374|9.62958|EDEKA Staufers|Mo-Sa 08:00-21:00
+M|48.68524|9.79677|REWE|Mo-Sa 07:00-22:00; PH off
+M|48.68564|9.68642|Özcan Supermarkt|Mo-Sa 09:00-20:00
+M|48.68880|9.72878|Lidl|Mo-Sa 07:00-21:00
+M|48.68949|9.73781|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|48.69228|9.71675|PENNY|Mo-Sa 07:30-22:00
+M|48.69361|9.73154|Aldi Süd|Mo-Sa 08:00-20:00
+M|48.69409|9.70529|Norma|Mo-Sa 08:00-20:00
+M|48.69426|9.72971|EDEKA|Mo-Sa 08:00-21:00; PH,Su off
+M|48.69434|9.70190|CAP-Markt|Mo-Sa 07:00-21:00
+M|48.69468|9.68650|Edeka Center|Mo-Sa 08:00-22:00
+M|48.69488|9.70153|Leos Orientalische Lebensmittel|
+M|48.69559|9.66674|Gebauer's E-Center|Mo-Sa 08:00-21:00; PH off
+M|48.69667|9.71084|Lidl|Mo-Sa 07:00-21:00
+M|48.69714|9.71736|Rewe|Mo-Sa 07:00-22:00
+M|48.69750|9.67817|Aldi Süd|Mo-Sa 08:00-20:00
+M|48.69828|9.70463|Bulgarische Lebensmittel|Mo-Sa 10:00-20:00
+M|48.69859|9.66752|Hakverdi Supermarkt|
+M|48.69910|9.66346|Mandalay - Asiatische Lebensmittel|
+T|48.60126|9.79607||
+T|48.60546|9.63165||
+T|48.60815|9.63164||
+T|48.63372|9.60258||
+T|48.66779|9.61691||
+T|48.67936|9.75467||
+T|48.68194|9.75164||
+T|48.68352|9.75942||
+T|48.69269|9.74183||
+T|48.69540|9.67152||
+T|48.69617|9.66941||
+W|48.60038|9.79696|Helfenstein Quelle|
+W|48.64232|9.61404||
+W|48.68243|9.62594|Sauerbrunnen|
+W|48.68979|9.73433||
+W|48.69403|9.70137|Barbarossabrunnen|
+W|48.69653|9.66908|Sauerbrunnen|

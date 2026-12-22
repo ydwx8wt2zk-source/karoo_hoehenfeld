@@ -1,0 +1,38 @@
+C|46.80815|14.55880|Rabl|
+C|46.86304|14.47223|Aqua fun|Dec-Feb "je nach Bedarf und Veranstaltungen in der Eishalle"
+C|46.86524|14.45474|Cafe "Pumperwaldl"|
+C|46.87053|14.46784|Conny's Cafe|
+C|46.87057|14.46763|Café Corso|
+C|46.87074|14.46930|Gelatissimo|
+C|46.87091|14.47052|Cafe am Platz "Lilli"|
+C|46.87177|14.46938|Cafe Bäckerei Konditorei Stocklauser|
+F|46.81028|14.56247|Friedhof Eberstein|
+F|46.81235|14.48908|St. Martin am Krappfeld|
+F|46.81860|14.48092|St.Klementen|
+F|46.81875|14.58728||
+F|46.83117|14.44577||
+F|46.83799|14.48604||
+F|46.83949|14.54351|Friedhof Klein Sankt Paul|
+F|46.85341|14.49386||
+F|46.86747|14.44601||
+F|46.86963|14.53830||
+F|46.87056|14.42588||
+F|46.87070|14.42578|Friedhof St. Kosmas|
+F|46.87157|14.47851|Althofen|
+F|46.89197|14.51071||
+F|46.89248|14.43913||
+F|46.89502|14.52716||
+M|46.83474|14.54074|Spar|
+M|46.86283|14.47025|Lidl|
+M|46.86345|14.46996|Billa|
+M|46.86979|14.47048|Bachler's kulinarische Events|
+M|46.86984|14.46709|Billa Plus|
+M|46.87025|14.47046|Billa|
+M|46.87219|14.46599|Eurospar|Mo-Fr 07:15-19:30; Sa 07:15-18:00; PH off
+M|46.87401|14.46897|Hofer|Mo-Fr 07:15-19:30, Sa 07:15-18:00
+M|46.88802|14.43927|Billa Unterwegs|Mo-Su 05:00-22:00
+M|46.88852|14.51071|Spar|
+T|46.86881|14.46525||
+W|46.81876|14.58759||
+W|46.85319|14.49359||
+W|46.87195|14.47004||

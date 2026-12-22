@@ -1,0 +1,44 @@
+B|51.48169|10.09974|Wüstefeld Bäckerei|Mo-Fr 06:00-19:00; Sa 06:00-13:00; Su 08:00-11:00; PH off
+B|51.49317|10.00831|Thiele|Mo-Sa 06:00-20:00; PH off
+B|51.49513|10.18440|Bäckerei & Konditorei Wollersen|Mo-Fr 06:00-13:00,15:00-18:00; Sa 06:00-12:00; Su,PH off
+B|51.49573|10.18541|Bäckerei Hermann|Mo-Fr 06:00-14:00; Sa 06:00-12:00; Su 07:00-11:00; PH off
+C|51.49250|10.01854|Hofcafé|May 01-Oct 31 Su 13:00-18:00; PH off
+C|51.49265|10.00908|Das Backhaus|Mo-Sa 08:00-18:30; PH off
+F|51.40504|10.04973||
+F|51.40829|10.02048|Friedhof Rohrberg|
+F|51.41301|10.05302|Friedhof Freienhagen|
+F|51.41490|10.09217||
+F|51.42102|10.19057|Friedhof Reinholterode|
+F|51.42341|10.16722|Friedhof Günterode|
+F|51.42345|10.11836|Friedhof Siemerode|
+F|51.42593|10.09450||
+F|51.42986|10.00226|Friedhof Lichtenhagen|
+F|51.43098|10.02953|Friedhof Ischenrode|
+F|51.44012|10.15293|Friedhof Glasehausen|
+F|51.44327|10.12576|Friedhof Weißenborn|
+F|51.44369|10.08123|Friedhof Bischhausen|
+F|51.45168|10.19162|Friedhof Neuendorf|
+F|51.45285|10.03355|Friedhof Bremke|
+F|51.45328|10.04871|Neuer Jüdischer Friedhof Bremke|
+F|51.45784|10.03532||
+F|51.45930|10.16124|Friedhof Etzenborn|
+F|51.46408|10.11890|Friedhof Beienrode|
+F|51.47095|10.10026|Friedhof Kerstlingerode|
+F|51.47418|10.05378|Friedhof Gelliehausen|
+F|51.47520|10.19750|Friedhof Böseckendorf|
+F|51.47856|10.10308||
+F|51.47952|10.10454|Friedhof Rittmarshausen|
+F|51.48909|10.04669|Friedhof Benniehausen|
+F|51.48925|10.05171||
+F|51.49055|10.09104|Friedhof Wöllmarshausen|
+F|51.49142|10.08315|Jüdischer Friedhof|
+F|51.49737|10.18397|Friedhof Nesselröden|
+F|51.49897|10.01396|Friedhof Klein Lengden|
+M|51.48165|10.09965|Edeka, Wüstefeld|Mo-Fr 06:00-19:00; Sa 06:00-13:00; Su 08:00-11:00
+M|51.49300|10.00823|Rewe|Mo-Sa 07:00-22:00; PH off
+M|51.49508|10.18450|Frischmarkt Wollersen|Mo-Fr 06:00-13:00,15:00-18:00; Sa 06:00-12:00; PH off
+T|51.40801|10.18074||
+T|51.41030|10.17528||
+T|51.44886|10.03673||
+W|51.44623|10.04086||
+W|51.47531|10.19778||

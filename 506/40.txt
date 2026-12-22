@@ -1,0 +1,62 @@
+B|50.61044|8.02429|Die Mühlenbäcker – Café und Bäckerei|Mo-Fr 05:00-18:00; Sa 05:00-13:00; Su 05:00-17:00
+B|50.62683|8.07184|Schäfer Dein Bäcker|
+B|50.63239|8.18724|Bäckerei Homberg|
+B|50.64843|8.18073|Hartmann & Luckenbach|Mo-Fr 05:30-18:00, Sa 07:00-14:00, Su, PH 07:00-17:00
+B|50.66664|8.01459||
+B|50.68439|8.18887|Bäckerei Hartmann+Luckenbach|Mo-Fr 05:30-18:00; Sa 05:30-12:00
+C|50.60637|8.06625|De Luca|
+C|50.63321|8.18686|Eis Kiosk by Avni|
+C|50.63481|8.12163||
+C|50.64344|8.11696|Cafe im Grünen|Fr-Su 13:00-18:00
+C|50.66640|8.08827|Café Heimatstübchen|
+C|50.68439|8.18829|Galerie Breitscheid|Tu-Su 11:00-23:00
+C|50.68799|8.19494|Heimatliebe Bistro und Café|
+F|50.60653|8.06293|Friedhof Rennerod|
+F|50.60669|8.02406|Friedhof Hellenhahn-Schellenberg|
+F|50.62100|8.19355|Friedhof Münchhausen|
+F|50.62281|8.16500||
+F|50.63011|8.07783||
+F|50.63109|8.03841|Friedhof Neustadt-Westerwald|
+F|50.63291|8.11429|Friedhof Rehe|
+F|50.63327|8.18869||
+F|50.63937|8.08388|Friedhof Waigandshain|
+F|50.64181|8.03044|Friedhof Niederroßbach|
+F|50.64341|8.10523|Friedhof Homberg|
+F|50.64344|8.00949|Friedhof Fehl-Ritzhausen|
+F|50.64516|8.06460|Friedhof Zehnhausen bei Rennerod|
+F|50.65237|8.04251|Friedhof Oberroßbach|
+F|50.65413|8.08254|Friedhof Nister-Möhrendorf|
+F|50.65509|8.12446||
+F|50.65737|8.15803||
+F|50.66342|8.18030|Friedhof Gusternhain|
+F|50.66350|8.05161|Friedhof Salzburg|
+F|50.66414|8.00621|Friedhof Hof|
+F|50.67125|8.08460|Friedhof Willingen|
+F|50.67432|8.07700|Friedhof Bretthausen|
+F|50.67440|8.08778||
+F|50.67646|8.05615|Friedhof Stein-Neukirch|
+F|50.68236|8.14910|Friedhof Rabenscheid|
+F|50.68428|8.10819||
+F|50.68573|8.18388|Friedhof Breitscheid|
+F|50.69855|8.09601|Friedhof Liebenscheid|
+M|50.60088|8.06278|Lidl|Mo-Sa 07:00-21:00
+M|50.60106|8.06550|Aldi Süd|08:00-20:00
+M|50.60251|8.06319|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.60375|8.06460|Obst Krämer|
+M|50.62258|8.16253|Penny|Mo-Sa 07:30-20:00; PH off
+M|50.63785|8.18169|Edeka Christoph Kaiser|Mo-Sa 08:00-20:00; Su,PH off
+M|50.63799|8.18616|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|50.65747|8.07523|Edeka|
+M|50.66647|8.01111|Frischmarkt Schneider|Mo-Fr 08:00-12:30,15:00-18:00; Sa 07:30-12:30
+M|50.68463|8.19008|REWE Nahkauf|Mo-Fr 07:00-19:00; Sa 07:00-18:00; PH,Su off
+T|50.60172|8.11716|Waschhaus + WC|
+T|50.60984|8.06499||
+T|50.61610|8.14052||
+T|50.61652|8.14124||
+T|50.61963|8.12305||
+T|50.65265|8.16190||
+W|50.61646|8.10613|Renneroder Klares|Apr-Oct 00:00-24:00 open; Nov-Mar off
+W|50.64314|8.10563|Homberger Klares|
+W|50.67045|8.07274||
+W|50.68527|8.18763||
+W|50.68541|8.18898||

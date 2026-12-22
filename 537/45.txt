@@ -1,0 +1,37 @@
+B|53.72635|9.08750|Bäckerei|Fr,Sa 06:30-12:00; Su 08:00-10:00
+B|53.75189|9.14688|Sommer, Verkaufsstelle Bäcker Buck|
+B|53.76821|9.06269|Bäcker Buck|Mo-Fr 07:30-19:00; Sa 07:00-18:00; Su 08:00-10:00
+B|53.77033|9.05975|Bäckerei Buck|Mo-Fr 06:00-17:00; Sa 06:00-13:00; Su,PH off
+B|53.77163|9.05829|Daetz|Mo-Fr 07:00-18:30; Sa 07:00-14:00; Su 07:30-10:00
+B|53.77553|9.05352||
+C|53.71778|9.03581|Melkhus Hof Reyelts|
+C|53.73735|9.00344|Eiscafé Oppeln21|Tu-Fr 14:00-18:00, Tu-Su 14:00+
+C|53.74239|9.03109|Hofcaffee "Björnshof"|
+C|53.77149|9.05830|MarC5|Mo-Sa 10:00-23:00; Su 14:00-23:00
+C|53.77151|9.05833|MarC5|Mo-Sa 10:00-23:00;Su 14:00-23:00
+C|53.77382|9.06776|Taubenhof|Fr-Su 14:00-18:00
+C|53.78483|9.11201|Kultur- und Hofcafé Rittergut Niendieck|PH,Sa,Su 14:00+
+F|53.70616|9.11412|Friedhof Althemmoor|
+F|53.71472|9.02680||
+F|53.71584|9.07304||
+F|53.71597|9.05088|Kriegsgräberstätte|
+F|53.72560|9.08855||
+F|53.73003|9.03239|Friedhof Westerhamm|
+F|53.75071|9.05135|Jüdischer Friedhof|
+F|53.75107|9.14434||
+F|53.75781|9.08377||
+F|53.76866|9.06057||
+F|53.79711|9.07330|Friedhof|
+M|53.70660|9.12056|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|53.74737|9.14750|Lemkes Dorfladen|Mo-Sa 08:00-12:00; Mo 15:00-18:30; Th-Fr 15:00-18:30
+M|53.76815|9.06244|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|53.77048|9.05811|Aldi Nord|Mo-Sa 07:00-21:00; PH off
+M|53.77239|9.05899|Edeka|Mo-Sa 08:00-20:00
+T|53.70042|9.12736||
+T|53.70077|9.12644||
+T|53.74126|9.07839|WC im Kurpark|
+T|53.74222|9.07594||
+T|53.74297|9.08141||
+T|53.75369|9.14996|Freiwillige Feuerwehr Oberndorf-Bentwisch|
+W|53.74628|9.06162|Water for free|
+W|53.75196|9.08185||

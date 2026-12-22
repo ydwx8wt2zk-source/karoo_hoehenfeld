@@ -1,0 +1,35 @@
+B|49.34528|9.98065|LBV|
+B|49.34764|9.97400|LBV Bäckerei|
+C|49.30804|9.80313||
+C|49.34097|9.80038|gsälzbär|Mo,Tu 09:00-13:00; Th,Fr,Su 09:00-17:00; We,Sa off; PH "manchmal geöffnet"
+C|49.34507|9.98022|moo|
+C|49.34526|9.97944||
+F|49.30073|9.90017|Friedhof Billingsbach|
+F|49.30170|9.80622|Friedhof Buchenbach|
+F|49.32506|9.88852|Friedhof Herrentierbach|
+F|49.32787|9.84010|Friedhof Simprechtshausen|
+F|49.34061|9.97511|Neuer Friedhof|
+F|49.34210|9.80118|Friedhof Mulfingen|
+F|49.34259|9.97923|Alter Friedhof|
+F|49.35315|9.91454||
+F|49.35379|9.88007||
+F|49.35590|9.88612||
+F|49.36092|9.83745||
+F|49.36665|9.99153||
+F|49.36848|9.89225|FriedWald Hohenlohe|
+F|49.37516|9.80163|Friedhof Hollenbach|
+F|49.37601|9.89916||
+F|49.37727|9.94429||
+F|49.38633|9.91201|Judenfriedhof Niederstetten|
+F|49.39514|9.98260||
+F|49.39834|9.81578|Friedhof Rot|
+M|49.30057|9.97564|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su off
+M|49.30075|9.97516|Rewe|
+M|49.30195|9.97687|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|49.33847|9.98006|Lidl|Mo-Sa 07:00-21:00
+M|49.34755|9.97380|Edeka|Mo-Fr 08:00-20:00; Sa 08:15-18:00
+M|49.35593|9.87945|Spar|
+M|49.39588|9.92414|Schmid-Markt|
+T|49.38276|9.82948||
+W|49.31497|9.80330||24/7
+W|49.38281|9.82878||

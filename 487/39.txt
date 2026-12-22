@@ -1,0 +1,15 @@
+B|48.70764|7.96774|Bäckerei Decker|Tu,Th-Sa 06:30-12:30; Mo,We,Su,PH off
+B|48.72123|7.99507|Backstube|Mo-Su 07:00-20:00
+B|48.75983|7.95230|Boualngerie - Pâtisserie Jenny & Kickoff|Mo-We,Fr 04:30-18:00; Th 04:30-12:00; Sa 05:00-14:00; Su 06:00-12:00
+B|48.76074|7.95154|Michael|Tu-Fr 04:00-19:00; Sa 04:00-18:00; Su 05:00-13:00
+B|48.76319|7.95199|Maison Carciofi|Mo-Tu,Th-Fr 06:00-18:00; Sa 06:00-12:00; Su 07:00-11:00
+C|48.76072|7.95156|Michael|Tu-Fr 04:00-19:00; Sa 04:00-18:00; Su 05:00-13:00
+F|48.70955|7.97289|Friedhof Helmlingen|
+F|48.71331|7.99842|Friedhof Scherzheim|
+F|48.71331|7.99842||
+F|48.73695|7.98845|Friedhof Grauelsbaum|
+F|48.77550|7.98687||
+M|48.72043|7.99615|ALDI Süd|Mo-Sa 08:00-20:00
+M|48.72111|7.99492|EDEKA Liebich|Mo-Sa 07:00-20:00; Su off
+M|48.76056|7.95386|Carrefour Contact|Mo-Sa 08:00-20:00
+T|48.70692|7.94918||

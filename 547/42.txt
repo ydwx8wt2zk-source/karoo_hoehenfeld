@@ -1,0 +1,30 @@
+B|54.70006|8.54937|Bäcker Hansen|Mo-Tu,Th-Fr 06:30-12:00,14:00-17:30; We 07:30-12:00; Sa 06:30-12:00; Su 07:30-10:30
+B|54.70086|8.45777|Der Landbäcker|Mo,Tu,Th,Fr 06:30-17:00; We,Sa 06:30-12:00; Su,PH 07:30-10:30
+B|54.70860|8.50942|Mengel|Su 07:30-10:30; Mo-Sa 06:30-12:00
+B|54.71108|8.52919|Oevenumer Backstube Mengel|Mo-Fr 06:00-12:00,14:00-18:00; Sa 06:00-12:00
+B|54.71513|8.40613|Stefans Tortenmanufaktur|"Siehe Aushang (ändern sich oft)"
+C|54.70003|8.45982|Ishüs|
+C|54.70926|8.53253|Rackmers Café|We-Su 14:00-18:00
+C|54.71078|8.53284|Macke Pudel|Th-Tu 12:00-18:00
+C|54.71472|8.40494|Ual Skinne|Tu-Fr 14:00-20:00+; Mo,Sa 12:00-20:00+
+C|54.72583|8.43932|Namine's Deli|Tu-Sa 11:00-17:00
+C|54.73077|8.44576|Stelly's Hüüs|Dec 01-easter: We-Su,PH 14:00-18:00; Mo,Tu off, easter-Nov 30: Mo-Su,PH 11:30-18:00
+C|54.73131|8.44987|Café im Apfelgarten|Apr-Oct: Mo-Fr,Su,PH 12:00-18:00; Dec 26-31,Jan 01-05 12:00-18:00
+C|54.73396|8.40997|Zum Wattenläufer|Mo-Fr 11:00-18:00
+F|54.71542|8.43503||
+F|54.71619|8.43514||
+M|54.70524|8.45533|Frische Eier|
+M|54.71298|8.40718|Edeka Frischemarkt Nissen|"Sa. Nachmittag auch von 16 bis 18 Uhr, mo-fr. 12-14:30 geschlossen"
+M|54.72547|8.44270|Conny's kleiner Dorfladen|
+M|54.73169|8.44630|Frischemarkt B. R. Rickmers|Mo-Fr 07:30-12:00,14:00-18:30; Sa 07:30-12:30
+T|54.70266|8.45884||
+T|54.70337|8.41687||
+T|54.70813|8.51081||
+T|54.70813|8.53293||24/7
+T|54.70835|8.51001||
+T|54.71011|8.53010||
+T|54.71476|8.52060||
+T|54.71478|8.40713||
+T|54.72604|8.43893||
+T|54.73279|8.44909||
+T|54.73394|8.41015||

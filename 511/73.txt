@@ -1,0 +1,41 @@
+B|51.10272|14.67051||
+B|51.13789|14.79593|Drechsel Bäcker|Mo-Fr 07:00-19:00; Sa 07:00-14:00; Su,PH off
+B|51.14081|14.79921|Bäckerei Schwerdtner|Mo-Fr 07:00-20:00; Sa 07:00-19:00; Su 07:00-10:00
+B|51.17192|14.75457|Feinbäckerei Mühle|
+B|51.19546|14.66836|Bäcker Fehrmann|Mo-Sa 06:30-20:00; Su 07:00-10:00
+C|51.10264|14.67822|Back-Manufaktur|
+C|51.10274|14.67061|Schwerdtner|
+C|51.11596|14.78331|Sohländer Dorfcafé|We 09:00-11:00,14:00-17:00, Fr,Su 14:00-17:00; PH off
+C|51.18975|14.74819|La Crêperie + Softeis|Mo-Fr 13:00-18:00; Su 13:00-18:00
+C|51.19392|14.65284|Hotel am Bahnhof|Tu-Su,PH 11:00+; Mo off
+C|51.19703|14.65810|Cafe Stern|We,Th 09:00-18:00; Fr-Su 09:00-22:00
+F|51.10536|14.66166|Katholischer Friedhof|
+F|51.11498|14.78170||
+F|51.13231|14.67628|Friedhof Kittlitz|
+F|51.16454|14.67560|Friedhof Nostitz|
+F|51.16463|14.67463||
+F|51.16859|14.61926|Breßlersches Erbbegräbnis|
+F|51.16937|14.75463||
+F|51.18219|14.67914|Ehrenfriedhof Maltitz|
+F|51.18483|14.62380|Friedhof Kotitz|
+F|51.18907|14.74373||
+F|51.19275|14.71099||
+F|51.19617|14.78780||
+F|51.19624|14.66345|Sowjetischer Friedhof|
+F|51.19662|14.65689||
+F|51.19872|14.69480||
+M|51.10220|14.67767|Norma|Mo-Sa 08:00-20:00; PH off
+M|51.10222|14.67816|Trägers Preisbombe|Mo-Fr 09:00-18:00; Sa 09:00-12:00
+M|51.10230|14.67026|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|51.10354|14.68488|Penny. Am Löbauer Berg|Mo-Sa 08:00-20:00; PH off
+M|51.10738|14.61417||
+M|51.11590|14.78332|Sohlandkorb|Fr "unknown"; PH off
+M|51.13775|14.79572|PENNY. Reichenbach|Mo-Sa 07:00-20:00; Su,PH off
+M|51.14079|14.79944|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.19572|14.66838|EDEKA Schneider|Mo-Sa 07:00-20:00; Su,PH off
+M|51.19706|14.66112|PENNY. Weißenberg|Mo-Sa 07:00-20:00; PH off
+T|51.10040|14.67660||
+T|51.10239|14.67787||
+T|51.19704|14.65873||
+T|51.19994|14.63615||
+W|51.19871|14.69487||

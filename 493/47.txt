@@ -1,0 +1,42 @@
+B|49.31788|9.42138|Reinert|
+B|49.34227|9.56073|Jörgs Backstube|
+B|49.34742|9.48344|HerzKüche|
+C|49.32837|9.50435|Kloster-Café|
+C|49.32879|9.46359|Limes Café|Su[1] 14:00-18:00 open "Jeden ersten Sonntag im Monat von 14 bis 18 Uhr offen"
+C|49.34605|9.43833|Hörcher's Hofcafe|Tu 09:00-12:00; We,Fr 09:00-18:00
+C|49.39996|9.50257|Café GERAS|12:00-14:00
+F|49.31172|9.47239|Friedhof Jagsthausen|
+F|49.31414|9.44399|Friedhof Olnhausen|
+F|49.31512|9.41489|Friedhof Widdern|
+F|49.31550|9.49506|Jüdischer Friedhof|
+F|49.31661|9.56710||
+F|49.32553|9.49012|Friedhof Berlichingen|
+F|49.32809|9.45421|Ruheforst Jagsthausen|
+F|49.33222|9.50959|Friedhof Kloster Schöntal / Kreuzberg|
+F|49.33884|9.56094|Friedhof Westernhausen|
+F|49.34329|9.52962||
+F|49.34817|9.43565|Friedhof Unterkessach|
+F|49.34914|9.48759||
+F|49.35682|9.57492|Friedhof Winzenhofen|
+F|49.36695|9.49014|Friedhof Oberkessach|
+F|49.37137|9.54196|Friedhof Aschhausen|
+F|49.37164|9.41947|Friedhof Leibenstadt|
+F|49.37370|9.52702|Waldfriedhof Schöntal|
+F|49.38903|9.55056|Friedhof Erlenbach|
+F|49.39780|9.54803|Friedhof Ballenberg|
+M|49.32353|9.41466|Agip|24/7
+M|49.32567|9.41307|Shell|24/7
+M|49.32694|9.48831|Denninger|
+M|49.34464|9.52814|Ihr Lädle im Ort|
+M|49.34510|9.55258|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|49.38524|9.55134|Meggis Dorfladen|
+T|49.30977|9.46958|Freundliche Toilette Rathaus|
+T|49.31075|9.46875|Freundliche Toilette Rotes Schloss|
+T|49.32360|9.41467||
+T|49.32558|9.41308||
+T|49.32976|9.50515||
+T|49.34846|9.52704||
+T|49.38330|9.53751||
+T|49.39949|9.50557||
+W|49.31457|9.41982||
+W|49.33113|9.50966||

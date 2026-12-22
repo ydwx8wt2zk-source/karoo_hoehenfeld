@@ -1,0 +1,42 @@
+B|51.00598|10.17573|Helbing|Mo-Sa 07:00-20:00
+B|51.09386|10.09285||
+C|51.00665|10.18132|Coffee Fellows|
+C|51.00683|10.16144|Landbäckerei Bechthold-Stange|Mo-Sa 07:00-18:00; Su 08:00-17:00
+C|51.09381|10.09282||
+F|51.00075|10.10552||
+F|51.00906|10.16229|Friedhof Herleshausen|
+F|51.01273|10.00437|Friedhof Blankenbach|
+F|51.01291|10.12265|Friedhof Wommen|
+F|51.01306|10.16408|Jüdischer Friedhof Herleshausen|
+F|51.01317|10.05269||
+F|51.01319|10.16417|Sowjetische Kriegsgräberstätte|
+F|51.02022|10.00826|Friedhof Wölfterode|
+F|51.02159|10.09512||
+F|51.02267|10.07227||
+F|51.02580|10.11551||
+F|51.02944|10.11998|Jüdischer Friedhof Nesselröden|
+F|51.03007|10.15146|Friedhof Frauenborn|
+F|51.03643|10.17523||
+F|51.03973|10.14689||
+F|51.04081|10.11155||
+F|51.04174|10.12737|RuheForst Werraland|
+F|51.04318|10.09029|Friedhof Holzhausen|
+F|51.04469|10.01628||
+F|51.05501|10.12194||
+F|51.06445|10.18083||
+F|51.06534|10.07289|Friedhof Renda|
+F|51.06596|10.00202|Friedhof Breitau|
+F|51.07578|10.13135||
+F|51.08083|10.03326|Friedhof Grandenborn|
+F|51.08754|10.13234|Friedhof Rittmannshausen|
+F|51.08913|10.09465|Friedhof Netra|
+F|51.09984|10.05820|Friedhof Röhrda|
+M|51.00611|10.17587|Rewe|Mo-Sa 07:00-21:00
+M|51.01614|10.11935|Avia|Mo-Fr 08:00-19:00; Sa 08:00-15:00; Su 09:00-13:00
+M|51.04505|10.01520|Edeka|
+M|51.09373|10.09202|Nahkauf|Mo-Fr 07:00-19:00; Sa 07:00-13:00; Su, PH off
+T|51.00658|10.18119||
+T|51.00885|10.17446||
+W|51.00067|10.10574||
+W|51.00911|10.16159||
+W|51.06443|10.18090||

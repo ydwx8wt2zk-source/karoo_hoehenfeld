@@ -1,0 +1,182 @@
+B|50.30349|8.06474|Bäckerei Heck|
+B|50.30505|8.06760|Bäckerei Huth|Mo-Fr 07:00-18:00; Sa 07:00-13:00
+B|50.30928|8.16143|Schäfer|
+B|50.30962|8.06683|Schäfer|
+B|50.31733|8.11218||Mo-Sa 06:30-12:00; Su 08:00-12:00
+B|50.32739|8.18520|Himmlische Bäckerei|
+B|50.32863|8.17928|Bäckerei Schäfer|Mo-Sa 06:00-12:00, Mo-Fr 14:00-18:00, Su 07:30-11:00
+B|50.34322|8.04949|Schuck Müller|
+B|50.35354|8.19734|Bäckerei Roth|
+B|50.36195|8.16484|Schäfer|
+B|50.36225|8.15738||
+B|50.36254|8.15571||
+B|50.36564|8.01830|Bäckerei Alex|
+B|50.36696|8.09123|Bäckerei Schäfer|Mo-Su 05:30-18:00
+B|50.37019|8.01529|Huth|Mo-Fr 07:00-18:00; Sa 07:00-13:00; Su 08:00-11:00
+B|50.37022|8.01377|Schäfer Dein Bäcker|Mo-Fr 06:00-19:00; Sa 06:00-17:00; Su 07:00-11:30
+B|50.37043|8.04607||
+B|50.37067|8.00732|Tortenart Langolf|We-Fr 10:00-17:00; Sa 10:00-14:00
+B|50.37125|8.06553|Bäckerei Huth|
+B|50.37152|8.03236||
+B|50.37387|8.11872|Bäckerei Fuhr|Mo-Fr 05:30-17:30; Sa 05:30-12:00; Su 08:00-11:00
+B|50.37487|8.11368|Bäckerei Moos|
+B|50.37836|8.04385|Schäfer Dein Bäcker|Mo-Su 08:00-18:00
+B|50.37841|8.06222|Simon|Mo-Fr 06:00-18:00; Sa 06:00-14:00; Su 08:00-18:00
+B|50.38077|8.07487|Huth|
+B|50.38202|8.09023|Schäfer Dein Bäcker|Mo-Fr 05:00-19:00; Sa 05:00-18:00; Su 07:00-18:00
+B|50.38464|8.06135|Grund|Mo-Sa 08:00-19:00; PH off
+B|50.38464|8.06242|Bäckerei Huth|Mo-Fr 05:00-18:00; Sa 06:00-17:00; Su,PH 07:00-17:00
+B|50.38474|8.05948|Mühlenbäcker|Mo-Fr 09:00-20:00; Sa 09:00-18:00
+B|50.38632|8.06175|Bäckerei Huth|Mo-Fr 07:30-18:00; Sa 07:00-16:00
+B|50.38632|8.06239|Bäckerei Simon|Mo-Fr 06:30-19:00; Sa 06:30-18:00
+B|50.38653|8.06111|Schäfer|Mo-Fr 07:30-19:00; Sa 08:00-17:00
+B|50.38802|8.06499|Hensler|Mo-Fr 06:30-18:30; Sa 06:30-15:00
+B|50.38968|8.09789|Simon|
+B|50.39155|8.19220|Bäckerei Schmidt|
+B|50.39403|8.06322|Schäfer|Mo-Fr 06:00-17:00; Sa 06:00-12:00; Su 08:00-12:00
+B|50.39817|8.05467|Schäfer dein Bäcker|Mo-Sa 06:00-19:00; Su 08:00-17:00
+B|50.39879|8.05801|Bäckerei Huth|
+B|50.39925|8.08243|Schäfer Dein Bäcker|
+B|50.39928|8.06255|Bäckerei Huth|
+C|50.30312|8.07020|Café Zeitlos - Betreuungsgruppe für Menschen mit und ohne Demenz|Tu,Th 14:00-18:00; PH off
+C|50.30410|8.06901|Eiscafé La Dolce Vita|Tu-Su 10:00-18:00
+C|50.30498|8.06902|Caffè Ricceri|
+C|50.30918|8.16161|La gelateria|Tu-Su 00:00-20:30; Mo off
+C|50.36216|8.16387|Eismanufaktur Niederbrechen|
+C|50.36300|8.14880|Café Blütezeit|Sa,Su,PH 09:00-17:00
+C|50.36920|8.07397|Cafe am Stadtpark|
+C|50.37050|8.00698|Lahntaler Kaffeerösterei|We-Fr 14:00-18:00; Sa 10:00-14:00
+C|50.37095|8.01296|Wasserweibchen|
+C|50.37106|8.01214||
+C|50.37110|8.00640|Café Raths|Mo-Tu,Th-Fr 08:00-24:00; Sa-Su 09:00-24:00
+C|50.37145|8.01151|San Marco|
+C|50.37150|8.00803|Fontanella|
+C|50.37160|8.00751|Eiscafé Dolce Italia|
+C|50.37172|8.00878|Café Bemmerer|We-Fr 09:00-18:00; Sa 09:00-17:00; Su 13:00-17:00
+C|50.37187|8.07127|Café Denk`mal|Mo,Tu "auf Anfrage"; We-Su 14:00-18:00; Fr 09:00-12:00
+C|50.37395|8.01744|Café im Hain|
+C|50.37553|8.01461|Minigolf-Restaurant "Filou am Hain"|May-Oct 11:00-18:30
+C|50.38448|8.06093|Wind Tea|
+C|50.38535|8.06334|Eis Lazzaris|Mo-Sa 12:00-19:00; Su 13:00-19:00
+C|50.38553|8.06023|Café Caliente|
+C|50.38610|8.06405|THEADDRESS|Mo-Su 09:00-20:00
+C|50.38631|8.06183|Torri|
+C|50.38638|8.06153|My Tea|
+C|50.38650|8.06427|Cafe Extrablatt|Mo-Su 09:00-24:00; PH 09:00-24:00
+C|50.38684|8.06394|Valentino|
+C|50.38730|8.06573|Generale|
+C|50.38740|8.06560|Kosmol|
+C|50.38767|8.06432|Cafe Meloni|
+C|50.38770|8.06473|Eiscafe Venezia|Tu,Th 10:00-21:00; Fr,Sa 10:00-21:30; Su 10:00-20:00
+C|50.38785|8.06515|Nanini|
+C|50.38799|8.06375|Hermann`s Cafe|We 08:30-19:00; Th,Fr 08:30-21:00; Su,PH 10:00-19:00; Sa 08:30-19:00
+C|50.38805|8.06382|Rossini|
+C|50.38806|8.06333|Another Coffee|
+C|50.38830|8.06406|Kolorit|We-Fr 11:00+, Sa 10:00+, Su 11:00+
+C|50.38846|8.06372|Café Will|Mo-Sa 09:00-18:00; Su 10:00-18:00
+C|50.38846|8.06402|Lazzaris Eis Cortina|
+C|50.38849|8.06404|Pavano|Mo-Su 10:00-18:00
+C|50.38902|8.06418|Antik Cafe|Mo-Th 11:00-22:00; Fr-Sa 11:00-01:00; Su 11:00-21:00
+C|50.39047|8.06248|Eismanufaktur Limburg|Mo-Sa 12:00-21:00; Su 11:00-21:00
+F|50.30085|8.10541|Friedhof Kaltenholzhausen|
+F|50.30190|8.07195|Friedhof Hahnstätten|
+F|50.30296|8.07189||
+F|50.31035|8.16322|Friedhof Kirberg|
+F|50.31546|8.11675|Friedhof Heringen|
+F|50.31558|8.16285|Jüdischer Friedhof|
+F|50.31850|8.08995|Friedhof Netzbach|
+F|50.32091|8.05161|Friedhof Lohrheim|
+F|50.32527|8.07605|Friedhof Oberneisen|
+F|50.32716|8.17335|Friedhof Dauborn|
+F|50.32886|8.14841|Friedhof Neesbach|
+F|50.33979|8.04661|Jüdischer Friedhof Flacht und Niederneisen|
+F|50.34152|8.04918|Friedhof Flacht und Niederneisen|
+F|50.34429|8.13731|Friedhof Nauheim|
+F|50.34516|8.10910|Friedhof Mensfelden|
+F|50.35043|8.19997|Friedhof Oberbrechen|
+F|50.35259|8.04952|Friedhof Holzheim|
+F|50.36243|8.14698||
+F|50.36334|8.16739|Friedhof Niederbrechen|
+F|50.36697|8.00536|Neuer Jüdischer Friedhof|
+F|50.36944|8.03073||
+F|50.37089|8.08973|Friedhof Linter|
+F|50.37324|8.00656|Ruhepark Robert Heck|sunrise-sunset
+F|50.37946|8.00563|Neuer Friedhof|
+F|50.38127|8.07446|Pallottinerfriedhof|
+F|50.38317|8.11910|Friedhof Lindenholzhausen|
+F|50.38415|8.04622||24/7
+F|50.38433|8.04618|Friedhof Limburg|
+F|50.38568|8.00080|Friedhof Aull|
+F|50.38895|8.06690|Domherrenfriedhof|
+F|50.38910|8.09492|Friedhof Eschhofen|
+F|50.38918|8.04898|Jüdischer Friedhof|
+F|50.38923|8.06637|ehemaliger Friedhof|
+F|50.38985|8.09518||
+F|50.39192|8.18951||
+F|50.39231|8.18847|Unterer Alter Friedhof|
+F|50.39295|8.01454|Friedhof Gückingen|
+F|50.39312|8.19823||
+F|50.39430|8.06494|Kloster Marienborn|
+F|50.39476|8.12984|Friedhof Ennerich|
+F|50.39664|8.08714|Kriegsgräberstätte|
+F|50.39945|8.16431|Kriegsgräberfriedhof Runkel|
+M|50.30972|8.06713|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|50.31451|8.15621|Penny|Mo-Sa 07:30-21:00
+M|50.31567|8.15588|REWE|Mo-Sa 07:00-22:00
+M|50.35937|8.18314|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.36220|8.15777|REWE|Mo-Sa 07:00-22:00
+M|50.36242|8.15572|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su off
+M|50.36573|8.09423|Edeka|Mo-Sa 08:00-22:00
+M|50.37037|8.01371|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|50.37047|8.01264|REWE Rudolf Schmidt|Mo-Sa 07:00-22:00
+M|50.37108|8.00596|Diezer Bioladen|Mo-Fr 08:00-19:00; Sa 08:30-18:00
+M|50.37139|8.03245|REWE Center Abholservice|Mo-Sa 07:00-22:00
+M|50.37158|8.06469||
+M|50.37176|8.03382|REWE Center|Mo-Sa 07:00-22:00
+M|50.37213|8.07327|Edeka|
+M|50.37342|8.03666|Norma|Mo-Sa 08:00-20:00
+M|50.37364|8.03993|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.37412|8.03556|ED-Tankstelle|Mo-Sa 05:00-22:00; We 05:00-16:00; Th 08:00-18:00; Fr 08:00-20:00; Su 06:00-22:00
+M|50.37498|8.11371|EDEKA|Mo-Sa 07:00-20:00
+M|50.37505|8.11274|PENNY|Mo-Sa 07:30-20:00
+M|50.37510|8.12066|Haushaltswaren Wagner|
+M|50.37569|8.05215|Lidl|Mo-Sa 07:00-22:00
+M|50.37622|8.05433|Esso Snack & Shop|Mo-Sa 05:00-22:00; Sa 06:00-22:00; Su 07:00-22:00
+M|50.37775|8.06227|Penny|Mo-Sa 07:30-21:00
+M|50.38097|8.07485|REWE|Mo-Sa 07:00-22:00
+M|50.38413|8.05820|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|50.38486|8.05895|Edeka|Mo-Sa 07:00-20:00
+M|50.38543|8.06237|International Supermarkt|
+M|50.38604|8.06192|PENNY|Mo-Sa 08:00-20:00
+M|50.38645|8.06644|Sindbad Lebensmittel & Gemüse|Mo-Sa 09:00-20:00
+M|50.38659|8.06476|Khair Alcham - Orientalische Lebensmittel|
+M|50.38745|8.06348|Frieden Markt|
+M|50.39264|8.06494|Asien-Shop|Mo-Fr 10:00-19:00; Sa 10:00-16:00
+M|50.39292|8.11466|Rewe|Mo-Sa 07:00-21:00
+M|50.39615|8.06270|Bereket-Center|
+M|50.39655|8.05965|Biryağmur Supermarkt|
+M|50.39656|8.03472|EDEKA|Mo-Sa 07:00-22:00
+M|50.39700|8.05661|Kaufland|Mo-Sa 07:00-22:00
+M|50.39860|8.05774|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.39894|8.07502|Globus|Mo-Sa 08:00-21:00
+M|50.39909|8.08178|Aldi Süd|
+T|50.32493|8.07584||
+T|50.36337|8.01485||
+T|50.36861|8.02253||
+T|50.37055|8.00845||
+T|50.37079|8.00586||
+T|50.37157|8.00692||
+T|50.38168|8.09626||24/7
+T|50.38434|8.05984||Mo-Fr 09:00-20:00; Sa 09:00-18:00
+T|50.38477|8.06310||
+T|50.38483|8.07152||
+T|50.38598|8.06375||Mo-Sa 08:00-20:00; Su,PH 12:00-18:00
+T|50.38897|8.06290||
+T|50.38897|8.06533||
+T|50.38925|8.04817||
+T|50.39073|8.06236||
+T|50.39492|8.07783||
+W|50.30229|8.07091||
+W|50.36231|8.14657||
+W|50.36615|8.12496|Sauerborn|
+W|50.38978|8.09513||

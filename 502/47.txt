@@ -1,0 +1,12 @@
+C|50.20523|9.47941|Schafhof Café|Mo, Th-Sa 09:00-18:00; Su 10:00-18:00
+F|50.20152|9.40704|Waldfriedhof Wegscheide|
+F|50.23962|9.48087|Friedhof Mernes|
+F|50.24004|9.59470|Friedhof Jossa|
+F|50.26114|9.52210|Friedhof Marjoß|
+F|50.26789|9.42739|Friedhof Alsberg|
+F|50.28494|9.45899||
+F|50.29055|9.59807|Friedhof Breunings|
+F|50.29514|9.40154||
+M|50.23968|9.47745|Mein Markt|Mo-Sa 07:00-12:00, Tu,Th,Fr 14:30-18:00
+T|50.20374|9.47898|Behinderten-WC|
+T|50.23833|9.59388||

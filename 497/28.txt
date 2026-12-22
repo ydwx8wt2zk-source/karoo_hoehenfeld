@@ -1,0 +1,33 @@
+B|49.72815|5.64452|Boulangerie Bitaine Habay|Mo-Sa 06:30-18:00; Su 06:30-13:00
+C|49.70332|5.68160|Salle Les Ardents|
+C|49.70409|5.76339||
+F|49.70153|5.79752|Cimetière de Viville|
+F|49.70468|5.68305|Cimetière de Hachy|
+F|49.71090|5.73462|Cimetière de Thiaumont|
+F|49.71906|5.74784|Cimetière de Lischert|
+F|49.72468|5.79095|Cimetière de Metzert|
+F|49.72522|5.62244|Cimetière de Habay-la-Vieille|
+F|49.73111|5.64525|Cimetière de Habay-la-Neuve|
+F|49.74120|5.71986|Cimetière de Nobressart|
+F|49.75108|5.78888|Cimetière d'Attert|
+F|49.75219|5.76306|Cimetière de Post|
+F|49.75708|5.72724|Cimetière de Heinstert|
+F|49.76228|5.76152|Cimetière de Schockville|
+F|49.77078|5.78791|Cimetière de Nothomb|
+F|49.77098|5.61995|Cimetière d'Anlier|
+F|49.78457|5.77201|Cimetière de Parette|
+F|49.78807|5.62940||
+F|49.79242|5.64281||
+M|49.72306|5.79966|Coopérative de la Côte Rouge|Fr 15:30-18:30, Sa 09:30-12:00
+M|49.72613|5.64443|Carrefour Market|Mo-Sa 08:00-18:00
+M|49.72620|5.64616|ALDI|Mo-Sa 08:30-19:00
+M|49.72684|5.64716|AD Delhaize|Mo-Sa 08:00-19:30
+M|49.72866|5.64769|555 Express|Mo-Th 11:00-23:00;Fr-Sa 13:00-00:00
+T|49.70311|5.62486||
+T|49.70408|5.62425||
+T|49.72366|5.69894||
+T|49.72774|5.64513||
+T|49.73114|5.65429||
+W|49.74134|5.71997||
+W|49.75081|5.78865||24/7
+W|49.77098|5.62017||24/7

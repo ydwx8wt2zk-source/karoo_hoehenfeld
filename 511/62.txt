@@ -1,0 +1,82 @@
+B|51.10920|12.48749|Bäckerei Stölzel|Mo-Sa 07:00-21:00
+B|51.12199|12.49466|Bäckerei Paul|Tu-Fr 06:00-17:00; Sa 06:00-11:00; Mo,Su,PH off
+B|51.12260|12.49704|Bäckerei & Konditorei Stölzl|Mo-Sa 07:00-18:00; Su,PH off
+B|51.12355|12.49667|Backhaus Hennig|Mo-Fr 07:00-18:00; Sa 07:00-12:00; Su,PH off
+B|51.12359|12.58962|Bäckerei Kwiezinski|We,Th 06:00-12:30; Fr 06:00-12:30,14:00-17:00; Sa 06:00-10:00; Mo,Tu,Su,PH off
+B|51.12396|12.49284|Meisterbäckerei Steinecke|Mo-Fr 07:00-19:00; Sa 07:00-18:00; Su,PH off
+B|51.12523|12.49573|Bäcker Stölzel|Mo-Fr 07:00-20:00, Sa 07:00-18:00; Su,PH off
+B|51.12732|12.51067|Backhaus Hennig|Mo-Sa 07:00-14:00; PH,Su off
+B|51.13376|12.49967|Backhaus Hennig|Mo-Fr 07:00-19:30; Sa 07:00-17:30; Su,PH off
+B|51.15241|12.40789|Münch´s Backstube|
+B|51.16150|12.55437|Bäckerei Wentzlaff|Mo-Fr 06:00-19:00; Sa 05:45-16:00; Su 07:30-10:30
+B|51.16687|12.55188|Münch's Backstube|Mo-Fr 07:00-18:00; Sa 07:00-17:00; Su,PH off
+B|51.19175|12.55944|Bäckerei Fischer|
+B|51.19498|12.46215|Backhaus Hennig|Mo-Fr 07:00-19:30; Sa 07:00-17:30; Su,PH off
+B|51.19766|12.40974|Bäckerei Uttecht|Mo-Fr 06:00-18:00; Sa 06:00-11:00
+B|51.19839|12.41124|Meisterbäckerei Steinecke|Mo-Sa 07:00-18:00; Su 07:00-10:00; PH off
+C|51.11211|12.42618|Eiscafé Pizzeria Al Capone|
+C|51.12049|12.49081|Ehrliches-Mitteilen-Café|Mo-Fr 09:00-18:00; Sa[1-3] 09:00-12:00; Su,PH off
+C|51.12367|12.49908|Meister-Döner|
+C|51.12380|12.49853|Doimo|
+C|51.12477|12.49833|KirchenLadenCafé „OffenKundig“|
+C|51.13143|12.49902|Café 1880 bei Schusters|We-Su,PH 13:00-18:00; Mo,Tu off
+C|51.13445|12.50449||
+C|51.15142|12.40884|Lieblingscafé und Softeis|Th,Su 14:00-17:00; Fr,Sa 14:00-22:00
+C|51.16070|12.43708|Eiscafé Kahnsdorf|Tu-Su,PH 13:00-18:00; Mo off
+C|51.16316|12.43891|Schillercafé Gut Kahnsdorf|Th-Su,PH 11:00-18:00; Mo-We off
+C|51.16425|12.55167|Eiscafé & Grillbar Döge|Mar-Nov: Mo,Fr 10:00-20:00; Apr-Sep: Th-Fr 13:00-18:00
+C|51.16772|12.43943|Legerwall|Apr-Oct: Fr 14:00-20:00; Apr-Oct: Sa 10:00-20:00; Apr-Oct: Su,PH 09:00-20:00; Apr-Oct: Tu-Th 12:00-20:00; Apr-Oct: Mo off
+C|51.16830|12.43926|Café Lagrette|Sa,Su,PH 13:00-18:00; Mo,Tu,We,Th,Fr off
+C|51.17666|12.44915|Barina|
+F|51.10232|12.51516|Friedhof Zedtlitz|
+F|51.11316|12.42559|Friedhof Deutzen|
+F|51.12535|12.58344||
+F|51.13071|12.50332|Friedhof Borna|
+F|51.13367|12.45641|Friedhof Lobstädt|
+F|51.14305|12.41395|Friedhof Neukieritzsch|
+F|51.14884|12.58388||
+F|51.15088|12.51378||
+F|51.15100|12.53724||
+F|51.15313|12.45615|Sowjetischer Ehrenfriedhof|
+F|51.15329|12.45445||
+F|51.15737|12.55696|Friedhof Kitzscher|
+F|51.15770|12.55452||
+F|51.16380|12.43571|Friedhof Kahnsdorf|
+F|51.16953|12.59934||
+F|51.17356|12.53014||
+F|51.19201|12.46510||
+F|51.19207|12.49377||
+F|51.19224|12.52690||
+F|51.19350|12.55926||
+F|51.19422|12.56817|Kriegsgräber|
+F|51.19586|12.41229|Marienfriedhof|
+F|51.19964|12.42321|Städtischer Friedhof|
+M|51.10915|12.48750|Kaufland|Mo-Sa 07:00-22:00; Su,PH off
+M|51.11494|12.49186|diska|Mo-Sa 07:00-20:00; Su,PH off
+M|51.12048|12.48718|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|51.12235|12.48781|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|51.12386|12.49247|Netto|Mo-Sa 08:00-20:00; Su,PH off
+M|51.12540|12.49541|Edeka|Mo-Fr 08:00-20:00; Sa 08:00-18:00; Su,PH off
+M|51.12742|12.51101|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH,Su off
+M|51.12808|12.50368|Aldi|Mo-Sa 07:00-21:00; PH off
+M|51.13359|12.49973|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|51.15262|12.40779|Edeka|Mo-Fr 08:00-20:00; Sa 08:00-16:00; Su,PH off
+M|51.15616|12.55093|Edeka|Mo-Sa 07:00-20:00
+M|51.16475|12.55561|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|51.16565|12.54639|Edeka|
+M|51.16693|12.55167|Lidl|Mo-Sa 07:00-20:00; Su,PH off
+M|51.16828|12.43832|BOX 'N SHOP|24/7
+M|51.19506|12.46191|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|51.19846|12.41093|EDEKA|Mo-Fr 08:00-20:00; Sa 08:00-18:00; Su,PH off
+T|51.10847|12.48834||
+T|51.11048|12.43338||
+T|51.11251|12.46781||
+T|51.12304|12.49718||
+T|51.15147|12.40957||Mo,We 08:00-15:00; Tu,Th 08:00-18:00; Fr 08:00-12:00
+T|51.16267|12.43943||
+T|51.17296|12.46070||
+T|51.17426|12.45665||
+T|51.17455|12.45696||
+T|51.17479|12.45529||
+T|51.18351|12.46316||
+W|51.19768|12.41003||24/7

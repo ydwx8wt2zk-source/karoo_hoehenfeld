@@ -1,0 +1,7 @@
+F|53.24830|14.43107|Friedhof Mescherin|
+F|53.27625|14.40208||
+F|53.28027|14.43283|Dawny cmentarz w Pargowie (Pargow), lapidarium|
+F|53.28209|14.43124|Cmentarz przykościelny wsi Pargowo|
+T|53.21137|14.40328||
+T|53.24178|14.42654||
+T|53.25708|14.43770||

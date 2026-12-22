@@ -1,0 +1,57 @@
+B|52.92315|6.79176|Puur Ambacht|
+B|52.92516|6.79032|Bakker Joost|Mo 08:30-17:45; Tu-Fr 08:00-17:45; Sa-Su 09:00-17:00
+B|52.97311|6.79303|Timmer De Echte Bakker|Mo 08:30-13:00; Tu-Fr 08:30-18:00; Sa 08:30-17:00
+B|52.98582|6.64806|Echte Bakker Pots|Mo-Fr 07:30-17:30; Sa 07:00-16:00
+C|52.90129|6.67928|Rustpunt Elperhof|
+C|52.90553|6.76886|Rustpunt dorpshuis Westdorp/Ellertshaar|
+C|52.90616|6.69746|De Deelderij|
+C|52.90945|6.71059|Grand Café De Tien Heugten|
+C|52.92373|6.79090|De Weme|Mo 11:00-21:00; Tu-Sa 10:00-21:00; Su 11:00-21:00
+C|52.92439|6.74703|'t Weid'Hof|
+C|52.92573|6.78984|IJssalon La Dolce|
+C|52.93063|6.79845|De Trechterbeker|
+C|52.93869|6.66564|Bommelhoes|
+C|52.94237|6.61258|Café De Amer|Jun Fr-Su 11:00-18:00; Jul-Aug We-Su 11:00-18:00
+C|52.95525|6.60334|Cafe Popken|
+C|52.95654|6.79814|Alinghoek|
+C|52.96512|6.61735|Rustpunt Tuinplantenkwekerij Vreugdenhil|
+C|52.97687|6.75673|Koerscafé Gasselte|closed
+C|52.98954|6.60211|Rustpunt Landgoed Zorg & Natuur|
+C|52.99352|6.62763|IJsboerderij/theeschenkerij Balloohoeve|
+F|52.91634|6.79288||
+F|52.92917|6.79943|Joodse Begraafplaats|
+F|52.93425|6.67506|Begraafplaats Grolloo|
+F|52.96690|6.78971||
+F|52.97224|6.78828||
+F|52.98472|6.63539|Joodse Begraafplaats Beth Chajiem|
+F|52.98949|6.64720||
+F|52.99435|6.70832|Natuurbegraafplaats Hillig Meer|
+F|52.99822|6.71470|Natuurbegraafplaats Hillig Meer|
+M|52.92139|6.79230|De Ieme Natuurvoeding|Tu-Fr 09:00-18:00; Sa 09:00-17:00; PH off
+M|52.92335|6.79183|Albert Heijn|Mo-Sa 08:00-21:00; Su 08:00-20:00; Mar 29 08:00-19:00
+M|52.92338|6.79001|Nettorama|Mo-Sa 08:00-20:00; Su 09:00-18:00; PH off
+M|52.92378|6.79806|ALDI|Mo-Th 08:00-20:00; Fr 07:30-20:00; Sa 08:00-20:00; Su 10:00-18:00
+M|52.93182|6.74650||
+M|52.93843|6.66595|Super de Beer|
+M|52.96798|6.67299|Noordermarkt|Mo-Su,PH 08:00-21:00
+M|52.97077|6.61455|SPAR express|Mo-Fr 06:00-21:00; Su-Sa 08:00-23:00
+M|52.98600|6.64874|Albert Heijn|Mo,Tu,We,Th,Fr,Sa 07:30-21:00; Su 10:00-21:00
+M|52.98659|6.64704|Poiesz|Mo-We 08:00-20:00; Fr,Sa 08:00-21:00; Su 10:00-18:00
+M|52.99943|6.75658||Mo-Fr 06:30-20:00; Sa 07:30-20:00; Su 08:30-20:00
+T|52.90619|6.67319||
+T|52.90707|6.76455||
+T|52.94542|6.74103||
+T|52.97179|6.75390||
+T|52.97300|6.75296||
+T|52.98293|6.64747||
+T|52.99023|6.67876||
+T|52.99181|6.67968||
+T|52.99349|6.62787||
+T|52.99948|6.72349||
+W|52.91717|6.60352||
+W|52.92225|6.79614||
+W|52.95118|6.79590||
+W|52.96523|6.67597|Receptie Hof van Saksen|
+W|52.97133|6.78758||
+W|52.98731|6.64563||
+W|52.99370|6.68673||

@@ -1,0 +1,38 @@
+B|46.66239|12.99939|Bäckerei Fritz Klaus|
+C|46.65899|12.99894|Der Nichtschwimmer|
+C|46.66231|12.99957|Café Eck|
+C|46.66860|12.99978|Werksküche "Zur Säge"|Mo-Sa 06:00-15:00
+F|46.60664|12.98694|Soldatenfriedhof k.u.k. Infanterie-Regiments Graf v. Khevenhüller Nr. 7 III. Bataillon|
+F|46.60702|12.98914|Soldatenfriedhof k.u.k. Infanterie-Regiments Graf v. Khevenhüller Nr. 7 I. Bataillon|
+F|46.60707|12.98870|Soldatenfriedhof k.u.k. Infanterie-Regiments Graf v. Khevenhüller Nr. 7 II. Bataillon|
+F|46.60906|12.96820|Heldenfriedhof der Infanterieregimentes No. 21|
+F|46.61500|12.95355||
+F|46.62308|12.94820|Soldatenfriedhof Kreuztratte|
+F|46.66360|12.99625|Friedhof und Kriegerfriedhof Mauthen|
+F|46.68328|12.92735||
+F|46.68686|12.88842|Friedhof Kornat|
+F|46.68691|12.91092||
+F|46.69236|12.81648||
+F|46.69372|12.98760||
+M|46.68530|12.88376|Dorfladen Birnbaum|
+T|46.67570|12.99673||
+W|46.60481|12.93282||
+W|46.60640|12.86878||
+W|46.60907|12.96753||
+W|46.61625|12.97598||
+W|46.61724|12.98439||
+W|46.61797|12.98469||
+W|46.62139|12.90553||
+W|46.62220|12.80908||
+W|46.62268|12.93011||
+W|46.62308|12.81022||
+W|46.62381|12.81058||
+W|46.63043|12.98811||
+W|46.63743|12.86809||
+W|46.64263|12.86557||
+W|46.66323|12.99933||
+W|46.66950|12.99106||
+W|46.67607|12.96403||
+W|46.68335|12.92709||
+W|46.68577|12.88385||
+W|46.69384|12.98739||

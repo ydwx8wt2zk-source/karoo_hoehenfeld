@@ -1,0 +1,104 @@
+B|51.80336|5.19181|Van Keulen|Mo-Fr 08:00-18:00; Sa 08:00-14:30; Su off
+B|51.81907|5.09259|Verba|
+B|51.82486|5.13014|Bakkerij Bakker|
+B|51.83698|5.00777|Van der Grijn|
+B|51.83722|5.00762||
+B|51.87440|5.07839|Bakkerij Bert van Voorden|Mo 08:30-12:30, 13:15-17:30; Tu 08:30-12:30, 13:15-17:30; We 08:30-12:30, 13:15-17:30; Th 08:30-12:30, 13:15-17:30; Fr 08:30-12:30, 13:15-17:30; Sa 08:00-14:15
+B|51.87992|5.11386|Bakker de Jager|Tu-Sa 08:00-16:00
+B|51.88411|5.19086|Gerard van Keulen|
+B|51.88557|5.19444|De Echte Bakker|
+B|51.88796|5.08207|Bakkerij Hisar|Mo-Sa 09:00-20:00
+B|51.88972|5.08098|Bakker de Jager|Tu-Fr 08:00-18:00; Sa 08:00-17:00
+B|51.89060|5.09272|Bakker Bart|
+B|51.89123|5.09540|Bakker de Jager|Tu-Fr 08:00-18:00; Sa 08:00-17:00
+B|51.89253|5.09910|Bakkerij Nico de Vos|
+C|51.81589|5.02232||
+C|51.81680|5.02166|Taveerne Slot Loevestein|Mar-Oct Mo-Su 11:00-17:00; Nov-Feb Mo-Su 11:00-16:00; Mo-Su 11:00-17:00 "School holidays"; PH 11:00-17:00 open; Jan 1,Dec 24 off
+C|51.81684|5.00310|Baks|
+C|51.81743|5.00371|'t Hoekske|
+C|51.85325|5.04893|De Leune Hoeve|We-Fr 13:00-17:30; Sa-Su 12:00-18:00
+C|51.85809|5.00653|Theehuis Carolinge|Apr-Sep Mo-Su 10:00-18:00
+C|51.87363|5.07699|Lokaal 21|We-Th 12:00-22:00; Fr-Sa 12:00-00:00; Su 12:00-21:00
+C|51.87372|5.07560|Eetcafé De Zwaan|We,Th,Su 11:00-22:00; Fr-Sa 11:00-23:00
+C|51.87665|5.06222|Rustpunt Het Bospad|
+C|51.87790|5.19448|De Boutesteijnse Theetuin|Apr-Sep: "geen vaste openingstijden"
+C|51.87848|5.15719|Theetuin De Lingerije|
+C|51.88406|5.19131|IJsbar 98|Apr-Sep Tu-Su 09:00-21:00
+C|51.88556|5.10462|De Wiel|
+C|51.88968|5.08102|Cafetaria Beja|Tu-Th 11:30-19:45; Fr-Sa 11:30-20:00; Dec 24,Dec 31 11:45-18:30
+C|51.89020|5.09383|Kiky aan de linge|
+C|51.89022|5.09523|De Houtloods|Tu-Sa 10:00-17:00; Su 12:00-17:00
+C|51.89049|5.08049|Leerdams Lekkers|Mo-Fr 09:00-17:30; Sa 09:00-17:00
+C|51.89088|5.09358|M'n Moeder|
+C|51.89107|5.09427|Kahve.|Tu-Sa 09:00-17:00
+C|51.89117|5.09347|Eetcafe La Fontana|
+C|51.89270|5.09286|De IJssalon van Leerdam|
+F|51.80601|5.13450|Algemene begraafplaats|
+F|51.80900|5.17575||
+F|51.80934|5.13837||
+F|51.80986|5.17589||
+F|51.81626|5.10412|Begraafplaats Grafrust|
+F|51.81678|5.10280|Algemene Begraafplaats|
+F|51.81726|5.00522|RK Kerkhof|
+F|51.81915|5.09750||
+F|51.81926|5.09771||
+F|51.82008|5.13349|Algemene Begraafplaats|
+F|51.82355|5.17681|begraafplaats Hellouw|
+F|51.82558|5.03016||
+F|51.82826|5.06928|Oude Begraafplaats Vuren|
+F|51.85226|5.00699|Nieuwe begraafplaats Spijk|
+F|51.85671|5.00895||
+F|51.85680|5.00835||
+F|51.86003|5.05022|begraafplaats Kedichem|
+F|51.87177|5.06289|Algemene Begraafplaats Heukelum|
+F|51.87383|5.07837|Grafmonument voor verzetsstrijders|
+F|51.87527|5.13348||
+F|51.87644|5.15622||
+F|51.87898|5.07861||
+F|51.87900|5.13736|Kerkhof NH-Kerk|
+F|51.88004|5.11025||
+F|51.88080|5.11159||
+F|51.88096|5.15340||
+F|51.88110|5.08395|Oude begraafplaats Lingedijk|
+F|51.88239|5.15510||
+F|51.88294|5.18785||
+F|51.88703|5.10132|Joodse Begraafplaats|
+F|51.88714|5.07812|Algemene Begraafplaats|
+F|51.89166|5.18916||
+F|51.89371|5.10842||
+F|51.89855|5.18914|Joodse Begraafplaats|
+M|51.81418|5.09280|PLUS|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00; Su closed
+M|51.81595|5.09164|Autofood|
+M|51.82487|5.04881|SPAR van der Beek|Mo-Sa 08:00-20:00
+M|51.82553|5.13022|SPAR van den Heuvel|Mo-Sa 08:00-20:00
+M|51.83684|5.00795|Nettorama|Mo-Sa 07:00-21:00; Su 12:00-17:00
+M|51.83733|5.00805|Albert Heijn|Mo-Sa 07:30-22:00; Su 12:00-17:00
+M|51.84033|5.00177|PerSzè|
+M|51.84587|5.09361||Mo-Fr 06:00-22:00; Sa 08:00-22:00; Su 09:00-21:00
+M|51.84786|5.19002|Shell Select|Mo-Fr 06:00-22:30; Sa 07:00-22:30; Su 08:00-22:30
+M|51.84878|5.19179|Moments & More|Mo-Fr 06:00-20:00; Sa-Su 08:00-16:00
+M|51.87040|5.07435|SPAR|Mo-Sa 08:00-19:00
+M|51.87889|5.09811|Lukoil Shop|Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 09:00-17:00
+M|51.88116|5.10760|SPAR|Mo-Sa 08:00-20:00
+M|51.88613|5.19495|Boon's Markt|Mo-Sa 08:00-20:00; Su off
+M|51.89021|5.08029|ALDI|
+M|51.89051|5.08082|PLUS Teeuw|
+M|51.89088|5.09100|Jumbo|Mo-Th 08:00-21:00; Fr-Sa 08:00-22:00; Su 12:00-17:00
+M|51.89107|5.09082|Michalki Supermarkt|Mo-Sa 08:00-22:00; Su 12:00-17:00
+M|51.89131|5.09563|Albert Heijn|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|51.89149|5.09251|Deniz Versmarkt|Mo-Th 08:30-19:00; Fr 08:30-20:00; Sa 08:30-19:00; Su 12:00-17:00
+M|51.89782|5.09170|Boon's Markt|Mo-Sa 08:00-20:00; Su off
+T|51.81644|5.02245||
+T|51.84492|5.04223||
+T|51.84521|5.03842||
+T|51.84787|5.19013|2theloo|
+T|51.84914|5.00650||
+T|51.85901|5.00658||
+T|51.86508|5.12653||
+T|51.86572|5.12548||
+T|51.87196|5.06406||
+T|51.89451|5.09235||
+W|51.87911|5.18155||
+W|51.88154|5.15439||
+W|51.89009|5.09133|Drinkwatertappunt Oasen|
+W|51.89927|5.19609||

@@ -1,0 +1,48 @@
+B|51.42024|9.91323|Wüstefeld|Mo-Sa 06:30-20:00
+B|51.43600|9.92958|Könnecke|Mo-Fr 05:00-18:00; Sa 05:00-13:00; Su,PH 05:00-11:00
+B|51.43817|9.93090|Bäckerei Herrman|Mo-Sa 07:00-20:00; PH off
+B|51.45971|9.91824|Könnecke|Mo-Fr 06:00-12:00,15:00-18:00; Sa 06:00-12:00; Su 08:00-10:00
+B|51.47272|9.97569|Wüstefeld|Mo-Sa 07:00-19:00; Su 08:00-12:00
+C|51.49014|9.87756|Coffee Fellows|
+C|51.49412|9.87561|Coffee Fellows|
+F|51.40029|9.90762|Jüdischer Friedhof Hebenshausen|
+F|51.40528|9.86174|Friedhof Hermannrode|
+F|51.40695|9.90103|Friedhof Marzhausen|
+F|51.40767|9.93926|Friedhof Reckershausen|
+F|51.40780|9.96800|Friedhof Reiffenhausen|
+F|51.40833|9.84046|Friedhof Mollenfelde|
+F|51.41658|9.91584||
+F|51.41709|9.91446|Friedhof Friedland|
+F|51.41993|9.81568|Friedhof Atzenhausen|
+F|51.42404|9.97913|Friedhof Ludolfshausen|
+F|51.42520|9.86492|Friedhof Deiderode|
+F|51.42553|9.88980|Friedhof Elkershausen|
+F|51.42875|9.83948|Friedhof Dahlenrode|
+F|51.43463|9.81503|Friedhof Barlissen|Mar 15-Oct 15 Mo-Su,PH 07:00-21:00; Oct 16-Mar 14 Mo-Su,PH 08:00-16:00
+F|51.43848|9.92310|Friedhof Groß Schneen|
+F|51.44466|9.86947||
+F|51.44526|9.90447|Friedhof Klein Schneen|
+F|51.45536|9.97497|Waldfrieden Hasenwinkel|
+F|51.45640|9.88526|Friedhof Dramfeld|
+F|51.45673|9.95130|Friedhof Ballenhausen|
+F|51.45995|9.93188|Friedhof Ballenhausen|
+F|51.46451|9.91311|Friedhof Obernjesa|
+F|51.46642|9.85926|Friedhof Volkerode|
+F|51.46795|9.98420|Friedhof Reinhausen|
+F|51.46894|9.88839|Friedhof Sieboldshausen|
+F|51.47950|9.92657|Friedhof Niedernjesa|
+F|51.48413|9.86158|Friedhof Lemshausen|
+F|51.48510|9.97187|Friedhof Diemarden|
+F|51.48912|9.86584|Friedhof Mengershausen|
+F|51.49817|9.89692|Jüdischer Friedhof Rosdorf|
+M|51.42024|9.91349|EDEKA|Mo-Sa 07:00-20:00; PH off
+M|51.43809|9.93107|Rewe|Mo-Sa 07:00-22:00; PH off
+M|51.47223|9.89039|nahkauf Siebo Box|Mo-Su,PH 06:00-22:00; Jan 01 off
+M|51.47283|9.97566|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.48577|9.97621|Dorfladen Garte Naturkost|
+M|51.49061|9.94303|Hofladen Werderhof|We 13:00-18:00; Th 08:00-13:30; Fr 08:00-18:00; Sa 08:00-13:00; PH off; Jun-Jul Mo-Fr 08:00-19:00; Jun-Jul Sa 08:00-18:00; Jun-Jul Su,PH 08:00-17:00
+T|51.42075|9.89885||
+T|51.47194|9.94710||
+T|51.49020|9.87733||
+T|51.49397|9.87554||
+T|51.49488|9.87654||

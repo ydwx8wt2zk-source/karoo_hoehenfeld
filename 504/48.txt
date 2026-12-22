@@ -1,0 +1,67 @@
+B|50.41254|9.73237|Wempen|Mo-Fr 05:00-18:00; Sa 05:00-13:00; Su 07:30-10:30
+B|50.42632|9.63890|Bäckerei Happ|Mo-Fr 05:00-18:00; Sa 05:00-16:00; Su 07:00-17:00
+B|50.43018|9.64098|Pappert|Mo-Sa 06:00-20:00; Su 07:00-12:00
+B|50.44896|9.61913|Vortagsladen Bäckerei Happ|Mo-Sa 06:00-12:00; Su,PH off
+B|50.45547|9.79151|Wempen|
+B|50.47943|9.72479|Bäckerei Happ|
+B|50.48303|9.79722|Pappert|Mo-Sa 07:00-20:00; Su 08:00-12:00
+B|50.48745|9.70848|Pappert|Mo-Sa 06:00-19:00; Su 07:00-17:00
+C|50.41850|9.73406|Coffee Fellows|Mo-Th 08:00-18:00; PH,Fr-Su 08:00-19:00
+C|50.41861|9.73665|Segafredo|24/7
+C|50.43903|9.77388|Café am Dales|We-Su 13:30-18:00
+C|50.43937|9.77407|Bäckerei Happ|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-12:00
+C|50.45245|9.61667|Perilli Eis|Mo-Sa 10:00-21:00; Tu off; Su,PH 11:00-21:00
+C|50.45570|9.61475|Eiscafè & Pizzeria Casa Linda|Mo-Su 11:00-23:00
+C|50.45631|9.61560|Bäckerei Happ|Mo-Fr 05:00-19:00; Sa 05:00-18:00; Su 07:00-18:00
+C|50.47751|9.75942|Joe's Café & Biergarten|
+C|50.49327|9.69676|Bäckerei Happ|Mo-Fr 06:00-18:00; Sa 06:00-16:00; Su 07:00-17:00
+C|50.49330|9.69665|Eiscafé Ferreiro|Feb 15-Mar 31 11:00-20:00; Apr 01-Aug 31 10:00-21:00; Sep 01-Oct 15 11:00-20:00; Oct 16-Feb 14 off
+C|50.49850|9.69188|Pappert|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:00-17:00
+F|50.40382|9.68625|Friedhof Oberkalbach|
+F|50.41089|9.72886||
+F|50.41479|9.73578|Friedhof Uttrichshausen|
+F|50.42489|9.64714|Friedhof Mittelkalbach|
+F|50.42651|9.72253|Friedhof Zillbach|
+F|50.43501|9.78927||
+F|50.43523|9.70816|Friedhof Büchenberg|
+F|50.43925|9.77835|Friedhof Thalau|
+F|50.44088|9.63544|Friedhof Niederkalbach|
+F|50.44269|9.73684|Friedhof Döllbach|
+F|50.44969|9.62297|Friedhof Opperz|
+F|50.44969|9.79654|Friedhof Schmalnau|
+F|50.45621|9.77259|Friedhof Ried|
+F|50.46604|9.61785|Friedhof Dorfborn|
+F|50.46709|9.68022|Friedhof Hattenhof|
+F|50.46787|9.70740|Friedhof Rothemann|
+F|50.47828|9.75644|Friedhof Lütter|
+F|50.47860|9.75714|Kath. Friedhof Lütter|
+F|50.48013|9.74251|Friedhof Rönshausen|
+F|50.48158|9.72256|Friedhof Welkers|
+F|50.48641|9.66829|Alter Friedhof|
+F|50.49152|9.67057|Neuer Friedhof|
+F|50.49310|9.79836|Jüdischer Friedhof|
+F|50.49565|9.69694|Alter Friedhof|
+F|50.49768|9.67839|Friedhof Löschenrod|
+M|50.41222|9.73108|nah und gut|Mo-Fr 07:30-18:30; Sa 07:30-15:30; PH off
+M|50.42899|9.64195|Avia|Mo-Th 08:00-17:00; Fr 08:00 - 16:00; PH off
+M|50.43010|9.64138|EDEKA|Mo-Sa 08:00-20:00; PH off
+M|50.43909|9.77347|Mein Markt Familie Seng|Mo-Fr 07:00-19:00; Sa 07:00-16:00
+M|50.45290|9.61144|tegut|Mo-Sa 07:00-21:00; Su off; PH off; easter -3 days 07:00-20:00; Dec 24 Mo-Sa 07:00-14:00; Dec 31 Mo-Sa 07:00-14:00
+M|50.45486|9.61393|Aral|Mo-Fr 06:00-22:00; Sa 07:00-22:00; Su 08:00-22:00
+M|50.45535|9.79171|Tante Enso|
+M|50.45720|9.61656|ALDI Süd|Mo-Sa 08:00-20:00; PH off
+M|50.45852|9.61629|SB Tank|Mo-Fr 05:00-23:00; Sa 06:00-23:00; Su,PH 08:00-23:00
+M|50.45922|9.61938|Lidl|Mo-Sa 07:00-21:00; PH off
+M|50.46623|9.70684|Nahkauf Reith|Mo-Fr 05:00-12:30,14:30-18:00; Sa 06:00-12:30
+M|50.46908|9.67326|Seng GmbH & Co. KG|24/7
+M|50.48288|9.79745|Edeka|Mo-Sa 07:30-20:00
+M|50.48736|9.70952|Lidl|Mo-Sa 07:00-21:00; Su, PH off
+M|50.49438|9.69533|Der kleine Laden|Mo 08:30-12:30; Tu-Fr 08:30-12:30,14:00-18:00; Sa 08:30-12:30
+M|50.49911|9.69171|Edeka|Mo 08:30-20:00; Tu 08:30-20:00; We 08:30-20:00; Th 08:30-20:00; Fr 08:30-20:00; Sa 08:00-18:00; Su off
+M|50.49963|9.68989|Aldi Süd|Mo-Sa 08:00-20:00; Su, PH off
+T|50.41831|9.73397||
+T|50.41849|9.73657||
+T|50.41961|9.73530||
+T|50.45590|9.61495||
+T|50.46586|9.61865||
+W|50.49149|9.67064||

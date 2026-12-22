@@ -1,0 +1,211 @@
+B|50.50487|8.54833|Künkel|Mo-Fr 06:00-17:00, Sa 07:00-13:00,Su 07:00-12:00
+B|50.51644|8.41146|Die Maisterei GmbH|Mo-Sa 09:00-13:00
+B|50.51807|8.58433|Hinnerbäcker|
+B|50.52231|8.59004|Mack|Mo-Fr 06:30-18:00; Sa 07:00-17:00; Su 07:30-17:00
+B|50.52813|8.41155|Bäckerei & Konditorei Volkmann GmbH|
+B|50.53312|8.49795|Schäfer Dein Bäcker|Mo-Fr 06:00-17:00; Sa 06:00-16:00; Su 08:00-16:00
+B|50.54101|8.52426|Schäfer Dein Bäcker|Mo-Sa 07:00-19:00; Su,PH 08:00-17:00
+B|50.54134|8.52678|Bäckerei Ulrich Biedenkopf|Mo-Fr 06:30-18:00; Sa 07:00-13:00
+B|50.54293|8.40927|Schäfer Dein Bäcker|
+B|50.54373|8.41000|Simon|Mo-Sa 07:00-22:00
+B|50.54378|8.43721|Dalheimer Backstube Eckhardt|Mo- Fr 06:30-12:30, 14:30-18:00; Sa 06:30-12:30; Su 08:00-10:30
+B|50.55163|8.52327|Bäckerei Künkel|Mo-Fr 07:00-18:00; Sa 08:00-12:00
+B|50.55195|8.42587|Bäckerei Redhardt|Mo off; Tu-Fr 06:00-12:30; Sa 06:00-12:00; Su,PH off
+B|50.55265|8.50038|Eckhardt|Mo-Fr 07:00-18:00; Sa 07:00-13:00; Su 08:00-10:30
+B|50.55305|8.53236|Moos|Mo-Fr 05:30-14:00
+B|50.55317|8.41314|Schäfers|
+B|50.55324|8.58252|Moos|Mo-Sa 07:00-20:00
+B|50.55402|8.50104|Glässel Bäckerlädchen|
+B|50.55531|8.50246|Reuschlings Backstubb|Sa 10:00-14:00
+B|50.55765|8.49806|Siebenkorn - café de gass|Mo-Fr 08:00-18:00; Sa 08:00-14:00
+B|50.55920|8.49975|Moos|Mo-Th 06:00-15:00; Fr 06:00-13:30
+B|50.55949|8.59799|Bäckerei Volkmann|Mo-Fr 05:00-17:30; Sa 06:00-12:30; Su 07:00-11:00
+B|50.56029|8.48746|Dahlheimer Backstube Eckhardt|
+B|50.56140|8.48335|Moos|Mo-Sa 08:00-20:00
+B|50.56322|8.50266|Moos|Mo-Sa 08:00-20:00
+B|50.56348|8.50307|Tota Bäckerei|Mo-Su 08:00-20:00
+B|50.56437|8.50202|Tadim|Mo-Su,PH 06:30-24:00
+B|50.56486|8.52410|Bäckerei & Konditorei Ufer|Tu-Fr 06:00-13:00,15:00-18:30; Sa 06:30-12:30; Su 08:00-11:00
+B|50.56488|8.47684|Bäckerei Heinz-Walter Eckhardt|Mo 06:00-12:30; Tu-Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-10:30
+B|50.56505|8.50594|Bäckerei Volkmann|Mo-Sa 07:00-22:00; PH off
+B|50.56766|8.48357|Moos|Mo-Sa 08:00-20:00
+B|50.56951|8.49891|Bäckerei Moos|
+B|50.57082|8.49908|Fladenbrotbäckerei Wetzlar|Mo-Sa 06:00-19:00
+B|50.57595|8.50870|Bäckerei Künkel|Mo-Sa 07:00-20:00; Su off
+B|50.57796|8.56656|Volkmann|Mo-Sa 06:00-20:00; Su 07:30-10:30
+B|50.57812|8.58809||
+B|50.57906|8.48768|Bäckerei Moos GmbH|
+B|50.58257|8.48390|Bäckerei Künkel|Mo-Fr 06:00-18:00; Sa,Su 07:00-18:00
+B|50.58260|8.48367|Bäckerei Künkel - Drive In Schalter|
+B|50.58433|8.47846|Moos|
+B|50.58542|8.46523|Bäckerei Moos - Verkaufsstelle|
+B|50.58564|8.46561|Bäckerei Moos|
+B|50.58591|8.54860|Bäckerei Drescher|Mo-Sa 06:00-13:00, Tu-Fr 14:00-18:00; Fr 13:00-14:00
+B|50.58650|8.48057|Künkel|Mo-Fr 06:00-19:00; Sa 07:00-18:00; Su 08:00-12:00
+B|50.58700|8.47957|Schäfer's|
+B|50.59028|8.46329|Bäckerei Moos|
+B|50.59321|8.44632|Schäfer Dein Bäcker|
+B|50.59829|8.42502|Bäckerei & Konditorei Volkmann GmbH|
+C|50.50574|8.54856|Eiscafé Ciccio|
+C|50.53133|8.49423|Eiscafe Bacio|
+C|50.53818|8.40608|Eiscafé Capri|
+C|50.54137|8.52385|Emilio|
+C|50.54243|8.40890|Eis-Café Saskia|
+C|50.54283|8.48247|Zum Waldhof|Mo-Sa 10:00-18:00; Su 10:00-17:00
+C|50.54310|8.40960|MyBar Solms|
+C|50.55019|8.47000|Bäckerei Moos|Mo-Fr 06:00-18:00; Sa 07:00-16:00; Su 07:30-16:00
+C|50.55050|8.47708|Café Emilio|
+C|50.55141|8.47642|Maisterei Cafe|Mo,Su off; Tu-Sa 08:00-17:00
+C|50.55283|8.53582|Café Leitz|Tu-Su,PH 11:30-17:30; Mo off
+C|50.55299|8.50092|Lumi|
+C|50.55300|8.50045|Eiscafé Bacio|Feb-Oct Mo-Su 11:00-21:00
+C|50.55317|8.41315|Schäfers Backstuben|Mo-Fr 05:30-18:30; Sa 05:30-18:00; Su 07:30-18:00
+C|50.55341|8.50058|Café Born|Mo-Sa 07:30-18:00; Su 14:00-18:00
+C|50.55355|8.41776|Schäfer Dein Bäcker|Mo-Fr 07:00-18:00; Sa 06:00-17:00; PH,Su 08:00-15:00
+C|50.55366|8.50100|Impero Caffè|Mo,We-Sa 09:30-18:00; Su 13:00-18:00
+C|50.55413|8.50118|Gelato|Mo 11:00-17:00,Tu-Th, Su 11:00-19:00,Fr,Sa 10:00-19:00
+C|50.55429|8.50098|Bistro & Laden|Tu-Fr 10:00-18:00; Sa 10:00-17:00
+C|50.55442|8.50132|Drei!|
+C|50.55516|8.49987|Eiscafe Ponte Vecchio|10:00-19:30
+C|50.55526|8.50121|Café Dolce|Tu-Su 09:00-18:00
+C|50.55556|8.50241|Eiszeit|
+C|50.55621|8.49809|Equilibrium|Mo-Su 09:00-17:00
+C|50.55751|8.49762|Eiscafé Italia|11:30-18:00
+C|50.55820|8.50174|Lahn-Café Am Rosengärtchen|Mo,Tu,Th-Su 09:00-18:00; We off
+C|50.55967|8.50047|Eis-Punkt|12:00-19:00
+C|50.56184|8.50283|Simitci Cafe|Su-Th 08:00-22:30; Fr,Sa 08:00-22:00
+C|50.56232|8.50128|Avia|Mo-Th 05:00-23:00,Fr 05:00-24:00,Sa 07:00-24:00, PH,Su 07:00-23:00
+C|50.56355|8.50288|The Corner|Mo-Su 09:00-21:00; Su off
+C|50.56426|8.50299|Eiscafé Cappuccino|Mo-Sa 10:00-20:00; PH off
+C|50.56453|8.50315|Eiskiosk Cappuccino|Mo-Sa 10:00-20:00; PH off
+C|50.57158|8.49590|Bäckerei Glässel Hansu|Mo-Fr 04:30-12:00; Sa 04:30-13:00; Su 14:00-17:00
+C|50.57236|8.50229|La Vita|
+C|50.58372|8.52498|Eis-Café Dolomiti|11:00-20:30; Nov-Feb off
+C|50.58420|8.48098|McCafé|
+C|50.58495|8.55219|Bäcker Müller|Mo-Fr 06:00-18:00, Sa 06:00-17:00; Su 08:00-17:00
+C|50.58530|8.55073|Eiszeit|Mo-Su,PH 13:00-19:00
+C|50.59063|8.46237|Eiscafé Venezia|Mo-Su 09:30-22:30
+F|50.50139|8.40031|Waldfriedhof Braunfels|
+F|50.50284|8.54486|Alter Friedhof|
+F|50.50345|8.50664|Friedhof Reiskirchen|
+F|50.50785|8.55210|Friedhof Weidenhausen|
+F|50.50793|8.54521|Neuer Friedhof|
+F|50.51414|8.45399|Friedhof Laufdorf|
+F|50.51526|8.58200|Friedhof Klein-Rechtenbach|
+F|50.51840|8.57857|Friedhof Groß-Rechtenbach|
+F|50.52882|8.41262|Friedhof Oberndorf|
+F|50.53324|8.49132|Friedhof Nauborn|
+F|50.54038|8.43665|Friedhof Albshausen|
+F|50.54080|8.40854|Friedhof Burgsolms|
+F|50.54608|8.45648|Friedhof Steindorf|
+F|50.54716|8.57694||
+F|50.54905|8.58129|Jüdischer Friedhof|
+F|50.55153|8.50980|jüdischer Friedhof|
+F|50.55160|8.51395|Alter Friedhof|
+F|50.55568|8.42668|Friedhof Oberbiel|
+F|50.55618|8.40014|Friedhof Niederbiel|
+F|50.55758|8.52160|Neuer Friedhof|
+F|50.55763|8.53034|Tierfriedhof|
+F|50.55984|8.44844|Friedhof Kloster Altenberg|
+F|50.56751|8.53427|Friedhof Garbenheim|
+F|50.57675|8.55918|Friedhof Dorlar|
+F|50.57704|8.50489|Friedhof Niedergirmes|
+F|50.57763|8.49516|Friedhof Hermannstein|
+F|50.57824|8.49401|Jüdischer Friedhof|
+F|50.57999|8.59295|Friedhof Atzbach|
+F|50.58307|8.46137|Friedhof Klein-Altenstädten|
+F|50.58486|8.52640|Alter Friedhof Naunheim|
+F|50.58718|8.55930|Jüdischer Friedhof|
+F|50.58810|8.52132|Neuer Friedhof|
+F|50.58939|8.46501|Alter Jüdischer Friedhof|
+F|50.58945|8.54775|Friedhof Waldgirmes|
+F|50.59044|8.46606|Friedhof Aßlar|
+F|50.59124|8.42411|Friedhof Berghausen|
+F|50.59857|8.41239|Friedhof Werdorf|
+M|50.50347|8.51164|Gutkauf|Mo 07:30-12:30; Tu-Fr 07:30-12:30, 15:00-18:30; Sa,Su[1] 07:00-13:00
+M|50.52140|8.59051|REWE|Mo-Sa 07:00-21:00; Su,PH off
+M|50.52207|8.59201|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.52483|8.48919|REWE|Mo-Sa 07:00-22:00
+M|50.52837|8.41145|Penny|Mo-Sa 07:30-20:00; PH off
+M|50.53828|8.53806|Lidl|Mo-Sa 07:00-21:00;PH off
+M|50.53876|8.53426|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|50.53909|8.40466|Hannes Lädchen|Mo-Sa 06:00-13:00; Su 07:30-11:00
+M|50.53992|8.43564|Yildiz Großhandel für it. Lebensmittel|Mo-Fr 06:00-17:00; Sa 06:00-13:00; Su off
+M|50.54080|8.50650|HD Asiatische Lebensmittel Spezialitäten e.K.|Mo-Fr 07:00-18:00; Sa 07:00-15:00
+M|50.54092|8.52413|Nahkauf|Mo-Sa 07:00-19:00; PH off
+M|50.54193|8.50103|Penny|Mo-Sa 07:30-21:00;PH off
+M|50.54276|8.41127|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.54342|8.41122||
+M|50.54367|8.40980|REWE|Mo-Sa 08:00-21:00
+M|50.54373|8.43720|Tante Emma-Laden|We 11:30-12:00
+M|50.54892|8.47492|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|50.54930|8.47716|Prima Markt|Mo-Th 09:00-19:00; Fr 08:00-19:00; Sa 08:00-16:00
+M|50.54991|8.47222|REWE Center|Mo-Sa 06:00-22:00
+M|50.54995|8.48151|Spar Express|Mo-Fr 05:00-22:30; Sa 06:00-23:00; Su 06:30-22:30
+M|50.55003|8.48925|Witali Jegel Magnit Lebensmittelmarkt|Mo-Fr 09:00-19:00; Sa 09:00-16:00
+M|50.55057|8.50286|REWE To Go|
+M|50.55076|8.50090|Naturkost Schwarz|Mo-Fr 08:00-19:00; Sa 08:00-18:00
+M|50.55126|8.52810|Dein Bioladen|Mo-Fr 08:00-19:00; Sa 08:00-18:00; Su,PH off
+M|50.55338|8.58261|REWE|Mo-Sa 07:00-22:00
+M|50.55356|8.49803|Aral|
+M|50.55361|8.50093|Edeka|Mo-Fr 08:00-19:00; Sa 08:00-19:00
+M|50.55364|8.41907|Lidl|Mo-Sa 07:00-21:00;PH off
+M|50.55422|8.41289|Bonjour|24/7
+M|50.55884|8.49903|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su, PH off
+M|50.56009|8.48515|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|50.56158|8.48341|Edeka|Mo-Sa 08:00-20:00
+M|50.56318|8.50314|Paragon Market|Mo-Sa 09:00-20:30; PH off
+M|50.56418|8.50220|Osman Markt|Mo-Fr 07:30-20:00, Sa 07:30-18:00; PH off
+M|50.56492|8.50664|Kaufland|Mo-Sa 07:00-22:00; PH off
+M|50.56506|8.50566|Mara Market|Mo-Sa 08:30-20:00; PH off
+M|50.56556|8.52843|Süt Market|Mo-Fr 08:00-12:30,14:30-18:00; Sa 08:00-13:00
+M|50.56782|8.50316|Lidl|Mo-Sa 07:00-21:00;PH off
+M|50.56826|8.49990|Bonjour|24/7
+M|50.56854|8.50222|Asia Center Mymy|Mo-Fr 10:00-12:30,14:00-19:00; Sa 10:00-18:00; Su,PH off
+M|50.57461|8.49114|JET|Mo-Fr 05:00-23:00; Sa 06:30-23:00; Su 08:00-22:00
+M|50.57581|8.50846|Rewe|Mo-Sa 07:00-22:00; PH off
+M|50.57641|8.50850|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|50.57801|8.56695|Edeka|Mo-Sa 07:00-20:00; Su,PH off
+M|50.57819|8.56517|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|50.57821|8.56462|Aral|Mo-Fr 05:00-22:00; Sa 06:00-22:00; Su 07:00-22:00
+M|50.58073|8.46647|Bioeck Naturkost|
+M|50.58406|8.53193|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.58416|8.48009|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.58432|8.47923|REWE Center|Mo-Sa 07:00-22:00
+M|50.58500|8.47706|Lidl|Mo-Sa 07:00-21:00;Su,PH off
+M|50.58529|8.47347|Salih Markt|Mo-Sa 08:00-20:00; PH off
+M|50.58537|8.47957|AL Markt|Mo-Sa 07:30-19:00
+M|50.58978|8.54979|TSB Tank Shop|Mo-Fr 06:00-19:00; Sa 07:00-15:00; Su,PH off
+M|50.59080|8.46324|EDEKA aktiv markt|Mo-Sa 08:00-20:00
+M|50.59740|8.42025|Grünzeug Werdorf|Tu 09:00-19:00; We 09:00-12:00,15:00-18:00; Th-Fr 15:00-18:00; Su,PH off
+M|50.59768|8.41301|Hild's Speisekammer|
+M|50.59828|8.42487|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+T|50.53993|8.40554||"Nur bei Veranstaltungen"
+T|50.54670|8.57699||
+T|50.54687|8.42510||
+T|50.55198|8.50172|Avignon-Anlage|24/7
+T|50.55376|8.49851||
+T|50.55498|8.49854||
+T|50.55690|8.50408||
+T|50.55729|8.50255||
+T|50.56260|8.50107||
+T|50.56516|8.50563||
+T|50.56542|8.50303||
+T|50.57444|8.58912||
+T|50.57495|8.55940||
+T|50.57692|8.50652||
+T|50.57775|8.52695||
+T|50.58843|8.46388||
+T|50.58935|8.54762||
+T|50.59175|8.51764||
+T|50.59199|8.52044||
+W|50.50782|8.54530||
+W|50.54094|8.45909||
+W|50.54734|8.57698||
+W|50.54762|8.57704||
+W|50.55324|8.50054||
+W|50.55506|8.49928||
+W|50.55732|8.50162||
+W|50.58562|8.46165||
+W|50.59053|8.46386||
+W|50.59395|8.41721||

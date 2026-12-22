@@ -1,0 +1,121 @@
+B|50.70329|8.71972|Bäckerei Bierau|Mo-Fr 07:00-18:30; Sa 06:00-17:00
+B|50.70924|8.69689|Schäfers Backstuben|Mo-Sa 07:00-22:00; Su 07:30-10:30
+B|50.73660|8.62739|Schäfers Backstuben|Mo-Sa 07:00-20:00; PH off
+B|50.74308|8.61945|Bäckerei Moos|Mo-Sa 08:00-19:00
+B|50.75881|8.73187|Mühlen Bäckerei Pfeiffer|Mo-Fr 05:00-18:00; Sa 05:00-13:00; Su 07:30-11:30
+B|50.75925|8.73015|Bäckerei Velte|
+B|50.75972|8.72983|Holzapfel's Bäckerladen|Mo-Sa 08:00-20:00
+B|50.76189|8.73947|Schäfers Backstuben|
+B|50.77902|8.76725|Schäfers Backstuben|Mo-Fr 06:00-18:00; Su 07:30-18:00; Sa 06:00-13:00
+B|50.78021|8.76740|Siebenkorn|Mo-Fr 07:00-18:00; Sa 07:00-13:00
+B|50.78363|8.76783|Bäckerei Eckhardt|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-11:00
+B|50.78688|8.76800|Schäfers Backstuben|Mo-Sa 07:00-20:30; Su 07:30-10:30
+B|50.78816|8.76517|Schwälmer Brotladen|
+B|50.79327|8.78541|Bäckerei Müller|Mo-Fr 06:30-20:00; Sa 06:30-18:00
+B|50.79469|8.76323|Künkel|Mo-Fr 06:00-18:00
+B|50.79470|8.76323|Bäckerei Künkel|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-12:00
+B|50.79514|8.76898|Schwälmer Café|Mo-Fr 05:30-18:00; Sa 05:30-17:00; Su 07:00-17:00
+B|50.79516|8.75802|Bäcker Müller|Mo-Fr 06:30-18:00; Sa 07:00-17:00; Su 08:00-17:00
+B|50.79899|8.75245|Bäckerei Moos|Mo-Fr 07:30-21:00; Sa 07:30-20:00; PH off
+C|50.70978|8.69597|Gallipoli Eiscafé|Tu-Su 11:00-19:00
+C|50.72224|8.79581|Das Genussgut|Mo-Fr 10:00-18:00; Sa 10:00-17:00
+C|50.73444|8.70325|Café Schwarz|
+C|50.73609|8.73878|Bellevue|
+C|50.74496|8.73316|Dorfladen-Bistro-Restaurant Zeitlos|We-Fr 16:00-19:00; Sa 15:00-19:00, Su,PH 13:00-19:00
+C|50.74503|8.66687|DeKene Rösterei in Kehna|Mo-Fr 09:15-16:45; Su 14:00-17:30
+C|50.75930|8.73088|Coppelia|
+C|50.77230|8.67031|Wildcafé|Su 13:30-17:30
+C|50.77635|8.76848|Eiscafé Cais Cappel|Mo-Su 10:00-22:00
+C|50.78312|8.77183|Café Piccolo|We-Su 09:00-18:00
+C|50.78624|8.76791|Camerin|Mo-Sa 09:00+; Su 13:00+
+C|50.78820|8.76516|Schwälmer Café|
+C|50.79209|8.76466|BistroCafé Lavari|Mo-Fr 09:00-16:00
+C|50.79241|8.78194|Café am Berg|Tu-Su 14:00-18:00
+C|50.79916|8.75011|Gelado Costa|
+C|50.79943|8.76269|Schwälmer Brotladen|Mo-Fr 05:30-18:30; Sa 06:30-17:00; Su 07:00-17:30
+F|50.70072|8.60663|Friedhof Weipoltshausen|
+F|50.70281|8.79294|Friedhof Ilschhausen|
+F|50.70484|8.64440|Friedhof Reimershausen|
+F|50.70533|8.69252|Friedhof Fronhausen|
+F|50.70661|8.72013|Friedhof Bellnhausen|
+F|50.70886|8.74566|Friedhof Hassenhausen|
+F|50.71028|8.61465|Friedhof Altenvers|
+F|50.71380|8.66503|Friedhof Oberwalgern|
+F|50.71696|8.75859|Friedhof Erbenhausen|
+F|50.71710|8.68755|Friedhof Holzhausen|
+F|50.71849|8.79077|Alter Friedhof Hachborn|
+F|50.71851|8.79472|Neuer Friedhof Hachborn|
+F|50.71998|8.60222|Friedhof Rollshausen|
+F|50.72063|8.72386|Jüdischer Friedhof|
+F|50.72286|8.72623|Friedhof Roth|
+F|50.72684|8.64720|Friedhof Damm|
+F|50.73131|8.67069|Friedhof Stedebach|
+F|50.73165|8.74019|Friedhof Wolfshausen|
+F|50.73661|8.70232|Alter Friedhof Niederwalgern|
+F|50.73956|8.63764|Friedhof Lohra|
+F|50.74129|8.69855|Neuer Friedhof|
+F|50.74581|8.66604|Friedhof Kehna|
+F|50.74809|8.71924|Friedhof Wenkbach|
+F|50.74928|8.77962|Friedhof Bortshausen|
+F|50.75324|8.63785|Friedhof Nanzshausen|
+F|50.75536|8.69750|Friedhof Oberweimar|
+F|50.75734|8.65590|Friedhof Willershausen|
+F|50.75801|8.75346|Friedhof Ronhausen|
+F|50.76087|8.73053|Friedhof Niederweimar|
+F|50.76952|8.74516|Friedhof Gisselberg|
+F|50.77004|8.70012|RuheForst Marburger Land|
+F|50.77017|8.62879|Friedhof Rüchenbach|
+F|50.77033|8.67324|Friedhof Allna|
+F|50.77195|8.74578|Alter Friedhof Gisselberg|
+F|50.77297|8.63925|Friedhof Friebertshasen|
+F|50.77303|8.78444|Friedhof Cappel|
+F|50.77325|8.78647|Urnenwald|
+F|50.77436|8.77006|Alter Friedhof Cappel|
+F|50.77796|8.69581|Friedhof Haddamshausen|
+F|50.77812|8.71144|Alter Friedhof Cyriaxweimar|
+F|50.78570|8.61565|Friedhof Frohnhausen|
+F|50.78668|8.71152|Friedhof Cyriaxweimar|
+F|50.78685|8.66358|Friedhof Weiershausen|
+F|50.79106|8.68617|Friedhof Hermershausen|
+F|50.79799|8.74958|Friedhof Ockershausen|
+F|50.79947|8.72400|Friedhof Neuhöfe|
+M|50.70909|8.69703|REWE|Mo-Sa 07:00-22:00
+M|50.70922|8.69603|Aldi|PH off; Mo-Sa 07:00-20:00
+M|50.72400|8.79599|Aldi|Mo-Sa 08:00-20:00; PH off
+M|50.73447|8.70330|Dorftreff mit Dorfladen|Tu 16:00-18:00, Fr 16:00-18:00; Sa 10:00-13:00
+M|50.73662|8.62757|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|50.73680|8.62791|Esso|Mo-Sa 06:00-23:00; Su 08:00-22:00
+M|50.74318|8.61946|Edeka|Mo-Sa 08:00-20:00; PH off
+M|50.75983|8.73011|EDEKA Kempf|Mo-Sa 08:00-20:00
+M|50.76258|8.74020|Aldi|Mo-Sa 07:00-21:00; PH closed
+M|50.77950|8.76725|EDEKA|Mo-Fr 08:00-13:00,14:30-18:30; Sa 08:00-13:00
+M|50.78611|8.76676|Lidl|Mo-Sa 08:00-22:00
+M|50.78626|8.76801|Aldi|Mo-Sa 07:00-21:00
+M|50.78681|8.76815|tegut|Mo-Sa 07:00-22:00; Su,PH off
+M|50.78853|8.76541|Harman Yeri Supermarkt|
+M|50.78872|8.77422|Mix Markt|Mo-Fr 09:00-19:00; Sa 09:00-18:00
+M|50.79088|8.73810|Tante Enso|Mo-Fr 08:00-19:00; Sa 08:00-14:00; PH off
+M|50.79216|8.76453|Naturkost Lavari|Mo-Fr 09:30-14:00
+M|50.79241|8.78526|MG Supermarkt|Mo-Sa 08:00-20:00; PH off
+M|50.79311|8.78474|HAMA Markt|Mo-Fr 08:00-20:00, Sa 08:00-18:00; PH off
+M|50.79333|8.78567|EDEKA|
+M|50.79346|8.76052|Aral|
+M|50.79579|8.76513|PUNKT Marburg|Mo, We-Fr 10:00-19:00; Sa 10:00-17:00; Tu 15:00-19:00
+M|50.79901|8.75223|Edeka Onley|Mo-Sa 07:00-20:00; PH off
+M|50.79928|8.76202|REWE To Go|24/7
+M|50.79990|8.78887|REWE To Go|24/7
+T|50.70687|8.69909||
+T|50.70825|8.61647||
+T|50.75955|8.73806||
+T|50.76042|8.73888||
+T|50.79500|8.76295||
+T|50.79638|8.75689||
+T|50.79776|8.75012||
+T|50.79806|8.75358||
+T|50.79946|8.76831||
+W|50.70468|8.64417||
+W|50.72693|8.64748||
+W|50.77029|8.67330||
+W|50.77300|8.63931||
+W|50.77550|8.76792||
+W|50.77787|8.69608||

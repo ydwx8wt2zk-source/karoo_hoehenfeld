@@ -1,0 +1,85 @@
+B|49.71234|8.83921|Bäckerei Friedrich|Mo-Fr 06:00-18:15; Sa 06:00-13:00; Su 07:30-11:00
+B|49.71998|8.86766|Friedrich|Mo-Fr 06:00-10:00; Sa 06:00-11:00; Su,PH off
+B|49.72148|8.86539|Lebkuchenbäckerei Baumann|Sep-Dec: Mo-Fr 08:00-12:00,15:00-17:00; Sa-Su 09:00-12:00,14:00-16:00 // "nach Vereinbarung"
+B|49.72221|8.99377|Back - Ecke A. Strassner|Mo,Th-Fr 06:30-12:30,14:30-18:00; Tu 06:30-12:30; We off; Sa 07:00-12:00; Su 08:00-09:30
+B|49.73545|8.95127|Kraft-Friedrich|Mo-Fr 07:00-12:00, 14:00-18:00; Sa 07:00-12:00
+B|49.74666|8.85712|Friedrich|
+B|49.75730|8.99923|Kaplan Bakery|Mo-Sa 04:00-14:00; Su 07:30-11:30
+B|49.77277|8.87754|Göttmann|Mo-We,Fr 06:30-13:00,15:00-18:00; Th,Sa 06:30-13:00; PH off
+B|49.77464|8.87522|Bäckerei Friedrich|
+B|49.77723|8.81254|Schellhaas|Mo-Sa 06:30+
+B|49.77787|8.86347|Bäckerei Friedrich|
+B|49.79726|8.99763|Café Göttmann|
+B|49.79804|8.82297|Café Schellhaas|
+C|49.71261|8.84136|Eiscafé und Pizzeria Calabria|
+C|49.71268|8.83964|Café Hüftgold|Tu-Sa 09:00-12:30,14:30-18:00; Su 14:30-18:00; Mo off
+C|49.71460|8.84099|Eiscafé - Pizzeria Piccolo|Tu-Fr,Su,PH 17:00-21:00+; Mo,Sa off
+C|49.71969|8.86409|Pfälzer Café-Stube|off
+C|49.72446|8.90153|Cafe Wilma|Th-Su 14:30-19:00
+C|49.72886|8.92328|Zum Kirschgarten|Fr 18:30-21:00; Sa 14:00-19:00; Su 11:00+
+C|49.74444|8.85881|Bäckerei Konditorei Dequis|
+C|49.74517|8.85804|Cafe Ripper|Mo,We-Fr 06:30-12:30,14:00-17:30; Sa 06:30-12:30,14:00-17:00; Su 12:00-18:00
+C|49.74539|8.86093||
+C|49.75271|8.85767||10:00-01:00
+C|49.75849|8.84824|Hof Schleiersbach|Su,PH 15:00-18:00 "nur an ausgewählten Tagen"
+C|49.79814|8.99460|Bistro Eiscafe 3 ECK|Mo-Su,PH 09:00+
+C|49.79884|8.82345|Caffè Molentino|
+C|49.79937|8.82441|Wennel Eis|
+F|49.70905|8.95371|Friedhof Rehbach|
+F|49.71575|8.83350|Friedhof Reichelsheim|
+F|49.71589|8.85675|Friedhof Beerfurth|
+F|49.72003|8.98750|Friedhof Zell|
+F|49.72247|8.84067|Jüdischer Friedhof Reichelsheim|
+F|49.72438|8.88890|Friedhof Ober-Kainsbach|
+F|49.72614|8.95780|Friedhof Langenbrombach|
+F|49.73045|8.87186|Friedhof Ober-Gersprenz|
+F|49.73650|8.94430|Friedhof Kirchbrombach|
+F|49.74204|8.85543|Friedhof Fränkisch-Crumbach|
+F|49.74295|8.91811|Friedhof Böllstein|
+F|49.74619|8.89915|Friedhof Affhöllerbach|
+F|49.75149|8.87844|Friedhof Nieder-Kainsbach|
+F|49.75449|8.94002|Friedhof Birkert|
+F|49.75614|8.82824|Bestattungswald 12 Apostel|
+F|49.75701|8.97522|Friedhof Nieder-Kinzig|
+F|49.76474|8.90356|Friedhof Wallbach|
+F|49.76482|8.95208|Friedhof Ober-Kinzig|
+F|49.76817|8.80961|Friedhof Niedernhausen|
+F|49.76950|8.92947|Friedhof Gumpersberg|
+F|49.77159|8.88298|Friedhof Brensbach|
+F|49.77259|8.99307|Friedhof Mümling-Grumbach|
+F|49.77522|8.86347|Friedhof Wersau|
+F|49.77616|8.93881|Friedhof Hummetroth|
+F|49.78962|8.98656|Jüdischer Friedhof Höchst im Odenwald|
+F|49.79126|8.93499||
+F|49.79130|8.93600|Friedhof Hassenroth|
+F|49.79392|8.82138|Friedhof Groß-Bieberau|
+F|49.79845|8.99137|Friedhof Höchst im Odenwald|
+M|49.70825|8.84355|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|49.70864|8.84378|EDEKA|Mo-Sa 08:00-21:00
+M|49.70875|8.84892|ALDI Süd|Mo-Sa 08:00-20:00
+M|49.70981|8.84357|PENNY|Mo-Sa 07:30-21:00
+M|49.71056|8.84621|Herrnmühle|Mo-Fr 08:00-18:30; Sa 08:00-13:00
+M|49.73301|8.95613|Tante Enso|Mo,Tu 08:00-12:00; Fr 08:00-12:00,15:00-18:00; Sa 08:00-10:00
+M|49.73705|8.87262|Gersprenzer Bioladen|Tu-Fr 09:30-18:00; Sa 09:00-13:00; Su,Mo,PH off
+M|49.74533|8.86074|Edeka|Mo-Sa 08:00-20:00; PH off
+M|49.75502|8.97505|Weigels Laden|08:00-12:30, 15:00-18:00; Sa 08:00-12:00; We 08:00-12:30; Su off
+M|49.77573|8.87285|REWE|
+M|49.77740|8.81250|EDEKA|Mo-Sa 08:00-20:00
+M|49.79614|8.98979|Bereket Supermarkt|
+M|49.79753|8.83314|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|49.79857|8.82534|Dessa|Mo-Sa 09:00-20:00
+M|49.79935|8.99473|City Supermarkt|
+T|49.71378|8.84153||
+T|49.71442|8.83932||
+T|49.71609|8.83400||
+T|49.71728|8.83993||
+T|49.71815|8.83940||
+T|49.73598|8.95248||
+T|49.76106|8.81686||
+T|49.76789|8.80961||
+T|49.77610|8.80760||
+T|49.79859|8.99375||
+T|49.79898|8.82505||
+W|49.71526|8.84210||
+W|49.77615|8.93902||
+W|49.78412|8.89713|Eberhardtsbrunnen|

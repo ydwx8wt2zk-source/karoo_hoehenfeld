@@ -1,0 +1,65 @@
+B|52.73257|6.16587|Strijker Brood&Banket|
+B|52.78663|6.11605|Bakker Bart|
+B|52.78735|6.11789|Strampel|
+B|52.79321|6.13092|Bakkerij|
+C|52.70384|6.12488|De Kazerne|
+C|52.71421|6.07959|Rustpunt Arendshorst Buitenactiviteiten|
+C|52.72099|6.19453|Rustpunt de Boswachter|
+C|52.72243|6.08400|Twenty Seven|
+C|52.72250|6.07821|IJsmakers|
+C|52.72250|6.08581|De babbelaar|
+C|52.74470|6.15457|Rustpunt Boerderij Koldermelk|
+C|52.76227|6.08138|Rustpunt Hoeve Montigny|
+C|52.77232|6.17395|kleine pauze|
+C|52.77522|6.13512|Rustpunt Boerderijwinkel Lok|
+C|52.77904|6.15117|Rustpunt De Meppelerweg|
+C|52.78607|6.11520|Het Koetshuis|Tu-Th 12:00-17:00; Sa 11:00-17:00
+C|52.78654|6.11616|Louis|
+C|52.78669|6.11599|IJsmakers|
+C|52.78696|6.11458|Wold24|
+C|52.78731|6.11752|E10 Coffee|Mo 10:00-18:00; Tu-Sa 08:30-18:30; Su 10:30-17:00
+C|52.79038|6.16135|De Maargies Hoeve|Mo-Su 10:00-17:00
+C|52.79094|6.07098|Theeschenkerij De Thijenkaampe|
+C|52.79695|6.09523|De Karre|Mo-Su 10:30-00:00
+F|52.70163|6.17727|Algemene Begraafplaats|
+F|52.70191|6.17476||
+F|52.70323|6.17601||
+F|52.71367|6.19047|Israëlitische Begraafplaats|
+F|52.71821|6.15252||
+F|52.73211|6.16229|Algemene Begraafplaats|
+F|52.73257|6.16397|Oude Protestantse Begraafplaats|
+F|52.73478|6.17801|Begraafplaats|
+F|52.73951|6.07602|Begraafplaats Giethoorn|
+F|52.75790|6.01303|Begraafplaats|
+F|52.78358|6.13590|RK Begraafplaats|
+F|52.78610|6.15341|Begraafplaats Kallenkote|
+F|52.78686|6.15118|Algemene Begraafplaats De Nieuwe Landen|
+F|52.78695|6.12877|Begraafplaats Meppelerweg|
+F|52.79121|6.12059|בית חיים|
+M|52.70428|6.19008|ALDI|
+M|52.72114|6.07935|PLUS|Mo-Sa 08:00-20:00; Su 09:00-19:00
+M|52.72240|6.08451|Goudagiethoorn|
+M|52.73255|6.16683|PLUS Buist|Mo-Sa 08:00-20:00; Su 10:00-17:00
+M|52.75139|6.18932|SPAR express|Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 08:00-21:00
+M|52.75334|6.18690|OK Shop|Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 08:00-21:00
+M|52.77780|6.10015|Jitha's Deli|
+M|52.78671|6.11894|PLUS|Mo-Sa 08:00-20:00; Su 10:00-17:00
+M|52.78697|6.11091|ALDI|Mo-Sa 08:00-20:00; Su 10:00-18:00
+M|52.78699|6.11071|Budget Food|Mo-Th,Sa 09:00-18:00; Fr 09:00-20:00; Su 12:00-18:00
+M|52.78704|6.10935|Jumbo Bert Vis|Mo-Sa 07:00-21:00; Su 10:00-19:00
+M|52.78720|6.11667|Ooster Market|
+M|52.78768|6.11323|Albert Heijn|Mo-Sa 08:00-22:00, Su,PH 10:00-20:00
+M|52.79300|6.13072|Albert Heijn|Mo-Sa 07:00-22:00; Su,PH 09:00-20:00
+M|52.79696|6.12415|SPAR express|Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 08:00-21:00
+M|52.79838|6.12381|Lidl|Mo-Sa 08:00-21:00; Su 10:00-18:00
+T|52.71905|6.01632||
+T|52.72061|6.08960||
+T|52.72080|6.07939||Mo-Fr 09:00-17:00; Sa,Su 10:00-17:00
+T|52.72226|6.08952||
+T|52.72292|6.10048||
+T|52.73625|6.09059||
+T|52.78627|6.11666||
+T|52.78723|6.12058||
+T|52.78784|6.10514||
+T|52.79087|6.11713||
+W|52.79083|6.11743||

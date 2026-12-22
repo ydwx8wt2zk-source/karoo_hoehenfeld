@@ -1,0 +1,76 @@
+B|51.10308|9.34806|Rössel|
+B|51.12181|9.27676|Rössel|
+B|51.12496|9.20817|Back Stop|Mo-Sa 05:00-18:00, Su 07:00-18:00
+B|51.12541|9.28118|BackStop|Mo-Fr 05:00-15:00; Sa 05:00-12:00; Su 07:30-14:00; PH "Teilweise"
+B|51.13164|9.27501|Schwälmer Brotladen|Mo-Fr 07:00-17:00; Sa 07:00-13:00
+B|51.13322|9.27440|Bäcker Schwarz|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-11:00
+B|51.13731|9.27371|Schwälmer Brotladen/Café|Mo-Sa 08:00-21:00
+B|51.17816|9.36812|Backhaus Schwarz|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:00-17:00
+B|51.17916|9.36700|Schwälmer Brotladen|
+C|51.10266|9.35342|Cafe am Rathaus|Th-Fr 12:00-17:30, Su 14:00-17:30
+C|51.13169|9.27485|Café Hahn|Fr,Sa 08:30-22:00; We,Th,Su,Mo 08:30-20:00; Tu off
+C|51.13183|9.27346|Café-Restaurant Hetzler|Mo-Sa 09:00-18:00; Su 10:00-18:00; We off
+C|51.13196|9.27454|Eis-Café del Corso|Mo,We-Sa 09:00-21:00; Tu,Su off
+C|51.13309|9.27463|Eis-Café Venezia|Mo,Tu,Th-Sa 09:30-20:00; We off; Su 10:00-20:00
+C|51.13408|9.27457|Schwälmer Café|Mo-Fr 07:00-18:00; Sa 07:00-17:00; Su 07:30-17:30; easter +49 days 07:30-11:30; easter +50 days 07:00-11:30; PH "Teilweise"
+C|51.13481|9.28778|Backhaus Schwarz|Mo-Fr 07:45-13:30 "In den hessischen Schulferien geschlossen"
+C|51.16589|9.34338|Milch-Alm|Sa,Su,PH 14:00-18:00
+C|51.16833|9.35002|GolfParkGudensberg Bistro|Mo-Sa 09:00+; Su 10:00+
+C|51.17760|9.36803||
+C|51.17788|9.36904|Gelateria Milano|
+C|51.18314|9.36989|Bäckerei Plücker;Backstuben-Cafe|Mo-Sa 05:30-18:00; Su 07:00-18:00
+F|51.10335|9.22909|Friedhof Rothhelmshausen|
+F|51.10840|9.31424||
+F|51.11696|9.36898||
+F|51.12073|9.23658|Friedhof Ungedanken (Büraberg)|
+F|51.12095|9.22160|Jüdischer Friedhof|
+F|51.12301|9.38373|Friedhof Lohre|
+F|51.12473|9.20141|Friedhof Mandern|
+F|51.12510|9.34107|Friedhof Cappel|
+F|51.12952|9.31205|Friedhof Obermöllrich|
+F|51.13133|9.27896|Alter Friedhof|
+F|51.13318|9.28268|Jüdischer Friedhof Fritzlar|
+F|51.13670|9.26004|Neuer Friedhof|
+F|51.13995|9.24499|Friedhof Geismar|
+F|51.14880|9.38474|Friedhof Niedervorschütz|
+F|51.15360|9.30886|Friedhof Werkel (Am Goldbachsgraben)|
+F|51.15757|9.26744|Friedhof Haddamar|
+F|51.16077|9.33992|Jüdischer Friedhof Obervorschütz|
+F|51.16280|9.22995|Familie Garvens|
+F|51.16286|9.35308|Friedhof Obervorschütz|
+F|51.16459|9.37956|Friedhof Maden|
+F|51.16875|9.32001|Friedhof Dorla|
+F|51.16910|9.29774|Friedhof Wehren|
+F|51.16978|9.22424|Jüdischer Friedhof|
+F|51.17404|9.22639|Friedhof Züschen|
+F|51.17583|9.36911|Alter Friedhof|
+F|51.17690|9.37155|Neuer Friedhof|
+F|51.18155|9.21301|Friedhof Heimarshausen|
+F|51.18346|9.26529|Friedhof Lohne|
+F|51.19232|9.32019|Friedhof Gleichen|
+F|51.19943|9.29962|Friedhof Kirchberg|
+M|51.10287|9.34819|EDEKA|Mo-Fr 08:00-20:00; Sa 08:00-18:00
+M|51.10497|9.34922|PENNY Wabern|Mo-Sa 07:30-20:00
+M|51.12428|9.28144|Lidl|Mo-Sa 07:00-21:00
+M|51.13205|9.27489|kleeblatt|Mo-Fr 09:00-18:00; Sa 08:00-13:00; Su off
+M|51.13356|9.27965|EDEKA|Mo-Fr 08:00-20:00; Sa 08:00-20:00; Su,PH off
+M|51.13405|9.27832|ALDI Nord|Mo-Sa 07:00-20:00
+M|51.13458|9.27526|tegut|Mo-Sa 07:00-22:00
+M|51.13753|9.27829|Labyrinth|Mo-Fr 09:00-13:00,14:00-18:00; Sa 09:00-14:00
+M|51.13755|9.27337|E-Center Herkules|Mo-Sa 08:00-21:00
+M|51.13998|9.27477|Westfalen|24/7
+M|51.17411|9.36306|Penny|Mo-Sa 07:30-20:00
+M|51.17600|9.35628|Aral|Mo-Fr 07:00-20:00; Sa 08:00-18:00; Su 00:00-24:00
+M|51.17940|9.36697|EDEKA Neukauf Rainer Lock|Mo-Sa 07:00-20:00; Su,PH off
+M|51.18049|9.37121|Netto Marken-Discount|Mo-Sa 07:00-20:00
+T|51.10284|9.35737||
+T|51.13064|9.27294||
+T|51.13136|9.27484||
+T|51.13169|9.26947||Mo-Su 08:00-17:00
+T|51.13494|9.22885||
+T|51.13670|9.26163||
+T|51.19115|9.39401||
+W|51.13181|9.27435||
+W|51.13646|9.26144||
+W|51.13672|9.26162||
+W|51.15059|9.23232|Sauerbrunnen|

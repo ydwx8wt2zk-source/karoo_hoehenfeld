@@ -1,0 +1,99 @@
+B|50.62042|6.04245|Niessen|06:30-18:00; We off
+B|50.62266|6.03867|Café & Bäckerei Fonk|Mo-Sa 06:00-18:00; Su 07:00-13:00
+B|50.62609|6.02977|Kockartz|Mo-Sa 08:00-20:00, Su 09:00-13:00
+B|50.63040|6.03258|Kockartz|Mo-Fr 06:30-18:30; Sa-Su 06:30-18:00
+B|50.63042|6.03484|Ofenfrisch|Tu-We 07:00 - 17:00; Fr 07:00 -17:00; Sa 07:00 -16:00; Su 07:00 - 13:00
+B|50.63083|6.03156|Bäckerei Fonck|06:00-18:00
+B|50.63258|6.03738|Mattar|
+B|50.63393|6.03438|BRÖTCHENHAUS by Saive|Mo-Th 06:30-18:00; Sa 06:30-16:00; Su 06:30-15:00; Fr off
+B|50.63557|6.02286|Kockartz|Mo-Fr 05:30-17:00; Sa 05:30-17:00; Su 06:00-13:00
+B|50.64230|6.19028|Bäckerei Bistro Café Eifelsteig|Mo-Fr 07:00-17:00; Sa 07:00-15:00
+B|50.64481|6.18631|Leo|Mo-Sa 06:30-18:00; Su 07:00-11:00
+B|50.64582|6.04621||
+B|50.64587|6.00682|Point Chaud|Mo-Fr 05:30-16:30; Sa 06:00-16:30; Su 07:00-15:30; 2026 Dec 24,2026 Dec 31 05:30-16:00; 2026 Dec 25 08:00-15:00; 2027 Jan 01 off; PH 07:00-18:00
+B|50.64663|6.04754|Lemaire Bäckerei Kettenis|Mo off; Tu-Fr 06:30-18:00; Sa-Su 07:00-14:00
+B|50.64793|6.19222|Nobis|Mo-Sa 07:00-20:30;Su 07:30-11:30
+B|50.64884|6.18405|Printenbäckerei Klein|Mo-Fr 09:00-18:30; Sa 09:00-14:00
+B|50.64915|6.18179|Bäckerei Kockartz|Tu-Fr 08:30-18:30; Sa-Su 08:00-18:00
+B|50.66793|6.10710|Bäckerei Rotheudt|
+B|50.67154|6.07281|Kremers|Mo-Fr 06:30-17:30, Sa-Su 07:00-17:00; Tu off
+B|50.67565|6.11187|Kockartz|Mo-Fr 06:30-18:00; Sa-Su 06:30-13:00
+B|50.67574|6.04836|Marc Kessel|Tu-Fr 06:00-18:00; Sa 06:30-12:00
+B|50.69129|6.08117|Fedora|Mo,We-Fr 06:00-18:00; Sa,Su,PH 06:45-18:00
+B|50.69213|6.08383|Kockartz|Mo,Tu,Th,Fr 06:00-16:00; We 06:00-13:00; Sa,Su 07:00-13:00
+B|50.69750|6.08375|Kockartz|Mo-Fr 06:00-18:30; Sa-Su 06:30-18:00
+C|50.62163|6.04084|Crespolino|
+C|50.62236|6.04064|Weser-Pavillon|Mo-Th 12:00-17:00; Fr 12:00-21:00; Sa-Su 12:00-18:00
+C|50.62689|6.02688|Bistro|Th-Sa 12:00-18:00; Su 11:00-18:00 // "An Veranstaltungstagen: 2 Stunden vor Beginn und nach den Veranstaltungen / On event days: 2 hours before and after the events"
+C|50.62988|6.03317|Kelleter|Mo, We-Sa 06:30-18:00; Su 07:00-18:00
+C|50.62992|6.03311|Panciera|
+C|50.63009|6.03331|Flamingo|Mo-Su 12:00-20:00
+C|50.63035|6.03126|Panciera|Mo-Sa 11:00-22:00; Su,PH 13:00-22:00
+C|50.63072|6.02818|Café Minigolf|
+C|50.63197|6.03486|Genussecke|Mo-Fr 08:00-18:00
+C|50.64378|6.18842|Zammatteo Eis|Th-Tu 13:00-20:00
+C|50.64795|6.18427|Kaffeefee|Fr-Su 09:00-17:00; Mo,Tu 12:00-17:00
+C|50.66467|6.12625|Bahnhofscafé Raeren|Tu-Sa 13:00-20:00; Su,PH 11:00-18:00
+C|50.66888|6.12017|Eissalon Venezia|
+C|50.66943|6.04350|Eisdiele Birra|
+C|50.66944|6.04341|Gelati Birra|
+C|50.66984|6.12576|Café Alte Scheune|
+C|50.67455|6.04615|Haus Harna|
+C|50.67462|6.04612|Zur Alten Post im Haus Harna|
+C|50.67886|6.12121|Café Rad Kultur|We-Th 12:00-18:00; Fr 12:00-21:00; Sa-Su 10:00-18:00
+C|50.67892|6.12120|Haus Zahlepohl|
+C|50.69205|6.08393|Eiscafe Rimini|
+F|50.61878|6.00105|Cimetière de Membach|
+F|50.63095|6.03276|Alter Friedhof St. Nikolaus|
+F|50.63492|6.02703|Friedhof Eupen|
+F|50.64627|6.04539||
+F|50.64692|6.18783|Evangelischer Friedhof Roetgen|
+F|50.64782|6.19765|Katholischer Friedhof Roetgen|
+F|50.67494|6.04623||
+F|50.67539|6.04632|Cimetière de Walhorn|
+F|50.67571|6.11012|Friedhof Raeren|
+F|50.68008|6.00849||
+F|50.68766|6.16852|Friedhof Schmithof|
+F|50.69467|6.08895||
+F|50.69760|6.18536|Friedhof Friesenrath|
+M|50.62149|6.04204|Tante Emma's|
+M|50.62639|6.02955|Carrefour Market|Mo-Sa 08:00-20:00; Su 08:00-12:30
+M|50.62870|6.03323|Asia Market|
+M|50.62882|6.03331|Weltladen|Mo-Fr 09:30-13:00,13:30-18:00; Sa 10:00-16:00
+M|50.62993|6.03307|Stadt Markt|
+M|50.63106|6.02923|Ararat Market II|
+M|50.63133|6.03103|Yuvishop|
+M|50.63198|6.03899|Eupener Shop|
+M|50.63205|6.03558|VayStore|Mo-Tu,Th-Fr 10:00-19:30; Sa-Su 12:00-17:30; We,PH off
+M|50.63249|6.04108|Houtziplou|Mo-Sa 10:00-19:00
+M|50.63415|6.03224|AD Delhaize|
+M|50.63443|6.02298|Colruyt|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00; Su off
+M|50.63615|6.02219|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00
+M|50.63747|6.02072|ALDI|Mo-Sa 08:30-19:00; PH off
+M|50.63946|6.01778|Carrefour Market|Mo-Sa 08:00-20:00, Su 08:00-18:00
+M|50.64233|6.01245|Bonjour|Mo-Fr 05:30-18:00
+M|50.64285|6.18959|Norma|Mo-Sa 08:00-20:00
+M|50.64333|6.01091|Le bon wagon|Tu-Sa 10:00-18:30; Su-Mo,PH off
+M|50.64388|6.18666|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|50.64465|6.18632|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|50.64697|6.00508|Lukoil|Mo-Th 06:30-19:00; Sa 09:00-20:00; Su 10:00-17:00; Fr 06:30-20:00
+M|50.64782|6.00254|Night&Day|Mo 06:00-23:00; Tu-Fr 06:00-24:00; Sa-Su 07:00-24:00
+M|50.64804|6.19198|Edeka|Mo-Sa 07:00-21:00; Su,PH off
+M|50.64902|6.18171|Proxy Delhaize|Mo-Fr 08:30-18:30; Sa-Su,PH 08:00-18:00
+M|50.66839|6.11835|Mini Markt|Mo-Th 09:00-16:00; Fr-Sa 09:00-18:00; We off; Su off
+M|50.67563|6.11224|Kiosk|
+M|50.69618|6.08286|Delhaize|Mo-Sa 08:30-19:00; Su 08:30-12:45
+M|50.69686|6.08335|Aldi|Mo-Sa 08:30-19:00
+T|50.62016|6.09144|Besucherzentrum Eupen Wesertalsperre|
+T|50.62053|6.09167||
+T|50.62253|6.04001||24/7
+T|50.62636|6.02927||
+T|50.63076|6.03432||24/7
+T|50.63298|6.03913||24/7
+T|50.63375|6.02827||
+T|50.63516|6.03685||
+T|50.63885|6.01761||
+T|50.66473|6.12631||
+T|50.67589|6.11129||24/7
+T|50.68736|6.05677||
+T|50.69279|6.08335||

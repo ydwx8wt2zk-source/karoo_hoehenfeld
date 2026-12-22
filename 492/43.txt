@@ -1,0 +1,178 @@
+B|49.20042|8.64656|Bäcker Görtz|Mo-Fr 05:30-18:30; Sa 06:00-15:00; Su 07:30-17:30
+B|49.20269|8.64841|Bäckerei Thollembeek|Mo-Sa 06:00-13:00; Su 07:00-18:00
+B|49.21430|8.69495||
+B|49.21898|8.71116|Thollembeek|
+B|49.21907|8.65218|Bäckerei & Konditorei Holzer|Mo 05:30-12:30,14:30-18:00; Tu-Fr 06:30-12:30,14:30-18:00; We 05:15-12:30,14:30-18:00; Sa 06:30-13:00
+B|49.22051|8.65627|Altuns Bäckerecke|Mo-Fr 06:30-18:00; Sa 06:30-12:30; Su off; PH off
+B|49.22057|8.62670|Bäcker Görtz|Mo-Fr 05:30-18:30; Sa 06:00-17:00; Su 07:30-17:00
+B|49.22075|8.65350|Bäcker Rutz|Mo-Fr 06:00-19:00, Sa 06:00-14:00; Su 08:00-11:00
+B|49.22478|8.65375|Köhler`s Landbäckerei|Mo-Sa 07:00-21:00; Su,PH off
+B|49.22711|8.78118|Seppels Backstube|
+B|49.23352|8.77142|Anteplia|
+B|49.23647|8.76740|Bäckerei Rutz|Mo-Sa 07:00-22:00; Su 08:00-11:00
+B|49.24047|8.69810|Bäckerei Notheis|
+B|49.24505|8.67915|Konditorei Senger|
+B|49.24505|8.67925|Bäckerei Cafe Senger|Mo 05:30-13:00; Tu-Fr 05:30-18:30; Sa 06:00-17:00; Su 08:00-18:30
+B|49.24769|8.73009|Bäckerei Löffler|Mo-Fr 05:30-13:00,15:00-18:00; Sa 06:00-12:00; Su 07:30-11:00
+B|49.24777|8.64560|Bäckerei Grimminger|
+B|49.24783|8.69173|Bäcker Görtz|
+B|49.24786|8.69168||
+B|49.26292|8.63259|Feuerstein|
+B|49.26453|8.62914|Bäckerei-Konditorei Lang|
+B|49.26809|8.61575|Bäckerei Görtz|Mo-Sa 06:00-18:00; Su 07:30-18:00; PH off
+B|49.26816|8.61460|Bäckerei Rutz|Su 08:00-11:00; Mo-Sa 06:00-22:00
+B|49.26967|8.70166|Bäcker Görtz|
+B|49.27067|8.78894||
+B|49.27298|8.69707|Rutz|Mo-Sa 07:00-24:00; Su 08:00-11:00
+B|49.27308|8.69566|Bäckerei & Cafe Görtz|
+B|49.27374|8.69583|Thollembeek|Mo-Fr 06:00-19:00; Sa 06:00-18:00; Su 07:00-18:00
+B|49.28219|8.73748|Bäckerei Laier|
+B|49.28255|8.73851|Bäckerei Breiter|Mo-Fr 06:00-18:30; Sa 06:00-13:00; Su 08:00-11:00
+B|49.28466|8.73608|Bäckerei Grimminger|
+B|49.28477|8.77824|Bäckerei Grimminger|
+B|49.29086|8.69660|Rutz|Mo-Sa 07:00-21:00; Su 08:00-11:00; PH off
+B|49.29093|8.66433|Rutz|Mo-Fr 05:15-19:00
+B|49.29124|8.68574|Balkan Bäckerei|Mo-Su 06:00-21:00
+B|49.29157|8.65181|Rutz|Mo-Fr 05:00-18:00
+B|49.29317|8.69731|Rutz|Mo-Fr 06:00-19:00; Sa 06:00-16:00; Su 07:00-17:00
+B|49.29444|8.69724|Rutz|Mo-Fr 06:00-19:00, Sa 06:00-16:00, Su, PH closed
+B|49.29470|8.69784|Behr|
+B|49.29509|8.70016|Bäckerei Grimminger|
+B|49.29694|8.71648|Köhlers Landbäckerei Cafe-Bistro|Mo-Sa 06:00-19:00, Su 08:00-11:00
+B|49.29932|8.64519|Kissel Bäckerei|Mo-Sa 07:00-21:00; Su off
+C|49.20092|8.64637|Konditorei Café Gross|Tu-Fr 13:00-19:00; Sa,Su,PH 11:00-19:00
+C|49.21417|8.69556||
+C|49.21442|8.65240|Eiswerk|Tu-Sa 14:00-19:00; Su 13:00-19:00
+C|49.21505|8.69610|Bäcker Görtz|Mo-Fr 05:30-18:00; Sa 06:00-17:00; PH,Su 07:30-17:00
+C|49.21688|8.67169||
+C|49.21808|8.68453|L'autisme du ferro|24/7
+C|49.21893|8.71023|Eiscafe Michelangelo|
+C|49.21922|8.63312|Bäckerei Thollembeek|Mo-Sa 06:00-18:00; Su 07:30-18:00
+C|49.21926|8.66204|Eiscafe Mariotti|
+C|49.21971|8.66113|Café Müller|
+C|49.22039|8.65306|Kaffeemühle|
+C|49.23358|8.77276|San Marco|
+C|49.23834|8.68538|Fliegerklause FSG Letzenberg-Malsch e.V.|
+C|49.24301|8.68784|Bernies Café Malsch|Mo 09:30-17:00; Th-Su 09:30-17:00
+C|49.24507|8.67921|Cafe Senger|
+C|49.24806|8.72737|Eiscafe|Mo-Sa 11:30-20:00; Su,PH 12:00-20:00
+C|49.24814|8.78387|Eiscafe Adria|
+C|49.24856|8.72632|KaffeKlatsch|
+C|49.26331|8.63198|Eiscafé Negri|
+C|49.26496|8.60263|Eiscafe Italia Negri|Mo-Su 12:00-19:00
+C|49.26670|8.70610|La Fontana|
+C|49.26840|8.61616|Il Gelato|
+C|49.27395|8.66501|Erdbeerfarm Erlenhof|Mo-Sa off; Su 10:00-17:00
+C|49.28237|8.73361|Eiscafe Adria|
+C|49.28869|8.68384|Kurpfalz Café|Mo,Fr 09:00-14:00; Tu-Th 09:00-16:00
+C|49.28871|8.67821|Bäcker Görtz|
+C|49.29253|8.64226|Food Factory (WDF 49)|Mo-Fr 08:00-15:00
+C|49.29298|8.69907|Golden Times|
+C|49.29365|8.69731|Eiscafé Venezia|Mo-Sa 09:00-22:00; Su,PH 10:00-22:00; Nov-Feb off
+C|49.29414|8.69879|Café im Rathaus Wiesloch|Mo-Sa 08:30-18:00; Su 09:30-18:00; PH 09:30-18:00
+C|49.29522|8.70012|Eiscafé Dolomiti|Mo-Sa 07:00-00:00; Su 07:00-12:00
+C|49.29529|8.70090|Café Central|
+F|49.20485|8.65048|Friedhof Bad Langenbrücken|
+F|49.21551|8.71373||
+F|49.21634|8.71006|ehemaliger Friedhof|
+F|49.21653|8.71290||
+F|49.21846|8.66487||
+F|49.22101|8.63175|Friedhof Kronau|
+F|49.22280|8.66540|Jüdischer Friedhof Bad Mingolsheim|
+F|49.22778|8.77608|Jüdischer Friedhof|
+F|49.22817|8.77696|Friedhof Michelfeld|
+F|49.23647|8.76904|Friedhof Eichtersheim|
+F|49.23824|8.76337|Jüdischer Friedhof|
+F|49.24049|8.70211|Friedhof Rettigheim|
+F|49.24379|8.68384|Friedhof Malsch|
+F|49.24981|8.72921|Friedhof Mühlhausen|
+F|49.25159|8.78164|Friedhof Eschelbach|
+F|49.25465|8.68486|Friedhof Malschenberg|
+F|49.25797|8.71188|Friedhof Rotenberg|
+F|49.26395|8.75516|Friedhof Tairnbach|
+F|49.26481|8.70183|Friedhof Rauenberg|
+F|49.26655|8.63825|Friedhof Rot|
+F|49.26991|8.79314|Friedhof Balzfeld|
+F|49.28267|8.73014|Friedhof Dielheim|
+F|49.28546|8.77898|Friedhof Horrenberg|
+F|49.28732|8.69149|Friedhof Wiesloch|
+F|49.29435|8.73909|Bergfriedhof Baiertal|
+F|49.29444|8.70389|Jüdischer Friedhof|
+F|49.29777|8.71671||
+M|49.20266|8.63858|simcycles|
+M|49.20376|8.64010|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.20496|8.63834|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.21314|8.69866|Penny|Mo-Sa 07:30-21:00
+M|49.21322|8.69765|Lidl|Mo-Sa 07:00-20:00
+M|49.21412|8.69486|Kaufland|Mo-Sa 07:00-22:00
+M|49.21538|8.65141|Lidl|Mo-Sa 07:00-21:00
+M|49.21595|8.69816|Serpa Markt|Mo-Sa 08:00-20:00
+M|49.21918|8.71273|RJ Asia Laden|Mo-Fr 09:00-13:30, Mo-Fr 15:00-18:30, Sa 09:00-14:00
+M|49.22021|8.65873|Weltladen Bad Schönborn|Tu-Sa 09:00-13:00, Tu,Th,Fr 14:30-18:00
+M|49.22139|8.62470|Norma|Mo-Sa 07:00-20:00; Su,PH off
+M|49.22183|8.62503|EDEKA Kissel SBK|Mo-Sa 07:00-20:00; Su,PH off
+M|49.22230|8.78758|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.22337|8.65355|Eberhardt|24/7
+M|49.22341|8.65359|Kiosk|
+M|49.22435|8.61112|select|
+M|49.22478|8.65353|REWE|Mo-Sa 07:00-22:00; Su,PH off
+M|49.22561|8.65327|Getränkewelt|
+M|49.22812|8.72533|Huegellander Metzgerei und Feinkost|
+M|49.22829|8.72533|Cool-Discount|
+M|49.23618|8.63574|Hofladen Kästel|Th 15:00-18:00; Fr 11:00-18:00
+M|49.23620|8.76754|REWE|Mo-Sa 07:00-22:00
+M|49.23676|8.76775|Aldi Süd|Mo-Sa 08:00-20:00; Su off
+M|49.24062|8.69847|Ursula|Mo-Su 06:00-22:00
+M|49.24101|8.69826||
+M|49.24330|8.65116|Kalidad Grow- & HeadShop|Mo,Tu,Th,Fr 11:00-18:00; We 11:00-14:00; Sa 10:00-13:00
+M|49.24551|8.68425|Yobsti|Mo-Su 06:00-22:00
+M|49.24773|8.69134|Penny|Mo-Sa 07:30-21:00; PH off
+M|49.24821|8.73700|PENNY|
+M|49.24968|8.70811|Lidl|Mo-Sa 07:00-21:00
+M|49.24982|8.70950|EDEKA|Mo-Sa 08:00-21:00; Su,PH off
+M|49.26802|8.61369|ALDI Süd|Mo-Sa 07:00-21:00; Su,PH off
+M|49.26826|8.61492|REWE|Mo-Sa 07:00-22:00; Su,PH off
+M|49.26918|8.61418|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|49.27258|8.69561|ALDI Süd|Mo-Sa 08:00-20:00; PH off
+M|49.27294|8.69670|REWE|Mo-Sa 07:00-24:00; PH off
+M|49.28146|8.72495|PENNY|Mo-Sa 07:30-21:00; Su,PH off
+M|49.28250|8.73755|nah und gut|Mo-Sa 08:00-20:00; PH off
+M|49.28398|8.73223|Spielwaren Frei|Mo-Fr 11:00-17:00
+M|49.28467|8.77790|Norma|
+M|49.28899|8.67751|ALDI Süd|Mo-Sa 08:00-20:00
+M|49.29069|8.67726|REWE|Mo-Sa 07:00-24:00
+M|49.29088|8.69693|REWE|Mo-Sa 07:00-21:00; Su,PH off
+M|49.29103|8.66178|Marktim|
+M|49.29117|8.69453|Lidl|
+M|49.29212|8.64108|S.Mart Store by SAP & Aramark|
+M|49.29238|8.67782|Günes Market|Mo-Sa 08:00-19:00
+M|49.29303|8.69976|BioMarkt Wiesloch|Mo-Fr 09:00-19:00; Sa 09:00-18:00; Su,PH off
+M|49.29381|8.65545||
+M|49.29678|8.71683|Penny|Mo-Sa 07:30-21:30
+M|49.29922|8.64509|EDEKA Kissel SBK Markt - Walldorf Ost|Mo-Fr 07:00-21:00; Sa 07:00-21:00; Su,PH off
+M|49.29944|8.64465|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+T|49.21905|8.66781||
+T|49.21908|8.63375||
+T|49.21960|8.71112||
+T|49.21965|8.64711||
+T|49.22051|8.65866||
+T|49.23375|8.77692||Mo-Su 10:00-20:00
+T|49.23574|8.61496||24/7
+T|49.24799|8.62404||
+T|49.24976|8.72848||
+T|49.25450|8.68550||
+T|49.25745|8.60344||
+T|49.25797|8.60214||
+T|49.26463|8.70128||
+T|49.26549|8.62886||
+T|49.26694|8.70395||
+T|49.27080|8.78693||
+T|49.27239|8.64779||
+T|49.27388|8.64551||
+T|49.28668|8.69312||
+T|49.29115|8.66443||Mo-Fr 06:00-19:00; Sa,Su,PH 08:00-18:00
+T|49.29315|8.69795||Mo-Su 00:00-24:00
+T|49.29433|8.69573||24/7
+T|49.29754|8.66841||
+W|49.21908|8.63381||24/7
+W|49.22660|8.71059|Schwefelquelle|

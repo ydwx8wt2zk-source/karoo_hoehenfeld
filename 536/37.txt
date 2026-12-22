@@ -1,0 +1,59 @@
+B|53.63169|7.57290|Bäckerei Lorenz|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-10:30
+B|53.63216|7.52736|Bäckerei Gerdes|Mo-Fr 06:00-17:00; Sa 06:00-12:00; Su 07:00-12:00
+B|53.64629|7.43381|Frische Berliner & Mehr|Mo-Fr off; Sa-Su,PH 11:00-17:00
+B|53.64686|7.42589|Lorenz Bäcker Victorbur|Mo-Sa 07:00-19:00; Su 07:30-11:30
+B|53.67298|7.47749|Bäckerei und Konditorei Musswessels|Mo-Sa 06:00-20:00; Su 08:00-13:00
+B|53.67409|7.57359|Bäckerei Schuirmann|
+B|53.67434|7.57590|Bäckerei - Konditorei "Tido Gerdes"|Mo-Sa 06:00-12:00; Su,PH off
+C|53.64745|7.42789|Alte Backstube|Mo 13:00-18:00; Tu-We off; Th-Su 12:00-18:00
+C|53.64820|7.42881|Dornumer Teestube - Café am Wasserschloss|Mo-Su 11:00-18:00
+C|53.66057|7.50482|Café Kunterbunt|
+C|53.67276|7.47908|Café Dolce Vita|Mo off; Tu-Su 12:00-18:00
+C|53.67325|7.47860|Heikes Eiscafe|Mo-Su 11:30-18:00
+C|53.67381|7.57239|Eiscafé Curoli|
+C|53.67393|7.47565||
+C|53.67394|7.57245|Hinrichs Cafe|
+C|53.67396|7.57201|Sandra's Sielcafé|Mo-Su 07:00-17:00
+C|53.67431|7.57420|Eiscafé Milano|
+C|53.67445|7.57287|Sandra's|
+C|53.67456|7.47451|Schatzi's Lüttje Café|Fr-We 09:00-17:00
+C|53.67463|7.57211|Hinrichs Eis|Mo-Su 07:00-22:00
+C|53.67465|7.57589|Heeren's Hotel|
+C|53.67656|7.57028|blanker Hans|Mo-Su 12:00-21:00
+C|53.67707|7.57161|Am Yachthafen|Tu-Su 10:00-18:00
+C|53.67773|7.48208|Eis & Meer|Mo-Su 12:00-18:00+
+F|53.60842|7.50294||
+F|53.60901|7.50819||
+F|53.63090|7.48530|Friedhof Roggenstede|
+F|53.63248|7.52573||
+F|53.63774|7.43423||
+F|53.64604|7.42808|Friedhof der evangelisch-lutherischen Kirchengemeinde Dornum-Resterhafe|
+F|53.64795|7.42650|Ehemaliger jüdischer Friedhof|
+F|53.64972|7.44301||
+F|53.65551|7.53460||
+F|53.65769|7.49471|Friedhof Westerbur|
+M|53.60389|7.52284||
+M|53.64698|7.42592|EDEKA Uphoff|Mo-Sa 08:00-20:00; Su,PH off
+M|53.64889|7.42453|Aldi|Mo-Sa 07:00-20:00; Su off
+M|53.64932|7.42351|Netto Marken-Discount Dornum|Mo-Sa 07:00-20:00; Su off
+M|53.65829|7.49486|Minilädchen|
+M|53.67295|7.47749|Markant|Mo-Sa 07:00-20:00; Su 08:00-18:00
+M|53.67405|7.57360|Markant|Mo-Sa 07:00-20:00; Su 09:00-17:00
+T|53.63267|7.58766||
+T|53.64636|7.43348||
+T|53.64730|7.42867||
+T|53.66124|7.49373||
+T|53.67409|7.55785|Sanitärhaus 5|
+T|53.67442|7.56039|Sanitärhaus 4|
+T|53.67452|7.57181||
+T|53.67476|7.56200|Sanitärhaus 3|
+T|53.67516|7.56391|Sanitärhaus 2|
+T|53.67540|7.56604|Sanitärhaus 1|
+T|53.67630|7.57058||
+T|53.67636|7.56941||
+T|53.67733|7.48019||Mo-Fr 09:00-18:00; Sa,Su,PH 10:00-15:00
+T|53.67751|7.57419||
+T|53.68054|7.48463||
+T|53.68082|7.48270||
+T|53.68090|7.48240||
+W|53.64514|7.42796||

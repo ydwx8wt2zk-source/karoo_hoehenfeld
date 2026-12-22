@@ -1,0 +1,312 @@
+B|49.10115|9.21395|Härdtner|
+B|49.10116|9.21302|Bäckerei Konditorei Nestel|Mo-Fr 05:00-18:30;Sa 05:00-13:30;Su 08:00-11:00
+B|49.10183|9.21908||Mo-Sa 07:00-20:00; PH off
+B|49.12271|9.22012|Bäckerei Härdtner|Mo-Sa 08:00-19:15
+B|49.12332|9.20180|Härdtner|
+B|49.12475|9.22317|Bäckerei Mitterer|Mo-Fr 07:00-21:00; Sa 07:00-22:00
+B|49.12534|9.21417|Bäckerei Nitsche|Mo-Fr 06:00-12:00; Sa 07:00-12:00; Su 08:00-11:00
+B|49.12573|9.20205|Bäckereicafé Härdtner|Mo-Sa 06:30-18:30; Su 08:00-17:00
+B|49.12702|9.36333|Trunk|
+B|49.12941|9.20704|Bäckerei Kopp|
+B|49.13094|9.21763|280Grad Brotmanufaktur|Mo-Fr 06:00-18:00; Sa 06:00-13:00
+B|49.13115|9.21995|Mitterer|Mo-Sa 08:00-21:00
+B|49.13131|9.23034|Bäckerei Härdtner|
+B|49.13203|9.23060|Bäckerei Förch|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-12:00
+B|49.13384|9.22652|Naan Bäckerei|
+B|49.13427|9.32626|Bäckerei Konditorei Übele|
+B|49.13649|9.35772|Trunk|Mo-Fr 05:00-18:30; Sa 04:30-13:00; Su 06:00-13:00
+B|49.13671|9.35709|Weissmann|Mo-Fr 05:00-18:30; Sa 05:00-17:00; PH,Su 06:00-16:30
+B|49.13879|9.35975|Bülent Usta Baklavalari|
+B|49.13934|9.21051|Wiedmann|Mo-Fr 06:00-12:30; Sa 07:00-12:00; Su 08:00-11:00; PH off
+B|49.14002|9.22397|Sultan|Mo-Sa 07:00-19:00; Su,PH 10:00-13:00
+B|49.14024|9.22100|Backwerk|Mo-Fr 06:00-14:00; Sa 07:00-14:00
+B|49.14034|9.21854|Ditsch|
+B|49.14087|9.22233|Härdtner|Mo-Fr 07:00-18:00; Sa-Su 08:00-15:30
+B|49.14104|9.23126|stefansbäck|
+B|49.14112|9.21948|Backwerk|Mo-Sa 08:00-19:00
+B|49.14156|9.21882|eitel|Mo-Fr 08:00-16:00
+B|49.14169|9.22022|Backstube Herrmann Härdtner|Mo-Sa 07:30-18:00
+B|49.14192|9.21824|Backwerk|Mo-Fr 06:00-19:00; Sa 07:00-18:30
+B|49.14282|9.20816|Sehne|Mo-Fr 05:00-20:00; Sa 06:00-20:00; Su,PH 06:30-20:00
+B|49.14288|9.20810|Ditsch|Mo-Su 05:00-20:00
+B|49.14376|9.22316|Sultan Bäckerei|
+B|49.14453|9.22078|Kern|
+B|49.14500|9.23435|Härdtner|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su 08:00-11:00
+B|49.14522|9.23139|Bäckerei Hilal|
+B|49.14565|9.21827|Mitterer|Mo-Fr 07:15-18:00
+B|49.14594|9.22120|Bäckerei Härdtner|Mo-Fr 07:00-18:00; Sa 08:00-14:00
+B|49.14670|9.32120|Bäckerei Trunk|Mo-Fr 06:00-18:30; Sa 06:00-13:00; Su 07:30-10:30; easter -2 days off; Dec 25-26 off; Jan 01 off
+B|49.14706|9.22570|Bäckerei Förch|Mo-Fr 05:00-18:00; Sa 05:00-13:00; Su 07:30-11:30
+B|49.14894|9.28646|Trunk|
+B|49.14918|9.28549|Hönnige|
+B|49.15022|9.29815|Härdtner|
+B|49.15152|9.28688|Hönnige|Mo-Fr 06:30-18:00; Sa 06:30-13:00
+B|49.15366|9.21486|Bäckerei Härdtner|
+B|49.15396|9.22109|Gruner´s Backstube|
+B|49.15407|9.21647|Förch|
+B|49.15415|9.27787|Glück|
+B|49.15550|9.22812|Bäckerei Förch|
+B|49.15596|9.20279|Bäckerei Härdtner|
+B|49.16301|9.35304|Lädle|
+B|49.16311|9.20089|Emel Bäckerei & Cafe|
+B|49.16933|9.26285|Bäckerei Förch|Mo-Sa 07:00-21:00
+B|49.16951|9.27021|Förch|Mo-Fr 06:00-18:00; Sa 06:00-12:30
+B|49.17099|9.22300|Bäckerei Härdtner|
+B|49.17261|9.22285|Bäckerei Mitterer|
+B|49.18048|9.29473|Bäckerei Grimmeisen|
+B|49.18327|9.22721|Förch|Mo-Sa 07:00-21:00; Su 08:00-11:00
+B|49.18849|9.22048|Bäckerei Härdtner|Mo-Fr 06:15-18:00; Sa 07:30-13:00
+B|49.19055|9.22840|Bäckerei Gurr|Mo-Fr 05:30-18:00; Sa 05:30-12:30; Su 08:00-11:00
+B|49.19149|9.22433|Härdtner|Mo-Fr 07:00-18:00; Sa 07:00-14:00
+B|49.19657|9.20174|Eibauer|Mo-Fr 05:00-18:00; Sa 05:30-13:00; Su 07:00-11:00
+B|49.19889|9.23626|Härdtner|Mo-Fr 06:15-18:15; Sa 06:15-13:00
+B|49.19931|9.23077|Härdtner|Mo-Fr 06:00-18:15; Sa 06:00-13:00; Su 08:00-11:00
+C|49.12225|9.21040|Cafeteria|Mo-Fr 07:30-16:00
+C|49.12725|9.36318|Trunk dreierlei|Mo-Sa 06:00-19:00; Su 06:30-19:00
+C|49.12823|9.32509|Eiscafe Italia|
+C|49.13164|9.21912|Savoré - Café & Brunch|Tu-Su 09:00-17:00;Mo off
+C|49.13354|9.20375|Eiscafe|
+C|49.13367|9.20773|Kaffeebucht|Mo-Th 14:00-24:00, Fr-Su 11:00-24:00
+C|49.13575|9.38429|Eiscafe Italia due|Jun-Sep Mo-Su 11:30-21:00 "summer-months"
+C|49.13598|9.22020|Studio Kunterbunt|
+C|49.13662|9.38222|Naschbar|
+C|49.13777|9.22543|Meerida|
+C|49.13987|9.22028|No Limit Day & Night|09:00-22:00
+C|49.13997|9.23454|Daily|
+C|49.14024|9.21742|coffreez|
+C|49.14030|9.22265|Xenos|We,Fr 15:00-19:00
+C|49.14098|9.20900||
+C|49.14103|9.21980|Starbucks|
+C|49.14109|9.22300|Eiscafé Dellarte|Tu-Fr 11:00-22:00; Sa 12:00-22:00; Su 14:00-22:00; PH open
+C|49.14118|9.21184|Stretta Café Bar|Sa 09:00-00:00; Su, Tu-We 10:00-18:00; Th 10:00-23:00; Fr 10:00-00:00
+C|49.14119|9.21863|CiaoKakao|
+C|49.14121|9.20793|Cafe Bistro Bagog|
+C|49.14160|9.21822|Secrets Gelato Naturale|
+C|49.14169|9.22024|Café Oben|Mo-Sa 09:00-14:00
+C|49.14173|9.20797|Galaxxy Internetcafé|
+C|49.14207|9.22186|ERSTMAL KAFFEE|Tu-Sa 09:00-17:00; Su 10:00-17:00
+C|49.14215|9.21918|Bar Moderno - Eiscafe Presutti|Mo-Su 08:00-00:00
+C|49.14217|9.21640|Primafila Eismanufaktur und Café|Su-Th 12:00-22:00; Fr,Sa 12:00-23:00
+C|49.14238|9.21811|Excellent|Tu-Fr 09:00-18:00; Sa,Su,PH 09:00-18:00
+C|49.14242|9.21919|Liberté|Mo-We 09:00-03:00, Fr-Sa 09:00-05:00, Su 12:00-03:00
+C|49.14256|9.22036|s' Schümli|Mo-Fr 08:00-18:00; Sa 08:00-18:00; Su 09:00-15:00; PH 09:00-15:00 open
+C|49.14269|9.22142|Mon âme Cafe|
+C|49.14290|9.21080|Eiscafé Gran Gelato|Mo-Su,PH 12:00-20:00
+C|49.14290|9.22227|The Coffee Bee|Mo-Fr 09:00-18:00; Sa 10:00-17:00
+C|49.14303|9.22049|Buonissimo|
+C|49.14313|9.22010|Café Fleur|
+C|49.14356|9.21783|Naomi's Coffee Club|
+C|49.14356|9.22061|Barhama Späti|
+C|49.14390|9.22209|unschlagBar|
+C|49.14399|9.22070|GelatOne|Tu-Su open;Mo off
+C|49.14565|9.21551|Pistenbar|
+C|49.14569|9.22230|Theaterbistro|
+C|49.14605|9.23162|Pünktchen Familiencafé|
+C|49.14677|9.21047|Bäckerei Übele|Mo-Sa 07:00-18:00; Su 07:45-18:00
+C|49.14707|9.20919|Mannheimer Eismanufaktur|Mo-Su 12:00-20:00
+C|49.14724|9.20903|Theo|We-Sa 09:00-17:00
+C|49.14868|9.21598|Cafeteria Bildungscampus|Mo-Fr 07:30-17:00
+C|49.14906|9.28744|Eiscafe Toni|
+C|49.14907|9.28736|Eiscafé Toni|
+C|49.15300|9.22077|Kaffeehaus Hagen|Mo-Fr 09:00-18:00; Sa 09:00-16:00
+C|49.15359|9.28313|Café s'Rickele|Th-Su 11:00-18:00 open "Öffnungszeiten können wetterbedingt abweichen"
+C|49.15380|9.21785|Sunrise 41|
+C|49.15382|9.22464|GenussWerkstatt|Mo-Fr 10:00-17:00; PH off
+C|49.15392|9.21770|Cafe Son Durak|
+C|49.15429|9.22477|Caffé con Gusto|
+C|49.15439|9.22488|Caffè con Gusto|
+C|49.15547|9.22174|Cafe Portugal|
+C|49.15590|9.20760|IPAI Cafe|Mo-Fr 08:00-17:00; PH off
+C|49.15920|9.21655|Italfood Bar|Mo-Fr 09:00-18:00
+C|49.16284|9.20091|Eiscafe Euphoria|
+C|49.16493|9.29145|Café "Auszeit" und Lädle im Park|Mo off; Tu-Sa 11:00-17:00; Su,PH 13:00-17:00; Jan 01,easter -2 days,Dec 24,Dec 25,Dec 31 off
+C|49.16951|9.27020|Stehcafe Förch|Mo-Fr 06:00-18:00; Sa 06:00-12:30
+C|49.17092|9.22363|Gelateria|
+C|49.17239|9.26237|Cafe Förch|Mo-Fr 05:30-18:30; Sa 05:30-13:00; Su 07:30-11:30
+C|49.18193|9.23709|Echt Hammer|
+C|49.18419|9.23395|Carambolage|Mo-Su 12:00-21:00
+C|49.18991|9.22366|Eiscafé Conte da Pino|
+C|49.19017|9.22348|Kim`s Cafe|Mo-Fr 06:00-18:00; Sa 06:00-17:00
+C|49.19104|9.22414|Teecultur|Mo-Fr 10:00-18:00; Sa 10:00-13:00
+C|49.19182|9.22526|Nuriya's Cafe & more|
+C|49.19204|9.22493|Eiscafé San Marco|Tu-Su 10:00-18:00; Mo off
+C|49.19242|9.22520|Pasa Baklava|Mo-Sa 09:00-21:00
+C|49.19306|9.22587|Café Schoko|Mo-Sa 09:00-17:00; Su 09:30-17:00; Tu off
+F|49.10052|9.21648|Friedhof Flein|
+F|49.11312|9.36918|Friedhof Hößlinsülz|
+F|49.11384|9.26106|Jagdhundefriedhof im Heilbronner Stadtwald|
+F|49.11661|9.20507|Südfriedhof|
+F|49.12176|9.39421|Friedhof Weiler|
+F|49.12944|9.32093|Friedhof Lehrensteinsfeld|
+F|49.13054|9.25635|Ehrenfriedhof|
+F|49.13186|9.38892|Friedhof Affaltrach|
+F|49.13549|9.35350|Friedhof Willsbach|
+F|49.13604|9.23699|Hauptfriedhof Heilbronn|
+F|49.13757|9.39876|Friedhof Eschenau|
+F|49.14387|9.38399|Jüdischer Friedhof Affaltrach|
+F|49.14534|9.31496|Neuer Friedhof|
+F|49.14742|9.32288|Alter Friedhof|
+F|49.14764|9.33736|Friedhof Sülzbach|
+F|49.14876|9.28168||
+F|49.15204|9.23460|Jüdischer Friedhof|
+F|49.15613|9.32531|Friedhof Grantschen|
+F|49.16388|9.35368|Friedhof Wimmental|
+F|49.16746|9.38975||
+F|49.16921|9.29258|Friedhof Weissenhof|
+F|49.17292|9.26758||
+F|49.17454|9.26090||
+F|49.17897|9.34251|Friedhof Hölzern|
+F|49.17963|9.31919||
+F|49.17995|9.29863|Friedhof Gellmersbach|
+F|49.18829|9.32619|Waldfriedhof Pfadbirkle|
+F|49.19584|9.22722|Alter Friedhof|
+F|49.19883|9.24699|Jüdischer Friedhof|
+M|49.10058|9.21429|Weltladen|Mo-Fr 14:30-18:00, Mo-Fr 09:00-12:30, Sa 09:00-12:30
+M|49.10200|9.21945|EDEKA|Mo-Sa 07:00-20:00; PH closed
+M|49.10252|9.21000|Armbruster's Biowelt|Mo-Fr 07:00-18:30; Sa 07:00-13:00; Su off
+M|49.12003|9.20736|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.12339|9.20214|Edeka Ueltzhöfer|Mo-Sa 07:00-21:00
+M|49.12512|9.22338|Kaufland|Mo-Sa 07:00-22:00
+M|49.12585|9.20356|Lidl|Mo-Sa 07:00-22:00; Su,PH off
+M|49.12606|9.22391|Lidl|Mo-Sa 07:00-22:00
+M|49.12977|9.22364|Lebensmittel C. Sengöz|Mo-Fr 08:00-18:30; Sa 08:00-14:00
+M|49.13109|9.22059|Edeka Ueltzhöfer|Mo-Sa 07:00-21:00
+M|49.13118|9.21297|Knorr Fabrikverkauf|
+M|49.13217|9.38637|Mühle Affaltrach|
+M|49.13328|9.37850|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.13336|9.21977|PENNY|Mo-Sa 07:30-22:00
+M|49.13348|9.22701|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.13349|9.21834|Wilhelms Späti|Mo-Th 11:00-24:00, Fr,Sa 11:00-02:00
+M|49.13380|9.21843|Ausländische Lebensmittel|
+M|49.13406|9.32628|NORMA|Mo-Sa 07:00-20:00
+M|49.13493|9.22028|Lidl|Mo-Sa 07:00-22:00
+M|49.13521|9.37943|Aldi Süd|Mo-Sa 07:30-20:00
+M|49.13534|9.37754|Lidl|Mo-Sa 08:00-21:00
+M|49.13538|9.21880|Falafel Barbara|
+M|49.13578|9.38074|Rewe|Mo-Sa 07:00-21:00
+M|49.13593|9.21894|Jamal Bazar|
+M|49.13621|9.35590|Runkelrübe|
+M|49.13650|9.22124|Rumänische Lebensmittel|
+M|49.13676|9.20794|Kaufland|Mo-Sa 07:00-22:00
+M|49.13720|9.22698|Laomi ASIA MARKT|
+M|49.13750|9.21706|Supreme Fayas Trading - Asian Foods|Mo-Th 09:30-12:30, Fr 09:00-13:00, Mo-Th 13:30-20:00, Fr 15:00-20:00, Sa 09:00-20:00; Su off
+M|49.13780|9.21629|D&S Asienmarkt|
+M|49.13819|9.21632|Studio Papeng!|
+M|49.13828|9.22094|Super Asian Markt|
+M|49.13837|9.21980|Babylon Feinkost|Mo-Sa 09:00-20:00
+M|49.13960|9.23520|Seifen-Reinhardt|
+M|49.13965|9.22011|IQBAL ASIAN SHOP|
+M|49.13970|9.21989|Al Yasmin Markt|
+M|49.14007|9.21033|Kanaan Shop|
+M|49.14017|9.22005|Balkan Lebensmittel|
+M|49.14041|9.22349|NORMA|Mo-Sa 07:00-21:00
+M|49.14064|9.21339|Türkische Lebensmittel|
+M|49.14065|9.21941|REWE City|Mo-Sa 07:00-22:00
+M|49.14089|9.22119|3S Asian Super Market|
+M|49.14091|9.21211|PAMIR Orient. Lebensmittel|Mo-Sa 10:00-20:30
+M|49.14100|9.23130|REWE|Mo-Sa 07:00-22:00; Su,PH off
+M|49.14124|9.22177|Reformhaus Maier|Mo-Fr 08:15-19:00; Sa 08:00-16:00
+M|49.14140|9.21910|Weltladen Heilbronn|Mo-Fr 10:00-18:00; Sa 10:00-16:00
+M|49.14182|9.22112|Go Asia|
+M|49.14239|9.21984||
+M|49.14245|9.21789|Lebe Gesund|Mo-Fr 08:00-19:00; Sa 08:00-17:00
+M|49.14270|9.21730|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.14275|9.20771|Yorma's|Mo-Fr 05:00-22:00; Sa 06:00-22:00; PH,Su 07:00-22:00
+M|49.14306|9.22103|Sultan Fühling Supermarket|
+M|49.14336|9.21861|Istanbul Feinkost|
+M|49.14348|9.22308|Waliullah Supermarkt|
+M|49.14367|9.22354|Supreme Fayas Trading|
+M|49.14386|9.21901|Mustafa|Mo-Sa 00:00-20:00
+M|49.14421|9.35895|Skyflowers Windspiele|Mo-Fr 09:00-17:00
+M|49.14445|9.22071|REWE|Mo-Sa 07:00-22:00
+M|49.14480|9.22049|EM Spätkauf|Mo-Sa 08:30-20:30
+M|49.14515|9.23438|Proöko|Mo-Fr 08:30-18:00; Sa 08:30-13:00
+M|49.14595|9.21934|NORMA|Mo-Sa 07:00-21:00; PH off
+M|49.14604|9.22121|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|49.14658|9.34133|EMEK-Feinkost|
+M|49.14663|9.21003|Buga's Späti|
+M|49.14908|9.21735|shop.box|24/7
+M|49.14944|9.32143|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.14978|9.22062|Topkar Center - Türkische Lebensmittel|Mo-Sa 08:00-20:00
+M|49.15003|9.29877|Kaufland|Mo-Sa 07:00-22:00
+M|49.15026|9.21723|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.15041|9.31057|EDEKA|Mo-Sa 08:00-21:00
+M|49.15187|9.21181|Denns BioMarkt|Mo-Sa 07:00-20:00
+M|49.15188|9.22304|Lidl|Mo-Sa 07:00-22:00
+M|49.15189|9.28802|Weltladen Weinsberg|Mo-Fr 09:00-12:30, 14:00-18:00; Sa 09:00-13:00
+M|49.15416|9.27730|Lidl|Mo-Sa 07:00-22:00
+M|49.15417|9.21644|REWE|Mo-Sa 07:00-22:00; PH off
+M|49.15420|9.27427|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.15426|9.22381|R Markt|Mo-Fr 09:00-19:00; Sa 09:00-17:00
+M|49.15453|9.21963|Fatih Market|
+M|49.15553|9.22176|Mercado Luso|
+M|49.15769|9.21518|Benissimo - Ital. Feinkost|
+M|49.15908|9.21649|Italfood Lebensmittelvertrieb|Mo-Fr 09:00-19:00; Sa 09:00-16:00; PH off
+M|49.16935|9.26305|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|49.17143|9.22341|Kaufland|Mo-Sa 07:00-22:00; PH,Su off
+M|49.17573|9.31742|Getränke Scharly|
+M|49.17716|9.32705|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.18270|9.22554|Lidl|Mo-Sa 07:00-22:00
+M|49.18275|9.22997|Yazgülü Neckarsulm|Mo-Sa 08:00-20:00
+M|49.18308|9.22743|REWE|Mo-Sa 07:00-22:00
+M|49.19128|9.22272|HerzMahl|
+M|49.19131|9.22305|Weltladen|Mo-Fr 10:00-18:00; Sa 10:00-13:00
+M|49.19466|9.22525|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.19641|9.20149|Setzer|24/7
+M|49.19672|9.20211|Papier & mehr|Mo-Fr 09:00-12:00,14:00-18:00; Sa 09:00-12:00
+M|49.19816|9.20589|Lidl|Mo-Sa 07:00-21:00
+M|49.19888|9.23235|REWE To Go|
+M|49.19919|9.23338|REWE To Go|
+T|49.11581|9.38142|Sanitärgebäude|
+T|49.11620|9.20429||
+T|49.11717|9.38517|Sanitärgebäude|
+T|49.11776|9.38049|Sanitärgebäude|
+T|49.12010|9.38158|See-Kiosk Breitenauer See|
+T|49.12194|9.38036|See-Kiosk Breitenauer See|
+T|49.12242|9.21121||
+T|49.12332|9.38200|Breitenauer See (Ost)|
+T|49.13045|9.20366||
+T|49.13280|9.20615||
+T|49.13390|9.20378||
+T|49.13794|9.23635||
+T|49.13837|9.20361||
+T|49.14026|9.21658||
+T|49.14045|9.22141||
+T|49.14084|9.24465||
+T|49.14114|9.21784|Toilette für alle|
+T|49.14208|9.21917||
+T|49.14280|9.20782||05:00-22:00
+T|49.14384|9.21498||Mo-Fr 09:00-17:00; Sa, Su, PH 10:00-18:00
+T|49.14385|9.30905||
+T|49.14460|9.21493||
+T|49.14494|9.29860||
+T|49.14587|9.22093||
+T|49.14827|9.28795||
+T|49.14838|9.28151||
+T|49.15032|9.29813||
+T|49.15042|9.20774||Mar-Oct 10:00-18:00
+T|49.15181|9.28604||
+T|49.15251|9.28735||
+T|49.15358|9.28308||
+T|49.16590|9.29248||
+T|49.16856|9.25349||
+T|49.16867|9.25895||
+T|49.17065|9.22371||
+T|49.17879|9.32143||
+T|49.18767|9.24771||
+T|49.18836|9.24128||
+T|49.18861|9.21992||05:00-20:00
+T|49.19083|9.20528||
+T|49.19134|9.20551||
+T|49.19189|9.22614||
+T|49.19213|9.22284||
+T|49.19599|9.22817||
+W|49.10668|9.29949|Koppenbruennle|
+W|49.11765|9.38159||
+W|49.13207|9.26830|Renner-Brunnen|
+W|49.14124|9.21956||
+W|49.14220|9.21896|Trinkwasser am Marktplatz|
+W|49.14836|9.20698||
+W|49.14908|9.28639||
+W|49.15890|9.23393||
+W|49.17431|9.26082||

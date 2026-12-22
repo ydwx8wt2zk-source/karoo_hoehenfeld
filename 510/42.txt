@@ -1,0 +1,22 @@
+B|51.02546|8.59635|Bäckerei Amhäuser|
+B|51.02645|8.59784|Bäckerei Eckhardt|
+C|51.00536|8.42273|Cafe Hainbach|We-Sa 14:00+; Su 10:00+; Mo,Tu off
+C|51.01395|8.43938|Eisenbahner Cafe|
+F|51.01238|8.58881|Friedhof Reddighausen|
+F|51.01293|8.43532||
+F|51.01586|8.40781||
+F|51.02046|8.50861|Friedhof Elsoff|
+F|51.02550|8.47155|Evangelischer Friedhof Schwarzenau|
+F|51.02665|8.59105|Friedhof Dodenau|
+F|51.04408|8.51586|Friedhof Binsenbach|
+F|51.05694|8.52246||
+F|51.05969|8.53100|Friedhof Karlsburg|
+F|51.07449|8.41860|Friedhof Wemlinghausen|
+F|51.07483|8.50068|Friedhof Diedenshausen|
+F|51.07507|8.53312||
+F|51.08186|8.59184|Friedhof Neuludwigsdorf|
+F|51.09134|8.51401|Friedhof Wunderthausen|
+M|51.00017|8.48983|Gutkauf|
+M|51.01462|8.40998|Dorfladen Dotzlar|24/7
+T|51.00038|8.54293||
+T|51.01398|8.43948||

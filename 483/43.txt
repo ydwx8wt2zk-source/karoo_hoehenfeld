@@ -1,0 +1,72 @@
+B|48.30087|8.60844|Sehne|
+B|48.34060|8.66435|Sehne|Mo-Fr 06:00-19:00; Sa 06:00-15:00; Su 08:00-11:00
+B|48.34529|8.68270|Bäckerei Sehne|Mo-Sa 06:00-18:30; Su 08:00-11:00
+B|48.36028|8.62711|Sehne|Mo-Sa 06:00-20:00; Su 08:00-11:00
+B|48.36291|8.63178|Brothandwerker|Mo-Fr 06:00-18:00; Sa 06:00-12:30
+B|48.36424|8.79849|Bäcker Saur|
+B|48.36568|8.65351|Landbäckereich Schwindt|
+B|48.36783|8.64030|Markbäckerrei|Mo-Sa 08:00-18:00
+B|48.38813|8.72420|Sehne|
+B|48.39190|8.70872|Walz, Bäckerei + Café|
+C|48.36015|8.62597|Schüler Cafe|
+C|48.36190|8.63132|Bäckerei Mayer|Mo-Fr 06:30-18:30; Sa 06:30-17:00; Su 08:00-17:00
+C|48.36239|8.63270|Cafe Roma|
+C|48.36603|8.63741||Mo-Fr 09:00-17:00; Sa 09:00-13:00
+C|48.38669|8.62489|Lazuli|
+C|48.38726|8.62517|Cafe im Schloss|week 12-44 Mo-Su,PH 12:30-18:30; week 45-51 Fr-Su 12:30-18:30
+C|48.39236|8.70965|Elle + Speiche|Th 09:00-13:00; Fr 09:00-13:00,15:00-17:00; Sa 09:00-16:00; Su 10:00-15:00
+C|48.39259|8.70973|Saur, Bäckerei + Café|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-11:00
+F|48.30085|8.78177||
+F|48.30106|8.62003|Friedhof Bochingen|
+F|48.31150|8.75944|Friedhof|
+F|48.31566|8.63939|Friedhof Wittershausen|
+F|48.33059|8.72221|Friedhof|
+F|48.33354|8.66645|Friedhof Vöhringen|
+F|48.33430|8.61040|Friedhof Sigmarswangen|
+F|48.34557|8.76556|Friedhof Gruol|
+F|48.34582|8.68344||
+F|48.34587|8.68419||
+F|48.35751|8.73465|Nonnenfriedhof|
+F|48.35776|8.73465|Kolumbarium|
+F|48.35796|8.73513||
+F|48.35930|8.75983|Jüdischer Friedhof|
+F|48.36239|8.63876|Neuer Friedhof|
+F|48.36298|8.79561|Friedhof Haigerloch|
+F|48.36340|8.63813|Alter Friedhof|
+F|48.36360|8.65882|Friedhof Holzhausen|
+F|48.36718|8.65365|Schulbaumpark (Alter Friedhof)|
+F|48.37122|8.70452||
+F|48.37741|8.77392|Friedhof Weildorf|
+F|48.37838|8.70206|Friedhof Mühlheim|
+F|48.38727|8.61711|Friedhof Gemeinde Glatt|
+F|48.38785|8.67234|Friedhof Fischingen|
+F|48.38806|8.79971|Friedhof Trillfingen|
+F|48.39041|8.76961|Friedhof Bittelbronn|
+F|48.39638|8.70735|Friedhof Empfingen|
+F|48.39974|8.75412||
+M|48.30090|8.60809|Norma|Mo-Sa 07:00-21:00
+M|48.33114|8.73076|Mühlenladen|
+M|48.34035|8.66454|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su off
+M|48.34687|8.77429|Alwines Lädle|24/7
+M|48.36043|8.62703|Norma|Mo-Sa 08:00-20:00; PH off
+M|48.36431|8.79831|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|48.36547|8.63382|Lidl|Mo-Sa 07:00-21:00; Su off
+M|48.36718|8.78505|EDEKA|Mo-Sa 07:30-21:00
+M|48.36766|8.79602|PENNY|Mo-Sa 07:30-20:00
+M|48.36790|8.63992|EDEKA Fauser|Mo-Sa 08:00-21:00; Su off
+M|48.36913|8.64223|Aldi Süd|Mo-Sa 08:00-20:00
+M|48.38554|8.62296|Glatter Lädle|
+M|48.38751|8.62906|Speisekammer|
+M|48.38815|8.72572|Lidl|Mo-Fr 07:00-21:00, Sa 07:00-21:00; PH off
+M|48.38825|8.72401|Netto Marken-Discount|Mo-Sa 07:00-21:00
+T|48.32447|8.64630||
+T|48.32453|8.64860||
+T|48.36333|8.63451||
+T|48.36632|8.63670||24/7
+T|48.37749|8.77413||
+T|48.38688|8.62749||
+T|48.39648|8.70774||
+W|48.31859|8.67849||
+W|48.33025|8.68875||
+W|48.38035|8.64709||
+W|48.38543|8.67765||

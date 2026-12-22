@@ -1,0 +1,97 @@
+B|51.80281|5.25161|van Horssen|
+B|51.81303|5.24594|Sweets by Anke|
+B|51.81327|5.24675|Bakker Bart|
+B|51.81446|5.24738|Van Keulen|Mo-Th 08:00-18:00; Fr 08:00-21:00; Sa 08:00-17:00; Su off
+B|51.81758|5.21145|Van Keulen|Mo-Fr 08:00-18:00; Sa 07:30-16:00; Su off
+B|51.83204|5.25850|Van Walderveen|
+B|51.85142|5.31610|Het Bankethuis|
+B|51.88312|5.29062|Van Walderveen|
+B|51.88349|5.28943|Gerard van Keulen|
+B|51.88499|5.30061|Bakkerij Van de Heuvel|
+C|51.81078|5.34185|Theetuin River Lounge|
+C|51.81112|5.24883|Museumcafé|Tu-Su 13:00-17:00
+C|51.81143|5.24995|De Bosschepoort|
+C|51.81157|5.24983|IJssalon Hygge|Mo-Su 14:00-20:00
+C|51.81280|5.24478|IJskootje|
+C|51.81371|5.24715|In de Roos|Mo-Sa 10:00-17:00
+C|51.81376|5.24733|'t Stadscafé|
+C|51.81387|5.24746|De Spin|
+C|51.82656|5.37753|Herberg Het Veerhuis|We-Su 10:00-17:00
+C|51.83312|5.26146|Bertie's IJssalon|
+C|51.83519|5.27620|Brasserie het Stroomhuis|Sa,Su 11:00-17:00
+C|51.87326|5.28956|De Pluk|
+C|51.88264|5.27144|Stationshuiskamer Geldermalsen|Mo-Fr 06:30-19:00; Sa 08:30-16:00; Su 09:00-16:00
+C|51.88343|5.28847|De Streekzaak|Mo 12:00-17:00; Tu-Th,Sa 09:30-17:00; Fr 09:00-17:00
+C|51.88344|5.28943|Friends More than ice|Mo-Th,Sa 11:00-21:30; Fr 10:00-21:30; Su 12:00-21:30
+C|51.88662|5.20591|Theetuin de Fruithoeve|Mar-Nov Mo-Sa 10:00-17:30
+F|51.80332|5.32197||
+F|51.80332|5.32291|Katholieke begraafplaats|
+F|51.80438|5.39815||
+F|51.80593|5.32232|Algemene Begraafplaats|
+F|51.80779|5.31316||
+F|51.80811|5.31381||
+F|51.80854|5.24691|Joodse begraafplaats|
+F|51.81027|5.25038|Oude Algemene begraafplaats|
+F|51.81041|5.25119|Joodse Begraafplaats|
+F|51.81049|5.24615|Joodse begraafplaats|
+F|51.81152|5.25778|Oorlogsbegraafplaats|
+F|51.81287|5.34673||
+F|51.81863|5.21398||
+F|51.81951|5.39674||
+F|51.82147|5.36820||
+F|51.82454|5.23879||
+F|51.82458|5.21036|Algemene Begraafplaats|
+F|51.82512|5.24328||
+F|51.82611|5.37727|Oude begraafplaats|
+F|51.82775|5.30064||
+F|51.82817|5.35808||
+F|51.83285|5.30237|Algemene Begraafplaats Opijnen|
+F|51.83605|5.26998|Algemene Begraafplaats Waardenburg|
+F|51.84964|5.31319||
+F|51.85245|5.39707|Algemene Begraafplaats Ophemert|
+F|51.86025|5.28157|Oude begraafplaats Meteren|
+F|51.86856|5.27462|Begraafplaats Meteren|
+F|51.87132|5.30243|Joodse Begraafplaats|
+F|51.87363|5.37900||
+F|51.87907|5.29836|Algemene Begraafplaats Lange Akker|
+F|51.88017|5.37501|Begraafplaats|
+F|51.88160|5.25303|Algemene begraafplaats Deil|
+F|51.88249|5.38325|Begraafplaats|
+F|51.88279|5.29465|Oude Begraafplaats|
+F|51.88314|5.21276||
+F|51.88395|5.21155||
+F|51.88779|5.28168|Algemene Begraafplaats Buurmalsen|
+M|51.80007|5.33425|PLUS Den Boer|
+M|51.80270|5.25141|Jumbo|Mo-Sa 08:00-20:00; Su 13:00-17:00
+M|51.80297|5.25201|ALDI|
+M|51.80351|5.23318|De Wereldwinkel|Mo-Sa 08:00-19:30
+M|51.81194|5.24095|Lidl|Mo-Sa 08:00-21:00; Su 13:00-17:00
+M|51.81204|5.24149|Albert Heijn|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00
+M|51.81249|5.24920|Aziz|Mo-Sa 09:00-18:00
+M|51.81734|5.21148|PLUS|Mo-Sa 08:00-20:00; Su 12:00-17:00
+M|51.83084|5.25592|SPAR express|Mo-Fr 06:00-21:00; Sa 07:00-20:00; Su 10:00-20:00
+M|51.83308|5.26133|PLUS|
+M|51.84017|5.35524||Mo-Fr 07:00-20:00; Sa 07:00-19:00
+M|51.86695|5.30825|PerSzè|
+M|51.87136|5.28892|Shell|Mo-Fr 07:00-21:00; Sa 08:00-22:00; Su 09:00-22:00
+M|51.87202|5.28960|ALDI|Mo-Sa 08:00-20:00; Su 12:00-18:00
+M|51.87338|5.30438||Mo-Fr 06:00-22:00; Sa 08:00-21:00; Su 09:00-21:00
+M|51.87872|5.37331|De Buurtsuper|
+M|51.88214|5.29211|PLUS|Mo-Sa 08:00-21:00; Su 12:00-18:00
+M|51.88355|5.28649|Albert Heijn|
+M|51.88379|5.28903|Lidl|Mo-Fr 08:00-21:00; Sa 08:00-20:00; Su 12:00-18:00
+M|51.88439|5.24462|SPAR|Mo-Th 08:00-19:00; Fr 08:00-20:00; Sa 08:00-18:00
+M|51.88666|5.29944|Albert Heijn Prinses Máximaplein|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00
+M|51.89726|5.36885|Prince Heerlijk|Tu-Sa 09:00-18:00
+T|51.80438|5.26962||
+T|51.80785|5.26312||
+T|51.83079|5.25614||
+W|51.80121|5.23853||
+W|51.80789|5.25270||
+W|51.80792|5.26307||
+W|51.88281|5.27217||
+W|51.88382|5.28959||
+W|51.88439|5.21082|Join The Pipe|
+W|51.88901|5.27815||
+W|51.89030|5.27015||
+W|51.89976|5.34893||

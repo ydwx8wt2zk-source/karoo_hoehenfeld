@@ -1,0 +1,33 @@
+B|51.31259|9.67063|Hermann|Mo-Sa 07:00-17:00, Su 08:00-12:00, PH off
+B|51.32859|9.62011|Landbäckerei Schulze|Tu-Fr 06:00-13:00,15:00-18:00, Sa 06:00-12:00, Su 08:00-11:00, PH off
+B|51.33113|9.78793|Bretthauer|Mo-Fr 06:30-13:00, Sa 06:00-12:00
+B|51.38959|9.76542|Spangenberg|
+C|51.31255|9.67077|Grimm-Café|
+C|51.33059|9.61561|Formula 1|
+F|51.31036|9.66743|Friedhof Nieste|
+F|51.32021|9.64620||
+F|51.32237|9.66169|Friedhof Escherode|
+F|51.33248|9.78930|Friedhof Kleinalmerode|
+F|51.33372|9.62276|Friedhof Uschlag|
+F|51.34413|9.78195|Friedhof Hubenrode|
+F|51.34451|9.66370||
+F|51.34574|9.62508|Friedhof Benterode|
+F|51.35060|9.63688|Friedhof Sichelnstein|
+F|51.36694|9.75522|Friedhof Ziegenhagen|
+F|51.37208|9.62457|Friedhof Lutterberg|
+F|51.38019|9.79116|Friedhof Blickershausen|
+F|51.38570|9.74655|Friedhof Oberode|
+F|51.39077|9.76538|Friedhof Hedemünden|
+F|51.39872|9.71615|Friedhof Laubach|
+M|51.31245|9.67044|Edeka Hartung|Mo-Sa 07:00-20:00
+M|51.33011|9.61596|Nahkauf|Mo-Sa 07:00-20:00, Su 09:00-12:00
+M|51.37087|9.63289|Autohof Rastland Lutterberg|24/7
+T|51.30883|9.64305||
+T|51.32707|9.67327||
+T|51.32923|9.67845||
+T|51.34940|9.60646||24/7
+T|51.35962|9.60826||
+T|51.37093|9.63285||
+T|51.39458|9.77722||
+T|51.39585|9.77974||
+T|51.39663|9.66915||

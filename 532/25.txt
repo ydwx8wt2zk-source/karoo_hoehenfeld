@@ -1,0 +1,13 @@
+B|53.29573|5.06832|Bakkerij Westers|Mo,Tu,Th-Sa 08:00-12:15,13:30-17:00
+C|53.29584|5.06867|Bruintje beer 2.0|We-Sa 16:00-22:00
+C|53.29592|5.06913|IJssalon MIN12|Mar: Sa-Su 14:00-20:00; Apr-Aug: Mo-Su 12:00-22:00; Sep-Oct: Fr-Su 14:00-20:00; Nov-Feb: Fr-Su 14:00-20:00 "tijdens vakanties en filmweekenden"
+C|53.29643|5.07308|Poffertjeshuis "De Lickebaert"|10:00-19:00
+F|53.29607|5.06556|Algemene begraafplaats Vlieland|
+M|53.29570|5.06770|Poiesz|Mo-Sa 08:00-18:00; Su 08:00-17:00
+M|53.29622|5.07144|SPAR|Mo-Th 08:00-20:00; Fr-Sa 08:00-21:00; Su 08:00-18:00
+M|53.29656|5.09128|Vlie - Biologische Winkel|Sep-Jun PH,Mo-Su 08:00-18:00; Jul-Aug PH,Mo-Su 08:00-20:00
+T|53.28397|5.02902||
+T|53.29624|5.07494||
+T|53.29650|5.09137||
+W|53.29433|5.06152||
+W|53.29653|5.07516|Waterpunt VVV Vlieland|

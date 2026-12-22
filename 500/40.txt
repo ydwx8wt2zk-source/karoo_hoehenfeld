@@ -1,0 +1,152 @@
+B|50.00105|8.13274|Bäckerei Lüning|Mo-Sa 06:00-17:00; Su,PH 07:00-11:00
+B|50.00166|8.13263|Markt-Bäckerei|Mo-Su 08:00-21:00; Su,PH off
+B|50.00837|8.03769|Bäckerei Faust|Mo-Sa 07:00-20:00
+B|50.00879|8.03892|Bäcker Dries|Mo-Sa 07:00-20:00
+B|50.01439|8.05760|Bäckerei Faust|Mo-Fr 06:30-13:00,15:00-18:00; Sa 07:00-13:00; Su 08:00-11:00
+B|50.02314|8.09270|Bäckerei Dries|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su 07:30-11:00
+B|50.02339|8.16957|Bäckerei Mario P. Berg|Mo-Fr 06:00-18:30; Sa 06:00-13:00; Su 07:00-13:00
+B|50.02391|8.17288|Werner's Backstube|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-12:00
+B|50.02480|8.11648|Backhaus Schröer|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su,PH 07:00-17:00
+B|50.02558|8.11137|Bäckerei Faust|Mo-Fr 07:00-20:00; Sa 07:00-18:00; Su 08:00-11:00
+B|50.02583|8.17238|Pankratius Bäckerei|
+B|50.02606|8.11580|Bäckerei Dries|Mo-Sa 08:00-21:00
+B|50.02649|8.11866|Backhaus Schröer|Mo-Fr 06:00-18:00; Sa 07:00-13:00; Su 07:00-11:00
+B|50.02748|8.03346|Backhaus Laquai|Mo-Fr 06:30-12:30, 14:30-18:00; Sa 06:30-12:30; Su 08:00-11:00
+B|50.03545|8.16055|Schröer Backhaus|
+B|50.03963|8.08125|Backhaus Schröer|Mo-Fr 06:00-19:00;Sa 06:00-18:00;Su,PH 07:00-12:00
+B|50.04450|8.19897|Backhaus Dries|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su 07:00-11:00
+B|50.04460|8.19785|Backhaus Schröer|Mo-Fr 05:30-18:00; Sa 05:30-13:00; Su 07:00-12:00
+B|50.04483|8.19083|Backhaus Schröer|Mo-Fr 06:00-18:30; Sa, Su 06:00-16:00
+B|50.05911|8.19643|Backhaus Schröer|Mo-Fr 06:00-19:00; Sa 06:00-18:00; Su 07:00-12:00
+B|50.06072|8.11007|Backhaus Schröer|Jan-Dec PH,Mo-Su 08:00-18:00
+B|50.06449|8.15437|Schröer|Mo-Fr 06:00-17:30; Sa 06:00-13:00; Su 07:00-12:00
+B|50.06858|8.19400|Bäcker Dries|Mo-Sa 07:00-21:00
+B|50.07139|8.19745|Dotzheimer Bäckerei|
+B|50.07377|8.19491|Werner's Backstube|
+B|50.08715|8.19042|Backhaus Schröer|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-12:00
+B|50.09294|8.19971|Dotzheimer Bäckerei|
+C|50.00178|8.01518|de Stalter|We-Fr 08:00-12:00, 15:00-18:00; Sa 08:00-12:00; PH off
+C|50.00235|8.10913|Segafredo|24/7
+C|50.00436|8.03102|Hotel Schwan|Fr,Sa,Su,PH 14:00-18:00
+C|50.00501|8.03024|Eiscafé Al Borgo|
+C|50.00635|8.03086|Atelier Cafe|Mo-Fr 06:00-18:00; Sa-Su 07:00-13:00
+C|50.01764|8.15779|Cafeteria Am Waldschwimmbad|
+C|50.02171|8.17012|Kugel Glück|
+C|50.02510|8.11920|Quartier Eltville|We,Th 14:00-22:00; Fr-Su 10:00-22:00; Mo,Tu off
+C|50.02530|8.11999|Glockenhof|Mo,Th-Su 09:00-18:00
+C|50.02538|8.11843|Eiscafé Candiago|
+C|50.02541|8.11885|Gelateria Palazzo|Mo-Sa 11:00-22:30; Su,PH 11:00-22:00
+C|50.02554|8.11954|Bäcker Dries|Mo-Fr 06:30-18:30; Sa 06:30-18:00; Su 07:30-17:00
+C|50.02560|8.11972|Bistro|
+C|50.02604|8.11908|Eiscafe Venezia|
+C|50.02613|8.11887|Café federleicht|Tu-Sa 09:00-18:00; Su 10:00-18:00
+C|50.02614|8.11997|Bistro & Cafe "Das Spritzenhaus"|Tu-Su 10:00-18:00
+C|50.03391|8.15930|Kränzchen|Mo-We off; Th-Sa 14:00-17:30; Su,PH 13:00-18:00
+C|50.03478|8.06322|Landcafe Wacholderhof|Sa 12:00-20:00; Su, PH 12:00-18:00
+C|50.03531|8.15963|Ital. Eiscafé Pino|
+C|50.03896|8.06286|Haus 8 - KuZ Eichberg|
+C|50.04088|8.08366|Cafe-Bistro Ginkgogarten|Th-Su 10:00-18:00
+C|50.04190|8.19333|Tillys Café Walz - Café-Garten|
+C|50.04206|8.19471|Cafémobil "Unser Lieblingsplatz"|Tu-Fr 15:00-18:00
+C|50.04233|8.19869|Ital Eis Venezia|
+C|50.04244|8.19717|Café Rheinlust|off
+C|50.04260|8.19986|Eiscafé Rheinblick|Mo-Tu,Th-Su,PH 11:00-18:00; We off
+C|50.04461|8.19807|Eiscafe Venezia|Mo-Th 10:00-20:00, Fr-Su 10:00-21:30
+C|50.06272|8.15434|Festa del Caffè|Tu-Sa 14:00-18:00; Su,PH 13:00-18:00
+C|50.07355|8.19457||
+C|50.09299|8.09934|Der kleine Kuchenladen|We-Fr 14:00-17:00; Sa-Su 13:00-17:00
+F|50.00272|8.01245|Friedhof Mittelheim|
+F|50.00652|8.02597|Friedhof Oestrich|
+F|50.01509|8.05685|Alter Friedhof|
+F|50.01953|8.19918|Waldfriedhof|
+F|50.02028|8.09188|Friedhof Erbach|
+F|50.02366|8.05005|Neuer Friedhof|
+F|50.02456|8.03267|Friedhof Hallgarten|
+F|50.02489|8.16704|Friedhof Budenheim|
+F|50.02693|8.01839|Jüdischer Friedhof Oestrich-Winkel|
+F|50.03365|8.11542|Friedhof Eltville|
+F|50.03409|8.11573|Jüdischer Friedhof Eltville|
+F|50.04021|8.07490|Neuer Friedhof|
+F|50.04081|8.08718|Alter Friedhof|
+F|50.04123|8.13963|Friedhof Oberwalluf|
+F|50.04196|8.16520|Friedhof Niederwalluf|
+F|50.04430|8.16869||
+F|50.04623|8.18313|Friedhof Schierstein|
+F|50.05519|8.11879|Friedhof Martinsthal|
+F|50.06031|8.15502|Friedhof Frauenstein|
+F|50.06097|8.11202|Alter Friedhof|
+F|50.06785|8.10703|Neuer Friedhof|
+F|50.07570|8.12917|Terra Levis - Wiesbadener Bestattungswald|
+F|50.07609|8.18250|Waldfriedhof Dotzheim|24/7
+F|50.08630|8.05175|Friedhof Hausen vor der Höhe|
+F|50.08963|8.12930|Friedhof Georgenborn|
+F|50.09130|8.01424|Aufgelassenes Friedhofsgelände|
+F|50.09356|8.00852|Friedhof Obergladbach|
+F|50.09645|8.19800|Alter Friedhof|
+F|50.09745|8.08842||
+M|50.00097|8.13179|Aldi|Mo-Sa 08:00-20:00; Su,PH off
+M|50.00187|8.13263|EDEKA Leist & Steiner|Mo-Sa 08:00-21:00; Su,PH off
+M|50.00632|8.03423|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|50.00830|8.03771|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|50.00887|8.03889|REWE|Mo-Sa 07:00-22:00; PH off
+M|50.02312|8.16910|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.02322|8.09298|Nahkauf|Mo-Sa 07:00-21:00; PH off
+M|50.02408|8.17306|Hanifi Markt „OrientalischeLebensmittel“|
+M|50.02522|8.17393|REWE|Mo-Sa 07:00-22:00
+M|50.02534|8.11145|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|50.02587|8.11897|"Kostbar" Feinkost in Eltville|Mo-Fr 09:00-18:30; Sa 09:00-15:00; PH off
+M|50.02621|8.11567|REWE|Mo-Sa 08:00-22:00; PH off
+M|50.02627|8.11013|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.02838|8.12245|Lidl|Mo-Sa 07:00-21:00
+M|50.02839|8.12527|REWE|Mo-Sa 08:00-20:00
+M|50.03354|8.15777||
+M|50.03956|8.08153|Penny|Mo-Sa 07:30-20:00; PH off
+M|50.04050|8.15740|LandLeben Anna Burkhardt|Mo-Sa 09:00-13:00, Mo-Fr 15:00-18:00
+M|50.04341|8.16691|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|50.04388|8.16047|REWE|Mo-Sa 07:00-22:00
+M|50.04465|8.19905|Tom's DVD-Lädchen und Änderungsschneiderei|Mo-Tu 09:00-13:00,14:30-18:00; We 09:00-15:30; Th-Fr 09:00-13:00,14:30-18:00; Sa 09:00-13:00
+M|50.04515|8.16110|PENNY|Mo-Sa 07:30-20:00
+M|50.05921|8.19621|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.05949|8.11070|Der kleine Laden|Mo,Tu,Th,Fr 08:30-13:00,15:30-19:00; We 08:30-13:00; Sa 08:00 - 13:00
+M|50.06391|8.15386||
+M|50.06611|8.15468||Mo-Fr 08:00-13:00, Sa 07:30-13:00, Su 07:30-10:00, Mo,Tu,Th,Fr 15:00-18:00
+M|50.06886|8.19429|REWE|Mo-Sa 07:00-22:00
+M|50.07074|8.19787|Lidl|Mo-Sa 07:00-22:00
+M|50.07279|8.19501|Nahkauf|Mo-Sa 07:00-21:00
+M|50.07282|8.19429|Netto City|Mo-Sa 07:00-20:00; Su off
+M|50.07282|8.19542|multimarkt|
+M|50.08651|8.12285|Zuhause Markt|Mo-Fr 08:00-13:00,14:30-18:30; Sa 08:00-14:00; Sa[1] 08:00-18:00
+M|50.08783|8.20000|Mix Markt|Mo-Fr 08:00-20:00; Sa 08:00-19:00
+M|50.09183|8.10435|Kaiser|Mo-We 08:30-15:00; Th 08:30-18:00; Fr 08:30-15:00; Sa 08:30-12:30
+T|50.00013|8.01710||
+T|50.00108|8.10982||
+T|50.00244|8.10909||24/7
+T|50.00371|8.02953||
+T|50.01250|8.06391||
+T|50.01968|8.09433||
+T|50.02005|8.09298||
+T|50.02012|8.09572||24/7
+T|50.02451|8.12233||
+T|50.02458|8.11933|Öffentliche Toilette am Entenplatz|
+T|50.02497|8.12271||
+T|50.02544|8.16922||
+T|50.02749|8.12253||24/7
+T|50.02796|8.12399||24/7
+T|50.02942|8.16746||
+T|50.03490|8.16290||
+T|50.03497|8.05260||
+T|50.04083|8.08413||24/7
+T|50.04228|8.19134|Toilette Kinderspielplatz Kleinaustraße|Apr-Oct: 24/7
+T|50.04320|8.19451||
+T|50.04359|8.04703||
+T|50.04372|8.04601||
+T|50.04625|8.18381|Toilette Friedhof Schierstein|24/7
+T|50.04777|8.08166||
+T|50.04913|8.01449||
+T|50.06082|8.15435|Toilette Friedhof Frauenstein|24/7
+T|50.06862|8.18153|Mobile Toilette Kinderspielplatz Froschkönigplatz|Apr-Oct: 24/7
+T|50.07642|8.18356|Toilette Friedhof Dotzheim|24/7
+T|50.07760|8.13092||
+W|50.02559|8.16540||
+W|50.09292|8.09906|Hochzeitsbrunnen|
+W|50.09342|8.09972|Schlangenbrunnen|

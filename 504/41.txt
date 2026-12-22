@@ -1,0 +1,80 @@
+B|50.43196|8.37641|Schäfer Dein Bäcker|Mo-Fr 06:00-18:00; Sa 06:00-17:00
+B|50.43280|8.37260||
+B|50.43951|8.28497|Bäckerei Simon|Mo-Sa 07:00-20:00; Su 07:00-11:00
+B|50.47614|8.24163|Bäckerei Kremer|Fr 07:00-11:00; Sa 06:30-10:30
+B|50.48114|8.28533|Schäfer Dein Bäcker|
+B|50.48239|8.28616|Moos|Mo-Fr 06:30-18:00; Sa 07:00-17:00; Su 07:30-17:00
+B|50.49115|8.25415|Moos|
+B|50.49366|8.24638|Schäfers Backstuben|Mo-Fr 07:00-20:00; Sa 07:00-20:00
+C|50.40023|8.24932|Bahnhof Aumenau|Th,Su 14:00-18:00; Fr,Sa 14:00-22:00; May 15-Oct 15 Mo-We 14:00-18:00
+C|50.40254|8.25176|Die Eismanufaktur|
+C|50.43223|8.37217|Die Eisheiligen|
+C|50.48419|8.26273|Schloßcafe|
+C|50.48491|8.26071|Wolkencafé|
+C|50.48503|8.26150|Café Altes aRthaus|Mo,Tu,We,Fr,Sa 12:00-22:00; Su 10:00-22:00; Th off
+C|50.48558|8.26013|Eiscafé am Schloss|
+C|50.48564|8.25939|Eiscafé Venezia|
+C|50.49293|8.38111|MaMi's Eiswagen|Mo 12:00-15:00; Tu-Th 12:00-15:00,17:00-20:00; Fr 15:00-20:00; Su 14:00-18:00; PH off
+F|50.40304|8.34198||
+F|50.40673|8.25215|Friedhof Aumenau|
+F|50.40750|8.36231|Friedhof Rohnstadt|
+F|50.40829|8.20190|Friedhof Arfurt|
+F|50.41421|8.30607|Friedhof Blessenbach|
+F|50.41730|8.27958|Friedhof Elkerhausen|
+F|50.41842|8.22791|Friedhof Seelbach|
+F|50.42097|8.39703|Gedenkfriedhof für die Opfer der NS-Euthanasie|
+F|50.42116|8.39850|Soldatenfriedhof Weilmünster|
+F|50.42377|8.33290|Waldfriedhof|
+F|50.42826|8.25536|Friedhof Fürfurt|
+F|50.43164|8.36809|Friedhof Weilmünster|
+F|50.43337|8.32752|Friedhof Aulenhausen|
+F|50.43697|8.24239|Friedhof Falkenbach|
+F|50.43931|8.28908|Friedhof Weinbach|
+F|50.44421|8.22750|Friedhof Wirbelau|
+F|50.44527|8.36741|Friedhof Lützendorf|
+F|50.44687|8.25857||
+F|50.44927|8.25653|Friedhof Gräveneck|
+F|50.44952|8.35366|Friedhof Ernsthausen|
+F|50.45255|8.29535|Friedhof Freienfels|
+F|50.45835|8.32086|Friedhof Essershausen|
+F|50.46113|8.31035|Friedhof Edelsberg|
+F|50.46706|8.35835|Friedhof Laimbach|
+F|50.47182|8.30397|Friedhof Kubach|
+F|50.47431|8.23971|Friedhof Kirschhofen|
+F|50.47866|8.24335|Friedhof Odersbach|
+F|50.48002|8.35752|Friedhof Bermbach|
+F|50.48117|8.26272||
+F|50.48308|8.20852|Friedhof Hasselbach|
+F|50.48372|8.27347|Friedhof Weilburg|
+F|50.48977|8.37664|Jüdischer Friedhof Pilippstein|
+F|50.49088|8.37642|Friedhof Philippstein|
+F|50.49750|8.32875|Friedhof Hirschhausen|
+F|50.49790|8.27260||
+M|50.40312|8.25324|Gutkauf|
+M|50.43030|8.37662|REWE Özdemir|Mo-Sa 07:00-22:00
+M|50.43241|8.37701|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.43293|8.37652|Penny|Mo-Sa 07:30-20:00
+M|50.43946|8.28468|Nahkauf|Mo-Sa 07:00-20:00
+M|50.47825|8.28795|Lidl|Mo-Sa 07:00-21:00
+M|50.47984|8.29286|REWE|Mo-Sa 07:00-22:00
+M|50.48123|8.29581|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.48375|8.26063|Weltladen Weilburg|
+M|50.49148|8.25412|HERKULES Ecenter|Mo-Sa 08:00-21:00
+M|50.49385|8.24657|Rewe|Mo-Sa 07:00-22:00
+T|50.43390|8.37506||
+T|50.46836|8.30245||
+T|50.46838|8.39367||
+T|50.47579|8.23821||
+T|50.48339|8.33091||
+T|50.48375|8.26061||
+T|50.48498|8.26151||
+T|50.48539|8.26545||
+T|50.48576|8.26193||
+T|50.48834|8.32883||
+T|50.49114|8.25406||
+T|50.49161|8.24811||
+T|50.49532|8.27123||
+W|50.43388|8.37288||
+W|50.45589|8.29866||
+W|50.46169|8.23463|Hexenborn|
+W|50.46541|8.20174||

@@ -1,0 +1,34 @@
+B|50.51217|9.37719|Nösbertser Bauernbrot|
+C|50.51088|9.22711|Cafe Baumhaus|
+C|50.51658|9.31174|Café Vogelsbergklinik|
+C|50.53641|9.39468|Cafe-Mühle|
+C|50.55948|9.34647|Eiscafé Venezia|
+C|50.56283|9.34864|Bäckerei Lind|Mo-Fr 05:00-18:00; Sa 06:00-13:00; Su,PH 07:30-11:00
+C|50.56880|9.34400|Café-Bistro in der VulkanTherme|Mo 14:00-20:00; Tu,Th 09:00-20:00; We,Fr 09:00-22:00; Sa,Su,PH 09:00-18:00
+C|50.57946|9.36246|Café Rosenbahnhof|Sa,Su,PH 12:00-18:00
+F|50.51158|9.21355|Friedhof Breungeshain|
+F|50.51943|9.36779|Friedhof Nösberts-Weidmoos|
+F|50.52187|9.37499||
+F|50.52522|9.33306|Friedhof Ilbeshausen|
+F|50.52699|9.33291|Totenhof|
+F|50.53745|9.39078|Friedhof Altenschlirf|
+F|50.53823|9.30097|Friedhof Lanzenhain|
+F|50.54610|9.31616||
+F|50.56425|9.34441|Friedhof Herbstein|
+F|50.56831|9.24389|Friedhof Rebgeshain|
+F|50.57197|9.27769|Friedhof Eichelhain|
+F|50.57233|9.34373||
+F|50.57325|9.29696|Friedhof Eichenrod|
+F|50.57882|9.39041|Friedhof Rixfeld|
+F|50.58363|9.28873|Friedhof Hörgenau|
+F|50.58504|9.26797|Friedhof Engelrod|
+F|50.58650|9.30837|Friedhof Hopfmannsfeld|
+F|50.59931|9.38703|Friedhof Schloss Eisenbach|
+M|50.55606|9.35247|EDEKA|Mo-Sa 07:00-20:00
+M|50.56680|9.34745|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+T|50.51022|9.22565||
+T|50.51639|9.24193||
+T|50.51936|9.31727||
+T|50.56158|9.34704||
+W|50.52492|9.33336||
+W|50.56420|9.34519||

@@ -1,0 +1,52 @@
+B|53.10596|6.87782|Bakker Bart|
+B|53.11196|6.88564|Bakker Meijer|Mo-Fr 08:00-18:00;Sa 08:00-17:00
+B|53.16155|6.86329|Bakkerij Riedstra|Tu-Fr 08:00-17:30; Sa 08:00-16:00
+B|53.17663|6.96975|Bakker Prins|Tu-Fr 08:00-18:00; Sa 08:00-16:00; PH off
+C|53.10463|6.86864|Sportcafé Sportplein|
+C|53.10496|6.87824|croissanterie By Kielman|
+C|53.10588|6.87842|AB coffee|
+C|53.10646|6.87819|Croissanterie Jolie|
+C|53.10749|6.87673|Grand Café vanBeresteyn|
+C|53.11123|6.88532|Harry's Lunchroom|Tu 10:00-19:00; We-Sa 10:00-20:00; Su 15:30-19:00
+C|53.13628|6.84826|Paviljoen|
+C|53.13824|6.93868|Rustpunt het Taphuisje|
+C|53.14323|6.98437|Tuin van Labyrint|Mo-Tu 12:00-17:00; We-Fr 10:00-17:00; Sa-Su 11:00-17:00
+C|53.15004|6.98664|Rustpunt B&B/Rustpunt GArSTVRIJ|
+C|53.16527|6.97966|Geiser-Inn|
+C|53.19246|6.99896|Koetshuys|
+F|53.10104|6.99227||
+F|53.10418|6.87483|Algemene Begraafplaats|
+F|53.10891|6.85788|Begraafplaats Buitenwoelhof|
+F|53.13578|6.87166||
+F|53.13583|6.85497||
+F|53.13588|6.85422|Algemene Begraafplaats Luppenhof|
+F|53.13590|6.85429||
+F|53.13641|6.87142|Begraafplaats de Venne|
+F|53.14011|6.93245||
+F|53.14148|6.98221||
+F|53.16537|6.80425|Begraafplaats Sappemeer Oost|
+F|53.17059|6.86037||
+F|53.17445|6.85992|Algemene Begraafplaats Vredehof|
+F|53.17474|6.96226|Begraafplaats Scheemda|
+F|53.17864|6.85059|Joodse Begraafplaats|
+F|53.18091|6.96889||
+M|53.10556|6.87310|Lidl|Mo-Sa 07:00-21:00; Su 09:00-18:00
+M|53.10577|6.87429|Poiesz|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00; Su 09:00-18:00
+M|53.10579|6.88006|Budget Food|Mo-We,Fr-Sa 09:00-18:00; Th 09:00-21:00; Su 12:00-17:00
+M|53.10597|6.87582|MultiPazar|
+M|53.11081|6.88523|ALDI|Mo,Tu,We,Th,Fr,Sa 08:00-20:00; Su 10:00-18:00
+M|53.11190|6.88487|Albert Heijn|Mo,Tu,We,Th,Fr,Sa,Su 08:00-22:00
+M|53.13426|6.87454|PLUS|
+M|53.16141|6.86335|Poiesz|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00; Su 10:00-18:00
+M|53.16956|6.86055|ALDI|Mo,Tu,We,Th,Fr,Sa 08:00-20:00; Su 10:00-18:00
+M|53.17519|6.97260|ALDI|Mo,Tu,We,Th,Fr,Sa 08:00-20:00; Su 12:00-18:00
+M|53.17609|6.96914|Jumbo|Mo,Tu,We,Sa 08:00-20:00; Th,Fr 08:00-21:00; Su 12:00-18:00
+M|53.18099|6.93224|Shell Select|Mo-Fr 06:00-23:00; Sa 07:00-23:00; Su 08:00-23:00
+M|53.18200|6.93296|Bread Coffee Stop|
+M|53.18894|6.98181|Tony's Coffee & More|Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 09:00-21:00
+M|53.19479|6.87451|SPAR Kroon|Mo-Sa 07:00-20:00; 09:00-18:00
+T|53.10694|6.87857||
+T|53.18105|6.93225||06:30-20:30
+W|53.10443|6.88544|Watertappunt OV Hub Veendam|
+W|53.10633|6.87585||
+W|53.16558|6.97832||

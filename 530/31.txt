@@ -1,0 +1,40 @@
+B|53.05563|6.20146|Bakkerij van der Molen|Tu-Fr 08:00-12:15,13:15-18:00; Sa 08:00-16:00
+C|53.00290|6.32804|Rustpunt de Geitenmeijerij|
+C|53.00396|6.22414|Rustpunt de Cuynder|
+C|53.03589|6.30560|Rustpunt Boerderijwinkel Jansma Haule|
+C|53.03993|6.39085|Koffielust|
+C|53.03994|6.39068|Rustpunt Deco-loge Cadeau & Wafel|
+C|53.04543|6.20506|Rustpunt Klein Groningen|
+C|53.05712|6.28133|De Herberg|
+C|53.06238|6.26834|Rustpunt Berkepôle|
+C|53.06522|6.33316|Dolly Dimple|
+C|53.06776|6.37859|Het Theepalet|
+C|53.08136|6.26499|Lunchroom Dúndelle|
+C|53.08324|6.25115|Koetshuis|We-Su 10:00-17:00
+C|53.08413|6.34430|Rustpunt B&B Gastvrij onthaal|
+C|53.09227|6.23185|Theeschenkerij Bellefleur|
+C|53.09318|6.31373|Rustpunt Natuurvriendenhuis Allardsoog|
+C|53.09377|6.23423|Rustpunt De Sieghorst recreatiebedrijf|
+F|53.01705|6.23335||
+F|53.02005|6.24344||
+F|53.03787|6.31433||
+F|53.05270|6.31894|Fam. Kok|
+F|53.06175|6.33410|Begraafplaats Eikenhof|
+F|53.06289|6.22076||
+F|53.07404|6.38769|Gemeentelijke Begraafplaats Een|
+F|53.07692|6.24961||
+F|53.08941|6.21511|Begraafplaats Siegerswoude|
+M|53.01780|6.23584|Poiesz|Mo-Th 08:00-19:00; Fr 08:00-20:00; Sa 08:00-18:00
+M|53.05871|6.20596|De Buurtsuper|Mo-Fr 08:00-19:00; Sa 08:00-18:00
+M|53.06864|6.33104|Poiesz|Mo-We,Sa 08:00-20:00; Th,Fr 08:00-21:00; Su 09:00-18:00
+M|53.08051|6.25504|Poiesz|Mo-Th,Sa 08:00-20:00; Th-Fr 08:00-21:00; Su 09:00-18:00
+T|53.00232|6.37127||
+T|53.07531|6.25030||
+T|53.07680|6.25661||
+T|53.07739|6.25361||
+T|53.07859|6.25434||
+T|53.08255|6.24642||
+T|53.08467|6.24916||
+T|53.09879|6.36890||
+W|53.04027|6.38950||
+W|53.08040|6.25665||

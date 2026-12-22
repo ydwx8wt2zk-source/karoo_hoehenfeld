@@ -1,0 +1,41 @@
+B|53.23801|6.62372|Bakkerij Teun Meindertsma|Mo-Fr 08:30-17:30; Sa 08:00-17:00
+B|53.27534|6.69157|Henk Post|
+C|53.21266|6.70060|Ons Hertenkamp|Mo-Fr 10:00-16:00
+C|53.21766|6.60092|Brasserie Bestek|
+C|53.21786|6.78589|Rustpunt Slochteren|
+C|53.23487|6.71150|De IJzeren Klap|
+C|53.26923|6.66682|Rustpunt Bovenrijge|
+C|53.28238|6.62492|Rustpunt de Rode Kapschuur|
+C|53.29051|6.76427|Rustpunt Kop d'r veur|
+F|53.20904|6.64810||
+F|53.21002|6.70541|Begraafplaats Harkstede|
+F|53.21350|6.69424||
+F|53.22256|6.63722||
+F|53.24328|6.62518||
+F|53.24431|6.62799||
+F|53.24777|6.64683||
+F|53.26783|6.64979|Kloosterkerk|
+F|53.26801|6.68756|Begraafpark Ten Boer|
+F|53.27065|6.72995||
+F|53.27072|6.72709|Begraafplaats Woltersum|
+F|53.27167|6.65477|Begraafplaats Thesinge|
+F|53.27740|6.69398||
+F|53.28133|6.78796||
+F|53.28718|6.74826||
+F|53.29128|6.74358|Begraafplaats Ten Post|
+F|53.29631|6.60131|Algemene Begraafplaats Bedum|
+F|53.29643|6.65863|Begraafplaats Sint Annen|
+F|53.29680|6.60192|Gemeentelijke begraafplaats|
+M|53.21352|6.69936|PLUS Van der Luit|Mo-Sa 08:00-20:00; Su 12:00-17:00
+M|53.23101|6.61912|OK Shop|Mo-Fr 06:00-23:00; Sa 08:00-23:00; Su 09:00-23:00
+M|53.23103|6.61803|Lidl|Mo-Sa 08:00-21:00; Su 12:00-20:00
+M|53.23112|6.61850|Albert Heijn|Mo,Tu,We,Th,Fr,Sa 08:00-21:00; Su 12:00-18:00
+M|53.23214|6.65264|Jumbo|Mo,Tu,We,Th,Fr,Sa 08:00-21:00; Su 12:00-19:00
+M|53.23796|6.62429|PLUS|Mo-We 08:00-20:00; Th,Fr 08:00-21:00; Sa 08:00-20:00; Su 12:00-18:00
+M|53.23828|6.62393|ALDI|Su 12:00-18:00; Mo-Sa 08:00-20:00
+M|53.24869|6.60183|ALDI|Mo,Tu,We,Th,Fr,Sa 08:00-20:00; Su 12:00-18:00
+M|53.27677|6.69737|PLUS Alma|Mo-Sa 08:00-20:00; Su 12:00-18:00
+W|53.23556|6.60616||
+W|53.24138|6.60185|Watertappunt Kardinge Koerspad|
+W|53.27354|6.69874|Watertappunt OV Hub Ten Boer|
+W|53.29625|6.60995|Watertappunt Cruyff Court Bedum|

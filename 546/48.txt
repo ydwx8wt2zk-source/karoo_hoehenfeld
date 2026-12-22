@@ -1,0 +1,34 @@
+B|54.63371|9.77534|Thaysen|Mo-Sa 08:00-18:00; PH,Su off
+B|54.63497|9.77270|Thaysen|Mo-Sa 07:00-19:00; Su 07:00-18:00
+B|54.63558|9.77109|Günther|Mo-Sa 06:00-18:00; Su 07:30-17:00; PH off
+B|54.63593|9.77848|Bäckerei Ebsen|Mo,Tu,Th,Fr 05:00-17:00; We 05:00-13:00, Sa 05:00-12:00; Su 07:00-11:00; PH off
+B|54.64013|9.68871|Bäckerei Hecker|Tu-Sa 06:00-12:00
+C|54.63497|9.77255|Die Insel|Mo-Sa 07:00-19:00; Su 07:00-18:00
+C|54.63521|9.77576|Woody's Bistro und Café|off "Vorübergehnd geschlossen"
+C|54.63531|9.77475|Bäckerei Café Hecker|Mo-Fr 08:00-18:00; Sa 07:00-13:00; Su,PH off
+C|54.63549|9.77278|Eis-Café Venezia|PH,Th-Tu 10:00-19:00; We off
+C|54.63667|9.77153|Ebsen's Kaffeehaus|We-Su 06:30-17:00
+C|54.69247|9.60052|Eisparadies Lemke|Mo-Sa 14:00-20:00; Su,PH 13:00-20:00
+F|54.61136|9.70084||
+F|54.63020|9.70029||
+F|54.63103|9.63724||
+F|54.63503|9.78258||
+F|54.63519|9.78026|Friedhof Süderbrarup|
+F|54.64591|9.64529||
+F|54.64755|9.72135||
+F|54.65662|9.76770||
+F|54.69025|9.60232||
+M|54.60084|9.74600|Hurtig Markt|24/7 "nach Anmeldung"
+M|54.63338|9.77541|EDEKA Niemeyer|Mo-Fr 08:00-20:00; Sa 07:30-20:00; PH,Su off
+M|54.63398|9.77523|Aldi|Mo-Sa 08:00-20:00
+M|54.63467|9.77302|REWE Rieger|Mo-Sa 07:00-22:00; Su,PH closed
+M|54.63570|9.77002|Lidl|Mo-Sa 08:00-21:00; Su,PH off
+M|54.63702|9.78198|Ringelblume|Mo-Fr 09:00-18:00; Sa 08:00-14:00; PH,Su off
+M|54.67542|9.71451|Tante Enso|Mo,Fr 08:00-12:00,15:00-18:00; Tu,Th,Sa 08:00-12:00
+M|54.69127|9.60693|Penny Satrup|Mo-Sa 07:00-21:00; Su,PH off
+T|54.63132|9.63629||
+T|54.63488|9.78003||
+T|54.63619|9.77217||
+T|54.63697|9.77971||"nicht ständig geöffnet, Öffnungszeiten unbekannt"
+T|54.64544|9.64468||
+T|54.64781|9.72178||

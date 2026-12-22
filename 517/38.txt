@@ -1,0 +1,52 @@
+B|51.73118|7.60037|Bäckerei Röwekamp|Mo-Fr 05:30-18:00; Sa 05:30-17:00; Su 07:30-12:00,14:30-17:00
+B|51.73978|7.66206|Bäckerei Röwekamp|Mo-Fr 06:00-18:00; Sa 06:00-12:30; Su 08:00-12:00,14:30-17:00
+B|51.74481|7.66223|Geiping|
+B|51.78883|7.61867|Geiping|
+B|51.78970|7.61706|Essmanns Backstube|Mo-Sa 07:00-20:30; Su 07:00-15:00
+B|51.78975|7.61833|Lüningmeyer|Mo-Fr 07:00-17:00; Sa 07:00-13:00; Su 08:00-16:00
+B|51.79121|7.62181|Lüningmeyer|Mo-Fr 06:00-12:30,14:30-18:00; Sa 06:00-12:30; Su 08:00-11:00
+B|51.79518|7.74426|Zimmermeier|Mo-Fr 06:00-12:30,14:30-18:00; Sa 06:00-13:00; Su 08:00-11:00
+B|51.79934|7.74519|Lüningmeyer|Mo-Sa 07:00-20:00; Su 08:00-11:00
+C|51.73956|7.66213|Il Gelato|
+C|51.75706|7.75969|Bauerncafé May|
+C|51.75885|7.63002|Milchpause|Mo-Su 10:00-20:00
+C|51.77411|7.64074|Coffee Fellows|Mo-Su 06:30-21:00
+C|51.78917|7.61855|Eiscafé Martini|
+C|51.79748|7.74181|Eishaus|Mo off; Tu-Fr 12:00-21:00; Sa,Su 11:00-21:00
+C|51.79835|7.74002|Eiscafe Valcellina|Mo-Su 12:00-20:00
+C|51.79865|7.74042|Schlossbistro|Mo,We-Fr 17:00+; Sa,Su 13:00+; Tu off
+F|51.70099|7.69047||
+F|51.70221|7.74530|Kommunaler Zentralfriedhof Bockum-Hövel|
+F|51.70504|7.75909|Kommunaler Friedhof Hövel|
+F|51.73686|7.66566|Friedhof Herbern|
+F|51.74523|7.66684|Jüdischer Friedhof|
+F|51.75892|7.79803|Friedhof Walstedde|
+F|51.78797|7.61457|Friedhof Ascheberg|
+F|51.79218|7.75022|Jüdischer Friedhof|
+F|51.79260|7.74232|Friedhof Drensteinfurt|
+M|51.70219|7.75692|Penny Bockum-Hövel|Mo-Sa 07:00-22:00
+M|51.70225|7.79985|Kaufland|Mo-Sa 07:00-22:00
+M|51.70350|7.75798|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|51.73792|7.66279|EDEKA|Mo-Sa 07:30-20:00
+M|51.74527|7.66182|ALDI Nord|Mo-Sa 07:00-20:00
+M|51.75849|7.78961|K+K|Mo-Sa 08:00-21:00; Su,PH off
+M|51.76448|7.79656|Frische- und Getränkemarkt Bernhard Remmert|Mo-Fr 08:00-12:30,14:30-18:00; Sa 08:00-12:30
+M|51.78996|7.61688|HIT|Mo-Sa 07:00-21:00
+M|51.79008|7.61519|ALDI Nord|Mo-Sa 07:00-21:00
+M|51.79097|7.61774|Bonkhoffs Smart-Store|Mo-Su 06:00-22:00
+M|51.79129|7.62352|Rewe|Mo-Sa 07:00-20:00
+M|51.79246|7.62854|Westfalen|
+M|51.79398|7.74675|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.79710|7.73194|K+K Verbrauchermarkt: Drensteinfurt|Mo-Sa 07:00-21:00
+M|51.79728|7.74308|Pennetta|
+M|51.79766|7.73178|Aldi|Mo-Sa 07:00-21:00
+M|51.79781|7.73990|Bioinsel Stewwert|Mo,Th 09:00-18:30; Tu,We,Fr 09:00-12:30,15:00-18:30; Sa 08:00-12:30
+M|51.79867|7.74576|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|51.79930|7.74544|REWE|Mo-Sa 08:00-21:00; Su,PH off
+T|51.73731|7.66509||
+T|51.77383|7.63907||
+T|51.77426|7.64054||Mo-Su 21:30-06:30
+T|51.79197|7.74259||
+W|51.74063|7.66275||
+W|51.78945|7.61710|Eschenplatz-Brunnen|
+W|51.79682|7.74204||

@@ -1,0 +1,41 @@
+C|51.31057|8.62663|Cafe Pension Waldesruh|Tu-Su 11:30-18:00; Mo off; PH 11:30-18:00
+C|51.33751|8.73561|Bäckerei mit Tante Emma|Mo-Fr 06:30-12:30, Tu-Fr 14:30-18:00, Sa 06:30-12:30
+C|51.36121|8.71839|Zur Seebrücke|
+C|51.36342|8.73121|FACHWERK cafe & bistro|Sa, Su 08:00-19:00, 12:00-18:00
+C|51.36472|8.73426||
+C|51.37345|8.72037|Biker Cafe|
+C|51.37357|8.72167|Café Lago|
+F|51.30142|8.69916||
+F|51.30145|8.69828|Friedhof Eimelrod|
+F|51.30150|8.69868||
+F|51.30966|8.62891|Friedhof Schwalefeld|
+F|51.31091|8.69946|Friedhof Hemmighausen|
+F|51.31152|8.65258|Friedhof Rattlar|
+F|51.31177|8.75129|Friedhof Schweinsbühl|
+F|51.31387|8.73107|Friedhof Deisfeld|
+F|51.32968|8.78751|Friedhof Benkhausen|
+F|51.33220|8.69591|Friedhof Ottlar|
+F|51.33901|8.73268|Friedhof Giebringhausen|
+F|51.34115|8.76539|Friedhof Sudeck|
+F|51.35042|8.69862|Friedhof Stormbruch|
+F|51.35475|8.65622||
+F|51.36002|8.73057|Friedhof Heringhausen|
+F|51.36088|8.77574|Friedhof Rhenegge|
+F|51.37585|8.64495||
+F|51.38539|8.72252|Friedhof Helminghausen|
+F|51.39183|8.67625||
+M|51.35490|8.65800|Der Dorfladen|
+M|51.36345|8.72745|SeaStore|24/7
+T|51.30471|8.69718||
+T|51.35049|8.68094||
+T|51.35983|8.77254||
+T|51.36160|8.71883||
+T|51.36355|8.73179||
+T|51.36359|8.72896||
+T|51.36361|8.72554||
+T|51.37197|8.73595||
+T|51.37240|8.71023||
+T|51.38299|8.73094||
+W|51.31074|8.74707|Trinkwasserstelle Schweinsbühl|
+W|51.31770|8.73330|Trinkwasserstelle Deisfeld|
+W|51.37290|8.74294|Quelle im Florenbicker Tal|

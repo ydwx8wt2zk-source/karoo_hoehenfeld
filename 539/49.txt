@@ -1,0 +1,45 @@
+B|53.90783|9.88384|Bäckerei Andresen|Mo-Fr 05:30-20:00; Sa 06:00-20:00; Su,PH 07:00-11:00
+B|53.91620|9.88996|Bäckerei Andresen|Mo-Sa 07:00-19:00; Su,PH off
+B|53.91975|9.88136|Arko|Mo-Fr 09:00-18:00; Sa 09:00-13:00
+B|53.92134|9.88427|Wittorf|
+B|53.92151|9.87882|Tackmann's Café|Mo-Fr 06:15-18:00; Sa 06:15-13:00; Su 07:30-13:00
+B|53.92178|9.88349|Bäckerei Tackmann|Mo-Fr 07:00-20:00; Sa 07:00-19:00; Su,PH off
+B|53.99033|9.82209|Körner Bäckerei|
+B|53.99034|9.82096||Mo-Fr 06:00-19:00;Sa 06:00-16:00,Su 07:30-11:00
+C|53.90091|9.99296|Hof Ehlers|Mo-Fr 07:30-18:00; Sa 07:30-17:00; Su 08:00-17:00
+C|53.90108|9.82545|Seeterrassen|
+C|53.90358|9.89121|Glücksmarie|We-Su 12:00-22:00; Mo,Tu off
+C|53.90421|9.89406|Theatercafé & Bistro|Mo-Su 09:00-21:00
+C|53.90835|9.88162|Eiscafe Liburna|Apr-Oct: Tu-Su 09:00-21:00; Nov-May: Tu-Su 09:00-18:00
+C|53.91700|9.88388|Cafe Gripp|
+C|53.91813|9.88293|Tackmann Coffee-House am Roland|Mo-Sa 06:15-18:00; Su 07:30-18:00
+C|53.92002|9.88139|Café Tilda|Th-Su 09:00-17:00
+C|53.92052|9.88115|Eiscafé Liburna Centro|Apr-Oct: Tu-Su 09:00-21:00; Nov-May: Tu-Su 09:00-18:00
+C|53.92156|9.87986|Eiscafé Venezia|
+C|53.93677|9.94420|Cafe Radler|
+C|53.95600|9.90416|Café Lieblingsplatz|
+C|53.97387|9.96737|Michely Ihr Bäcker|Mo-Su 06:00-11:00
+F|53.91749|9.87542|Kriegsgräberstätte Bad Bramstedt|
+F|53.91772|9.87543||
+F|53.91959|9.87434||
+F|53.97401|9.97097||
+F|53.99079|9.81234|Friedhof Brokstedt|
+M|53.90763|9.88405|EDEKA Möller|Mo-Sa 07:00-21:00; Su,PH off
+M|53.90832|9.88324|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|53.91208|9.88033|Aldi|Mo-Sa 07:00-21:00; Su,PH off
+M|53.91583|9.88995|famila|Mo-Sa 07:00-21:00; Su,PH off
+M|53.91620|9.88894|Aldi|Mo-Sa 07:00-21:00; Su,PH off
+M|53.91631|9.88261|Esso|
+M|53.92089|9.88237|Anadolu Markt|
+M|53.92151|9.88192|Jet|
+M|53.92175|9.88394|Rewe|Mo-Sa 07:00-22:00; Su,PH off
+M|53.92330|9.88144|Shell|
+M|53.97774|9.96942|EDEKA Frischemarkt Timm|Mo-Fr 06:30-18:00; Sa 06:30-13:00
+M|53.98488|9.84685|Kraut und Knolle|
+M|53.99044|9.82078|EDEKA|Mo-Fr 06:00-19:00; Sa 06:00-16:00
+T|53.91781|9.88333||
+T|53.91870|9.85117||
+T|53.92335|9.94095||
+T|53.94185|9.94644||Mo-Su,PH 00:00+
+W|53.91276|9.88451||
+W|53.91781|9.88331|Murdock|

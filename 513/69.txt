@@ -1,0 +1,13 @@
+B|51.35699|13.97621|Bäckerei Berger|closed
+B|51.38486|13.80473|Landbäckerei Meyer|Tu-Fr 06:00-12:00,14:00-18:00; Sa 06:00-10:00; Mo,Su,PH off
+C|51.33098|13.95719|Eisbar97|
+C|51.33105|13.95723|Mimi's Laden und Café|Tu-Fr 10:00-13:00,15:00-17:00; Sa-Su 14:00-17:00; PH closed
+F|51.33209|13.95927||
+F|51.35405|13.96762|Friedhof Grüngräbchen|
+F|51.36800|13.90589|Friedhof Zeisholz|
+F|51.37823|13.93802||
+F|51.37870|13.80381|Friedhof Heinersdorf|
+F|51.38021|13.94289|Friedhof Cosel|
+F|51.38302|13.97580||
+F|51.38687|13.80783||
+T|51.31774|13.93092||24/7

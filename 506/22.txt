@@ -1,0 +1,112 @@
+B|50.61154|4.45077|Gossiaux|
+B|50.61421|4.44957|L'Artisanale de Max|
+B|50.61450|4.45341|Boulangerie Louise|Mo-Sa 07:30-19:00; Su 07:30-19:00
+B|50.61595|4.50860|Les Douceurs du Ravel|
+B|50.63156|4.45246|Falise|
+B|50.64678|4.56514|Pâtisserie Demaret|
+B|50.64959|4.41759|Ferme du Hameau du Roy|
+B|50.64962|4.41774|La Ferme du Hameau du Roy|
+B|50.65423|4.56293|Le pain d'Antan|
+B|50.65994|4.42851||
+B|50.66098|4.56392|L'Epi fin|Tu, We 06:00-13:45; Th 07:30-18:00; Fr-Su 06:00-13:45
+B|50.66415|4.56782|Boulangerie Patisserie Laurent Dumont|Mo-Sa 07:00-19:00; Su 07:00-13:00
+B|50.68358|4.53704|Ma Patisserie|
+B|50.68595|4.48387|Pologie|
+B|50.69393|4.57439|Jean de Backer|
+B|50.69485|4.57561|Mohimont|
+C|50.61109|4.45057|Le Comptoirs des Artisans Glaciers|
+C|50.64956|4.56378|Delitraiteur|
+C|50.66026|4.42907|Le Gros Vélo|
+C|50.66651|4.56886|Bouquinerie du Pub|Th 14:00-22:00; Fr 09:00-18:30; Sa 13:00-18:30
+C|50.66685|4.57058|Carette|Mo 14:00-18:30; Tu-Su 13:00-18:30
+C|50.68601|4.40167|Muse coffee&co|Mo-Fr 08:30-16:30; Sa-Su off
+F|50.60724|4.53047||
+F|50.60970|4.43408||
+F|50.61313|4.45904||
+F|50.61906|4.51184||
+F|50.62324|4.55888|Cimetière de Sart-Messire-Guillaume|
+F|50.63592|4.45335||
+F|50.63840|4.55684|Parc cinéraire|
+F|50.63865|4.56070|Cimetière du Centre de Court-Saint-Etienne|Mo-Su 08:00-17:00; Apr 01-Nov 01 08:00-20:00
+F|50.66051|4.51453|Cimetière de Céroux|
+F|50.66060|4.46119||
+F|50.66076|4.43013||
+F|50.66365|4.55814|Cimetière des Coquerées|
+F|50.66636|4.58944|Cimetière de Blocry|
+F|50.66643|4.56303|Cimetière d'Ottignies|
+F|50.67075|4.47558||
+F|50.67424|4.47890||
+F|50.68675|4.56042|Cimetière|
+F|50.69031|4.54241||
+F|50.69045|4.48528|Cimetière de Lasne|
+F|50.69246|4.49994||
+F|50.69452|4.41534|Cimetière Sainte-Anne|Mo-Su 08:30-16:00; Apr 01-Nov 2 08:30-19:00
+F|50.69603|4.46427|Cimetière de Ohain|
+F|50.69789|4.56033|Ancien cimetière de Limal|
+M|50.60375|4.41797|Texas Tabac Shop|
+M|50.60641|4.53492|Louis Delhaize|
+M|50.60752|4.44948|Carrefour Market|Mo 12:30-19:30; Tu-Sa 08:30-19:30, Su 08:30-19:00, PH 08:30-19:00
+M|50.60863|4.45049|Bright Shop|
+M|50.60884|4.44502|Epicerie Pinto|
+M|50.61186|4.45101|Texas Tabac Shop|
+M|50.61393|4.45395|Intermarché|
+M|50.61433|4.45189|ALDI|Mo-Sa 08:30-19:00
+M|50.61452|4.45273|Bioooh!|
+M|50.61498|4.45244|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00; Su,PH off
+M|50.61656|4.50901|Louis Delhaize Bousval|Mo-Sa 07:00-19:30, Su 08:00-19:30
+M|50.61659|4.44556|Bonjour|
+M|50.62875|4.44283|Le Pot-Agé Fleuri|
+M|50.64678|4.56548|White Night|Mo-Su 07:00-23:00
+M|50.64691|4.56692|Intermarché|
+M|50.64913|4.56550|Fresh Med CSE|Mo 13:00-20:00; Tu-Sa 09:00-20:00; Su 09:00-13:00
+M|50.65266|4.56308|Shop & Go|24/7
+M|50.65294|4.56469|Lidl|
+M|50.65299|4.56647|Green Peas|Tu-Sa 10:00-18:30
+M|50.65481|4.56503|Intermarché|Mo-Sa 08:30-20:00; Su 08:00-20:00
+M|50.65649|4.56266|Carrefour Express|Mo-Fr 06:00-20:00; Sa 07:00-20:00; Su 08:00-20:00
+M|50.65693|4.56240|Mondo Bio|Tu-Sa 08:30-19:00; Su 08:30-13:00
+M|50.66044|4.42307|Aux Primeurs|
+M|50.66078|4.56576|Extra Shop|Mo-Su 12:00-24:00
+M|50.66119|4.52707|Sapera & Fils|
+M|50.66288|4.56731|Delhaize|Mo-Su 08:00-20:00
+M|50.66409|4.56843|Colruyt|Mo-Sa 08:00-20:00; Fr 08:00-21:00
+M|50.66468|4.58103|Le P'tit Maga du Bauloy|
+M|50.66692|4.57162|Epicerie Mon Rayon de Soleil|Tu-Su 09:00-20:00
+M|50.66804|4.46470|Proxy Delhaize|
+M|50.66932|4.56936|Färm Ottignies|Mo-Sa 08:30-19:00; Su 09:00-17:00
+M|50.67001|4.56911|Bonjour|Mo-Fr 06:00-19:00; Sa 08:00-18:00
+M|50.67177|4.55589|Le Rypin|Tu-Sa 08:00-19:00; Su 08:00-13:00
+M|50.68018|4.47805|Carrefour Express|
+M|50.68077|4.57190|Intermarché|Mo 12:00-19:30; Tu-Sa 08:30-19:30; Su 08:00-18:00
+M|50.68461|4.57268|Deli Traiteur|Mo-Su 07:00-22:00
+M|50.68566|4.40194|Färm|Mo-Sa 07:30-19:00; Su 07:30-18:30
+M|50.68602|4.40108|Delhaize|Mo-Su 08:30-20:00
+M|50.68734|4.40425|Bonjour|Mo-Fr 05:30-20:00; Sa 06:00-20:00; Su 08:00-18:00
+M|50.68869|4.40578|Brazilian Market|
+M|50.68897|4.41108|Hypermarché Carrefour MONT ST JEAN|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00; Su 08:00-12:00
+M|50.68994|4.40713|White Night Waterloo|
+M|50.69272|4.57544|Chez Darche|Mo-Sa 08:30-19:00; PH, Su 08:00-12:00
+M|50.69464|4.40218|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+T|50.64246|4.56839||
+T|50.65805|4.58109||
+T|50.65972|4.57991||
+T|50.66841|4.57236||
+T|50.67272|4.56778||
+T|50.69439|4.41408||
+T|50.69668|4.58721||
+T|50.69742|4.58530||
+T|50.69751|4.59003||
+T|50.69820|4.59222||
+T|50.69998|4.59421||
+W|50.60831|4.45065||
+W|50.61013|4.46199||
+W|50.61642|4.50847||
+W|50.61646|4.51029||
+W|50.64673|4.56662||
+W|50.66053|4.51424|Cimetière|
+W|50.66367|4.55730||
+W|50.66498|4.56726|Fontaine eau potable|
+W|50.67275|4.56769||
+W|50.69437|4.41410||
+W|50.69456|4.41568||
+W|50.69522|4.41533||

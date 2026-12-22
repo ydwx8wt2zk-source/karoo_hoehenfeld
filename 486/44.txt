@@ -1,0 +1,125 @@
+B|48.61056|8.84298|Wuschels Backstub|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:30-11:30
+B|48.61106|8.84022|Backstüble Trilogie|
+B|48.61130|8.85119|Sehne|Mo-Sa 06:00-20:00; Su 08:00 - 11:00
+B|48.62333|8.83402|Nanis Backshop|Mo-Fr 06:00-13:00; Sa 06:00-12:30; Su 08:00-11:00
+B|48.62341|8.89311|Sehne|Sa 06:00-13:00; Mo-Fr 05:30-18:30; Su 08:00-17:00
+B|48.62562|8.97180|Baeckerei Raisch|Mo-Fr 06:30-18:00; Sa 06:00-16:30; Su 08:00-17:00
+B|48.62619|8.92271|Nagel's Backhaus und Cafe|
+B|48.62641|8.97935|Bäckerei Sehne im Netto|Mo-Sa 06:30-20:00; Su 08:00-11:00
+B|48.62943|8.99351|Sehne|
+B|48.63333|8.99837||Mo-Sa 08:00-21:00
+B|48.63752|8.90343|Sehne|Su 08:00-11:00; Mo-Fr 07:00-18:00; Sa 07:00-13:00
+B|48.64166|8.89539|Glücksbäck|We-Fr 06:00-12:00, Sa 06:00-13:00, Su 07:00-11:00, Fr 14:30-18:00
+B|48.64214|8.90129|Sehne|Mo-Sa 07:00-21:00; PH off
+B|48.65176|8.82522|Wuschels Backstub|Mo-Fr 06:00-13:00,14:30-18:30; Sa 06:00-13:00
+B|48.65473|8.82617|Sehne|Mo-Sa 06:00-20:00; Su 08:00-11:00
+B|48.65913|8.93948|Flecken-Bäckerei Eckstein|Mo-Fr 06:30-13:00,14:30-18:00; Sa 07:00-13:00; PH off
+B|48.65958|8.94177|Sehne|Mo-Fr 06:00-19:00; Sa 06:00-17:00; Su 07:00-18:00; PH "siehe Filialaushang"; Dec 24,Dec 31 06:00-14:00; Dec 25,Dec 26 off; Jan 01,Jan 06 off
+B|48.66072|8.93996|Sehne|Mo-Sa 07:00-21:00; Su,PH off
+B|48.66262|8.95288|Sehne|Mo-Fr 05:00-18:30; Sa 05:00-12:30; PH off
+B|48.67833|8.89444|Bäckerei Raisch|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:30-17:00
+B|48.67855|8.89732|Nagel's Backhaus|Mo-Fr 06:30-12:30,14:30-18:00; Sa 06:30-12:30; Su 07:30-10:30
+B|48.67994|8.90762|Sehne|Mo-Sa 06:00-20:00; Su 08:00-11:00
+B|48.68158|8.86748|Bäckerei Jauss|
+B|48.68536|8.99512|Sehne|Mo-Sa 06:30-20:00
+B|48.68587|8.98424|Sehne|Mo-Sa 07:00-22:00
+B|48.68764|8.99590|Treiber|Mo-Sa 07:00-20:00; Su 08:00-11:00
+B|48.69073|8.95073|Bäckerei Raisch|Mo-Fr 06:00-18:30; Sa 06:00-17:00; Su 08:00-17:30; PH off
+B|48.69169|8.95206|Sehne|
+B|48.69384|8.94166||
+B|48.69495|8.82967|Nagel's Backstube|Mo-Fr 06:30-12:30,14:30-18:00; Sa 06:45-12:30; Su 07:30-10:30
+B|48.69545|8.93835|Wuschels Backstub|Mo-Fr 06:00-13:00,14:30-18:30; Sa 06:00-13:00; Su 08:00-11:00
+C|48.61439|8.96545|Fuchsbau|We-Sa 14:00-18:30; Su 12:00-18:00
+C|48.61518|8.90656|Segafredo|
+C|48.61529|8.90440|Coffee Fellows|
+C|48.62304|8.89083|Wuschels Backstub|
+C|48.62802|8.99702|Café am Kirchplatz|
+C|48.62923|8.99388|Röstkammer|Tu-Fr 08:00-12:30; Tu,Th-Fr 14:30-19:00; Sa 08:30-13:30; PH unknown
+C|48.63276|8.99744|GastroCafe Bäckerei & Konditorei Raisch|Mo-Fr 06:00-18:00; Sa 06:00-16:00; Su 06:00-17:00
+C|48.64212|8.90062|Bäckerei und Konditorei Treiber|Mo-Fr 06:30-18:30; Sa 06:30-18:00; Su 07:30-18:00
+C|48.64214|8.90178|Eiscafe Gelato Piu|Mar-Oct: PH,Mo-Su 11:30-21:00
+C|48.64215|8.89946|Wuschels Backstub|Mo-Fr 06:00-18:00; Sa 06:00-13:00; PH off
+C|48.64608|8.84306|Bistro Tennental|We-Fr 10:00-17:30; Sa 09:00-12:30
+C|48.65127|8.82145|Du & Ich Bürgercafé|We 15:00-18:00; Fr 15:00-18:00
+C|48.65203|8.82198|Café Kuh|We-Su 09:30-18:30
+C|48.66032|8.94354|La Notte|
+C|48.67314|8.89295|Lindenhof Aidlingen|Tu-Su 14:00-18:00
+C|48.67852|8.89990|Buchcafé Credo|Mo,Tu,Th,Fr 09:00-12:30,14:30-18:00; We 09:00-12:30; Sa 09:00-12:30; PH off
+C|48.67868|8.89846|Angelo Eisdiele|"wetterabhängig, Eiscafé"
+C|48.67897|8.85703|fair - Weltladen & Café|Mo,Tu 15:00-18:00; Th,Fr 09:30-12:30,15:00-18:00; Sa 09:30-12:30
+C|48.68545|8.99764|Raisch|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 08:00-17:00
+C|48.68551|8.88859|Café zum süßen Huhn|Su 13:00-18:00
+C|48.69492|8.82902|Bäckerei Raisch|Mo-Fr 06:00-18:00; Sa 06:00-12:30; Su 08:00-11:00
+C|48.69550|8.93812|Francesco Gelsomino Pasticceria Gelateria|
+F|48.60731|8.84287|Friedhof Kuppingen|
+F|48.60924|8.86344||
+F|48.61200|8.83955||
+F|48.61872|8.96780||
+F|48.61974|8.89881|Friedhof|
+F|48.62475|8.83938|Friedhof Oberjesingen|
+F|48.62660|8.92770|Friedhof Rohrau|
+F|48.63120|8.99440||
+F|48.64625|8.84743|Urnenfeld|
+F|48.64650|8.89381|Friedhof Gärtringen|
+F|48.65238|8.82395|Friedhof Deckenpfronn|
+F|48.65609|8.94391|Alter Friedhof|
+F|48.66872|8.95257|Waldfriedhof Eschbach|
+F|48.66889|8.99236|Waldfriedhof|
+F|48.67739|8.86893|Friedhof Deufringen|
+F|48.67742|8.89756||
+F|48.68098|8.86858||
+F|48.69050|8.95477||
+F|48.69199|8.92950|Friedhof Aidlinger Weg|
+F|48.69403|8.82639|Friedhof|
+F|48.69467|8.93996|Alter Friedhof|
+M|48.61140|8.85116|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|48.61387|8.84720|Holzapfel|
+M|48.62008|8.82757|Bon Api Imkerei Straßgütl|
+M|48.62266|8.89158|CAP-Markt|Mo-Fr 08:00-20:00; Sa 07:00-14:00
+M|48.62311|8.83472|Land&Schmecker Dorflädle Oberjesingen|Mo-Su 05:00-23:00
+M|48.62506|8.92362|Tante-M|Mo-Su 05:00-23:00
+M|48.62629|8.97916|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|48.63316|8.89896|Lidl|Mo-Sa 07:00-21:00; PH off
+M|48.63343|8.99821|EDEKA Markt Hacker|Mo-Sa 08:00-21:00; Su,PH off
+M|48.63819|8.90526|Edeka Frischmarkt Weinle|Mo-Sa 07:00-21:00; PH off
+M|48.64215|8.90138|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|48.64223|8.91489|Aldi Süd|07:00-21:00; Su,PH off
+M|48.64608|8.84293|Dorfladen Tennental|
+M|48.65477|8.82599|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|48.65509|8.93339|Saray|Mo-Fr 08:00-19:00; Sa 08:00-18:00
+M|48.66070|8.93955|Edeka VGC Ehningen|Mo-Sa 07:00-21:00; Su,PH off
+M|48.66153|8.93987|Lidl|Mo-Fr 07:00-21:00; Sa 07:00-21:00; PH off
+M|48.67668|8.88205|Mühlenladen Obere Mühle|Mo-Fr 08:00-12:30, 13:30-18:00; Sa 08:00-13:00
+M|48.68008|8.90780|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|48.68162|8.86745|Bäckerei Jauss|
+M|48.68565|8.98381|E center Piston|Mo-Sa 07:00-22:00; PH off
+M|48.68652|8.98369|Aldi Süd|Mo-Sa 07:00-21:00
+M|48.68757|8.99589|REWE|Mo-Sa 07:00-22:00
+M|48.69391|8.94205|EDEKA|Mo-Sa 08:00-21:00; PH off
+M|48.69423|8.82913|Montagslädle|Mo 14:30-17:30
+M|48.69563|8.96438|Edeka|Mo-Sa 07:00-21:00; PH off
+M|48.69675|8.81893|Rewe|Mo-Sa 08:00-21:00
+T|48.60110|8.90343||"Winter": 09:00-17:00; "Summer": 07:00-sunset
+T|48.60288|8.90284|Nette Toilette|
+T|48.60426|8.89544||
+T|48.61495|8.89099||
+T|48.61529|8.90669||
+T|48.61542|8.90453||
+T|48.61855|8.96763||Mo-Su 08:00-18:00
+T|48.62437|8.96862||
+T|48.65450|8.94876||
+T|48.65513|8.94965||
+T|48.65533|8.94795||
+T|48.65563|8.94911||
+T|48.65903|8.94130||
+T|48.66212|8.94341||closed
+T|48.66955|8.99256||
+T|48.67716|8.86934||
+T|48.67727|8.89688|Friedhof|
+T|48.67874|8.89817|Rathaus|
+T|48.68516|8.98444||
+T|48.68559|8.97525||
+T|48.69233|8.92989||
+W|48.62422|8.83496||
+W|48.65443|8.94333||
+W|48.69518|8.82925||

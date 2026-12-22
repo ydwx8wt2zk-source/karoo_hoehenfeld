@@ -1,0 +1,121 @@
+B|52.20152|7.07091|Continental Bakeries Deutschland GmbH|
+B|52.20418|7.19106|Bäckerei Voss|Mo-Fr 06:00-18:30; Sa 06:00-13:00; Su 07:30-11:00
+B|52.20596|7.18786|Bäckerei Ebbing|Mo-Fr 08:00-20:00; Sa 08:00-19:00; Su,PH off
+B|52.20604|7.04743|Brotliebe|
+B|52.20700|7.18849|Bäckerei & Cafe Voss|Mo-Fr 07:00-18:30; Sa 06:30-13:00; Su,PH off
+B|52.20752|7.17261|Bäumer|Mo-Fr 05:30-18:00; Sa 05:30-12:00; Su 07:00-11:00
+B|52.20847|7.03490|Hollekamp|
+B|52.20929|7.19993|Bäckerei Beile|Mo-Fr 05:30-18:00; Sa 05:30-12:30; Su off
+B|52.20945|7.18567|Essmann's Backstube|Mo-Fr 07:30-19:00; Sa 07:00-19:00; Su 07:00-15:00
+B|52.21098|7.19189|Bäckerei Voss|Mo-Fr 07:00-19:00; Sa 07:00-18:00; Su 07:30-11:00
+B|52.21132|7.19255|Bäckerei u. Konditorei Musswessels|Mo-Sa 08:00-20:00
+B|52.21176|7.02332|Holly Back|
+B|52.21320|7.00913|Bäckerei Duesmann|
+B|52.21339|7.18135|Bäckerei Bäumer|Mo-Fr 05:30-18:00; Sa 05:30-12:00; Su 07:00-11:00
+B|52.21469|7.03254|Simit Haus und Café|
+B|52.21568|7.03277|Vortagsladen|Tu-Fr 09:00-17:00; Sa 08:00-13:00
+B|52.21682|7.00837|Wessels Back|
+B|52.21721|7.04524|Hollekamp|
+B|52.21726|7.03298|Essmann's Backstube|
+B|52.21870|7.01778|Hesselink|
+B|52.22497|7.04653|Hollekamp|Mo-Fr 06:00-12:30, 14:30-18:30; Sa 06:00-13:00; Su 08:00-12:00
+B|52.26088|7.00761|'t Bakhuys|
+B|52.26121|7.00549|Dust|
+B|52.26213|7.00635|Bakker Alink|
+B|52.29343|7.10162|Backhaus|Apr-Oct: Sa 10:00-12:00,13:00-17:00
+B|52.29473|7.11182|Bäckerei Voss|
+B|52.29490|7.11068|Biener Landbäckerei Wintering|Mo-Fr 07:00-19:00; Sa 06:30-16:00; Su 07:00-17:00
+B|52.29717|7.15744|Voss|
+C|52.20419|7.05351|Cafe Kompass|
+C|52.20474|7.02093|Café Sprungbrett|
+C|52.20616|7.18757|Eiscafé La Lyno|Mo-Su 10:00-20:00, Tu off
+C|52.20775|7.18709|Knitterfrei Café|
+C|52.20809|7.03821|Fontana|
+C|52.20974|7.19988|Starbucks|Mo-Sa 10:00-20:00
+C|52.21009|7.02524|Café Grenzenlos|
+C|52.21009|7.18810|Eiscafe San Remo|
+C|52.21058|7.02510|Café KIZ|
+C|52.21069|7.02449|Café 1836|
+C|52.21143|7.19670|Pick Nick|Mo-Sa 10:00-20:00
+C|52.21193|7.02358|Babistro|
+C|52.21201|7.02248|Cafe Extrablatt|Mo-Sa 08:30-24:00; Su,PH 10:00-24:00
+C|52.21214|7.02208|Grand Cafe Gronau|Fr-Sa 09:00-01:00; Su-Th 09:00-00:00
+C|52.21216|7.03036|Isana's Eisparadies|
+C|52.21317|7.00948|Antalya|
+C|52.21617|7.03385|fontana2|
+C|52.21739|7.03502|Roth|Mo 08:45-13:00; We-Sa 09:00-17:00; Su 10:00-17:00
+C|52.23762|7.07816|Bistro am Dreiländersee|
+C|52.23871|7.07724|R-Café|
+C|52.23931|7.07060|Strandlust|
+C|52.24673|7.03556|Rustpunt 't Skopke|
+C|52.25286|7.01574|Café Heijdemann|
+C|52.26287|7.00792|De Koale Kant|Mo-Su 12:00-21:00
+C|52.26663|7.09292|Residenz Gut Vennloh|
+C|52.27418|7.02868|Gut Aarnink|
+C|52.29494|7.10261|Lucas Eiscafe|
+F|52.20100|7.04402||
+F|52.20429|7.04350|Jüdischer Friedhof|
+F|52.20957|7.02896|Alter kath. Friedhof|
+F|52.20975|7.19769|Alter Jüdischer Friedhof|
+F|52.21001|7.19157|Gedenkstätte Hellstiege|
+F|52.21056|7.02930|Alter ev. Friedhof|
+F|52.21297|7.19193|Friedhof Alte Maate|
+F|52.22105|7.03931|Evangelischer Waldfriedhof Gronau|
+F|52.22255|7.19079|Friedhof Oster|
+F|52.23163|7.04714|Begraafplaats Ebeltjeshof|
+F|52.23473|7.04427||
+F|52.24043|7.03106|Begraafplaats H. Gerardus Majella|
+F|52.26218|7.00986|Protestantse Begraafplaats|
+F|52.26303|7.00250||
+F|52.26904|7.01424|Oorlogsgraven|
+F|52.29328|7.11294|Friedhof der Evangelisch-reformierten Kirchengemeinde Gildehaus|
+F|52.29538|7.09109|Judischer Friedhof|
+F|52.29861|7.17019|ev.-ref. Friedhof|
+M|52.20458|7.05143|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.20509|7.05250|Aldi|Mo-Sa 07:00-21:00; Oct 03 off; Nov 01 off; Dec 24 07:00-13:00; Dec 25-26 off; Dec 31 07:00-16:00; Jan 01 off
+M|52.20513|7.18771|Aldi|Mo-Sa 07:00-20:00; PH off
+M|52.20586|7.18782|K+K|Mo-Sa 08:00-22:00; Su,PH off
+M|52.20647|7.04853|K+K|Mo-Sa 08:00-21:00
+M|52.20793|7.03899|DEMA|Mo-Sa 08:00-20:00
+M|52.20922|7.03164|Mini Markt El Malaak|
+M|52.20941|7.18816|Brüfer|
+M|52.20946|7.18529|K+K|Mo-Sa 08:00-21:00; Su,PH off
+M|52.21104|7.02729|K+K|Mo-Sa 08:00-18:00
+M|52.21109|7.19235|Edeka|Mo-Sa 08:00-21:00; Su,PH off
+M|52.21111|7.19461|Aldi|Mo-Sa 07:00-21:00; Su off
+M|52.21120|7.19186|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|52.21189|7.01874|K+K|Mo-Sa 08:00-22:00
+M|52.21193|7.04484|Lidl|Mo-Sa 07:00-21:00
+M|52.21261|7.03581|K+K|
+M|52.21322|7.01390|arena Frischmarkt|
+M|52.21331|7.00401|K+K|Mo-Fr 07:00-24:00, Sa 07:00-22:00
+M|52.21354|7.02355|Mix Food Center|Mo-Sa 08:00-20:00
+M|52.21410|7.17975|KS Shop|Mo-Sa 07:00-21:00; Su 09:00-21:00
+M|52.21447|7.04604|Eiskönig Tiefkühldiscount|Mo-Sa 09:00-18:00
+M|52.21589|7.00142|Asian Food Gronau|Fr 15:00-19:00; Sa 08:00-20:00
+M|52.21644|7.03331|Aldi|Mo-Sa 07:00-20:00; Oct 03 off; Nov 01 off; Dec 24 07:00-13:00; Dec 25-26 off; Dec 31 07:00-16:00; Jan 01 off
+M|52.21669|7.00863|EDEKA|Mo-Sa 08:00-21:00
+M|52.21713|7.00836|PENNY|Mo-Sa 07:00-21:00
+M|52.21722|7.00918|Aldi|Mo-Sa 07:00-21:00; Oct 03 off; Nov 01 off; Dec 24 07:00-13:00; Dec 25-26 off; Dec 31 07:00-16:00; Jan 01 off
+M|52.21733|7.03326|K+K|Mo-Sa 07:00-22:00
+M|52.21821|7.00944|Lidl|Mo-Sa 07:00-21:00
+M|52.22143|7.04239|Aral|Mo-Sa 06:00-22:00; Su 07:00-22:00
+M|52.22492|7.04082|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.22762|7.03884|Supermarkt Paraat|
+M|52.23476|7.03750|ALDI|Mo-Fr 08:00-20:00, Sa 08:00-18:00, Su 10:00-18:00
+M|52.23569|7.03680|PLUS van Haaren|Mo-Su 08:00-20:00
+M|52.26069|7.00784|Albert Heijn|Mo-We 08:00-20:00; Th,Fr 08:00-21:00; Sa 08:00-20:00
+M|52.26124|7.00636|Jumbo|Mo-We,Sa 08:00-20:00; Th-Fr 08:00-21:00; Su 10:00-18:00
+M|52.29483|7.11205|K+K|Mo-Sa 07:00-21:00
+M|52.29503|7.11075|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.29712|7.15787|K+K|Mo-Sa 07:00-22:00
+T|52.20859|7.18849||
+T|52.21000|7.02311||
+T|52.22426|7.13960||
+T|52.22483|7.13842||
+T|52.23850|7.08015||
+T|52.23936|7.07118||
+T|52.28125|7.19755||
+T|52.29325|7.10129||
+W|52.29280|7.10649||
+W|52.29488|7.09428||

@@ -1,0 +1,113 @@
+B|52.01030|8.95732|Dierig|
+B|52.01923|8.91223|Pyka|
+B|52.01927|8.89439|Karlchens Backstube|
+B|52.01963|8.89257|Wester's Backfuchs|
+B|52.02356|8.88847|Hosselmann|Mo-Sa 07:00-20:00
+B|52.02472|8.83018|Pyka|
+B|52.02599|8.90008|Fulhage|Mo-Fr 06:30-18:00, Sa 06:30-13:00; Su,PH 08:00-12:00
+B|52.02666|8.88939|Karlchens Backstube|Mo-Sa 07:00-21:00; PH off
+B|52.02684|8.91930|Karlchen's|Mo-Sa 07:00-21:00; Su 08:00-11:00
+B|52.02756|8.90399|Café und Bäckerei Eikmeier|Mo-Fr 08:00-13:00,15:00-18:00; Sa 07:30-14:30
+B|52.02763|8.89810|Bäckerei Strate|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su 08:00-16:00
+B|52.02795|8.90603||Mo-Fr 06:00-18:00; Sa 07:00-15:00; Su 07:30-13:00; PH 07:30-13:00
+B|52.02813|8.90389|Stadtbäckerei Strate|Mo-Fr 08:30-18:00; Sa 08:30-14:00
+B|52.02819|8.90270|Fellmer|Mo-Fr 09:00-18:00; Sa 08:30-16:00
+B|52.02838|8.86651|Meffert|Mo-Fr 07:00-18:00, Sa 07:00-14:00, Su 08:00-12:00
+B|52.02838|8.86651||
+B|52.02841|8.87927||
+B|52.02841|8.88074|Bäckerei Pyka|
+B|52.02842|8.89872|Schäfer's Backshop Stammel|Mo-Fr 07:00-18:00; Sa 07:00-16:00; Su 07:30-12:00
+B|52.02845|8.90120|Meffert|Mo-Fr 08:00-18:00; Sa 08:00-14:00
+B|52.02932|8.89868|Bäckerei Güttge|Tu-Sa 05:30-13:00; Su 06:00-11:00; Mo off
+B|52.03430|8.91169|Meffert|Mo-Sa 07:00-19:00
+B|52.03766|8.89089|Hosselmann|Mo-Sa 07:00-20:00; Su 08:00-11:00
+B|52.04426|8.82134|Wert|
+C|52.01591|8.90600|Cafeteria Werk 87|Mo-Th 08:00-15:00; Fr 08:00-14:00
+C|52.01773|8.90690|Campus Corner|Mo-Fr 08:30-15:30
+C|52.02335|8.82378|Fricke Eis|
+C|52.02422|8.89949|Lemgo ICE Box|
+C|52.02449|8.90016|Alte Remise|Th-Su,PH 12:00-18:00
+C|52.02621|8.90021|Café San Remo|
+C|52.02718|8.90079|Café Mia|We-Sa 09:30-17:00; Su 10:00-17:00
+C|52.02805|8.90448|Komplizen der Region|
+C|52.02810|8.90570|Café Vielfalt|Mo-Su 09:00-18:00
+C|52.02814|8.90105|Amigelato|
+C|52.02818|8.90294|Venetia|Mo-Sa 09:30-18:30
+C|52.02819|8.90283|Ankaplatz|Tu-Sa 09:00-15:00; Su 09:00-13:00
+C|52.02837|8.89683|Eis Café San Remo|
+C|52.02862|8.90549|Mehrgenerationenhaus|
+C|52.02963|8.90107|Weber|Mo-Th,Sa 08:30-18:00; Su,PH 10:00-18:00; Fr off
+C|52.02975|8.89624|Hanse Cafe|We-Su 10:00-17:00
+C|52.03064|8.90094|Piccoli Eis|Feb-Oct: Mo-Su,PH 11:30-19:00
+C|52.03542|8.89925|Café an der Leopoldstraße|Th-Su 14:00-16:30
+C|52.03741|8.90110|Cafeteria Klinikum Lemgo|Mo-Fr 10:00-18:00; Sa-Su 11:00-18:00; PH 11:00-18:00
+C|52.03948|8.90123|Café Vielfalt im Seniorenheim Lemgo|Mo-Fr 10:00-17:30; Sa-Su 13:00-17:30
+C|52.05109|8.90585|Bistro|
+C|52.07752|8.93051|Landcafe Harmonie|
+C|52.08470|8.86771|Bäckerei Güttge|Mo-Sa 06:30-12:30,15:00-18:00; We,Sa 06:30-12:30
+F|52.00721|8.82227|Friedhof Hardissen|
+F|52.01146|8.96086|Friedhof Voßheide|
+F|52.01234|8.84754|Friedhof Hörstmar|
+F|52.01271|8.91987|Friedhof Brake|
+F|52.01537|8.88243|Friedhof Laubke|
+F|52.02198|8.88669|Friedhof St. Johann|
+F|52.02650|8.83297|Friedhof Lieme|
+F|52.02783|8.89186|St. Johann|
+F|52.02832|8.85628|Friedhof Liemerturm|
+F|52.02932|8.90413|Alter jüdischer Friedhof|
+F|52.03354|8.94841|Waldfriedhof Lüningheide|
+F|52.03371|8.90416|Neuer Jüdischer Friedhof|
+F|52.03678|8.90346|Friedhof Rintelner Straße|
+F|52.04381|8.85553|Leese|
+F|52.04411|8.88805||
+F|52.04748|8.99512|Friedhof Hillentrup|
+F|52.06042|8.92340|Friedhof Lüerdissen|
+F|52.07752|8.86042|Friedhof Brüntorf|
+F|52.07946|8.81836|Friedhof Bergkirchen|
+F|52.08209|8.93184|Friedhof Bavenhausen|
+F|52.08445|8.87402|Friedhof Kirchheide|
+F|52.09690|8.90338|Friedhof Talle|
+F|52.09789|8.99936|Friedhof Herbrechtsdorf|
+M|52.00629|8.81216|Rewe|Mo-Sa 07:00-21:30
+M|52.01460|8.91948||Mo-Fr 06:00-22:00; Sa 07:00-23:00; Su 07:00-22:00
+M|52.01773|8.91457|EDEKA|Mo-Su 07:00-21:00
+M|52.01792|8.91602|Lemberg|
+M|52.01908|8.89456|Combi|Mo-Sa 07:00-21:00
+M|52.01970|8.89284|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|52.02021|8.91189|Aldi|Mo-Sa 07:00-21:00; PH off
+M|52.02255|8.89025|Magowsky|Mo,We-Fr 09:00-19:00; Sa 09:00-16:00
+M|52.02257|8.88555|Aral-Tankstelle|Mo-Su 06:00-22:00
+M|52.02364|8.88843|REWE|Mo-Sa 07:00-22:00; PH off
+M|52.02379|8.88835|Aldi|Mo-Sa 07:00-20:00; PH off
+M|52.02486|8.89938|Orientalische Lebensmittel|
+M|52.02690|8.90089|Ahmed Nazar Orient Basar|Mo-Fr 09:00-19:00; Sa 09:00-18:00
+M|52.02701|8.91910|Combi|Mo-Sa 07:00-21:00; PH off
+M|52.02717|8.88946|MARKTKAUF|Mo-Sa 07:00-21:00; PH off
+M|52.02805|8.90471|Geschmackvoll|Mo-Fr 10:00-18:00; Sa 10:00-15:00
+M|52.02806|8.88335|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|52.02829|8.90178|Quickpick|24/7
+M|52.02836|8.90811|Denns BioMarkt|Mo-Fr 08:00-19:00; Sa 08:00-18:00; PH off
+M|52.02894|8.87495|Spar Express|Mo-Fr 05:30-22:00; Sa 06:00-22:00; Su 07:00-22:00
+M|52.03054|8.90177|Depa Markt|Mo-Th 08:30-13:00,15:00-18:30; Fr 08:30-18:30; Sa 09:30-16:00; Su,PH off
+M|52.03176|8.90185|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|52.03426|8.91147|Edeka Voth|Mo-Sa 07:00-20:00
+M|52.03508|8.89358|Tankstelle Entruper Weg|Mo-Fr 06:00-22:00, Sa 07:00-22:00, Su 08:00-22:00; PH 08:00-22:00
+M|52.03756|8.89075|REWE|Mo-Sa 07:00-22:00; PH off
+M|52.05103|8.90593||
+M|52.08385|8.86665|Tegeler Markant|
+T|52.02256|8.89499||
+T|52.02350|8.89976||24/7
+T|52.02734|8.90764||
+T|52.02765|8.90156||
+T|52.02985|8.90101||
+T|52.03503|8.89974||
+T|52.03521|8.89934||
+T|52.03559|8.94849||
+T|52.03720|8.90111||
+T|52.03771|8.90105||
+T|52.03797|8.90385|Friedhofstoiletten|
+W|52.02418|8.89951||
+W|52.02782|8.90108||
+W|52.03001|8.90116||
+W|52.04389|8.88785||
+W|52.07425|8.86832||

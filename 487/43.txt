@@ -1,0 +1,146 @@
+B|48.71141|8.76428|Sehne|
+B|48.71249|8.76266|Raisch|Mo-Fr 06:00-18:00; Sa 06:30-12:00; Su 08:00-16:30
+B|48.71291|8.73282|Raisch|
+B|48.71293|8.74052|Schaible|Mo-Fr 06:00-18:00; Sa 06:00-12:00
+B|48.71627|8.71565|Raisch|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 08:00-17:00
+B|48.71663|8.73684|Sehne|Mo-Sa 07:00-19:00; Su 08:00-18:00
+B|48.71712|8.73661|Raisch|
+B|48.72110|8.70737|Sehne|Mo-Sa 07:00-20:00; Su 08:00-11:00
+B|48.72252|8.70177|Bäckerei Raisch|
+B|48.72780|8.79459|Nagel's Backstube|Mo-Fr 06:00-19:00; Sa 07:00-18:00
+B|48.72814|8.78782|Raisch|
+B|48.76346|8.79960|Anna's Backlädle|Sa 07:00-12:00
+B|48.77187|8.73235|Bäckerei Pfrommer|Mo-Fr 06:00-18:00; Sa 06:00-13:00
+B|48.77289|8.73190|Bäckerei Raisch|Mo-Fr 06:30-17:00; Sa 06:30-12:30; Su 08:00-11:00
+B|48.77501|8.73049||
+B|48.77608|8.73241|Bäckerei Pfrommer|
+B|48.78142|8.73180|Sehne|Mo-Fr 06:00-20:00, Sa 06:30-20:00
+B|48.78536|8.64345|Sehne|Mo-Sa 07:00-20:00;Su,PH off
+B|48.78643|8.64313|Bäckerei & Konditorei Raisch|Mo-Fr 06:00-18:30; Sa 06:00-17:00; Su 08:00-17:30
+B|48.78698|8.64497|Bäckerei Pfrommer|Mo-Sa 06:00-18:00; Su 08:00-18:00
+B|48.78794|8.64492|Katz|Mo-Sa 07:00-20:00; Su,PH off
+B|48.79291|8.77877|Café am Rathaus|Mo 06:00-13:00; Tu-Fr 06:30-18:00; Su 08:00-11:00,13:30-18:00
+B|48.79292|8.77879|Böss|
+B|48.79548|8.76798|Bäckerei Böss im Lidl|Mo-Fr 08:00-18:00; Sa 08:00-16:00
+C|48.71088|8.69549|Cafe Gürtler|
+C|48.71254|8.75863|Drei Tannen|"für Gruppen nach Voranmeldung"
+C|48.71351|8.74138|Al Capone|Su-Th 10:00-03:00, Fr,Sa 10:00-05:00
+C|48.71368|8.74037|Wendland|Mo,Tu,Th-Sa 10:00-24:00; We 16:00-24:00; Su 14:00-24:00
+C|48.71399|8.73980|Cafe am Markt|Tu-Fr 10:00-17:00; Sa 10:00-14:30; Su,PH 12:00-17:00; Mo off
+C|48.71435|8.73600|Caféhäusle|
+C|48.71441|8.74012|Raisch's Backcafé|Mo-Fr 06:00-18:00; Sa 06:30-16:00; Su 07:30-17:00
+C|48.71486|8.73972|Eiscafé Royal|
+C|48.71495|8.73750|Café Goldmund|Th-Fr 10:00-18:00, Sa 09:00-16:00, Su 11:00-18:00
+C|48.71579|8.73861|Eiscafé Adria|
+C|48.71620|8.71572|Raisch|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 08:00-17:00
+C|48.71682|8.73640|Viva|Mo-Sa 09:00-22:00; Su 14:00-20:00
+C|48.72298|8.79306|Nagel's Backhaus & Café|May-Oct: Mo-Fr 06:00-18:00; May-Oct: Sa 06:30-12:30; May-Oct: Su 07:30-18:00; Nov-Apr: Mo-Fr 06:00-18:00; Nov-Apr: Sa 06:30-12:30; Nov-Apr: Su 07:30-17:00
+C|48.72340|8.79465|Brausetütchen|Mo-Fr 09:00-12:00,14:30-17:30
+C|48.73444|8.78280|Rote Erde|We,Th 14:00+; Su 14:00-20:00
+C|48.73550|8.73328|Cafe Gugelhupf|We-Mo 09:00-18:00
+C|48.73759|8.73127|Café im Kloster|Fr-Su 09:00-17:00; PH 09:00-17:00
+C|48.74653|8.71211|Cafeteria|
+C|48.74855|8.66022|Kienle|
+C|48.76186|8.72968|badhaus1897|Th-Su 10:00-18:00
+C|48.76332|8.68149|Café Päusle|Su[4] 14:00-16:30
+C|48.76773|8.75682|Nagels's Backstube|Mo-Fr 06:30-12:30,14:30-18:00; Sa 06:30-12:30; Su 08:00-11:00
+C|48.77154|8.73115|Eispalast|Tu-Sa 11:30-14:30,17:30-22:30; Mo off; Su 11:30-22:30
+C|48.77162|8.73283|Café Schweigert|Mo-Su 08:30-18:30
+C|48.77236|8.73265|Trio 23°|Mo-We off; Th 13:00-18:00; Fr-Su 10:00-18:00
+C|48.78034|8.71530|Landhaus|Mo-Tu,Th-Fr 09:00-18:00; We,Sa 09:00-13:00
+C|48.78054|8.71459|Das kleine Café|Tu 09:00-12:00, Tu-Th 14:30-17:30
+C|48.78511|8.64630|Café K|Fr-Tu 14:00-18:00
+C|48.78753|8.64683|Primavera|Mo-Sa 09:00-19:00
+C|48.78840|8.64875|Café Konditorei Talblick|Mo-Sa 11:30-18:00; PH,Su 13:00-18:00
+C|48.78894|8.75136|Cafe Monachorum|We-Sa 14:00-18:30
+C|48.79076|8.65023|Terrassencafé Bauer|
+C|48.79844|8.62921|Café Pension Waldblick|
+C|48.79845|8.73087|Cafe Monbachtal|Apr-Oct PH,Mo-Su 13:00-18:00; Feb-Mar PH,Mo-Su 13:00-17:00
+F|48.70093|8.68037|Ruhewald der Stadt Bad Teinach-Zavelstein|
+F|48.71380|8.66774|Friedhof Rötenbach|
+F|48.71442|8.69149|Friedhof Weltenschwann/Speßhardt|
+F|48.71889|8.76144||
+F|48.71907|8.73824||
+F|48.71971|8.73853|Friedhof Calw Zentrum|
+F|48.71980|8.71809|Friedhof Alzenberg|
+F|48.72150|8.79527|Friedhof Althengstett|
+F|48.72278|8.62878|Friedhof Würzbach|
+F|48.72515|8.70042||
+F|48.72717|8.70004||
+F|48.73553|8.77879|Friedhof Neuhengstett|
+F|48.73596|8.78227|Ausstellung "Alte Heimat - Neue Heimat"|
+F|48.73660|8.66068|Friedhof Oberreichenbach|
+F|48.73853|8.73709|Friedhof Hirsau|
+F|48.74408|8.68246|Friedhof Oberkollbach|
+F|48.74662|8.74983|Friedhof Ottenbronn|
+F|48.74796|8.66105|Friedhof Igelsloch|
+F|48.74821|8.73312|Friedhof Ernstmühl|
+F|48.76418|8.71662|Friedhof Beinberg|
+F|48.76747|8.76254|Friedhof Unterhaugstett|
+F|48.76892|8.68694|Friedhof Maisenbach-Zainen|
+F|48.77453|8.73154|Stadtfriedhof Bad Liebenzell|
+F|48.77885|8.73919|Waldfriedhof Bad Liebenzell|
+F|48.78137|8.70101|Friedhof Unterlengenhardt|
+F|48.78260|8.67664|Friedhof Oberlengenhardt|
+F|48.78542|8.65127|Friedhof Schömberg|
+F|48.78657|8.75331|Friedhof Monakam|
+F|48.78824|8.78481||
+F|48.78918|8.67932|Friedhof Schwarzenberg|
+F|48.79927|8.69697|Friedhof Bieselsberg|
+M|48.70638|8.76647|Edeka|Mo-Sa 07:00-21:00
+M|48.70760|8.76079|Aldi Süd|Mo-Sa 08:00-20:00
+M|48.70775|8.76190|Lidl|Mo-Sa 07:00-21:00; PH off
+M|48.71136|8.76443|VGC Heumaden|Mo-Sa 07:00-19:00
+M|48.71342|8.74049|CARIsatt Tafelladen|Mo,We,Th 11:00-13:00
+M|48.71348|8.74600|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|48.71448|8.73814|TEDi|
+M|48.71527|8.72080|EDEKA|Mo-Sa 08:00-20:00
+M|48.71547|8.73864|Sparen und Sparen|
+M|48.71738|8.73662|Kaufland|Mo-Sa 07:00-22:00
+M|48.72094|8.70731|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|48.72299|8.79325|Der Grünling|Mo-Fr 10:00-14:00, Mo,Tu,Fr 16:00-18:00
+M|48.72747|8.78728|Edeka Mägerle|Mo-Sa 07:00-22:00
+M|48.72762|8.79460|Penny|Mo-Sa 07:30-21:00
+M|48.73861|8.78559|Sessler Mühlenmarkt|Mo-Fr 08:30-18:30; Sa 08:00-13:00
+M|48.73873|8.73454|Aldi Süd|Mo-Sa 08:00-20:00
+M|48.74108|8.75401|Franzos Landmarkt|Mo,Tu,Th,Fr 07:00-12:00,15:00-19:00; We,Sa 07:00-14:00
+M|48.74137|8.73120|REWE|Mo-Sa 07:00-24:00
+M|48.74617|8.71156|Boutique & Waldlädle|
+M|48.77379|8.73494|Mein Shop|
+M|48.77619|8.73240|Lidl|
+M|48.77683|8.73103|MTB Shop|
+M|48.78029|8.71540|Bio-Dorfladen Rathfelder|Mo-Tu,Th-Fr 09:00-18:00; We,Sa 09:00-13:00
+M|48.78130|8.73175|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|48.78541|8.64324|Netto Marken-Discount|Mo-Sa 07:00-21:00;Su,PH off
+M|48.78798|8.64513|EDEKA|Mo-Sa 08:00-20:00; Su,PH off
+M|48.78843|8.64340|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|48.79530|8.76848|Lidl|Mo-Sa 08:00-21:00
+T|48.71358|8.74639||
+T|48.71396|8.73847||
+T|48.71421|8.74164||
+T|48.71422|8.73874||
+T|48.72159|8.79553||
+T|48.73559|8.77916||
+T|48.73761|8.73116||
+T|48.74670|8.74944||
+T|48.77112|8.73172||
+T|48.77192|8.72881||
+T|48.77276|8.72982||
+T|48.77284|8.73426||Mo-Fr 07:00-18:00
+T|48.77676|8.73180|Campingtoilette Sanitär 2|
+T|48.77823|8.73142||
+T|48.78000|8.65393||
+T|48.78581|8.64802||
+T|48.78683|8.64536||
+T|48.79617|8.74832||
+T|48.79836|8.72999||
+T|48.79857|8.73090||
+W|48.71409|8.73957||
+W|48.71686|8.73691||Mo-Su 09:00-19:00
+W|48.73727|8.73177||
+W|48.76677|8.72463||
+W|48.76744|8.76263||
+W|48.76772|8.76229||
+W|48.76849|8.73871|Hochwaldbrunnen|
+W|48.76936|8.73170|Allee-Brunnen|
+W|48.79859|8.73094||

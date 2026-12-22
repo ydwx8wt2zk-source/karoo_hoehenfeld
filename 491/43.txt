@@ -1,0 +1,76 @@
+B|49.10180|8.64416|Bäckerei Bannholzer|
+B|49.10381|8.74801|Föckler|Mo-Th 06:00-13:00; Fr 06:00-13:00,15:00-18:00; Sa 06:00-12:30,15:00-18:00
+B|49.12197|8.71421|Bäckerei Thollembeek|
+B|49.12282|8.72237|Thollembeek Bäckerei & Konditorei|
+B|49.12439|8.71497|Bäckerei Föckler|Mo-Sa 05:45-12:30
+B|49.12506|8.60227|Bäckerei Kircher|
+B|49.13218|8.60406||
+B|49.13665|8.77554|Föckler|Mo,Sa 06:00-12:30; Tu-Fr 06:00-12:30,15:00-18:00; Su 07:00-11:00; Jul,Aug Tu-Fr 06:00-12:30
+B|49.15217|8.69250|Holzofen-Bäckerei Björn Pfeiffer|Tu-Fr 06:00-12:30, We-Fr 15:00-18:00; Sa 06:00-12:00
+B|49.15814|8.63023|Rutz|
+B|49.15926|8.63237|Leyer|
+B|49.17170|8.61735|Thollembeck|Mo-Sa 06:30-22:00, Su 08:00-11:00
+B|49.17547|8.79609|Deusch|
+B|49.17658|8.67271|Bäckerei Thollembeek|
+B|49.17814|8.61840|Hahnenstraße - Backwaren und Stehcafé|Tu-Fr 05:30-13:00; Sa 05:30-12:00; Su 08:00-11:00; Mo off
+B|49.17846|8.74733|Bäckerei Karch|Mo-Tu 06:30-13:00, 14:30-18:00; We 06:30-13:00; Th-Fr 06:30-13:00, 14:30-18:00; Sa 06:30-12:30
+B|49.17968|8.74871|Le Pain|Tu-Fr 14:00-18:00; Sa 08:00-12:00
+B|49.18297|8.64526|Bäckerei Thollembeek|
+B|49.18297|8.64526|Thollembeek|
+B|49.18383|8.64604|Der Konditor Mario Köhler|Th-Fr 09:00-12:00,14:00-16:00; We 14:00-18:00
+B|49.19713|8.64434|Köhler's Landbäckerei|Mo-Sa 07:00-20:00; Su,PH off
+C|49.10138|8.64304|Eiscafe Allesandro|
+C|49.10340|8.74719|Schloss-Café|
+C|49.12172|8.60076|Cafétas|Mo,Th 10:00-14:00; Tu,We 10:00-16:00; Fr 10:00-13:00
+C|49.13225|8.60401|Bäckerei Richard Nussbaumer Bruchsal Krankenhaus|Mo-Fr 06:30-18:00; Sa-Su 07:00-17:00; PH off
+C|49.14315|8.66847|Thollembeek|
+C|49.14356|8.66876|Eiscafe D'Allesandro|
+C|49.15936|8.63105|Eiscafe am Rathaus|Mo-Sa 13:00-20:00; PH,Su 12:00-20:00
+C|49.16070|8.62917|Wiesencafé|Mo-Th 09:00-17:00, Fr 09:00-15:00, Su 09:00-17:00; Sa off
+C|49.17071|8.61390|Pavillion|
+C|49.17071|8.61672||
+C|49.17851|8.62115|Bäcker Görtz|Mo-Fr 05:30-18:00; Sa 06:00-17:00; PH,Su 07:30-17:00
+C|49.17868|8.62257|La Piazza Eisdiele Gelateria Inh. Antonio Di Noia|11:00 - 22:00
+C|49.17872|8.62253|Gelateria La Piazza|
+C|49.17935|8.75002|Eiscafe Adria|11:00-22:00
+C|49.17942|8.75002|Eiscafé Adria|
+C|49.18294|8.64520|Thollembeek|
+F|49.10211|8.63998|Friedhof Heidelsheim|
+F|49.10773|8.74592|Friedhof Gochsheim|
+F|49.10858|8.71436||
+F|49.11914|8.60316|Friedhof Bruchsal|
+F|49.11975|8.78833||
+F|49.12219|8.71493|Alter Friedhof|
+F|49.12992|8.71770|Friedhof Münzesheim|
+F|49.13502|8.76779|Friedhof Menzingen|
+F|49.13906|8.67390|Friedhof Unteröwisheim|
+F|49.14241|8.69195|Jüdischer Friedhof Oberöwisheim|
+F|49.14694|8.69073|Friedhof Oberöwisheim|
+F|49.15544|8.71897|Friedhof Neuenbürg|
+F|49.16307|8.63654|Friedhof Ubstadt|
+F|49.17228|8.79795|Friedhof Tiefenbach|
+F|49.17393|8.67757||
+F|49.17582|8.67406||
+F|49.18131|8.74830|Friedhof Odenheim|
+F|49.18420|8.62473|Friedhof Weiher|
+F|49.18472|8.64411|Friedhof Stettfeld|
+M|49.10483|8.64358|Reiner Wachter Getreidemühle-Naturkost|Mo, Tu, Th, Fr 08:00-12:00, 13:00-18:00; Sa 08:00-12:00; We off
+M|49.12246|8.60005|PENNY|Mo-Sa 07:30-22:00; Su,PH off
+M|49.12260|8.72326|Lidl|Mo-Sa 07:00-21:00
+M|49.12292|8.72256|REWE|Mo-Sa 07:00-22:00
+M|49.13976|8.77129|Tante-M|
+M|49.14023|8.77095|Weltladen Kraichtal|Tu,Th 15:00-18:00; Sa 10:00-12:00
+M|49.14629|8.66058|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.15568|8.63102|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|49.17162|8.61701|REWE|Mo-Sa 07:00-22:00; PH off
+M|49.17232|8.61659|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|49.17474|8.79833||
+M|49.17706|8.75734|EDEKA Kissel|Mo-Sa 08:00-20:00
+M|49.17714|8.67547|Tante-M|06:00-22:00
+M|49.18137|8.73764|Netto Marken-Discount|closed
+M|49.18257|8.65092|PENNY|
+M|49.19752|8.64448|Rewe|Mo-Sa 07:00-22:00; Su,PH off
+T|49.10622|8.64159||
+T|49.11987|8.60337||
+T|49.12206|8.73012||
+T|49.17101|8.61279|Sanitärgebäude 2|

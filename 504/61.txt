@@ -1,0 +1,43 @@
+B|50.45118|12.36309|Vincent Heydenreich|
+B|50.47112|12.36545|Börner|
+B|50.47154|12.27083||
+B|50.47178|12.21827|Bäckerei Herold|
+B|50.47479|12.37012|Lüpfert|Tu-Fr 06:30-14:00; Sa 06:30-10:30
+B|50.47567|12.36840|Feinbäckerei Thumstädter|Tu-Fr 06:30-13:00; Sa 06:00-10:00; Su,Mo,PH off
+B|50.47617|12.28539|Heydenreich`s Bäckerei und Stehcafè|Mo 06:00-13:00; Tu-Fr 06:00-18:00; Sa 07:00-12:00; Su off
+B|50.47626|12.37072|Konditorei Schrader|Tu-Fr 07:00-16:30; Sa 07:00-11:00; Mo,Su,PH off
+B|50.48006|12.37591|Bäckerei Weidenmüller|Mo-Fr 05:00-17:30; Sa 05:00-11:30; Su,PH off
+B|50.48128|12.28998|Bäckerei Heydenreich|Tu-Fr 06:30-16:00; Sa 06:30-11:00
+B|50.48253|12.37799||
+B|50.49221|12.39512|Wunderlichs Backstuben|Mo-Sa 07:00-18:00; Su,PH off
+B|50.49770|12.39572|Bäckerei Trützschler|Tu-Fr 05:30-17:00; Sa 05:00-10:00; Su 06:00-10:00; Mo,PH off
+B|50.49983|12.39728|Bäckerei Schürer|Mo-Sa 06:30-20:00
+C|50.44311|12.36708|Bäckerei Frisch|
+C|50.44382|12.36528|Cafe Bohne|
+C|50.45992|12.37614|Schnellimbiss|Mo off
+C|50.47476|12.37012|Café Lüpfert|Mo off; Tu 06:30-16:30; We,Th 06:30-14:00; Fr 06:30-16:30; Sa 06:30-10:30
+C|50.47538|12.36812|Schloss Café|Mo-We,Fr 10:00-18:00;Th 12:00-18:00;Su 14:00-18:00;Sa off
+C|50.47932|12.37114|Lieblingscafé am Tiergarten|Apr-Oct Tu-Su,PH 10:00-18:00; Nov-Mar Tu-Th 10:00-16:00; Nov-Mar Fr-Su,PH 10:00-17:00; Mo off
+C|50.49103|12.34269|Schrader|Mo off, Tu-Th 08:30-16:30, Fr 08:30-13:00, Sa off, Su 14:00-17:00; PH 14:00-17:00
+F|50.40932|12.27656||
+F|50.43788|12.29912||
+F|50.44066|12.24652||
+F|50.45120|12.36049||
+F|50.46825|12.33735||
+F|50.47071|12.27606||
+F|50.47386|12.22271|Friedhof Theuma|
+F|50.48833|12.37980|Friedhof Falkenstein|
+F|50.49625|12.31157|Friedhof Oberlauterbach|
+M|50.47094|12.36542|diska|
+M|50.47172|12.22137|Bauernmarkt Theuma|Mo-Fr 08:00-18:00; Sa 08:00-11:00
+M|50.47448|12.36673|Aldi|Mo-Sa 07:00-20:00
+M|50.47458|12.35968|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.47553|12.28381|nah und gut|Mo-Sa 07:00-20:00; Su,PH off
+M|50.47768|12.36572|Edeka Kadelke|Mo-Sa 07:00-20:00; Su,PH off
+M|50.48235|12.37780|Penny|Mo-Sa 07:00-20:00; Su,PH off
+M|50.48697|12.38124|Frischehalle Ellefeld|
+M|50.49232|12.39529|Edeka|Mo-Sa 07:00-20:00; Su,PH off
+M|50.49959|12.39711|Lidl|Mo-Sa 07:00-20:00; Su off; PH off
+T|50.46176|12.37817||
+W|50.40917|12.27651||
+W|50.43278|12.31719|Wasserbehälter ZWAV|

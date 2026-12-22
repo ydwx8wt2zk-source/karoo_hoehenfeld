@@ -1,0 +1,91 @@
+B|50.40285|8.13588|Bäckerei Mais|
+B|50.40385|8.09338|Bäckerei Nordhofen|Mo-Sa 06:00-12:30; PH off
+B|50.40590|8.15354|Schäfer|Mo-Sa 06:00-18:00; Su 08:00-12:00
+B|50.40594|8.15279|Die Lohner's|Mo-Sa 07:00-19:00; Su 08:00-15:00
+B|50.40657|8.19929|Bäckerei Brühl|
+B|50.40694|8.03754|Lohner|
+B|50.40982|8.06736|Huth|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-11:00
+B|50.41151|8.03609|die Mühlenbäcker|
+B|50.41455|8.03631|Schäfer, dein Bäcker GmbH & Co. KG|
+B|50.41461|8.06077|Schäfer|
+B|50.41717|8.09663|Nordhofen|Mo,Sa 06:00-12:30; Tu-Fr 06:00-12:30,14:00-18:00; Su 07:30-10:30
+B|50.43679|8.08341||
+B|50.43701|8.03615|Bäckerei Holger Lehnert|Mo-Fr 07:30-12:00,13:30-18:00; Sa 06:30-13:00
+B|50.44289|8.04184|Der Mühlenbäcker|Mo-Sa 08:00-20:00
+B|50.44518|8.04261|Schäfer Dein Bäcker|Mo-Sa 06:00-18:00; Su 06:00-18:00
+B|50.45566|8.12062|die Mühlenbäcker|Mo-Sa 06:00-20:00; Sa 07:00-16:00
+B|50.47179|8.10292|Bäckerei Ott|
+B|50.48449|8.15722|Bäckerei Krekel|
+B|50.49706|8.11573|Bäckerei Ott|Mo-Sa 06:00-11:00; Su 07:00-11:00
+B|50.49960|8.02101|Bäckerei Schäfer|
+B|50.49968|8.18666|Schäfer's|
+C|50.40104|8.04717|Dippsche|
+C|50.40512|8.15720|Mancuso|Mo-Su 10:00-19:00
+C|50.40532|8.15483|Altstadt-Café|
+C|50.41261|8.03614|Eissalon Bellavita|
+C|50.41484|8.02515|Wiener Café|May-Aug Tu-Sa 10:00-20:00; May-Aug Su 08:00-20:00; Sep-Apr Tu-Sa 10:00-18:00; Sep-Apr Su 08:00-18:00; Mo off
+C|50.41649|8.03218|Café Nussbaum|
+C|50.41671|8.06026||
+C|50.41738|8.09739|Giuffrida Eiscafé|10:30-18:00
+C|50.41887|8.15676|Café "Hofener Mühle"|Sa-Su 13:00-20:00
+C|50.44882|8.04565|Cafe Arena|
+F|50.40007|8.09373|Friedhof Dietkirchen|
+F|50.40144|8.14489|Judenfriedhof|
+F|50.40152|8.12152|Waldfriedhof Ennerich|
+F|50.40163|8.03493|friedhof Staffel|
+F|50.40289|8.09609||
+F|50.40607|8.16658|Friedhof Runkel|
+F|50.41067|8.06055|Neuer Friedhof Offheim|
+F|50.41340|8.03068|Alter Friedhof|
+F|50.41394|8.02750|Neuer Friedhof|
+F|50.41413|8.12945|Friedhof Steeden|
+F|50.42201|8.09900|Friedhof Dehrn|
+F|50.42704|8.15923|Friedhof Hofen|
+F|50.43394|8.02896|Friedhof Niederhadamar|
+F|50.43658|8.16981|Friedhof Eschenau|
+F|50.43884|8.08870|Friedhof Ahlbach|
+F|50.44621|8.13644|Friedhof Niedertiefenbach|
+F|50.45219|8.04535|Alter Friedhof|
+F|50.45268|8.05296|Friedhof Hadamar|
+F|50.45288|8.08059|Friedhof Niederweyer|
+F|50.45666|8.17006|Friedhof Schupbach|
+F|50.45722|8.11882|Friedhof Obertiefenbach|
+F|50.45811|8.09187|Friedhof Oberweyer|
+F|50.46743|8.19612|Friedhof Gaudernbach|
+F|50.47034|8.03725|Friedhof Niederzeuzheim|
+F|50.47322|8.09920|Friedhof Steinbach|
+F|50.47466|8.06287|Friedhof Oberzeuzheim|
+F|50.48835|8.15796|Friedhof Heckholzhausen|
+F|50.48906|8.00582|Friedhof Thalheim|
+F|50.49089|8.05389|Friedhof Heuchelheim|
+F|50.49221|8.07121|Friedhof Hangenmeilingen|
+F|50.49582|8.19219|Friedhof Allendorf|
+F|50.49633|8.12102|Friedhof Hintermeilingen|
+F|50.49970|8.02211|Friedhof Frickhofen|
+F|50.49987|8.18022|Jüdischer Friedhof Merenberg|
+M|50.40260|8.04560|Lidl|
+M|50.40301|8.13567|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su off
+M|50.40604|8.15283|Nahkauf|Mo-Sa 07:00-20:00; Su 08:00-11:00
+M|50.40695|8.03772|Rewe|Mo-Sa 07:00-22:00
+M|50.40958|8.06535|PENNY|Mo-Sa 08:00-20:00
+M|50.41134|8.03672||
+M|50.41562|8.03809|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|50.41873|8.10426|Lidl|
+M|50.43272|8.08811|Bereket Center|Mo-Fr 08:00-20:00; Sa 08:00-19:00; PH off
+M|50.44137|8.04054|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.44240|8.04158|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.44285|8.04182|REWE|Mo-Sa 07:00-21:00
+M|50.44594|8.04303|Penny|Mo-Sa 07:30-21:00
+M|50.44659|8.04560|Megamarkt|
+M|50.45537|8.12049|Norma|Mo-Sa 08:00-20:00
+M|50.46274|8.13034|Edeka|Mo-Sa 08:00-22:00
+M|50.46413|8.13347|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.49736|8.11787|Gutkauf Lang|
+M|50.49949|8.02094|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.49973|8.18661|Rewe|Mo-Sa 07:00-20:00
+T|50.40153|8.09703||
+T|50.40528|8.15577||
+T|50.49977|8.18656||
+W|50.40578|8.16657||
+W|50.40668|8.19920||
+W|50.48050|8.07676||

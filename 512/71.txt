@@ -1,0 +1,33 @@
+B|51.22277|14.30295|Landbäckerei Richter|
+B|51.23214|14.20125|Klosterbäckerei|Tu-Fr 06:30-16:00; Sa 06:30-09:30
+B|51.23750|14.24133|Florian Gärtner Bäckerei|Mo off; Tu-Th 06:00-13:00,15:00-17:30; Fr 06:00-17:30; Sa 06:00-09:30
+B|51.24509|14.39804|Bäckerei & Café Jeremias|Tu-Fr 06:00-10:00,14:00-17:00; Sa 06:00-09:30; Mo,Su,PH off
+B|51.25662|14.22418|Bäckerei Schlappa|Tu-Fr 06:00-13:00, 15:00-17:00, Sa 05:30-09:30; PH off
+B|51.27171|14.32903|Mildner|
+B|51.28636|14.22736|Landbäckerei Scholze|Tu-Fr 06:00-12:00,14:00-17:00; Sa 06:00-10:00; Mo,Su,PH off
+C|51.21514|14.36128||
+C|51.23188|14.20157|Café St. Michael|Tu-Su 11:00-17:00
+C|51.23369|14.20109|Hubertus Selnack Bäckerei|Mo-Fr 06:00-18:00, Sa 06:00-10:30
+C|51.27319|14.33055|Eiscafé "Am Schloß"|
+F|51.20915|14.39061|Friedhof Kleinwelka|
+F|51.20920|14.38521|Friedhof Großwelka|
+F|51.20961|14.39018|Gottesacker Kleinwelka|
+F|51.22249|14.29807|Baćoński kěrchow|
+F|51.23273|14.20193|Klosterfriedhof|
+F|51.23467|14.33090|Friedhof Saritsch|
+F|51.23763|14.24720||
+F|51.25730|14.20362|Friedhof Schmeckwitz|
+F|51.26633|14.39967|Friedhof Luppa|
+F|51.26884|14.32828||
+F|51.27234|14.32867||
+M|51.21413|14.39285|Penny. Am Saurierpark|Mo-Sa 08:00-20:00; PH off
+M|51.23273|14.20016|Klosterladen|Mo-Fr 10:00-16:30; Sa 12:30-16:00
+M|51.25579|14.22344|Tagespflege am Krabatweg|
+M|51.26674|14.33058|nah und gut|Mo-Fr 07:00-20:00; Sa 07:00-16:00; PH off
+T|51.20598|14.38453|Mitoseum|May-Jun: Mo-Su 09:00-18:00; Jul-Aug: Mo-Su 09:00-19:00; Sep-Nov: Mo-Su 09:00-18:00
+T|51.20869|14.38581||
+T|51.21077|14.38701||
+T|51.24713|14.39246||Mo-Fr 08:00-17:00
+T|51.28635|14.22289||
+T|51.28697|14.22693||
+W|51.28709|14.22632||

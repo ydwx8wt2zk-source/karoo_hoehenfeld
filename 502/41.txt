@@ -1,0 +1,98 @@
+B|50.20050|8.38061|Bäckerei Heck|Mo-Fr 06:00-18:30; Sa 06:00-13:00; Su 07:00-13:00
+B|50.21721|8.26287|Die Lohner's|Mo-Sa 08:00-21:00, Su 08:00-11:00
+B|50.21765|8.26450|Schäfer Dein Bäcker|Mo-Fr 06:00-18:00; Sa 06:00-17:00; PH,Su 08:00-17:00
+B|50.21793|8.25781|Schäfer Dein Bäcker|Mo-Sa 06:00-20:00, Su,PH 08:00-16:00
+B|50.21795|8.26364|Brot Fenster|Tu-Fr 14:30-18:30
+B|50.21988|8.26699|Simon|Mo-Sa 06:30-13:00; Su 08:00-11:00
+B|50.22125|8.26865|Huth|Mo-Fr 07:00-18:00; Sa 07:00-13:00; Su off
+B|50.22196|8.27046|Dolce Sapore|Tu-Th 10:30-19:00; Fr 10:30-21:00; Sa 10:30-14:30; Su,PH off; Mo 10:30-14:30
+B|50.22567|8.26470|Die Lohner's|Mo-Sa 07:00-20:00
+B|50.22726|8.20217|Alb-Torten|
+B|50.24519|8.25506|Bäckerei Heck|
+B|50.24782|8.25898|Bäckerei Huth|Mo-Sa 07:00-21:30; Su 07:00-11:00
+B|50.25016|8.31431|Bäckerei Ries|Tu-Fr 06:00-13:00,14:30-18:00; Sa 06:00-12:30; PH closed
+B|50.26670|8.22884|Bäckerei Heck|Mo-Sa 06:30-18:30; Su 08:00-11:00
+B|50.28149|8.21180|Bäckerei Gibietz|
+B|50.28571|8.27758|Schäfer Dein Bäcker|Mo-Fr 06:00-18:00; Sa 06:00-16:00; Su 08:00-16:00
+B|50.29459|8.25407|Schäfer Dein Bäcker|
+B|50.29673|8.38706|Bäckerei Heck|Mo-Sa 07:00-19:00; Su 08:00-11:00
+B|50.29769|8.26871|Wenz|
+B|50.29799|8.26617|Bäckerei Wenz|
+B|50.29831|8.26961|Bäckerei Heck|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-11:00
+C|50.21695|8.26754|Café Bäckerei Lamshöft|Mo-Fr 06:00-18:30; Sa 06:00-13:00; Su 07:00-17:00
+C|50.21995|8.26711|Cafe Ma|
+C|50.22078|8.26808|Ohlers Kaffeewelt|Mo-Sa 09:00-17:00
+C|50.22121|8.26884|süss & bitter|Mo-Fr 09:00-18:30; Sa 09:00-14:00; Su off
+C|50.22126|8.26938||
+C|50.22127|8.26936|Café zum Löwen|
+C|50.22129|8.26922|Café UNGRAD|Mo-Sa 07:00-17:30; Su 08:00-17:30
+C|50.22132|8.26994|Aroma Coffee|
+C|50.22163|8.27034|Corso|Tu-Sa 10:00+; Su 11:30+; PH 11:30+
+C|50.22178|8.27105|Sportbistro|
+C|50.22543|8.26278|Cafè Schloßpark|
+C|50.24807|8.25835|PuntoGusto|Mo-Fr 09:00-17:30
+C|50.25684|8.25440|Halfway House|
+C|50.29564|8.27363|Café Stern|
+C|50.29620|8.27014|Phil's Ice Cream|"Derzeit geschlossen"
+C|50.29652|8.25530|Reiseland|
+C|50.29819|8.26985|8sam|We 14:00-18:00; Th 09:00-21:30; Fr,Sa 09:00-18:00; Su 10:00-18:00
+C|50.29819|8.27072|Amthof Cafe|Mo-We, Fr-Sa 09:00-18:00; Su 10:00-18:00; Th 14:00-00:00
+C|50.29831|8.26939||
+C|50.29833|8.27150|Eiscafe Camastro|Mo-Su 10:00-22:00
+C|50.29924|8.23515|Coffee Fellows|
+F|50.20087|8.28862|Friedhof Dasbach|
+F|50.21454|8.23767|Friedhof Oberauroff|
+F|50.21656|8.26963|Gräberfeld Euthanasieopfer|
+F|50.21877|8.27407|Friedhof Idstein|
+F|50.22024|8.33022|Friedhof Heftrich|
+F|50.22354|8.20647|Friedhof Görsroth|
+F|50.22442|8.37001|Friedhof Kröftel|
+F|50.22630|8.27185|Jüdischer Friedhof|
+F|50.23548|8.37014|Friedhof Oberrod|
+F|50.23600|8.29070|Waldtierfriedhof Himmelspforte|
+F|50.23646|8.31441|Friedhof Bermbach|
+F|50.24664|8.32140|Jüdischer Friedhof|
+F|50.24776|8.25468|Friedhof Wörsdorf|
+F|50.24868|8.31437|Friedhof Esch|
+F|50.24982|8.38848|Friedhof Wüstems|
+F|50.26240|8.35809|Friedhof Reinborn|
+F|50.26581|8.23481|Friedhof Wallrabenstein|Apr-Sep: 08:00-20:00; Oct-Mar: 09:00-17:00
+F|50.26935|8.28453|Friedhof Walsdorf|
+F|50.27106|8.37123|Friedhof Reichenbach|
+F|50.27453|8.33580|Friedhof Steinfischbach|
+F|50.27905|8.33935|Jüdischer Friedhof|
+F|50.28140|8.20702|Friedhof Beuerbach|
+F|50.28383|8.28226|Friedhof Würges|sunrise-sunset
+F|50.28571|8.39937|Friedhof Mauloff|
+M|50.20648|8.25983|Aldi Süd|Mo-Sa 08:00-21:00
+M|50.21704|8.26239|HIT|Mo-Sa 08:00-21:00
+M|50.21779|8.25803|Norma|Mo-Sa 07:00-20:00
+M|50.21832|8.25463|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.22018|8.26866|Vin Elli|Mo,We,Sa 10:00-13:30; Tu,Th-Fr 10:00-13:30,16:00-18:30; Su off
+M|50.22026|8.26840|Weltladen Idstein|Mo-Fr 10:00-18:00, Sa 09:30-14:00
+M|50.22118|8.26982|VinElli|Tu-Fr 10:00-18:00; Sa 09:00-13:00; Mo off
+M|50.22334|8.25482|Edeka Markt Georg|Mo-Sa 08:00-21:00
+M|50.22554|8.26497|Rewe|
+M|50.22575|8.26396|Denns BioMarkt|Mo-Fr 08:00-20:00; Sa 08:00-19:00; Su,PH off
+M|50.22870|8.26462|Lidl|Mo-Sa 07:00-21:00
+M|50.24199|8.25711|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|50.24761|8.25872|Rewe|Mo-Sa 07:00-21:30
+M|50.24807|8.25843|PuntoGusto|Mo-Fr 09:00-17:30
+M|50.24941|8.31038|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.26664|8.22874|nah und gut|Mo-Fr 09:00-18:30; Sa 09:00-13:00
+M|50.28556|8.27735|Norma|Mo-Sa 08:00-20:00
+M|50.29240|8.27140|EDEKA Georg|Mo-Sa 08:00-20:00
+M|50.29471|8.25327|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|50.29641|8.25172|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su off
+M|50.29666|8.38686|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.29667|8.25523|Berliner Kiosk|Mo-Fr 05:30-22:00; Sa 08:00-22:00; Su,PH 09:00-22:00
+M|50.29674|8.25389|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.29701|8.25863|PENNY|Mo-Sa 07:00-20:00; PH off
+M|50.29706|8.26922|Biomarkt am Guttenbergplatz|
+T|50.21991|8.26850||
+T|50.22033|8.26933|Behindertentoilette Löherplatz|"Nur mit Euro-WC-Schlüssel (Euro-Key)"
+T|50.22146|8.26941||
+T|50.24874|8.20215||
+T|50.29650|8.27355|Toilettenhäuschen am Minigolfplatz|
+W|50.21272|8.23931||
+W|50.22143|8.26938||

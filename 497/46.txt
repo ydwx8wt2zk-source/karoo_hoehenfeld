@@ -1,0 +1,110 @@
+B|49.70099|9.22469|Mayer's Bäck|
+B|49.70116|9.25729|Hench|Mo-Fr 06:00-18:30; Sa 06:00-14:00
+B|49.70236|9.23957|Konditorei Pfeffer|
+B|49.70332|9.26069|Der Bäcker Bundschuh|Mo-Fr 07:00-18:00; Sa 07:00-12:00
+B|49.70375|9.24723|Der Bäcker Bundschuh|Mo-Fr 05:45-18:00; Sa 05:45-12:30; PH off
+B|49.70398|9.23767|Backhaus Bickert|
+B|49.70505|9.32858|Neuberger|Mo-Fr 07:00-12:30,14:00-18:00; Sa 06:30-13:00; PH off
+B|49.70515|9.27119|Mayer's Bäck|Mo-Fr 06:00-18:00; Sa 06:00-17:00; PH off
+B|49.70609|9.24861|Cafe im Bahnhof|Mo-Fr 05:30-13:00; Sa 07:00-12:00; PH,Su 07:30-12:30
+B|49.70622|9.26299|Dölger's|
+B|49.70785|9.26521|Jürgen Eilbacher|Mo-Fr 06:00-18:00; Sa 06:00-12:30; Su 07:30-10:30; PH off
+B|49.71235|9.24025|Mayer's Bäck|
+B|49.71355|9.21541|Fuchs|
+B|49.71532|9.26739|Hench|Mo-Fr 06:00-18:00; Sa 06:00-13:00; PH off
+B|49.71975|9.21220|Bäckerei Hench|Mo-Fr 06:00-18:00; Sa 06:00-13:00
+B|49.72053|9.23205|Der Brotmacher|
+B|49.72164|9.20801|Der Brotmacher|
+B|49.72605|9.22269|Kirchgäßner|Tu-Fr 05:30-18:00; Sa 05:30-13:00; Su 07:30-11:00; PH off; Oct-Mar Su 07:30-11:00,14:00-18:00; PH off
+B|49.72629|9.22119|Bäckerei Stich|Mo-Th 05:30-12:30,14:00-18:00; Fr 05:30-18:00; Sa 05:30-12:00; PH off
+B|49.77170|9.33872|Bäckerei Fuchs|Mo 05:30-13:00; Tu-Fr 05:30-18:00; Sa 06:30-12:00
+B|49.77326|9.24681|Bäckerei Lebensmittel Getränke Schnall|
+B|49.77836|9.38053|Andreas Seus|Mo-Fr 06:00-12:30,14:00-18:00; Tu,Sa 06:00-12:30
+B|49.77985|9.37878|A. Zöller|Mo-Fr 06:00-12:30,14:30-18:00; We,Sa 06:00-12:30
+B|49.79227|9.26641|Bäckerei Weigl|Mo,Tu,Th,Fr 06:00-12:00,13:00-18:00; We,Sa 06:00-12:00; Su off
+C|49.70010|9.25539|Kostbar|09:00-18:00; Nov-Mar: 09:00-17:00
+C|49.70062|9.25633|Molentino Gelato&Caffè|
+C|49.70122|9.25594|dolce gusto|
+C|49.70125|9.25713|Café Hench|
+C|49.70202|9.25889|Cafe Bauer|Th-Su 08:00-11:00
+C|49.70302|9.23929|Rosa´s Glück|Tu-Sa 09:00-18:00; Su,PH 12:00-18:00
+C|49.70333|9.26072|Cafe B|Mo-Fr 07:00-18:00; Sa 07:00-12:00
+C|49.70377|9.25052|A(r)trio - das Hofcafé|Tu-Th 10:00-15:00
+C|49.70551|9.24709|Eiscafe Sofia|
+C|49.71486|9.21526|Soro Gelato Eis- und Frühstückscafe|Tu-Sa 08:00-19:00; Su 09:00-19:00; PH unknown
+C|49.71487|9.26816|Cortina Eis-Shop|
+C|49.72031|9.26993|Lieblings Bistro und Café|Mo-Fr 09:00-16:00; Su 13:00-16:00; Sa off
+C|49.72097|9.21850|MarktCafe am Park|
+C|49.72612|9.22267|Cafe König|
+C|49.74302|9.32395|Eis.Cafe Freudenberg|
+F|49.70026|9.23355|Neuer Jüdischer Friedhof|
+F|49.70249|9.33206|Friedhof Eichenbühl|
+F|49.70258|9.26851|Friedhof Miltenberg|
+F|49.70378|9.23623|Laurentiusfriedhof Miltenberg|
+F|49.71136|9.22134|Katholischer Friedhof Kleinheubach|
+F|49.71336|9.27149|Friedhof Bürgstadt|
+F|49.71837|9.36014||
+F|49.71935|9.20824|Kommunaler Friedhof Kleinheubach|
+F|49.71964|9.20935|Evangelischer Friedhof Kleinheubach|
+F|49.72406|9.23159||
+F|49.72860|9.21645|Friedhof Großheubach|
+F|49.73700|9.38618||
+F|49.74272|9.31211|Friedhof Kirschfurt|
+F|49.74985|9.36195||
+F|49.75575|9.32022|Friedhof Freudenberg|
+F|49.76436|9.39947|Friedhof Boxtal|
+F|49.77211|9.34173|Friedhof Fechenbach|
+F|49.77305|9.32524|Friedhof Reistenhausen|
+F|49.77478|9.31490|Jüdischer Friedhof|
+F|49.77495|9.24952||
+F|49.77712|9.38206||
+F|49.78309|9.23857|Friedhof Schmachtenberg|
+F|49.79057|9.26486|Friedhof|
+M|49.70142|9.25681|Weltladen|Mo-Fr 10:00-18:00; Sa 10:00-13:00; PH off
+M|49.70417|9.23764|EDEKA Stenger|Mo-Sa 08:00-20:00; PH off
+M|49.70476|9.24619|Osmanli Market|
+M|49.70482|9.24721|Rewe|Mo-Sa 07:00-20:00; PH off
+M|49.70485|9.24945|Denns BioMarkt|Mo-Sa 09:00-18:00
+M|49.70527|9.24696|ALDI Süd|Mo-Sa 08:00-20:00; PH off
+M|49.70597|9.26271|Norma|Mo-Sa 07:00-20:00
+M|49.70721|9.26187|Lidl|Mo-Sa 07:00-20:00; PH off
+M|49.70772|9.26621|Rewe|Mo-Sa 07:00-20:00; PH off
+M|49.70927|9.26794|Netto Marken-Discount|Mo-Sa 08:00-20:00; PH off
+M|49.71348|9.21525|Rewe|Mo-Sa 07:00-20:00
+M|49.71417|9.21524|Penny|Mo-Sa 07:30-20:00
+M|49.71482|9.21653|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|49.72008|9.21176|Extra-Markt|Mo-Fr 09:00-19:00; Sa 09:00-15:00
+M|49.72064|9.23239|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|49.74219|9.32358|Freud O Mat|
+M|49.75040|9.32597||
+M|49.75399|9.32328|Rewe - Johannes Hösch|Mo-Sa 07:00-22:00; PH off
+M|49.77076|9.34369|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|49.79246|9.26710|Steffi's unverpackt|Th,Fr 09:00-12:30,13:30-18:00; Sa 09:00-12:30; PH off
+T|49.70009|9.25184||Mo-Su 06:00-22:00
+T|49.70104|9.25798||
+T|49.70116|9.24360||
+T|49.70197|9.25655|Klostermauer|Mo-Su 06:00-22:00
+T|49.70200|9.25858||
+T|49.70370|9.32870||
+T|49.70513|9.25919|Parkhaus|
+T|49.70536|9.27052||Mo-Fr 10:00-19:00; Sa 10:00-18:00
+T|49.70614|9.24857||
+T|49.70833|9.23138||
+T|49.71285|9.32703|Toilettenhaus an der Wassertretanlage|08:00-22:00
+T|49.71392|9.27134||
+T|49.71614|9.26482||
+T|49.71669|9.26755||
+T|49.72570|9.22104||
+T|49.72867|9.21622||
+T|49.74326|9.32444||
+T|49.76639|9.26820||
+T|49.77031|9.32230||
+T|49.77228|9.34207||
+T|49.77493|9.25008||
+T|49.77991|9.37622||
+T|49.79294|9.26511||
+W|49.72373|9.23160||
+W|49.72540|9.21801|Point d'eau|
+W|49.72550|9.21498||
+W|49.73936|9.32364||
+W|49.77150|9.33965||

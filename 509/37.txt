@@ -1,0 +1,89 @@
+B|50.90236|7.54144|Bäckerei Schmidt|Mo-Fr 06:00-18:30; Sa 06:00-13:00; Su 07:30-11:30
+B|50.90456|7.54238|Pan Pan|
+B|50.90629|7.59270|Bäckerei Sträßer (Inh. Kai Stühn)|
+B|50.94116|7.45784|panpan Kraus|Mo-Fr 06:00-18:30; Sa 06:00-16:00; Su 07:30-16:30
+B|50.94530|7.58354|Bäckerei Kraus|
+B|50.94654|7.54950|Lange|
+B|50.95069|7.54845|pan-pan - BROTMANUFAKTUR KRAUS|
+B|50.96219|7.50485||
+B|50.96286|7.50347|Kraus|
+B|50.96870|7.52580|Bäckerei Kraus|
+B|50.98602|7.42504|Die Engelsbäckerei|Mo-Fr 06:00-17:00; Sa 06:00-12:00; Su 08:00-12:00; PH off
+B|50.98679|7.40928|Bäckerei & Konditorei Müller|Mo-Fr 05:30-18:30; Sa 05:30-13:00; PH,Su 08:00-12:00
+B|50.98750|7.41110|Schneider's|
+B|50.99539|7.46444|Müller|Mo-Fr 05:30-18:00; Sa 05:30-12:30; Su 07:30-11:00
+C|50.90132|7.54273|Café Engelsstift|
+C|50.90245|7.53970|Schüler- und Jugendcafe Alte Schmiede|Mo-Fr 10:30-15:00, Fr 19:30-23:00
+C|50.90312|7.54090|Eis Venezia|10:00-20:00
+C|50.90497|7.40803|Il Paradiso|Tu-Su,PH 10:00-21:00; Mo off
+C|50.90505|7.54453|Café Tiffany|We-Mo 09:30-18:00
+C|50.90514|7.40775|Descanso|We-Sa 17:00-23:00; Su 14:00-20:00
+C|50.90522|7.40608|Café & Bäckerei Heimann|Mo-Fr 07:30-18:00; Sa 07:30-16:00; Su 07:30-17:00
+C|50.90721|7.54925||
+C|50.90823|7.55481|Fuchs und Igel|
+C|50.93852|7.54826|Schänke Hotel Tropfsteinhöhle|We-Sa 11:30-14:00,17:30-22:00; Su 11:30-14:00,17:30-21:00
+C|50.94121|7.45713|7bürgen|We-Su 14:00-18:00
+C|50.94749|7.54835|Eiscafé Venezia|Mo-Sa 10:00-21:00; Su 11:00-21:00
+C|50.95139|7.54814|Eiscafe Bella Vista|Mo-Su 08:30-20:00
+C|50.97089|7.51249|Bäcker Kraus|Mo-Fr 06:00-18:30; Sa 06:00-17:00; Su 08:00-17:00
+C|50.98303|7.52594|Bäckerei Hesse|
+C|50.98552|7.40921|Café Kostbar|Fr-Su 14:30-17:30
+C|50.98671|7.40808|Schneider's Bäckerei|Mo-Fr 07:00-18:00; Sa 07:00-17:00; Su 08:00-17:00
+C|50.98776|7.41126|Colosseo|
+C|50.98787|7.41133|Eis Cafe Colosseo|
+C|50.99580|7.46438|Eiscafé Dolomiti|PH,Th-Tu 10:00-07:30, We 10:00-14:00
+F|50.90413|7.53961||
+F|50.90533|7.53950|Jüdischer Friedhof|
+F|50.90696|7.40231|Friedhof Much|
+F|50.91162|7.59390||
+F|50.91298|7.40985|Waldruhe Much|
+F|50.92079|7.49282||
+F|50.93652|7.51855||
+F|50.94617|7.45601||
+F|50.95117|7.54610||
+F|50.97033|7.48203|Friedhof Weiershagen|
+F|50.97342|7.51135|Friedhof Oberbantenberg|
+F|50.97896|7.58159||
+F|50.98072|7.41292||
+F|50.98557|7.53977|Friedhof Vollmerhausen|
+F|50.98788|7.49085|Friedhof Osberghausen|
+F|50.99071|7.40211||
+F|50.99219|7.46294||
+F|50.99566|7.46670||
+M|50.90271|7.54000|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|50.90317|7.53945|REWE|
+M|50.90398|7.41163|Aldi Süd|Mo-Sa 08:00-20:00; Su off
+M|50.90433|7.41131|REWE Dornseifer|Su off; Mo-Sa 07:00-20:00
+M|50.94083|7.46927|Frischmarkt Grüßmann|
+M|50.94419|7.45260|Dimas Laden|
+M|50.94429|7.44971|Raiffeisen Genossenschaft|Mo-Fr 09:00-18:00; Sa 09:00-13:00
+M|50.94532|7.58385|Netto Marken-Discount|Mo-Sa 07:00-22:00; PH off
+M|50.94635|7.54945|Rewe am besten Petz|Mo-Sa 07:00-22:00
+M|50.94642|7.45306|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|50.94693|7.45279|Lidl|Mo-Sa 07:00-21:00
+M|50.95062|7.54875|Biomarkt Landgefühl Unverpackt|Mo-Fr 08:00-18:30; Sa 08:00-14:00
+M|50.95099|7.54778|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.95112|7.54901|Biomarkt Landgefühl|Mo-Fr 08:00-18:30; Sa 08:00-14:00
+M|50.96215|7.50495|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|50.96380|7.50282|Dornseifers Frischemarkt|Mo-Sa 07:00-20:00
+M|50.97970|7.58034|Küper Lebensmittel nah & frisch|Mo-Sa 08:00-13:00; Mo-Tu 15:00-18:00; Th-Fr 15:00-18:00
+M|50.98165|7.53066|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.98314|7.53037|Kaufland|Mo-Sa 07:00-22:00
+M|50.98328|7.54122|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.98561|7.41807|Lidl|
+M|50.98584|7.40876|Naturkost Engelskirchen|Mo-Fr 09:00-18:30, Sa 09:00-13:00
+M|50.98591|7.44831|Jaeger Cash & Carry Markt|
+M|50.98596|7.41916|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|50.98731|7.41124|HIT|Mo-Sa 08:00-22:00
+M|50.98844|7.55092|biomarkt|
+M|50.98921|7.47350|ALDI Süd|Mo-Sa 08:00-20:00; PH off
+M|50.98945|7.55208|Lidl|Mo-Sa 07:00-21:00
+M|50.99224|7.45922|REWE|Mo-Sa 07:00-22:00; PH closed
+M|50.99658|7.42366|Avia|
+T|50.93875|7.54816||
+T|50.94637|7.54974||Mo-Sa 07:00-22:00
+T|50.94655|7.54896||
+T|50.94830|7.54315||
+T|50.95095|7.54867|Öffentliche Toilette|
+T|50.97035|7.55233||
+T|50.97167|7.55007||

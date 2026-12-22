@@ -1,0 +1,153 @@
+B|50.80633|2.93830|Bakkerij Hessel|
+B|50.82061|2.83172||
+B|50.84492|2.89076|Fijnbakker Bart|
+B|50.85049|2.88555|'t Belfort|
+B|50.85184|2.88670|Paris Croissant|
+B|50.87309|2.98845|Pieter-Jan|
+C|50.83448|2.99400|Breughelhof|
+C|50.84543|2.86896|Rallye cafe|
+C|50.84611|2.95200|Java Coffee Corner|
+C|50.84639|2.88155|Pacific Eiland|
+C|50.84711|2.95636|Boomerang Snack|
+C|50.84915|2.86548|St. Christophe|
+C|50.85011|2.88500|Slow Wings|Su, We-Fr 10:00-12:30, 14:00-18:30; Sa 09:00-18:30
+C|50.85030|2.88072|'t Binnenhuis 1772|We-Sa 10:00-18:00;Su 14:00-18:00
+C|50.85062|2.88482|Aux Trois Savoyards|
+C|50.85066|2.88498|IzyCoffee|Mo-Su 08:00-18:00
+C|50.85071|2.88538|Il Gusto D'Italia|
+C|50.85083|2.88420|ESTAMINET BIENVENUE|
+C|50.85088|2.85390||
+C|50.85097|2.88395|'t Ganzeke|
+C|50.85156|2.88903|'t Hemelryck|
+C|50.85159|2.88920|Dépot|
+C|50.85173|2.88327|'t Leetvermaak|Tu,Sa 17:00-24:00; We-Su 11:00-14:00,17:00-24:00
+C|50.85198|2.89033|Coffee Break|
+C|50.85207|2.89049|Ypra Inn|
+C|50.85256|2.83452|Boerenhof|
+C|50.85669|2.88559|Mystique|
+C|50.89294|2.98571|De Oude Kaasmakerij|
+F|50.80049|2.84051|Godezonne Farm Cemetery|
+F|50.80329|2.84473|Suffolk Cemetery|
+F|50.80512|2.83910|Klein-Vierstraat British Cemetery|
+F|50.80516|2.84056|Kemmel N°.1 French Cemetery|
+F|50.80629|2.93633|Begraafplaats Hollebeke|
+F|50.81084|2.85936|Elzenwalle Brasserie Cemetery|
+F|50.81122|2.84989|Ridge Wood Military Cemetery|
+F|50.81296|2.88694|Bus House Cemetery|
+F|50.81299|2.97947|Nieuwe Begraafplaats Zandvoorde|
+F|50.81310|2.98032||
+F|50.81320|2.98023|Zandvoorde Churchyard (CWGC)|
+F|50.81367|2.90963|Oak Dump Cemetery (CWGC)|
+F|50.81377|2.98343|Zantvoorde British Cemetery (CWGC)|
+F|50.81690|2.87609||
+F|50.81758|2.87350|Voormezeele Enclosures N°.1 and N°.2|
+F|50.81789|2.83202||
+F|50.81823|2.83222|Dickebusch New Military Cemetery Extension|
+F|50.81829|2.83285|Dickebusch New Military Cemetery|
+F|50.81877|2.87383|Voormezeele Enclosure N°.3|
+F|50.81932|2.83322|Dickebusch Old Military Cemetery|
+F|50.81941|2.91376|Hedge Row Trench CWGC Cemetery|
+F|50.81959|2.83279||
+F|50.82028|2.89942|Spoilbank Cemetery|
+F|50.82091|2.91303|First D.C.L.I. CWGC Cemetery, The Bluff|
+F|50.82144|2.90146|Chester Farm Cemetery|
+F|50.82230|2.91538|Woods CWGC Cemetery|
+F|50.82323|2.82041|The Huts Cemetery|
+F|50.82801|2.92326|Larch Wood (Railway Cutting) Cemetery|
+F|50.82826|2.89045|Bedford House Cemetery|
+F|50.82929|2.90814|Blauwepoort Farm Cemetery|
+F|50.83502|2.90208|Railway Dugouts Burial Ground (Transport Farm)|
+F|50.83546|2.92282||
+F|50.83549|2.93859|Maple Copse CWGC Cemetery|
+F|50.83564|2.99440||
+F|50.83568|2.92249|Zillebeke Churchyard CWGC Cemetery|
+F|50.83818|2.94411|Sanctuary Wood Cemetery|
+F|50.83907|2.86179|Belgian Battery Corner Cemetery|
+F|50.83973|2.92008|Tuileries British Cemetery (CWGC)|
+F|50.84225|2.92191|Perth Cemetery (China Wall)|
+F|50.84456|2.88920|Ramparts CWGC Cemetry|
+F|50.84517|2.94267|Hooge Crater Cemetery|
+F|50.84731|2.92860|Birr Cross Roads CWGC Cemetery|
+F|50.84761|2.81922|Vlamertinghe New Military Cemetery|
+F|50.84827|2.85807|Divisional CWGC Cemetery|
+F|50.84951|2.90464|Menin Road South Military Cemetery|
+F|50.85228|2.93703|R.E. Grave, Railway Wood|
+F|50.85335|2.85741|Railway Chateau Cemetery|
+F|50.85342|2.87748|Ypres Reservoir Cemetery|
+F|50.85348|2.89799||
+F|50.85385|2.89771|Ypres Town Cemetery Extension|
+F|50.85504|2.80882|Hop Store Cemetery|
+F|50.85586|2.99179|Buttes New British Cemetery|
+F|50.85587|2.82056|Vlamertinghe Military Cemetery|
+F|50.85734|2.99046|Polygon Wood Cemetery|
+F|50.85762|2.81998|Begraafplaats Vlamertinge|
+F|50.85997|2.91008|Potijze Burial Ground Cemetery|
+F|50.86127|2.91514|Potijze Chateau Lawn Cemetery|
+F|50.86140|2.91592|Potijze Chateau Grounds Cemetery|
+F|50.86163|2.91320|Potijze Chateau Wood Cemetery|
+F|50.86191|2.89888|White House CWGC Cemetery|
+F|50.86306|2.92622|Cimetière militaire français Saint-Charles de Potyze|
+F|50.86369|2.93108|Aeroplane Cemetery|
+F|50.86413|2.87789|Duhallow Advanced Dressing Station Cemetery (CWGC)|
+F|50.86455|2.89482|La Brique Military CWGC Cemetery N°.1|
+F|50.86470|2.90331||
+F|50.86490|2.90376||
+F|50.86499|2.89425|La Brique Military CWGC Cemetery N°.2|
+F|50.86815|2.84867||
+F|50.86895|2.91091|Wieltje Farm CWGC Cemetery|
+F|50.86908|2.91669|Oxford Road Cemetery|
+F|50.87089|2.87309|Essex Farm Cemetery|
+F|50.87305|2.89753|New Irish Farm Cemetery|
+F|50.87328|2.89351|La Belle Alliance Cemetery|
+F|50.87426|2.89400|Divisional Collecting Post Cemetery & Extension|
+F|50.87532|2.99061|Begraafplaats Zonnebeke|
+F|50.87638|2.86849|Bard Cottage Cemetery|
+F|50.87662|2.91643|Buffs Road Cemetery|
+F|50.87707|2.84524|Solferino Farm Cemetery|
+F|50.87818|2.91146|Track "X" Cemetery|
+F|50.87954|2.93688|Bridge House Cemetery|
+F|50.88016|2.92653|Seaforth Cemetery, Cheddar Villa|
+F|50.88062|2.81651||
+F|50.88152|2.97192|Dochy Farm New British Cemetery|
+F|50.88285|2.86227|Talana Farm Cemetery|
+F|50.88377|2.89337|No Man's Cot CWGC Cemetery|
+F|50.88519|2.87807|Colne Valley CWGC Cemetery|
+F|50.88669|2.88198|Welsh Cemetery (Caesar's Nose)|
+F|50.88716|2.99918|Tyne Cot Cemetery|
+F|50.88781|2.93569|Saint Julien Dressing Station CWGC Cemetery|
+F|50.88901|2.83164|Bleuet Farm Cemetery|
+F|50.89034|2.93803||
+F|50.89088|2.90897|Minty Farm Cemetery|
+F|50.89509|2.85596|Begraafplaats Boezinge|
+F|50.89546|2.85571|Boezinge Churchyard|
+F|50.89554|2.88161|Dragoon Camp Cemetery|
+F|50.89575|2.85588||
+F|50.89947|2.87214|Artillery Wood Cemetery|
+M|50.83414|2.99248|Spar Express|
+M|50.84031|2.88581|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.84835|2.88701|Spar|
+M|50.84889|2.91269|Lukoil Shop|Mo-Fr 06:30-19:30, Sa 08:00-19:00
+M|50.84937|2.90246|ALDI|Mo-Sa 08:30-19:00
+M|50.85186|2.87314|Delhaize|Mo-Sa 08:00-20:00; Fr 08:00-21:00
+M|50.85186|2.88964|Bio-Vita|
+M|50.85205|2.89609|Spar|
+M|50.85305|2.87312|Aldi|Mo-Sa 08:30-19:00
+M|50.85477|2.96955|'t Wynkeltje|
+M|50.86998|2.97893|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|50.87337|2.98661|Traiteur Bruno|
+M|50.87433|2.98662|Delhaize|
+M|50.89376|2.85977|Spar|
+T|50.81315|2.92346||
+T|50.81809|2.90946||
+T|50.81938|2.89935||
+T|50.81984|2.89994||
+T|50.82271|2.90619||
+T|50.84762|2.87974||
+T|50.85130|2.88514||24/7
+T|50.87025|2.98812||
+W|50.81697|2.87586||
+W|50.82268|2.90653||
+W|50.83541|2.99412||
+W|50.84735|2.89800||
+W|50.85730|2.81954||
+W|50.87424|2.99142||

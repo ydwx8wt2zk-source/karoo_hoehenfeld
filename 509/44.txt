@@ -1,0 +1,27 @@
+B|50.93310|8.94670|Bäckerei Bubenheim|
+B|50.97193|8.86870|Schwälmer Brotladen|
+B|50.97292|8.96924|Bäckerei Metz|
+B|50.97392|8.86749|Bäcker Müller|
+C|50.97178|8.96974|Eiscafe San Marco|
+F|50.91031|8.90709|Friedhof Albshausen|
+F|50.91589|8.95257|Friedhof Halsdorf|
+F|50.91653|8.95253|Jüdischer Friedhof|
+F|50.91945|8.84510|Friedhof Bracht|
+F|50.93350|8.94414|Friedhof Wohra|
+F|50.94254|8.92062|Friedhof Langendorf|
+F|50.95011|8.99110|Friedhof Schiffelbach|
+F|50.96487|8.92856|Friedhof Hertingshausen|
+F|50.96881|8.96842|Friedhof Gemünden|
+F|50.96930|8.94895|Jüdischer Friedhof|
+F|50.97390|8.87302|Friedhof Rosenthal|
+F|50.97446|8.87225||
+F|50.97766|8.97385||
+F|50.98640|8.92484|Friedhof Lehnhausen|
+F|50.99104|8.97722||
+F|50.99927|8.88993||
+M|50.97201|8.86875|nahkauf|Mo-Fr 08:00-19:00; Sa 08:00-14:00
+M|50.97479|8.97240|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.97544|8.97178||
+M|50.98260|8.97079|REWE|
+M|50.98331|8.97168|ALDI Nord|Mo-Sa 07:00-20:00; PH off
+T|50.97009|8.97602||

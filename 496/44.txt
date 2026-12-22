@@ -1,0 +1,77 @@
+B|49.61315|8.85317|Tiroler Backhaus|Th-Sa 06:00-12:00; Su 08:00-11:00
+B|49.63565|8.83234||
+B|49.65940|8.99255|Odenwälder Landbäckerei|
+B|49.65961|8.99086|Kraft-Friedrich|
+B|49.65985|8.99076|Backhaus Bickert|
+C|49.61524|8.85594|Eiscafé La Guglia|
+C|49.62170|8.94550|Café Marbachtal|Th-Sa 13:00-17:00; Su 09:00-17:00
+C|49.62867|8.85234|Nibelungencafe|We-Sa 12:00-18:00; Su 09:00-18:00; Mo,Tu off
+C|49.63582|8.83261|Cafe am Markt|07:00-17:00; Tu off
+C|49.64270|8.84559|Café Bauer|Tu-Su 10:00-18:00
+C|49.64476|8.88725|Hofcafé Im Griene|
+C|49.65623|8.99038|Güterhalle|
+C|49.65672|8.99168|Lieblings Café|Mo-Tu,Th 09:00-21:00; We off; Fr-Sa 09:00-22:30; Su 10:00-20:00
+C|49.65699|8.99378|La Cremaria|
+C|49.65826|8.99166|PASSAGE Café + Pasteria|
+C|49.65838|8.99213|BROTal|
+C|49.65932|8.99139|Kaffeehaus|
+C|49.65939|8.99094|Eiscafe Adria|
+C|49.66010|8.99299|Eiscafe Cortina|
+C|49.67440|8.92542|KEKS|Su 14:00-17:00
+F|49.60147|8.82750|Friedhof Kocherbach|
+F|49.60192|8.85590|Friedhof Affolterbach|
+F|49.60718|8.99257|Friedhof Ebersberg|
+F|49.61164|8.85827|Friedhof Wahlen|
+F|49.61264|8.90808|Friedhof Güttersbach|
+F|49.61426|8.85268|Ehrenfriedhof|
+F|49.61473|8.83582|Friedhof Scharbach|
+F|49.61995|8.92803|Friedhof Hüttenthal|
+F|49.62439|8.83587|Friedhof Litzelbach|
+F|49.62954|8.85874|Friedhof Gras-Ellenbach|
+F|49.63149|8.98424|Friedhof Günterfürst|
+F|49.63654|8.82859|Friedhof Hammelbach|
+F|49.64169|8.89824|Friedhof Hiltersklingen|
+F|49.65332|8.96513|Friedhof Elsbach|
+F|49.65471|8.84805||
+F|49.65485|8.92814|Friedhof Untermossau|
+F|49.65665|8.84529|Friedhof Weschnitz|
+F|49.65963|8.99804|Erbacher Friedhof|
+F|49.66693|8.80807|Friedhof Krumbach|
+F|49.67170|8.92397|Obermosssau|
+F|49.67480|8.97296|FriedWald Michelstadt|
+F|49.67620|8.88707|Friedhof Rohrbach|
+F|49.67674|8.97725|FriedWald Michelstadt|
+F|49.67994|8.86121|Friedhof Erzbach|
+F|49.68034|8.84657|Friedhof Ober-Ostern|
+F|49.68272|8.99297|Friedhof Steinbach|
+F|49.68401|8.96933|Friedhof Steinbuch|
+F|49.69625|8.81859|Friedhof Gumpen|
+F|49.69965|8.84936|Leimbergfriedhof Reichelsheim|
+M|49.60829|8.85682||
+M|49.60834|8.85678|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|49.61980|8.94460|Molkereilädchen Hüttenthal|Mo-Fr 08:00-17:00, Sa 08:00-13:00
+M|49.62920|8.85974|Drogerie Rosenflair|
+M|49.66041|8.99050|Rewe|Mo-Fr 08:00-19:00; Sa 08:00-18:00
+M|49.66210|8.99090|Edeka|Mo-Sa 07:00-22:00
+M|49.66704|8.99117|Lidl|Mo-Sa 07:00-21:00
+M|49.66819|8.99106|Denns BioMarkt|Mo-Sa 08:00-19:00
+M|49.66900|8.99727|EDEKA Gunkel|Mo-Sa 08:00-21:00
+M|49.67076|8.99299|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.67409|8.92575|Dingeldein / Bau Kredel|Mo-Sa 08:00-12:30, Mo-We,Fr 15:00-18:00
+T|49.60841|8.97627||
+T|49.60878|8.96913||
+T|49.61394|8.85400||Mo-Su 08:00-18:00
+T|49.63183|8.82972||
+T|49.63568|8.83185||24/7
+T|49.64800|8.81025||
+T|49.65011|8.99354||
+T|49.65611|8.99457||
+T|49.65620|8.99047||
+T|49.65630|8.97405||
+T|49.66227|8.99548||
+T|49.66348|8.99948||
+T|49.67715|8.97080||
+T|49.67718|8.97786||
+W|49.61501|8.91255|Kiliansbrunnen|
+W|49.64813|8.81031||
+W|49.65631|8.84491||

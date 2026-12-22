@@ -1,0 +1,54 @@
+B|53.11701|7.96884|Bäckerei & Konditorei Springer|
+B|53.11801|7.82249|Bäckerei Glup|Mo-Sa 06:30-18:00; Su 07:00-11:00
+B|53.12177|7.97538|Bäckerei Behrens-Meyer|Mo-Fr 06:00-18:30; Sa 06:00-17:00; Su 06:30-11:00
+B|53.12265|7.81756|Backhaus Gröneweg|Mo-Fr 05:30-18:00; Sa 05:30-13:00; Su 08:00-11:00
+B|53.12287|7.92496|Bäckerei Glup GmbH|Mo-Fr 05:30-18:00; Sa 05:30-13:00; Su 08:00-11:00
+B|53.12760|7.98049|Bäckerei Behrens-Meyer|
+B|53.18263|7.99718|Bäckerei Hoppmann im Combi Bad Zwischenahn|Mo-Sa 08:00-21:00; Su 08:00-18:00
+B|53.19272|7.98619|Müller & Egerer|Mo-Fr 06:30-18:00; Sa 06:30-17:00; Su 07:00-17:00
+C|53.10029|7.94519|Mölkhus unter den alten Linden|Mo-Fr off; Sa-Su 13:00-18:00; PH off
+C|53.11798|7.82238|Café Glup|Mo-Sa 06:30-18:00; Su 07:00-11:00
+C|53.12438|7.98066|Traumbohne|Tu-Fr 09:00-12:30,14:00-17:00; Sa 09:00-12:00,14:00-17:00; Su 14:00-17:00; Mo,PH off
+C|53.12650|7.98325|Müller & Egerer|Mo-Fr 06:30-18:00; Sa 06:30-16:00; Su 07:00-17:00
+C|53.12722|7.98389|Ellys Cafè|Tu-Su 09:00-17:00
+C|53.12995|7.98508|Blumenberg|
+C|53.14386|7.94080|Neumanns Ponyhof|Mo-Fr 18:00-22:00; PH,Su 12:00-14:00,18:00-22:00
+C|53.14799|7.86632|Lüdge Bargkaffee|
+C|53.17956|7.98397|Cafe & Hotel Plauderei|
+C|53.18180|7.99597||
+C|53.18547|7.99288|Oldenburger Eismanufaktur|12:00-19:00
+C|53.19178|7.98155|Ammerländer Landcafé|Tu-Su,PH 09:00-16:00
+C|53.19596|7.99382|Café Zum Fischereihafen|Tu-Su 11:00-20:00
+F|53.12469|7.81680||
+F|53.12937|7.98448|Friedhof Edewecht|
+F|53.13018|7.98917|Friedhof Edewecht|
+F|53.13809|7.88000|Friedhof Westerscheps|
+F|53.17528|7.81948|Ev.-lutherischer Friedhof Apen-Godensholt|
+F|53.18210|7.99259|Neuer Friedhof|
+F|53.19617|7.87000|Friedwald|
+F|53.19618|7.87103|Waldfriedhof Ocholt Howiek|
+M|53.11733|7.96358|Getränkemarkt Gersema|
+M|53.11822|7.82229|EDEKA Schmidt|Mo-Sa 07:00-20:00; Su,PH off
+M|53.12083|7.81863||
+M|53.12093|7.97458|Rewe|Mo-Sa 07:00-22:00; Su,PH off
+M|53.12191|7.97535|Lidl|Mo-Sa 07:00-21:00; PH,Su off
+M|53.12742|7.98024|EDEKA|Mo-Sa 07:00-20:00
+M|53.12796|7.98106|Aldi|Mo-Sa 07:00-20:00; PH,Su off
+M|53.13074|7.98444|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|53.13141|7.98845|Combi|Mo-Sa 08:00-22:00, PH off
+M|53.17001|7.99864|Avia Servicestation|
+M|53.17853|7.99542|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|53.18051|7.99823|E-Center Warnken|Mo-Sa 06:30-21:45
+M|53.18279|7.99680|Combi|Mo-Sa 08:00-22:00; Su 10:00-18:00
+M|53.18294|7.99564|Lidl|Mo-Sa 07:00-21:00; Su 10:00-18:00
+M|53.19196|7.98180|EDEKA|Mo-Sa 07:00-20:00
+M|53.19881|7.87919|SnackEck Ocholter Kreuz|24/7
+T|53.12192|7.93711||Mo-Su 10:00-18:00
+T|53.13248|7.98704||
+T|53.13803|7.87958||
+T|53.18202|7.99252||Mo-Th 08:00-15:30; Fr 08:00-13:30; Sa,Su,PH off
+T|53.18601|7.87306||
+T|53.18710|7.89329||
+T|53.19269|7.99288||
+T|53.19573|7.87263||
+W|53.12190|7.93712||Mo-Su 09:00-18:00

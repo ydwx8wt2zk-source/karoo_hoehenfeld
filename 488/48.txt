@@ -1,0 +1,129 @@
+B|48.80098|9.79951|Thorwart|
+B|48.80102|9.78854|Berroth Backparadies|Mo-Fr 05:15-18:00; Sa 06:30-13:00
+B|48.80129|9.79720|Emil Reimann|
+B|48.80135|9.79265|Schmid & Kuhn|Mo-Sa 07:00-22:00; Su, PH off
+B|48.80195|9.79936|Stemkes Backstube|
+B|48.80195|9.79951|Bäckerei Stemke - Konditorei & Café|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su,PH off
+B|48.80225|9.79879|Bäckerei A. Frey|
+B|48.81298|9.75310|Ecker|Mo-Fr 06:00-18:00; Sa 06:00-12:30
+B|48.81549|9.77857|Schmid Kuhn|Mo-Fr 06:00-18:00; Sa 06:00-12:30; Su 08:00-16:00
+B|48.81800|9.78289|Mühlhäuser|Mo-Sa 06:00-20:00, Su 07:30-17:00
+B|48.82147|9.79616|Schmid Kuhn|Mo-Fr 06:00-18:00; Sa 06:00-12:30; Su, PH off
+B|48.82364|9.79775|Bäckerei Hummler|Mo-Fr 06:00-18:00; Sa 06:00-12:00
+B|48.82989|9.79463|Mühlhäuser|Mo-Sa 08:00-20:00; Su, PH off
+B|48.83096|9.79402|Schmid-Kuhn|Mo-Fr 07:00-19:00; Sa 07:00-16:00; PH closed
+B|48.83877|9.68971|Mühlhäuser|
+B|48.84230|9.73005|Schmid-Kuhn|
+B|48.84365|9.71848|Bäckerei Konditorei Köngeter|Mo-Fr 05:30-18:00; Sa 05:30-12:30; Su,PH 08:00-11:00
+B|48.85710|9.62538|MayerS|Mo-Fr 06:00-18:00; Sa 06:00-12:30; Su 08:00-11:00
+B|48.85898|9.79484|Schmid & Kuhn|
+B|48.87384|9.63437|MaierS|Mo-Fr 06:00-18:00; Sa 06:00-12:30; Su 07:00-14:00
+B|48.87387|9.62732||Mo-Sa 08:00-21:00; PH off
+B|48.87494|9.63506|Bäckerei Jooss|Mo-We,Fr 06:00-18:00; Sa 06:00-12:30; Su 08:00-11:00
+B|48.87520|9.76155|Ecker Holzofenbäckerei|
+B|48.87653|9.63436|Bäckerei Hagner|Tu-Fr 06:15-17:45; Sa 06:15-12:30
+B|48.87677|9.63331|Köngeter|Mo-Fr 06:30-18:30; Sa 06:30-12:30; PH,Su closed
+C|48.80009|9.79638|Café Margrit|Mo-Sa 09:30-19:00; Su,PH 10:00-19:00
+C|48.80018|9.79730|Bühr's|Mo-Sa 07:00-17:00; Su, PH off
+C|48.80020|9.79779|San Marco|Mo-Su 10:00-22:00
+C|48.80037|9.79767|Grüne Brezel|Mo-Fr 07:00-17:00; Sa 07:00-13:00; Su,PH off
+C|48.80038|9.79723|Gelatone|
+C|48.80052|9.79149|Forum|Mo-Su 09:00-22:00
+C|48.80087|9.79802|Oh Mother|
+C|48.80090|9.79406|Mio|
+C|48.80092|9.79944|Gelateria del Corso|
+C|48.80107|9.79329|TeeTaaTee|
+C|48.80115|9.79355|Life cafe u. bar|
+C|48.80117|9.79992|Choco Kebab|Mo-Sa 07:00-20:00; PH off
+C|48.80141|9.79572|Simitçi|Mo-Fr 07:00-17:00; Sa 08:00-17:00; Su 09:00-14:00
+C|48.80154|9.79788|Paletti Kulturcafe|Th-Sa 10:00-16:00; Su-We off
+C|48.80166|9.79603|Café Pabst|Tu-Fr 11:00-17:00; Sa 09:30-17:00
+C|48.80175|9.79682|Nomué Cafe|Mo 09:00-18:00, We-Sa 09:00-18:00, Su 10:00-17:00
+C|48.80181|9.79799|Eisdiele|
+C|48.80193|9.79611|Spitalmühle|
+C|48.80195|9.79923|Café Parantez|
+C|48.80197|9.79966|Café Mikro|
+C|48.80198|9.79951|Café Stemke|Mo-Fr 06:30-18:00; Sa 06:30-18:00; PH,Su off
+C|48.80212|9.79868|Terrasse|
+C|48.80241|9.79743|Café Ouzeri|
+C|48.80644|9.79953|Cafe Dance|
+C|48.81269|9.77049|Bühr’s Secret Garden|09:00-sunset
+C|48.82104|9.79603|Café Colosal|Mo-Fr 14:00+; Sa 11:00+; Su 10:00-20:00
+C|48.86010|9.62940|Espresso Gleis 1|Fr-Su 11:00-20:00
+C|48.86049|9.76226|Hof Cafe|Sa 11:00-21:00, Su 13:30-19:00 // "nach Vereinbarung"
+C|48.87323|9.63296|Café Westkastell|We-Sa 09:00-18:00; Su 10:00-18:00
+C|48.87425|9.63498|Il Nuovo Gelato|
+C|48.87452|9.63522|Café Trissler|
+C|48.87675|9.63435|Backcafé Behrens|Sa 08:00-12:30; Tu-Fr 08:00-13:00
+C|48.87686|9.63498|Eiscafé Garda|
+C|48.88280|9.60845||
+F|48.80248|9.65281||
+F|48.80968|9.75188|Friedhof Großdeinbach|
+F|48.81415|9.77107|Friedhof Wetzgau|
+F|48.82416|9.79542|Friedhof Mutlangen|
+F|48.83499|9.63654||
+F|48.83967|9.67940|Friedhof Pfahlbronn|
+F|48.84298|9.72286|Friedhof Alfdorf|
+F|48.85471|9.66138|Friedhof Rienharz|
+F|48.85568|9.62320|Friedhof Breitenfürst|
+F|48.86125|9.78116|Friedhof Zimmerbach|
+F|48.86819|9.63829|Tannwaldfriedhof|
+F|48.86925|9.78703||
+F|48.87689|9.63198|Alter Friedhof|
+F|48.88077|9.76507||
+F|48.88584|9.72700|Friedhof Vordersteinenberg|
+M|48.80067|9.79823|Reformhaus Escher|Mo-Fr 08:30-18:30; Sa 08:30-16:00; PH off
+M|48.80122|9.79851|Supermarket Alsed|
+M|48.80133|9.79773|Super Tehran|Mo-Fr 10:00-20:00; Sa 10:00-21:00
+M|48.80136|9.79958|Istanbul Bazar|
+M|48.80137|9.79287|REWE|Mo-Sa 07:00-22:00
+M|48.80199|9.79986|Tilly's Markt|Tu-Fr 09:30-19:30; Mo, Sa 09:30-19:00; Su, PH off
+M|48.80208|9.78961|Tekbir Center|Mo-Th 08:30-19:00, Fr-Sa 08:30-20:00
+M|48.81190|9.75369|Dorfladen Großdeinbach|Mo-Fr 07:00-18:00; We,Sa 07:00-13:00; PH off
+M|48.81805|9.78319|Netto Marken-Discount|Mo-Sa 07:00-22:00; PH off
+M|48.81854|9.78420|Lidl|Mo-Sa 07:00-21:00; PH off
+M|48.81871|9.78128|REWE|Mo-Sa 07:00-24:00; PH off
+M|48.82410|9.79825|AK Supermarkt|Mo-Sa 08:30-19:00; Su, PH off
+M|48.82973|9.79555|Aldi Süd|Mo-Sa 08:00-20:00; Su, PH off
+M|48.82993|9.79494|Edeka Hudelmaier|Mo-Sa 08:00-21:00; Su,PH off
+M|48.83117|9.79399|PENNY|Mo-Sa 08:00-21:00, PH off
+M|48.83859|9.68956|PENNY|Mo-Sa 07:30-21:00
+M|48.84249|9.73025|REWE|Mo-Sa 07:00-22:00; PH off
+M|48.84260|9.70876|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|48.85884|9.79469|Dorfladen Durlangen|Mo-Fr 08:00-18:00; We, Sa 08:00-12:30; Su, PH off
+M|48.87189|9.62919|Lidl|Mo-Sa 07:00-22:00
+M|48.87231|9.62760|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|48.87383|9.62754|EDEKA|Mo-Sa 08:00-20:00; PH off
+M|48.87525|9.76168|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|48.87556|9.63574|NORMA|Mo-Sa 07:00-20:00
+M|48.88246|9.76331|REWE|Mo-Sa 08:00-21:00; PH off
+T|48.80049|9.78713||
+T|48.80094|9.78831||
+T|48.80105|9.78911||
+T|48.80109|9.79576||
+T|48.80130|9.79059||
+T|48.80182|9.78503||
+T|48.81242|9.77586||
+T|48.81395|9.77287||
+T|48.82292|9.79733||
+T|48.82395|9.79845||
+T|48.85148|9.67697||
+T|48.85307|9.64051||
+T|48.85609|9.63125||
+T|48.86766|9.63211||
+T|48.87237|9.62751||
+T|48.87413|9.63066||
+T|48.87452|9.63475||
+T|48.87730|9.63466||
+T|48.88179|9.60678||
+T|48.88475|9.60277||
+W|48.80036|9.78988|Trinkbrunnen "Remsgarten"|
+W|48.80064|9.78520|Trinkbrunnen "Eule Wissenswerkstatt"|
+W|48.80100|9.78913|Trinkbrunnen "Bahnhof"|
+W|48.80100|9.79339|Trinkbrunnen "Ledergasse"|24/7
+W|48.80134|9.78798|Trinkbrunnen "Jugendsportplatz am Bahnhof"|
+W|48.81227|9.68726||
+W|48.81277|9.67809||
+W|48.81280|9.77843||
+W|48.81366|9.77463|Trinkbrunnen "Himmelsgarten"|
+W|48.82496|9.71044|Moltenwaldbrunnen|

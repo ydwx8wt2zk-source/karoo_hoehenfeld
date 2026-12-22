@@ -1,0 +1,117 @@
+B|48.10905|8.73523|Backhaus Licht|
+B|48.11258|8.60295|Kopp|
+B|48.11261|8.60087|Knaus|
+B|48.12734|8.70866|Backstube|
+B|48.13403|8.75422|Weber|
+B|48.14516|8.78803||
+B|48.14531|8.79116|Backhaus Licht|Mo-Fr 05:00-18:00; Sa 09:00-18:00; Su 07:00-16:00
+B|48.14744|8.70281|Felsenbeck|
+B|48.14837|8.64215|Bäckerei Krachenfels|Mo-Sa 08:00-20:00
+B|48.14878|8.69580|'s Backkörble|Mo-Fr 06:30-18:00; Sa 06:30-13:00
+B|48.14955|8.63935|Bäckerei Sehne im Kaufland|
+B|48.15663|8.61490|'s Backkörble|Mo-Fr 06:30-18:00; Sa 06:30-17:00; Su 07:30-17:00
+B|48.15831|8.62087|Bäckerei Stemke|Mo-Fr 07:00-18:00; Sa 07:00-12:00; Su 08:00-12:00
+B|48.16037|8.63165|Storz|Mo-Sa 06:30-18:30, Su 07:30-17:00
+B|48.16105|8.63983|Balkan Spezialitäten Rottweil|
+B|48.16150|8.63163|Meisterbäckerei Schneckenburger|
+B|48.16269|8.63357|Stemke|Mo-Fr 07:00-18:00; Sa 07:00-12:00; Su 08:00-12:00
+B|48.16374|8.62836|Natur-Bäckerei & Bio-Feinkost|
+B|48.16411|8.61008|Meisterbäckerei Schneckenburger|
+B|48.16500|8.63925|Bahnhofs Backshop|Mo-Fr 06:00-16:00; Sa-Su 06:00-14:00
+B|48.16532|8.60360|'s Backkörble Dietmar Keller|Mo-Sa 06:30-19:00; Su 07:30-10:30
+B|48.16678|8.62849|Geiger|
+B|48.16719|8.62382|Eugen Mink|Mo-Sa 06:00-17:30; Su 07:00-12:00
+B|48.16723|8.62638|Kutmühle|Mo-Th 07:30-12:30,14:00-18:00; Sa 06:30-12:30
+B|48.16770|8.62702|Bäckerei Schneckenburger|Mo-Fr 06:30-18:30; Sa 06:30-13:00; Su 08:00-11:00
+B|48.16787|8.62667|Cafe Herz|Tu-Su 10:30-19:00
+B|48.16813|8.62648|Ifenthaler Naturbäckerei|
+B|48.16849|8.62710|Gulde|Mo-Fr 07:00-18:00; Sa 07:00-17:00; Su,PH 08:00-18:00
+B|48.16906|8.62183|Markt-Bäckerei|Mo-Sa 07:00-21:00; Su 08:00-11:00
+B|48.16926|8.78414|Meisterbäckerei Schneckenburger|Mo-Sa 06:00-19:00; Su 07:00-12:00
+B|48.19679|8.69778||
+C|48.12579|8.63033|Schnitte's Cafe|Mo-Fr 06:00-19:00, Sa 06:00-18:00, Su 07:00-18:00
+C|48.13440|8.75335|Lemberg-Café|Su 11:00-18:00 // "nach Anmeldung für Gesellschaften ab 15 Personen"
+C|48.15564|8.62679|K5-Bistro|
+C|48.16003|8.63143|B2 Biobistro|Mo-Fr 07:00-19:00; Sa 07:00-16:00; Su 08:00-13:00
+C|48.16058|8.62289|Schulmensa|
+C|48.16258|8.63058|Cafe Herz|Mo-Sa 06:00-18:00, Su 07:00-18:00
+C|48.16505|8.61254|HELIOS Klinik Rottweil Café|Mo-Fr 07:00-17:15; Sa-Su 08:00-17:15
+C|48.16614|8.62406|Zum Kapuziner|Mo-Fr 09:00-17:30; Sa,Su off
+C|48.16633|8.62555|Cafe Känzele|Mo,Tu off; We-Fr 10:00-22:00; Sa 08:00-22:00; Su 12:00-18:00
+C|48.16674|8.62429|L-Lounge|Tu-Fr 12:00-14:30,17:30-21:00; Sa 11:00-21:00; Su 10:00-21:00; Mo off
+C|48.16685|8.62843|Petite Confiserie Graf|Tu,Fr,Sa 10:00-18:00, We,Fr 10:00-16:00
+C|48.16696|8.62801|Lüthy|
+C|48.16712|8.62579|Style|
+C|48.16784|8.62574|Konditorei-Cafe - Schädle|Mo-Fr 09:30-18:30; Sa 09:00-18:00; Su 10:00-18:00; Tu off
+C|48.16785|8.62658|Eiscafé Pinocchio|Tu-Su 10:00-20:00; Mo off
+C|48.16794|8.62689|Cafe Storz|Mo-Fr 06:30-18:30; Sa 06:30-17:00; Su off
+C|48.16809|8.62834|Eiscafé Venezia|
+C|48.17258|8.78513|Café Cappucino|
+C|48.17682|8.61441|Im Indy Kart Gebäude|
+C|48.18555|8.71917||
+F|48.10068|8.79966||
+F|48.10874|8.73223||
+F|48.10946|8.60631|Friedhof Deißlingen|
+F|48.11069|8.68236|Friedhof Aixheim|
+F|48.12834|8.62094||
+F|48.13079|8.67677||
+F|48.13185|8.70897|Friedhof|
+F|48.13638|8.75375|Heilig Kreuz Kirche|
+F|48.14326|8.79802||
+F|48.14443|8.62548|Friedhof Bühlingen|
+F|48.14590|8.70177|Friedhof Wellendingen|
+F|48.15132|8.62886|Friedhof|
+F|48.15274|8.72280|Friedhof|
+F|48.15912|8.64663||
+F|48.16137|8.65745|Friedhof Göllsdorf|
+F|48.16210|8.64088|Jüdischer Friedhof|
+F|48.16285|8.63866|Stadtfriedhof|
+F|48.16595|8.68643|Friedhof Feckenhausen|
+F|48.16971|8.73952|KZ-Friedhof Schörzingen|
+F|48.17091|8.78334||
+F|48.18176|8.74940||
+F|48.19038|8.76811|Friedhof Weilen unter den Rinnen|
+F|48.19112|8.71184|Friedhof Zepfenhan|
+F|48.19309|8.79922|Friedhof Ratshausen|
+F|48.19525|8.69853|Friedhof|
+M|48.11824|8.60951|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|48.11985|8.73826|Penny|Mo-Sa 07:00-21:00
+M|48.13772|8.75694|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|48.13902|8.76552|EDEKA Rager|Mo-Sa 08:00-21:00
+M|48.14395|8.78685|Lidl|
+M|48.14476|8.79269|Aldi Süd|Mo-Sa 08:00-20:00
+M|48.14526|8.78777|EDEKA Rager|Mo-Sa 08:00-20:00
+M|48.14556|8.63838|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|48.14727|8.79460|Norma|Mo-Sa 07:00-21:00
+M|48.14867|8.69576|Netto City|Mo-Sa 07:00-21:00
+M|48.14921|8.63957|Kaufland|Mo-Sa 07:00-22:00; PH off
+M|48.15744|8.64362|Bauermarkt Schwalb|Tu-Fr 08:00-18:00; Sa 07:30-12:00
+M|48.15979|8.62851|The Fitness store|
+M|48.16001|8.63157|B2 Biomarkt|Mo-Fr 08:00-19:00; Sa 08:00-15:00; Su off
+M|48.16100|8.63069|Lidl|Mo-Sa 07:00-21:00; Su off
+M|48.16133|8.63839|Mila Market|Mo-Sa 08:30-19:00
+M|48.16296|8.63294|Quing Ping Markt|
+M|48.16331|8.65879|Rieger Frischmarkt|Mo-Fr 07:00-18:30; Sa 07:00-13:00
+M|48.16397|8.61024|REWE|Mo-Sa 07:00-22:00
+M|48.16471|8.60679|Benz Markt|Mo-Fr 08:30-19:00; Sa 08:00-18:00; Su off
+M|48.16530|8.60385|Netto Marken-Discount|Mo-Sa 07:00-22:00; Su off
+M|48.16767|8.62433|Weltladen Rottweil|Mo-Fr 10:00-13:00,14:00-18:00; We 09:00-13:00,14:00-18:00; Sa 09:00-13:00
+M|48.16779|8.62801|Käse Caduff|Tu-Fr 08:30-12:30,14:30-18:00; Sa 07:00-13:00
+M|48.16782|8.62771|Snack Tempel|24/7
+M|48.16911|8.78401|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|48.16930|8.62124|EDEKA Maier|Mo-Sa 07:00-21:00
+M|48.16943|8.62521|NORMA|Mo-Sa 08:00-21:00; Su off
+M|48.17448|8.60978||
+M|48.17864|8.61637|Vinothek TOSCAVINO|Fr 17:00-18:30; Sa 11:00-18:30
+T|48.14932|8.63908||
+T|48.16505|8.63968||Mo-Su 04:45-00:30
+T|48.16531|8.62920||07:00-20:00
+T|48.16782|8.62534||
+T|48.16872|8.62227||
+T|48.16927|8.62638||"Gleich wie Dominikanermuseum"
+T|48.16949|8.62491||
+T|48.17485|8.63030||
+W|48.14644|8.79028||
+W|48.16546|8.78302||
+W|48.16730|8.62770|Trinkwasserbrunnen Hochbrücktorstraße|
+W|48.19822|8.61741||

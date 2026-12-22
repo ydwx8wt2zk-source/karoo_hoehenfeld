@@ -1,0 +1,80 @@
+B|52.10458|8.94346|Backparadies Mühlenbernd|Mo-Fr 05:00-18:00; Sa 05:00-14:00; Su 07:00-12:00
+B|52.10507|8.94415|Ferdinand's|Mo-Sa 07:00-21:00; Su 08:00-11:00
+B|52.10741|8.94985|Pyka|
+B|52.10767|8.95043|Bäckerei Rolf Busch|
+B|52.15638|8.84288|Mühlenbernd|
+B|52.16004|8.84671|Café am Mühlenbach|
+B|52.16182|8.85006|Bäckerei Brante|
+B|52.16651|8.86244|Backparadies Mühlenbernd|Mo-Fr 06:00-13:00; Sa 06:00-12:00; Su 07:00-11:00
+B|52.16672|8.86052|Bäckerei Leunig|
+B|52.17210|8.86366|Karlchen's Backstube|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:00-17:00
+B|52.17552|8.86929|café novecento|
+B|52.17552|8.87005|Bäckerei Carmen|
+B|52.17795|8.80506|Brante FeinBäcker|Mo-Sa 06:00-18:00, Su 08:00-18:00
+B|52.19202|8.96246|Bäckerei Preuß|Mo-Sa 07:00-20:00; Su 07:30-10:30
+B|52.19313|8.80107|Seeger Brot|
+B|52.19345|8.80093|Schürmanns Backstube|
+B|52.19457|8.81029|Seeger Brot|
+B|52.19538|8.83457|Bäckerei Brante|Mo-Fr 06:30-18:00, Sa 06:00-13:00, Su 08:00-11:00
+B|52.19553|8.80044|Bäckerei Konditorei Heidenreich|
+B|52.19690|8.80858||
+B|52.19747|8.80286|Karlchen's Backstube|Mo-Fr 05:30-18:00; Sa 05:30-18:00; Su 07:00-18:00
+B|52.19801|8.81736|Bäckerei Cafe Novecento|Mo-Sa 07:00-20:00
+B|52.19921|8.82344|Bäckerei Heinrich Heidenreich|
+C|52.16294|8.86733|Café Teke|
+C|52.16666|8.85985|Eiscafé Corona|
+C|52.16838|8.86200|KIZ Café Solero|
+C|52.17216|8.86363|Karlchen's Backstube - BrOTSCHAFT|Mo-Fr 06:00-18:00; Sa 06:00-17:00
+C|52.17263|8.87016|Eiscafé Pugliese|
+C|52.17808|8.80476||
+C|52.19178|8.80179|Bäckerei und Konditorei Hensel|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:30-17:00
+C|52.19725|8.80022|Uno|
+C|52.19741|8.80276|BroTSCHAFT|
+F|52.10294|8.96337|Friedhof Brosen|
+F|52.10402|8.93844|Jüdischer Friedhof|
+F|52.10526|8.80128|Friedhof Wüsten|
+F|52.10876|8.94426|Friedhof Hohenhausen|
+F|52.10886|8.94636||
+F|52.10980|8.91192|Friedhof Westorf|
+F|52.12613|8.98584||
+F|52.12930|8.91306|Friedhof Bentorf/Harkemissen|
+F|52.13387|8.83417||
+F|52.14079|8.85022||
+F|52.14093|8.84930||
+F|52.14855|8.95898|Friedhof Langenholzhausen|
+F|52.15780|8.93782|Friedhof Kalldorf|
+F|52.16079|8.85622||
+F|52.16189|8.85590|Jüdischer Friedhof|
+F|52.16324|8.85123|Katholischer Friedhof|
+F|52.16407|8.81679||
+F|52.16956|8.98567|Jüdischer Friedhof Varenholz|
+F|52.16981|8.98639|Friedhof Varenholz|
+F|52.17146|8.95672|FriedWald Kalletal|
+F|52.17545|8.87821||
+F|52.18155|8.93264|Friedhof Erder|
+F|52.18884|8.97187|Alter Friedhof|
+F|52.18920|8.85233|Erbbegräbnis Gut Deesberg|
+M|52.10361|8.93362|NP|Mo-Sa 07:00-20:00
+M|52.10446|8.93422|Aldi|Mo-Sa 08:00-20:00
+M|52.10505|8.94397|Edeka Röthemeier|Mo-Sa 07:00-21:00
+M|52.11005|8.95307|Star Tankstelle Hankemeier|
+M|52.11006|8.95318||
+M|52.15990|8.84696|EDEKA Center Vlotho|Mo-Su 07:00-21:00
+M|52.16151|8.84909|Lidl|
+M|52.16176|8.84979|REWE|Mo-Sa 07:00-21:00
+M|52.16209|8.85048|Aldi|
+M|52.16651|8.86238|Regenwurm|We 10:00-13:00; Th 10:00-13:00,15:00-18:00; Sa 09:00-13:00
+M|52.16717|8.91638|Niedernmühle|Mo-Fr 08:00-18:00; Sa 08:00-12:00
+M|52.17570|8.86935|WEZ|
+M|52.19203|8.96190|Edeka Preuß|
+M|52.19407|8.80050|A+R Pflegende Hände GmbH|
+M|52.19440|8.81006|Edeka Otto|Mo-Sa 07:00-21:00
+M|52.19771|8.81134|Aldi Nord|Mo-Sa 07:00-21:00
+M|52.19789|8.81787|WEZ|Mo-Sa 07:00-22:00
+M|52.19790|8.80663|Penny|Mo-Sa 07:00-21:00
+M|52.19801|8.81580|Lidl|Mo-Sa 08:00-20:00
+T|52.16857|8.86363||
+T|52.16865|8.86707||
+T|52.17361|8.95522||
+W|52.15530|8.91744||
+W|52.16871|8.86706||

@@ -1,0 +1,51 @@
+B|53.01862|8.34964|Der Dorfbäcker|Mo-Fr 06:00-18:00; Sa 06:00-12:00; Su 07:00-11:00
+B|53.02327|8.34543|Bruno Filiale Kirchhatten|Mo-Sa 07:00-20:00; Su,PH off
+B|53.05078|8.26284|Strangmann - Bäckerei|Mo-Fr 05:00-18:00, Sa 05:00-12:00, Su 07:30-12:00
+B|53.05298|8.20192|Müller & Egerer|Mo-Fr 08:00-19:00; Sa 08:00-17:00; Su,PH off
+B|53.05343|8.25606|Bruno|
+B|53.05361|8.25171|BRUNO Der Oldenbäcker|Mo-Sa 07:00-19:00
+B|53.05387|8.25608|Deine Backstube|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:00-17:00
+B|53.05646|8.20153|BRUNO|Mo-Sa 07:00-19:00; Su 08:00-11:00
+B|53.05698|8.25483|Meyer Mönchhof|
+B|53.09471|8.24363|Müller & Egerer|Mo-Fr 06:00-16:00; Sa 06:00-13:00; Su 07:00-11:00
+B|53.09923|8.24755|Bittner|
+C|53.00684|8.27219|Cafe Sannum|Tu-Su 12:00-17:00
+C|53.01993|8.34967|Bäcker Meyer Mönchhof|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-17:00; PH off
+C|53.02225|8.34777|Pizzeria Biomdi|
+C|53.05016|8.26228|Eiscafé Venezia|
+C|53.05852|8.23783|Hatter Büffet|
+C|53.06269|8.24095|Cafe Zeitlos|Su 14:00-17:30
+C|53.06824|8.31377|Café am Flugplatz|
+C|53.09184|8.24351|Kugelsicher|
+C|53.09190|8.21272|Eis Treff|Mo-Su 11:00-20:00
+F|53.00559|8.25593|Ehrenwaldfriedhof|
+F|53.01830|8.35141|Friedhof Kirchhatten|
+F|53.01831|8.35080|Kriegsgräberstätte|
+F|53.02149|8.23401||
+F|53.02304|8.35197||
+F|53.05625|8.24275|Friedhof der ev.-luth. Kirchengemeinde Sandkrug|
+F|53.09948|8.20548|Parkfriedhof Bümmerstede|
+M|53.00816|8.26266|Urhof Dannemann|
+M|53.02343|8.34678|ALDI Nord|Mo-Sa 07:00-20:00; Su,PH off
+M|53.02344|8.34522|EDEKA|Mo-Sa 08:00-20:00; Su,PH off
+M|53.04071|8.22078||24/7
+M|53.05255|8.20048|ALDI Nord|Mo-Sa 07:00-21:00; Su,PH off
+M|53.05278|8.25072|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|53.05291|8.20210|Combi|Mo-Sa 08:00-21:00; Su,PH off
+M|53.05353|8.25156|Edeka|Mo-Sa 08:00-20:00
+M|53.05364|8.20246|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|53.05624|8.20190|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|53.05677|8.25505|EDEKA|Mo-Sa 08:00-20:00
+M|53.06099|8.25255|Sandy-Shop|
+M|53.09475|8.24335|nah und gut Kempermann|Mo-Sa 07:00-21:00
+M|53.09510|8.23282|Kiosk Diana|Mo-Fr 07:00-21:00; Sa 09:00-21:00; Su 10:00-21:00
+M|53.09637|8.23502|1001 Supermarkt|
+T|53.01598|8.31958||
+T|53.02581|8.33493||
+T|53.02639|8.33218||
+T|53.04088|8.22077||
+T|53.04570|8.22062||
+T|53.05429|8.25884||
+T|53.06498|8.28102|Gasthof Ripken|
+T|53.09791|8.24901||
+W|53.01600|8.31959||

@@ -1,0 +1,43 @@
+B|52.43522|6.23625|Van der Most|
+B|52.44594|6.34091|Bakkerij van der Most|
+C|52.40401|6.36928|Spoolder|
+C|52.41421|6.39511|Rustpunt De Huttert|
+C|52.41792|6.35249|Rustpunt FruitBosch|
+C|52.41841|6.23112|Rustpunt Biologisch bedrijf Overesch|
+C|52.43193|6.20780|Rustpunt Zorgboerderij Zuz & Zo|
+C|52.43524|6.23427|Grand Cafe de B|
+C|52.43561|6.23441|Buuffie's Proeflokaal|
+C|52.43600|6.23356|Marktzicht|
+C|52.43633|6.36176|Rustpunt Schanebroek|
+C|52.44570|6.34148|Reimink|
+C|52.46867|6.31562|Rustpunt Dierenbegraafplaats Vennenberg|
+C|52.47182|6.38179|Rustpunt `t Olde Manegepeerd|
+C|52.47679|6.24059|Rustpunt Jersey boerderij Klein Slendebroek|
+C|52.49838|6.25954|Het oude Station|Tu-Su 10:00-24:00
+F|52.40245|6.36788|Rooms-katholieke Begraafplaats|
+F|52.43384|6.23540|Rooms-katholieke Begraafplaats|
+F|52.43409|6.22698||
+F|52.43912|6.34264||
+F|52.44402|6.33595|Rooms-katholieke Begraafplaats|
+F|52.46790|6.31537||
+F|52.48556|6.23009||
+M|52.40452|6.36859|Gewoon Coop Compact|Mo-Sa 08:00-20:00; Su 12:00-17:00
+M|52.40989|6.26108|Landwinkel de Knapenvelder|Tu 09:00-17:00; Fr 09:00-17:00; Sa 09:00-16:00
+M|52.41843|6.23112|Overesch ecologische landbouw|Tu-Fr 10:00-17:00; We 10:00-20:00; Sa 09:00-17:00
+M|52.42270|6.23963|Supermarkt in het Bos|Mo-Fr 09:30-17:30; Sa 09:00-16:00
+M|52.43465|6.23649|Nettorama|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00; Su 13:00-18:00
+M|52.43570|6.23442|Albert Heijn|
+M|52.43589|6.23692|ALDI|
+M|52.43622|6.23357|Budget Food|Mo-Th,Sa 09:00-18:00; Fr 09:00-20:00; Su 12:00-17:00
+M|52.44125|6.34749||
+M|52.44541|6.34298|PLUS|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00; Su 12:00-17:00
+T|52.41058|6.22107||
+T|52.42142|6.23150||
+T|52.42747|6.30830||
+T|52.42861|6.31016||
+T|52.42991|6.31036||
+T|52.43996|6.28454||
+T|52.44171|6.34879||
+T|52.47374|6.26279||
+W|52.43637|6.23393||
+W|52.48605|6.22898||

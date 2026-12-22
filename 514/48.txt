@@ -1,0 +1,73 @@
+B|51.40170|9.65801|Thiele|Mo-Sa 07:00-20:00; PH off
+B|51.41077|9.64368|ruch|Mo-Fr 06:00-16:00; Sa 06:30-14:00; Su,PH 07:00-11:00
+B|51.41539|9.65288|Mengel|Mo-Fr 06:00-18:00; Sa 06:00-14:00
+B|51.41617|9.65140|Stadtbäckerei und -Konditorei Mengel|Mo-Fr 07:00-18:00; Sa 07:00-16:00; Su 14:00-17:00
+B|51.41638|9.65135|Thiele|Mo-Fr 08:00-17:00; Sa 08:00-16:00; Su,PH 08:00-16:00
+B|51.41782|9.65180|ruch|Mo-Fr 05:00-17:00; Sa 05:00-16:00; Su,PH 05:00-17:00
+B|51.41802|9.67121|Amthor|Mo-Sa 07:00-21:00
+B|51.43176|9.64447|mannamia|Mo-Fr 07:00-21:00; PH off
+B|51.48475|9.68060|Dorfladen/Bäckerei Hildebrand|Sa 07:00-11:00; PH off
+B|51.48932|9.60638|Ruch Feinbäckerei|
+C|51.40913|9.64796|Crepérie am Hobbit-Haus|
+C|51.41059|9.65090||
+C|51.41232|9.64447|Eiscafe Renata|
+C|51.41514|9.65235|Café der Sankt-Aegidien-Kirche|
+C|51.41529|9.65132|Eiscafé De Fanti|
+C|51.41563|9.65119|Eis Boutique del Gelato|
+C|51.41603|9.65137|Riris Waffelbar|Mo-Su 11:00-19:00
+C|51.41617|9.65162|City Cafe|
+C|51.41646|9.65171|Stadtcafé|Mo-Sa 09:30-18:00; Su,PH 13:00-18:00
+C|51.41700|9.65165|Küsterhaus|
+C|51.41759|9.65195|Le Bistro|Tu 11:00-17:30; We 11:00-15:00; Th-Fr 11:00-17:30; Sa 11:00-14:00; PH off
+C|51.41787|9.65181|Eiscafe Venezia|Mo off; Tu-Sa 10:00-18:00; Su,PH 12:00-18:00
+C|51.41815|9.65189|Station Café|Mo,We,Fr,Sa,Su 08:00-18:00; PH off
+C|51.41867|9.65219|Café am Sandmarkt|Mo,We-Sa 09:00-18:00; Su 10:00-18:00
+C|51.41869|9.65248|Zimt & Zucker|We-Su,PH 09:00-18:00; Mo,Tu off
+C|51.47870|9.61978|da Giuseppe|We-Su 11:00-18:00; Mo-Tu closed
+C|51.48097|9.61814|Café Teria am Weserufer|
+F|51.40135|9.62959|Friedhof Bonaforth|
+F|51.41160|9.65185|Alter Jüdischer Friedhof|
+F|51.41273|9.64112|Friedhof Neumünden|
+F|51.41522|9.65227||
+F|51.41693|9.72485|Friedhof Lippoldshausen|
+F|51.42263|9.71193||
+F|51.42339|9.65043|Bestattungswald Hann. Münden|(dawn+00:30)-(dusk-00:30)
+F|51.42493|9.68416|Friedhof Hermannshagen|
+F|51.42864|9.65230||
+F|51.43792|9.64402|Friedhof|
+F|51.44083|9.75459|Friedhof Meensen|Mar 15-Oct 15 Mo-Su,PH 07:00-21:00; Oct 16-Mar 14 Mo-Su,PH 08:00-16:00
+F|51.44448|9.66729||
+F|51.45607|9.71399|Friedhof Niederscheden|
+F|51.45708|9.70006|Friedhof Mielenhausen|
+F|51.46001|9.79799|Friedhof Jühnde|
+F|51.46294|9.73432|Friedhof Oberscheden|
+F|51.46716|9.71101|Friedhof Dankelshausen|Mar 15-Oct 15 Mo-Su,PH 07:00-21:00; Oct 16-Mar 14 Mo-Su,PH 08:00-16:00
+F|51.47653|9.62228|Friedhof Vaake|
+F|51.48349|9.68371|Friedhof Bühren|
+F|51.49056|9.79027|Friedhof Bördel|Mar 15-Oct 15 Mo-Su,PH 07:00-21:00; Oct 16-Mar 14 Mo-Su,PH 08:00-16:00
+F|51.49521|9.74961|Jüdischer Friedhof|
+M|51.40150|9.65882|ALDI Nord|Mo-Sa 07:00-20:00; PH off
+M|51.40176|9.65779|REWE Riethmueller oHG|Mo-Sa 07:00-22:00
+M|51.41084|9.64399|PENNY|Mo-Sa 07:00-22:00
+M|51.41698|9.65061|Penny|Mo-Sa 07:00-21:00
+M|51.41773|9.65244|Orientmarkt|
+M|51.41792|9.67137|Edeka|Mo-Sa 07:00-21:00
+M|51.41831|9.66971|Lidl|Mo-Sa 07:00-21:00; Su off
+M|51.41865|9.66464|Aldi|Mo-Sa 07:00-20:00
+M|51.43146|9.64467|HIT|Mo-Fr 07:00-21:00; PH off
+M|51.44416|9.66293|Dorfladen|Mo-Fr 07:00-13:00, Sa 07:00-11:00, Tu,Th 15:00-17:00
+M|51.45863|9.72727|Schedener Lädchen|Mo-Sa 06:30-11:00, We,Fr 15:00-17:00; PH off
+M|51.46121|9.79844|Dorfladen Jühnde|
+M|51.46262|9.72400|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|51.48478|9.68054|Dorfladen|Sa 07:00-11:00; PH off
+M|51.48937|9.60654|REWE|Mo-Sa 07:00-21:00
+M|51.48969|9.60597|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.49123|9.76102|Minimarkt|Mo-Sa 08:00-10:00, Fr-Sa 15:00-17:00; PH off
+T|51.41046|9.64882||
+T|51.41389|9.65097||
+T|51.41742|9.65140||
+T|51.41931|9.64935||
+T|51.42379|9.65001||24/7
+W|51.40487|9.62117|Vespermannbrunnen|
+W|51.43907|9.64036|Trinkwasserstelle|
+W|51.46307|9.73436||

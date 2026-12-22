@@ -1,0 +1,98 @@
+B|51.12573|7.90193|König's Brot|Mo-Fr 06:00-18:00; Sa 06:00-13:00
+B|51.12598|7.90312|Bäckerei Cafe Hesse|
+B|51.12752|7.90280|Bäckerei Kuß|
+B|51.12880|7.90057|Bäckerei Sondermann|
+B|51.13216|7.90485|Bäckerei Tröster|
+B|51.13273|7.90928|Bäckerei Tröster|
+B|51.14553|7.91237|Bäckerei Hesse|
+B|51.15553|7.95274|Brinker|Mo-Fr 05:30-18:00; Sa 05:00-12:00; Su 07:00-10:30
+B|51.16369|7.98707|Bäckerei Hesse|Mo-Sa 08:00-21:00
+B|51.16546|7.98434|Bäckerei Tröster|
+B|51.17359|7.96565|Bäckerei Tröster|
+B|51.17409|7.97200|Landbäckerei Sommer|
+B|51.17735|7.85975|Sondermann|
+B|51.18037|7.97103|Frische STOP|Mo-Fr 05:30-12:30; Sa 05:00-11:00
+C|51.11082|7.88706|Leuchtturm|
+C|51.11147|7.85653|Cafe Gräfe|
+C|51.11260|7.87759|Cafe Moses|
+C|51.11290|7.87832|Cafe Selter|
+C|51.12567|7.90172|König's Brot|
+C|51.12581|7.90824|Grossi's Eismanufaktur|
+C|51.12585|7.90314|Blue Mama Attendorn|
+C|51.12588|7.90184|Eiscafe La Perla|
+C|51.12618|7.90552|Cafe Tröster (T-Haus)|
+C|51.12640|7.90410|Harnischmacher|
+C|51.17290|7.97276|Eis Cafe Venezia|
+C|51.18932|7.80851|Kleinbahn-Cafe|
+F|51.10667|7.84624||
+F|51.10851|7.86019||
+F|51.10980|7.85777||
+F|51.11106|7.86936||
+F|51.11124|7.81256||
+F|51.11593|7.95256||
+F|51.12499|7.89721|evangelischer Friedhof|
+F|51.12807|7.90603|Jüdischer Friedhof Attendorn|
+F|51.13011|7.89769|Kath. Friedhof|
+F|51.13553|7.97625||
+F|51.13652|7.89403|Waldfriedhof|
+F|51.14222|7.86076||
+F|51.14582|7.91622||
+F|51.14908|7.84193||
+F|51.15030|7.95276||
+F|51.16125|7.98799||
+F|51.16849|7.97375|Evangelischer Friedhof|
+F|51.16916|7.98805|Katholischer Friedhof Bamenohl|
+F|51.17155|7.85374||
+F|51.17246|7.91724||
+F|51.17814|7.97160|Katholischer Friedhof|
+F|51.18908|7.93273||
+F|51.19557|7.96621|Jüdischer Friedhof Lenhausen "Abrahams Schoß"|
+F|51.19876|7.96601|Friedhof Katholische Pfarrgemeinde St. Anna Lenhausen|
+F|51.19954|7.97400|Ehrenmal für Gefallene und Vermisste der Weltkriege|
+M|51.11053|7.90222|Service-Büro und Kiosk|
+M|51.11467|7.95321|Lebensmittel Mertens|Mo-Fr 07:00-12:30,14:30-18:00; Sa 07:00-12:00
+M|51.12167|7.90174|Aldi|
+M|51.12292|7.90726|REWE To Go|
+M|51.12335|7.90279|Dornseifers Frischemarkt|Mo-Sa 07:00-22:00
+M|51.12424|7.89908|Haferflöckchen|
+M|51.12514|7.90867|EKOMAR|
+M|51.12562|7.91061|Lidl|Mo-Sa 07:00-21:00; PH off
+M|51.12568|7.90886|Dornseifers Frischemarkt|
+M|51.12653|7.90645|italienische Lebensmittel Scialdore|
+M|51.13082|7.89419|Felat Südländische Spezialitäten|
+M|51.13229|7.91205|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.13698|7.93938|Shopping-center|Mo-Su 08:00-12:00,14:00-18:00
+M|51.14225|7.91498|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.14270|7.91014|Penny|
+M|51.15265|7.96132|Raiffeisen Sauer - Siegerland e.G.|Mo-Fr 06:00-20:00; Sa-Su 08:00-20:00
+M|51.15489|7.95808|Heggener Markt|
+M|51.16305|7.98642|Lidl|Mo-Sa 08:00-21:00
+M|51.16322|7.98806|ALDI Nord|Mo-Sa 08:00-21:00; Su off; PH off
+M|51.16375|7.98754|REWE|Mo-Sa 07:00-22:00; Su off; PH off
+M|51.16843|7.97752|Aral Bernd Böhland|Mo-Fr 05:00-22:00; Sa 07:00-22:30; Su 07:00-22:00
+M|51.17389|7.96533|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.17413|7.97206|PENNY|Mo-Sa 07:00-21:00
+T|51.10725|7.89875||
+T|51.10875|7.90042||
+T|51.11090|7.90401|Sanitärgebäude|
+T|51.11107|7.88670||08:00-20:00
+T|51.11176|7.96932||
+T|51.11577|7.97615||
+T|51.12768|7.90137||
+T|51.13336|7.93500||
+T|51.13485|7.93389||
+T|51.16831|7.82058||
+T|51.17225|7.96467|Bahnhofstoiletten|
+T|51.17572|7.96424|Waggon 00|Fr 15:00-20:00; Sa 11:00-20:00; Su 11:00-18:00
+W|51.10918|7.90131||
+W|51.10920|7.90183||
+W|51.10969|7.90164||
+W|51.11009|7.90280||
+W|51.11102|7.90313||
+W|51.11157|7.90356||
+W|51.11519|7.95433||
+W|51.12545|7.90102||
+W|51.12552|7.90353||
+W|51.12607|7.91194||
+W|51.12613|7.90305||
+W|51.12846|7.90749||

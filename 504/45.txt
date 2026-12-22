@@ -1,0 +1,71 @@
+B|50.40912|9.01363|Bäckerei Wagner|Mo,Sa 06:00-13:00; Tu-Fr 06:00-17:00
+B|50.40939|9.00745|Pappert|Mo-Fr 06:30-20:00; Sa 06:30-20:00; Su,PH 08:00-17:00
+B|50.41422|9.00707|Stadtbäckerei Rank|Mo-Fr 05:30-18:00; Sa 05:30-14:00; Su 07:30-11:00
+B|50.41852|9.19244|Pappert|Mo-Sa 07:00-20:00, Su 07:00-12:00
+B|50.42217|9.19685|Bäckerei Lind|
+B|50.42540|9.19900|Bäckerei Naumann|Mo-Fr 05:00-17:00; Sa 05:00-14:00; Su 07:00-14:00
+B|50.43049|9.19491|Schwälmer Brotladen|Mo-Sa 08:00-19:00
+B|50.44528|9.03331|Zuckerbäcker Haas|Mo-Fr 05:30-18:00; Sa 07:30-13:00; Su, PH 07:30-11:00
+B|50.45579|9.04915|Vulkan Bäcker|Mo-Fr 04:30-10:00; Sa 05:00-11:00; Su 07:00-11:00
+B|50.46382|9.00818|Backhaus|
+B|50.46461|9.01320|Bäckerei&Konditorei Andreas Schmidt|Fr 06:00-11:00; Sa 06:00-11:00
+C|50.40878|9.00789|Café Glücksmomente|Mo-Fr 09:00-18:00; Sa,Su 09:00-14:00
+C|50.41286|9.00869|Villa Gina|
+C|50.41300|9.00827|Eiscafé Dolomiti|Tu-Su 10:00-20:00
+C|50.41329|9.00553|Hinnerbäcker|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-11:00
+C|50.41379|9.00631|Privatrösterei Philipp - Unser Caffee|
+C|50.41421|9.00711|Stadt-Cafe Rank Schmuckstück|
+C|50.41580|9.00733|Lumos-Lounge|
+C|50.41659|9.00876|Lumos-Lounge|
+C|50.42176|9.19677|Eiscafé Venezia|
+C|50.42348|9.19813|Cafe Knusperhaus|Mo-Fr 05:30-18:00; Sa 05:30-13:00; Su,PH 07:00-18:00
+C|50.45467|9.04736|Papperts|Mo-Sa 07:00-20:00; Su,PH 07:00-11:00
+C|50.45732|9.05421|Hof Café|
+F|50.40193|9.15759|Friedhof Merkenfritz|
+F|50.40644|9.06230|Friedhof Fauerbach|
+F|50.40955|9.01692|Friedhof Nidda|
+F|50.41122|9.09630|Friedhof Ober-Lais|
+F|50.41358|9.15118|Friedhof Steinberg|
+F|50.41914|9.12991|Friedhof Glashütten|
+F|50.41995|9.04113|Friedhof Michelnau|
+F|50.42165|9.19417|Friedhof Gedern|
+F|50.42665|9.19344|alter Jüdischer Friedhof|
+F|50.42703|9.19335|Neuer Jüdischer Friedhof|
+F|50.42720|9.01361|Friedhof Kohden|
+F|50.43502|9.02220|Friedhof Unter-Schmitten|
+F|50.44623|9.03337|Friedhof Ober-Schmitten|
+F|50.45239|9.06210|Friedhof Eichelsdorf|
+F|50.45408|9.12671|Friedhof Eichelsachsen|
+F|50.46047|9.19567|Friedhof Burkhards|
+F|50.46301|9.00809|Ehemaliger Friedhof Ulfa|
+F|50.46621|9.00783|Friedhof Ulfa|
+F|50.46766|9.07799|Friedhof Rainrod|
+F|50.46907|9.13247|Friedhof Wingershausen.|
+F|50.47515|9.15762|Friedhof Eschenrod|
+F|50.48591|9.03132|Friedhof Stornfels|
+F|50.49833|9.18031|Friedhof Busenborn|
+F|50.49983|9.11158|Alter jüdischer Friedhof|
+M|50.40841|9.00708|ALDI Süd|Mo-Fr 08:00-20:00; Sa 08:00-20:00
+M|50.40951|9.00945|REWE Sven Turnwald|Mo-Sa 08:00-22:00
+M|50.40958|9.00760|Lidl|Mo-Sa 07:00-21:00
+M|50.41716|9.00832|Fusspflege Posov|
+M|50.41845|9.19253|REWE Lucass Onar|Mo-Fr 07:00-21:00
+M|50.41898|9.19422|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|50.42200|9.19843|Lidl|Mo-Sa 07:00-21:00
+M|50.43041|9.19503|Edeka Herkules Gedern|Mo-Sa 08:00-21:00
+M|50.45465|9.04754|Rewe Nidda|Mo-Sa 06:00-21:00
+M|50.47111|9.08033|NICK – Das Lädchen für alles - tegut...|
+M|50.49464|9.11247|Rewe|
+M|50.49582|9.11232|Aldi Süd|Mo-Sa 08:00-20:00
+T|50.41267|9.00781||
+T|50.42894|9.17406||
+T|50.42932|9.18119||
+T|50.42949|9.17635||
+T|50.43013|9.17735||
+T|50.43144|9.17845||
+T|50.43151|9.18531||
+T|50.43286|9.17615||
+T|50.45478|9.04744||Mo-Sa 06:00-22:00
+T|50.48162|9.09513||Apr-Sep Mo-Su 09:00-19:00
+W|50.46806|9.07785||
+W|50.48131|9.16503||

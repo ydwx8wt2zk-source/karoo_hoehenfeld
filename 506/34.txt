@@ -1,0 +1,117 @@
+B|50.60498|6.83697|Bäckerei Konditorei Lennartz|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-11:00
+B|50.60595|6.98894|Bäckerei Voigt|
+B|50.62432|6.96129|Die Lohner's|Mo-Fr 07:30-21:00; Sa 07:30-21:00; Su 08:00-11:00
+B|50.62449|6.85011|Bäckerei Konditorei Lennartz|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-16:30
+B|50.62471|6.93639|Bäckerei & Kiosk am Freizeitpark|
+B|50.62473|6.84582|Bäckerei Voigt|Mo-Sa 07:00-20:30; Su 07:30-17:00
+B|50.62593|6.94938|Lennartz|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:00-17:00
+B|50.62606|6.94756|Schäfer Dein Bäcker|Mo-Fr 06:00-18:30; Sa 06:00-13:00; Su,PH 08:00-11:00
+B|50.62724|6.81522|Evi’s Cakeworld|
+B|50.62794|6.94292|Merzenich|Mo-Sa 07:00+
+B|50.62907|6.94815|Kamps|Mo-Fr 05:30-18:00; Sa 06:30-12:30
+B|50.63111|6.81327|Bäckerei Konditorei Lennartz|Mo-Sa 06:00-20:00; Su 07:00-16:30
+B|50.63475|6.94881|Schäfer Dein Bäcker|Mo,Tu,Th 06:00-18:00; We,Fr 06:00-15:00; Sa 06:00-12:00; Su,PH 08:00-11:00
+B|50.64593|6.80284|Klein’s Backstube|Mo-Sa 08:00-20:00; Su off
+B|50.64967|6.98611|Bäckerei Schnabel|Mo-Fr 06:00-14:00; Sa 06:00 - 13:00; Su, PH 07:00 - 12:00
+B|50.65064|6.82807|Bäckerei Konditorei Lennartz|Mo-Fr 06:00-18:30; Sa 06:00-13:00; Su 07:00-16:30
+B|50.65123|6.82490|Bäckerei Konditorei Lennartz|Mo-Sa 06:00-19:00; Su off
+B|50.65238|6.80319|Merzenich|Mo-Sa 08:00-19:00; Su off
+B|50.65303|6.88303|Bäckerei Lennartz|Mo-Sa 06:00-19:00; Su 07:00-16:00
+B|50.66660|6.80552|Marianne's Tortenkunst|
+B|50.67131|6.91593||
+B|50.67812|6.96923|Schneider|Mo-Fr 06:30-19:00; Sa 06:30-17:00; Su 07:00-11:30
+B|50.68236|6.97802|Voigt|Mo-Fr 06:00-17:30; Sa 06:00-13:00; Su 07:30-14:30
+B|50.68369|6.81998|Bäckerei Konditorei Lennartz|Mo-Fr 06:00-18:30; Sa 06:00-13:00; Su 07:00-11:00
+C|50.60540|6.98999|Eis-Genuss Etna da Massimo|Mar: Mo-Su,PH 11:00-20:00; Apr-Aug: Mo-Su,PH 11:00-20:00; Sep-Oct: Mo-Su,PH 11:00-20:00
+C|50.60818|6.84528|hof zickzack draußen Café|We-Fr 12:00-19:00; Sa 11:00-17:00; Su,PH off
+C|50.62405|6.96471|StadtBROTBäcker|Mo-Sa 07:00-17:00; Su 08:00-13:00
+C|50.62469|6.95011|Der Silberlöffel|We-Sa 09:00-17:00
+C|50.62498|6.84786|Alves Gelato|Mo-Fr 11:00-20:00; Sa,Su,PH 12:00-20:00
+C|50.62499|6.94675|The Ice Cream|Mo-Su 12:00+; Nov-Mar closed
+C|50.62550|6.94763|Das Eiswerk|Mo-Th 10:00-20:00; Fr-Sa 10:00-21:00; Su 11:00-20:00
+C|50.62584|6.95022|Zuckerstück - Café am Bistro an St. Martin|Mo-Su 09:00-17:30
+C|50.62594|6.94910|Buongiorno|Mo-Su 09:30-20:30
+C|50.62683|6.94624|Stadt-Café Schlich|Mo 10:00-17:00; Tu off; We-Fr 10:00-17:00; PH, Su 12:00-17:00
+C|50.62770|6.94534|Taormina|
+C|50.63104|6.81163|Eiscafe San Marco|Mo-Su 12:00-22:00
+C|50.63543|6.95377|Taormina Eis GmbH & Co KG / Fabrikverkauf|
+C|50.64360|6.94113|Segafredo|
+C|50.64385|6.94347|Segafredo|
+C|50.64826|6.82366|Museums-Café|Su 13:00-18:00
+C|50.64940|6.88239|Café von Sturm|
+C|50.65009|6.82676|Taormina Eis|
+C|50.65062|6.82847|Fabric Schmiede|Tu,Fr,Sa
+C|50.65150|6.80572|McCafé|Mo-Th 07:00-01:00; Fr 07:00-00:00; Sa,Su 00:00-24:00
+C|50.68071|6.97082|Eisdiele Casa del Gelato|Mar-Apr: Mo-Su 12:00-20:00; May-Aug: Mo-Su 12:00-21:00; Sep-Oct: Mo-Su 12:00-19:00
+F|50.60449|6.83637|alter Friedhof Kirchheim|
+F|50.60510|6.84042|Friedhof Kirchheim|
+F|50.60954|6.87576|Jüdischer Friedhof Schweinheim|
+F|50.61280|6.81483|FriedWald Euskirchen|
+F|50.61352|6.86554|Friedhof Schweinheim|
+F|50.61441|6.94011|Waldfriedhof|
+F|50.61486|6.83678|Jüdischer Friedhof Kirchheim|
+F|50.61658|6.83575|Jüdischer Friedhof Flamersheim|
+F|50.61859|6.95358|Kriegsgräberstätte Rheinbach|
+F|50.62191|6.83210|Friedhof Niederkastenholz|
+F|50.62246|6.94525|Alter Friedhof|08:00-20:00
+F|50.62556|6.81238|Friedhof Stotzheim|
+F|50.62833|6.85436|Friedhof Flamersheim|
+F|50.62847|6.94570|Jüdischer Friedhof|
+F|50.63590|6.85715|Friedhof Palmersheim|
+F|50.64003|6.92344||
+F|50.64135|6.96769|Friedhof Ramershoven|
+F|50.64373|6.81008|Friedhof Roitzheim|
+F|50.64602|6.87715||
+F|50.64685|6.98269|Friedhof Flerzheim|
+F|50.65293|6.92146||
+F|50.65359|6.83149|Ehrenfriedhof|
+F|50.65408|6.83124|Friedhof Kuchenheim|
+F|50.65412|6.81701|Jüdischer Friedhof Kuchenheim|
+F|50.66030|6.83832|Friedhof Weidesheim|
+F|50.66800|6.95511||
+F|50.66807|6.89483||
+F|50.67147|6.91239|Friedhof Miel|
+F|50.67297|6.82578|alter Friedhof Kleinbüllesheim|
+F|50.67628|6.82998|Friedhof Kleinbüllesheim|
+F|50.68033|6.97663|Friedhof Buschhoven|
+F|50.68040|6.86161|Friedhof Dom-Esch|
+F|50.68548|6.82178|Friedhof Großbüllesheim|
+F|50.68606|6.89803||
+M|50.61079|6.83301|Gutkauf|
+M|50.62231|6.96429|Lidl|Mo-Sa 07:00-21:00
+M|50.62442|6.96080|HIT|Mo-Sa 07:30-21:00
+M|50.62447|6.84544|Norma|Mo-Sa 08:00-21:00
+M|50.62472|6.94293|Sunny´s Fashion Lounge|
+M|50.62482|6.94727|Eine-Welt-Laden|We,Th 09:00-13:00; Fr 09:00-18:30; Sa 10:00-14:00
+M|50.62494|6.84584|EDEKA Steilen|Mo-Sa 07:00-21:00
+M|50.62537|6.95992|Shell|Mo-Fr 06:00-23:00; Sa 06:00-23:00; Su 07:00-23:00
+M|50.62588|6.95288|Furat|Mo-Fr 09:00-20:00; Sa 09:00-18:00
+M|50.62598|6.95994|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.62620|6.96221|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|50.62805|6.94213|REWE|Mo-Sa 07:00-21:30
+M|50.62830|6.94388|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.62924|6.84549|REWE To Go|
+M|50.62938|6.94360|Lidl|Mo-Sa 07:00-21:00
+M|50.63098|6.81317|REWE Schauer|Mo-Sa 07:00-22:00
+M|50.64560|6.80297|REWE Center|Mo-Sa 07:00-21:00; Su off
+M|50.65118|6.82510|CAP-Markt|Mo-Sa 07:00-20:00
+M|50.65257|6.80246|HIT|Mo-Sa 08:00-22:00; Su off
+M|50.65299|6.88266|Edeka Hüffel|Mo-Sa 07:00-20:00;Su, PH off
+M|50.65378|6.88158|Aldi Süd|Mo-Sa 08:00-20:00; PH, Su off
+M|50.66057|6.80406|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su off
+M|50.66245|6.80589|REWE To Go|
+M|50.66573|6.95572|Tante Emma|Mo-Fr 06:30-14:00,15:00-18:30; Sa 07:00-13:00; Su 08:00-11:00
+M|50.66731|6.80672|ALDI Süd|Mo-Sa 08:00-20:00
+M|50.67803|6.96943|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|50.68521|6.98103|JET|
+T|50.61475|6.94096||
+T|50.61497|6.81560||
+T|50.62008|6.93431||
+T|50.62453|6.94792|Mühlenturm|
+T|50.64363|6.94109||24/7
+T|50.64398|6.94356||24/7
+T|50.66375|6.80163||
+T|50.66512|6.80127||
+T|50.68989|6.83588||
+T|50.69223|6.83341||
+W|50.62571|6.94974||

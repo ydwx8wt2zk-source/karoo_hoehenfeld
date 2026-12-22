@@ -1,0 +1,37 @@
+B|54.32646|9.02393|Bäcker Hansen|
+B|54.33280|9.02403|Anke's Klöncafé|
+B|54.33433|9.02316|Bäckerei Kühl|
+B|54.36609|9.16885|Eiderland Bäckerei|
+B|54.37659|9.08811|Niebüller Backstube|Mo-Sa 06:30-18:00; Su 07:00-17:00
+B|54.37673|9.07995|Cafe am Bahnhof|Mo-Fr 05:30-17:00; Sa 05:30-12:00; Su 07:00-11:00
+B|54.39677|9.18640|Marten Henningsen|Mo-Fr 06:00-12:00,14:00-18:00; Sa 06:00-12:00; Su 07:30-10:30
+C|54.32537|9.03050||
+C|54.33401|9.00521|Liebevoll hinterm Deich|Mo, Tu off; We-Fr 09:00-13:00;Sa,Su 09:00-18:00
+C|54.37230|9.09532|Modellbahnzauber|Mo-Th,Su 11:00-17:00; Fr-Sa off
+C|54.37450|9.08676|Wunderprinzessin|
+C|54.37459|9.08816|Pharisäer Stuuv|Mo,We,Th 11:00-17:00; Fr,Sa,Su 09:00-17:00; Tu off
+C|54.37486|9.08698|Creppo|Mo-Th 12:30-16:30; Fr 12:30-17:00; Sa,Su 12:00-17:00
+C|54.37514|9.08715|Café Hansen|We-Mo 12:00-17:00
+C|54.37540|9.08759|Blumenhaus Café|We-Sa 11:00-17:00; Su,Mo 11:00-16:00
+C|54.37619|9.08787|Eiscafe Pinocchio|09:30-21:00
+F|54.32418|9.02768||
+F|54.33344|9.02312|Geschlechterfriedhof Lunden|
+F|54.35258|9.07545||
+F|54.37514|9.08962||
+F|54.37582|9.09365|Neuer Jüdischer Friedhof|
+F|54.37656|9.08699|Mennonitischer Friedhof|
+F|54.38745|9.06702||
+F|54.39459|9.18787|St.-Jacobi-Kirche zu Schwabstedt|
+M|54.32562|9.01662|Rewe|Mo-Sa 07:00-20:00;PH closed
+M|54.37649|9.09227|Edeka|Mo-Sa 07:00-20:00; Su 11:00-17:00
+M|54.37823|9.07353|Aldi|Mo-Sa 07:00-20:00; Su 11:00-17:00; Oct 03 11:00-17:00; Oct 31 11:00-17:00; Dec 25-26,Jan 01 off
+M|54.37936|9.07136|Lidl|Mo-Sa 07:00-20:00
+M|54.38003|9.07360|Rewe|Mo-Sa 07:00-22:00;PH closed;Mar 15-Oct 31:Su,PH 11:00-17:00
+M|54.39482|9.18550|Tante Enso|
+T|54.37062|9.09622||
+T|54.37448|9.08455||
+T|54.37622|9.08975||Nov-Mar: Mo-Su 08:00-18:00; Apr-Oct: 08:00-20:00
+T|54.37683|9.08696||
+T|54.37833|9.09312||
+T|54.37879|9.09079||
+W|54.37224|9.08738||

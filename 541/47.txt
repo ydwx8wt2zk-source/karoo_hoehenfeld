@@ -1,0 +1,19 @@
+B|54.12251|9.41260|Bäckerei Thiessen|Mo-Tu,Th-Fr 05:00-17:00; We,Sa 05:00-12:30; PH closed
+B|54.12686|9.41427|Bäckerei Balzer|
+C|54.11823|9.44356|Alte Scheune|May-Sep Su,PH 14:30-17:00
+C|54.12726|9.41354|Eiscafé Baldassar|Mo-Su 10:00-21:00
+C|54.17377|9.45149|Oldenbüttler Kanalkieker|
+F|54.11292|9.46554|Friedhof Gokels|
+F|54.11856|9.43734|Waldfriedhof Hanerau|
+F|54.12601|9.40974|Friedhof Hanerau-Hademarschen|
+F|54.12889|9.55587|Alter Friedhof|
+F|54.12953|9.55315|Neuer Friedhof|
+F|54.14127|9.50004|Friedhof Lütjenwestedt|
+M|54.11361|9.46719|Bäckerei Feldhusen|
+M|54.11513|9.53663|Mohr|Tu-Fr 08:30-19:00; Sa 08:30-15:00
+M|54.12538|9.41550|Rewe|Mo-Sa 07:00-22:00; PH closed
+M|54.12567|9.41656|Aldi|Mo-Sa 07:00-20:00; PH off
+M|54.12957|9.55756|Nahkauf|Mo-Fr 06:00-19:00; Sa 06:00-13:00; Su 07:30-11:00
+M|54.17430|9.54758|Ihr Kaufmann|Mo,We,Sa 06:00-12:00; Tu,Th,Fr 06:00-12:00,14:00-18:00; Su 07:00-10:00
+T|54.11220|9.53729||
+T|54.18387|9.44138||

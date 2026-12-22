@@ -1,0 +1,75 @@
+B|52.30224|8.14071|Steuwer's Bistro & Cafe|Mo-Fr 06:00-18:30; Sa 06:00-13:00
+B|52.30228|8.12568||
+B|52.30321|8.06592||
+B|52.30487|8.12043|Coors|
+B|52.30643|8.04918|Bäckerei Welp|
+B|52.30671|8.04804|Schäfer's|
+B|52.30837|8.05179||
+B|52.31773|8.00175||
+B|52.33517|8.02224|Brinkhege treffpunkt Lechtingen|Mo-Fr 06:00-13:00; Sa 06:00-13:00; Su 06:00-13:00
+B|52.33612|8.05675|Berelsmann|Mo-Fr 06:00-18:00, Sa 06:00-13:00, Su 07:30-11:00
+B|52.33647|8.02102|Justus|Mo-Fr 05:30-18:00; Sa 05:30-12:00; Su 08:00-11:00
+B|52.33665|8.05937|Brinkhege|Mo-Fr 06:00-19:00; Sa 06:30-12:00
+B|52.34862|8.01799|Brinkhege|Mo-Sa 06:00-18:00; Su 07:00-17:00
+B|52.34955|8.01485|Berelsmann|
+B|52.38620|8.06228|Werksverkauf Justus|
+B|52.39012|8.05973|Berelsmann|Mo-Fr 06:30-20:00; Sa 06:30-18:00; Su 08:00-11:00; PH off
+C|52.30069|8.04004|Cafe Erste Sahne|
+C|52.30160|8.05370|Bistro Pinguin|"Geschlossen bis 03.10.2025"
+C|52.30218|8.00588|Billardcafe Skyline|
+C|52.30268|8.05174|NETTE Gastronomie|Mo-Su 11:00-18:00
+C|52.30297|8.12681|Dolce Latte|Mo-Su 13:00-18:00
+C|52.30303|8.12587|San Remo|Mar-Apr Mo-Su 10:00-19:00; May-Sep Mo-Su 09:00-21:00; Oct-Nov 10:00-19:00; Dec-Feb off "Bei schönem Wetter geöffnet."
+C|52.30314|8.06551|Eiscafe Italia Boulevard|
+C|52.30387|8.07106|Cafe Lohmann|Mo-Fr 07:00-18:00; Sa-Su 07:00-12:00
+C|52.30437|8.03516||Mo-Fr 10:00-18:00, Sa 10:00-17:30, Su 11:00-15:30
+C|52.30471|8.04004|Mensa Haste|Mo-Th 09:00-16:15, Fr 09:00-14:30
+C|52.31286|8.00425|Sonntagscafé|Mar 26-Dec 20 Su 14:00-18:00; PH 14:00-18:00
+C|52.31514|8.00875|Café im Industriemuseum|Fr-Su 11:00-18:00
+C|52.33541|8.05803|Eiscafe Rullino|
+C|52.33545|8.05911|Eiscafé Luigi|
+C|52.34952|8.01485|Berelsmann|
+C|52.35023|8.01315|Giannis Eis-Café|Mo-Su 12:30-19:00
+C|52.37484|8.16808|Darpvenner Diele (Bauernhofcafe)|
+C|52.38845|8.06175|Reiberg's Eisdiele|
+C|52.39382|8.06141|Cafe im Speicher|Fr-Su 14:00-18:30
+F|52.30150|8.04412||
+F|52.30213|8.13729|Evangelischer Friedhof Belm|
+F|52.31527|8.05580|Haster Friedhof|
+F|52.33257|8.03942|Ehrenfeld|
+F|52.33464|8.05389||
+F|52.33861|8.11625||
+F|52.35154|8.15396|Kommunaler Friedhof Belm-Vehrte|
+F|52.35310|8.01300|Friedhof Wallenhorst|
+F|52.38003|8.13374||
+F|52.38306|8.17095||
+F|52.38419|8.06018|Friedhof Engter|
+M|52.30063|8.06017|Aldi|Mo-Sa 07:00-21:00; Oct 03 off; Oct 31 off; Dec 24 07:00-13:00; Dec 25-26 off; Jan 01 off
+M|52.30072|8.11112|Lidl|Mo-Sa 08:00-21:00
+M|52.30120|8.11361|EDEKA Foodservice Belm|Mo-Fr 07:00-20:00; Sa 08:00-16:00
+M|52.30345|8.12477|EDEKA Kutsche|Mo-Sa 07:00-21:00
+M|52.30527|8.07501|Lebensmittel Buran|Mo-Sa 08:00-19:00
+M|52.30547|8.12623|Aldi|Mo-Sa 07:00-21:00
+M|52.30628|8.12493|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.30653|8.12234|MARKTKAUF|Mo-Sa 08:00-21:30
+M|52.30663|8.04811|EDEKA Prüssmann|Mo-Sa 07:00-21:00; Su 09:00-12:00
+M|52.30845|8.05184|K+K|Mo-Sa 07:00-24:00
+M|52.33374|8.02508|Edeka Kuhlmann|Mo-Sa 07:00-22:00
+M|52.33426|8.02453|Aldi|Mo-Sa 07:00-20:00
+M|52.33677|8.05909|Markant|Mo-Sa 08:00-20:00; Su 08:00-12:30
+M|52.33709|8.07026|nah und gut|Mo-Sa 07:00-21:00; Su 08:00-12:30
+M|52.34400|8.15234|Dorfladen|Mo-Fr 07:30-18:30; Sa 07:30-13:00; Su 08:00-11:00
+M|52.34568|8.01940|Edeka-Center Dütmann|Mo-Sa 07:00-21:30
+M|52.35817|8.00397|Combi|Mo-Sa 07:00-20:00; PH off
+M|52.38204|8.17264|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|52.38568|8.01696|Bühnings Lädchen|Mo-Su 08:00-20:00
+M|52.39002|8.05980|Markant|Mo-Sa 07:00-20:00; Su, PH off
+T|52.31522|8.00921||
+T|52.31529|8.05577||
+T|52.33639|8.05358||
+T|52.35272|8.01362||
+T|52.37487|8.16667||
+T|52.39899|8.02182||
+W|52.35040|8.01287||
+W|52.35263|8.01353||
+W|52.35357|8.01422||

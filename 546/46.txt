@@ -1,0 +1,29 @@
+B|54.61686|9.38495|Bäckerei Hansen|Mo-Fr 06:00-18:00; Sa 06:00-12:00; Su 07:30-10:30
+B|54.61952|9.36777|Bäckerei Hansen|Mo-Fr 06:30-19:00; Sa 06:30-14:00; PH,Su off
+B|54.66321|9.39945|Medelbyer Landbäckerei|Mo-Fr 06:00-18:00; Sa 06:00-16:00; Su 07:30-16:00
+B|54.66483|9.39955|Kleine Tarper Backstube|Mo off; Sa 07:00-12:00; Su 07:00-11:00; Tu off; We-Fr 06:00-12:00
+B|54.66696|9.39434|Bäcker Thaysen|Mo-Fr 07:00-15:00; Sa,Su 07:00-17:00
+B|54.67782|9.21291|Arndt Levke|
+C|54.66301|9.39927|Piccolo|Mo-Fr 13:00-18:00; Sa 12:00-20:00; Su 11:00-18:00
+C|54.68781|9.33043|Patricks Cafe und Snackbar|Mo-Fr 05:30-13:00, Sa 06:30-12:00, Su 07:00-16:00
+C|54.68955|9.33129|Speicher|Fr-Su 14:00-18:00
+C|54.68964|9.33318|Lebenstraum|"Brandschaden, bis auf weiteres geschlossen"
+C|54.69098|9.33015|Thaysen|Mo-Fr 06:00-19:00; Sa 06:00-18:00; Su 07:00-11:00
+F|54.60224|9.31037||
+F|54.61884|9.37822||
+F|54.68716|9.33454|Friedhof Wanderup|
+M|54.60153|9.30861|Markttreff|Mo,Tu,Th,Fr 06:00-12:30,14:30-18:00; We,Sa 06:00-12:30; PH closed
+M|54.61962|9.36750|Nah & Frisch|Mo-Fr 07:00-19:00; Sa 07:00-14:00
+M|54.66169|9.39734|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|54.66172|9.39580|EDEKA|Mo-Sa 07:00-20:00
+M|54.66244|9.39420|FrohNatur|Mo-Fr 09:00-18:30; Sa 10:00-14:00; PH,Su off
+M|54.66650|9.39489|Lidl|Mo-Sa 07:00-21:00
+M|54.66891|9.39355|famila|Mo-Sa 08:00-20:00
+M|54.69097|9.32988|Nah & Frisch Thordsen|Mo-Sa 07:00-19:00; Su,PH off
+M|54.69226|9.33194|team Wanderup|Mo-Fr 06:00-21:00; Sa-Su 08:00-21:00
+M|54.69560|9.24622|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+T|54.61706|9.38401||
+T|54.62955|9.38730|Vaskehus|"Gehört zum Pfadfinderhof Tydal, wird über den Platz verwaltet."
+T|54.63017|9.38834||
+T|54.66902|9.39452||
+W|54.66185|9.39723|Euro-Trinkbrunnen|

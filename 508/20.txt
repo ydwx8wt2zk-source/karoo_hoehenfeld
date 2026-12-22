@@ -1,0 +1,155 @@
+B|50.80474|4.15483|Bakkerij Van Eyken|Tu-We 08:00-13:00, 14:00-19:00; Fr 08:00-13:00, 14:00-19:00; Sa 08:00-19:00; Su 08:00-15:00
+B|50.80572|4.15613|Josse Locus|Mo-Sa 06:30-18:00
+B|50.82828|4.02944|Josse Locus|Mo-Sa 07:00-18:00
+B|50.83244|4.02349|Van Der Bracht|
+B|50.83434|4.02160|Croissy|
+B|50.83452|4.02204|Panos|
+B|50.83764|4.19540|'t Soet Huys|Mo-Fr 06:30-17:00; Sa 06:00-15:00; Su 06:00-15:00; Tu off
+B|50.84037|4.02155|Bakkerij Muylaert|
+B|50.85395|4.15819|Bakkerij De Bast|
+B|50.85980|4.11367||
+B|50.86186|4.14372||
+B|50.87033|4.01764|Patisserie Etienne|Tu-Fr 07:30-15:00; Sa 07:00-15:00; Su 07:00-12:00
+B|50.87078|4.17695||
+B|50.87205|4.17237|Pedevallei|
+B|50.87352|4.15600|Heidi|Fr 07:30-17:30; Sa 07:30-16:30; Su 07:30-11:45
+B|50.87521|4.16335||
+B|50.87826|4.09258|Demartin - Cools|
+B|50.88041|4.12064|Bakkerij De Wilde|
+B|50.88310|4.08158|Van Den Branden|
+B|50.89247|4.07286|Bakkerij De Schijver-Pieteraerens|
+C|50.80052|4.15518|Positief|
+C|50.80173|4.11035|Café Stuivenberg|
+C|50.80510|4.16113|Eetcafe d'Akte|
+C|50.80661|4.15534||
+C|50.80710|4.15464|Prins|
+C|50.80939|4.15674|Cafetaria WCD Den Bleek|Tu,Fr 13:00-17:00;Su 14:00-17:00
+C|50.81183|4.07987|Hoeveijs|
+C|50.81384|4.08925|Den Haas|
+C|50.82113|4.13267|Het Huis van de Geuze|
+C|50.82769|4.01350|Stedelijke Atletiekpiste Ninove Cafe|
+C|50.83370|4.01983|Bob lunch bar|
+C|50.83380|4.02021|Panino|
+C|50.83429|4.02147|Tearoom 't Centerken|
+C|50.83484|4.01976|Repoos|
+C|50.83522|4.02337|De Veerlesten|
+C|50.83559|4.02215|Sara's Cafe|
+C|50.83591|4.02697|Tearoom Taverne Graanmarkt|
+C|50.83683|4.02185|BAR Sajet|Tu-Sa 09:00-18:00
+C|50.83934|4.01409|Martinique|
+C|50.84006|4.11554|Koetshuis|
+C|50.84119|4.11566|Jagershof|
+C|50.84151|4.02158||
+C|50.84301|4.07631|Victor|
+C|50.84957|4.13676|'t Lof|
+C|50.85121|4.17770|De Vierhoek|
+C|50.85321|4.16096||
+C|50.85530|4.10142|Smulhoeve|
+C|50.86400|4.10639|BosSuzanne|
+C|50.86462|4.08019|Sportkaffee Bidon|
+C|50.86815|4.09028|De Post|
+C|50.87002|4.01665|Gomaar|
+C|50.87066|4.17654|Cafe Setup|
+C|50.87076|4.18000|Manu|
+C|50.87113|4.08210|Bistro Likert|
+C|50.87203|4.01703|Cafetaria Sporthal|
+C|50.87261|4.07950|Heeren van Liedekercke|
+C|50.87360|4.04793|Den Tovenaar|Th 14:00-23:00, Fr-Sa 16:00-01:00, Su 10:00-23:00
+C|50.87396|4.07818|'t Sas|
+C|50.87450|4.16587|The Men Station Bar|Tu,Th 08:30-18:00; Fr 07:30-18:30; Sa 08:00-16:30
+C|50.87500|4.06436|Visvijvers Manchet|
+C|50.87556|4.15507|Den Dries|
+C|50.87567|4.16392||
+C|50.87618|4.13089||
+C|50.88303|4.09559|'t Signaal|
+C|50.88353|4.08183|De Vrede|
+C|50.88426|4.16726||
+C|50.88707|4.02987||
+C|50.89199|4.07258|Dender Bar|
+C|50.89206|4.07214|Café Boeman|
+C|50.89207|4.07243|Café 't Hoeksken|
+C|50.89223|4.09815|De Boereschuur|
+C|50.89245|4.09711|Natekes|
+C|50.89289|4.09433|The Cats|
+C|50.89365|4.17145|De Koekoek|
+F|50.80012|4.18953||
+F|50.80176|4.01713|Denderwindeke Begraafplaats|
+F|50.80309|4.14980|Begraafplaats Sint-Kwintens-Lennik|
+F|50.81177|4.17439|Begraafplaats Sint-Martens-Lennik|
+F|50.81961|4.03689|Begraafplaats Meerbeke|
+F|50.82147|4.11494|Begraafplaats Onze-Lieve-Vrouw-Lombeek|
+F|50.82213|4.11409||
+F|50.82496|4.04055||
+F|50.83105|4.13942|Begraafplaats Eizeringen|
+F|50.83257|4.19195|Begraafplaats Schepdaal|
+F|50.84069|4.11608||
+F|50.84272|4.10137|Begraafplaats Pamel|
+F|50.84370|4.14004|Begraafplaats Borchtlombeek|
+F|50.84613|4.02418|Begraafplaats Ninove|
+F|50.84689|4.02374||
+F|50.84699|4.10735|Begraafplaats Kattem|
+F|50.84754|4.05974|Oude Begraafplaats Pamel|
+F|50.85263|4.16160||
+F|50.85650|4.16199||
+F|50.86015|4.10498|Begraafplaats Liedekerke|
+F|50.86331|4.04956|Begraafplaats Okegem|
+F|50.87180|4.08779|Begraafplaats Liedekerke|
+F|50.87291|4.18477|Begraafplaats Ternat|
+F|50.87432|4.01338|Begraafplaats Denderhoutem|
+F|50.87527|4.14449|Begraafplaats Sint-Katherina-Lombeek|
+F|50.87751|4.04834|Begraafplaats Iddergem|
+F|50.87766|4.07236|Begraafplaats Denderleeuw|
+F|50.89591|4.09104|Begraafplaats Teralfene|
+F|50.89745|4.01298|Begraafplaats Haaltert|
+M|50.80557|4.15463|Carrefour Express|08:00-20:00
+M|50.80634|4.15021|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|50.82615|4.03691|ALDI|
+M|50.82803|4.02489|Louis Delhaize|
+M|50.82806|4.02721|Nachtwinkel Super|
+M|50.82883|4.02415|Ninove Winkel|
+M|50.83191|4.08223|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|50.83262|4.02367|Gezondheidswinkel|
+M|50.83376|4.02352|Nicoleta|
+M|50.83449|4.01926|ALDI|
+M|50.83457|4.01692|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.83492|4.01952|Delhaize|
+M|50.83554|4.02432|Carrefour Market|
+M|50.83570|4.02469||
+M|50.83772|4.19504|Spar|Tu-Th 07:00-19:00; Sa 07:00-17:00; PH,Mo off; Su 07:00-13:00; Fr 07:00-18:00
+M|50.83923|4.00818|Carrefour|
+M|50.84183|4.03333|Albert Heijn|
+M|50.84316|4.07527|Carrefour-GB|
+M|50.84625|4.13375|Bouw.Punt De Doncker Roosdaal|
+M|50.85193|4.13452|Spar Express|
+M|50.85960|4.11412|Carrefour Express|
+M|50.86977|4.16038|Louis Delhaize|
+M|50.87002|4.15953|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00; Su,PH off
+M|50.87044|4.16179|Delhaize|Mo 11:00-19:00; Tu-Sa 08:00-19:00; Su 08:00-12:00
+M|50.87090|4.01761|Atom winkel|
+M|50.87127|4.09149|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.87237|4.08064|Delhaize|
+M|50.87320|4.17153|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|50.87333|4.07828|Aldi|Mo-Sa 08:30-19:00
+M|50.87441|4.16288|Ternat Nacht Winkel|
+M|50.87648|4.01586|Proxy Delhaize|Mo 12:00-18:30; Tu-Fr 08:30-18:30; Sa 08:30-18:00; Su 08:30-13:00
+M|50.87718|4.16367|ALDI|
+M|50.87764|4.16504|Lukoil|
+M|50.88261|4.07538|Jumbo|Mo-Su 08:00-20:00
+M|50.88325|4.08006|Proxy Delhaize|Mo 12:00-19:00; Tu-Sa 08:00-19:00; Su 08:00-12:00
+M|50.88495|4.17334|Albert Heijn|Mo 13:00-20:00; Tu-Sa 08:00-20:00; Su 08:00-12:00
+M|50.89243|4.08024|Carrefour Market|
+M|50.89502|4.05850|Spar|
+M|50.89548|4.00106|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+T|50.82772|4.01329||
+T|50.83305|4.02473||
+T|50.83364|4.02479|Sociaal Huis Ninove|
+T|50.83421|4.01910|Winkelcentrum|
+T|50.86442|4.08043||
+T|50.86458|4.08038||
+T|50.87046|4.08443||
+T|50.87452|4.16577||
+T|50.87557|4.14427||
+W|50.84262|4.08516||
+W|50.87002|4.17252||
+W|50.88654|4.01242||24/7
+W|50.89592|4.04113||

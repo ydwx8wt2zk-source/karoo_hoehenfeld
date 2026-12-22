@@ -1,0 +1,26 @@
+B|52.50941|10.62965|Edeka Backshop|Mo-Sa 07:00-20:00; Su 08:00-12:00
+B|52.54829|10.69916|Heidebäckerei Meyer|
+B|52.56866|10.78715|Twelkemeyer|
+C|52.53901|10.60627|Café Toyota|Mo-Fr 08:00-18:00; Sa 08:00-13:00; Su 14:00-18:00
+F|52.50076|10.76241|Friedhof Jembke|
+F|52.50115|10.71550|Bokensdorfer Friedhof|
+F|52.51134|10.63332||
+F|52.52061|10.77356|Friedhof Barwedel|
+F|52.54809|10.69816|Friedhof Grußendorf|
+F|52.55522|10.67404|Friedhof der ev. luth. Kirchengemeinde Stüde|
+F|52.57014|10.78842||
+F|52.57236|10.75604||
+F|52.59870|10.68855|Friedhof Weißes Moor|
+M|52.50935|10.62952|EDEKA Peter|Mo-Sa 08:00-21:00
+M|52.54779|10.69931|NORMA|Mo-Sa 08:00-20:00
+M|52.56885|10.78649|Tante Enso Ehra-Lessien|
+T|52.50240|10.61327||
+T|52.50922|10.62956|Kundentoilette im Edeka|Mo-Sa 08:00-21:00
+T|52.51051|10.63286|Rathaus Toilette|
+T|52.51125|10.63345|Kapelle|
+T|52.52217|10.60833||
+T|52.55506|10.67392|Friedhofs-Toilette|08:00-18:00
+T|52.56020|10.66992||
+T|52.56058|10.66966||
+T|52.57526|10.74820||
+T|52.59919|10.67870|Grillplatz Weisses Moor|

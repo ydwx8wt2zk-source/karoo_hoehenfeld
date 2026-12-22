@@ -1,0 +1,81 @@
+B|51.12493|10.11505|Landbäckerei Stange|Mo-Sa 06:00-13:00; Tu-Fr 15:00-15:00; Su 08:00-10:00
+B|51.15613|10.00040|Backstop|
+B|51.18261|10.17105|Bäckerei Wolf|Mo-Fr 06:00-18:30; Sa 06:30-14:00; Su 07:00-10:30,13:00-17:00
+B|51.18471|10.05979|ehem. Bäckerei Hufgard|
+B|51.18500|10.05317|Bäckerei Wolf|
+B|51.18670|10.05490|Brotadel gestatten von gestern|
+B|51.18675|10.04941|Guter Gerlach|Mo-Su 06:00-21:00
+B|51.18713|10.16723|Siemon|Mo-Fr 06:00-18:00; Sa 06:00-14:00; Su 06:00-11:00
+B|51.18806|10.05515|Simon|Mo-Fr 08:00-18:00; Sa 08:00-14:00; PH closed
+B|51.19072|10.04935|Wolf oHG|Mo-Sa 07:00-19:00; PH off
+B|51.19202|10.04368|Guter Gerlach|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:00-17:00; PH off
+B|51.19870|10.00908|Nahkauf|Mo-Fr 06:30-19:00; Sa 06:45-16:00; PH,Su 08:00-10:30
+B|51.19939|10.06403|Guter Gerlach|Mo-Sa 08:00-20:00
+B|51.19940|10.06481|Siemon der Bäcker|Mo-Fr 06:00-18:00; Sa 06:00-14:00; Su 06:00-11:00
+C|51.11806|10.03174||Mo-Fr 06:30-19:00; Sa 06:30-16:00; Su,PH 08:00-10:00
+C|51.16241|10.16047|Gartencafé Alm-Hüttli|
+C|51.18146|10.05974|Landbäckerei Bechthold-Stange|Mo-Sa 07:00-18:00; Su 08:00-10:30
+C|51.18194|10.05663|Cafè Dolce Vita|Mo-Fr 08:00-12:00, 14:00-18:00
+C|51.18201|10.17071|Piccolo Pizzeria & Eis|
+C|51.18345|10.17413||
+C|51.18592|10.05677|AWO-Begegnungsstätte Amikaro|
+C|51.18658|10.05743|Café Mühle|
+C|51.18667|10.05523|Wiener Café|
+C|51.18684|10.06040|Cafe Brise|
+C|51.18710|10.05809|Eiscafe Venezia|
+C|51.18785|10.05366|Cafe mit Liebe|
+C|51.18801|10.05165|Eiscafé San Marco|
+C|51.18823|10.05548|Bäckerei Wolf & Stadtcafé Eschwege|Mo-Fr 08:00-18:00; Sa 08:00-14:00; PH closed
+C|51.18869|10.05534|3B|Mo-Sa 09:00-22:00, Su 18:00-22:00
+C|51.18877|10.05536|Eiscafé Vian|Tu-Sa 10:00-18:00; PH,Su 10:30-18:00
+C|51.19174|10.04340|Stadtcafe Bäckerei Wolf|Mo-Fr 05:00-18:00; Sa 07:00-16:00; Su 08:00-16:00
+F|51.10602|10.14817||
+F|51.12150|10.02653|Friedhof Datterode|
+F|51.12429|10.12124|Friedhof Weißenborn|
+F|51.12967|10.19356|Friedhof Heldra|
+F|51.13365|10.00173|Jüdischer Friedhof|
+F|51.13532|10.16965|Friedhof Großburschla|
+F|51.14280|10.03479|Alter Friedhof|
+F|51.14574|10.02860|Neuer Friedhof|
+F|51.15160|10.18363|Friedhof Altenburschla|
+F|51.16386|10.07235|Friedhof Oberdünzebach|
+F|51.16443|10.15973|Friedhof Völkershausen|
+F|51.17125|10.17163|Jüdischer Friedhof|
+F|51.17722|10.12754|Friedhof Aue|
+F|51.17904|10.09220|Friedhof Niederdünzebach|
+F|51.17998|10.05198|Friedhof Höhenweg|
+F|51.18231|10.04867|Jüdischer Friedhof Eschwege|
+F|51.18593|10.16737||
+F|51.18767|10.00737|Friedhof Oberhone|
+F|51.19194|10.12439|Friedhof Frieda|
+F|51.19594|10.10015|Friedhof Schwebda|
+F|51.19921|10.01300|Friedhof Niederhone|
+M|51.11803|10.03159|Nahkauf|
+M|51.18185|10.02480|NORMA|
+M|51.18211|10.17248|Rewe|Mo-Sa 07:00-21:00
+M|51.18352|10.06374|Aldi|Mo-Sa 07:00-21:00
+M|51.18390|10.06433|EDEKA|Mo-Sa 07:30-20:00
+M|51.18694|10.04776|E-Center Herkules|Mo-Sa08:00-21:00; PH closed
+M|51.18697|10.16706|Edeka Simon Gärtner e.K.|Mo-Sa 07:00-20:00
+M|51.18712|10.05706|Reformhaus Holzapfel|
+M|51.18713|10.05648|HOA's Asia Shop|
+M|51.18749|10.16708|Aldi|Mo-Sa 07:00-20:00; PH off
+M|51.19077|10.04963|tegut|Mo-Sa 07:00-21:00; PH closed
+M|51.19151|10.04852|Lidl|Mo-Sa 07:00-21:00
+M|51.19457|10.03126|ALDI Nord|Mo-Sa 07:00-20:00; PH off
+M|51.19498|10.03450|Kaufland|Mo-Sa 07:00-22:00
+M|51.19764|10.01756|Jet Tankstelle Eschwege|
+M|51.19861|10.00907|Nahkauf|Mo-Fr 08:00-19:00, Sa 07:00-16:00
+M|51.19954|10.06379|Edeka-Supermarkt|Mo-Sa 08:00-20:00; Su,PH off
+T|51.10982|10.18729||
+T|51.12545|10.19613||
+T|51.17436|10.16984||
+T|51.17938|10.12876||
+T|51.18577|10.05745||Mo-Su 07:00-20:00
+T|51.18804|10.05212||
+T|51.18911|10.05940||06:00-20:00
+T|51.18915|10.01084||
+T|51.19050|10.07129||
+T|51.19182|10.04322||
+T|51.19189|10.06749||
+T|51.19194|10.09603||

@@ -1,0 +1,129 @@
+B|51.60072|7.45403|Kanne|
+B|51.60309|7.52753|Bäckerei Wulf|Mo-Fr 05:00-17:00; Sa 05:00-13:00; Su 07:30-12:00
+B|51.60520|7.51516|Kanne Bäckerei und Café|Mo-Sa 06:30-19:00; Su 08:00-17:00
+B|51.60764|7.59071||
+B|51.60848|7.52360|Kanne|
+B|51.61165|7.52391|Kanne|Mo-Fr 07:00-14:00; Sa 07:30-15:00; Su off
+B|51.61184|7.56216|BakerStore|Mo-Fr 06:30-14:00; Sa 06:30-12:00; Su 06:30-11:00
+B|51.61234|7.52383|Grobe Backcafé|Mo-Fr 08:00-17:00; Sa 08:00-14:00
+B|51.61245|7.50970|Sondermann Brot|
+B|51.61304|7.51856|citybäcker|
+B|51.61363|7.52372|Backwerk|Mo-Fr 07:00-19:00; Sa 08:00-16:00; Su off
+B|51.61397|7.52263|Bäckerei Kanne am Markt|Mo-Fr 07:30-17:30; Sa 08:00-17:00; Su 08:00-13:00
+B|51.61563|7.59089|Braune|Su 07:00-11:00; Mo-Fr 06:00-18:00; Sa 06:30-13:00
+B|51.61636|7.59870|Hosselmann|
+B|51.61657|7.52442|Beckmann|
+B|51.61676|7.52776|Snack Station|
+B|51.61943|7.52480|Bäckerei Kanne|
+B|51.62030|7.53526|Safak Pastanesi|
+B|51.62043|7.53569|Ayyildiz|
+B|51.62249|7.53319||
+B|51.62333|7.41086|Meyborg|Mo-Fr 06:00-18:30; Sa 06:00-13:00
+B|51.62413|7.51360|Citybäcker|Mo-Sa 06:00-13:00; Su 07:30-12:00
+B|51.62518|7.55143|Kanne|Mo-Fr 05:00-18:30, Sa 05:00-16:00; Su 07:00-17:00
+B|51.62852|7.49080|Kanne|Mo-Fr 06:00-17:30; Sa 06:00-15:30; Su 06:30-16:00
+B|51.62878|7.49001|Kanne|Mo-Sa 07:00-20:00
+B|51.62906|7.52639|Kanne|Mo-Fr 06:30-19:00; Sa 06:30-17:00; Su 07:00-17:00
+B|51.62967|7.53588|Kanne|Su 07:00-17:00; Mo-Fr 06:00-18:00; Sa 06:30-17:00
+B|51.63575|7.50578|Kanne|
+B|51.66500|7.46739|Braune|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-12:00
+B|51.66516|7.46568|Langhammer|Mo-Fr 05:30-12:30,14:30-18:00; Sa 05:30-13:00; Su 07:30-11:00
+B|51.68547|7.46681|Café Kanne|Mo-Sa 07:00-20:30; Su 08:00-14:00
+B|51.68981|7.46510|Braune|Mo-Fr 06:00-18:00; Sa 06:30-13:00; Su 07:30-12:00
+B|51.69005|7.46671|Büsch|PH,Su 08:00-12:00; Mo-Sa 07:00-21:00
+B|51.69126|7.46678|Berthold‘s Der Naturbäcker|Mo-Sa 07:00-13:00; Su 07:00-12:00
+B|51.69360|7.45486|Berthold's der Naturbäcker|Mo-Fr 05:30-18:00; Sa-Su 07:00-12:00
+B|51.69472|7.46611|Essmann's Backstube|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:00-17:00
+B|51.69940|7.46811|Landbäckerei Braune|Mo-Fr 06:30-13:00; Sa 06:30-12:00
+C|51.60001|7.54585|Café Seepark|09:00-21:00
+C|51.60432|7.45152|Daily Café & Bistro|Mo-Sa 09:00-20:00; Su 10:00-12:00
+C|51.60946|7.50972|Pane d´ amare|Mo-Fr 06:00-18:00; Sa 07:00-18:00; Su 08:00-18:00
+C|51.60966|7.59054|Eiscafe Via Veneto|
+C|51.61111|7.44227|Ida´s Plätzchenstube|
+C|51.61259|7.52355|Eisfactory|
+C|51.61319|7.52188|NussCafé Lünen|
+C|51.61333|7.52395|Carlson|Mo-Sa 11:00-19:00
+C|51.61363|7.52413|Cafe vom Steintor|
+C|51.61382|7.52370|La Casa del Gelato|Mo-Sa 09:00-21:00; Su 11:00-21:00
+C|51.61439|7.52316|Cafe Konditorei Kleinschmidt|Mo-Sa 11:00-17:00; Su 13:00-17:00; PH 13:00-17:00
+C|51.61453|7.52230|Cafe Extrablatt|Mo-Sa 08:30-24:00; Su,PH 09:00-24:00
+C|51.61622|7.52425|Kunst-Café Lünen|
+C|51.61668|7.52488|Eiscafé Salvador 50's|
+C|51.61674|7.52509|Eiscafe San Remo|
+C|51.61848|7.42021|KaffeeLoft|Tu-Su 12:30-18:00
+C|51.61892|7.51875||
+C|51.65142|7.51400|Gartencafé Lünemann|May-Dec: Fr-Su 13:00-18:00
+C|51.65204|7.53917|Cafe Alte Kegelbahn|Fr-Su 12:00-19:00; PH 12:00-19:00
+C|51.65665|7.53007|Backstube Cappenberg|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-12:00
+C|51.66498|7.46662|il gelato|
+C|51.66674|7.47353|Hosselmann|Mo-Sa 06:00-19:00; Su 08:00-17:00
+C|51.68933|7.46614|Eiscafé San Remo|
+C|51.69067|7.46651|Kavala|Fr-Tu 17:00-23:00
+C|51.69094|7.46552|Eiscafe Via Veneto|
+F|51.60021|7.44465|Friedhof|
+F|51.60111|7.58649|Ev. Friedhof Oberaden|
+F|51.60308|7.44009|Kommunalfriedhof Brambauer|
+F|51.60375|7.44132|Muslimischer Bereich des Kommunalfriedhofes|
+F|51.60506|7.55118|Ev. Friedhof Horstmar|
+F|51.60583|7.52913|Kath. Friedhof Herz-Jesu|
+F|51.61306|7.54799|Kath. Friedhof Beckinghausen|
+F|51.61876|7.53507|Ev. Friedhof Münsterstraße|
+F|51.62392|7.51079||
+F|51.62438|7.51057|Kath. Friedhof St. Marien|
+F|51.63125|7.57760|Kom. Friedhof Heil|
+F|51.63726|7.52455|Kommunalfriedhof Lünen-Altlünen|
+F|51.63727|7.59269|Ev.Friedhof Heil|
+F|51.64483|7.52564|RuheBiotop Cappenberg|
+F|51.65612|7.53634||
+F|51.66437|7.47011|Friedhof Bork|
+F|51.67845|7.47018|Jüdischer Friedhof|
+F|51.68577|7.40068|Ruhewald Sandfort|08:00-20:00
+F|51.69819|7.41167||
+M|51.60072|7.45429|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|51.60144|7.53028|Frischmarkt Färber|Mo-Fr 08:00-18:30; Sa 08:00-14:00
+M|51.60162|7.52964|Polimpex Market|Tu-Fr 09:00-18:00; Sa 09:00-14:00; Su,Mo off
+M|51.60503|7.51555|Lidl|Mo-Sa 07:00-21:00
+M|51.60749|7.59096|Lidl|Mo-Sa 07:00-21:00
+M|51.60836|7.52642|Edeka Patzer|Mo-Sa 07:00-21:00
+M|51.60867|7.50936|ALDI Nord|Mo-Sa 07:00-21:00
+M|51.60873|7.52381|Rewe|Mo-Sa 07:00-21:00
+M|51.61116|7.56665|Bizim Markt|Mo-Fr 09:00-19:00; Sa 09:00-18:00; Su off; PH off
+M|51.61239|7.40168|Netto|Mo-Sa 07:00-21:00
+M|51.61287|7.52335|VIP Kiosk und Shisha Shop|Mo-Fr 09:00-17:30; Sa 09:00-14:00; Su off; PH off
+M|51.61288|7.51106|Glashaus natürlich unverpackt|
+M|51.61333|7.52454|Laanthai Asien|
+M|51.61456|7.52207|Woolworth|Mo-Fr 09:00-19:00; Sa 09:00-18:00
+M|51.61489|7.59834|Penny Oberaden|Mo-Sa 07:00-22:00
+M|51.61553|7.52931|Kaufland|Mo-Sa 07:00-22:00
+M|51.61559|7.59908|ALDI Nord|Mo-Sa 07:00-21:00
+M|51.61576|7.52397|Kreta's Schätze|Mo-Fr 09:30-18:30; Sa 09:30-16:00
+M|51.61629|7.59845|REWE|Mo-Sa 07:00-20:30
+M|51.61740|7.52471|Khatoun RJ 96|Mo-Sa 08:00-21:00
+M|51.61748|7.52589|Lünen Markt|
+M|51.61890|7.52487|Penny Lünen Nord|Mo-Sa 07:00-21:45; Su, PH off
+M|51.62083|7.53626|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|51.62254|7.41298|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|51.62285|7.52712|Lidl|Mo-Sa 07:00-21:00
+M|51.62341|7.42027|Aldi|Mo-Sa 07:00-21:00
+M|51.62364|7.51422|ALDI Nord|Mo-Sa 07:00-21:00
+M|51.62824|7.48983|Lidl|Mo-Sa 08:00-21:00
+M|51.62874|7.49030|Rewe|Mo-Sa 07:00-22:00; PH Su off
+M|51.62930|7.52809|REWE|Mo-Sa 07:00-22:00
+M|51.62972|7.52765|ALDI Nord|Mo-Sa 07:00-21:00
+M|51.65898|7.53494|Dorfladen Cappenberg|Mo-Fr 07:00-13:00,15:00-19:00; Su,PH 08:00-12:00; May-Sep: Sa 07:00-15:30; Oct-Apr: Sa 07:00-13:00; Jan 01,Dec 25-26 off
+M|51.66515|7.46558|Claudias Lädchen|Mo-Fr 09:00-12:30,15:00-18:00; Sa 09:00-12:30
+M|51.66667|7.47262|Lidl|Mo-Sa 07:00-21:00
+M|51.67850|7.40699|Dorfladen Vinnum|Mo-Fr 06:00-18:00; Sa 07:00-12:00; Su 08:00-10:30
+M|51.68498|7.46901|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|51.68561|7.46660|REWE|Mo-Sa 07:00 - 21:30
+M|51.68600|7.46729|ALDI Nord|Mo-Fr 07:00-21:00; Sa 07:00-21:00
+M|51.68996|7.46678|E-Center Klein-Schmeink|Mo-Sa 07:00-21:00
+M|51.69194|7.47152|MiNi Markt|Mo-Fr 09:00-19:00; Sa 09:00-17:00
+M|51.69216|7.47089|Mini-Markt|
+T|51.61465|7.52258|Barrierefreies WC|
+T|51.62593|7.40510|Moselbach Pott|
+T|51.63178|7.53696||
+T|51.65169|7.53927||
+T|51.65274|7.53852||
+T|51.69498|7.46451||
+T|51.69865|7.45891||

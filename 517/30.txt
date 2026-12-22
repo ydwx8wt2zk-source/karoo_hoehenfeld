@@ -1,0 +1,121 @@
+B|51.71848|6.16744|Heicks & Teutenberg|
+B|51.76009|6.15160|Gerards|Mo-Sa 07:00-18:00; Su 07:00-11:00
+B|51.76019|6.18912|Backhaus Bross|
+B|51.76986|6.13218|Bäckerei Karl|
+B|51.77349|6.11157|Heicks & Teutenberg|Mo-Fr 06:00-19:00; Sa 06:00-14:00; Su 07:00-12:30
+B|51.77500|6.12005|Reffeling|
+B|51.77522|6.12311|Bäckerei Bolten|Mo-Sa 07:00-19:00
+B|51.77899|6.12974|Büsch|Mo-Sa 07:00-22:00
+B|51.78490|6.13571|Bäckerei Bolten|Mo-Su 08:00-15:00
+B|51.78687|6.13716|Heicks und Teutenberg|Mo-Sa 09:00-17:30; Su off
+B|51.78926|6.14001|Reffeling|Mo-Fr 07:00-18:00; Sa 07:00-17:00; Su 08:00-17:00
+B|51.78953|6.01135|Bäckerei Bolten|Mo-Sa 06:30-17:00
+B|51.78970|6.01365|Heicks|Mo-Fr 07:00-20:00; Su 07:00-11:30
+B|51.79014|6.01242|Horsthemke|Mo-Fr 08:00-18:00; Sa 08:00-16:00; Su 08:00-14:00
+B|51.79170|6.14432|Heicks & Teutenberg|Mo-Fr 06:00-19:00; Sa 06:00-17:00; Su off
+B|51.79252|6.14097|Büsch|Mo-Sa 06:00-22:00; Su,PH 07:30-12:00
+B|51.79879|6.13955|Horsthemke|Mo-Sa 07:00-19:00; Su off
+C|51.70583|6.10674|Cafe Kloster Graefenthal|
+C|51.70868|6.16440|Alpis Eiscafé|
+C|51.75464|6.14589|Heisterfeldshof|Su[1] 10:00-13:00;We[1]10:00+
+C|51.76063|6.10095|Reichswalder Dorfcafe|
+C|51.76258|6.18743|Eiscafe & Pizzeria SICILIA|Th-Tu 12:00-21:00; We off
+C|51.76715|6.19828|Eiscafe-Pizzeria Sarda|
+C|51.77417|6.13255|Gelateria La Dolce Vita|Mo-Su,PH 11:00-21:00
+C|51.77940|6.12743|TALY'S|Su-Th 09:00-23:00; Fr-Sa 09:00-24:00
+C|51.78376|6.13378|Samocca|Tu-Fr 09:00-17:00; Sa 09:00-14:00
+C|51.78642|6.13694|Roots Cafe|Mo-Fr 09:30-17:30; Sa 10:00-18:00; Su 12:00-15:00
+C|51.78651|6.13747|Eiscafe Riva|
+C|51.78850|6.13907|Buci's|Mo-Su 09:30-17:30
+C|51.78861|6.06540|Panna&Cioccolato|Mo-Su 12:00-22:00, 12:00-20:30, 15:00-20:30
+C|51.78883|6.14220|Leo Jacobs Sommerwirtschaft|Mo off; Tu-Th,Su 12:00-22:00; Fr-Sa 12:00-24:00
+C|51.78891|6.14054|Clever Eistempel|
+C|51.78899|6.13959|Röstzimmer Kaffeerösterei|Tu-Sa 09:30-17:30; Su,Mo off
+C|51.78905|6.13929|Café Wanders|Tu-Su 09:00-18:00; Mo off
+C|51.78905|6.14070|Espresso Perfetto|Fr-Su 10:00-18:00; Mo-Th off
+C|51.78971|6.14580|Minty Express|Mo-Fr 06:00-18:00; Sa 06:00-14:00
+C|51.78972|6.13839|Belas Kavariner Café|Mo-Sa 09:00-18:00; Su,PH 10:00-17:00
+C|51.78979|6.01371|Heicks|
+C|51.78983|6.14268|Anytime Cakes & Coffee|Mo-Fr 09:00-20:00; Sa 09:00-18:00
+C|51.78992|6.13826|Café Solo|Su-Fr 10:00-22:00; Sa 09:00-24:00
+C|51.79016|6.00560|Bäckerei Bolten|Mo-Sa 06:30-17:00; Su 07:30-17:00
+C|51.79038|6.13719|Heicks & Teutenberg|Mo-Fr 05:00-16:30; Sa 05:00-14:00; Su 06:00-12:00
+C|51.79293|6.14163|RED Wagon|Mo-Su 11:00-22:00
+C|51.79555|6.15231|Eiscafé Primavera|
+C|51.79568|6.12530|Café Moritz|Fr-Su 11:00-16:45; Th 14:00-16:45
+F|51.70534|6.16461|Katholischer Friedhof Pfalzdorf (Neu)|
+F|51.70668|6.16476|Katholischer Friedhof Pfalzdorf (Alt)|
+F|51.70782|6.07674|Friedhof Kessel|
+F|51.70810|6.00063||
+F|51.71215|6.02362||
+F|51.72057|6.19197|Evangelischer Friedhof Pfalzdorf|
+F|51.72386|6.14315|Waldfriedhof Nierswalde|
+F|51.73205|6.17565|FriedWald Goch-Tannenbusch|
+F|51.74047|6.08251|Reichswald Forest War Cemetery|
+F|51.75756|6.16193||
+F|51.75957|6.18766||
+F|51.75977|6.16198|Gemeindefriedhof Hau|
+F|51.76319|6.18572||
+F|51.76730|6.10163|Friedhof Reichswalde|
+F|51.76922|6.19948|Friedhof St. Stephanus Hasselt|
+F|51.77071|6.02568||
+F|51.77454|6.11235|Katholischer Friedhof Materborn|
+F|51.77781|6.17801|St. Martinus|
+F|51.78249|6.11291|Städt. Friedhof Kleve|
+F|51.78459|6.12817|Alter Friedhof|
+F|51.78719|6.01234||
+F|51.78856|6.13497|Friedhof der jüdischen Gemeinde|
+F|51.78922|6.13955||
+F|51.79031|6.06292|Friedhof Nütterden|
+F|51.79218|6.09065|Kriegsgräberstätte Donsbrüggen|
+M|51.70567|6.16208|Edeka|
+M|51.71664|6.04448|Weyers|
+M|51.71854|6.16520|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su, PH off
+M|51.76021|6.15131|Norma|Mo-Sa 08:00-20:00
+M|51.76350|6.18911|Aldi Süd|Mo-Sa 08:00-20:00
+M|51.76374|6.19018|EDEKA|Mo-Sa 07:30-21:00
+M|51.76994|6.13178|Edeka|Mo-Sa 08:00-20:00
+M|51.77168|6.11809|Aldi Süd|Mo-Sa 08:00-20:00
+M|51.77194|6.11738|Lidl|Mo-Sa 07:00-21:00
+M|51.77400|6.13193|Aral|Mo-Fr 07:00-22:00; Sa,Su 08:00-22:00
+M|51.77440|6.12016|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|51.77495|6.12029|PENNY|Mo-Sa 07:00-22:00
+M|51.77519|6.11858|Mega Food|Mo-Fr 08:30-17:30; Sa 08:30-16:30
+M|51.77538|6.12284|REWE|Mo-Sa 07:00-22:00
+M|51.77669|6.12129|Polo Smak|Mo-Sa 09:00-20:00
+M|51.77883|6.13000|E-Center|Mo-Sa 07:00-22:00
+M|51.77942|6.13080|ALDI Süd|Mo-Sa 08:00-21:00
+M|51.78045|6.12760|Aleppo Markt|
+M|51.78070|6.12687|Biomarkt Kleve|Mo-Fr 08:00-19:00; Sa 08:00-18:00
+M|51.78207|6.13065|Damascus|
+M|51.78331|6.13153|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.78376|6.13392|Baraka|
+M|51.78403|6.13382|Familien Markt|
+M|51.78538|6.13616|Miysha|Mo-Fr 10:00-19:00; Sa 09:00-19:00
+M|51.78578|6.13641|S.M Punjab shop asian food|
+M|51.78866|6.13981|World of Tobacco|Mo-Sa 09:00-18:00
+M|51.78944|6.06214|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.78960|6.01380|Rewe|Mo-Sa 07:00-22:00
+M|51.78971|6.15403|Lidl|Mo-Sa 07:00-21:00
+M|51.79029|6.01439|PENNY|Mo-Sa 07:00-22:00; Su,PH closed
+M|51.79059|6.01208|Aldi Süd|Mo-Sa 08:00-21:00
+M|51.79153|6.14448|Netto Marken-Discount|Mo-Sa 07:00-21:30
+M|51.79266|6.14064|Edeka Brüggemeier|Mo-Sa 06:00-22:00
+M|51.79655|6.15159|Aldi Süd|Mo-Sa 08:00-21:00
+M|51.79891|6.13877|Kaufland|Mo-Sa 07:00-22:00
+T|51.77896|6.12997||
+T|51.78166|6.11562||
+T|51.78661|6.13896||
+T|51.78849|6.14690||Mo-Su 06:00-20:00
+T|51.78994|6.14034||
+T|51.79775|6.12230||
+T|51.79875|6.12274||
+W|51.72188|6.04313|Gasthof zur "Wildsau"|
+W|51.76239|6.18741||
+W|51.78665|6.01251||
+W|51.78674|6.13760||
+W|51.78691|6.01198||
+W|51.78760|6.01211||
+W|51.78926|6.13869||
+W|51.79256|6.09142||
+W|51.79510|6.14315||

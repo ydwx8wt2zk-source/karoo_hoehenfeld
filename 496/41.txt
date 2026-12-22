@@ -1,0 +1,193 @@
+B|49.60675|8.33431|Scheubeck|Mo-Fr 06:00-18:00; Sa 06:00-16:00
+B|49.61060|8.32079|Bäckerei Seiler|
+B|49.61397|8.32955|Bäckerei Görtz|Mo-Sa 06:00-20:00; Su,PH 07:30-12:00
+B|49.62121|8.36005|Theurer|Mo-Sa 08:00-18:00; PH,Su off
+B|49.62418|8.35984|Theurer|Mo-Sa 08:00-20:00
+B|49.62501|8.35864|Bäcker Görtz|Mo-Sa 07:00-20:00
+B|49.63061|8.36192|Bäcker Görtz|Mo-Fr 06:00-18:30; Sa 07:00-18:00; Su 07:30-12:00
+B|49.63084|8.20109|Bäcker Görtz|Mo-Fr 05:30-18:30, Sa 06:00-17:00, Su,PH 07:30-12:00
+B|49.63135|8.34801|Scheubeck|Mo-Sa 05:30-18:00; Su 07:00-18:00
+B|49.63164|8.36504|Scheubeck|
+B|49.63199|8.36191|Brezel Ecker|Mo-Fr 07:00-19:00; Sa 07:00-17:30
+B|49.63204|8.34380|Schmerker|
+B|49.63263|8.33836|Görtz|Mo-Fr 05:30-18:30; Sa 06:30-18:00; Su 07:30-18:00
+B|49.63284|8.36079|Bäcker Görtz|Mo-Fr 06:00-18:30; Sa 07:00-18:00; Su 07:30-12:00
+B|49.63288|8.32776|Bäckerei Scheubeck|Mo-Fr 05:30-18:00; Sa 05:30-17:00; Su 08:00-17:00
+B|49.63289|8.32350|Bäcker Görtz|Mo-Sa 07:00-19:00
+B|49.63294|8.36001|Otto Schall|Mo-Fr 06:00-18:00; Sa 06:30-17:30; PH,Su 07:00-17:00
+B|49.63346|8.27431|Barbarossa Bäckerei|Mo-Fr 07:00-18:00; Sa-Su 07:00-17:00
+B|49.63369|8.35883|Happy Baker|Mo-Sa 06:00-21:00; Su 07:00-21:00
+B|49.63446|8.36710|Uhink|
+B|49.63459|8.21111|Bäckerei Ochsner|
+B|49.63481|8.35473|Bäcker Görtz|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:30-17:00
+B|49.63481|8.35698|Wiener Feinbäcker Heberer|Mo-Fr 05:00-18:30; Sa 06:00-18:00; Su 08:00-16:00; PH 08:00-16:00
+B|49.63512|8.36461|Paşazade Bäckerei Erhan Kubilay|Mo-Sa 06:00-21:00
+B|49.63560|8.27843|Scheubeck|
+B|49.63734|8.27298|Altstadt-Bäckerei|Mo,Th,Sa 06:00-12:30; We,Fr 06:00-12:30,14:30-17:30; Su 13:00-16:00
+B|49.64139|8.30830|Rheinstadler|
+B|49.64245|8.35533|Bäckerei Otto Schall|Mo-Sa 07:00-20:00
+B|49.64399|8.36163|Netto Markendiscount|
+B|49.65097|8.32477|Bäckerei Scheubeck|
+B|49.65192|8.20555|Bäckerei Scheubeck|Mo-Sa 06:00-20:00; Su 08:00-11:00
+B|49.65527|8.35793|Bäcker Görtz|Mo-Fr 05:30-18:00; Sa 06:00-17:00; Su 07:30-12:00
+B|49.65708|8.35344|Scheubeck|Mo-Fr 05:30-18:00; Sa 05:30-16:00
+B|49.66216|8.25613||
+B|49.67438|8.23689|Bäckerei und Konditorei Weber|
+B|49.67699|8.28366|Harald Weber|Mo-Fr 06:30-11:00; Sa 06:30-12:00; PH off; Fr 15:00-18:00
+C|49.60553|8.24405|Casa del Gelato|
+C|49.60962|8.31964|Horchheimer Scheune|Tu-Fr 10:00-18:00; Sa 10:00-13:00; Su 09:30-12:00
+C|49.61061|8.31996|Eis Leonardo|13:00-20:00
+C|49.61078|8.31937|Eiscafé Verona|
+C|49.62844|8.36524|Bäckerei Konditorei Scheubeck|Mo-Fr 05:30-18:00; Sa 05:30-14:00; Su 08:00-16:00
+C|49.62978|8.35925|Restaurant Borgnolo|May-Oct: Sa 10:00-21:00; May-Oct: Su 10:00-20:00; May-Oct: Mo,Tu 12:00-17:00; May-Oct: We-Fr 12:00-21:00
+C|49.63032|8.34845|Piano|Tu-Th,Su,PH 16:00-24:00; Fr-Sa 16:00-02:00
+C|49.63038|8.36185|Eiscafé Vannini|Mo-Su,PH 10:00-23:00
+C|49.63069|8.36198|Seydioglu Baklava|
+C|49.63112|8.36306|Café Çukur|
+C|49.63144|8.36369|Barista House|
+C|49.63144|8.36440|Eiscafé Dressino|
+C|49.63161|8.35999|Torrefazione|
+C|49.63162|8.35866|Domblick|Mo-Sa 09:00-18:00; Su,PH 13:00-18:00
+C|49.63165|8.36407|Otto Schall|Mo-Sa 06:00-18:00; Su 07:00-17:00
+C|49.63177|8.36105|Coffee Brothers|Mo-Th 09:00-20:00; Fr-Sa 09:00-22:00; Su 12:00-18:00
+C|49.63178|8.36129|Eiscafé Adami|
+C|49.63187|8.37725|Pegelhäusje|Mo-Th 12:00-21:00; Fr,Sa 12:00-22:00; Su 11:30-21:00
+C|49.63195|8.34387|Eis Venezia|12:00-21:00
+C|49.63218|8.36334|Schoko Land|
+C|49.63232|8.36489|Eiscafé Rialto|
+C|49.63272|8.36107|Cafe Vio|
+C|49.63275|8.36020|Tea & Time|
+C|49.63286|8.36017|Gelati Eis|
+C|49.63328|8.35921|Schmerker|Mo-Fr 08:00-18:00; Sa 08:00-14:00
+C|49.63345|8.35992|Eis Simoni|
+C|49.63372|8.35804|Stadtcafé|Mo-Th,Su 09:00-22:00; Fr-Sa 09:00-23:00
+C|49.63454|8.35802|Gleis 7|Mo-Fr 09:00-16:00
+C|49.63523|8.37582|Strandbar 443|
+C|49.63557|8.34569|L’arte del Nonno|Mar-Sep PH,Mo-Su 11:00-20:00
+C|49.63669|8.36427|Cafe Orient|
+C|49.63784|8.27624|Casa del Gelato|
+C|49.63819|8.35039|L’arte del Nonno|12:00-20:00
+C|49.64063|8.36382|Eis Simoni|Mo-Su,PH 12:00-22:00
+C|49.64199|8.35500|Bäcker Görtz|Mo-Fr 05:30-18:00; Sa 06:00-17:00; Su 07:30-12:00
+C|49.64333|8.33476|Café La Forchetta|
+C|49.64333|8.33477|La Forchetta|Mo-Fr 09:30-16:30
+C|49.64447|8.36245|Brötchen am Eck|
+C|49.64464|8.36474|Bäcker Görtz|Mo-Fr 05:30-18:00; Sa 06:00-17:00; Su,PH 07:30-17:00
+C|49.64946|8.33878|Bäckerei Görtz|Mo-Fr 05:30-20:00; Sa 06:00-20:00; Su 07:30-17:00
+C|49.65660|8.35925|Scheubeck|Mo-Sa 06:00-19:00
+C|49.65908|8.32885|Car-Ma|
+C|49.65938|8.33006|Orangerie Schloss Herrnsheim|
+C|49.66131|8.20714|Dalsheimer Eisdiele|Mo-Su 09:00-22:00
+C|49.66353|8.20459|Cafe Peter|We-Sa 09:30-17:00
+C|49.68229|8.39186|Venezia|Tu-Su 11:30-21:30
+C|49.69090|8.34660|Zum Treffpunkt|
+F|49.60479|8.30193|Friedhof|
+F|49.60503|8.33234||
+F|49.60859|8.26179|Friedhof Heppenheim|
+F|49.60888|8.23799|Friedhof Offstein|
+F|49.61213|8.31457||
+F|49.62024|8.22443|Friedhof Hohen-Sülzen|
+F|49.62213|8.23122|Friedhof Hohen-Sülzen|
+F|49.62923|8.35581|Alter Jüdischer Friedhof „Heiliger Sand“|
+F|49.63334|8.21488|Friedhof|
+F|49.63521|8.32755|Pfiffligheimer Friedhof|
+F|49.63553|8.38825|Friedhof Rosengarten|
+F|49.63634|8.35857||
+F|49.63775|8.35975||
+F|49.63881|8.22295|Friedhof Kriegsheim|
+F|49.64127|8.28208|Friedhof Pfeddersheim|
+F|49.64219|8.28095|Jüdischer Friedhof Pfeddersheim|
+F|49.64247|8.30880|Leiselheimer Friedhof|
+F|49.64473|8.33450|Veteranen des Deutsch–Französischen Krieges 1870–1871|
+F|49.64515|8.33543|Angehörige der Französischen Besatzung nach beiden Weltkriegen 1914–1918 und 1939–1945|
+F|49.64614|8.33706|Russische Zivilisten aus der Zeit des Zweiten Weltkriegs|
+F|49.64677|8.33584|Hauptfriedhof Worms|
+F|49.64742|8.33521|Deutsche Soldaten|
+F|49.64840|8.33636|Gräberfeld der Fehlgeborenen Kinder|
+F|49.65209|8.32813||
+F|49.65479|8.21268||
+F|49.65841|8.32764|Herrnsheim Friedhof|
+F|49.66324|8.32429|Jüdischer Friedhof Herrnsheim|
+F|49.66400|8.25344||
+F|49.66541|8.20648|Jüdischer Friedhof|
+F|49.66613|8.20976||
+F|49.67691|8.23715|Friedhof Gundheim|
+F|49.67865|8.28427|Friedhof Abenheim|
+F|49.68068|8.22782||
+F|49.68370|8.39155|Kriegsgräberstätte|
+F|49.68392|8.39175|Friedhof Nordheim|
+M|49.60665|8.33395|Penny|Mo-Sa 07:30-20:30
+M|49.60853|8.27507|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.61367|8.32948|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.61415|8.32939|REWE|Mo-Sa 07:00-22:00
+M|49.61669|8.35713|Tankstelle Schuch|24/7
+M|49.61864|8.35664|Lidl|Mo-Sa 07:00-21:00; Su off; PH off
+M|49.61871|8.36004|E-Center Jakobi|Mo-Sa 07:00-21:00
+M|49.62237|8.35962|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.62490|8.35769|Anadolu Supermarkt|
+M|49.62519|8.35876|Kaufland|Mo-Sa 07:00-22:00
+M|49.62541|8.35955|Aldi Süd|08:00-20:00; Su,PH off
+M|49.62627|8.36266|Denns BioMarkt|Mo-Sa 08:00-20:00
+M|49.62658|8.34862|ALDI Süd|Mo-Sa 08:00-20:00
+M|49.62670|8.36045|Shell|
+M|49.63000|8.36576|Asiamarkt Worms|Mo-Fr 09:00-18:00; Sa 09:00-16:00; PH off
+M|49.63012|8.20037|Edeka Wollny|Mo-Sa 07:00-20:00; PH off
+M|49.63023|8.35137|Lidl|Mo-Sa 07:00-21:00; Su off; PH off
+M|49.63042|8.20133|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|49.63153|8.36289|Rewe|
+M|49.63170|8.20056|Lidl|Mo-Sa 07:00-21:00; Su off; PH off
+M|49.63187|8.36997|PENNY|Mo-Sa 07:00-22:00; PH off
+M|49.63200|8.34745|REWE To Go|
+M|49.63215|8.35896||
+M|49.63301|8.32337|EDEKA Sauer|Mo-Sa 08:00-21:00
+M|49.63310|8.36222|Asia Shop|Mo-Fr 09:30-13:00,14:00-18:00; Sa 09:30-13:00,14:00-16:00
+M|49.63334|8.35357|Billigmarkt|
+M|49.63355|8.28900|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.63393|8.35766|PENNY|Mo-Sa 07:30-21:30
+M|49.63455|8.35871|Sham Minimarkt|
+M|49.63462|8.36747|Errante Italian Foods|
+M|49.63493|8.28227|Edeka|Mo-Sa 08:00-21:00
+M|49.63493|8.36519|Lidl|Mo-Sa 07:00-21:00; Su off; PH off
+M|49.63508|8.35839|City Markt|
+M|49.63553|8.34695|Rewe Rodriguez|Mo-Sa 07:00-22:00; PH off
+M|49.63641|8.36462|Abone Supermarkt|
+M|49.63781|8.36388|Bim Supermarkt|
+M|49.63986|8.33562|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.64261|8.35550|Netto Marken-Discount|Mo-Sa 07:00-22:00; PH off
+M|49.64406|8.36162|Netto Marken-Discount|Mo-Sa 07:00-21:00;PH off
+M|49.64481|8.36384|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.64629|8.34934|Aral|
+M|49.64732|8.34458|Mix Markt|Mo-Sa 08:00-20:00
+M|49.64937|8.33873|Rewe|Mo-Sa 07:00-22:00
+M|49.64949|8.33985|Lidl|Mo-Sa 07:00-22:00; Su off; PH off
+M|49.65176|8.20539|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.65487|8.35928|Aral|
+M|49.65610|8.35969|Kaufland|Mo-Sa 06:00-22:00
+M|49.67702|8.28509|Nutzkauf|Mo-Fr 08:30-18:30; Sa 08:30-16:00; PH,Su off
+M|49.69740|8.20325|EDEKA Bruder|Mo-Sa 08:00-21:00
+M|49.69808|8.33399|EDEKA|
+M|49.69953|8.33457|Aldi Süd|Mo-Sa 08:00-20:00
+T|49.61121|8.31446||
+T|49.62889|8.36190||
+T|49.62907|8.25332||
+T|49.62912|8.35931||Mo-Fr 09:00-19:30; Sa-Su 09:30-19:45
+T|49.62972|8.36230||Mo-Fr 08:00-18:30; Sa-Su 09:00-18:30
+T|49.63261|8.37540|WC Festplatz|Mar-Oct Mo-Fr 07:00-19:30; Mar-Oct Sa,Su 10:00-19:30
+T|49.63270|8.36133||
+T|49.63419|8.28084||
+T|49.63549|8.26965||
+T|49.64398|8.33435||
+T|49.64509|8.29026||
+T|49.64582|8.29294||
+T|49.64645|8.33679||
+T|49.64662|8.29054||
+T|49.65359|8.21185|Barrierefrei Toil. mit Euroschlüssel|
+T|49.65929|8.33021||
+T|49.65950|8.34248||
+T|49.69539|8.34508||
+T|49.69732|8.35766||Nov 1-Mar 14: off
+W|49.60765|8.23212||
+W|49.61925|8.36397||
+W|49.63132|8.36242||
+W|49.63147|8.33814||
+W|49.63428|8.35718||Apr-Oct Mo-Su,PH 00:00-24:00

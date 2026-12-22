@@ -1,0 +1,139 @@
+B|49.30199|8.16543|Bäckerei Walter|
+B|49.30379|8.14929|Hammermühle|
+B|49.30615|8.13019|Bäckerei Stephan|Mo-Fr 06:00-12:30,14:30-18:00; Sa 06:00-12:30; Su 07:30-11:00
+B|49.32132|8.13630|Tortenfeli|We-Fr 12:00-18:00; Sa 09:30-16:30; PH off
+B|49.32938|8.12983|Bäckerei Stephan|Mo 06:00-12:30; Tu-Fr 06:00-18:00; Sa 06:00-12:00; Su 07:30-11:00
+B|49.33064|8.13471|Schneider’s Bäcker-Glück|
+B|49.33476|8.13261|Ehrat's Backhaus|
+B|49.33974|8.16124|Snackinsel Bakera|
+B|49.34481|8.13820|Bäckerei Stephan|Mo-Fr 06:00-18:30; Sa 06:00-12:30; Su 07:30-11:00
+B|49.34869|8.14766|Backparadies Jung|
+B|49.34877|8.15619|Liebenstein|Mo-Fr 05:00-18:30; Sa 05:00-13:00; Su,PH 07:30-10:30
+B|49.34993|8.14027|Ehrat's|Mo-Fr 05:00-19:00; Sa 05:30-18:00; PH,Su 06:00-18:00
+B|49.35119|8.13698|Bäcker Görtz|Mo-Fr 07:00-18:00; Sa 07:00-17:00
+B|49.35224|8.13676|Otto Schall|Mo-Fr 06:30-18:00; Sa 07:00-17:00; Su,PH 07:30-17:00
+B|49.35304|8.13678|Bäcker Ecker|
+B|49.35338|8.13691|Pain "Pailasse"|
+B|49.35342|8.13749|Otto Schall|Mo-Fr 06:30-17:00; Sa 06:30-14:00
+B|49.35472|8.15189|Bäcker Görtz|Mo-Fr 05:30-18:00; Sa 06:00-17:00; Su 07:30-17:00
+B|49.35532|8.15129|Bäcker Görtz|Mo-Sa 07:00-20:00
+B|49.35826|8.15727|Ecker's Snackzeit|Mo-Fr 07:00-14:00
+B|49.37001|8.17017|Bäckerei Buchmüller|Tu-Fr 05:30-18:00; Sa 05:30-12:00; Su 07:00-11:00
+B|49.37087|8.17599|Bäcker Görtz|Mo-Sa 06:30-19:30; Su 07:30-12:00
+B|49.37334|8.06325||
+B|49.38100|8.09753|Bäckerei Café im Rathaus|Mo-Sa 06:00-15:00
+C|49.30137|8.13288|Bellini|
+C|49.30208|8.16446|Bäckerei Stephan|
+C|49.30410|8.13312|Bellini|
+C|49.30483|8.13258|Café Centner|
+C|49.30491|8.13082|Prima|
+C|49.32124|8.12252|Gästehaus Rebenhof|
+C|49.32726|8.19720|Claudio's Eismanufaktur La Gelateria|Tu-Su 11:00-21:00
+C|49.34021|8.17203|Das Kleine Café|Mo-Fr 08:30-15:00
+C|49.34169|8.12256|Cafe zur Almel|Sa-Th 12:00-19:00
+C|49.34580|8.13861|Back-Kaffee Schloss61|Mo-Fr 06:00-14:30; Sa 06:00-12:00; Su 07:00-11:00
+C|49.34675|8.14952|Marienhaus-Café|
+C|49.34811|8.14946|Bäcker Görtz|Mo-Fr 05:30-18:30; Sa 06:30-17:00; Su 07:30-17:00
+C|49.35078|8.13687|TaoTao Bubble Tea|Mo-Sa 13:00-18:00
+C|49.35151|8.13952|Café Herzblut|Mo-Sa 08:00-18:00; Su 09:00-16:00
+C|49.35182|8.13226|Istanbul Back & Kaffee|Mo-Fr 05:30-16:00; Sa 05:30-12:00; Su off
+C|49.35199|8.16112|Claudios Eismanufaktur|Mo-Su 12:00-22:00
+C|49.35220|8.14082|Cafehaus Wintergarten|Mo-Fr 08:00-01:00; Sa 09:00-01:00; Su,PH 10:00-01:00
+C|49.35232|8.13698|Eis Vannini|Tu-Su,PH 10:00-22:30
+C|49.35241|8.13970|Café Konditorei Am Storchenturm|Mo-Fr 07:00-18:00; Sa 07:00-13:00; Su off
+C|49.35253|8.13878|Cafe Bistro Palatino|Mo-Sa 09:00-20:00
+C|49.35259|8.13674|Lavendelhof Café-Bar|Mo-Sa 09:30-17:30; Su 14:00-17:00
+C|49.35263|8.13978|Eiscafé Bertolini|
+C|49.35274|8.13686|De Rossi|Apr-Nov Mo-Sa 10:00-21:00; Apr-Nov Su 11:00-21:00
+C|49.35291|8.13757|Waffeleria|Tu-Su 11:00-18:30
+C|49.35318|8.13929|Chimney Werk|Tu-Sa 11:00-19:00; Su 13:00-18:00; Mo off
+C|49.35318|8.13950|Kaffeehaus Fridericus|Mo,Tu,Th-Sa 09:00-18:00; Su,PH 13:00-18:00
+C|49.35330|8.13656|La Piazza|10:00-22:00
+C|49.35334|8.13636|La Piazza|
+C|49.35339|8.13552|Cafe Extrablatt|Mo-Sa 08:00-24:00; Su,PH 09:00-24:00
+C|49.35341|8.13728|Bistro Kaffee Bohne|Tu-Fr 09:00-17:30; Sa 09:00-16:00
+C|49.35356|8.13644|La macchina per caffè|Mo-Fr 09:00-16:30; Sa 08:00-14:30; Su,PH off
+C|49.35371|8.13700|MEE.LO|Mo-Tu 09:00-18:00, Th-Fr 09:00-18:00, Sa 10:00-16:00, Su 11:00-16:00
+C|49.35395|8.13837|Schwarze Katz|Mo-Fr 09:00-18:00; Sa 09:00-15:00
+C|49.35414|8.13695|Manarin's dal cuore|Tu-Sa 10:00-18:00; Su 11:00-18:00
+C|49.35429|8.14055|der elephant|Mo-Th 16:00-01:00, Fr 15:00-02:00, Sa 14:00-02:00, Su 15:00-01:00
+C|49.35490|8.13735|Mon Général Café Culturel|Fr-Su 09:00-18:00
+C|49.35499|8.13701|Café Bassler|Mo,We,Th,Fr 08:30-18:00; Sa 08:30-17:30; Su,PH 12:00-18:00
+C|49.35515|8.13689|Café Kapitel|Mo-Su 08:00-17:00
+C|49.35565|8.14774|Kaffeebar Winzig|Mo-Fr 09:00-17:00; Sa 10:00-17:00
+C|49.35839|8.14636|Café Bistro|
+C|49.36852|8.14114|Café Mandelring|Sa, Su 14:00-18:00
+C|49.36984|8.17069|Claudio's Eismanufaktur|
+C|49.37179|8.07051|Cafe Piccolo|
+C|49.37266|8.07076|Stadtcafé|
+C|49.37278|8.07186|Eiscafé Venezia|
+C|49.37839|8.15566|Café Fleur19|Mo-Fr 09:00-18:00; Sa 09:00-16:00
+C|49.39239|8.16236|Weinstraßenatelier Ludwig Fellner|May-Oct: Sa-Su 14:00-18:00
+F|49.30037|8.10650|Sankt Martiner Friedweinberg|
+F|49.30059|8.10642|St. Martin Friedhof|
+F|49.30368|8.16664||
+F|49.30491|8.16189|Jüdischer Friedhof Kirrweiler|
+F|49.30842|8.12984||
+F|49.32283|8.13887|Friedhof Diedesfeld|
+F|49.32583|8.19989||
+F|49.33301|8.13573|Neuer Friedhof|
+F|49.34365|8.14981||
+F|49.34389|8.16210|Mennoniten-Gemeinde Branchweilerhof|
+F|49.34637|8.12781||
+F|49.34725|8.12453||
+F|49.36321|8.14052|Friedhof Haardt|
+F|49.36665|8.06736||
+F|49.36727|8.06836||
+F|49.37206|8.17264|Friedhof Mußbach|
+F|49.37491|8.04574|Friedhof Frankeneck|
+F|49.37833|8.15492||
+F|49.38552|8.09751||
+F|49.38663|8.09427||
+F|49.38858|8.04676|Friedhof Neidenfels|
+F|49.38934|8.16052||
+F|49.39315|8.00071||
+M|49.30658|8.14192|Aral|
+M|49.33071|8.13429|EDEKA Schneider|Mo-Sa 08:00-21:00; Su,PH off
+M|49.33945|8.16177|Globus|Mo-Fr 08:00-22:00; Sa 07:00-22:00; Su,PH off
+M|49.34486|8.13822|Frischemarkt Becker|Mo-Th 07:30-12:30,14:30-18:30, Fr 07:30-18:30, Sa 07:30-12:30; Su off
+M|49.34631|8.15898|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|49.34856|8.17194|Weinstraßen C&C|Mo,Tu 07:30-18:00; We,Th,Fr 07:30-18:30; Sa 07:30-13:00; Su,PH off
+M|49.35025|8.13719|Blaj Lebensmittel|Mo-Th 09:30-20:00; Fr 09:30-13:00,15:00-20:00; Sa 09:30-17:00
+M|49.35056|8.16395|Aral|
+M|49.35068|8.13839|Jasmin City|
+M|49.35077|8.13610|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|49.35140|8.16125|Penny|Mo-Sa 07:30-21:30; Su,PH off
+M|49.35230|8.13556|Weltladen|Tu-Fr 10:00-18:00; Sa 10:00-13:00
+M|49.35233|8.16065|EDEKA Schneider|Mo-Sa 08:00-21:00; Su,PH off
+M|49.35370|8.13931|Abraxas Naturkost|Mo-Fr 09:00-19:00; Sa 08:00-16:00; Su,PH off
+M|49.35509|8.15131|REWE|Mo-Sa 07:00-22:00; Su,PH off
+M|49.35537|8.15359|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|49.35629|8.15350|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|49.35893|8.14932|Norma|Mo-Sa 08:00-20:00; Su,PH off
+M|49.35920|8.15674|Mix Markt|Mo-Sa 09:00-20:00; Su,PH off
+M|49.35928|8.15124|Shell Select|Mo-Su,PH 00:00-24:00
+M|49.37102|8.17553|REWE|Mo-Sa 07:00-20:00; Su,PH off
+M|49.37173|8.07615|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|49.37195|8.07695|EDEKA SBK Kissel|Mo-Sa 08:00-20:00; Su,PH off
+M|49.37300|8.08009|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|49.37327|8.06298|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+T|49.30169|8.16500||
+T|49.31135|8.12730||
+T|49.32192|8.05011||
+T|49.32564|8.11805||Apr-Oct: Mo-Su 11:00-18:00; Nov-Mar: Mo-Su 11:00-17:00
+T|49.34005|8.16155||
+T|49.34374|8.00093||
+T|49.34928|8.13873||
+T|49.34991|8.13988||24/7
+T|49.35134|8.17808||
+T|49.35219|8.14043||
+T|49.35300|8.13719||
+T|49.35562|8.14766||
+W|49.30787|8.10977|Alster Brunnen|
+W|49.35025|8.14081||
+W|49.35310|8.10724|Hochgehalten Königsberg|
+W|49.35321|8.13688||
+W|49.35381|8.13551||
+W|49.35431|8.09108|Stenzelquelle|
+W|49.37010|8.07403||
+W|49.38853|8.04646||

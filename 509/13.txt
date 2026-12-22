@@ -1,0 +1,53 @@
+B|50.92523|2.71932|Dirk & Melanie|
+B|50.93146|2.73751||
+B|50.93331|2.74147|bakkerij Vannobel|
+B|50.98020|2.74968|Yves Els|Tu-Sa 06:30-18:00
+B|50.98038|2.74599|Westpoorte|Mo,Tu,Fr,Sa 06:30-12:30,13:30-18:30; Su 06:30-15:00
+B|50.98577|2.62256|Triporteurtje|
+C|50.90006|2.78971|Patador|
+C|50.90436|2.72511|Ateljee 5|
+C|50.90543|2.61685|Le Cadran|Su 10:00-22:00; We 14:00-22:00; Tu, Fr 16:00-22:00; Sa 10:00-22:00
+C|50.91956|2.62400|Kerkegat|
+C|50.93328|2.74196|Het Witte Paard|
+C|50.94255|2.67235||
+C|50.98002|2.74145|De Lobrug|
+C|50.98027|2.74341|De Engel|
+C|50.98037|2.74935|De vate|
+F|50.90052|2.79061|Woesten Churchyard|
+F|50.90079|2.79013||
+F|50.90091|2.79045|Franse militaire begraafplaats|
+F|50.90153|2.61506|Haringhe (Bandaghem) Military Cemetery|
+F|50.90631|2.61850||
+F|50.91514|2.68892||
+F|50.92036|2.62490|Begraafplaats Roesbrugge|
+F|50.92630|2.72083|Belgische militaire begraafplaats van Westvleteren|
+F|50.92745|2.71779||
+F|50.93382|2.74185||
+F|50.93405|2.74188|Oostvleteren Churchyard|
+F|50.93469|2.74407|Begraafplaats Oost-Vleteren|
+F|50.93814|2.64303|Beveren-IJzer Churchyard|
+F|50.93843|2.64222||
+F|50.94016|2.67391||
+F|50.94051|2.67379||
+F|50.94761|2.78994|Begraafplaats Reninge|
+F|50.97080|2.73290||
+F|50.97102|2.73348|Pollinkhove Churchyard|
+F|50.97535|2.67454||
+F|50.97833|2.68974|Belgische militaire begraafplaats Hoogstade|
+F|50.97926|2.69267||
+F|50.97958|2.69254||
+F|50.97965|2.69284|Hoogstade Churchyard|
+F|50.98096|2.74789||
+F|50.98117|2.74856||
+F|50.98404|2.62065|Leisele Churchyard|
+F|50.98432|2.62125||
+F|50.99333|2.65486||
+F|50.99367|2.65469||
+M|50.91877|2.62483|Automatenshop Grutto|24/7
+M|50.91932|2.62404|‘t Spendiege|Mo-We, Fr-Sa 07:00-18:30; Su 07:00-12:00
+M|50.92488|2.60024|Petit Bazar Belge|Th-Tu 08:30-12:15,13:15-19:00; We off
+M|50.94537|2.79012|Spar|
+M|50.98168|2.75193|Frescana|Mo-Sa 08:30-12:00,14:00-18:00
+T|50.96749|2.73528||
+T|50.98107|2.74934||24/7
+T|50.98426|2.62075||

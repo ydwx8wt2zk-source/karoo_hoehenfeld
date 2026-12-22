@@ -1,0 +1,76 @@
+B|50.92153|12.44509|Bäckerei Förster (im Gartenzentrum)|Mo-Fr 07:00-14:00; Sa 07:00-12:00; Su,PH off
+B|50.92525|12.55076|Förster|Mo,We,Th 07:00-11:30,14:30-17:00; Tu,Fr 07:00-11:30; Sa 07:00-10:00; Su,PH off
+B|50.95555|12.58097|Bäckerei Förster (im Diska)|Mo-Fr 07:00-19:00; Sa 07:00-14:00; Su,PH off
+B|50.97682|12.42375|Backhaus Hennig|Mo-Fr 07:00-19:30; Sa 07:00-17:00; Su,PH off
+B|50.97972|12.45038|Backhaus Hennig|Mo-Sa 06:30-14:00; Su,PH off
+B|50.98084|12.44321|Bäckerei Stölzel|Mo-We 07:00-19:00; Th,Fr 07:00-20:00; Sa 07:00-18:00; Su,PH off
+B|50.98114|12.48479|Sternenbäck|Mo-Sa 08:00-20:00; Su,PH off
+B|50.98290|12.45089|Annett's Backshop & Bistro|Mo-Sa 06:00-17:00; Su 07:00-17:00
+B|50.98496|12.44941|Bäckerei Schulze|Mo-Th 07:00-13:00,14:00-17:00; Fr 07:00-17:00; Sa 07:00-10:00; Su,PH off
+B|50.98509|12.43183|Bäckerei Strobel|Tu-Fr 06:30-17:00; Sa 06:30-11:00; Mo,Su,PH off
+B|50.98674|12.43712|Konditorei Volkstädt|Tu 10:00-15:00; We-Fr 10:00-17:00; Sa 10:00-12:00; Su 13:00-16:30
+B|50.98765|12.44524|Bäckerei Stölzel|Mo-Fr 07:00-18:00; Sa 07:00-16:00; Su,PH off
+B|50.99101|12.43849|Bäckerei Stölzel|Mo-Sa 07:00-20:00; Su 07:00-11:00; PH off
+B|50.99179|12.43065|Bäckerei Förster|Mo-Fr 07:00-18:00; Sa 07:00-12:00; Su,PH off
+B|50.99633|12.44155|Feinbäckerei Heberer|Mo-Fr 07:00-19:00; Sa 07:00-16:00; Su,PH off
+B|50.99688|12.42371|Bäckerei Stölzel|Mo-Fr 07:00-19:00; Sa 07:00-18:00; Su,PH off
+B|50.99744|12.41886|Bäckerei Schulze|Mo 07:00-16:00; Tu-Fr 07:00-17:00; Sa 07:00-11:00; Su,PH off
+C|50.94523|12.42294|Mühlencafé|Fr 18:00-24:00; Su,PH 11:00-18:00; Mo-Th,Sa off
+C|50.96315|12.59020||
+C|50.97970|12.43187|Da Angelo|Fr-Su 12:00-18:00+
+C|50.98405|12.43599|Eismarie|Tu-Su 11:00-18:00; Mo off
+C|50.98429|12.43395|Backhaus Hennig|Mo-Fr 07:00-19:00; Sa 07:00-18:00; Su 07:30-18:00
+C|50.98448|12.43484|Café Benvenuto|Tu-Su,PH 09:00-18:00; Mo off
+C|50.98502|12.43410|Cafe Domizil|Mo-Sa 08:00-18:00; Su 13:00-18:00
+C|50.98538|12.43256|Eis & Café / Am Weibermarkt|Tu-Su 09:00-19:00; Mo off
+C|50.98542|12.43285|Eiscafe "Venezia"|Tu-Sa 10:00-18:00; Su,PH 11:00-18:00
+C|50.98619|12.43452|Bäckerei & Konditorei Laudenbach|Mo-Fr 06:30-17:00; Sa 06:30-12:00; Su 07:00-11:00
+C|50.98675|12.43718|Kaffeehaus & Rauchersalon Volkstädt|Mo-Tu,Sa off; We-Fr 14:00-17:30; Su 14:00-17:00
+C|50.98843|12.44285|Teehaus|We-Su 11:00-17:00
+C|50.99228|12.44387|Ela's Backcafe|
+F|50.90200|12.41342||
+F|50.91311|12.59522||
+F|50.91332|12.47598||
+F|50.91444|12.41231||
+F|50.92330|12.43117||
+F|50.92507|12.55517||
+F|50.92537|12.52052||
+F|50.93515|12.42624||
+F|50.93622|12.50869||
+F|50.93807|12.58288||
+F|50.95222|12.43046||
+F|50.95564|12.54748|Friedhof Lohma|
+F|50.95867|12.46193||
+F|50.96927|12.40303||
+F|50.97395|12.43472||
+F|50.97443|12.48689||Mar-Sep 08:00-20:00; Oct-Feb 08:00-17:00
+F|50.98651|12.42147||
+F|50.99363|12.57031|Friedhof Altmörbitz|
+M|50.95539|12.58111|diska|Mo-Sa 07:00-20:00; Su,PH off
+M|50.97686|12.42354|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|50.97981|12.45058|Netto Marken-Discount|Mo-Fr 06:30-21:00; Sa 06:30-20:00; Su,PH off
+M|50.98040|12.48437|Aldi|Mo-Sa 07:00-20:00; Su,PH off
+M|50.98052|12.44294|Kaufland|Mo-Fr 07:00-22:00; Sa 07:00-20:00; Su,PH off
+M|50.98121|12.48424|Marktkauf|Mo-Sa 08:00-20:00
+M|50.98512|12.43139|Konsum|
+M|50.98536|12.43162|The Best of…|Mo-Fr 09:00-18:00; Sa 09:00-12:00; Su,PH off
+M|50.98540|12.42606|Sell-Markt|Mo-Fr 07:00-18:00; Sa 07:00-13:00; Su,PH off
+M|50.98592|12.43452|Internationaler Supermarkt|Mo-Sa 09:00-22:00; Su,PH off
+M|50.98622|12.43472|Späti|Mo-Fr 10:00-00:00; Sa 10:00-20:00; Su,PH off
+M|50.98756|12.44574|Penny - An der alten Feuerwehr|Mo-Sa 07:00-20:00; Su,PH off
+M|50.99082|12.43838|EDEKA|Mo-Sa 08:00-20:00; Su,PH off
+M|50.99086|12.44014|Al Sultan|Mo-Sa 08:00-20:00; Su,PH off
+M|50.99202|12.43133|Norma|Mo-Sa 07:00-20:00; Su,PH off
+M|50.99626|12.44124|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|50.99703|12.42452|Kaufland|Mo-Fr 07:00-22:00; Sa 07:00-20:00
+M|50.99862|12.44039|Aldi|Mo-Sa 07:00-20:00
+M|50.99867|12.41041|Spar Express|
+M|50.99917|12.40471|Lidl|Mo-Sa 07:00-20:00; Su,PH off
+T|50.97896|12.43291||
+T|50.97902|12.43019||24/7
+T|50.98126|12.48482||
+T|50.98393|12.43678||
+T|50.98459|12.43336||
+T|50.98803|12.43914||
+T|50.99637|12.44381||
+W|50.99356|12.57002||

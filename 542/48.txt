@@ -1,0 +1,38 @@
+B|54.23386|9.66713|Bäcker Grimm|
+B|54.27005|9.62123|Lars-Christian Green|Tu,Th-Sa 06:00-11:00; Mo,We 06:00-11:00,14:00-17:00; Su 07:15-11:00; PH off
+B|54.28246|9.64585|Richmann & Neu|
+B|54.28892|9.69173|Wollborn Bäckerei und Konditorei|Mo-Fr 05:30-18:00; Sa 05:30-12:00; Su 08:00-11:00
+B|54.29306|9.66927|Steiskal|Mo-Sa 07:00-19:30; Su 07:30-12:00
+B|54.29415|9.70761|Dallmeyers Backhus|Mo-Sa 06:00-20:00; Su 08:00-11:00; PH 08:00-11:00
+B|54.29851|9.66528|Steiskal|Mo-Fr 06:30-18:00; Sa 07:00-13:00; Su 08:00-14:00
+C|54.28931|9.66406|Jannys-Eis|Mo-Su,PH 11:00-21:00
+C|54.29274|9.67078|Eisstübchen|Feb-Oct: Tu-Su 11:00-19:00
+C|54.29720|9.65967|Campus Suite|Mo-Fr 07:00-18:30; Sa,Su 09:00-18:00
+C|54.29954|9.66473|Cafe Milch & Zucker|Tu-Fr 09:00-17:00; Sa,Su,PH 10:00-17:00
+F|54.23604|9.67184|Friedhof Jevenstedt|
+F|54.25677|9.78235||
+F|54.26064|9.63711||
+F|54.27253|9.61851||
+F|54.27714|9.64787|Gemeindefriedhof|
+F|54.28508|9.65851|Jüdischer Friedhof|
+F|54.28923|9.71806|Kriegsgräberstätte|
+F|54.29160|9.65817|Neuwerker Friedhof|
+F|54.29296|9.65915||
+F|54.29336|9.65808|Garnisonfriedhof|
+F|54.29379|9.70104|Friedhof Osterrönfeld|
+F|54.29920|9.63322|Muslimischer Teil|
+F|54.29989|9.63609|Städtischer Friedhof Klint|
+M|54.23266|9.66727|Edeka Plikat|Mo-Fr 06:30-19:00; Sa 06:30-15:00
+M|54.27537|9.65601|Aldi|Mo-Sa 07:00-20:00; PH off
+M|54.27607|9.65940|REWE|
+M|54.27634|9.65397|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|54.29299|9.66883|famila|Mo-Sa 07:00-20:00
+M|54.29336|9.67121|Lidl|Mo-Sa 07:00-21:00
+M|54.29398|9.70774|Edeka Hoof|Mo-Sa 07:00-20:00
+M|54.29404|9.66790|Penny|Mo-Sa 07:30-22:00
+M|54.29519|9.70612|Aldi|Mo-Fr 07:00-20:00; Sa 07:00-20:00
+M|54.29578|9.70891|Lidl|Mo-Sa 07:00-21:00
+M|54.29583|9.70741||
+T|54.27501|9.77550||
+T|54.28316|9.77219||
+T|54.29103|9.65709||

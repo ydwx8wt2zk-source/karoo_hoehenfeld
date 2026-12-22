@@ -1,0 +1,188 @@
+B|51.21167|9.44835|Backhaus Schwarz im REWE|Mo-Sa 07:00-20:00; Su 09:00-11:00
+B|51.21167|9.44976|MannaMia|
+B|51.22837|9.42787|Schwälmer Brotladen|
+B|51.22867|9.50160|Bäckerei Hauffe|
+B|51.23223|9.57893|Apel|Mo-Fr 07:00-19:30; Sa 07:00-18:00; Su 08:00-11:00
+B|51.23230|9.57879||
+B|51.25160|9.47994|Bäckerei Dittmar|
+B|51.25458|9.41345|Apel|Mo-Fr 08:00-20:00; Sa 08:00-20:00
+B|51.25717|9.45317|Märchenbäckerei|Tu-Fr 05:30-12:30,14:00-18:00; Sa 05:30-12:00; Su,PH off
+B|51.25806|9.41886|Döhne|
+B|51.27223|9.55125|Bäckerei Plücker|Mo-Sa 07:00-21:00
+B|51.27356|9.44164|Schwälmer Brotladen|Mo-Sa 06:00-20:00
+B|51.27454|9.43881|Bäckerei Tadibelli|
+B|51.27462|9.44884|Döhne|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:30-12:00
+B|51.27498|9.52214|Apel|Mo-Fr 07:00-20:00; Sa 07:00-14:00
+B|51.27671|9.54277|Plücker|
+B|51.27992|9.42914|Meyers's Cafe|
+B|51.28242|9.46487|Bäckerei & Konditorei Schaumburg|Sa 06:00-13:00; Su 07:30-16:00; Mo,We-Fr 06:00-18:00; Tu 06:00-14:00
+B|51.28258|9.50200|Mannamia|Mo-Fr 06:00-18:00, Sa 07:00-17:00, Su 08:00-17:00
+B|51.28367|9.44250|Apel|Mo-Fr 07:00-19:00; Sa 08:00-18:00; Su 08:00-11:00
+B|51.28663|9.47515|Thiele Bäckerei|
+B|51.28726|9.52735|Bäckerei Ehmer|Mo-Fr 07:00-19:00; Sa 07:00-15:00
+B|51.28740|9.47419|Kamps|
+B|51.29010|9.51521|Bäckerei Ehmer|Mo-Fr 07:00-13:00,15:00-18:00; Sa 06:00-13:00; Su 07:30-10:30
+B|51.29097|9.46926|Plücker|Mo-Fr 07:00-18:00; Sa 07:00-13:00
+B|51.29101|9.51899|Schwälmer Brotladen|Mo-Sa 07:00-19:00; Su 07:30-11:00
+B|51.29158|9.54162|Apel|Mo-Fr 06:00-20:00; Sa 06:00-20:00; Su 08:00-11:00
+B|51.29383|9.53388|Schwälmer Brotladen|
+B|51.29498|9.45236|Bäckerei Döhne|Mo-Fr 06:30-17:00; Sa 06:30-12:00; Su 07:00-12:00
+C|51.20105|9.48055|Bäckerei & Cafe Most|Mo-Sa 08:00-12:00, Tu-Fr 14:00-18:00, Su 08:00-11:00,13:30-17:00
+C|51.21333|9.44861||
+C|51.22825|9.42783|Gelateria La Luna|
+C|51.22837|9.50172|Eiscafé Lucia|Feb-Mar: Mo-Su 10:00-19:00; Apr-Sep: Mo-Su 10:00-21:00; Oct-Nov: Mo-Su 10:00-19:00; Dec,Jan off
+C|51.25146|9.48237||
+C|51.25411|9.41383|Cafe Klatsch|Tu-Su 10:00-01:00
+C|51.25435|9.41223|Palmerie Café|We-Mo 09:00-17:00
+C|51.25505|9.41459|Döhne|
+C|51.25512|9.47598|Käpt´n Tom|
+C|51.25555|9.41490|Eiscafe Cellino|Mo-Su 10:00-22:00
+C|51.25881|9.40918|Bistro|
+C|51.26059|9.56435|Piccolo|
+C|51.26077|9.49933|Fulle Marie|
+C|51.27172|9.52542|McCafé|
+C|51.27292|9.55231|Eis Cafe il Gelatino|
+C|51.27322|9.55224|Feinbäckerei Thiele|Mo-Fr 07:00-17:00; Su 08:00-16:00
+C|51.27389|9.53745|Schwälmer Brotladen|
+C|51.27392|9.44560|Bekos Cafe|Mo-Su 08:00-04:00
+C|51.27430|9.49929|Meckis Gartencafé|Mo-Sa 09:00-18:00
+C|51.27459|9.44874|Café Backlust|Mo-Fr 06:00-18:00; Sa 06:00-14:00; Su 07:30-17:00
+C|51.27626|9.54195|Apel|Mo-Fr 06:30-18:00; Sa 06:00-17:00; Su,PH 07:00-17:00
+C|51.27665|9.54189|Café Freudenstein|
+C|51.27703|9.54343|Eiscafé Dolce Amore|
+C|51.27772|9.52526|IKEA Café|
+C|51.27937|9.44235||
+C|51.28111|9.55805|Harmonie|Mo-Sa 08:00-20:00; Su 10:00-16:00
+C|51.28332|9.43965|Eislust|Mo-Su 12:00-19:00
+C|51.28620|9.46901|Marcello|Th-Su 14:00-20:00
+C|51.28731|9.47430|Avanti|
+C|51.28799|9.47554|Cristallo Eiscafé|
+C|51.28827|9.47397|Cristallo Eisbar|
+C|51.29093|9.47099|Atelier Café PerlenTine|Th-Su 14:00-18:00
+C|51.29151|9.47450|Caritas - JugendZentrum GreeNet|Fr 16:00-19:00
+C|51.29471|9.48864|Siebenbergen|Apr,Oct 10:00-18:00; May,Sep Mo-Su 10:00-20:00; Jun-Aug 10:00-22:00
+C|51.29724|9.53897||
+C|51.29893|9.47429|Werkhaus Café|Sa-Su 14:00-18:00
+F|51.20044|9.47682|Breitenauer Friedhof|
+F|51.20284|9.43253|Friedhof Haldorf|
+F|51.20363|9.51232|Friedhof Albshausen|
+F|51.20737|9.59378||
+F|51.20987|9.44193|Friedhof Grifte|
+F|51.21117|9.51450|Friedhof Wollrode|
+F|51.21667|9.42629|Friedhof Holzhausen|
+F|51.21981|9.59784|Waldfriedhof Wattenbach|
+F|51.22619|9.41686|Friedhof Hertingshausen|
+F|51.22621|9.49432|Friedhof Dörnhagen|
+F|51.23466|9.46581|Friedhof Guntershausen|
+F|51.24078|9.56945|Friedhof Wellerode|
+F|51.24210|9.42336|Friedhof Kirchbauna (Alter)|
+F|51.24840|9.49163|Friedhof Dennhausen|
+F|51.24939|9.42293|Hauptfriedhof|
+F|51.25316|9.47623||
+F|51.25387|9.47576|Friedhof Dittershausen|
+F|51.25464|9.41659|Friedhof Altenbauna|
+F|51.25861|9.45820|Friedhof Rengershausen|
+F|51.26179|9.50801|Friedhof Bergshausen|
+F|51.26187|9.40158||
+F|51.26320|9.46501|Russischer Friedhof Niederzwehren|
+F|51.26331|9.56111|Friedhof Vollmarshausen|
+F|51.26335|9.46580|Niederzwehren Cemetery|
+F|51.26632|9.50038|Alter Friedhof|
+F|51.27357|9.53835|Friedhof Crumbach|
+F|51.27394|9.44949|Friedhof Oberzwehren|
+F|51.27658|9.53704|Hauptfriedhof Lohfelden|
+F|51.28194|9.47030|Friedhof Niederzwehren|
+F|51.28230|9.55094|Friedhof Ochshausen|
+F|51.28326|9.43319|Friedhof Nordshausen|
+F|51.28366|9.51576|Friedhof Waldau|sunrise-sunset
+F|51.28822|9.59686|Friedhof Niederkaufungen|
+F|51.29753|9.46226|Tierfriedhof Kassel-Niederzwehren|
+F|51.29887|9.44220|Westfriedhof Kassel|
+M|51.20111|9.42967|Edeka Werner Umbach|Mo-Fr 08:00-18:00; Sa 07:00-14:00
+M|51.20256|9.47322|Edeka|Mo-Sa 07:00-20:00
+M|51.21085|9.44911|Aldi|Mo-Sa 07:00-20:00
+M|51.21171|9.44545|Blitzer Späti|
+M|51.21175|9.48621|REWE|Mo-Sa 06:00-22:00
+M|51.21177|9.44863|Rewe Baki Demolli|Mo-Sa 07:00-22:00
+M|51.22301|9.42006|Aral|24/7
+M|51.22507|9.43010|Lidl|Mo-Sa 07:00-21:00
+M|51.22868|9.42944|Ratio SB-Warenhaus|Mo-Sa 08:00-21:00; PH off
+M|51.22989|9.49840|EDEKA Hofmann|Mo-Sa 08:00-20:00
+M|51.23239|9.57897|Edeka Söhrewald-Wellerode|Mo-Sa 07:30-20:00; Su, PH off
+M|51.23322|9.57961|Edeka Söhrewald-Wellerode Getränkemarkt|Mo-Sa 07:30-20:00; Su, PH off
+M|51.25138|9.48180|Edeka|Mo,Tu,Th,Fr 08:00-13:00,15:00-18:00, We,Sa 08:00-12:30; Su,PH off
+M|51.25387|9.41287|Edeka Center "Herkules"|Mo-Sa 08:00-21:00
+M|51.25461|9.41454|Späti am Marktplatz|Mo-Th 10:00-01:00; Fr 10:00-02:00; Sa 10:00-00:00
+M|51.25499|9.41122|Aldi|Mo-Sa 08:00-21:00; PH off
+M|51.25788|9.44699|Westfalen|24/7
+M|51.25793|9.44707|Alvore|
+M|51.25834|9.44923|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.26472|9.42506|Penny|Mo-Sa 07:30-21:00
+M|51.26750|9.56358|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|51.26874|9.52323|Serways|24/7
+M|51.27214|9.50018|Rewe|Mo-Sa 07:00-21:00
+M|51.27222|9.55098|REWE|Mo-Sa 07:00-22:00
+M|51.27236|9.49981|Aldi|Mo-Fr 08:00-20:00; Sa 08:00-20:00
+M|51.27279|9.44031|Semarket|
+M|51.27383|9.44178|REWE|Mo-Fr 06:00-24:00, Sa 06:00-23:30
+M|51.27433|9.44803|Schlesische Lebensmittel|
+M|51.27474|9.44799|Schlesische Lebensmittel|
+M|51.27490|9.52292|SB-Union Großmarkt|
+M|51.27508|9.43957|Aldi|Mo-Sa 08:00-20:00
+M|51.27683|9.54263|Edeka|Mo-Sa 07:00-20:00
+M|51.27925|9.44190|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.27990|9.44577|Mix Markt|Mo-Fr 09:00-19:00; Sa 09:00-15:00
+M|51.28147|9.44460|Norma|Mo-Sa 08:00-20:00
+M|51.28157|9.43317|Naturkost Quer Beet|Mo-Fr 09:00-18:00; Sa 08:30-13:00
+M|51.28267|9.44199|Lidl|Mo-Sa 07:00-20:00
+M|51.28381|9.44257|EDEKA|Mo-Fr 07:00-20:00; Sa 07:00-19:00
+M|51.28505|9.54653|Aldi|Mo-Sa 07:00-20:00
+M|51.28658|9.47415|Rewe Center|Mo-Sa 08:00-21:00
+M|51.28716|9.52733|Penny|Mo-Sa 07:30-21:00
+M|51.28717|9.52866|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.28906|9.41501|Nahkauf|Mo,We-Fr 08:00-19:00; Tu 08:00-14:00; Sa 07:00-13:00
+M|51.28989|9.47133|PENNY|Mo-Sa 07:00-22:00
+M|51.29058|9.51932|Kaskad Russ. Spezialitäten|Mo-Fr 09:00-19:00; Sa 09:00-16:00
+M|51.29089|9.47447|Lidl|Mo-Sa 07:00-21:00
+M|51.29102|9.51922|REWE|Mo-Sa 07:00-22:00
+M|51.29127|9.53369|Kiosk G. Sohns|
+M|51.29141|9.54184|EDEKA|Mo-Sa 07:00-21:00
+M|51.29236|9.45714|Aldi|Mo-Sa 07:00-21:00
+M|51.29246|9.45527|REWE|Mo-Sa 06:30-22:00; PH off
+M|51.29251|9.54325|Ihr Treffpunkt|
+M|51.29275|9.44415|Dönche-Lädchen|
+M|51.29405|9.53327|Wefa - Internationale Lebensmittel|Mo-Sa 08:00-20:00
+M|51.29465|9.51171|Rewe To Go|24/7
+M|51.29540|9.45229|Kauver|Mo-Fr 09:00-19:00; Sa 09:00-18:00; PH off
+T|51.20319|9.46841||
+T|51.20439|9.48244||Mo-Su 06:00-20:00
+T|51.22368|9.41964||
+T|51.22806|9.42849||
+T|51.24967|9.58752||
+T|51.25002|9.49198||
+T|51.25023|9.56016||
+T|51.25493|9.41310||
+T|51.26061|9.43638||
+T|51.26693|9.51804||24/7
+T|51.26867|9.52328||24/7
+T|51.26979|9.52216||
+T|51.28398|9.51670||
+T|51.28652|9.47512||
+T|51.28799|9.47361||
+T|51.29028|9.49896||
+T|51.29133|9.49327||
+T|51.29133|9.50461||May-Sep 06:00-23:00
+T|51.29152|9.48748||
+T|51.29456|9.48862||
+T|51.29497|9.49871||Apr - Oct
+T|51.29772|9.48409||
+T|51.29798|9.48528||
+T|51.29865|9.47227||Mo-Th 07:00-15:45; Fr 07:00-12:00
+T|51.29926|9.48537||
+T|51.29981|9.48422||
+W|51.23432|9.46592||
+W|51.23471|9.46552||
+W|51.26957|9.53467|Euro-Trinkbrunnen|
+W|51.27131|9.54832||
+W|51.28018|9.55603||
+W|51.29107|9.48715||

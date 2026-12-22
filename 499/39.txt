@@ -1,0 +1,182 @@
+B|49.90189|7.92486|Globus Backshop|
+B|49.90285|7.92796|Globus Backshop|
+B|49.90485|7.92808|Bäckerei/Cafe Stamm|
+B|49.91057|7.81937|Bäckerei Friedrichs|
+B|49.92314|7.96503|Bäckerei Fleck|
+B|49.92525|7.82028||
+B|49.94380|7.97071|Bäckerei Axel Roos|Mo 06:00-12:00; Tu-Fr 06:00-12:00, 14:30-18:00; Sa 06:00-12:00; Su 08:00-18:00
+B|49.94828|7.90170|Schäfer|
+B|49.94994|7.90245|Backhaus Lüning|
+B|49.95141|7.83412|Grünewald|
+B|49.95174|7.83450|Dhein|
+B|49.95237|7.83877||
+B|49.96578|7.89966|Stamm Bäckerei|Mo-Fr 06:30-19:00; Sa 06:30-13:00; Su 08:00-12:00
+B|49.96644|7.96001|Bonacker|PH,Su 08:00-11:00
+B|49.96660|7.88703|Backhaus Lüning|Mo-Fr 07:00-13:00; Sa 07:00-12:00; Su,PH off
+B|49.96728|7.89360|Lüning|Mo-Sa 07:00-16:00; Su off
+B|49.96825|7.89520|Stamm Bäckerei|Mo-Fr 06:30-18:30; Sa 06:30-16:00
+B|49.96882|7.89748|Petra‘s Backshop|Mo-Fr 08:00-13:00,14:00-18:00; Sa 09:00-12:00
+B|49.96899|7.93655|Ihre Stamm Bäckerei|closed "Vorläufiges Insovlenzverfahren läuft, Filiale zu"
+B|49.96916|7.90416|Lüning|
+B|49.98015|7.93845|Bäckerei Faust|Mo-Sa 07:00-22:00
+B|49.98060|7.92681|Bäckerei Aulmann|Mo,Th-Fr 06:00-12:30,14:30-18:00; Tu-We,Sa 06:00-12:30; Su 07:30-11:00
+B|49.98120|7.96387|Backhaus Laquai|
+B|49.98140|7.94041|Bäckermeister Dries|
+B|49.98297|7.96546|Bäckerei Faust|
+B|49.98400|7.96635|Bäcker Dries|
+B|49.98447|7.93637|Bäcker Dries|Mo-Fr 07:00-11:30; Sa,Su 07:30-11:00
+B|49.98514|7.97218|Bäckerei Faust|
+B|49.98514|7.97407|Backhaus Laquai|Mo-Fr 06:30-18:00; Sa 06:30-17:00; Su,PH 07:00-17:00
+B|49.98766|7.97210|Bäckerei Faust|
+C|49.90052|7.89898|Café Kelebek|
+C|49.90363|7.93560|Kern & Korn|Tu-Fr 09:00-18:00; Sa 07:30-13:00
+C|49.91054|7.91419|Engelhaus|Sa 11:00-18:00; Su 13:00-18:00
+C|49.92503|7.82012|Café/Bäckerei Grünewald|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:30-12:00
+C|49.94725|7.89654|Rathauscafé|Th-Fr 14:00-22:00; Sa 13:00-22:00; Su 10:00-18:00 // "Frühstück, sowie nach Vereinbarung"
+C|49.94978|7.91353|Eiscafe/Jugurteria Costa Viola|Tu-Su,PH 12:00-20:00
+C|49.95001|7.91148|Eissalon Dolomiti|Th-Tu,PH 12:00-20:00
+C|49.95356|7.90097|Backhaus Lüning Bäckerant|
+C|49.96491|7.89765|Ella's Eck|Tu 09:30-12:30,15:30-18:00; We 15:30-17:30; Th 09:30-12:30,15:30-17:30; Fr 08:30-10:00,15:30-18:00; Sa 09:30-18:00; Su 09:30-12:30,15:00-17:30
+C|49.96617|7.89421|Eis Café Cortina|
+C|49.96769|7.89539|EisCafé Milano|
+C|49.96772|7.89359|Eiscafe Rialto|Tu-Su 09:00-21:00
+C|49.96778|7.89615|Café und Konditorei Köppel|Tu-Sa 09:00-18:00; Mo off; Su 13:00-18:00
+C|49.96784|7.89646|Mehrgenerationentreff KAPUZE - dotriffstedich|We 09:30-12:30; Th 14:00-17:00
+C|49.96791|7.89425|Bubble Tea Coffee|Mo-Sa 10:30-19:00; Su 12:00-18:30
+C|49.96791|7.89726|Konditorei & Cafe Röthgen|Mo,Tu,Th,Fr 08:00-17:00; We off; Sa 08:00-13:00
+C|49.96833|7.89511|Café & Gourmet du Monde|Mo-Th 08:00-15:30; Su 10:00-20:00
+C|49.96835|7.94730|Café Auenblick|Sa-Su 14:00-18:00; Nov-Dec: Su 14:00-17:00
+C|49.96851|7.89519|Heimat No 5|Tu-Fr 09:00-18:00; Sa 09:00-17:00
+C|49.96926|7.89626|Eiscafé Dolce Vita|
+C|49.96927|7.88495|Park-Café|May-Sep: Tu-Su 10:30-20:00
+C|49.96957|7.91783|Ludger's by Backhaus Lüning|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:30-17:00
+C|49.96988|7.89870|Eis Venezia|
+C|49.97017|7.89856|Riverside|Mo-Fr 16:00+; Sa,Su,PH 11:30+
+C|49.97779|7.92223|Rüdesheimer Kaffeehaus|Mo-Su 10:00-21:00
+C|49.97786|7.92505|Bella Vita Eiscafe|
+C|49.97828|7.92642|Laurora Café|
+C|49.97843|7.92374|Eiscafe Tirreno|
+C|49.97881|7.92622|Tac Café|Mo-Fr 08:00-18:00; Sa-Su 09:00-17:00
+C|49.97893|7.92066|Dolce Vita Drosselgasse|
+C|49.97911|7.92110|Edel|
+C|49.97914|7.92325||
+C|49.97915|7.92324|Café am Markt|
+C|49.97917|7.92339|Eiscaffé da Fabio|
+C|49.97919|7.92128|Eiscafé Talstation|
+C|49.98185|7.96281|SchüCa (Schülercafe) Geisenheim|
+C|49.98273|7.96644|Das Café am Dom|Mo-Su 09:00-19:00
+C|49.98323|7.96522|Eiscafé Pillot|Mo-Sa 09:30-20:00; Su 10:30-20:00
+C|49.98402|7.96691|Gelateria Italia|Mo-Sa 09:00-21:00; Su 09:00-21:00
+C|49.98471|7.96703|Plattenstübchen - Café & Winebar|
+C|49.98863|7.86778|Art Café Assmannshausen|Mo-Su,PH 14:00+
+C|49.99201|7.92760|Klostercafé|Mo off; Tu-Su 09:30-17:30
+F|49.90013|7.92422|Friedhof Gensingen|
+F|49.90271|7.81525||
+F|49.90507|7.97794|Friedhof Aspisheim|
+F|49.90679|7.91777|Friedhof Grolsheim|
+F|49.90768|7.92671|Jüdischer Friedhof Gensingen|
+F|49.90931|7.83095|Alter jüdischer Friedhof Windesheim|
+F|49.91106|7.83476|Alter jüdischer Friedhof Heddesheim-Waldhilbersheim|
+F|49.91147|7.83587|Alter jüdischer Friedhof Langenlonsheim|
+F|49.91649|7.89670||
+F|49.91929|7.80311|Jüdischer Friedhof Schweppenhausen|
+F|49.91964|7.92291|Friedhof Sponsheim|
+F|49.92252|7.80246|Friedhof Schweppenhausen|
+F|49.92441|7.96701|Friedhof Dromersheim|
+F|49.92506|7.87157||
+F|49.92696|7.97332||
+F|49.92919|7.83426||
+F|49.92949|7.99908|Friedhof Laurenziberg|
+F|49.93232|7.85233||
+F|49.93503|7.90871|Friedhof Dietersheim|
+F|49.93671|7.89664||
+F|49.93832|7.84015|Jüdischer Friedhof Rümmelsheim|
+F|49.93876|7.83710|Jüdischer Friedhof Waldlaubersheim|
+F|49.93975|7.82085||
+F|49.94236|7.80442|Friedhof Roth|
+F|49.94512|7.89410|Friedhof Münster-Sarmsheim|
+F|49.94522|7.89526||
+F|49.94561|7.96802|Friedhof Ockenheim|
+F|49.94612|7.96733|Urnenmauer|
+F|49.94790|7.82650|Friedhof Waldalgesheim|
+F|49.95023|7.92316|Friedhof Büdesheim|
+F|49.95030|7.83524||
+F|49.95580|7.86968|Friedhof Weiler|
+F|49.96144|7.90030|Jüdischer Friedhof|
+F|49.96279|7.90114|Waldfriedhof|
+F|49.96318|7.88373|Friedhof Bingerbrück|
+F|49.96498|7.92039||
+F|49.96535|7.93355|Friedhof Kempten|
+F|49.96553|7.95606|Friedhof Gaulsheim|
+F|49.96645|7.92564||
+F|49.96711|7.90115|Alter Friedhof Bingen|
+F|49.97643|7.81074|RuheForst Rheinhessen-Nahe|
+F|49.98435|7.94141|Friedhof Rüdesheim am Rhein|
+F|49.98485|7.94094|Jüdischer Friedhof Rüdesheim|
+F|49.98617|7.92804|Friedhof Rüdesheim (Eibinger)|
+F|49.98659|7.96039|Alter Friedhof|
+F|49.98860|7.87074|Friedhof Assmannshausen|
+F|49.99326|7.89071|Friedhof Aulhausen|
+F|49.99525|7.94924|Neuer Friedhof|
+M|49.90166|7.92564|Globus|Fr,Sa 08:00-21:00; Mo-Th 08:00-20:00
+M|49.90510|7.92581|Lidl|Mo-Sa 07:00-21:00; Su off; PH off
+M|49.90582|7.92353|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.91043|7.81953|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.92366|7.82320|Zinnecker&Schmidt|
+M|49.92483|7.93404|C&C Großeinkauf|
+M|49.93615|7.98710|Klosterladen|
+M|49.93914|7.97100|REWE|Mo-Sa 07:00-22:00; PH off
+M|49.94788|7.90293|Lidl|Mo-Sa 07:00-21:00; Su off; PH off
+M|49.94912|7.90204|Aldi Süd|Mo-Sa 07:00-21:00
+M|49.95010|7.90207|REWE|Mo-Sa 07:00-22:00
+M|49.95141|7.90063|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.95253|7.83850|EDEKA Karch|Mo-Sa 08:00-21:00
+M|49.95477|7.86107|Norma|Mo-Sa 08:00-20:00
+M|49.96580|7.89395|Supermarkt Stern|Mo-Sa 08:00-20:00
+M|49.96580|7.89422|Polnische Spezialitäten Korniszon|Mo-Fr 09:00-19:00; Sa 09:00-16:00
+M|49.96664|7.89390|Asian Bazaar Lebensmittel|Mo-Sa 10:00-19:00; PH off
+M|49.96766|7.88864|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|49.96816|7.89685|REWE To Go|
+M|49.96890|7.89601|Binger Späti|Mo-Sa 00:00-22:00; Su,PH 09:00-20:00
+M|49.96927|7.90401|EDEKA|Mo-Sa 08:00-20:00
+M|49.97899|7.92784|Wolga-Shop|Mo-Fr 09:00-18:00; Sa 09:00-13:00
+M|49.97905|7.92838|Rüdesheim Market|Mo-Sa 08:00-20:00
+M|49.97987|7.93713|PENNY|Mo-Sa 07:30-20:00
+M|49.98013|7.93881|REWE|Mo-Sa 08:00-22:00, PH off
+M|49.98089|7.93700|Lidl|Mo-Sa 07:00-21:00; PH off
+M|49.98111|7.93856|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|49.98131|7.96374|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.98493|7.97228|Edeka Haller|Mo-Sa 08:00-20:00
+M|49.98949|7.97715|Lidl|Mo-Sa 08:00-21:00; PH off
+T|49.90199|7.92582||
+T|49.90515|7.97823||
+T|49.90908|7.91557||
+T|49.92404|7.82465||
+T|49.92571|7.83709||
+T|49.95522|7.86557||
+T|49.96350|7.89813||
+T|49.96428|7.89816||
+T|49.96598|7.89702||
+T|49.96714|7.89149||
+T|49.96744|7.89289||Mo-Sa 07:00-22:00
+T|49.96797|7.89325||
+T|49.96873|7.88767||
+T|49.96928|7.89872||Mo-Th 09:00-16:00, Fr 09:00-13:00
+T|49.96997|7.93940||
+T|49.97023|7.90057||
+T|49.97395|7.81060||
+T|49.97745|7.93950||
+T|49.97799|7.92905||
+T|49.97813|7.92818||
+T|49.97814|7.90825||
+T|49.97826|7.90873||
+T|49.97878|7.92300||
+T|49.97948|7.92127||
+T|49.97979|7.96726||
+T|49.98089|7.92325||
+T|49.98271|7.90200||
+T|49.98333|7.96470||
+T|49.98623|7.92882||
+T|49.98767|7.86628||
+T|49.99238|7.92837||
+T|49.99997|7.98322||

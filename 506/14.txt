@@ -1,0 +1,55 @@
+B|50.67006|2.90530|Banette|
+B|50.67460|2.89226|Boulangerie pâtisserie Lefèvre|
+B|50.67621|2.88913|Boulangerie de la Chapelle|
+B|50.68480|2.88183|Graine d'or|
+B|50.68554|2.88239|Maison Legrand|Tu-Sa 06:15-19:15; Su 07:00-12:30
+B|50.68594|2.88175|La Boulange|Mo-Sa 06:00-19:00
+B|50.68613|2.89269|Chanzy Délices|Tu-Fr 06:00-13:00,15:30-19:00; Sa 06:00-13:00,15:30-18:00; Su 06:00-12:00
+B|50.68778|2.87827|La Gourmandise|
+B|50.68992|2.87760|Ô fournil des gourmands|
+B|50.69261|2.86879|Sophie Lebreuilly|Mo-Su 06:30-20:00
+B|50.69409|2.91407|Au Pain de Campagne|
+B|50.69437|2.91240|La Tradition|
+B|50.69762|2.85691|L'Atelier du pain|
+B|50.69973|2.88814|Le pain du marais|
+C|50.67042|2.90422|Café de la Mairie|
+C|50.68359|2.88430|Agadir|
+C|50.68436|2.88430||
+C|50.68440|2.88148|Le Polisson Gourmand|Tu-Sa 10:00-18:00
+C|50.68544|2.88874|Au carré d'as|
+C|50.68890|2.90164|Le Reinitas Café-Tabac|
+C|50.69228|2.87460|A l'aviation|
+F|50.67114|2.90235|Chapelle-d'Armentières Old Military Cemetery CWGC|
+F|50.67307|2.90283|Chapelle-d'Armentières New Military Cemetery CWGC|
+F|50.67324|2.91184||
+F|50.67340|2.91060|La Chapelle d'Armentières Communal Cemetery CWGC|
+F|50.68491|2.91780||
+F|50.68925|2.91767|CWGC Cemetery|
+F|50.68940|2.91873||
+F|50.69687|2.89417|Cimetière d'Armentières|
+F|50.69690|2.89311||
+F|50.69978|2.85582|Pont-de-Nieppe Communal Cemetery|
+M|50.67057|2.90581|Carrefour City|Mo-Sa 07:00-22:00; Su 09:00-13:00
+M|50.68170|2.88861|Lidl|Mo-Sa 08:30-20:00; Su 08:30-12:15
+M|50.68543|2.89044|Le Panier Portugais|
+M|50.68570|2.88180|Carrefour City|Mo-Sa 07:00-22:00; Su 09:00-13:00
+M|50.68604|2.89286|Day N Night|
+M|50.68639|2.89162|Chanzy Shop|
+M|50.68735|2.89045|Central Suite|
+M|50.68749|2.89510|Aldi|Mo-Sa 08:00-20:00; Su 08:30-12:30
+M|50.68839|2.88211|Ivy Exotique|
+M|50.68849|2.88045|Au 51|Mo-Fr 11:30-00:00; Sa 14:00-00:00; Su 14:00-24:00
+M|50.68896|2.90238|Unal Market|
+M|50.68957|2.88596|Carrefour|Mo-Sa 08:30-20:30; Su 08:30-12:30
+M|50.69031|2.87621|El Imane|
+M|50.69055|2.88625|Carrefour|24/7
+M|50.69066|2.87297|Aldi|Mo-Sa 08:00-20:00; Su 08:30-12:30
+M|50.69074|2.90113|Super U|Mo-Sa 08:30-19:30; Su 08:30-12:30
+M|50.69158|2.87221|Au Marché frais|
+M|50.69215|2.87777|Chez Saber|
+M|50.69401|2.91303|CocciMarket|
+M|50.69763|2.85617|Superette de Nieppe|
+M|50.69772|2.88633|A la bonne baguette|
+T|50.68726|2.93194||
+T|50.68747|2.88329||
+W|50.69679|2.87537||

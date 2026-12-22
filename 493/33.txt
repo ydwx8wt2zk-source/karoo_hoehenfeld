@@ -1,0 +1,219 @@
+B|49.30094|6.76033|Breininger|
+B|49.30170|6.75935|Beiske|
+B|49.30309|6.77806|Europa|
+B|49.30530|6.77807|Bäckerei & Konditorei Fuchs|
+B|49.30598|6.74029|Sandro's Marktbäckerei mit Herz|
+B|49.30628|6.74150|Der Brotladen|
+B|49.30982|6.74754|Petit Pain|Mo-Su 05:30-11:00
+B|49.31211|6.75465|Burek King|Mo-Fr 07:00-19:00; Sa-Su 09:00-16:00
+B|49.31428|6.75260|Brezel Ecker|
+B|49.31431|6.74966|Linas|
+B|49.31440|6.75191|Brot & Sinne|Mo-Fr 07:00-18:00
+B|49.31462|6.75051|Biebelhausener Mühle|Mo-Su 08:00-18:00
+B|49.31480|6.75184|Bäckerei Welling|Mo-Fr 06:30-18:00; Sa 07:00-18:00; PH,Su 08:30-18:00
+B|49.31503|6.75153|Mühlenbäckerei Bost|Mo-Fr 07:00-18:00; Sa 08:00-15:00; PH,Su closed
+B|49.31572|6.74980|Brot & Sinne|Mo-Fr 08:00-14:00
+B|49.31652|6.74941|Guerilla-Brot|Fr 12:00-16:00
+B|49.31765|6.73530|Sevenich|Mo-Fr 05:30-13:30; Sa 06:00-13:30; Su 07:30-13:00
+B|49.32156|6.77510|Wasgau Bäckerei|Mo-Sa 07:00-20:00; Su 08:00-11:00; PH off
+B|49.32600|6.72327|Barbarossa Bäckerei|Mo-Sa 06:00-18:00; Su 08:00-18:00
+B|49.33068|6.71563|Bost|Mo-Sa 05:30-12:30; Su 07:00-11:00
+B|49.33131|6.75457|Sevenich|Mo-Fr 05:30-12:30; Sa 05:30-13:00; Su,PH off
+B|49.34819|6.73092|Bauhaus Bistro|
+B|49.35194|6.71397|Drexel|
+B|49.35430|6.72941|Bost|
+B|49.35455|6.72766|Lauer|We-Fr 06:30-15:00; Sa 06:30-13:00
+B|49.35473|6.61426|Benzschawel|
+B|49.35527|6.71103|Welling|
+B|49.35577|6.72483|Welling|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-17:00
+B|49.35620|6.72004|Bäckerei Gillen|
+B|49.35622|6.72296|Kohl Brot|
+B|49.35722|6.72819|Bäcker-Bistro|
+B|49.35740|6.79248|Welling|
+B|49.35795|6.72174|Dillinger Brotladen|
+B|49.35847|6.72966|Bäckerei Tull|
+B|49.36345|6.66545|Stefans Backstube|
+B|49.37155|6.76099|Pink|
+B|49.37286|6.68275||
+B|49.37842|6.78924|Kai Schmitt|
+B|49.37851|6.78568|Bäckerei Jakobs|
+B|49.38022|6.69017|Bäckerei Walter Tabellion|
+B|49.38683|6.70078|Adolph's Brotladen|Mo-Tu, Th-Fr 05:00-18:00; We 05:00-13:00; Sa 05:00-13:00; Su 07:30-11:00
+B|49.39403|6.70117|Rupp|
+B|49.39434|6.70111|Sevenich|
+C|49.30537|6.77805|Café Zum kleinen Fuchs|
+C|49.30544|6.77852|Marylina|
+C|49.31406|6.75125|Heart Breakfast Club|
+C|49.31414|6.75149|Altstadtcafé|
+C|49.31417|6.75115|Café Königin Luise|
+C|49.31420|6.75286|Eiscafe Trentino|PH,Mo-Su 08:00-24:00
+C|49.31421|6.75217||
+C|49.31427|6.75171|Lavazza|
+C|49.31429|6.74963|The Fresh Tea Shop|
+C|49.31433|6.75093|Mellow Coffee GmbH|Mo-Fr 07:30-20:00; Sa 08:30-20:00
+C|49.31433|6.75253|Tchibo|Mo-Fr 09:00-19:00; Sa 09:00-18:00; PH,Su closed
+C|49.31442|6.75413||
+C|49.31444|6.74945|Pistache|Tu-Fr 10:00-18:00; Sa 10:00-17:00
+C|49.31446|6.75234|La Gondola|
+C|49.31458|6.75167|Café Sa Louis|Mo-Sa 09:00-20:00
+C|49.31470|6.75072|Ausblick|
+C|49.31485|6.75125|Fantini|
+C|49.31492|6.75167|Eiscafe Europa|Mo-Th,Su 10:00-20:00; Fr-Sa 10:00-22:00
+C|49.31504|6.75074|Joghurteria Saarlouis|
+C|49.31586|6.74909|Café Plaisir|Mo-Sa 09:00-18:00; PH,Su closed
+C|49.31633|6.74967|Aldewan|
+C|49.31658|6.74933|Finewerk|
+C|49.31963|6.77514|Kaffeekisch|Mo-Fr 05:15-13:00
+C|49.32478|6.76731|Burn Out|
+C|49.32644|6.76641|Eiscafe La Gondola|
+C|49.32785|6.71455|Alessandro's Gelato|
+C|49.32917|6.74447|sultans|
+C|49.33282|6.74422|Shisha King|
+C|49.33350|6.65725|Saargau Dorfladen|
+C|49.33456|6.77181|Steinrausch-Cafe|Mo-Fr 07:00-12:00,14:30-18:00; Sa 06:30-12:30; Su 07:30-10:30
+C|49.34978|6.71671|Cafe Strada|
+C|49.35274|6.72486|Vulcano Eismanufaktur|
+C|49.35278|6.72495|Eventperle Eiscafé Vulcano Nebenraum|
+C|49.35290|6.72566|Eiscafe Agrigento Bistro|
+C|49.35346|6.72738|San Marino|
+C|49.35384|6.72769|Eiscafé Trentino Dillingen/Saar|Mo-Su,PH 08:00-21:00
+C|49.35417|6.72856|BackCoffee|
+C|49.35428|6.72888|Cafe Reinhard|
+C|49.35542|6.73027|City Cafe|
+C|49.35612|6.71146|Cafe Robert|
+C|49.36494|6.66825|Eiscafe Marylina|
+C|49.37108|6.75994|Cafe 64|
+C|49.37160|6.76199|Harlekin|
+C|49.37174|6.68591|Barbarossa|Mo-Fr 06:00-18:00, Sa 07:00-18:00
+C|49.37388|6.70050|Biergarten Staustufe|
+C|49.37856|6.67981|Pink|
+C|49.37868|6.78688|Eiscafe Ilaria|
+C|49.39306|6.70162|La Casa|
+C|49.39342|6.70143|Eiscafé Ilaria|
+C|49.39435|6.70121|Huck Dich|
+F|49.30216|6.73287||
+F|49.30249|6.73438||
+F|49.30274|6.76324|Friedhof Lisdorf|
+F|49.30287|6.73220||
+F|49.30308|6.73363||
+F|49.30329|6.73534||
+F|49.30344|6.73271|Friedhof Neue Welt|
+F|49.30350|6.73294||
+F|49.30353|6.73472||
+F|49.30370|6.73264||
+F|49.30372|6.73350||
+F|49.30373|6.64259||
+F|49.30385|6.60992||
+F|49.30395|6.73004||
+F|49.30398|6.73079||
+F|49.30411|6.73203||
+F|49.30463|6.73213||
+F|49.30590|6.78160||
+F|49.30758|6.61081||
+F|49.30878|6.75805|Jüdischer Friedhof|
+F|49.30992|6.75680|Alter Friedhof|
+F|49.30999|6.72276|Friedhof Baumarais|
+F|49.31472|6.65068||
+F|49.32380|6.60106||
+F|49.32696|6.65477||
+F|49.32797|6.76594|Friedhof Fraulautern („Alter Friedhof“)|
+F|49.32968|6.63083||
+F|49.33196|6.70732|Friedhof Wallerfangen|
+F|49.33217|6.68413||
+F|49.33616|6.78819|Friedhof Fraulautern|
+F|49.33874|6.74608|Ehrengrabfeld|
+F|49.33915|6.74649|Friedhof Roden|
+F|49.34179|6.67298||
+F|49.34972|6.72775|Friedhof St. Johann|
+F|49.35267|6.61125|Friedhof Schlossstraße|
+F|49.35819|6.66947|Friedhof|
+F|49.35860|6.61482|Friedhof St. Nikolaus|
+F|49.36124|6.71148||
+F|49.36156|6.71142|Ehrengrabfeld|
+F|49.36656|6.65785|Friedhof Siersdorf|
+F|49.36836|6.79146|Waldfriedhof|
+F|49.36878|6.75266|Jüdischer Friedhof Dillingen/Saar|
+F|49.37223|6.75772|Friedhof Diefflen|
+F|49.37414|6.76999|Ehrenfriedhof|
+F|49.37927|6.69280|Friedhof Rehlingen|
+F|49.38022|6.78492||
+F|49.38084|6.73353|Waldfriedhof|
+F|49.38093|6.73548|Ehrenfriedhof|
+F|49.38305|6.65481||
+F|49.38311|6.61765||
+F|49.38933|6.69755|Privatfriedhof Familie Karcher|
+F|49.39339|6.69398||
+F|49.39452|6.67210||
+M|49.30030|6.76183|Asia Market|
+M|49.30480|6.77881|Orient Basar|
+M|49.30530|6.73983|REWE To Go|
+M|49.30626|6.74047|EDEKA Chiarello|Mo-Sa 07:00-20:00
+M|49.30768|6.75572|REWE|
+M|49.31089|6.75483|hanfblattZ|
+M|49.31232|6.75423|BioFrischMarkt|Mo 09:00-13:30,14:30-18:00; Tu 09:00-13:30; We 09:00-13:30,14:30-18:00; Th 09:00-13:30; Fr 09:00-13:30,14:30-18:00; Sa 09:00-13:30
+M|49.31384|6.75162|La Tienda|Mo-Fr 10:00-19:00; Sa 10:00-16:00; Nov-Dec Sa 10:00-19:00; PH,Su closed
+M|49.31558|6.75204|unverpackt saar|
+M|49.31590|6.74902|Brennessel Naturkost|Th-Sa 09:00-14:00, Th-Fr 16:00-18:00
+M|49.31860|6.73280|Lidl|Mo-Sa 07:00-20:00
+M|49.32015|6.74788|Globus|Mo-Sa 08:00-20:00
+M|49.32170|6.77516|Wasgau|Mo-Sa 08:00-20:00; Su,PH off
+M|49.32175|6.77441|PENNY|Mo-Sa 07:30-20:00; Su,PH off
+M|49.32486|6.75909|Dogan Market|
+M|49.32535|6.75729|REWE To Go|
+M|49.32570|6.75786|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su off
+M|49.32606|6.72420|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|49.32653|6.74856|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|49.32663|6.74970|Malinka Intermarkt|Mo-Sa 09:30-18:00
+M|49.32783|6.75839|Lidl|Mo-Sa 07:00-20:00
+M|49.32847|6.75915|REWE|Mo-Sa 07:00-20:00
+M|49.33036|6.71790|Edeka Kühne|Mo-Sa 07:00-20:00
+M|49.33450|6.77232|Kliver|Mo-Sa 08:00-20:00
+M|49.35042|6.71924|Penny|Mo-Sa 07:30-20:00
+M|49.35134|6.72634|Aldi Süd|Mo-Sa 07:00-20:00; Su off
+M|49.35168|6.72711|Dillinger Markt|
+M|49.35251|6.72484|NSB Markt|
+M|49.35329|6.72920|Naturkost Leimroth|
+M|49.35597|6.71977|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|49.35637|6.72327|REWE|Mo-Sa 07:00-20:00
+M|49.35799|6.79436|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|49.36433|6.66803|Rewe|Mo-Sa 07:00-20:00
+M|49.36850|6.71370|Kaufland|Mo-Fr 07:00-20:00
+M|49.37080|6.71314|ALDI Süd|Mo-Sa 08:00-20:00
+M|49.37089|6.68746|Penny|
+M|49.37191|6.79335|Norma|Mo-Sa 07:00-20:00
+M|49.37208|6.71270|Lidl|Mo-Sa 07:00-20:00
+M|49.37239|6.68516|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.37305|6.68258|Edeka - Fuchs|
+M|49.37419|6.76401|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|49.37537|6.78978|Rewe|
+M|49.37853|6.78652|Nalbacher Obst- und Gemüsemarkt|
+M|49.38727|6.69788|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|49.39307|6.70020|Rewe|Mo-Sa 07:00-20:00; PH off
+T|49.30185|6.69323||
+T|49.31300|6.75342||
+T|49.31492|6.75052||
+T|49.31635|6.75035||
+T|49.32772|6.74933||
+T|49.33332|6.65369||
+T|49.33912|6.74796||
+T|49.35191|6.70382|Toilettenanlagen am Bootshaus Dillingen/Saar|
+T|49.35372|6.72283|Toilettenanlagen im Stadtpark Dillingen/Saar|Mo-Fr 08:00-18:00
+T|49.35396|6.72747|Öffentliche Toilette Odilienplatz|
+T|49.35443|6.73024|Toilettenanlagen Haus der Energie|
+T|49.35569|6.78095||
+T|49.35618|6.70813|Toilettenanlagen am Römerkastel|
+T|49.36845|6.79207||
+T|49.38671|6.68807||
+T|49.38763|6.70422||
+T|49.38783|6.67094||
+T|49.38795|6.70189||
+T|49.38867|6.70023||
+T|49.39273|6.69698||
+W|49.31390|6.75592|Wasserspender|
+W|49.31784|6.65778||
+W|49.34034|6.60300||
+W|49.35831|6.61532||
+W|49.35866|6.61455||
+W|49.36560|6.66347|Euro-Trinkbrunnen|
+W|49.38055|6.73228||
+W|49.39212|6.70120|Brunnen|

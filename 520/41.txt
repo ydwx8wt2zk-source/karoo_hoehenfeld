@@ -1,0 +1,61 @@
+B|52.02672|8.23670|Sickendick|
+B|52.04034|8.38895|Bäckerei Lechtermann|
+B|52.05225|8.35655|Olsson|
+B|52.05318|8.35540|Birkholz|Mo-Fr 06:30-18:00, Sa 06:30-16:00, Su 08:00-16:00
+B|52.05590|8.36607|Bäckerei Probst|Mo-Fr 07:00-17:00; Sa 07:00-13:00
+B|52.05742|8.35883|Bäckerei Pollmeier|Mo-Fr 06:00-17:00; Sa 06:00-12:00; Su 08:00-12:00
+B|52.05859|8.36586|Bäckerei Hensel|Mo-Fr 06:00-18:00; Sa 06:00-18:00; Su 07:00-18:00
+B|52.06015|8.35992|Lechtermann|
+B|52.06302|8.35857|Bürenkemper|
+B|52.07455|8.20123|Bäckerei Middelberg|Mo-Fr 05:30-10:30, Sa 05:30-11:00; Su,PH 07:30-10:30
+B|52.09556|8.26222||
+C|52.01182|8.39124|Kaffee Hexenbrink|
+C|52.03579|8.39386||Mo-Sa 09:00-17:00; Su,PH 11:00-16:00
+C|52.04223|8.25525|Cafe Lefelmann|Su 10:00-14:00
+C|52.05714|8.35853|Eiscafe "La Statione"|Th-Su 11:00-19:00
+C|52.05895|8.36008|Brinkhege|Mo-Fr 06:30-18:00; Sa 06:30-15:00; Su 07:00-17:00
+C|52.05970|8.36120|Eiscafe Ceotto|Tu-Su 10:30-20:00; Mo off
+C|52.06071|8.36149|Café Gegenüber|Tu,Th 14:30-17:30; Fr 08:30-11:30
+C|52.06099|8.35973|Café Pavot|
+C|52.08397|8.26249|Café im Kräutergarten|
+F|52.00866|8.28307||
+F|52.01935|8.23488||
+F|52.04870|8.30046||
+F|52.05617|8.30831||
+F|52.05621|8.35898|Friedhof II|
+F|52.05700|8.37300|Friedhof III|
+F|52.05875|8.34908|Jüdischer Friedhof Halle (Westfalen)|
+F|52.06087|8.37491|Waldgräber|
+F|52.06711|8.37042|Familiengrabstätte Kisker|
+F|52.06923|8.36517|Apothekergräber|
+F|52.06941|8.36618|Begräbnis Hagedorn-Delius|
+F|52.06971|8.37306|Familiengrabstätte Brinkmann|
+F|52.07343|8.20134|Dorffriedhof Bockhorst|
+F|52.07351|8.20131|Bockhorster Dorffriedhof|
+F|52.07827|8.20924||
+F|52.09270|8.28677|Alter Jüdischer Friedhof|
+M|52.03307|8.39866|Spar express|Mo-Fr 05:00-24:00; PH,Sa,Su 00:00-24:00
+M|52.03986|8.38776|Tante Enso|Mo,Fr 09:00-12:00,15:00-18:00; Tu,Th,Sa 09:00-12:00
+M|52.04599|8.30122|Tante Enso|
+M|52.05190|8.35533|Aldi|Mo-Sa 07:00-21:00
+M|52.05421|8.37289|Lidl|Mo-Sa 07:00-21:00
+M|52.05644|8.35823|All in Market - Orientalische Lebensmittel|
+M|52.05757|8.35857|Kaan Supermarkt|Mo-Sa 08:00-20:00; PH off
+M|52.06027|8.36011|Bio Speicher|
+M|52.06037|8.35969|Marktkauf Speicher|Mo-Sa 08:00-21:00; Su,PH off
+M|52.06257|8.35332|Alpe Markt|
+M|52.06287|8.35828|Combi|Mo-Sa 08:00-21:00
+M|52.07124|8.20057|Edeka Niemöller|Mo-Fr 07:30-13:00, Mo-Th 15:00-18:30, Fr 14:30-18:30, Sa 07:00-13:00
+T|52.00031|8.39436||
+T|52.03502|8.39475||
+T|52.05602|8.34093||
+T|52.05645|8.37277||
+T|52.05742|8.35783||
+T|52.05886|8.35944||Mo-Th 07:00-19:30, Fr 07:00-16:00; Sa-Su closed; PH open
+T|52.06093|8.36387||
+T|52.06239|8.35244||
+T|52.07379|8.20281||
+T|52.08150|8.35947||
+T|52.08364|8.36091||
+T|52.08546|8.26689||
+W|52.05994|8.36110||

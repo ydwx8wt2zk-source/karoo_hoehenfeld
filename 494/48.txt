@@ -1,0 +1,82 @@
+B|49.42743|9.69813|Müllerbäck|
+B|49.44253|9.79318|Bäckerei Freymüller|Mo 06:00-13:00; Tu 06:00-13:30; We,Th 06:00-13:30,15:00-18:00; Fr 06:00-13:30,14:00-18:00; Sa 06:00-13:00; Su off
+B|49.47730|9.76558||
+B|49.48037|9.64021|LBV Die Bäckerei in Bauernhand|Mo-Fr 06:00-18:00; Su 07:00-11:00; Sa 06:00-13:00
+B|49.48912|9.78218|Bäckerei Weber|
+B|49.48992|9.77275|Bäckerei Weber mit Café|Mo-Fr 06:30-18:00; Sa,Su 07:00-18:00
+B|49.49046|9.77352|Rösner Backstube|Mo-Fr 08:00-18:00; Sa 08:00-16:00
+B|49.49217|9.77269|Bäckerei Bamberger|Mo-Fr 06:00-17:00; Sa 06:30-13:00; Su 07:30-10:30
+B|49.49302|9.67452|Webers|"temporär geschlossen"
+B|49.49329|9.77114|LBV-Bäckerei|
+B|49.49418|9.77319|Bäckerei Rösner|
+B|49.49504|9.75575|Youness|
+B|49.49674|9.76182|Das Brothaus|
+C|49.48976|9.76924|Weber Bäcker|Mo-Fr 06:30-20:00; Sa 06:30-20:00
+C|49.49015|9.77338|Pearlia|
+C|49.49060|9.76296|Bistro|
+C|49.49079|9.77514|Eis am Schloss|
+C|49.49082|9.77410|Bei Rosa|Mo-We 07:30-17:00, Th-Fr 07:30-21:00, Sa-Su 08:00-17:00
+C|49.49098|9.77389|Café Alma|Tu-Sa 09:00-18:00
+C|49.49119|9.77298|Webers Paneria!|Mo-Sa 07:00-18:00; Su 09:00-18:00
+C|49.49129|9.77512|Schloss-Café|
+C|49.49139|9.77514|Gelateria Da Nello|
+C|49.49147|9.77246|Venezia|
+C|49.49179|9.77708|Café im Schlossgarten|
+C|49.49257|9.77236|Lattelino|
+C|49.49262|9.77315|Eiscafé Cortina|
+C|49.49344|9.78434|Café Amadeus|We-Su 12:00-18:00
+C|49.49402|9.77269|Saffice|Mo-Fr 10:00-19:00; Sa 10:00-18:30; Su off
+C|49.49406|9.77340|Soffice|
+C|49.49484|9.77171|LBV-Bäckerei|
+C|49.49719|9.76828|Bäckerei Weber|
+F|49.40406|9.72117|Friedhof Rengershausen|
+F|49.40540|9.70686||
+F|49.40666|9.70901|Jüdischer Friedhof Laibach|
+F|49.41069|9.60947|Friedhof Neunstetten|
+F|49.42027|9.79214|Friedhof Hachtel|
+F|49.42935|9.68988|Friedhof Assamstadt|
+F|49.43705|9.62033|Friedhof Windischbuch|
+F|49.44079|9.79624|Friedhof Wachbach|
+F|49.44412|9.74873|Friedhof Stuppach|
+F|49.46487|9.67552|Friedhof Bobstadt|
+F|49.46873|9.74456|Friedhof Althausen|
+F|49.47711|9.64158|Friedhof Boxberg|
+F|49.47727|9.76648|Friedhof Neunkirchen|
+F|49.48144|9.78454|Friedhof Bad Mergentheim|
+F|49.48532|9.63181|Friedhof Wölchingen|
+F|49.48752|9.77450|Alter Friedhof Bad Mergentheim|
+F|49.48875|9.66850|Friedhof Schweigern|
+F|49.49679|9.71756|Friedhof Dainbach|
+M|49.42745|9.69789|Nahkauf|Mo-Fr 07:30-19:00; Sa 07:30-16:00
+M|49.45545|9.60225|Lebensmittel Vollrath|
+M|49.47952|9.63639|Edeka|Mo-Fr 08:00-10:00, Sa 08:00-13:00
+M|49.48434|9.64502|Penny|Mo-Sa 07:30-20:00
+M|49.48969|9.76934|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su, PH off
+M|49.49020|9.77623|Samira-Orient Arab. Lebensmittel|
+M|49.49043|9.78465|Lidl|Mo-Sa 07:00-21:00
+M|49.49104|9.77218||
+M|49.49120|9.76928|Bauer's Bioladen|
+M|49.49130|9.77361|Minimarkt Ibrahim|
+M|49.49286|9.67443|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.49309|9.77059|Weltladen|
+M|49.49396|9.77337|Edeka E-Center|Mo-Sa 07:00-20:00; Su off
+M|49.49407|9.77051|Aldi Süd|Mo-Sa 08:00-20:00; Su off
+M|49.49484|9.76264|Mix Markt|Mo-Sa 09:00-20:00
+M|49.49524|9.77252|Norma|
+M|49.49644|9.76515|Lidl|
+M|49.49648|9.76174|Rewe|Mo-Sa 07:00-22:00; Su off
+T|49.48927|9.77351||
+T|49.49040|9.77302||
+T|49.49093|9.77305||
+T|49.49143|9.77570||Mo-Su 08:00-20:00
+T|49.49157|9.79177||
+T|49.49325|9.76969||
+T|49.49344|9.78420||
+T|49.49349|9.77394||08:00-20:00
+T|49.49351|9.77394||08:00-20:00
+T|49.49383|9.78293||
+T|49.49388|9.78169||
+T|49.49547|9.76241||
+T|49.49599|9.78183||
+W|49.49203|9.77298||
+W|49.49576|9.78164||

@@ -1,0 +1,65 @@
+B|50.50443|12.38320|Bäckerei Trützschler|Tu-Fr 06:30-11:00;Sa-Mo,PH off
+B|50.50862|12.39950|Bäckerei Günnel|
+B|50.50866|12.38208|Wunderlichs Backstuben|Mo-Fr 07:00-18:00; Sa 07:00-16:00; Su,PH off
+B|50.50888|12.39849|Feinbäckerei Wunderlich|Mo-Fr 07:00-18:00; Sa 07:00-11:00; Su,PH off
+B|50.50954|12.25580|Gert Bräutigam|
+B|50.51086|12.39859|Bäckerei Trützschler|Tu-Fr 06:00-14:00; Mo,Sa,Su,PH off
+B|50.51343|12.39776||
+B|50.51459|12.39787|Stangengruener Muehlenbäckerei|
+B|50.52422|12.32925|Bäckerei Wunderlich|Tu-Fr 05:00-17:00; Sa 05:00-10:00; PH Su off
+B|50.52588|12.37169|Bäckerei Winkler|Tu-Fr 05:00-17:00; Sa 04:30-09:00; Mo,Su,PH off
+B|50.53928|12.30716|Bäckerei Wunderlich|Mo 07:00-13:00, Tu-Fr 07:00-18:00, Fr 07:00-11:00
+B|50.53939|12.39877|Bäckerei Seidel|We-Fr 05:30-18:00; Sa 05:30-11:00; Mo,Tu,Su,PH off
+B|50.54004|12.30473|Bäckerei Flechsig|Mo-Fr 07:00-18:00; Sa 06:30-12:00; Su,PH off
+B|50.54056|12.39518|Stangegrüner Mühlen Bäckerei|Mo-Fr 07:00-18:00; Sa 07:00-14:00
+B|50.54265|12.31075|Günnel|
+B|50.54366|12.30399|Bäckerei Forbriger|Mo-Fr 07:00-18:00; Su,PH off; Sa 07:00-16:00
+B|50.54443|12.30141|Bäckerei Frisch|Tu-Fr 06:30-17:00; Sa 06:30-10:30; Mo,Su,PH off
+B|50.54552|12.29969|Stangengrüner Mühlenbäckerei|Mo-Sa 07:00-20:00; Su 07:00-11:00
+B|50.56821|12.36484|Bäckerei Willy Lenk|Mo-Fr 05:30-18:00; Sa 05:30-11:00
+B|50.57021|12.23001|Bäckerei Knüpfer|Tu-Fr 07:00-13:00, 14:30-17:00; Sa 06:30-10:30
+B|50.57246|12.36955|Bäckerei & Konditorei Willy Lenk|Mo-Fr 07:00-20:00; Sa 07:00-19:00;PH off
+B|50.58275|12.24894|Bäckerei Dietmar Uhlmann|Tu-Fr 07:00-13:00,15:00-17:00, Sa 07:00-10:00
+B|50.59947|12.37904|Bäckerei Wolfgang Völz|
+C|50.50952|12.40000|Cafe Maya|
+C|50.51247|12.38364|Cafe Klatsch|
+C|50.53974|12.30873|Pieschels Eisdiele|Mo-Su,PH 11:00-18:00
+C|50.54444|12.31191|Wunderlichs Backstuben|Mo-Sa 06:00-19:00
+C|50.54514|12.30090|Pieschel's Eiscafé|Mo-Su,PH 11:00-18:00
+C|50.56923|12.36475|Eiscafe Pinocchio|Mo-Su 13:00-18:00
+C|50.56974|12.36509|Pustekuchen KOFFEE&KERZEN|
+F|50.51327|12.22178|Friedhof Altensalz|
+F|50.51425|12.35646|Friedhof Reumtengrün|
+F|50.51469|12.28613||
+F|50.52054|12.36308|Friedhof Rebesgrün|
+F|50.52168|12.23820||
+F|50.52641|12.34011|Friedhof Schreiersgrün|
+F|50.53019|12.24916||
+F|50.53772|12.29980||
+F|50.56899|12.36060|Friedhof Lengenfeld|
+F|50.58345|12.25031||
+F|50.58463|12.21324||
+F|50.59820|12.31509||
+M|50.50874|12.38192|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|50.51339|12.39761|Aldi|Mo-Sa 07:00-20:00; Su,PH off
+M|50.51479|12.39781|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|50.52004|12.38689|Kaufland|Mo-Fr 07:00-22:00
+M|50.54282|12.31047|Norma|Mo-Sa 07:00-20:00; Su,PH off
+M|50.54386|12.30384|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|50.54391|12.31077|Lidl|24/7 off
+M|50.54437|12.31150|Rewe Justyna Federau|Mo-Sa 06:00-22:00
+M|50.54534|12.29959|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|50.54761|12.30330|Lidl|Mo-Sa 07:00-20:00; Su,PH off
+M|50.56622|12.38245|Edeka Höfer|Mo-Sa 07:00-20:00; Su,PH off
+M|50.57241|12.36966|diska|Mo-Sa 07:00-20:00
+T|50.50704|12.21637||
+T|50.52039|12.38632||Mo-Sa 07:00-22:00
+T|50.54281|12.30179||
+T|50.54365|12.20609||
+T|50.54513|12.20792||
+T|50.55445|12.32094||
+T|50.56965|12.36647||24/7
+W|50.51514|12.23049||
+W|50.52843|12.22240||
+W|50.55296|12.20062||
+W|50.56979|12.36651||

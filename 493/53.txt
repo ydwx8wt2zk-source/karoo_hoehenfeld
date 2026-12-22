@@ -1,0 +1,43 @@
+B|49.33331|10.78174|Stadtbäckerei Schaller|
+B|49.33649|10.72808|Bäckerei Peipp|
+B|49.34584|10.79512|Scheuerlein|Mo-Fr 06:30-18:00; Sa 06:30-16:00
+B|49.39975|10.68995|Bäckerei Greller|Mo-Fr 05:30-18:00; Sa 06:00-12:30; Su 07:00-16:30
+C|49.33287|10.77986|Kupfers Landbistro|Mo-Fr 07:00-18:00; Sa 08:00-14:00
+C|49.33724|10.78873|Zuckermeisterei|Fr 14:00-18:00; Sa,Su 13:00-17:00
+C|49.33730|10.78914|Stoff am Turm|Mo-Tu 09:00-13:00, 15:00-18:00; Th-Fr 09:00-13:00, 15:00-18:00
+C|49.33936|10.78848|Eiscafé Franco|11:00-22:00
+F|49.31037|10.74766||
+F|49.31126|10.75155|Evangelischer Friedhof Petersaurach|
+F|49.31201|10.75176|Friedpark Lutherrose|
+F|49.32508|10.71163|Mauritiuskirche|
+F|49.32721|10.68752||
+F|49.33696|10.72636||
+F|49.33735|10.72465||
+F|49.34251|10.79211|Stadtfriedhof|
+F|49.34884|10.66345|Friedhof|
+F|49.35512|10.69763||
+F|49.35551|10.62852||
+F|49.35608|10.62653|Friedhof|
+F|49.35936|10.70359||
+F|49.37583|10.79336|Alter Friedhof|
+F|49.37672|10.67924||
+F|49.37736|10.79229|Evang.-Luth. Friedhof Bürglein|
+F|49.37878|10.70983|Friedhof der Evang.-Luth. Kirchenstiftung Kleinhaslach|
+M|49.31083|10.74744|Wälzlein Edeka|Mo,Tu,Th-Sa 07:00-18:00, We 07:00-13:00, Sa 07:00-13:00; Su,PH off
+M|49.31224|10.64965|Katterbach Express|
+M|49.31249|10.74351|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|49.33359|10.78179|Rewe|Mo-Sa 07:00-20:00
+M|49.33463|10.78006|ALDI Süd|Mo-Sa 08:00-20:00
+M|49.34594|10.79494|NORMA|Mo-Sa 07:00-20:00
+M|49.35461|10.62848|nahkauf|Mo-Fr 07:00-19:00; Sa 07:00-18:00
+M|49.36035|10.69927|Tante Enso Bruckberg|
+M|49.39772|10.68620|EDEKA Schuler|Mo-Sa 07:00-20:00
+M|49.39827|10.69913|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+T|49.31382|10.60982||
+T|49.33807|10.79089||
+T|49.34321|10.79162||24/7
+T|49.34570|10.79101||Mo-Su 07:00-19:00
+T|49.37766|10.79292|WC des evang.-luth. Friedhofs Bürglein|24/7
+T|49.39975|10.69068||
+W|49.33810|10.79157||
+W|49.39879|10.68893||

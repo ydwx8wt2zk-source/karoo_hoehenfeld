@@ -1,0 +1,110 @@
+B|50.80310|7.88330|Bäckerei Stötzel|
+B|50.81070|7.87160|Pieroth|
+B|50.81390|7.94289|Brachbacher Backes|"Irregular"
+B|50.82171|7.85612|Backhaus Pieroth GmbH & Co. KG|
+B|50.82481|7.94459||
+B|50.82578|7.94798|Backshop Hesse|
+B|50.83303|7.99133|Menn|closed
+B|50.83526|7.98779|Schneider's|Mo-Fr 06:00-18:00; Sa 06:00-14:00; Su 08:00-17:00
+B|50.83997|7.96590|Backhaus Pieroth|Mo-Sa 06:00-18:00, Su,PH 07:00-18:00
+B|50.84217|7.98748|Hesse|Mo-Sa 07:00-18:00
+B|50.84402|7.96815|Hampe|
+B|50.84420|7.96805|Hesse|Mo-Fr 06:00-18:00; Sa 09:00-13:00; Su 07:00-11:00; PH closed
+B|50.85723|7.88075|Mockenhaupt|
+B|50.85728|7.88044|Schneider's Bäckerei|
+B|50.85784|7.87932|Pieroth Bernd|
+B|50.86644|7.99672|Backhaus Pieroth|Mo-Sa 07:00-21:00; PH off
+B|50.86668|7.99473|Hafer Back|
+B|50.88291|7.96570|Hafer-Backstube Seelbach|
+B|50.89547|7.87422|Schneider's Bäckerei|
+B|50.89622|7.87540|Bäckerei Hesse|Mo-Fr 06:30-18:00; Sa 06:00-13:00; Su 08:00-11:00,14:00-18:00
+B|50.89948|7.87964|Schneiders Bäckerei|
+C|50.80666|7.87949|Schneider's Bäckerei|Mo-Fr 06:00-18:00; Sa 06:30-14:00; Su 08:00-17:00
+C|50.82712|7.88240|Café auf der Burg|Su 12:00 - 17:00
+C|50.83209|7.95266|Röstwelt Kaffeekult|
+C|50.83564|7.98777|Eis.erfeld|Mo-Fr 09:30-20:30; Sa,Su 10:30-20:30
+C|50.84421|7.96862|Eiscafe Casanova|Mo-Fr 09:00-20:00; Sa 11:00-20:30; Su,PH 10:00-20:30
+C|50.85167|7.99177|Die Coffeebar|Tu-Fr 09:30-17:00; Su 11:00-17:00
+C|50.86444|7.93645|Imbiss|
+C|50.87768|7.94660|Coffee Fellows|
+C|50.88054|7.93490|Coffee Fellows|
+C|50.89812|7.87241|Schlossberg Café|Tu-Fr 09:30-17:00; Sa 09:00-17:30; Su 13:00-17:30
+C|50.89815|7.87536|Dolce Vita - Eiscafé & Pizzeria|Tu-Su 16:30-21:30
+C|50.89835|7.87532|Café Zuckerpuppen|PH off; Su[1] 13:00-19:00
+C|50.89914|7.87721|Eiscafe Eiszeit|Mo-Sa 11:00-21:00; Su 12:00-21:00
+C|50.89999|7.87561|Päus/chen im Park|Fr,Sa 14:00-22:00; Su 09:00-20:00
+F|50.80018|7.90893|Friedhof Herkersdorf|
+F|50.80842|7.90961||
+F|50.80868|7.88057|Katholischer Friedhof Kirchen|
+F|50.81105|7.88973|Friedhof Hardtkopf|
+F|50.81282|7.86064|Friedhof Wehbach|
+F|50.81348|7.82127|Friedhof Katzwinkel|
+F|50.81762|7.94061|Alter Friedhof|
+F|50.81840|7.80129|Friedhof Elkhausen|
+F|50.81871|7.94445|Friedhof Brachbach|
+F|50.82025|7.84071|Friedhof Wingendorf|
+F|50.82699|7.88473|Friedhof Freusburg|
+F|50.83023|7.94756|Friedhof Mudersbach|
+F|50.83179|7.96251|Friedhof Birken|
+F|50.83240|7.84850||
+F|50.84085|7.95704|Friedhof Niederschelderhütte|
+F|50.84086|7.99902|Gilbergfriedhof|
+F|50.84089|7.98160|Friedhof Niederschelden|
+F|50.85377|7.88125|Friedhof Niederfischbach|
+F|50.86017|7.96795|Gosenbacher Friedhof|
+F|50.86238|7.84559|Friedhof Harbach|
+F|50.86536|7.91496|Friedhof Niederndorf|
+F|50.86611|7.98132|Friedhof Achenbach|
+F|50.86861|7.94709|Friedhof Oberschelden|
+F|50.87469|7.91944|Friedhof Oberfischbach|
+F|50.87535|7.89305||
+F|50.87826|7.92189|Friedhof Heisberg|
+F|50.88556|7.85723||
+F|50.88606|7.96712|Friedhof Seelbach|
+F|50.88709|7.98410||
+F|50.89384|7.92812||
+F|50.89624|7.86747|Friedhof Freudenberg|
+F|50.89682|7.90828|Friedhof Heuslingen|
+F|50.89753|7.83715||
+F|50.89947|7.90034|Bottenberger Friedhof|
+M|50.80077|7.88095|Kaufland|Mo-Sa 07:00-22:00
+M|50.80548|7.88245|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.81047|7.86346|Aldi Süd|08:00-20:00
+M|50.81085|7.87160|Lidl|Mo-Sa 07:00-21:00
+M|50.81093|7.86490|Aral|
+M|50.82241|7.94714|Rewe|
+M|50.83582|7.98598|Aldi Süd|Mo-Sa 07:00-20:00
+M|50.83642|7.98710|REWE|
+M|50.83708|7.98675|EDEKA Schäfer|Mo-Sa 06:00-22:00; PH off
+M|50.83777|7.96274|Lidl|
+M|50.84220|7.98711|Lidl|Mo-Sa 07:00-21:00; PH off
+M|50.84427|7.96568|Rewe|Mo-Sa 07:00-22:00
+M|50.84434|7.96893|Pinoyfood|
+M|50.85269|7.86149|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.85372|7.96295|PENNY Gosenbach|Mo-Sa 07:00-22:00
+M|50.85418|7.86314|PENNY|
+M|50.85791|7.87893|Edeka Markt|Mo-Sa 07:00-20:00
+M|50.86654|7.99711|EDEKA|Mo-Sa 07:00-21:00; PH off
+M|50.88226|7.85919||
+M|50.88342|7.96784|Dornseifers Frischemarkt|
+M|50.89525|7.87499|Lidl|Mo-Sa 08:00-21:00
+M|50.89784|7.87578|HIT|Mo-We 08:00-20:00; Th-Sa 08:00-21:00
+M|50.89940|7.87984|Nahkauf|Mo-Sa 07:00-20:00
+T|50.87673|7.94809||
+T|50.87780|7.94655||
+T|50.88166|7.93408||
+T|50.88870|7.94256||
+T|50.88959|7.94498||
+T|50.89630|7.87340||
+T|50.89903|7.87446||Mo-We,Fr 10:00-16:00; Th,Sa-Su 10:00-18:00
+W|50.81010|7.98837||
+W|50.81232|7.86111||
+W|50.81311|7.86066||
+W|50.81353|7.85999||
+W|50.81430|7.93035|Alte Freundschaft (Grotte)|
+W|50.82773|7.90319||
+W|50.82948|7.96351||
+W|50.84577|7.91532||
+W|50.85908|7.94078||
+W|50.89631|7.86845||
+W|50.89766|7.83697||

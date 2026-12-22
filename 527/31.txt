@@ -1,0 +1,31 @@
+B|52.72279|6.24913|Het Ambacht|
+B|52.76432|6.35848|Steenbergen|
+B|52.77140|6.23569|Bakkerij Strampel|
+B|52.79023|6.27751|Bakkerij het Uffeltje|
+C|52.71844|6.30355|Rustpunt het Groene Geschenk|
+C|52.73783|6.27324|Rustpunt Vakantiepark de Toffe Peer|
+C|52.73873|6.34329|Langverwacht|Mo-Su 10:00-22:00
+C|52.75099|6.34024|Rustpunt Oldenhave|
+C|52.76409|6.35922|IJssalon Wendy|
+C|52.77168|6.23367|IJssalon Rimini|
+C|52.77907|6.32313|De Groene Hof Theeschenkerij|
+C|52.78500|6.22286|Brasserie OER.|
+C|52.79085|6.21567|Theehuis 't Hunebed|
+C|52.79106|6.35587|Theehuys Anserdennen|
+F|52.71315|6.24804|Begraafplaats Blijdenstein|
+F|52.71398|6.28815||
+F|52.71513|6.28713||
+F|52.71907|6.39720|Begraafplaats|
+F|52.76476|6.36581||
+F|52.76514|6.36528|Begraafplaats Zuid|
+F|52.76545|6.37238|Joodse begraafplaats|
+F|52.76703|6.36517|Begraafplaats Noord|
+F|52.77396|6.24694|Begraafplaats Havelte|
+F|52.78476|6.26802||
+M|52.70027|6.37823|SPAR|
+M|52.72311|6.24661|PLUS|
+M|52.76366|6.35820|PLUS Wim van Dijk|Mo-Fr 08:00-20:00; Sa 08:00-19:00; Su 12:00-16:00
+M|52.77080|6.23525|Albert Heijn|Mo,Tu,We,Th,Fr,Sa 07:00-20:00; Su 13:00-18:00
+T|52.78502|6.22271||
+W|52.76391|6.36056||
+W|52.78502|6.22272||

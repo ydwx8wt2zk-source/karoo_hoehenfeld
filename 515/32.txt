@@ -1,0 +1,82 @@
+B|51.50041|6.55228|Büsch|Mo-Fr 05:00-16:00; Sa 06:00-14:00; Su 07:00-12:00
+B|51.50204|6.54693|Bäckerei Bolten|Mo-Fr 07:00-18:00; Sa 07:00-17:00; Su 08:00-14:00
+B|51.50225|6.54636|Backshop|
+B|51.50420|6.53187|Döbbe|Mo-Sa 06:00-18:00; Su 07:00-16:00
+B|51.51201|6.54195|Schollin|
+B|51.51507|6.53193|Döbbe|Mo-Fr 07:00-15:00; Sa 07:00-13:00; Su 07:00-12:00
+B|51.53357|6.42459|Bäckerei Hoenen|Mo-Fr 06:00-18:00; Sa 06:00-16:00; Su 08:00-16:00
+B|51.53817|6.43146|Bäckerei Schollin|
+B|51.54110|6.42433|Bäckerei Tebart|Mo-Sa 06:30-20:00; Su 07:30-11:00
+B|51.54277|6.59518|Schollin|Mo-Fr 05:30-17:00; Sa 05:30-14:00; PH,Su 07:00-13:00
+B|51.55093|6.59665|Bäckerei Bergmann|Mo-Sa 05:45-13:00; Su off
+B|51.55463|6.55266|Millinger Backstübchen|Mo-Sa 05:30-12:30; Su 07:30-11:00
+B|51.57500|6.51210|Bäckerei Schollin|Mo-Fr 06:30-17:00; Sa 06:00-13:00; Su 07:00-12:00
+B|51.57566|6.51238|Bäckerei Hoenen|Mo-Th 06:00-16:00; Fr,Sa 06:00-17:00; Su 07:00-17:00
+B|51.57629|6.51324|Tebart|Mo-Fr 05:30-17:30; Sa 06:00-12:00; Su 08:00-11:00
+C|51.50011|6.54748|ABC by. Michi & Leo|Tu-Sa 17:45-23:00
+C|51.50022|6.55124|das 360°|Mo-Sa 08:00-18:00
+C|51.50026|6.55043||
+C|51.50043|6.55268|Balkan Bäckerei Burek|
+C|51.50051|6.54945|La Piazza|Mo-Th 09:00-22:00; Fr-Sa 09:00-23:00; Su 10:00-22:00
+C|51.50094|6.54991|Call Shop|
+C|51.50127|6.54868||
+C|51.50163|6.54857|Corrazza|Mo-Su 09:00-19:30
+C|51.50186|6.54441|Schwarzer Diamant|Tu-Th 10:00-18:00, Fr 10:00-19:00, Sa-Su 12:00-18:00
+C|51.50255|6.54649|Cellino|
+C|51.50258|6.51605|Spenden-Cafe|Mo-Fr 13:00-17:00; Sa 14:00-17:00; Su 11:00-17:00
+C|51.50370|6.54490|Cafe Extrablatt|Mo-Sa 08:00-24:00; Su,PH 09:30-24:00
+C|51.50380|6.54578|Bistro 26|Mo-Tu,Th-Fr 09:00-17:00; We,Sa 09:00-13:00; Su off
+C|51.50783|6.45784|Café am Weiher|We-Fr 09:00-18:00; Sa 09:00-14:00
+C|51.51562|6.55131|Zieba|
+C|51.52187|6.55991|Büsch|Mo-Sa 06:00-20:00
+C|51.53371|6.42399|Eiscafe Lido|
+C|51.54886|6.52698|Rosins Restaurant|
+C|51.57485|6.51067|Eiscafe Venezia|Mo-Sa 09:30-20:00; Su 11:00-20:00
+C|51.57563|6.51235|Mühlencafé|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 08:00-17:00; PH 08:00-13:00
+C|51.57671|6.51441|Amaliencafe|
+C|51.57711|6.50802|Dams|Tu-Fr 06:00-16:30; Sa 06:00-14:00; Su 08:00-16:30; Mo off
+F|51.50452|6.51625|Kirchlicher Friedhof Kamp|
+F|51.50908|6.52674|Deutscher Soldatenfriedhof|
+F|51.51271|6.46581|Friedhof Hoerstgen|
+F|51.51385|6.46141|Jüdischer Friedhof Hoerstgen|
+F|51.51790|6.55190|Rossenray|
+F|51.52984|6.56335|Britischer Soldatenfriedhof Rheinberg 1939-1945|
+F|51.53693|6.41907|Friedhof Issum|
+F|51.54523|6.58277|Friedhof „Annaberg“|
+F|51.54956|6.45100|Jüdischer Friedhof Bönninghardter Heide|
+F|51.55148|6.59455|Friedhof „Xantener Straße“|
+F|51.57093|6.57499|Friedhof „Ossenberg“|
+F|51.57146|6.50979|Friedhof Alpen|
+F|51.57957|6.45757|Friedhof St. Vinzenz|
+F|51.58318|6.50682||
+F|51.58752|6.47834|Evangelischer Friedhof Bönninghardt|
+F|51.59062|6.55797|Friedhof „Borth“|
+M|51.50043|6.55794|Bunte Ecke|Mo-Th 07:00-22:00; Sa 09:00-22:00; Su 09:00-22:00; Fr 07:00-22:30
+M|51.50058|6.54860|Demirel|Mo-Sa 08:00-19:00; Su off
+M|51.50086|6.54730|Fatih Market|Mo-Sa 08:00-19:00
+M|51.50451|6.53218|Penny - Am Kloster Kamp|Mo-Sa 07:00-22:00; PH,Su off
+M|51.50504|6.54340|Edeka Brüggemeier|
+M|51.50760|6.54641|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH,Su off
+M|51.50955|6.54572|ALDI Süd|Mo-Sa 07:00-21:00; PH off
+M|51.51658|6.54943|Heinz Kammann|
+M|51.51681|6.54915|Aktiv|
+M|51.53516|6.43173|Lidl|Mo-Sa 07:00-21:00; PH off
+M|51.53830|6.43122|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.54027|6.43772|Aral|Mo-Fr 06:00-22:00; Sa 07:00-22:00; Su 08:00-22:00
+M|51.54068|6.59162|Lidl|Mo-Sa 07:00-21:00
+M|51.54113|6.42398|Rewe|Mo-Sa 07:00-21:00
+M|51.54134|6.59318|Edeka Kusenberg|Mo-Sa 07:00-21:00
+M|51.54846|6.58707|Penny|Mo-Sa 07:00-22:00
+M|51.55306|6.59488|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.55312|6.59613|ALDI Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|51.57539|6.51358|ALDI Süd|Mo-Sa 08:00-20:00; Su off
+M|51.57850|6.51548|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.59144|6.55757|Edeka Luft|
+T|51.50217|6.51485||
+T|51.50400|6.54747||
+T|51.50779|6.45779||We-Fr 09:00-18:00; Sa 09:00-14:00
+T|51.51033|6.54675||Mo-Sa 07:00-20:00
+T|51.53249|6.58025||
+T|51.57220|6.50954||
+T|51.57432|6.51170||
+W|51.57958|6.51821||

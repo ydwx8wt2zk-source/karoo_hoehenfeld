@@ -1,0 +1,77 @@
+B|51.92095|4.99650|Bakker de Jager|Tu-Fr 08:00-18:00; Sa 08:00-17:00
+B|51.92446|4.82090|Van der Grijn|Mo-Fr 07:30-17:30; Sa 07:00-16:00
+B|51.94500|4.85155|Meesterbakker Haven44|Mo-Sa 07:30-17:30; Su,PH off
+B|51.94572|4.85197|Bakkerij Kok|Tu-Fr 08:00-17:30; Sa 07:30-16:00
+B|51.94638|4.85285|Het Ministerie van Zoete Zaken|We-Th 09:00-13:00; Fr-Sa 09:00-16:00
+B|51.95205|4.84553|Gertjan de Echte Bakker|Mo-Fr 08:00-18:00; Sa 07:30-16:00; Su,PH off
+B|51.95442|4.96250|Wat bakt Marjolein|We-Sa 09:30-16:30
+B|51.95512|4.96224|Bakker de Jager|Tu-Fr 08:00-18:00; Sa 08:00-16:00
+C|51.90129|4.93379|s.v. Noordeloos|Sa 08:00-21:00
+C|51.90395|4.90111|Rustpunt Het Groene Wout|
+C|51.90438|4.89396|De Theewagen|sunrise-sunset
+C|51.90638|4.84576|Theetuin De Winde|
+C|51.90706|4.85487|Rustpunt Shalom|
+C|51.92554|4.81051|koffie in het veerhuis|
+C|51.92778|4.84307|Poffertjes|
+C|51.92952|4.98789|IJsboerderij Middelbroeck|Mo-Sa 10:00-18:00
+C|51.93536|4.86825|Eetcafé de Dam|
+C|51.94256|4.88334|De Wilgensprong|Tu-Sa 10:30-17:00; We off
+C|51.94301|4.88353|Natuurmuseum en klompenwinkel 'De Wielewaal'|Tu-Sa 10:00-17:00
+C|51.94407|4.85167|Blooot|
+C|51.94413|4.85165|Het IJsbuffet van Schoonhoven|
+C|51.94504|4.85205|Van / Hier|Tu-Sa 09:30-17:00
+C|51.94885|4.91801|Rustpunt Camping Wilgenwei|
+C|51.96296|4.88559|Rustpunt Boerderij Kromwijk|
+C|51.97230|4.91374|TheeHUIS THUIS|
+C|51.99097|4.88879|Rustpunt Landwinkel de Noordzijde|
+F|51.90350|4.88818||
+F|51.90393|4.88793|Algemene Begraafplaats NH-Kerk|
+F|51.90503|4.94128||
+F|51.91576|4.99083|Algemene Begraafplaats|
+F|51.92708|4.80895||
+F|51.92752|4.80550||
+F|51.93063|4.83152|Begraafplaats Groot- Ammers|
+F|51.93317|4.86791|Begraafplaats Nieuwpoort|
+F|51.93499|4.88283||
+F|51.94371|4.85553|Algemene begraafplaats|
+F|51.94493|4.86116||
+F|51.94557|4.85460|Joodse Begraafplaats|
+F|51.94716|4.85597||
+F|51.94954|4.96684|Nieuwe Algemene Begraafplaats|
+F|51.95683|4.96073|Oude Algemene Begraafplaats|
+F|51.96192|4.94768||
+F|51.96493|4.89972||
+F|51.96826|4.96014|Algemene Begraafplaats Zuiderparklaan|
+F|51.96858|4.97672|Begraafplaats Jaarsveld|
+F|51.97542|4.94679||
+F|51.97563|4.84890|Begraafplaats|
+M|51.90395|4.94155|De Buurt|Tu,We 09:00-12:00; Th,Fr 09:00-17:00; Sa 08:30-13:00
+M|51.91089|4.98440||Mo-Su 06:00-22:00
+M|51.92092|4.99565|PLUS Versteeg-Meerkerk|
+M|51.92412|4.82037|Nettorama|Mo-Sa 08:00-20:00
+M|51.93020|4.87413|SPAR|Mo-Sa 08:00-20:00; PH,Su off
+M|51.94562|4.85149|Natuurwinkel De Haven|Mo-Tu,Su,PH off; We-Th 09:00-17:30; Fr 09:00-18:00; Sa 09:00-17:00
+M|51.94630|4.85340|Tupolak|
+M|51.94670|4.85869|Albert Heijn|Mo-Sa 07:00-21:00; Su 12:00-18:00
+M|51.95085|4.85077|Shell Shop|24/7
+M|51.95182|4.84638|PLUS Rechtuyt|Mo-Sa 07:30-21:00; Su 12:00-18:00
+M|51.95189|4.84461|Lidl|Mo-Sa 07:30-21:00; Su 12:00-18:00
+M|51.95209|4.84579|Souk Marrakech|
+M|51.95526|4.96248|Albert Heijn|Mo-Sa 08:00-20:00
+M|51.97473|4.95056|PLUS Van Velzen|
+M|51.97721|4.85261|Dorp66|
+M|51.97902|4.97808||
+M|51.99075|4.88900|Landwinkel De Noordzijde|
+T|51.91096|4.98432|2theloo|
+T|51.92897|4.84258||
+T|51.93014|4.84180||
+T|51.94235|4.86407||
+T|51.94262|4.85305||
+T|51.96152|4.84462||
+T|51.99105|4.88889||
+W|51.90422|4.94192||
+W|51.92067|4.99655||
+W|51.92553|4.81032||
+W|51.93466|4.86910||
+W|51.94308|4.85396||
+W|51.99408|4.89874||

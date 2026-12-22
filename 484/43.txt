@@ -1,0 +1,79 @@
+B|48.41525|8.63257|Bäckerei Saur - Filiale Dettingen|Mo-Fr 06:30-12:00, Mo,Tu,Th,Fr 14:30-17:30, Sa 06:30-12:30, Su,PH 08:00-10:30
+B|48.43484|8.70693|Bäcker Saur|Mo-Fr 06:00-12:30,14:30-18:00; Sa 06:00-12:00; Su 07:30-10:30
+B|48.44015|8.64812|Bäckerei Seeger|
+B|48.44180|8.68820|Bäcker Saur|Mo-Sa 07:00-20:00
+B|48.44197|8.68586|Zieglers Backstube|Mo-Fr 04:30-19:00; Sa 05:00-19:00; Su 07:00-19:00
+B|48.44237|8.69006|Bäcker Saur|
+B|48.44411|8.69032|Bäcker Saur|Mo-Fr 07:00-18:00; Sa,Su off
+B|48.45592|8.69422|Saur|
+B|48.45650|8.69538|Bäckerei Saur|
+B|48.45704|8.69800|Bäcker Saur|Mo-Fr 06:30-19:00; Sa,Su 07:00-18:00
+B|48.45780|8.69854|Bäckerei Saur|
+B|48.45908|8.79019|Bäckerei Kalbacher|
+B|48.47695|8.74759|Bäckerei Plaz|Mo-Fr 05:30-18:00; Sa 06:00-12:00
+B|48.48579|8.65896|Saur|
+B|48.48637|8.66065|Brezelstube|
+B|48.49555|8.72190|Bäckerei Seeger|Mo-Fr 06:00-18:00; Sa 06:00-12:30; Su 07:30-16:30
+B|48.49896|8.71959|Sehne|Mo-Fr 06:00-20:00; Sa 06:00-20:00
+C|48.40286|8.77571|Café & Weinstube im Adler|
+C|48.40374|8.77476|Café und Biergarten Arthaus|Fr-Su 13:30-19:00
+C|48.40538|8.77510|Cafe Theresia|Th 09:00-19:00;Fr 09:00-20:00;Su 12:00-19:00
+C|48.44364|8.69091|Cafe Reinhardt|Tu-Fr, Su 09:30-17:00
+C|48.44429|8.69041|Eiscafé La Dolce Vita|
+C|48.44473|8.68932|Valerie Art Manufaktur|Su 14:15-18:20
+C|48.44498|8.69242|Aroma Café|
+C|48.45596|8.69420|Walzmühle|
+C|48.45861|8.69884|Konditorei Krachenfels|
+C|48.47693|8.74756|Plaz|
+C|48.48400|8.77211|Der Flieger|
+F|48.40025|8.77747||
+F|48.41281|8.63277|Friedhof Dettingen|
+F|48.41450|8.67134|Friedhof Betra|
+F|48.41767|8.76411||
+F|48.42001|8.72953|Friedhof Dettensee|
+F|48.42284|8.69069|Ruhewald Horb|
+F|48.42300|8.67944||
+F|48.42308|8.72870|Jüdischer Friedhof Dettensee|
+F|48.42877|8.76261|Jüdischer Friedhof Mühringen|
+F|48.43046|8.70728|Jüdischer Friedhof Nordstetten|
+F|48.43135|8.78801|Friedhof Felldorf|
+F|48.43569|8.70817|Friedhof Nordstetten|
+F|48.43624|8.65031|Jüdischer Friedhof Rexingen|
+F|48.43650|8.65288|Friedhof Rexingen|
+F|48.44575|8.70984|Jüdischer Friedhof Horb|
+F|48.44729|8.74767|Friedhof Ahldorf|
+F|48.44756|8.69659|Friedhof Horb|
+F|48.44910|8.72447|Jüdischer Friedhof Mühlen|
+F|48.45401|8.74175|Friedhof Mühlen|
+F|48.46011|8.78795|Friedhof Weitingen|
+F|48.46021|8.61976||
+F|48.46781|8.71718|Friedhof Bildechingen|
+F|48.47000|8.78125|Friedhof Rohrdorf|
+F|48.47281|8.74781|Friedhof Eutingen im Gäu|
+F|48.47379|8.63742||
+F|48.48858|8.66239|Friedhof Obertalheim|
+F|48.48883|8.60920|Friedhof Salzstetten|
+F|48.48917|8.66930|Talfriedhof Untertalheim|
+F|48.49151|8.75572|Friedhof Göttelfingen|
+F|48.49514|8.72918|Friedhof Hochdorf|
+M|48.44117|8.68455|Aldi Süd|Mo-Sa 08:00-20:00
+M|48.44175|8.68737|Kaufland|Mo-Sa 07:00-22:00
+M|48.44230|8.68656|Avia|Mo-Fr 05:00-24:00; Sa,Su 06:00-24:00
+M|48.44251|8.69080|REWE|Mo-Sa 08:00-20:00
+M|48.44480|8.69351|Weinhaus Dörr|
+M|48.44516|8.68822|Weinflaschnerei|Tu-Fr 17:00-19:00
+M|48.45571|8.69622|Fattoria La Vialla|Mo-Sa 10:00-18:00; PH off
+M|48.45778|8.69914|E center Weinle|Mo-Sa 08:00-22:00; PH off
+M|48.45861|8.69915|NORMA|Mo-Sa 07:00-21:00
+M|48.47909|8.75600|EDEKA Rentschler|Mo-Sa 07:00-20:00
+M|48.48762|8.66368|Tante-M|Mo,We,Sa 10:00-12:00; Tu,Th 15:00-17:00; Fr 09:00-11:00
+M|48.49892|8.71946|Netto Marken-Discount|Mo-Sa 07:00-21:00
+T|48.41561|8.63087||
+T|48.44386|8.68744||
+T|48.44447|8.69104||
+T|48.45574|8.77612||
+T|48.45642|8.77440||
+T|48.47708|8.74829||
+W|48.41876|8.75683||
+W|48.44437|8.67310||
+W|48.44440|8.67378||

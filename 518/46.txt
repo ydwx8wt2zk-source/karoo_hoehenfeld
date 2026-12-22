@@ -1,0 +1,34 @@
+B|51.80331|9.35234|Bäckerei Bethlehem Haus des Brotes|
+B|51.81764|9.23329|Bäckerei Engel|Mo-Fr 06:00-18:00; Sa 06:00-18:30; Su 07:30-11:00
+B|51.82874|9.31874|Bäckerei Balke|
+B|51.83419|9.34276|Bäckerei Heinz Koss|Mo,Tu,Th,Fr 06:15-12:30,14:30-18:00; We,Sa 06:15-12:30
+B|51.87989|9.28184|Bäckerei Engel|
+C|51.80696|9.38130|Café am Räuschenberg|Tu-Sa 11:00-18:00; Su 09:30-18:00
+C|51.87920|9.33049|Cafe zum Gartenhaus|Mo-Th,Fr 19:00-24:00; Sa 19:00-24:00; Su 14:00-18:00
+F|51.80020|9.34785|Friedhof Brenkhausen|
+F|51.81171|9.27487||
+F|51.81530|9.25003||
+F|51.81882|9.39936|Friedhof Albaxen|
+F|51.82052|9.22655||
+F|51.82270|9.22994||
+F|51.82716|9.32169|Friedhof Fürstenau|
+F|51.82747|9.27467||
+F|51.83021|9.32873|Jüdischer Friedhof Fürstenau|
+F|51.83085|9.21169|Erbbegräbnis Büttner|
+F|51.83134|9.21206|Friedhof|
+F|51.83535|9.33821||
+F|51.84122|9.27745||
+F|51.85470|9.24395|Katholischer Friedhof|
+F|51.85662|9.30497||
+F|51.87652|9.20152|Jüdischer Friedhof|
+F|51.87663|9.32322||
+F|51.88203|9.27562||
+F|51.88233|9.28159|Jüdischer Friedhof|
+F|51.89277|9.30387|Friedhof Falkenhagen|
+F|51.89978|9.39667||
+M|51.81757|9.23295|Edeka|Mo-Sa 08:00-20:00
+M|51.82955|9.31992|Edeka|
+M|51.85835|9.29417|Nieser Dorfladen|
+T|51.82059|9.22876||
+W|51.85674|9.30517||
+W|51.89807|9.32380||

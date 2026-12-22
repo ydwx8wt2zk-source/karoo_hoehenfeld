@@ -1,0 +1,64 @@
+B|53.51232|7.28411|Bäckerei Thesinga|Mo-Fr 04:30-10:00, PH off
+B|53.51793|7.37675|Lorenz Bäckerei|
+B|53.51956|7.27887|Lorenz Bäcker Victorbur|
+B|53.52122|7.27583|Bäckerei Grünhoff's Backstuuv|
+B|53.52330|7.28379|Recktor|
+B|53.53506|7.25817|Thesinga|
+B|53.58210|7.31062|Bäckerei Schuirmann|Mo-Sa 06:00-12:00; Su 07:30-10:30
+B|53.58798|7.20899|Berliner am Norder Tief|
+B|53.59033|7.21558|Der Bäckerfriese|
+B|53.59149|7.21255|Gerdes|
+B|53.59511|7.20903|Lorenz Bäcker Victorbur|Mo-Fr 07:30-18:00; Sa 07:30-14:00
+B|53.59607|7.20753|Rector|Mo-Fr 07:00-17:00; Sa 07:00-14:00
+C|53.52216|7.27363|Manni's Manufaktur|Su 13:30-17:00; We 13:30-17:00; Th 09:30-17:00; Fr 09:30-17:30; Sa 09:30-13:00
+C|53.52246|7.27322|Roma|
+C|53.52334|7.27241|Störtebekers Teestube|Tu-Fr 13:00-18:00; Sa,Su 11:00-18:00
+C|53.55920|7.34612|Fehntjer Coffje Stuv|We-Sa 13:00-18:00; Su 11:00-18:00
+C|53.58579|7.34707|Eisdiele|
+C|53.59031|7.21479|Eiscafé Mona Lisa Pizzeria|Mo-Sa 10:00-21:00
+C|53.59184|7.21223|Norder Kaffee Manufaktur|Tu-Fr 09:30-18:00; Sa 10:00-16:00
+C|53.59372|7.21041|Eiscafé Venezia|
+C|53.59412|7.21000|Eisdiele Hilda|
+C|53.59420|7.21020|Konditorrei Cafe Remmers|Mo-Fr 09:30-17:30; Sa 09:30-17:00; Su 10:00-17:00
+C|53.59544|7.20519|Marktpavillon|Fr 16:00-23:00
+C|53.59545|7.20895|Eis-Café|
+C|53.59602|7.20687|Schokoladenmanufaktur Café ten Cate|Mo-Fr 08:00-18:00, Sa 08:00-17:00, Su 09:00-17:00
+C|53.59604|7.20701|Café ten Cate|Mo-Fr 08:00-18:00; Sa 08:00-17:00; Su,PH 09:00-17:00
+C|53.59612|7.20652|Eiscafé Italia|
+C|53.59910|7.21356|Cafelino|Sa-Su 10:00-17:00
+F|53.51548|7.36889|Friedhof Münkeboe-Moorhusen|
+F|53.52290|7.27274||
+F|53.52976|7.32747|Friedhof Rechtsupweg|
+F|53.53292|7.26426||
+F|53.56236|7.34619||
+F|53.58597|7.35782||
+F|53.59178|7.22474|Friedhof Bargebur|
+F|53.59555|7.26076|Waldfrieden Schloss Lütetsburg|
+F|53.59817|7.26192||
+M|53.51776|7.37679|Edeka Uphoff|Mo-Sa 07:00-19:00
+M|53.51876|7.28047|Shop & Chill|
+M|53.51961|7.27898|E-Center Kruse|Mo-Sa 07:00-21:00
+M|53.51985|7.27686|Aldi|Mo-Sa 08:00-20:00
+M|53.52228|7.28534|Lidl|
+M|53.52346|7.28560|Combi|Mo-Sa 08:00-21:00
+M|53.52885|7.32600|Nah&Gut Kruse|
+M|53.54426|7.24778|Kräuterhexe|
+M|53.54949|7.29466|Edeka|
+M|53.58595|7.21935|Edeka|Mo-Sa 08:00-19:00
+M|53.58629|7.34971|Edeka Markt|Mo-Sa 07:00-21:00
+M|53.59045|7.21643|Kaufland|Mo-Sa 08:00-21:00
+M|53.59058|7.21565|Aldi|Mo-Sa 07:00-21:00
+M|53.59175|7.21233|Azad Markt|Mo-Sa 08:00-20:00
+M|53.59200|7.22149|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|53.59238|7.21201|Beirut Lebensmittel|
+M|53.59250|7.34661|ALDI Nord|Mo-Sa 08:00-20:00; PH off
+M|53.59313|7.34524|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su off
+M|53.59351|7.34276|Edeka Stürenburg|Mo-Fr 07:00-18:30, Sa 07:00-18:00; PH off
+M|53.59390|7.20439|Edeka Center Götz|Mo-Sa 08:00-20:00
+T|53.52334|7.27235||
+T|53.53245|7.26444||
+T|53.58835|7.21838||
+T|53.59057|7.21538||
+T|53.59534|7.20534||Mo-Sa 08:00-19:00; Su 09:00-19:00
+W|53.59532|7.20548||
+W|53.59650|7.20839||

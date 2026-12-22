@@ -1,0 +1,120 @@
+B|51.10140|5.14718|Wijckmans - Reyners|
+B|51.10281|5.15229|Mariën Meesterbakkers|
+B|51.10524|5.17586|Bakkerij Vandeweyer|
+B|51.10683|5.00791|Brood & Banket Dirk|Mo-Fr 07:00-18:30; Tu,We off; Sa,Su 07:00-18:00
+B|51.11289|5.09930|Reynders|
+B|51.12197|5.05739|Bakkerij Borgmans|Mo-Fr 07:00-17:00; We off; Sa,Su 07:00-13:00
+B|51.12406|5.08962|Bakkerij 't Pleintje|
+B|51.12732|5.01169|Bakkerij Wim en Els|We-Fr 06:00-17:00; Sa, Su 07:00-13:00
+B|51.13239|5.07374|Mariën Meerhout|
+B|51.13763|5.15371|Bakkerij Mariën (Olmen)|
+B|51.14112|5.15142|De Bakkerie|
+B|51.14837|5.11554|Het Broodverhaal|We 08:00-12:30,15:00-17:30; Fr 08:00-17:00; Sa 08:00-13:30
+B|51.15007|5.11032|Het Broodverhaal|"by appointment"
+B|51.16290|5.00326|Bakkerij Steurs-Dockx|
+B|51.16309|5.00861|Mariën|
+B|51.18088|5.10551|NINA's Bakery Shop|
+B|51.18388|5.11465|Patisserie Mario|
+B|51.18444|5.11064|KIEM|Su 08:00-14:00
+B|51.18812|5.11843|Ludovic Helsen|
+B|51.18883|5.07700|Stessens - Meeus|
+B|51.19078|5.11790|Eyckmans|
+B|51.19683|5.12905|Broeckx|
+C|51.10516|5.00369|IJsjeskelder|
+C|51.10523|5.00378|Kasteel KaNeel|
+C|51.10885|5.19799|Warande Sport|
+C|51.11160|5.10372|De Vlessenhoeve|
+C|51.13014|5.08776|Den IJsberg|
+C|51.13153|5.07819|Ijs Guba|Tu-Su 10:00-21:00
+C|51.13253|5.11655|Het Merrets Ijshoeveke|
+C|51.13507|5.07796|Den Doktoor|Tu-Fr 09:00-18:00; Sa 12:00-18:00
+C|51.13642|5.07402|De zoete zonde|Th-Su 11:30-19:00
+C|51.13672|5.08331|Bezoekerscentrum Grote Netewoud|Apr-Sep Tu-Su 11:00-18:00; Oct-Mar Tu-Su 11:00-17:00
+C|51.14118|5.15153||
+C|51.16895|5.17116|Popping Berry's|
+C|51.16908|5.16510|Eetkaffee In de Statie|
+C|51.17015|5.16668|De Koffieklap|
+C|51.17045|5.16723|Den Apotheker|Tu-Fr 08:30-18:30; Sa-Su 09:00-18:30
+C|51.17158|5.11030|Bonte Os|
+C|51.17883|5.12678|'t Spieke|
+C|51.17938|5.05822|De Keten|
+C|51.18119|5.10794|'t Polonijsje|
+C|51.18696|5.12128|Badi|
+C|51.18742|5.11804|Baobar|Mo-Sa 10:00-17:00
+C|51.18754|5.11932|FILTER|
+C|51.18755|5.11511|ZEBRA|
+C|51.18785|5.12013|Petit Paris|
+C|51.18800|5.11761|Isidoor|
+C|51.19008|5.11435|De Melksnor|
+C|51.19179|5.12666|'t Thee[K]anneke|
+F|51.10020|5.14893|Begraafplaats Kwaadmechelen|
+F|51.10628|5.00782|Begraafplaats Eindhout|
+F|51.10900|5.17539|Begraafplaats Oostham|
+F|51.11290|5.09718||
+F|51.11961|5.05288||
+F|51.12422|5.06960||
+F|51.12792|5.00935||
+F|51.13087|5.07879||
+F|51.13850|5.15480|Begraafplaats Olmen|
+F|51.15300|5.11583||
+F|51.15403|5.00179|Begraafplaats Geel Borgstad|
+F|51.15932|5.06304|Natuurbegraafplaats Geel|
+F|51.15985|5.06309|Begraafplaats Bel|
+F|51.16173|5.00286|Begraafplaats Geel Rijn|
+F|51.16262|5.06389|Begraafplaats Bel kerk|
+F|51.16473|5.17578|Begraafplaats Balen|
+F|51.16474|5.01522|Geel War Cemetery|
+F|51.17149|5.13069||
+F|51.17335|5.12171|Begraafplaats Kruisven|
+F|51.17966|5.08337|Begraafplaats Ezaart|
+F|51.18514|5.14330||
+F|51.18677|5.07457|Begraafplaats Millegem|
+F|51.19066|5.14503|Begraafplaats Mol Gompel|
+M|51.10239|5.15325|Spar|Mo 13:00-19:00; Tu-Fr 08:00-19:00; Sa 08:00-18:00; Su 08:00-13:00
+M|51.10383|5.17342|Carrefour Market|
+M|51.10409|5.16032|Shop Aerts|
+M|51.10477|5.17470|Aldi|Mo-Sa 08:30-19:00
+M|51.10512|5.17757|Lidl|
+M|51.10584|5.17444|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|51.11131|5.02175|Circle K|Mo-Th 05:00-19:30; Fr 05:00-19:00; Sa 08:00-16:00
+M|51.11420|5.09613|Spar|Mo 13:00-18:00; Th-Sa 08:30-18:00; Su 08:00-12:00
+M|51.12093|5.04951|Dhillon|
+M|51.12360|5.06301|ALDI|Mo-Sa 08:30-19:00
+M|51.12444|5.06375|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|51.13139|5.08400|Mini Markt|
+M|51.13179|5.08072|Mini-Tokio|
+M|51.13226|5.07839|Proxy Delhaize|
+M|51.13936|5.15268|Carrefour Express|
+M|51.15985|5.00051|Delhaize shop&go|Mo-Fr 09:30-18:30
+M|51.16271|5.00085|Khera|18:30-00:00
+M|51.16497|5.17780|Colruyt|Mo-Th, Sa 08:00-20:00; Fr 08:00-21:00
+M|51.16925|5.16897|Carrefour|
+M|51.17156|5.16405|Gulf|Mo-Fr 08:00-19:00; Sa 09:00-17:00
+M|51.17291|5.15641|Jumbo|
+M|51.17325|5.15471|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00; PH off
+M|51.17461|5.14357|ALDI|
+M|51.17750|5.12326|Carrefour|
+M|51.18032|5.12202|Lidl|
+M|51.18059|5.10450|Texaco Ginderbroek|24/7
+M|51.18076|5.12331|Bio-Planet|Mo-Tu,Sa 09:00-19:30; Fr 09:00-20:00
+M|51.18170|5.12194|Albert Heijn|Su 09:00-11:45; Tu-Sa 08:00-20:00; Mo 12:00-20:00
+M|51.18239|5.11922|ALDI|
+M|51.18905|5.12377|Colruyt|
+M|51.18979|5.11763|Carrefour Market|Mo-Sa 08:00-20:00; Su 08:00-12:00; PH off
+M|51.19061|5.12481|Delhaize|
+M|51.19332|5.11545|Avia|
+T|51.10902|5.17583||
+T|51.11176|5.10393||
+T|51.13632|5.08368||sunrise-sunset
+T|51.14189|5.06148||Mo-Su 08:00-18:30
+T|51.15974|5.16293||
+T|51.15984|5.00055||
+T|51.16728|5.16684||
+T|51.17232|5.17492||
+T|51.18350|5.02054||24/7
+T|51.18719|5.11507||
+W|51.10136|5.00412||
+W|51.13629|5.08373||
+W|51.15997|5.16490||
+W|51.18395|5.11565||24/7
+W|51.18663|5.11919||

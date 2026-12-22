@@ -1,0 +1,84 @@
+B|50.61751|12.98343|Bäckerei und Konditorei Völker|Tu-Fr 06:00-15:00; Sa 06:00-10:00; Mo,Su,PH off
+B|50.62496|12.92050|Bäckerei & Konditorei Roscher|Mo-Fr 07:00-19:00; Sa 07:00-16:00
+B|50.62500|12.92326|Nönnig|Mo 06:00-13:00; Tu-Fr 06:00-13:00,14:00-18:00; Sa 06:00-11:00; Su closed
+B|50.62526|12.80477|Bäckerei & Konditorei Groß|Mo-Fr 06:00-17:00; Sa 06:00-11:00
+B|50.62687|12.92884|Annaberger Backwaren|Mo-Sa 07:00-20:00
+B|50.62970|12.81289|Cafe am Markt|Mo-Fr 06:00-18:00; Sa 06:00-12:00,14:00-18:00; Su 07:00-10:00,14:00-18:00
+B|50.62992|12.81104|Bretschneider|
+B|50.63207|12.80790|Bäckerei Brückner|Mo-Fr 07:00-19:00; Sa 07:00-18:00
+B|50.63290|12.80460|Groß|Mo-Fr 05:30-17:00; Sa 06:00-11:00
+B|50.64208|12.96364|Bäckerei Schulze|
+B|50.64485|12.82235|Bäckerei Kropp|
+B|50.64597|12.96919|Nönnig|Mo 05:30-13:00; Tu-Fr 05:30-18:00; Sa 05:30-12:00; Su closed
+B|50.64601|12.82626|Bäckerei Wetzel|
+B|50.64992|12.97230|Bäckerei Bräunig|Tu,We 06:30-13:00; Th,Fr 06:30-16:00; Sa 06:00-10:30; PH,Su off
+B|50.66529|12.92727|Backshop Völker|
+B|50.66550|12.83638|Mühle und Bäckerei Jähn|Mo 06:30-16:00; Tu-Fr 06:30-17:30; Sa 06:30-10:30; Su,PH off
+B|50.66938|12.94818|Brotpiraten|
+B|50.66952|12.94701|Annaberger Backwaren|Mo-Sa 07:00-20:00; Su,PH off
+B|50.67117|12.95130|Carpe Diem Café & Bäckerei|Mo-Fr 07:00-18:00; Sa 07:00-11:00; Su 07:30-10:30
+B|50.67156|12.95193|Bäckerei & Konditorei Graupner|Tu-Fr 06:30-17:30; Sa 06:30-11:00; Su,Mo,PH off
+B|50.67341|12.95117|Bäckerei Bräunig|Tu-Fr 06:30-18:00; Sa 06:00-10:30; Mo,Su,PH off
+B|50.67787|12.90734|Bäckerei & Konditorei Roscher|Mo-Fr 07:00-20:00; Sa 07:00-19:00; Su,PH off
+B|50.67867|12.98109|Bäckerei Bräuning|Tu-Fr 06:00-17:30; Sa 06:00-10:30; PH,Su,Mo off
+B|50.68550|12.81518|Bäckerei Auerswald|
+B|50.69417|12.84470|Bäckerei Brückner|Mo-Fr 07:00-18:00; Sa 07:00-16:00; Su,PH off
+B|50.69731|12.84790|Konditorei Hübler|Tu-Th 06:30-12:30,13:30-17:00; Fr 06:30-17:00; Sa 06:00-10:30; Mo,Su,PH off
+B|50.69974|12.84958|Bäckerei Tauscher|Mo-Fr 05:30-18:00; Sa 05:30-11:00; Su,PH off
+C|50.60585|12.94773|Bäckerei und Café Bräunig|Tu-Fr 06:00-17:30; Sa 06:00-11:00,14:00-17:00; Su 14:00-17:00; Mo off
+C|50.62340|12.92337|Cafe am Markt|Mo-Sa 07:00-18:00; Su 07:00-10:00,13:00-18:00
+C|50.62439|12.92311|Miteinander e.V.|We-Sa 14:00-18:00
+C|50.62968|12.81358|Eiscafe "Cortina"|
+C|50.63020|12.81005|Café Milchbubi|Mo-Su 13:00-18:00
+C|50.64271|12.91338|Imbiss am Campingpark|
+C|50.64299|12.81723|Café-Bistro "bella flora"|Mo-Fr 09:00-18:30; Sa 09:00-16:00; Su,PH off
+C|50.64374|12.96646|Bäckerei / Konditorei & Café Bräunig|Tu-Fr 06:00-17:30; Sa 06:00-17:00; Su 13:30-17:00
+C|50.64611|12.96975|Eiscafe am Markt|Mo-Su 13:00-18:00
+C|50.64659|12.91556|Reuter-Eis|
+C|50.64750|12.97010|Leißing‘s Café & Bar|Tu-Sa 14:30-22:00; Su, Mo off
+C|50.66505|12.92706|Eis Traum|Mo-Fr 10:00-17:30; Sa 13:30-17:30; Su,PH off
+C|50.66620|12.83890|Stampfencafé|
+C|50.67680|12.97863|Eisdiele Herold|
+F|50.60737|12.94716|Friedhof Tannenberg|
+F|50.62545|12.91777|Friedhof Geyer|
+F|50.62812|12.81274||Mo-Su 06:00-21:00
+F|50.63179|12.80890||
+F|50.64271|12.82197||
+F|50.64346|12.96965||
+F|50.66726|12.83540|Friedhof Dorfchemnitz|
+F|50.66747|12.93084||
+F|50.67213|12.94669||
+F|50.67256|12.88192||
+F|50.67374|12.96002|Wettinplatz|
+F|50.67992|12.98345||
+F|50.68614|12.91184||
+F|50.68623|12.81609||
+M|50.62487|12.92050|nah und gut|Mo-Sa 07:00-19:00
+M|50.62677|12.92891|Netto Marken-Discount|Mo-Fr 08:00-20:00; Sa 07:00-20:00
+M|50.63167|12.80101|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|50.63208|12.80809|Edeka|Mo-Fr 07:00-20:00; Sa 07:00-18:00; PH off
+M|50.64258|12.81692|Aldi|Mo-Sa 07:00-20:00; Su,PH off
+M|50.64277|12.91365|Teichshop|"Abhängig von Wetter und Auslastung des Campingplatzes"
+M|50.64594|12.96977|Edeka|Mo-Sa 07:00-20:00
+M|50.65061|12.82088||
+M|50.65237|12.97138|Aldi|Mo-Sa 07:00-20:00; PH,Su off
+M|50.65324|12.97175|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.66385|12.83638|Spar|
+M|50.66943|12.94693|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|50.67362|12.88313|Lindner Bäck - Dor Dorfloden|Tu,Th 07:00-18:00; We 07:00-13:00; Fr 07:00-17:00; Sa 07:00-13:00; Su,Mo,PH off
+M|50.67681|12.94578|Penny|Mo-Sa 07:00-20:00; Su,PH off
+M|50.67779|12.90733|nah und gut|Mo-Sa 07:00-20:00; Su,PH off
+M|50.67797|12.98087|Frischemarkt Nestler|Mo-Fr 08:00-18:00; Sa 08:00-12:00; Su,PH off
+M|50.68465|12.81692|Edeka-Markt|
+M|50.69401|12.84467|diska|Mo-Sa 07:00-20:00; Su,PH off
+T|50.62533|12.91949||
+T|50.63057|12.81330||
+T|50.63836|12.96399||
+T|50.63938|12.94016||
+T|50.64337|12.91038||
+T|50.64616|12.97020||
+T|50.64754|12.91402||
+T|50.64870|12.92987||
+T|50.64922|12.92916||07:00-21:00
+T|50.66680|12.95479||
+T|50.69184|12.84783||

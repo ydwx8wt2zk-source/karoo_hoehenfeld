@@ -1,0 +1,99 @@
+B|52.50096|7.22717|Biener Landbäckerei Wintering|Mo-Fr 06:00-18:30;Sa 06:00-15:00; Su 08:00-11:00
+B|52.50572|7.32092|Lohner Landbäcker|Mo-Sa 08:00-19:00; PH off
+B|52.50693|7.32269|Schäfer’s Brotstuben|Mo-Fr 07:00-20:00; Sa 07:00-19:00; Su 07:30-12:00
+B|52.50864|7.28807|Elsen|
+B|52.50989|7.29622|Familienbäckerei Musswessels|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su,PH 08:00-15:00
+B|52.51030|7.38614||
+B|52.51266|7.33326|Schäfer's Brotstuben GmbH|Mo-Fr 05:00-18:00; Sa 05:00-13:00; Su 07:30-11:00
+B|52.51431|7.32324|Sundag|Mo-Fr 06:00-18:00; Sa 07:00-14:00; Su 07:00-17:00
+B|52.51995|7.31775|Landbäckerei & Winterings Café im Lookentor|Mo-Sa 08:00-19:00
+B|52.52021|7.31882|Ditsch|
+B|52.52028|7.31891|Landbäckerei & Café im Lookentor|Mo-Sa 08:00-19:00
+B|52.52070|7.31667|Mayer|Mo-Fr 08:00-18:00; Sa 08:00-16:00
+B|52.52080|7.33902|Biener Landbäckerei Wintering|Mo-Fr 07:00-19:00; Sa 07:00-17:00; PH,Su off
+B|52.52193|7.34133|Fehren|
+B|52.52206|7.31767|Schäfers Brotstuben|
+B|52.52404|7.30428|Schäfer's|Mo, We 16:30-20:30
+B|52.52564|7.34288|Schäfer's|Mo-Sa 07:00-21:00, Su 07:30-17:00
+B|52.52632|7.31277|Schäfer's|Mo-Sa 07:00-21:00; PH off
+B|52.53297|7.32244||Mo-Sa 07:00-20:00; PH off
+B|52.53388|7.30428|Bäckerei Fehren|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 08:00-12:00
+B|52.53411|7.30304|Biener Landbäckerei Wintering – Landbäckerei und Café in Altenlingen|Mo-Fr 05:30-18:00; Sa 05:30-17:00; Su 07:00-11:30
+B|52.54206|7.34613|Bäckerei Musswessels|
+B|52.54344|7.35599|Schäfer's|
+B|52.56176|7.36531|Bäckerei Köbbe|
+B|52.56738|7.28818|Biener Landbäckerei Wintering – Biener-Café in Lingen-Biene|Mo-Fr 03:30-20:00; Sa 03:00-18:00; Su 03:00-18:00
+B|52.59074|7.22799||
+B|52.59120|7.23177|Musswesseln|
+B|52.59232|7.23263|Lohner Landbäcker|Mo-Sa 06:00-19:00; Su 07:00-11:00
+C|52.50163|7.31565|Darmer Cafe|
+C|52.50577|7.32298|Cafe & Bistro Bäckerei Fehren bei Möbel Berning|Mo-Fr 06:00-19:00, Sa 06:00-18:00, Su 08:00-18:00
+C|52.51069|7.30193|Cafe Taluh|Sa-Su 12:00 -18:00
+C|52.51652|7.31339|R-Cafe|Su-Th 09:00-23:00; Fr-Sa 09:00-00:00
+C|52.51909|7.31654|Eiscafe San Marco|
+C|52.52011|7.30117|Bäckerei Fehren|Mo-Sa 06:00-19:00; Su 08:00-13:00
+C|52.52032|7.31897|Eiscafe La Luna|
+C|52.52114|7.31927|Bubble Tea Xiang Duo Duo|
+C|52.52159|7.31822|Eiscafe Giardino|
+C|52.52218|7.32978|San Marco|Mo-Su 10:00-22:00
+C|52.52238|7.31606|Cafe Extrablatt|Mo-Sa 09:00-24:00; Su,PH 09:30-24:00
+C|52.52240|7.31789|AIVILO Café & Weinbar|We,Sa 10:00-18:00; Th,Fr,Su 11:00-18:00
+C|52.52258|7.31713|Café Am Markt|Tu 08:30-17:00; We-Sa 08:30-18:00; Su 09:00-18:00
+C|52.52334|7.31776|Café Augusto|Su-Fr 14:00-18:00; Sa off
+C|52.54537|7.26268|Kiebitz|Tu-Th 11:30-22:00; Fr,Sa 11:30-24:00; Su 11:30-21:30
+C|52.59220|7.23229|Auszeit|Tu-Fr 12:30-18:00; Sa-Su 11:30-18:30
+F|52.50005|7.22948|Friedhof|
+F|52.51076|7.29374||
+F|52.52344|7.34384|Friedhof St. Josef, Laxten|
+F|52.52560|7.30948|Alter Friedhof|
+F|52.52656|7.30850|Jüdischer Friedhof|
+F|52.53411|7.31897|Neuer Friedhof|
+F|52.55733|7.38985|Evangelischer Friedhof|
+F|52.56031|7.36665|Friedhof St. Marien|
+F|52.57024|7.28784||
+F|52.58764|7.36764||
+F|52.58894|7.23261||
+F|52.59354|7.22067||
+F|52.59967|7.31571|St. Isidor|
+M|52.50117|7.22668|Lidl|Mo-Sa 08:00-21:00; PH off
+M|52.50537|7.32111|famila|Mo-Fr 08:00-21:00; Sa 08:00-20:00; PH off
+M|52.50691|7.32318|REWE|Mo-Sa 07:00-21:30; PH off
+M|52.50736|7.32319|Aldi|Mo-Sa 07:00-21:00; PH off
+M|52.51022|7.38607|Fehren|
+M|52.51517|7.31962|K+K|
+M|52.51570|7.34640|Aldi|Mo-Sa 07:00-21:00
+M|52.51631|7.34527|Lidl|Mo-Sa 07:00-21:00
+M|52.51696|7.31572|Lidl|
+M|52.51895|7.34611|Kauver|Mo-Fr 08:30-19:00; Sa 08:30-16:00
+M|52.52028|7.30123|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.52107|7.33916|K+K|Mo-Sa 08:00-22:00; PH,Su off
+M|52.52140|7.32590|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|52.52149|7.33139|Aldi|Mo-Sa 07:00-20:00
+M|52.52158|7.31653|Medina Markt|Mo-Sa 08:00-19:00
+M|52.52271|7.31587||
+M|52.52279|7.31606|Lingen unverpackt|Mo-Tu 10:00-18:00; We 09:00-14:00; Th-Fr 10:00-18:00; Sa 09:00-14:00; PH off
+M|52.52343|7.31469|Kornblume|Mo-Fr 09:00-18:30; Sa 08:00-14:00; Su,PH off
+M|52.52563|7.34324|REWE|Mo-Sa 07:00-22:00
+M|52.52617|7.31235|REWE|Mo-Sa 07:00-21:45; PH off
+M|52.53225|7.32237|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|52.53320|7.32268|EDEKA|Mo-Sa 07:00-21:00; PH off
+M|52.53370|7.30397|ContiMarkt|Mo-Fr 08:30-19:00; Sa 08:30-17:00
+M|52.53404|7.30332|Aldi|Mo-Sa 07:00-20:00
+M|52.53436|7.30414|Lidl|Mo-Sa 07:00-21:00
+M|52.54197|7.34599|Combi|
+M|52.56154|7.36520|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.56736|7.28861|Combi|Mo-Sa 07:00-20:00; Su, PH off
+M|52.59014|7.23146|Lidl|Mo-Sa 07:00-21:00
+M|52.59195|7.23479|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.59226|7.23568|Aldi|Mo-Sa 08:00-20:00
+M|52.59257|7.23283|Combi|Mo-Sa 08:00-21:00; PH off
+T|52.50018|7.34018||
+T|52.50090|7.33876||
+T|52.51198|7.31411||
+T|52.51792|7.29843||
+T|52.51958|7.32135||
+T|52.59459|7.27965||
+W|52.52004|7.32139||
+W|52.52052|7.31678||
+W|52.52193|7.31738||
+W|52.52306|7.32005||

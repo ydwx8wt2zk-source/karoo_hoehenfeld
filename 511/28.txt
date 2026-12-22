@@ -1,0 +1,47 @@
+B|51.11740|5.64707|Brood- & Banketbakkerij Johan|
+B|51.14042|5.60182|Sascha|
+B|51.14143|5.60144|Lehaen|Tu-Fr 08:30-12:30,13:15-18:00; Sa 08:00-17:00
+B|51.14412|5.74356|Bakkerij Martens|
+C|51.10055|5.69758|Den Tip|
+C|51.12878|5.63742|'t Roren IJsje|
+C|51.14065|5.60069|Gusteau|
+C|51.14445|5.60264|De Potter|
+C|51.14557|5.74779|Ruby 's|
+C|51.14563|5.60341|Brasserie Den Eik|
+C|51.14617|5.77410|'t Stampertje|Tu-We 11:00-21:00; Sa-Su 11:00-21:00
+C|51.15002|5.74089|Radio Monza Cafetaria|
+C|51.15604|5.79482|Engelenveld|
+C|51.17504|5.78690|Uffelse molen|Sa 11:00-18:00; Su 10:00-18:00
+C|51.17767|5.66327|Mariahof|Su 13:00-17:00
+C|51.17955|5.63124|Herberg De Luysmolen|Tu-Su 09:00-17:00
+C|51.18084|5.72706||
+C|51.19298|5.72276|DPS|
+C|51.19331|5.72478|Zaal van Loon|
+F|51.10851|5.77377|Begraafplaats Maaseik Egelsberg|
+F|51.11756|5.64614||
+F|51.11784|5.64058|Begraafplaats Opitter|
+F|51.12814|5.65804|Begraafplaats Tongerlo|
+F|51.14443|5.60063|Begraafplaats Bree Witte Torenstraat|
+F|51.14654|5.73623|Begraafplaats Kinrooi|
+F|51.15507|5.60341||
+F|51.16986|5.73802|Oud kerkhof|
+F|51.17259|5.74741||
+F|51.18855|5.77949||
+F|51.19124|5.72695||
+M|51.11700|5.64853|Spar|
+M|51.12057|5.63866|Bij Anita voeding-drank|Mo-Fr 09:00-12:00,13:00-18:30; Sa 08:00-12:00,13:00-18:00; Su 08:00-12:00,17:00-19:00; Tu off
+M|51.13850|5.60719|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|51.14218|5.66586|The Shop|Mo 12:00-19:00, Tu-Fr 07:00-19:00, Sa 08:00-17:00
+M|51.14482|5.60367|Lidl|
+M|51.14517|5.74494|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|51.14518|5.60216|AD Delhaize|
+M|51.14590|5.74202||
+M|51.14596|5.73507|ALDI|
+M|51.17122|5.73671|Nachtwinkel The Foodway|
+M|51.19257|5.72221|Jumbo|Mo-Su 08:00-21:00
+M|51.19288|5.72287|DA Drogisterij Aendekerk|
+M|51.19319|5.72256|ALDI|
+T|51.10459|5.65341||
+T|51.14158|5.62608||
+T|51.17777|5.66359||
+T|51.18057|5.60295||

@@ -1,0 +1,65 @@
+B|50.62671|9.39372|Bäckerei Happ|Mo-Fr 06:00-19:00; Sa 06:00-18:00; Su 07:00-18:00
+B|50.63490|9.39252|Schwälmer Brotladen|Mo-Sa 08:00-21:00
+B|50.63541|9.39636|Happ Vortagsladen|
+B|50.63558|9.39543|Bäckerei Lind|
+B|50.63600|9.39576|Karl Schrimpf|Mo-Fr 05:30-18:00;Sa 06:00-13:00;PH,Su closed
+B|50.63609|9.39555|Marisa Luft|Mo, We, Th 09:30-17:00; Fr, Sa 09:30-18:00; Su 10:00-17:00
+B|50.63827|9.39850|Bäckerei Günther|
+B|50.64272|9.39640|Guter Gerlach|
+B|50.64294|9.39840|Bäckerei Happ|Mo-Sa 07:00-21:00;PH,Su 07:00-11:00
+B|50.64324|9.38971|Pappert|PH,Su 06:00-19:00; Sa 06:00-18:00
+B|50.65517|9.26758|Bäckerei Röhrig|
+B|50.65548|9.26212|Bäckerei Karl|Mo-Fr 06:00-12:30,14:30-17:00; Sa 06:00-12:30
+B|50.66395|9.32832|Bäckerei Perutka|
+C|50.61153|9.38741|Zentralstation|Mo-We off; Th-Fr 17:00-23:00; Sa 14:00-23:00; Su 14:00-20:00
+C|50.63567|9.39773|Hammerl Bäckerei-Konditorei-Cafe|
+C|50.63640|9.39653|Bistro Bavaro|
+C|50.63658|9.39627|Eiscafe Forum|
+C|50.63676|9.39724|Café Berghäuser|Mo,Tu,Th-Sa 09:00-17:00; Su,PH 11:00-16:00; We off
+C|50.63685|9.39851|Café an der Lauter|Tu-Th 11:00-21:00; Fr,Sa 11:00-22:00; Su 12:00-20:00
+C|50.63751|9.39822|Begegnungszentrum Komm rein|
+C|50.63756|9.39762|Milch-Café|
+C|50.63756|9.39828|Cafe Mosaik|
+C|50.63765|9.39816|Galerie Cafe & Landsknechtkeller|
+F|50.60862|9.30145|Friedhof Dirlammen|
+F|50.60873|9.37143|Friedhof Frischborn|
+F|50.61001|9.22177|Friedhof Helpershain|
+F|50.61330|9.25980|Totenköppel|
+F|50.61884|9.38030|FriedWald Lauterbach|
+F|50.61916|9.21218|Friedhof Köddingen|
+F|50.62081|9.39352|Friedhof Blitzenrod|
+F|50.63328|9.32782|Friedhof Allmenrod|
+F|50.63526|9.34397||
+F|50.63572|9.34408|Friedhof Sickendorf|
+F|50.64130|9.39632|Friedhof Lauterbach|
+F|50.64148|9.39393|Jüdischer Friedhof|
+F|50.64371|9.25266|Judenfriedhof Storndorf|
+F|50.64458|9.36279|Friedhof Heblos|
+F|50.65054|9.26574|Friedhof Storndorf|
+F|50.65442|9.20464|Friedhof Windhausen|
+F|50.66518|9.27256|Friedhof Vadenrod|
+F|50.66633|9.39349|Friedhof Maar|
+F|50.66914|9.32303|Friedhof Wallenrod|
+F|50.67508|9.22757|Friedhof Ober-Breidenbach|
+F|50.67934|9.35585|Friedhof Reuters|
+F|50.68254|9.30216|Friedhof Ober-Sorg|
+F|50.68594|9.31918|Friedhof Hergersdorf|
+F|50.68913|9.24583|Friedhof Strebendorf|
+F|50.69533|9.32351|Friedhof Brauerschwend|
+F|50.69727|9.22544|Friedhof Nieder-Breidenbach|
+M|50.61773|9.21028|Iris Scharmann Gemischtwaren Lebensmittel|Mo-Fr 06:00-13:00, 15:00-18:00, Sa 06:00-13:00, "in dringenden Fällen nach Vereinbarung"
+M|50.62676|9.39350|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.63473|9.39196|Herkules Einkaufscenter|Mo-Sa 08:00-21:00
+M|50.63546|9.39562|Nahkauf|Mo-Fr 08:00-18:30, Sa 08:00-15:00
+M|50.63726|9.39751|Regionalladen|
+M|50.63764|9.39680|Elif Supermarkt|
+M|50.64305|9.39855|REWE|Mo-Sa 07:00-22:00; PH,Su closed
+M|50.64348|9.39694|Lidl|Mo-Sa 07:00-21:00
+M|50.64386|9.38872|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.65553|9.26216|Dorfladen|Mo-Fr 06:00-12:30,14:30-17:00; Sa 06:00-12:30
+M|50.66296|9.38705|Nahkauf|
+M|50.69672|9.32410|Frischmarkt Brauerschwend|
+T|50.60593|9.37243||"Bei Veranstaltungen im Steinbruch geöffnet"
+T|50.63667|9.39373||
+T|50.63704|9.39682||
+W|50.65512|9.25886|Dorfbrunnen|

@@ -1,0 +1,78 @@
+B|50.41463|7.33604||
+B|50.42142|7.21224|Bäckerei Genn|Mo off; Tu-Th 06:00-12:30; Fr 06:00-12:30,14:00-17:00; Sa 06:00-12:00; Su,PH 07:30-10:30
+B|50.43610|7.39902|Scheffel|Mo-Sa 07:00-21:00; Su 08:00-11:00
+B|50.44851|7.30824||
+B|50.45816|7.26119|Bäckerei Hoefer|Mo-Fr 06:00-17:00; Sa 06:30-14:00; Su 07:00-12:00
+B|50.45974|7.22376|Die Lohner's|Mo-Sa 07:00-19:00; Su 08:00-11:00
+B|50.47348|7.30143|Mausbachs Brotkörbchen|
+C|50.43841|7.39895|Café am Turm|Tu-Su 09:00-18:00
+C|50.43852|7.39873|Café Rosa|We-Su 09:00-18:00
+C|50.43874|7.39996|Eiscafé Italia|
+C|50.43996|7.22325|Starbucks|24/7
+C|50.45034|7.38504||
+C|50.45501|7.20019|Eis-Café - Bistro "Express"|Mo-Su 14:00-23:00
+C|50.45501|7.20029|Eis-Café Bahnhof Oberzissen|
+C|50.45939|7.21983|Bäckerei Café Mattern|Tu-Fr 06:00-18:30; Sa 06:00-17:00; Su 08:00-17:00
+C|50.49691|7.33072|Café Schmidt|Tu-Sa 06:30-18:00, Su 12:00-18:00
+C|50.49773|7.32944|Eiscafé San Marco|
+F|50.40086|7.25067|Mönchsfriedhof|
+F|50.40124|7.31642|Jüdischer Friedhof|
+F|50.40283|7.25075|Waldfriedhof|
+F|50.41681|7.33104||
+F|50.42077|7.21080|Friedhof Wehr|
+F|50.43106|7.35293||
+F|50.43221|7.23945|Friedhof Glees|
+F|50.43335|7.28141|Friedhof Wassenach|
+F|50.45167|7.30798||
+F|50.45230|7.38600|Friedhof Leutesdorf|
+F|50.45265|7.38688||
+F|50.45391|7.35762||
+F|50.45469|7.27548||
+F|50.45498|7.27477|Friedhof Burgbrohl|
+F|50.45592|7.20122|Friedhof Oberzissen|
+F|50.45698|7.25647|Friedhof Weiler|
+F|50.45747|7.21716|Friedhof Niederzissen|
+F|50.46185|7.36606|Mennonitischer Friedhof|
+F|50.46441|7.30842|Familie Dr. Rudolf Kerstiens|
+F|50.46550|7.28117|Friedhof Lützingen|
+F|50.47059|7.36275|Jüdischer Friedhof|
+F|50.47136|7.30132|Friedhof Niederlützingen|
+F|50.47383|7.35272|Friedhof Hammerstein|
+F|50.48513|7.26647|Friedhof Gönnersdorf|
+F|50.48599|7.32559|Friedhof Brohl-Lützing|
+F|50.48670|7.23353|Friedhof Waldorf|
+F|50.49264|7.31866|Evangelischer Friedhof Niederbreisig|
+F|50.49523|7.33385|St. Suitbert Friedhof|
+F|50.49549|7.32961|Friedhof Rheinbrohl|
+F|50.49718|7.30759||
+F|50.49745|7.31177|Jüdischer Waldfriedhof|
+M|50.40397|7.25408|Hofladen Klostergut Maria Laach|Mo-Sa 09:00-18:00; Su 10:00-18:00
+M|50.41465|7.33636|Norma|07:00-20:00
+M|50.43430|7.28030|Tante Enso Wassenach|
+M|50.43633|7.39889|REWE|Mo-Fr 07:00-21:45; Sa 07:00-21:45
+M|50.43998|7.22346|Tabilo|
+M|50.43998|7.22600||24/7
+M|50.45164|7.36559|Tifelia Bistro|
+M|50.45780|7.26893|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|50.45829|7.26082|PENNY|Mo-Sa 07:00-22:00; Su,PH off
+M|50.45973|7.22346|REWE|Mo-Sa 08:00-20:00
+M|50.46121|7.22370|Norma|Mo-Sa 08:00-20:00
+M|50.48508|7.23176||
+M|50.49441|7.33120|Tante Emma Rheinbrohl|Mo-Sa 09:00-18:30; Su 11:00-16:00
+T|50.40261|7.25163||
+T|50.40360|7.25172||Tu-Sa 10:00-17:00
+T|50.40409|7.25420||
+T|50.42128|7.21006||
+T|50.42310|7.27125||
+T|50.42329|7.26753||
+T|50.42898|7.20346||
+T|50.43991|7.22345||
+T|50.43991|7.22595||
+T|50.45549|7.38542||
+T|50.48752|7.32784||
+W|50.40254|7.25147||
+W|50.42124|7.20961||
+W|50.43785|7.39757||
+W|50.44055|7.39819||
+W|50.45253|7.22352||
+W|50.46016|7.24120|Markusbrunnen|

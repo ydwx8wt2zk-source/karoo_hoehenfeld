@@ -1,0 +1,15 @@
+B|48.56415|16.85354|Römer|
+C|48.54106|16.89779|Cafe Koller|
+F|48.51282|16.88396|Friedhof Sierndorf an der March|
+F|48.52296|16.88773|Friedhof Waltersdorf an der March|
+F|48.53634|16.90277||
+F|48.55203|16.83254||
+F|48.55846|16.87360|Friedhof Ringelsdorf|
+F|48.56287|16.85184|Friedhof Niederabsdorf|
+F|48.58959|16.81340|Friedhof Palterndorf|
+M|48.53799|16.89887|Nah & Frisch|Mo-Fr 07:00-12:00, 16:00-18:00; Sa 07:00-12:00
+M|48.56658|16.85573|ADEG|
+M|48.59893|16.82282|ADEG|
+T|48.51194|16.88324||
+W|48.51243|16.88303||
+W|48.56869|16.86239||

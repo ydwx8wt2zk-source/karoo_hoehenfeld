@@ -1,0 +1,43 @@
+B|51.57338|9.42132|Bäckerei Amthor|
+B|51.57588|9.41578|Apel|Mo-Fr 07:00-20:00; Sa 07:00-20:00
+C|51.50254|9.40369|Café Gesundbrunnen|Tu-Su 14:00-18:00
+C|51.51742|9.41835|Schöneberger Bauernhof-Eis|Mar-Oct: Mo-Th 15:00-18:00, Fr-Su 14:00-18:00; Nov-Feb: Fr-Su 14:00-18:00
+C|51.54051|9.40821|Hofcafé|Fr-Su 14:00-18:00
+C|51.57295|9.42436|Cafe in der Mühle|May-Sep: Sa,Su,PH 14:00-18:00
+C|51.57341|9.42148|Café Amthor|
+F|51.50569|9.40189|Friedhof Hofgeismar (Gesundbrunnen)|
+F|51.51606|9.42133|Friedhof Schöneberg|
+F|51.52081|9.55424|FriedWald Reinhardswald|
+F|51.53206|9.48280|Friedhof Beberbeck|
+F|51.54410|9.40535||
+F|51.56442|9.41694|Friedhof Stammen|
+F|51.57305|9.41797|Jüdischer Friedhof Trendelburg|
+F|51.57327|9.41837|Friedhof Trendelburg (Stadt)|
+F|51.57351|9.58720|Friedhof Gottstreu|
+F|51.57550|9.46168|Friedhof Friedrichsfeld|
+F|51.58044|9.50054|Ehemaliger Friedhof von Gottsbüren|
+F|51.58096|9.49753|Friedhof Gottsbüren|
+F|51.59251|9.59635|Friedhof Oedelsheim|
+F|51.59514|9.40261|Friedhof Deisel|
+F|51.59727|9.55730|Friedhof Gieselwerder|
+M|51.54418|9.40933|Mein Markt um's Eck|24/7
+M|51.57571|9.41558|Edeka Frank Müller|Mo-Sa 07:00-20:00
+M|51.58379|9.43557|Hofladen Henne|
+M|51.58960|9.59563|EDEKA|
+M|51.59926|9.55041|Tante Enso|Mo-Fr 07:30-18:00; Sa 07:30-14:00
+T|51.53477|9.52986||
+T|51.53883|9.53087|Luchstoiletten|
+T|51.53982|9.53386||
+T|51.54388|9.53720||
+T|51.54483|9.53096||
+T|51.54550|9.52918||
+T|51.57579|9.42949||
+T|51.57678|9.42750||
+T|51.59055|9.59591||
+T|51.59239|9.58998||
+T|51.59439|9.59833||
+T|51.59964|9.55134||
+W|51.57677|9.42746||
+W|51.59236|9.58874||
+W|51.59271|9.58771||
+W|51.59314|9.58930||

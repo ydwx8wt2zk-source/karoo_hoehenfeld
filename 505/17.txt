@@ -1,0 +1,81 @@
+B|50.50851|3.53372|Messians|
+B|50.51791|3.42089|Boulangerie Simon|
+B|50.51839|3.58520|Foucart|
+B|50.53777|3.40457|Lecomte S.|
+B|50.54472|3.42715|Bruynooghe|
+B|50.56010|3.43111|Boulangerie du Doirier|
+B|50.56645|3.45501||
+B|50.59562|3.50624|Vienne Baby|
+C|50.50041|3.45178|Le Stromboly Café Tabac PMU|
+C|50.50689|3.59139|Le Petit Salon|Mo-We,Fr-Su 10:00-22:00,09:00-17:00; PH closed
+C|50.50810|3.59130|Pause Café|
+C|50.51021|3.59291|Le Central|
+C|50.51028|3.59351|La Brasserie|
+C|50.51264|3.59114|Les Caves d'Artois|
+C|50.51321|3.41484|St Aybert|We-Su 12:00-15:00, We,Th 18:00-22:00, Fr,Sa 18:00-23:00
+C|50.54472|3.44554|Café des Pêcheurs|Mo-Th 14:00-22:00; Fr-Sa 14:00-22:00, Su 11:00-21:00
+C|50.54596|3.45498|Auberge du Lac|
+C|50.55202|3.45224||
+C|50.55950|3.55070||
+C|50.56672|3.44894|Le café français|
+C|50.56707|3.44548|Le Scaldis|
+C|50.56719|3.44531|Au Préau|
+C|50.56755|3.44440|Le TGV|
+C|50.58332|3.57919|Les Glycines|
+C|50.58820|3.48905|La boule du centre|
+F|50.50301|3.46814||
+F|50.50604|3.45586|Cimetière de Mortagne-du-Nord|
+F|50.50701|3.52814|Cimetière de Wiers|
+F|50.51513|3.44695||
+F|50.51673|3.41430||
+F|50.52929|3.59464||
+F|50.53168|3.52770|Cimetière de Callenelle|
+F|50.53797|3.42718|Aire de dispersion|
+F|50.53808|3.42711||
+F|50.53819|3.42671|Anciens combattants|
+F|50.54031|3.59641||
+F|50.54354|3.54988||
+F|50.54358|3.54980|Cimetière de Brasménil|
+F|50.54860|3.42922|Bruyelle War Cemetery|
+F|50.54867|3.50092|Cimetière de Maubray|
+F|50.54893|3.50115|Columbarium|
+F|50.55229|3.58285||
+F|50.55579|3.45630||
+F|50.55696|3.52821|Cimetière de Wasmes-A-B|
+F|50.55900|3.42537||
+F|50.56273|3.54827|Cimetière de Baugnies|
+F|50.56302|3.45550||
+F|50.56325|3.45386||
+F|50.56936|3.50553||
+F|50.57304|3.47335||
+F|50.57547|3.43904|Ancien cimetière de Calonne|
+F|50.57992|3.43372|Cimetière de Calonne|
+F|50.58240|3.53753|Cimetière de Barry|
+F|50.58467|3.57483||
+F|50.58740|3.48116|Parcelle de dispersion|
+F|50.58764|3.48125|Cimetière de Gaurain|
+F|50.58817|3.42127||
+F|50.58999|3.43517||
+F|50.59227|3.47393||
+F|50.59801|3.41131||
+M|50.50341|3.45324|Carrefour Contact|Mo-Sa 08:00-20:00; Su 08:30-13:00
+M|50.51258|3.52866|Spar|
+M|50.51280|3.52824|Eurospar|
+M|50.51280|3.59176||
+M|50.51887|3.41998|Fache Carbures|
+M|50.52028|3.44703||
+M|50.54428|3.47340|Epicerie / Shop / Winkel|
+M|50.55015|3.43237|Delhaize|
+M|50.55229|3.45395|B. CROMPOT|
+M|50.55892|3.55053|superette|
+M|50.56544|3.45176|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.56626|3.45014|Coco Création|
+M|50.56681|3.44855|Coeur d'Artichaut|Tu-Fr 09:00-18:30; Sa 09:00-18:00
+M|50.56686|3.44839|Nightshop|
+M|50.57022|3.44297|ALDI|
+M|50.58408|3.57920|Comptoir de Pipaix|
+M|50.59608|3.50877|Spar|
+T|50.54004|3.47511||
+T|50.54445|3.47366||
+W|50.50830|3.59146|Le lavoir Dubuisson-Copin|
+W|50.50935|3.59115|La fontaine du Flassart|

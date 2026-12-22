@@ -1,0 +1,50 @@
+B|51.72741|4.43803|Bussing|Mo-Th 08:30-17:30; Fr 08:30-20:30; Sa 08:30-16:00
+B|51.72761|4.43782|Bakkerij Boender|
+B|51.73515|4.43853|Meesterbakker Uljee|
+B|51.74260|4.55264|Bakkerij Boender|
+B|51.74767|4.45192|Bussing Brood|
+B|51.78785|4.55382|Ron's Bakery|
+B|51.78852|4.47350|Bakkerij Van der Linden|
+B|51.79752|4.49202|Bakkerij van der Linden|
+C|51.73012|4.43419|Bij Amalia|
+C|51.73197|4.53045|Rustpunt Mariahoeve|
+C|51.75264|4.51065|Koffiepunt 40|
+C|51.76780|4.48739|Rustpunt Paardenmelkerij en zorgboerderij Hoeksche Waard|
+C|51.77225|4.59438|Rustpunt Hoeksche Hoeve|
+C|51.79485|4.52234|Hoekse Zuivel|
+C|51.79504|4.52248|Rustpunt Hoeksche Zuivel|
+C|51.79787|4.47626|IJs-drive|Tu-Su 14:00-21:30
+F|51.71587|4.58256|Algemene begraafplaats|
+F|51.73298|4.43118|Algemene Begraafplaats|
+F|51.73307|4.43235|Nederlandse Oorlogsgraven|
+F|51.73309|4.43235|Oorlogsgraven van het Gemenebest|
+F|51.74530|4.54912|Algemene begraafplaats|
+F|51.74549|4.54889|Oorlogsgraven van het Gemenebest|
+F|51.74553|4.54898|Nederlandse oorlogsgraven|
+F|51.74684|4.55704|Joodse begraafplaats|
+F|51.77028|4.43728||
+F|51.77347|4.54790|Algemene Begraafplaats|
+F|51.78504|4.47483||
+F|51.78521|4.47400||
+F|51.78780|4.55242|Begraafplaats Maasdam|
+F|51.79710|4.53192|Algemene Begraafplaats|
+F|51.79835|4.56534|de Essenhof|
+M|51.72971|4.43993|Albert Heijn|
+M|51.73002|4.43469|PLUS|
+M|51.73630|4.41034|Shell Select|Mo-Su 06:00-23:00
+M|51.73791|4.43997|Go The Fresh Way|Mo-Fr 06:30-20:00;Sa 08:00-20:00
+M|51.74040|4.43962|ArgosShop|Mo-Sa 07:00-18:00
+M|51.74400|4.55312|Albert Heijn|
+M|51.74501|4.55418|Lidl|Mo-We 08:00-20:00; Th-Sa 08:00-21:00
+M|51.75175|4.55211|ArgosShop|
+M|51.76960|4.44473|PLUS Van Biene|
+M|51.78799|4.47279|SPAR|Mo-Fr 08:00-19:00; Sa 08:00-18:00; Su off
+M|51.78983|4.55391|Natuurlijk bij Ton|
+M|51.79234|4.55234||
+M|51.79913|4.49268|PLUS|
+T|51.72215|4.40558||
+T|51.72741|4.41345||
+T|51.72847|4.41716||
+T|51.73114|4.41218||
+T|51.73626|4.41034|2theloo|
+W|51.79349|4.48488||

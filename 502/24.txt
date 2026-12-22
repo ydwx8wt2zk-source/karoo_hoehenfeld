@@ -1,0 +1,85 @@
+B|50.20361|4.89324|Les gourmandises du moulin|We-Sa 07:00-18:00; Su 07:00-13:00
+B|50.21521|4.82838|Kempinaire|
+B|50.22784|4.91079|Boulangerie|
+B|50.24253|4.84108||
+B|50.25716|4.91508|Boulangerie-pâtisserie Marchal|
+B|50.25747|4.91335|Boulangerie Pâtisserie Vander Cammen Dinant|
+B|50.25820|4.91414|Boulangerie|
+B|50.26011|4.91038|Boulangerie Kempinaire|Tu-Sa 07:15-18:00; Su 07:45-17:00
+B|50.26019|4.91314|Jacobs|
+B|50.26458|4.95150|Michel Defossez|
+B|50.26685|4.92832|Boulangerie Saint-Jacques|
+B|50.26827|4.90605|Allard|
+C|50.21107|4.96396|O bord de Lesse|
+C|50.21467|4.82928|Le Val Meuse|
+C|50.22178|4.98290|La Terrasse du Château|We-Su 10:30-17:00; Th,Fr off
+C|50.25520|4.92057|Le P'tit Bon Air Glacé|
+C|50.25677|4.91089|Maison Leffe|
+C|50.25868|4.91287|Taverne le Dinant|Mo-Su 10:00-22:00
+C|50.25982|4.91307|Le Bar à soupe|
+C|50.26014|4.90937|Le Monaco|
+C|50.26037|4.91232|Mamamia|
+C|50.26115|4.91156|Solbrun|
+C|50.26185|4.91076|Côté Sax|
+C|50.27066|4.90011|Le crève-coeur|
+F|50.20304|4.94460||
+F|50.20563|4.86436||
+F|50.20660|4.89172||
+F|50.21214|4.98698|Cimetière de Gendron|
+F|50.21506|4.82762|Cimetière d'Hastière-par-delà|
+F|50.22157|4.81997||
+F|50.22805|4.96551|Cimetière de Furfooz|
+F|50.23184|4.90804|Extension cimetière d'Anseremme|
+F|50.23239|4.91027|Cimetière d'Anseremme|
+F|50.23622|4.93829|Cimetière de Dréhance|
+F|50.24036|4.83952|Ancien cimetière d'Onhaye|
+F|50.24144|4.89765|Cimetière du Prieuré|
+F|50.24287|4.83164|Nouveau cimetière d'Onhaye|
+F|50.24420|4.91416|Cimetière de Neffe|
+F|50.24432|4.81843|Nouveau cimetière de Gerin|
+F|50.24531|4.81664|Ancien cimetière de Gerin|
+F|50.24734|4.98942|Cimetière de Foy-Notre-Dame|
+F|50.24959|4.88638|Cimetière de Foqueux|
+F|50.25887|4.82427|Cimetière de Weillen|
+F|50.26121|4.91551|Cimetière français|
+F|50.26186|4.98046|Cimetière de Sorinnes|
+F|50.27575|4.89511|Cimetière de Bouvignes|
+F|50.27702|4.84778|Cimetière de Sommière|
+F|50.27941|4.98744|Ancien cimetière de Thynes|
+F|50.27979|4.89651|Cimetière de Leffe|
+F|50.28107|4.97177|Cimetière de Lisogne|
+F|50.28210|4.98663|Cimetière de Thynes|
+F|50.28453|4.94641|Cimetière de Loyers|
+F|50.29666|4.94813|Cimetière d'Awagne|
+M|50.21234|4.82007|Spar|
+M|50.21508|4.83101|Les Perles Du Coin|
+M|50.22786|4.91074|Épicerie|
+M|50.23953|4.91723|Proxy Delhaize|Mo-Sa 07:00-19:00; Su 07:00-12:30
+M|50.24232|4.84021|Spar|
+M|50.24312|4.92208|Côté Vrac|Mo-Sa 08:30-18:00; Su 09:00-13:00
+M|50.25998|4.91319|Carrefour Express Dinant|07:30-19:30
+M|50.26012|4.90953|Gazaoui Marché|
+M|50.26019|4.90930|Express Shop|
+M|50.26026|4.91028|Night & Day - 05 Dinant|
+M|50.26100|4.90824|L'épicerie de la gare|
+M|50.26239|4.91013|Singh Express Shop|
+M|50.26555|4.93824|ALDI|Mo-Sa 08:30-19:00
+M|50.26557|4.93905|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00; Su,PH off
+M|50.26558|4.93752|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.26616|4.92928|Carrefour Market|Mo-Sa 08:00-19:00; Su 08:30-18:30
+M|50.26632|4.93336|bonjour|
+M|50.26799|4.90664|Delhaize|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.29534|4.94652|Epicerie des Massennes|Th-Fr 15:00-18:00; Sa 10:00-18:00
+M|50.29882|4.89137|Intermarché Super|
+T|50.21081|4.96413||
+T|50.21119|4.95565||
+T|50.21578|4.95609||
+T|50.22019|4.89411||24/7
+T|50.22682|4.91381||
+T|50.24188|4.92665||
+T|50.25620|4.91349||
+W|50.20301|4.86740||
+W|50.20317|4.99840||
+W|50.20586|4.86458||
+W|50.21136|4.95570||24/7
+W|50.22016|4.89424||

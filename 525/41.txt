@@ -1,0 +1,41 @@
+B|52.51676|8.36574|Dailys|08:00-12:00
+B|52.52179|8.26656|Bäckerei Overmeyer|Mo-Fr 05:30-13:00,14:30-18:30, Sa 05:30-13:00, Su 08:00-11:00
+B|52.52495|8.36918|Bäckerei Overmeyer|Mo-Fr 06:00-12:30,14:00-18:00; Sa 06:00-12:00; Su 07:30-11:00
+B|52.52736|8.36741|Bäckerei Macke|Mo-Fr 06:15-12:30; Mo-Fr 14:30-18:00; Sa 06:15-13:00; Su 07:00-12:00
+B|52.54391|8.27741|Heitmann|Mo-Fr 05:30-12:30, 14:30-18:00; Sa 05:30-12:00; Su 07:30-11:00
+B|52.58357|8.20647|Heitmann|Mo-Fr 05:00-18:00; Sa 05:00-12:30; Su 07:00-11:00
+B|52.59118|8.21603|Overmeyer|
+B|52.59138|8.21806|Bäckerei- Konditorei Behrens - Meyer GmbH|
+B|52.59888|8.36828|Heitmann|
+C|52.50168|8.35390|Villa am Dümmer See|
+C|52.52112|8.36284|Nadias Eiscafé|
+C|52.52235|8.36219|eisbar|
+C|52.52335|8.20022|Justus|
+C|52.53091|8.39283|Tortenschmiede|
+C|52.53694|8.20269|Café Ausblick|
+C|52.55423|8.20585|Waldcafé Schweizer Haus|
+C|52.56472|8.36541|Café Gänsestübchen|Fr 18:00+, Sa 14:30+, Su 14:00+ // "by appointment"
+C|52.57728|8.28221|Altes Posthaus|
+C|52.58211|8.34900|Café Weitblick|We-Fr 15:00-19:00; Sa,Su 11:00-19:00
+C|52.58857|8.21802||
+C|52.58863|8.21843|Bäckerei Overmeyer|Mo-Fr 05:30-18:30; Sa 05:30-13:00; Su 07:30-13:00
+C|52.58977|8.27816|Bokern's Bierbude|
+F|52.50833|8.37935||
+F|52.52144|8.26257|Friedhof Rüschendorf|
+F|52.54349|8.27918|Friedhof Osterfeine|
+F|52.58757|8.22121||
+M|52.51898|8.20043|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|52.52351|8.20032|Combi|Mo-Sa 08:00-22:00; Su,PH off
+M|52.52500|8.36917||Mo-Su 05:00-22:00
+M|52.52744|8.36732|nah und gut|Mo,Tu,Th,Fr 05:00-13:00; 14:00-18:00; We 05:00-13:00
+M|52.59130|8.21872|Aldi|Mo-Sa 07:00-20:00
+M|52.59140|8.21768|EDEKA Runnebom|Mo-Sa 07:30-20:00
+M|52.59226|8.22017|Lidl|Mo-Sa 07:00-21:00
+M|52.59282|8.21985|K+K|Mo-Sa 07:30-22:00
+M|52.59628|8.36723|Kauver Diepholz|Mo-Sa 09:00-18:00
+M|52.59726|8.36615|K+K|Mo-Sa 08:00-22:00; Su,PH off
+M|52.59873|8.36845|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+T|52.51728|8.36814||
+T|52.52076|8.36345||
+T|52.52564|8.35814||
+T|52.52896|8.31099||

@@ -1,0 +1,95 @@
+B|50.51568|8.80401|Volkmann|"Mo - Sa ab 6:00 bis ? + So 7:30 - 10:30"
+B|50.52036|8.81983|Bäckerei Röhm|
+B|50.52251|8.81855|Künkel|
+B|50.53867|8.88415|Bessinger Bäckerlädchen|Mo-Fr 05:00-18:00, Sa 05:00-12:00, Su 08:00-11:00
+B|50.54395|8.96658|Bäcker Mack|Mo-Fr 06:30-18:00; Sa 06:30-17:00; Su 07:30-17:00
+B|50.55840|8.90378||
+B|50.57747|8.81710|Bäckerei Erich Fleischer|
+B|50.59216|8.95862|Bäckerei Müller|
+B|50.59362|8.95693|Bäckerei Künkel|
+B|50.59618|8.81912|Müller|
+B|50.59678|8.83220|Bäckerei Lukasch|Mo-Fr 05:30-17:00; Sa 05:30-12:30; Su 07:00-10:30
+B|50.59857|8.83088|Bäckerei Volkmann|Mo-Fr 05:00-15:00; Sa 05:00-13:00; Su 07:30-10:30
+C|50.51885|8.81404|Café Herz-Lich|We-Su 14:30-17:00
+C|50.51928|8.82068|Wiener Altstadtcafé|
+C|50.51959|8.81948|Morandin Eiscafé|Mo 11:00-18:00; Tu-Su 11:00-20:00
+C|50.52031|8.82028|Café Göbel|Tu-Su 08:00-18:00
+C|50.54155|8.99287|Café Göbel|Tu 14:00-18:00; We-Sa 06:30-18:00; Su 07:00-18:00
+C|50.54235|8.99067|Altstadt-Cafe|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su,PH 07:00-18:00
+C|50.54263|8.99009|Café am Markt|Mo-Sa 06:00-18:00; Su 07:00-18:00
+C|50.59121|8.95982|Anjess MärchenCafé|Mo,Tu,Th-Su 09:00-18:00
+C|50.59147|8.96024|Eis-Boutique-Venezia|09:00-24:00
+C|50.59161|8.95366|Café in der Au|
+C|50.59227|8.95958|Lukasch|Mo-Fr 05:30-18:00; Sa 06:00-15:00; Su 07:30-18:00
+C|50.59645|8.80647|Kaffeemühle|
+C|50.59740|8.83220|Eis-Cafe Roberto|
+F|50.50628|8.94265|Friedhof Villingen|
+F|50.51751|8.96851|Friedhof Ruppertsburg|
+F|50.51945|8.90838|Friedhof Nonnenroth|
+F|50.52222|8.82450||
+F|50.52328|8.82343|Friedhof Lich|
+F|50.53712|8.98901|Jüdischer Friedhof|
+F|50.53728|8.93124|Friedhof Röthges|
+F|50.53859|8.88511|Friedhof Nieder-Bessingen|
+F|50.53966|8.81887|FriedWald Lich|
+F|50.54039|8.98485|Familienfriedhof Solms-Laubach|
+F|50.54063|8.90770|Friedhof Ober-Bessingen|
+F|50.54092|8.98441||
+F|50.54905|8.96013|Friedhof Wetterfeld|
+F|50.55339|8.92222|Friedhof Münster|
+F|50.56028|8.90877|Friedhof Ettingshausen|
+F|50.56774|8.96637|Friedhof Lauter|
+F|50.57688|8.84696|Friedhof Hattenrod|
+F|50.57742|8.93128|Friedhof Queckborn|
+F|50.57800|8.88672|Friedhof Harbach|
+F|50.58082|8.81851|Friedhof Burkhardsfelden|
+F|50.58863|8.96239|Alter Friedhof Grünberg|
+F|50.59166|8.85480|Friedhof Lindenstruth|
+F|50.59277|8.88290|Friedhof Saasen|
+F|50.59715|8.83543|Friedhof Reiskirchen|
+F|50.59858|8.91989|Friedhof Göbelnrod|
+F|50.59935|8.95535|Neuer Friedhof|
+M|50.50509|8.93500|tegut... Lädchen|Mo-Fr 07:00-18:30;Sa 07:00-14:00
+M|50.50615|8.83010|EDEKA|Mo-Sa 07:30-20:00
+M|50.50779|8.82788|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.51582|8.80406|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.51877|8.91123|nahkauf|
+M|50.51902|8.82417|Lidl|Mo-Sa 08:00-20:00
+M|50.52244|8.81823|REWE|Mo-Sa 07:00-21:30
+M|50.52435|8.81787|Aral|24/7
+M|50.54347|8.97739|Lidl|Mo-Sa 08:00-21:00
+M|50.54389|8.98013|Rewe Getränkemarkt|Mo-Sa 08:00-22:00
+M|50.54408|8.97703|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.54410|8.97537|Rewe|Mo-Sa 08:30-22:00
+M|50.54423|8.96600|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.55576|8.90855|Nahkauf Meinhart|Mo-Sa 07:00-20:00
+M|50.59054|8.95985|Weltladen|Mo,Tu,Th,Fr 10:00-13:00,15:00-18:00; We,Sa 10:00-13:00
+M|50.59181|8.96037|Schalotte|Mo-Th 10:00-18:00; Fr 09:00-18:00; Sa 09:00-14:00
+M|50.59206|8.95836|Rewe|Mo-Sa 06:00-22:00
+M|50.59504|8.94591|Edeka|Mo-Sa 06:00-22:00
+M|50.59549|8.94779|Lidl|Mo-Sa 07:00-21:00
+M|50.59626|8.81936|REWE|Mo-Sa 08:00-22:00
+M|50.59728|8.95923|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.59786|8.83135|Phar Markt|
+M|50.59861|8.82522|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|50.59864|8.82278|Edeka|Mo-Sa 08:00-20:00
+M|50.59868|8.82422|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+T|50.51995|8.81986||
+T|50.54614|8.98836||
+T|50.55161|8.96611||
+T|50.59070|8.98398||
+T|50.59136|8.95991||
+T|50.59226|8.95841||
+W|50.53725|8.93120||
+W|50.54035|8.98458||
+W|50.54080|8.98527||
+W|50.54098|8.98418||
+W|50.55340|8.92170||
+W|50.56784|8.96667||
+W|50.57679|8.84738||
+W|50.57781|8.88724||
+W|50.57807|8.88631||
+W|50.59191|8.85457||
+W|50.59267|8.88358||
+W|50.59288|8.88275||
+W|50.59865|8.92036||

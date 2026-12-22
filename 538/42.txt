@@ -1,0 +1,12 @@
+B|53.85928|8.59170|Bäckerei & Konditorei Itjen|Mar 01-Oct 31: Mo-Su 07:00-18:00
+B|53.86223|8.59874|Bäckerei & Konditorei Itjen|Mar-Nov: Mo-Su 07:00-10:00
+C|53.83619|8.58353|Melkhus Biolandhof Fischer|Th-Su 11:00-17:00
+C|53.85924|8.59178|Strand-Cafe Itjen|Mo-Su 07:00-18:00
+C|53.85926|8.59156|Itjens Eisbude|Mo-Su 07:00-18:00
+C|53.85928|8.59211|Gelateria Italia|
+C|53.86274|8.59549|Strandstuuv|Tu-Su,PH 08:00-17:00
+M|53.85945|8.59136|Küstenshop-Schriefer|Mo-Su 09:00-18:00
+M|53.86280|8.59559|Strandbazar Schaefer|Mo-Su 08:30-17:30
+T|53.85655|8.58833||
+T|53.85876|8.59135|Campingplatz Wernerwald|Apr-May: 08:00-20:00; Jun-Aug: 08:00-22:00; Sep-Oct: 08:00-20:00; Oct-Mar: 08:00-sunset
+T|53.86323|8.59636|Rettungsstation Sahlenburg|Apr-May: 08:00-20:00; Jun-Aug: 08:00-22:00; Sep-Oct: 08:00-20:00

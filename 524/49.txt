@@ -1,0 +1,114 @@
+B|52.40165|9.80299|Behnecke|Mo-Fr 06:00-18:00; Sa 06:30-12:00; Su off
+B|52.40297|9.80013|Pieper|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-13:00
+B|52.40805|9.80047|Langrehr|Mo-Fr 06:30-19:00; Sa 06:30-19:00; Su 08:00-11:00
+B|52.40844|9.80742|Steinecke|Mo-Fr 07:00-18:00; Sa 07:00-13:00
+B|52.40921|9.98779|Muca Backmanufaktur|Mo 06:00-13:00; Tu-Fr 00:00-17:00; Sa 07:00-13:00; Su 07:00-11:00
+B|52.40967|9.80133|Backen & Mehr|Mo-Sa 07:00-22:00
+B|52.41079|9.81183|Bäckerei Heiser|Mo-Fr 06:00-16:00; Sa 07:00-12:00; Su 08:00-11:00
+B|52.41418|9.82399|Backstube Jasiek|Mo-Fr 07:00-16:00; Sa 07:00-15:00; Su 08:00-11:00
+B|52.41697|9.80416|Zucker, Zimt & Liebe|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-12:00
+B|52.42308|9.83375|Heide Bäckerei Meyer|Mo-Sa 08:00-18:00; Su off
+B|52.42502|9.83228|Teig-Brücke|Mo-Sa 07:30-18:00; PH off
+B|52.42506|9.84185|Langrehr|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su 08:00-11:00
+B|52.43097|9.85301|Bäckerei Bertermann|Mo-Sa 07:00-19:00; Su 08:00-11:00
+B|52.43198|9.80147|Brot Henke|Mo-Fr 05:30-18:00; Sa 05:30-13:00; Su 08:00-17:00
+B|52.43519|9.85127|Jasiek|Mo-Fr 06:00-18:00; Sa 06:00-16:00; Su 08:00-12:00
+B|52.44095|9.87932|Bäcker Gaues|
+B|52.44536|9.90326|Steinecke|
+B|52.44745|9.98871|Hanisch|
+B|52.45018|9.98895|Cafe Engelke|Mo-Fr 07:00-18:00, Sa 07:00-13:00, Su 08:00-11:00
+B|52.45622|9.80148|Bäckerei Rathmann|Mo-Fr 06:00-18:00; Sa,Su 06:00-12:00
+B|52.45896|9.99047|KaffeeZeit|Mo - Sa 07:00-20:00
+B|52.45997|9.99269|Steinecke Brotmeisterei|
+B|52.47410|9.85624|Bertermann|
+B|52.48530|9.85781|KaffeeZeit Bäckeristo|
+B|52.49178|9.85893|Vatter|Mo-Fr 06:30-17:00; Sa 06:30-13:00; Su 06:30-16:00
+B|52.49209|9.85422|Café Engelke|
+B|52.49211|9.85732|Heide-Bäckerei Meyer|
+B|52.49395|9.85929|Backgeschwister|Mo-Fr 07:00-18:00; Sa 07:00-13:00; Su 08:00-12:00
+B|52.49421|9.85996|Steinecke|
+B|52.49444|9.84887|Schäfer's|
+C|52.40016|9.82242|Solini Eiskaffee|Mo-Su 08:30-21:00
+C|52.40665|9.80036|Marmolada|
+C|52.41271|9.82813|Bistro Sisters|Mo-Su 10:00-19:00
+C|52.41926|9.83248|Bistro Vital|
+C|52.42602|9.83033|Amorroma|
+C|52.43158|9.85060|Kramer's Eiscafe|
+C|52.44173|9.89077|Kirchhorster Kaffeestuben|Tu-Su 09:30-17:30
+C|52.44397|9.97899|Hannoversche Kaffeemanufaktur|Sa 08:30-15:00
+C|52.45373|9.85632|Gaststätte Lohner Seestern|
+C|52.45900|9.99078|Eis Cafe Dal Cin|Mo-Sa 09:30-20:00; Su 12:00-18:00
+C|52.49219|9.85678|Eiscafe Venecia|
+C|52.49254|9.85760|das Malcafé|We-Fr 14:00-18:30; Sa 10:00-17:00; Su-Tu off
+C|52.49271|9.85972||
+C|52.49324|9.85653|Café Grißmans|
+C|52.49895|9.94060|Kastens Café|
+F|52.40092|9.85625|Waldfriedhof Misburg|Mar 15-Oct 31: Mo-Su,PH 08:00-20:00, Nov 01-Mar 14: Mo-Su,PH 09:00-17:00
+F|52.40745|9.98816|Friedhof Steinwedel|
+F|52.41108|9.82235|Tierfriedhof Hannover|
+F|52.41214|9.83526|Friedhof der Liberalen Jüdischen Gemeinde Hannover|
+F|52.41268|9.82980|Stadtfriedhof Lahe|Mar 15-Oct 31 08:00-20:00; Nov 01-Mar 14 09:00-17:00
+F|52.42137|9.98120|Friedhof Röddensen|
+F|52.42396|9.80303|Stadtfriedhof Bothfeld|
+F|52.42511|9.96032|Friedhof Kolshorn|
+F|52.43277|9.85306|Alter Friedhof Altwarmbüchen|
+F|52.43306|9.86037|Neuer Friedhof Altwarmbüchen|
+F|52.43823|9.81036|Stadtfriedhof Isernhagen Süd|
+F|52.44059|9.95246|Friedhof Beinhorn|
+F|52.44085|9.93989|Friedhof Albrecht|
+F|52.44216|9.97213||
+F|52.44289|9.97163|Friedhof Heeßel|
+F|52.44387|9.89852|Friedhof Kirchhorst|
+F|52.44502|9.89912||
+F|52.45996|9.82102|Friedhof Isernhagen K.B.|
+F|52.46248|9.87533||
+F|52.46672|9.98446|Friedhof Schillerslage|
+F|52.46760|9.89484|Friedhof Neuwarmbüchen|
+F|52.47810|9.92849|Friedhof Oldhorst|
+F|52.49177|9.85554||
+F|52.49311|9.86252||
+F|52.49660|9.94925|Friedhof Engensen|
+F|52.49720|9.91123||
+M|52.40001|9.82720|Penny|Mo-Sa 07:00-21:00
+M|52.40951|9.80064|Aldi|Mo-Sa 07:00-21:00
+M|52.40962|9.80113|EDEKA Center Wucherpfennig|Mo-Sa 07:00-22:00
+M|52.41056|9.80037|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|52.41415|9.82403|Norma|Mo-Sa 07:00-20:00
+M|52.42417|9.83410|Kaufland|Mo-Sa 08:00-22:00
+M|52.42509|9.84268|Aldi|Mo-Sa 07:00-21:00
+M|52.42617|9.82711|Phung Asia Shop|Mo-Fr 09:00-18:00, Sa 09:00-17:00
+M|52.42749|9.83867|Dilonzo|
+M|52.42968|9.80172|Lidl|Mo-Sa 07:00-21:00
+M|52.43098|9.85290|Rewe|Mo-Sa 07:00-21:00
+M|52.43135|9.85207|Penny|Mo-Sa 07:00-21:00
+M|52.44548|9.90342|EDEKA|Mo-Sa 07:00-21:00
+M|52.44754|9.98851|Penny Markt|Mo-Sa 07:30-20:00
+M|52.45588|9.99492|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.45600|9.80033|nah & gut Schimski|
+M|52.45927|9.99037|E-Center|Mo-Sa 07:00-21:00
+M|52.47400|9.85645|Rewe|Mo-Sa 07:00-22:00
+M|52.48509|9.85753|EDEKA-Center|
+M|52.48740|9.85879|Shell|
+M|52.49075|9.85906|Denns BioMarkt|Mo-Fr 09:00-20:00; Sa 09:00-18:00
+M|52.49114|9.84408|Aldi|Mo-Sa 08:00-21:00; PH off
+M|52.49205|9.85810|Penny|
+M|52.49434|9.84880|Edeka|Mo-Sa 07:00-20:00
+M|52.49436|9.85968|Rewe|Mo-Sa 07:00-22:00; PH off
+T|52.40341|9.87571||
+T|52.40590|9.80028||
+T|52.41026|9.89792||
+T|52.41314|9.82883||
+T|52.42244|9.83564||
+T|52.42309|9.84934||
+T|52.42369|9.83427||
+T|52.42428|9.80342||
+T|52.42489|9.83250||
+T|52.42621|9.82999||
+T|52.42646|9.81982||
+T|52.42658|9.82374||24/7
+T|52.42677|9.85822||
+T|52.43658|9.88718||
+T|52.45902|9.99038||
+T|52.49419|9.86086||
+W|52.41316|9.81289||
+W|52.49417|9.86088||

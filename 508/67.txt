@@ -1,0 +1,33 @@
+B|50.80121|13.53924|Bäckerei Schmieder|Mo 06:00-13:00; Tu-Fr 06:00-17:30; Sa 06:30-11:00; Su,PH off
+B|50.80692|13.41286|Bäckerei Schmieder|Mo 06:30-13:00; Tu-Fr 06:30-18:00; Sa 06:30-12:00; Su,PH off
+B|50.80939|13.40776|Griesbach GbR|
+B|50.81887|13.48945|Bäckerei Griesbach|
+B|50.82955|13.56042|Bäckerei Schmieder|Tu,Fr 07:30-12:00,14:30-17:30; We,Th 07:30-12:00; Sa 06:30-10:00; Mo,Su,PH off
+B|50.84093|13.40290|Bäckerei Möbius|Mo-Fr 08:00-19:30; Sa 07:00-14:00; Su 07:00-10:00
+B|50.84345|13.40886|Bäckerei Mario + Maik Griesbach|
+B|50.87080|13.40283|Bäckerei Griesbach|Mo-Fr 06:00-18:30; Sa 06:00-12:00
+B|50.87158|13.52724|Bäckerei Selbmann|Mo-Fr 08:00-19:00; Sa 07:00-18:00; Su,PH off
+B|50.87304|13.52651|Bäckerei & Konditorei Sauer|Mo 06:00-09:00; Tu-Fr 06:00-17:00; Sa 06:00-10:00; Su,PH off
+B|50.89787|13.43411|Bäckerei & Konditorei Sauer|Mo-Fr 07:00-18:00; Sa 07:00-12:00; Su,PH off
+C|50.80243|13.53734|Cafe am Markt|Th-Su 13:00-17:00
+C|50.80905|13.40761|Cafe Flora|Mo-Th 11:00-18:00; Fr-Su 11:00-21:00
+C|50.81191|13.44879|Talsperrencafé "Zum Singenden Erzgebirgswirt"|Sa,Su 13:30-17:30
+F|50.80442|13.54206|Friedhof der Ev.-Luth. Kirchengemeinde Frauenstein|sunrise-sunset
+F|50.80595|13.42033||
+F|50.82317|13.49104||
+F|50.82923|13.55865||
+F|50.84181|13.40868|Friedhof Lichtenberg|
+F|50.87169|13.52495||
+F|50.87528|13.45279||
+F|50.89926|13.43605||
+M|50.80366|13.52873|Penny|Mo-Sa 08:00-20:00
+M|50.80693|13.41250|PENNY|Mo-Sa 07:00-20:00; Su,PH off
+M|50.84085|13.40279|Edeka Müller|Mo-Fr 08:00-19:00; Sa 07:00-14:00
+M|50.85762|13.47438|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.87075|13.40294|Nahkauf|Mo-Sa 07:00-20:00
+M|50.87143|13.52734|Edeka|Mo-Fr 08:00-19:00; Sa 07:00-18:00; Su,PH off
+M|50.89785|13.43386|Edeka|Mo-Fr 07:00-19:00; Sa 07:00-14:00; Su,PH off
+T|50.80281|13.53841||
+T|50.83824|13.44298||
+T|50.83956|13.44433||
+W|50.86994|13.40095||

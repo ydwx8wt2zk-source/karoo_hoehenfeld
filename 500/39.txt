@@ -1,0 +1,26 @@
+B|50.00437|7.95466|Backstube Faust|Mo-Sa 06:15-13:00, Mo,Tu,Th,Fr 15:00-18:00, Su 08:00-11:00
+B|50.00451|7.98097|Bäckerei Faust|
+B|50.05288|7.81108|Backhaus Laquai|Mo-Sa 07:30-20:00
+C|50.00331|7.98114|Caffeehaus Moser|
+C|50.04416|7.80337|Backhaus Laquai|Mo-Fr 06:00-18:00; Sa 06:00-12:30; Su 14:10-17:00
+F|50.00090|7.90186||
+F|50.00111|7.98056|Friedhof Johannisberg|
+F|50.00305|7.85585|Friedhof Trechtingshausen|
+F|50.01123|7.94872|Friedhof Geisenheim (Kloster Marienthal)|
+F|50.03194|7.80224|Friedhof Niederheimbach|
+F|50.03407|7.94798|Friedhof Stephanshausen|
+F|50.04374|7.80642||
+F|50.04406|7.80685|Friedhof Lorch|
+F|50.05454|7.89250|Friedhof Presberg|
+F|50.08170|7.82065|Friedhof Sauerthal|
+F|50.08339|7.81645||
+M|50.03378|7.80784|Dorflädchen Allerlei|Mo-Fr 07:00-11:00,15:00-18:00; Sa 07:00-11:00
+M|50.05274|7.81139|REWE Marcel Lebensky|Mo-Sa 08:00-21:30; PH off
+T|50.00626|7.85315||
+T|50.01105|7.94619||
+T|50.01304|7.99501||
+T|50.04347|7.80252||
+T|50.04434|7.80404||Mo-Su 09:00-17:00
+W|50.00321|7.85545||
+W|50.01090|7.94662||
+W|50.06178|7.85380|Daubenauer Säuerling|

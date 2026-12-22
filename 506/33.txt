@@ -1,0 +1,185 @@
+B|50.61312|6.64868|Bäckerei Quasten|Mo-Fr 06:00-18:30; Sa 06:00-18:00; Su 07:00-17:30
+B|50.61358|6.63122|Museumsbäckerei Möhrer|
+B|50.61846|6.65447|Die Lohner's|Mo-Fr 07:00-19:00; Sa 07:00-18:00; Su 08:00-18:00
+B|50.61861|6.65671|Bäckerei Milz|Mo-Sa 07:00-21:00; Su 08:00-12:00
+B|50.62009|6.70578|Burgbäckerei zu Satzvey|
+B|50.63583|6.69744|Lennartz|Mo-Fr 06:00-18:30; Sa 06:00-14:00; Su 07:00-16:30; PH 07:00-16:30
+B|50.63606|6.61257|Bäckerei Konditorei Habrich|Tu-Fr 06:30-18:00; Sa 06:30-13:00; Su,PH 08:00-17:30
+B|50.65114|6.78417|Die Lohner's|Mo-Fr 07:00-21:00; Sa 07:00-21:00; Su 08:00-18:00
+B|50.65222|6.79227|StadtBROTBäcker Rott|Mo-Sa 07:00-20:00
+B|50.65424|6.77075|Die Lohner’s|Mo-Sa 08:00-21:00; Su off
+B|50.65850|6.77647|Rüya Market Bäckerei & Kiosk|Mo,Tu,Th-Su 05:00-21:00; We off
+B|50.65900|6.78191|Bäckerei Konditorei Lennartz|Mo-Fr 06:00-18:30; Sa 06:00-13:00; Su 07:00-11:00
+B|50.65913|6.78981|Ewaliss Torten, Törtchen & Pralinen|
+B|50.65922|6.79060|Bäckerei Konditorei Voigt|Mo-Sa 07:00-20:00
+B|50.65968|6.79065|Merzenich|Mo-Fr 07:00-19:00; Sa 07:00-18:00; Su 07:00-14:00
+B|50.65978|6.79094|BackWerk|Mo-Fr 06:00-19:00; Sa 06:00-18:00; Su 07:00-13:00
+B|50.66006|6.78721|Balkan Bäckerei & Grill Liana|Mo-Sa 06:00-21:00; Su 08:00-20:00
+B|50.66336|6.78426|Bäckerei Kaminiarz|
+B|50.66452|6.77332|Bäckerei Schneider|Mo-Fr 06:00-18:30; Sa 06:00-16:00; Su 07:00-12:00
+B|50.66732|6.78826|Klein’s Backstube|Mo-Sa 07:00-20:00
+B|50.67231|6.78883|Bäckerei Halbekann|Tu-Sa 06:00-12:00; Su 07:30-11:00; Mo off
+B|50.68625|6.64318|Bäckerei Wallraff|Th-Fr 07:30-12:00,15:00-18:30
+B|50.68679|6.65320|Rodert's Brot|Mo-Sa 06:00-20:00, Su 06:00-12:00
+B|50.69139|6.64832|Kaminiarz Filiale Zülpich|Mo-Fr 06:30-18:30; Sa 06:00-13:00
+B|50.69790|6.71144|Mühlenbäckerei|"Kein eigener Verkauf. Erzeugnisse werden im Hofladen verkauft."
+B|50.69933|6.66142|Klein's Backstube|
+C|50.60114|6.63388|Bistro im Mühlenpark|easter-Oct: Tu-Su 12:00-18:00
+C|50.60411|6.66805|Café Hortensia|We-Su 14:00-18:00
+C|50.60888|6.74587|Mastro|Tu-Su,PH 14:00-19:00
+C|50.61120|6.77204|Cafe Maria Rast|Su 14:00-17:00
+C|50.61337|6.64913|Eiscafé Constantin|
+C|50.62449|6.61964|Bauerncafé Zur Zehntscheune|Fr,Sa,Su,PH 08:30-17:00
+C|50.63076|6.68375|LifeStyle Café|
+C|50.63138|6.68146|Bistro „Saunagarten“|
+C|50.63600|6.61253|Cafe Habrich|Tu-Fr 06:30-18:00; Sa 06:30-13:00; Su,PH 08:00-17:30
+C|50.64241|6.69834||
+C|50.64254|6.79295|Bistro Marien-Hospital Euskirchen|Dec-Mar: Mo-Th 09:00-16:30; Fr 09:00-13:00; May-Sep: Mo-Th 09:00-17:00; Sa,Su 13:00-17:00
+C|50.64282|6.69815||
+C|50.65279|6.76200|Café Amann|Mo-Th 09:00-17:00; Su 10:00-17:00; Fr,Sa off
+C|50.65716|6.78697|CAFESITO|Mo-Fr 08:00-17:30; Sa 09:00-16:00
+C|50.65757|6.77456|Shisha Habibi Lounge|Mo-Th 18:00-24:00, Fr-Sa 18:00-02:00, Su 18:00-24:00
+C|50.65814|6.77551|Kalt & Süss|Feb-Mar 12:00-22:00; Apr-Aug 11:00-22:30; Sep-Nov: 12:00-22:00
+C|50.65895|6.79157|Café Kramer|Mo-Fr 10:00-17:00; Sa 10:00-16:00; Su 12:00-17:00
+C|50.65911|6.78895|Caffè Bar Balance im Kulturhof|Mo off; Tu-Fr 08:30-18:00; Sa,Su 09:00-18:00
+C|50.65936|6.79102|Eiscafe La Perla|Mo-Sa 08:30-20:30; Su 11:30-19:30
+C|50.65948|6.78087|Café Henry|Tu 10:00-16:30; We,Th 10:00-15:00
+C|50.65962|6.64764|Eifeler Antikhaus Café|We-Sa 13:00-18:00; Su 10:00-18:00
+C|50.65996|6.78357|Café Kontesa|
+C|50.66004|6.79072|Eismanufaktur Solo Qui|Mo-Sa 10:00-21:00; Su 12:00-21:00
+C|50.66013|6.78734|Casa Café & Mode|Mo-Sa 10:00-18:00; Su off
+C|50.66035|6.78639|Lala Bistro · Bar · Café|24/7
+C|50.66045|6.78835|Eiscafé La Luna Euskirchen|
+C|50.66060|6.78823|Oksana's Cafétreff|Mo-Sa 09:00-18:00; Su off
+C|50.66089|6.78726|Eiscafé Rosetti - Zweitstandort|Mo-Su 09:00-21:00
+C|50.66095|6.79992|Eisdiele „Roncalettis Kalt & Süß“|
+C|50.66100|6.78888|Café Berlin|Mo-Fr 08:00-18:00; Sa 08:00-17:00; Su 09:00-17:00
+C|50.66101|6.78705|Eiscafé Rosetti|Mo-Su 09:00-21:00
+C|50.66104|6.78931|Café Paris|Mo-Sa 09:00-19:00; Su 09:00-18:00
+C|50.66141|6.78683|Le Journal Café|Mo-Su 09:00-18:00
+C|50.66152|6.78745|Café-Restaurant Alter Markt|Mo-Sa 08:30-18:00; Su 09:30-18:00
+C|50.66153|6.79056|Shisha-Bar Aladin Lounge|Su-Th 16:00-24:00, Fr-Sa 16:00-03:00
+C|50.66162|6.78722|Palace Café Euskirchen|Mo-Su 08:00-21:00
+C|50.66214|6.78653|Café Wohnzimmer|Sa,Su 09:00-13:00
+C|50.66947|6.77414|Café Paradies|Feb-Oct: 14:00-16:30 "jeder 1. Sonntag im Monat"; Nov: 12:00-16:00 "Totensonntag"
+C|50.68683|6.65317|Cafe Roderts|
+C|50.68802|6.65351|Solo Qui|Mo-Su 12:00-19:00
+C|50.69095|6.64860|Fair Café|Mo-Fr 10:00-18:00, Sa 10:00-13:00
+C|50.69120|6.64987|Café Zöllech|Mo-Su 09:00-18:00
+C|50.69129|6.64849|Café KinART|We-Su 09:00-18:00
+C|50.69276|6.65122|Eiscafe Ciprian|Mo-Tu 11:00-20:00, Th-Su 11:00-20:00
+F|50.60080|6.79904|Friedhof Arloff-Kirspenich|
+F|50.60342|6.61443||
+F|50.60422|6.74778|Friedhof Antweiler|
+F|50.60552|6.71330||
+F|50.60721|6.64432|Jüdischer Friedhof|
+F|50.60857|6.72162|Kirchhof Lessenich|
+F|50.60988|6.62917||
+F|50.61192|6.77109||
+F|50.61195|6.79097|Friedhof Kreuzweingarten|
+F|50.61361|6.77557||
+F|50.61637|6.64922||
+F|50.62014|6.70497||
+F|50.62412|6.61738||
+F|50.62923|6.77880|Friedhof Billig|
+F|50.63394|6.69731||
+F|50.64156|6.64394|Friedhof Schwerfen|
+F|50.65075|6.75123||
+F|50.65108|6.73321|Friedhof Wißkirchen|
+F|50.65338|6.75104||
+F|50.65664|6.69590||
+F|50.65809|6.64895||
+F|50.65894|6.65057|Jüdischer Friedhof Sinzenich|
+F|50.66625|6.74021||
+F|50.66668|6.73875|Friedhof Elsig|
+F|50.66800|6.63383||
+F|50.66825|6.77497|Ehrenfriedhof|
+F|50.66954|6.71998||
+F|50.66961|6.77664|Friedhof Euskirchen|
+F|50.67085|6.66727||
+F|50.67109|6.77139|Jüdischer Friedhof Frauenberger Straße|
+F|50.67467|6.69238||
+F|50.67576|6.61915||
+F|50.68080|6.73266|ehemaliger Jüdischer Friedhof|
+F|50.68245|6.64574||
+F|50.68321|6.64655|Friedhof Kloster Marienborn|
+F|50.68672|6.64352||
+F|50.68735|6.74082|Friedhof Frauenberg|
+F|50.68790|6.60736|Alter Friedhof|
+F|50.68821|6.60742||
+F|50.68939|6.68566|Alter Friedhof|
+F|50.69526|6.69018||
+F|50.69584|6.65217||
+F|50.69980|6.70741|Friedhof Oberelvenich|
+M|50.61267|6.63122|Haus aus Großholbach|
+M|50.61733|6.65094|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.61783|6.65498|Lidl|Mo-Sa 07:00-21:00; Su off; PH off
+M|50.61808|6.65199|Aral|Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 08:00-21:00
+M|50.61808|6.65644|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|50.61851|6.65615|Rewe Familie Grass|Mo-Sa 08:00-22:00; Su off; PH off
+M|50.61894|6.65149|Enilive Shop|24/7
+M|50.63575|6.69745|Landmarkt|
+M|50.65084|6.78453|EDEKA Axt|Mo-Sa 08:00-21:00; Su,PH off
+M|50.65357|6.79960|Lidl|
+M|50.65379|6.77093|ALDI Süd|Mo-Sa 08:00-20:00
+M|50.65396|6.77044|HIT|Mo-Sa 08:00-21:00
+M|50.65431|6.79626|ALDI Süd|Mo-Sa 08:00-21:00; Su off
+M|50.65437|6.79705|Mix Markt|Mo-Fr 09:00-19:00; Sa 08:00-17:00; Su,PH off
+M|50.65804|6.78828|Market Abo Ahmad|Mo-Sa 08:00-20:00; Su off
+M|50.65884|6.79059|REWE Schäfer|Mo-Sa 07:00-20:00
+M|50.65947|6.78137|PENNY Markt Euskirchen City|Mo-Sa 07:00-22:00
+M|50.66449|6.77342|Netto Marken-Discount|Mo-Sa 07:00-22:00; Su off
+M|50.66551|6.77937|Rumag Energy|Mo-Fr 06:00-22:00; Sa 07:00-22:00; Su,PH 08:00-22:00
+M|50.66648|6.78398|Polonia Market Euskirchen|Mo-Fr 09:00-20:00; Sa 08:00-18:00
+M|50.66724|6.78804|REWE Craemer|Mo-Sa 07:00-22:00
+M|50.66797|6.78738|PENNY Markt Jülicher Ring|"bis Herbst 2023 wegen Renovierung geschlossen"
+M|50.67023|6.77276|REWE To Go|Mo-Su 05:00-22:00
+M|50.67041|6.77394|Lidl|Mo-Sa 07:00-21:00
+M|50.68660|6.65352|Aldi Süd|Mo-Sa 07:00-20:00; Su, PH off
+M|50.68671|6.65294|Edeka|Mo-Sa 07:00-21:00; Su,PH off
+M|50.69340|6.64818|Norma|Mo-Sa 08:00-20:00
+M|50.69710|6.65827|Lidl|Mo-Sa 07:00-21:00
+M|50.69841|6.66070|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.69936|6.66190|Rewe|Mo-Sa 07:00-22:00
+T|50.60027|6.63325||
+T|50.60121|6.63390||
+T|50.60573|6.63763||
+T|50.60751|6.63041||
+T|50.60773|6.66742||24/7
+T|50.60773|6.71125||
+T|50.60844|6.70976||
+T|50.60874|6.62701||
+T|50.60887|6.66054||
+T|50.61231|6.67702||
+T|50.61232|6.64855||
+T|50.61274|6.67675||
+T|50.61813|6.68211||
+T|50.62027|6.70600||
+T|50.64254|6.69841||
+T|50.64873|6.67013||
+T|50.65368|6.77765||
+T|50.65567|6.66266||
+T|50.65817|6.79275||24/7
+T|50.65903|6.78903||Tu-Fr 11:00-18:00; Sa,Su 11:00-15:00
+T|50.65969|6.78598||
+T|50.66001|6.78917||
+T|50.66012|6.79081||
+T|50.66013|6.78996||
+T|50.66085|6.79699||Mo,We,Fr 08:30-12:30; Tu,Th 08:30-16:30
+T|50.66100|6.78702||
+T|50.66103|6.78885||
+T|50.66125|6.78618||Mo-Th 08:30-16:30; Fr 08:30-12:30
+T|50.66148|6.79009||Mo-Sa 10:00-19:00
+T|50.66161|6.78732||
+T|50.66204|6.78993||
+T|50.66284|6.78455||24/7
+T|50.67156|6.79644||
+T|50.67967|6.65746|Seebad Toiletten / Umkleidekabine|
+T|50.68045|6.65559||
+T|50.69628|6.64575||
+W|50.61980|6.66739|St. Agatha|
+W|50.64125|6.64350||
+W|50.64158|6.64397||
+W|50.66020|6.79012||
+W|50.66077|6.78892||
+W|50.67476|6.69263||

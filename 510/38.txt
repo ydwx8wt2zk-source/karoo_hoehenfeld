@@ -1,0 +1,61 @@
+B|51.01682|7.63807|Hesse|
+B|51.01755|7.64918||
+B|51.01940|7.64396|Bäckerei Kocak|
+B|51.02010|7.65468|Sultan Bäckerei|
+B|51.02036|7.64646|NUR Bäckerei|
+B|51.02052|7.65184|Bäckerei und Café Gießelmann|
+B|51.02060|7.65332|Bürgers Backstube|Mo-Fr 06:00-18:00; Sa 06:00-12:00
+B|51.02361|7.77680|Bäckerei Hesse|
+B|51.02414|7.77749|Bäckerei Wilhelm Voßhagen|
+B|51.02481|7.65388|Bürger‘s Backstube|
+B|51.02790|7.77129|Landbäckerei Sommer|Mo-Sa 07:00-20:00;Su 07:30-11:00
+B|51.02884|7.68903|Bäckerei Gießelmann|
+B|51.03336|7.64153|Schorre|Mo-Su 06:30-12:30, Su-Fr 15:00-18:00
+C|51.00915|7.62700|Café Gießelmann|
+C|51.01106|7.62987|Malibu|
+C|51.02026|7.65271|Hugo's Bistro Café|
+C|51.02038|7.64587|Crépes House|
+C|51.02052|7.65196|Café Gießelmann|
+C|51.02067|7.65399|La Due Amici|
+C|51.02096|7.65608|Eiscafé Giovanni|
+C|51.02159|7.65008|Altstadtcafé|
+C|51.02402|7.77753|Eiscafe San Remo|
+C|51.02554|7.61543|Bäckerei Schorre|
+C|51.02598|7.65586|New Metropol|
+C|51.05281|7.62587|Café im Dorf|We-Su 07:30-17:00
+F|51.00814|7.63265||
+F|51.00954|7.61673|Friedhof Derschlag|
+F|51.01441|7.64438|Friedhof Bergneustadt|
+F|51.02077|7.68221|Evangelischer Friedhof Kreuzkirche Wiedenest|
+F|51.02451|7.72919||
+F|51.02542|7.78141|Alter Friedhof|
+F|51.02559|7.78041|Neuer Friedhof|
+F|51.05719|7.72513||
+F|51.06090|7.66138||
+F|51.06738|7.78551||
+F|51.08651|7.78598||
+M|51.00689|7.62430|Suvari Markt|Mo-Fr 08:00-19:00; Sa 08:00-18:00
+M|51.01064|7.63078|Aldi|Mo-Sa 07:00-21:00
+M|51.01108|7.63157|Lidl|Mo-Sa 07:00-21:00
+M|51.01673|7.63766|Edeka|
+M|51.01763|7.62417|Fliesenhaus Oberberg|
+M|51.01819|7.64551|REWE|
+M|51.01949|7.65378|Penny Markt|
+M|51.02016|7.65461|Nisa Supermarket|
+M|51.02029|7.64507||
+M|51.02036|7.64926|Aldi|Mo-Sa 07:00-21:00
+M|51.02153|7.77174|Dornseifers Frischemarkt|Mo-Sa 07:00-20:00; Su, PH off
+M|51.02161|7.77646|Greek Market Drolshagen|Mo-Fr 09:00-18:00; Sa 09:00-16:00; PH off
+M|51.02203|7.66108|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.02377|7.60004|EDEKA|
+M|51.02770|7.77142|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.02823|7.68825|Landleben|
+M|51.02829|7.76980|Lidl|Mo-Sa 07:00-21:00; PH off
+M|51.02869|7.68904|Frischemarkt Siepermann|Mo-Fr 07:00-19:00; Sa 07:00-14:00
+M|51.03194|7.76670|Aldi|Mo-Sa 07:00-21:00
+M|51.03335|7.64188|Frischemarkt Hackenberg|Mo-Sa 07:00-19:00
+T|51.04210|7.69970||
+T|51.05093|7.62603||
+T|51.07395|7.69696||
+T|51.07889|7.69648||
+W|51.02526|7.78093||

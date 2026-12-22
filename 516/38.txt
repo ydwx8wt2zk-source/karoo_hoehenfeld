@@ -1,0 +1,184 @@
+B|51.60754|7.61850|Landbäckerei Braune|Mo-Fr 05:30-17:00; Sa 06:00-13:00; Su 07:30-12:00
+B|51.61057|7.61761|Landbäckerei Braune|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su 07:30-12:00
+B|51.61447|7.63027|Erdemli Bäckerei|
+B|51.61572|7.63136|Bäckerei Braune|Mo-Fr 05:30-18:00; Sa 06:30-13:00; Su 07:00-12:00
+B|51.61697|7.65624|Bäckerei Braune|Mo-Fr 06:00-18:00; Sa 06:30-13:00; Su 08:00-11:00
+B|51.61879|7.66046|Malzers|Mo-Fr 06:00-19:00; Sa 06:00-18:00; Su 07:30-17:00; PH 07:30-17:00
+B|51.62063|7.63903|Westermann|Mo-Sa 07:00-18:00; Su off
+B|51.62097|7.65928|Star Bäckerei|
+B|51.62158|7.64856|Kathi's|Mo-Sa 06:00-18:00; Su 07:00-18:00
+B|51.63780|7.78045|Emptings Bäckerei|Mo-Fr 05:30-14:00; Sa 06:00-12:30; Su 07:30-11:00
+B|51.64177|7.78378|Dördelmann|Mo-Sa 07:00-19:00; Su 08:00-11:00
+B|51.64464|7.75454|Geiping|
+B|51.64612|7.75712|Essmanns|
+B|51.64632|7.66193|Holtmann|Mo-Sa 07:00-13:00; Su 08:00-12:00
+B|51.64758|7.76144|Ferad's Backstube|
+B|51.64800|7.76130|Bäckerei Heuel|
+B|51.65326|7.79966|Bäckerei Dördelmann|Mo-Fr 06:00-18:00; Sa 06:00-12:00; Su 08:00-11:00
+B|51.65448|7.62713|Bäckerei Kanne|Mo-Fr 06:30-18:30; Sa 06:30-17:00; Su 06:30-15:30
+B|51.65878|7.62958|Bäckerei Braune|Mo-Fr 05:30-18:00; Sa 06:00-13:00; Su 08:00-12:00
+B|51.66000|7.74085|Ufuk-Bäckerei|Mo-Sa 05:30-19:00; Su 07:00-17:00; PH 07:00-17:00
+B|51.66137|7.63267|Landbäckerei Braune|Mo-Sa 07:00-19:00; Su,PH off
+B|51.66144|7.74237|Geiping|Mo-Sa 07:00-20:00; Su 08:00-16:00
+B|51.66207|7.74168|Hosselmann|
+B|51.66284|7.63625|Bäckerei, Konditorei und Café Telgmann|Tu-Sa 07:30-13:30; Su 08:00-12:00; Mo off
+B|51.66366|7.64585|Hosselmann|Mo-Sa 07:00-20:00; Su 08:00-11:00
+B|51.66375|7.64149|Baker Boys|Mo-Fr 05:00-13:30; Sa 06:00-13:00; Su,PH off
+B|51.66390|7.62606|Bäckerei & Konditorei Telgmann|Tu-Fr 05:30-15:00; Sa 06:00-13:00; Su 07:00-11:00; Mo off
+B|51.66502|7.78455|Hosselmann|
+B|51.66822|7.77330|SB Bäckerei|Mo-Fr 05:00-14:00; Sa 06:00-14:00; Su 07:00-12:00
+B|51.66963|7.62503|Landbäckerei Braune|Mo-Fr 06:00-19:00; Sa 06:00-15:00; Su 07:30-11:00
+B|51.66965|7.78508|Hosselmann|Mo-Sa 07:00-19:00; Su 07:00-11:00
+B|51.66997|7.79706|Emily's Backstube|Mo-Fr 06:00-14:00; Su 08:00-14:00
+B|51.67065|7.79851|Brotzentrale Balkes|Mo-Fr 07:00-14:00
+B|51.67168|7.79006|Ridder|
+B|51.67303|7.69314|Bäckerei Berger Telgmann|Mo-Sa 06:00-12:00; Su 07:30-11:00
+B|51.67470|7.63229|Bäckerei und Café Röwekamp|Mo-Fr,Su 06:00-12:30,15:30-17:30; Sa 06:00-12:30
+B|51.68864|7.75427|Dördelmann|
+B|51.68874|7.79777|Galen|Mo-Fr 06:00-18:30; Sa 06:00-13:00; Su 08:00-13:00
+B|51.69032|7.76755|Elit Bäckerei|
+B|51.69257|7.77881|Hosselmann|
+B|51.69331|7.74280|Bäckerei Galen|Mo-Fr 05:30-18:30; Sa 05:30-13:00; Su 08:00-11:30,14:00-16:00
+B|51.69403|7.75181|westermann|Mo-Fr 06:00-17:00, Sa 06:00-14:00, Su 07:00-16:00
+B|51.69426|7.73469|Hosselmann|
+B|51.69512|7.76039|Hosselmann|
+B|51.69634|7.77328|Hosselmann|
+B|51.69647|7.76372|Hosselmann|
+B|51.69656|7.75863|Bäckerei Galen|Mo-Fr 06:30-18:30; Sa 06:30-13:00; Su 08:00-12:00
+C|51.61153|7.65977|Lino's Familiencafe|
+C|51.62162|7.64864|Kati's Cafe|
+C|51.62941|7.72333|Landcafe|Fr,Sa,Su 14:00-18:00
+C|51.64217|7.64432|Hafen Cafe|Tu 09:30-12:30; We 09:30-18:00; Fr-Sa 09:30-20:00; Su 09:30-19:00
+C|51.64487|7.63583|Hof Cafe|
+C|51.64679|7.66377|Tina's Post Cafe|Mo-We,Fr 06:30-12:30,15:00-18:00; Th 06:30-13:00; Sa 07:00-13:00; Su 07:30-11:00
+C|51.65245|7.76223|Café de Wendel|
+C|51.66035|7.74249|Kuhbar|Mo-Sa 12:00-19:00; Su,PH 13:00-19:00
+C|51.66132|7.74375|Domenico|
+C|51.66197|7.63356|La Perla|
+C|51.66234|7.63452|Café Kanne|Mo-Fr 07:00-14:00; Sa 07:30-14:00; Su,PH off
+C|51.66250|7.63529|Ital. Eis Campo|
+C|51.66280|7.63630|Telgmann|
+C|51.66288|7.63532|Stilvoll im Rathaus|Tu-Th 16:00-24:00; Fr 09:00-24:00; Sa,Su 00:00-02:00,09:00-24:00
+C|51.66364|7.63586|Eiscafé Venezia|
+C|51.66408|7.63398|Hosselmann|Mo-Sa 07:00-20:00; Su 08:00-17:00
+C|51.66418|7.63527|Stadt Café|
+C|51.66468|7.63410|Kuhbar|11:00-20:00
+C|51.66516|7.75028|Lippe Eis Café|
+C|51.66678|7.79124|Eis Da Bona|
+C|51.66814|7.76041|Löffelglück Jahns|
+C|51.67260|7.69923|EisBerger|
+C|51.68865|7.79562|Eiscafé Barone|
+C|51.69512|7.76054|Eiscafé Sommariva|
+C|51.69691|7.76194|Eiscafé Sommariva|
+F|51.60136|7.75065|Kommunaler Friedhof Bönen-Altenbögge|Apr-Oct: 07:00-20:00; Nov-Mar: 07:00-19:00
+F|51.60328|7.66300|Städtischer Friedhof Kamen|
+F|51.60688|7.69929|Friedhof Rottum|
+F|51.60690|7.66433|Friedhof Overberge|
+F|51.60694|7.60545|Parkfriedhof|
+F|51.60800|7.78057|Friedhof Westerbönen|
+F|51.61078|7.60750|Friedhof für sowjetische Zwangsarbeitende|
+F|51.61347|7.62404|Am Südhang|
+F|51.61425|7.72432|Kommunalfriedhof Nordbögge|Apr-Oct 07:00-21:00; Nov-Mar 07:00-19:00
+F|51.61455|7.63274|Mitte|
+F|51.61693|7.63197|Zum Ehrenfriedhof|
+F|51.62303|7.71331|Evangelischer Friedhof Lerche|
+F|51.62532|7.73043|Haus Bögge Grabstelle|
+F|51.63068|7.78666|Kommunaler Friedhof Weetfeld|
+F|51.63366|7.74126|Kommunalfriedhof Pelkum|
+F|51.63990|7.78182|Evangelischer Friedhof Wiescherhöfen|
+F|51.64032|7.77116|Kommunalfriedhof Wiescherhöfen|
+F|51.64812|7.64548|Ev.Friedhof Rünthe|
+F|51.64901|7.64768|Evangelischer Friedhof Rünthe|
+F|51.65254|7.76928|Katholischer Friedhof Wiescherhöfen|
+F|51.65427|7.63077|Gedenkstätte Russischer Friedhof|
+F|51.65476|7.63504||
+F|51.65548|7.63353||
+F|51.65654|7.63474||
+F|51.66045|7.75459|Parkfriedhof Herringen|
+F|51.66079|7.74623|Evangelischer Friedhof Herringen|
+F|51.66140|7.63399|Jüdischer Friedhof Werne|
+F|51.67002|7.69854|Friedhof Stockum|
+F|51.67032|7.73137|Katholischer Friedhof Herringen|
+F|51.67080|7.73616|Kommunaler Friedhof Herringen-Nord|
+F|51.67484|7.78583|Westenfriedhof|
+F|51.69082|7.79602|Evangelischer Friedhof Hamm-Norden|
+F|51.69744|7.72937|Kommunaler Friedhof Bockum|
+M|51.60545|7.61957|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|51.60688|7.61860|Barada Markt|
+M|51.61214|7.66071|Norma|Mo-Sa 08:00-20:00; Su,PH off
+M|51.61443|7.63044|Erdemli Superstore|
+M|51.61516|7.64213|Penny Bergkamen|Mo-Sa 07:00-21:30
+M|51.61740|7.65552|Aldi|Mo-Sa 07:00-21:00
+M|51.61741|7.65867|Rewe|
+M|51.61872|7.64031|Alhourani|
+M|51.61927|7.64017|Brot & Salz|Mo-Sa 08:00-20:00
+M|51.61977|7.63873|Rewe|Mo-Sa 07:00-20:00
+M|51.62089|7.64013|Polski Sklep|Mo 09:30-17:00; Tu-Fr 09:00-18:00; Sa 08:00-15:00
+M|51.62097|7.65941|Star Frischmarkt|Mo-Sa 08:00-20:00
+M|51.62121|7.63803|Lidl|Mo-Sa 07:00-21:00
+M|51.62389|7.65745|Neuseelandhaus GmbH|15:00-18:00
+M|51.62441|7.67747||
+M|51.63804|7.77993|Kiosk|
+M|51.64002|7.75913|Steiner's-Kramlädchen|Mo,Tu,Th,Fr 09:00-12:30,15:00-17:00; We 09:00-12:30; Sa 08:30-12:30
+M|51.64020|7.74603|Lidl|Mo-Sa 07:00-21:00
+M|51.64196|7.78383|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|51.64473|7.75409|Edeka Weber|Mo-Sa 07:00-21:00; Su off
+M|51.64551|7.75482|ALDI Nord|Mo-Sa 07:00-21:00
+M|51.64625|7.75805|Orient Markt|
+M|51.64801|7.76104|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|51.64803|7.64260|Lidl|Mo-Sa 08:00-21:00
+M|51.64910|7.67036|Aldi|Mo-Sa 07:00-21:00; Su,PH off
+M|51.64916|7.66950|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|51.65139|7.67826|Kaufland|Mo-Sa 07:00-22:00; Su,PH off
+M|51.65423|7.62741|PENNY|Mo-Sa 07:00-22:00
+M|51.65711|7.71962|Türkischer Laden|
+M|51.65714|7.61846|Berliner Eck|
+M|51.65985|7.74279|Tuna|Mo-Sa 09:00-18:30
+M|51.66129|7.63296|K+K|Mo-Sa 08:00-21:00
+M|51.66133|7.74192|Edeka Weber|Mo-Sa 07:00-21:00
+M|51.66152|7.72480|PENNY|Mo-Sa 07:00-22:00; Su,PH off
+M|51.66154|7.74339|Aldi|Mo-Sa 07:00-21:00
+M|51.66226|7.74239|Rewe Jungen|Mo-Sa 07:00-22:00
+M|51.66249|7.63510|Overmann|Mo-Fr 07:00-18:30; Sa 07:00-13:30; Su,PH off
+M|51.66261|7.63528|Eine Welt Laden|Mo-Fr 10:00-12:30,15:00-18:30; Sa 10:00-12:30; Su,PH off
+M|51.66267|7.64206|Gusto Italiano|
+M|51.66297|7.75611|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.66369|7.64545|Rewe Ihr Kaufpark|Mo-Sa 07:00-22:00
+M|51.66408|7.63544|Werner Markt|
+M|51.66409|7.64544|Aldi|Mo-Sa 07:00-21:00; Su, PH off
+M|51.66413|7.78609|ALDI Nord|Mo-Fr 07:00-21:00
+M|51.66415|7.63619|Ayob Market|
+M|51.66422|7.63408|Rewe Krummenerl|Mo-Sa 07:00-21:00; Su, PH off
+M|51.66460|7.78457|Kaufland|Mo-Sa 07:00-22:00
+M|51.66523|7.78576|Erdemli Hiperstore|Mo-Sa 07:00-21:00
+M|51.66565|7.78849|Lidl|Mo-Sa 07:00-21:00
+M|51.66824|7.79340|Yeni Market|Mo-Sa 07:00-20:00
+M|51.66979|7.78493|Penny|Mo-Sa 07:00-21:30
+M|51.66982|7.62545|Aldi|Mo-Sa 07:00-21:00
+M|51.67026|7.64627|Tante-Emma-Laden|
+M|51.67099|7.68850|Lidl|Mo-Sa 07:00-21:00
+M|51.67184|7.78061|Kara-Markt|
+M|51.68735|7.74595|ALDI Nord|Mo-Sa 07:00-21:00
+M|51.68832|7.79165|Retro Markt|Mo-Sa 08:00-20:00
+M|51.68866|7.79579|Mała Polska|Mo 09:00-17:00; Tu-Fr 08:30-19:00; Sa 08:30-16:00; Su off
+M|51.69270|7.77945|Kaufland|Mo-Sa 07:00-22:00
+M|51.69419|7.73489|Rewe Familie Schmidt|Mo-Sa 07:00-21:00; Su,PH off
+M|51.69511|7.75943|Lidl|Mo-Sa 07:00-21:00
+M|51.69512|7.76026|REWE|Mo-Sa 07:00-20:00
+M|51.69656|7.76343|K+K|Mo-Sa 07:00-21:00
+M|51.69787|7.77221|REWE|
+M|51.69879|7.67320|Autohof Eicker|
+T|51.60605|7.73474||
+T|51.61550|7.63138||Mo-Su,PH 00:00+
+T|51.61574|7.62252||
+T|51.64180|7.64294||
+T|51.65844|7.63555||
+T|51.66114|7.63454||
+T|51.66283|7.62990||
+T|51.66467|7.63522||
+T|51.67195|7.61850||
+T|51.67369|7.67944|Fuchs-Eggen|
+T|51.67500|7.68074|An der Landwehr|
+T|51.68773|7.77991||
+T|51.69877|7.67305||24/7
+W|51.65914|7.63362||

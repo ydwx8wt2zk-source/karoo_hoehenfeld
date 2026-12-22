@@ -1,0 +1,10 @@
+B|46.76467|16.00045|Peka kruha in potic|
+C|46.71799|16.01988|Kavarna Vila Vogler|Mo-Th 06:30-22:00; Fr 06:30-24:00; Sa 07:00-24:00; Su 07:00-22:00
+C|46.71843|16.01992|Slaščičarna Pingo|
+C|46.78727|16.00160|Vaška terasa|
+F|46.71727|16.02494|pokopališče Cankova|
+F|46.72766|16.01028|pokopališče Korovci|
+F|46.73339|16.02450|pokopališče Gornji Črnci|
+F|46.76158|16.00470|pokopališče Gerlinci|
+F|46.78621|16.00095|pokopališče Fikšinci|
+M|46.71829|16.02030|Market Cankova|Mo-Fr 07:00-19:00; Sa 07:00-18:00; Su off

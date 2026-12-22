@@ -1,0 +1,58 @@
+B|53.20295|7.88553|Müller & Egerer Filiale Ocholt|Mo-Fr 06:00-19:00, Sa 06:30-17:00, Su 08:00-17:00, PH 08:00-17:00
+B|53.20391|7.88240|Bäckerei Bremer|
+B|53.21931|7.80684|Musswessels|
+B|53.25160|7.94022|Familienbäckerei Musswessels|Mo-Fr 07:00-18:00; Sa 07:00-16:00; Su 07:30-11:00
+B|53.25373|7.91760|Bäckerei Schultze Mühlenfeld|
+B|53.25394|7.92800|Müller & Egerer|
+B|53.25629|7.92983|Bäckerei Grehl|
+B|53.25639|7.92772|Hoppmann Kornkammer|
+B|53.25772|7.92304|Bäckerei Fröllje|
+B|53.25969|7.93335|Bäckerei Hoppmann|Mo-Sa 10:00-19:00
+B|53.25984|7.91934|Bäckerei Behrens-Meyer|Mo-Fr 06:30-19:00; Sa 06:30-18:00; Su 07:00-12:00
+C|53.20117|7.98920|Restaurant Glashaus|Mo-Su 09:30-18:00
+C|53.20292|7.88557|Müller & Egerer Filiale Ocholt|Mo-Fr 06:00-19:00, Sa 06:30-17:00, Su 08:00-17:00, PH 08:00-17:00
+C|53.20758|7.93528|Bauerncafé|
+C|53.21602|7.80031|Café "Orangerie"|Apr-Oct: Mo-Su 11:00-17:00
+C|53.21802|7.80559|Behrens-Meyer|
+C|53.23955|7.87750|Mühlenhof Westerloy|Su 14:30-19:00
+C|53.24001|7.80433|Café Landhof Tauschendschön|
+C|53.25397|7.92795|Müller & Egerer|
+C|53.25635|7.92773|Hoppmann Kornkammer|
+C|53.25681|7.92470||
+C|53.25694|7.92703|Eis Café Bistro Blumenberg|Mo-Th 10:00-20:00; Fr 09:30-20:00; Sa,Su,PH 10:00-20:00
+C|53.25740|7.92660|Ital. Eis-Café Claudio|Apr-Nov: Mo-Su,PH 10:30-20:30
+C|53.25771|7.92745|Café Ewen|
+C|53.25863|7.91769|Café & Kiosk Ammerland-Klinik|Mo-Fr 08:00-21:00; Sa 08:00-20:00; Su, PH 09:00-20:00
+C|53.25955|7.93329|Bäckerei Hoppmann|
+F|53.21759|7.80632|Friedhof St. Nicolai|
+F|53.22062|7.80723||
+F|53.26032|7.92980||
+F|53.26271|7.84034|Friedhof Ihorst|
+F|53.28272|7.92456|Baptistischer Friedhof Westerstede-Felde|
+M|53.20296|7.88423|EDEKA|Mo-Fr 07:30-20:00, Sa 07:30-19:00
+M|53.21931|7.80653|Combi|Mo-Sa 08:00-19:00; Su, PH off
+M|53.22380|7.81205|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|53.25149|7.93998|Markant|Mo-Sa 07:00-19:00
+M|53.25233|7.93007|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|53.25270|7.93103|Milchkanne Langosch|
+M|53.25403|7.91753|EDEKA Tiemann|Mo-Fr 07:30-21:00; Sa 07:30-20:00
+M|53.25582|7.92912|Tedi|Mo-Sa 09:00-20:00
+M|53.25646|7.92742|Allousch|
+M|53.25738|7.92621|Rumänische Lebensmittel|
+M|53.25741|7.92577|Orient-Basar|
+M|53.25901|7.92045|SCORE|
+M|53.25929|7.93293|Aldi|Mo-Sa 08:00-20:00; PH off
+M|53.25971|7.91933|Q1-Station|Mo-Sa 06:30-22:00, Su,PH 09:00-22:00
+M|53.26015|7.93358|famila|Mo-Fr 08:00-21:00; Sa 08:00-20:00
+M|53.26027|7.91915|Lidl|Mo-Sa 08:00-20:00
+M|53.26293|7.93234|Netto Marken-Discount|Mo-Sa 07:00-20:00
+T|53.20253|7.88643||
+T|53.24891|7.83527||
+T|53.24920|7.93047||
+T|53.25085|7.93532||
+T|53.25094|7.93414||
+T|53.25827|7.92801||24/7
+T|53.27290|7.80163||
+T|53.27632|7.81054||
+T|53.29320|7.82807||
+W|53.25539|7.93447||

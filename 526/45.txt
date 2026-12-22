@@ -1,0 +1,31 @@
+B|52.60441|9.09298|Aue-Cafe Pomplun|Mo-Sa 05:30-12:30, Mo,Tu,Th,Fr 15:00-18:00, Su 07:30-10:30,14:00-17:30
+B|52.64202|9.02655|Mußmann's Backstube|Mo,Su off, Tu-Fr 06:00-14:00, Sa 06:00-12:00
+B|52.64369|9.19886|Vatter|
+B|52.66491|9.15692|Bäckerei Deicke|Mo-Sa 07:00-20:00; PH off
+C|52.60648|9.09004|Eiscafe Diana|Mo-Su 12:00-20:00
+C|52.60858|9.08846|Cafe Liebenau|
+C|52.66960|9.15728|Bäckerei Deicke|Mo-Sa 05:45-12:00; Su 07:30-11:00
+C|52.67647|9.15492|Speicher-Kaffee|Sa 14:00+; Su 09:00+,14:00+ // "Jeden 1. und 3. Sonntag im Monat Reservierung erwünscht"
+C|52.67974|9.17189|Ahburs Schüne|Feb-Aug Mo-Fr " Bei schönem Wetter unter der Woche ab frühen Nachmittag", Sa,Su 11:00-17:00; Sep-Nov 13:00-17:00
+C|52.68600|9.18225|Weser-Ufer-Bar|Th,Fr 16:00-20:00; Sa,Su 15:00-20:00
+F|52.60009|9.10155|Friedhof Liebenau|
+F|52.62039|9.13689|Friedhof Binnen|
+F|52.63167|9.14220||
+F|52.63256|9.01106||
+F|52.63978|9.02740|Friedhof Pennigsehl|
+F|52.67011|9.14980|Friedwald Marklohe|
+F|52.67069|9.14912|Privatfriedhof "von Arensdorf"|
+F|52.67109|9.15405|Friedhof Marklohe|
+F|52.67908|9.05635|Friedhof Holte|
+M|52.60001|9.09825|Penny|Mo-Sa 07:00-21:00; Su, PH off
+M|52.60884|9.08850|EDEKA|Mo-Sa 07:00-20:00; Su,PH off
+M|52.64378|9.19878|famila|Mo-Sa 08:00-20:00; Su,PH off
+M|52.65980|9.15964|Cunow|Mo-Fr 06:00-21:00; Sa-Su 07:00-21:00
+M|52.66023|9.15439|Niedrig Preis|Mo-Sa 07:00-21:00; PH off
+M|52.66361|9.15607|ALDI Nord|Mo-Sa 07:00-20:00; Su,PH off
+M|52.66507|9.15666|REWE|Mo-Sa 07:00-22:00; Su,PH off
+T|52.64285|9.19838||
+T|52.66576|9.14971||
+T|52.67043|9.15597||
+T|52.68597|9.18222||
+T|52.68717|9.17797||

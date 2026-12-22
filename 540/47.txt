@@ -1,0 +1,13 @@
+B|54.04691|9.48342|Sievers Backstube|Mo-Fr 07:30-18:30; Sa 07:30-17:00; Su off
+B|54.04727|9.48005|Sievers Backstube|
+C|54.04618|9.48304|Garden|
+C|54.04807|9.46421|Nanke's Café am Luisenbad|We-Su 10:00-17:00
+C|54.04935|9.48121||
+C|54.05084|9.47960|Nanke´s Cafe am Orchideeneck|
+F|54.04440|9.48224|Friedhof Schenefeld|
+F|54.06433|9.57254|Friedhof Reher|
+M|54.04558|9.48451|REWE|Mo-Sa 07:00-22:00; PH off
+M|54.04620|9.48932|PENNY|Mo-Sa 07:00-20:00
+M|54.04710|9.48392|Aldi Nord|Mo-Sa 08:00-20:00
+T|54.00627|9.47716||24/7
+T|54.00735|9.47782||24/7

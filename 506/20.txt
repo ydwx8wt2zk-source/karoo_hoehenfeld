@@ -1,0 +1,71 @@
+B|50.60270|4.13217|Pâtisserie Vanherreweghen|Mo,Tu,Fr,Sa 07:30-19:00; Su 07:30-14:00
+B|50.60691|4.13766|Christophe & Carmela|
+B|50.60731|4.13779||
+B|50.60961|4.13723|Délice turc|
+B|50.61020|4.13680|Boulangerie Patisserie|
+B|50.61220|4.13610|A. Wery|
+B|50.62975|4.14754|Fleure bon le pain|
+B|50.63440|4.14942|Chez Oli|
+B|50.63852|4.16883|La Forge|
+B|50.64902|4.18070|La Panetière|We-Fr 07:00-13:00,14:00-18:00; Sa,Su 08:00-17:00
+B|50.66194|4.13275|Eugène Deneubourg|
+B|50.66707|4.13285||
+B|50.68454|4.03109|Les pains de Stéphane|Tu-Fr 07:30-18:00; Sa 07:30-15:00
+B|50.68763|4.01689|La Panetière|
+B|50.69167|4.08414|Vanderdussen & Fils|
+B|50.69411|4.04034|L'ô Délices|
+B|50.69509|4.03802|Josse Locus|Mo-Fr 07:00-13:00, 14:00-18:00; Sa 07:00-18:00
+B|50.69677|4.12073|Boulangerie Pascal's|
+C|50.65050|4.18176|La Tuile|
+C|50.68996|4.06794|Le Napoléon|
+C|50.69078|4.04322|Halte du Miroir|Mar-Nov We-Su 10:00-20:00; Dec-Feb We-Su 10:00-20:00
+C|50.69612|4.03678|Glace Mauricette|
+C|50.69744|4.05178|Glaces De Smet|
+F|50.61010|4.04351||
+F|50.61666|4.13020||
+F|50.62632|4.09051|Cimetière de Petit-Rœulx-lez-Braine|
+F|50.64017|4.16802||
+F|50.64634|4.07019||
+F|50.66347|4.13558|Cimetière de Rebecq|
+F|50.67048|4.03515||
+F|50.67759|4.16462|Cimetière de Quenast|
+F|50.68210|4.19496|Cimetière de Tubize - Atina|Mo-Sa 09:00-16:00; Su 09:00-12:00
+F|50.68445|4.13392|Cimetière de Wisbecq|
+F|50.68789|4.08757||
+F|50.69113|4.01183|Aire de dispersion|
+F|50.69122|4.01099||
+F|50.69129|4.01174|Parcelle des enfants|
+F|50.69243|4.01777||
+F|50.69264|4.01756|Anciens combattants 1940-45|
+F|50.69271|4.01768|Anciens combattants 1914-18|
+M|50.60065|4.13443|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.60202|4.12810|Intermarché|Mo-Sa 08:30-20:00; Su 08:30-18:30
+M|50.60701|4.13785||
+M|50.60778|4.13186|Spar|Mo 13:00-20:00; Tu-Fr 07:30-20:00; Sa 08:00-20:00; Su 08:00-13:00
+M|50.61010|4.13537|Watan Night Shop|
+M|50.61219|4.14015|Carrefour Market|
+M|50.62279|4.14175|Lidl|Mo-Fr 08:30-20:00, Sa 08:30-19:00
+M|50.62510|4.14470|AD Delhaize|Mo-Fr 08:00-19:00, Sa 08:00-19:00, Su 08:00-13:00
+M|50.62734|4.14507|ALDI|Mo-Sa 08:30-19:00
+M|50.63928|4.17058||
+M|50.64008|4.17695|Épicerie-Boucherie du Local au Bio|
+M|50.64915|4.18055|BA Shop|
+M|50.65718|4.16488|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|50.66075|4.17011|Louis Delhaize|
+M|50.66406|4.13256|Spar|
+M|50.66945|4.03584|L'oubli|08:30-20:00
+M|50.67035|4.15707|Mimi|
+M|50.68281|4.03050|Färm Enghien|Mo-Sa 09:30-19:00
+M|50.68844|4.08240|Easyshop|Mo-Sa 07:00-20:00; Su 08:00-20:00
+M|50.69013|4.03368|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.69064|4.02982|ALDI|Mo-Sa 08:30-19:00
+M|50.69111|4.05778|Proxy Delhaize|Mo-Su 06:00-21:00
+M|50.69358|4.03050|Delhaize|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00
+M|50.69389|4.03915|Autrement|
+M|50.69420|4.04045|Carrefour Express|
+M|50.69495|4.04229|Enghien Night shop|Mo-Su 18:00-24:00
+M|50.69517|4.12067|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.69536|4.04405|Proxy Delhaize|
+M|50.69573|4.12197|Intermarché|
+T|50.69207|4.04086||
+W|50.60583|4.13831||

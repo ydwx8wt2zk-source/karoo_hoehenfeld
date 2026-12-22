@@ -1,0 +1,39 @@
+B|50.62244|7.42760|Bäckerei Zimmermann|
+B|50.64554|7.52621|Kölschbach|Tu-Fr 07:00-12:30,14:30-18:30; Sa 07:00-13:00
+B|50.64569|7.52348|Café Anhalt|Mo,We,Sa 06:00-13:00; Tu,Th,Fr 06:00-18:00; Su 08:00-17:30
+B|50.64762|7.52669|Bäckerei Cafe Grund|
+B|50.65186|7.53360|Buslei|Mo-Fr 07:30-20:00; Sa 07:30-16:00; Su 08:30-11:00
+B|50.66556|7.42135|Bäckerei und Konditorei Zum Brötchenkorb|Mo 05:00-13:00, Tu-Th 05:00-18:30, Fr 05:00-18:30, Sa 05:00-13:00, Su 07:00-11:00, PH "Auf Anfrage"
+B|50.66574|7.42537|Bäckerei Anhalt|
+B|50.69589|7.41559||
+C|50.62162|7.42735|Eiscafé Silberlöffel|
+C|50.62476|7.54428|Jagdhütte Kanzelblick|
+C|50.65954|7.41987|E&S Backparadies|
+C|50.66664|7.42669|Eiscafe Riviera|Mo-Su 10:00-22:00
+F|50.61392|7.48390|Friedhof Peterslahr|
+F|50.61532|7.55173|Friedhof Döttesfeld|
+F|50.62032|7.43026|Friedhof Neustadt|
+F|50.62086|7.45223|Waldfriedhof|
+F|50.62244|7.51712|Friedhof Oberlahr|
+F|50.63031|7.59719|Friedhof Niederwambach|
+F|50.63271|7.56430|Friedhof Seifen|
+F|50.64733|7.56999||
+F|50.65117|7.53186||
+F|50.65158|7.53165|Kriegsgräberstätte|
+F|50.66394|7.42877|Friedhof Asbach|
+F|50.67154|7.59044|Friedhof Nietersen|
+F|50.68469|7.43846|Friedhof Limbach|
+F|50.68734|7.51293|Friedhof Mehren|
+M|50.62225|7.43209|REWE|Mo-Sa 07:00-21:00
+M|50.62278|7.43298|Norma|Mo-Sa 07:00-21:00
+M|50.65163|7.53357|NORMA|Mo-Sa 07:00-20:00
+M|50.65207|7.53517|Netto Marken-Discount|Mo-Fr 07:30-20:00; Sa 07:30-18:00
+M|50.65653|7.41838|ALDI Süd|Mo-Sa 08:00-20:00
+M|50.65917|7.42042|Vorteil-Center|Mo-Fr 09:00-19:00, Sa 09:00-16:00
+M|50.66081|7.42210|Lidl|Mo-Sa 07:00-21:00
+M|50.66371|7.42334|Netto Marken-Discount|Mo-Sa 07:00-22:00
+T|50.60221|7.51332||
+T|50.61526|7.41861||
+T|50.61993|7.49559|Pipi-Kaka-Land|
+T|50.64699|7.52703||
+T|50.65927|7.42001||

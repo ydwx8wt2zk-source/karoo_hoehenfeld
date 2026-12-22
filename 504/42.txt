@@ -1,0 +1,39 @@
+B|50.43035|8.49586|Moos|Mo-Sa 07:00-20:00; PH off
+B|50.43166|8.49558|Moos|07:00-15:00
+B|50.49268|8.47576|Moos|Mo-Sa 07:00-22:00
+B|50.49627|8.47103|Schuppner und Koschare|Mo-Fr 06:00-12:30, Tu-Fr 14:30-18:00, Sa 06:30-12:30, Su 07:30-11:30
+C|50.49634|8.47103|Schuppner und Koschare|Mo-Fr 06:00-12:30, Tu-Fr 14:30-18:00, Sa 06:30-12:30, Su 07:30-11:30
+F|50.40151|8.55645|Friedhof Bodenrod|
+F|50.40816|8.48961|Friedhof Hasselborn|
+F|50.41880|8.55415|Friedhof Weiperfelden|
+F|50.42295|8.42982|Friedhof Dietenhausen|
+F|50.42527|8.59417|Friedhof Espa|
+F|50.43529|8.49136|Friedhof Brandoberndorf|
+F|50.44645|8.50196|Waldfriedhof|
+F|50.44754|8.47376|Friedhof Kröffelbach|
+F|50.44821|8.46407|Friedhof Kröffelbach (St Antonius)|
+F|50.44951|8.52360|Friedhof Griedelbach|
+F|50.44965|8.55716|Friedhof Cleeberg|
+F|50.45390|8.40125|Friedhof Möttau|
+F|50.45650|8.45141|Friedhof Kraftsolms|
+F|50.46235|8.59541|Friedhof Oberkleen|
+F|50.46459|8.47822|Friedhof Oberquembach|
+F|50.46967|8.41091|Friedhof Altenkirchen|
+F|50.47600|8.45253|Friedhof Niederquembach|
+F|50.47910|8.51320|Friedhof Oberwetz|
+F|50.48377|8.43706|Friedhof Neukirchen|
+F|50.49148|8.49466|Friedhof Niederwetz|
+F|50.49393|8.47241|Friedhof Schwalbach|
+F|50.49412|8.54906|Friedhof Vollnkirchen|
+F|50.49610|8.42482|Friedhof Bonbaden|
+M|50.43026|8.49583|REWE|07:00-22:00
+M|50.43154|8.49579|Netto Marken-Discount|07:00-22:00
+M|50.43328|8.49438|CardTank 24 Shop|Mo-Fr 06:00-21:00; Sa,Su 07:00-20:00
+M|50.46131|8.58443|Nahkauf|Mo-Fr 07:00-18:00, Sa 07:00-16:00; PH
+M|50.48925|8.49846|Nahkauf|Th,Sa 07:00-13:00; PH off; Mo-We,Fr 07:30-13:00,15:00-18:00
+M|50.48981|8.50042||
+M|50.49292|8.47587|REWE Familie Sommer|Mo-Sa 07:00-22:00
+T|50.43198|8.49290||
+W|50.40813|8.48944||
+W|50.42524|8.59399||
+W|50.49153|8.49454||

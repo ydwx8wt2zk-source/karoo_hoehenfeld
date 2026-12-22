@@ -1,0 +1,40 @@
+B|51.31096|5.61363|Godfried de Vocht De Echte Bakker|Mo-Fr 08:00-17:30; Sa 08:00-17:00
+B|51.38252|5.71015|Bakkerij van de Mortel|Mo-Fr 07:30-18:00; Sa 07:00-16:00; Su Closed
+B|51.38658|5.70996|Bakkerij Vedder, De Echte Bakker|Mo-Fr 08:00-17:30; Sa 08:00-16:00; Su Closed
+C|51.30962|5.60815|Borrelbar KikkerOp|
+C|51.34941|5.69649|Café Bistro D'n Brink|
+C|51.38067|5.71051|Cafe De Postel|
+C|51.38468|5.71103|Punt 18|Mo-Fr 08:30-17:00; Sa-Su off
+C|51.38564|5.71233|IJsbar Bol|Tu-Sa 13:00-21:00; Su 12:00-21:00; Mo off
+C|51.38611|5.71293|Ons Cafe|Mo-Tu off; We-Th 19:00-01:00; Fr 15:00-02:00; Sa 11:00-02:00; Su 11:00-24:00
+C|51.38619|5.71411|Uncle Buck|Mo 16:30-01:00; Tu off; We-Th 16:30-01:00; Fr 16:30-02:00; Sa 14:00-02:00; Su 14:00-01:00
+C|51.38694|5.66708||
+F|51.30766|5.60692||
+F|51.30869|5.60756||
+F|51.34879|5.69901|Begraafplaats Sint-Jozef|
+F|51.34969|5.61392|Begraafplaats Sterksel|
+F|51.35539|5.73170|Begraafplaats Onze Lieve Vrouwe Tenhemelopneming|
+F|51.35681|5.62231|Maarheeze (Sterksel Monastery) Cemetery|
+F|51.37007|5.60658|Natuurbegraafplaats Schoorsveld|
+F|51.37762|5.70325|Algemene Begraafplaats Dellerhof|
+F|51.37940|5.71172|Begraafplaats Lambertuskerk|
+F|51.38427|5.76253|Begraafplaats Heilige Antonius van Padua|
+F|51.38874|5.65805||
+F|51.39045|5.66234|Herdenkingsbos|
+F|51.39177|5.71449|Protestantse Begraafplaats|
+M|51.31019|5.60968|Lukoil Shop|Mo-Fr 07:00-20:30; Sa 08:00-20:00; Su 10:00-17:00
+M|51.31086|5.61433|Jumbo|Mo-Sa 08:00-20:00; Su 09:00-18:00
+M|51.31122|5.61377|Lidl|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00; Su 10:00-18:00
+M|51.35086|5.61195|Dorpswinkel Sterksel|
+M|51.37964|5.71517|Albert Heijn Jan Linders|Mo-Fr 08:00-21:00; Sa 08:00-20:00; Su 09:00-19:00
+M|51.37978|5.71498|Lidl|Mo-Fr 08:00-21:00; Sa 08:00-20:00; Su 09:00-18:00
+M|51.38278|5.71138|PLUS|Mo-Fr 07:30-20:30; Sa 07:30-20:00; Su 09:00-19:00
+M|51.38445|5.76384|SPAR Maas|Mo-Fr 08:00-19:00; Sa 08:00-18:00; Su 09:00-17:00
+M|51.38573|5.71117|Jumbo|Mo-Fr 07:30-20:30; Sa 07:30-20:00; Su 09:00-19:00
+M|51.38581|5.66997||
+M|51.39484|5.71077||Mo-Fr 06:30-21:00; Sa 08:00-21:00; Su 09:00-21:00
+T|51.38095|5.69202||
+T|51.38703|5.66684||
+W|51.34883|5.69599||
+W|51.35653|5.73334||
+W|51.38596|5.71274||

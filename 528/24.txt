@@ -1,0 +1,30 @@
+B|52.81107|4.99419|Bakkerij Slijkerman|
+B|52.86232|4.83255|Alkemade|Mo-Fr 08:00-18:00; Sa 08:00-17:00
+B|52.88796|4.80409|Alkemade|Tu-Fr 08:00-18:00; Sa 08:00-16:00
+B|52.89222|4.80642|Haakman|
+C|52.84462|4.95835|Rustpunt De Benjamin|
+C|52.86182|4.83205|Lunchroom Moes|
+C|52.86732|4.81407|Het Wapen van Holland|
+C|52.88199|4.87948|Eetcafe van Ewijcksluis|Mo-Su 07:00-19:00; 2027 Mar 07-14 off; 2027 Jun 20-2027 Jun 22 off; 2027 Oct 01-2027 Oct 10 off; 2027 Dec 24-2027 Dec 28 off
+C|52.88662|4.87582|De Kunstsalon|
+C|52.88952|4.92181|Cafe Waddenzee|
+C|52.88965|4.92175|Wieringer IJssalon|Fr-Su 17:30-21:00
+C|52.89782|4.96918|ijs- en zuivelboerderij De Wieringer|
+C|52.89795|4.96922|Rustpunt De Wieringer|
+F|52.81211|4.99791||
+F|52.81275|4.99868||
+F|52.83644|4.86081||
+F|52.86663|4.81536||
+F|52.88967|4.92431||
+F|52.89270|4.80885|Rooms katholieke begraafplaats Breezand|
+M|52.80936|4.99633|DekaMarkt|Mo-Th,Sa 08:00-20:00, Fr 08:00-21:00, Su 10:00-18:00, PH 10:00-18:00
+M|52.84453|4.96865|John Elfring Totaalmarkt|Mo-Th 08:30-19:00; Fr 08:30-21:00; Sa 08:00-17:00
+M|52.86148|4.83219|Jumbo|
+M|52.86179|4.83254|Albert Heijn|
+M|52.86201|4.83120|Vomar|Mo-Sa 07:30-21:00; Su 09:00-20:00
+M|52.88848|4.80394|DekaMarkt|
+M|52.89931|4.94359||Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 08:00-21:00
+T|52.86269|4.83415||
+T|52.89485|4.91395||
+W|52.86217|4.81477||
+W|52.86761|4.81147||

@@ -1,0 +1,76 @@
+B|50.92634|6.58667|Schneider|Mo-Fr 05:30-18:00; Sa 05:30-14:00; Su 07:30-16:00
+B|50.93275|6.56989|Bäckerei Schneider|
+B|50.93802|6.57023|Bäckerei Immerath|
+B|50.96462|6.53951|Bäckerei Weyers|
+B|50.98038|6.56622|Café und Bäckerei Küpper|
+B|50.99242|6.57286|Café Kraus|Mo-Fr 06:30-18:30; Sa 06:30-14:00; Su 06:30-11:30
+B|50.99508|6.57502|Bäckerei Schneider|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su,PH 07:30-14:00
+B|50.99682|6.57046|Bäckerei Schneider|
+B|50.99932|6.42622|Büsch|Mo-Sa 07:00-20:00; Su 07:00-11:00; PH 07:00-11:00
+C|50.93434|6.56752|Eiscafe Cucco's|Feb-Sep Mo-Sa 12:30-20:00; Feb-Sep Su 12:00-20:00; Feb-Sep Th off; Feb-Sep Su off; Feb-Sep PH off
+C|50.93995|6.57287|Zum Zwerg|
+C|50.94158|6.56219|Bäckerei Schneider|Mo-Fr 05:30-18:00; Sa 06:00-16:00; Su 07:30-16:00
+C|50.94281|6.58130|Backstubencafé Bäckerei Schneider|Mo-Fr 06:00-18:00; Sa 06:00-14:00; Su,PH 07:30-17:00
+C|50.96211|6.46253|Carlo's Eck - Klön Café|
+C|50.98884|6.57501|Kamps|
+C|50.99007|6.57219|Bistro da Nino|Mo-Fr 06:30-20:00; Sa 07:00-20:00; Su 08:00-14:00
+C|50.99284|6.57405|MON & SON|
+C|50.99382|6.57554|Büsch|Mo-Fr 07:00-21:00; Sa 07:00-21:00; Su,PH 07:00-13:00
+C|50.99629|6.57554|Bar Del Sol|
+C|50.99743|6.57669|Jimmy's Eis-Café|10:00-22:00
+C|50.99748|6.57830|Bäckerei-Cafe Kraus|
+C|50.99752|6.57649|Café Walmarie|We-Su 14:00-18:00
+F|50.92399|6.40600||
+F|50.92525|6.58820|Friedhof Berrendorf|
+F|50.92549|6.58751||
+F|50.93001|6.56578|Jüdischer Friedhof|
+F|50.93123|6.55489|Kriegsgräberstätte Elsdorf-Angelsdorf|
+F|50.93674|6.57054||
+F|50.93694|6.57108|Ehrengräber|
+F|50.93742|6.57158|Alter Friedhof Elsdorf|
+F|50.93872|6.55647|Friedhof Angelsdorf|
+F|50.93873|6.57736|Neuer Friedhof Elsdorf|
+F|50.94470|6.56154|Friedhof Neu-Etzweiler|
+F|50.94509|6.54209|Friedhof Elsdorf-Esch|
+F|50.95148|6.41725|Friedhof Welldorf|
+F|50.95498|6.50038|Friedhof Oberembt|
+F|50.95753|6.47524||
+F|50.95844|6.42683|Friedhof Güsten|
+F|50.96170|6.46664|Jüdischer Friedhof|
+F|50.96603|6.54042|Friedhof Niederembt|
+F|50.96678|6.45846|Alter Friedhof|
+F|50.96720|6.45839||
+F|50.96907|6.45841|Friedhof Rödingen|
+F|50.97147|6.59789|Friedhof Glesch|
+F|50.97356|6.56979|Friedhof Kirdorf|
+F|50.97702|6.40968|Friedhof St. Gereon|
+F|50.98188|6.43512|Friedhof Ameln|
+F|50.98370|6.51654|Friedhof Kirchtroisdorf|
+F|50.98542|6.56288|Ehrengräber|
+F|50.98647|6.56292|Friedhof Bedburg|
+F|50.98981|6.46224|Friedhof Kalrath|
+F|50.99376|6.56197|Friedhof Bedburg-Lipp|
+F|50.99815|6.58086|Alter Friedhof Bedburg|
+F|50.99824|6.58368||
+M|50.90811|6.40706|Casino-Shop|"temporarily closed"
+M|50.93231|6.56861|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.93300|6.57008|REWE|Mo-Sa 08:00-22:00
+M|50.93323|6.57222|Lidl|Mo-Sa 07:00-21:00
+M|50.93553|6.57608||
+M|50.93619|6.56129|Kiosk Westend|
+M|50.93928|6.58578|bft|
+M|50.94063|6.57938|Ost-Kiosk|
+M|50.94175|6.56284|Norma|Mo-Sa 08:00-20:00
+M|50.94217|6.56303|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|50.95942|6.46877|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|50.98211|6.51609|Nah&Frisch|Mo-We,Fr,Sa 06:30-17:30
+M|50.98617|6.57151|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.98865|6.57510|Kaufland|Mo-Sa 07:00-22:00; Su, PH off
+M|50.99358|6.57044|Lebensmittel Markt Inter Markt|Mo-Sa 10:00-20:00
+M|50.99364|6.57531|EDEKA Bilgin|Mo-Sa 07:00-21:00; PH off
+M|50.99623|6.56962|ALDI Süd|Mo-Sa 08:00-20:00
+M|50.99666|6.56915||
+M|50.99743|6.57777|Bauernlädchen|Mo-Fr 08:00-18:30; Sa 08:00-14:00
+M|50.99786|6.57020|Lidl|Mo-Sa 08:00-21:00
+M|50.99917|6.42550|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|50.99942|6.42592|EDEKA|Mo-Sa 08:00-20:00; PH off

@@ -1,0 +1,94 @@
+B|52.41304|9.45183|Hanisch Genuss Manufaktur|Mo-Sa 06:00-17:00; Su 07:30-17:00
+B|52.41428|9.58827|Bäckerei Langrehr|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-13:00
+B|52.41707|9.44221|Bäckerei Vatter|Mo-Fr 06:30-17:00; Sa 06:30-16:00; Su 07:00-16:00
+B|52.41845|9.59677|Langrehr|Mo-Sa 07:00-18:00; Su off
+B|52.41866|9.59644|Planeten Café|
+B|52.42047|9.43020|Hanisch|Mo-Fr 06:00-19:00; Sa 06:00-18:00; Su 07:30-11:00
+B|52.42226|9.59198|Raute|Mo-Sa 07:00-18:00; Su off
+B|52.42275|9.58306|Bäckerei Raute - Café & Backstube|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:30-17:00
+B|52.42446|9.46729|Bäckerei Hanisch|Mo-Sa 07:00-18:00; Su off
+B|52.42572|9.42508|Schäfer's|Mo-Fr 07:00-18:00; Sa 07:00-15:00; Su 08:00-11:00
+B|52.42579|9.42869|Hanisch|Mo-Fr 07:00-18:00; Sa 07:00-14:00
+B|52.42593|9.42839|Pesalla|Mo-Fr 07:00-18:00; Sa 07:00-13:00
+B|52.42638|9.47085|Bäckerei Langrehr|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-11:00; PH off
+B|52.42997|9.42449|Hanisch|
+B|52.44043|9.55368|Bäckerei Langrehr|
+B|52.44151|9.54110|Die Brotkunst|Mo-Fr 05:30-13:00; Sa 05:30-12:30; Su 07:00-11:00
+B|52.45886|9.57894|Back & Naschwerk|
+B|52.45909|9.56638|VATTER|Mo-Sa 07:00-19:00; Su 07:30-10:30
+B|52.46113|9.53381|Steinecke|
+B|52.46182|9.55409|Die Brotkunst|Mo-Fr 05:30-13:00,14:30-18:00; Sa 05:30-13:00; Su 07:30-11:00
+B|52.48027|9.44951|Bäckerei und Cafe Heyde|Mo-Fr 05:00-18:00; Sa 05:00-13:00; Su 07:00-13:00
+B|52.49418|9.46474||
+B|52.49996|9.45576|Bäckerei Vatter|Mo-Sa 07:00-19:00; Su 07:00-11:00
+C|52.41396|9.58831|Eiscafé Milano Dolcevita|Mar-Oct: Mo-Su 10:30-20:30
+C|52.41883|9.59651|Bistro Bella Ciao|
+C|52.42004|9.55371|Seeterrasse|
+C|52.42121|9.56485|Coffee Fellows|
+C|52.42214|9.55283|Coffee Fellows|
+C|52.42517|9.59710|Leifert|
+C|52.42577|9.42728|RIALTO|
+C|52.42616|9.42815|Martino|
+C|52.42646|9.42748|Martini|
+C|52.42670|9.59590|Gelatok|
+C|52.43130|9.47846|Cafe unterm Strochennest|Tu-Su 09:00-12:00, Tu-Sa 14:30-18:00, Su 14:00-18:00
+C|52.44885|9.45829|Wegeners Hof|
+C|52.46139|9.52949|Bauern Café|We-Su 14:00-18:00
+C|52.49904|9.46138|Riedemann's Café|
+F|52.40058|9.55440|Friedhof Lohnde|
+F|52.40546|9.53519|Friedhof Gümmer|
+F|52.41782|9.58242|Friedhof Altgarbsen|
+F|52.42952|9.49660|Waldbestattungshain Leineaue|
+F|52.42954|9.50720||
+F|52.43043|9.49785||
+F|52.43097|9.42459|Neuer jüdischer Friedhof|
+F|52.43264|9.47395|Friedhof Luthe|
+F|52.43330|9.42407|Friedhof der Ev.-luth. Stifts-Kirchengemeinde Wunstorf|
+F|52.43946|9.53476||
+F|52.45537|9.58187|Friedhof Osterwald|
+F|52.46493|9.45296|Waldfriedhof Poggenhagen|
+F|52.46566|9.48232|Friedhof Bordenau|
+F|52.48650|9.47098|Friedhof Lüningsburg|
+F|52.48989|9.48466|Jüdischer Friedhof|
+F|52.49797|9.46020|Friedhof Lindenstraße|
+M|52.40150|9.55178|Edeka|Mo-Sa 08:00-20:00
+M|52.40974|9.52146|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|52.41696|9.44984|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.41831|9.45166|Lidl|Mo-Sa 07:00-21:00
+M|52.41838|9.59600|EDEKA Neugebauer|Mo-Sa 07:00-21:00; Su,PH off
+M|52.41978|9.58301|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.42010|9.45138|Rewe|Mo-Sa 07:00-22:00
+M|52.42053|9.59591|Aldi|Mo-Sa 07:00-20:00
+M|52.42066|9.43050|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.42131|9.56418|Serways|
+M|52.42160|9.59454|Lidl|Mo-Sa 07:00-21:00
+M|52.42220|9.59198|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|52.42360|9.43837|Edeka Kappe|Mo-Sa 06:15-20:45
+M|52.42436|9.46724|Nahkauf|Mo-Sa 07:00-22:00
+M|52.42487|9.59835|Kaufland|Mo-Sa 07:00-22:00; Su off
+M|52.42511|9.41796|Aldi|Mo-Sa 07:00-21:00
+M|52.42517|9.45029|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|52.42535|9.42320|Bio Supermarkt Wunstorf|Mo-Sa 09:00-16:00; PH off
+M|52.43002|9.42400|Lidl|Mo-Sa 07:00-21:00
+M|52.43005|9.46422|Aldi|Mo-Sa 07:00-21:00
+M|52.43095|9.41869|Marktkauf Wunstorf|Mo-Sa 08:00-22:00
+M|52.44027|9.55383|Combi|Mo-Sa 07:00-21:00
+M|52.44083|9.58143|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.45917|9.57726|Aldi|Mo-Su 07:00-20:00
+M|52.45932|9.56656|Edeka|Mo-Sa 07:00-20:00
+M|52.46102|9.53395|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.46449|9.48204|nah und gut|Mo-Sa 07:00-19:30; Su, PH off
+T|52.41809|9.59704||
+T|52.41856|9.54872||
+T|52.42014|9.55425||
+T|52.42130|9.56470||24/7
+T|52.42188|9.55024||
+T|52.42212|9.55336||
+T|52.42239|9.55782||
+T|52.42560|9.42978|Öffentliche Toiletten|
+T|52.42601|9.59739||Mo-Su 08:00-21:00
+T|52.48706|9.46912||
+W|52.41721|9.43191||
+W|52.42221|9.55763||
+W|52.42599|9.42773|Euro-Trinkbrunnen|
+W|52.43920|9.58893||

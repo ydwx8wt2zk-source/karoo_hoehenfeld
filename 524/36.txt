@@ -1,0 +1,19 @@
+B|52.45749|7.36740|Biener Landbäckerei Wintering – Bäckerei in Bramsche (im EDEKA)|Mo-Fr 06:00-19:00; Sa 06:00-16:00; Su 07:00-11:00
+B|52.49677|7.22826|Lohner Landbäckerei|Mo-Fr 06:00-19:00; Sa 06:00-18:00; Su 07:30-17:00
+B|52.49770|7.32892|Sundag|Sa-Su 06:00-17:00; Mo-Fr 05:30-18:00
+C|52.44780|7.30156|Hummelhof|Su[1] 13:30+
+C|52.47006|7.30915|Alte Schleuse|Tu-Sa 14:30-19:00; Su 13:00-19:00; PH 13:00-19:00
+C|52.47089|7.30459||
+C|52.49322|7.22831|Eiscafé El Verano|
+C|52.49738|7.22832|Cafe Remarque|
+C|52.49774|7.32913|sundag Bäckerei & Konditorei|
+F|52.44300|7.30989||
+F|52.45412|7.36552|Friedhof Lingen-Bramsche|
+F|52.47480|7.35747||
+F|52.49721|7.30847|Waldfriedhof|
+M|52.45743|7.36740|Edeka|Mo-Sa 07:00-20:00
+M|52.48146|7.23242|Schniederbruns|
+M|52.49037|7.22628|ALDI Nord|Mo-Sa 07:00-20:00
+M|52.49524|7.22862|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|52.49599|7.22778|Edeka|Mo-Sa 07:00-20:00
+T|52.47122|7.30487||

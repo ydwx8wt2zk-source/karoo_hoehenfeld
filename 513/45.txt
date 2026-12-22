@@ -1,0 +1,90 @@
+B|51.32229|9.18048|Apel|Mo-Fr 08:00-21:00; Sa 08:00-21:00
+B|51.32557|9.17093|Briesemeister|
+B|51.32994|9.17434|Plücker|
+B|51.37734|9.01049|Apel|Mo-Fr 07:00-20:00; Sa 07:00-20:00
+B|51.37973|9.01642|Plücker|Mo-Fr 07:00-18:00; Sa 07:00-13:00
+B|51.38010|9.01508|Bäckerei Isenberg|
+B|51.38126|9.00437|Wester's Backfuchs|Mo-Sa 06:00-18:00; Su 08:00-11:00
+B|51.38165|9.01145|Isken|Mo-Sa 07:00-21:00
+B|51.38898|9.00720|Helser Laden|Mo-Fr 06:30-18:00; Sa 06:30-12:30
+C|51.32540|9.16939|Fuchsens Café & Co|Tu-Su 09:30-01:00
+C|51.32576|9.16842|San Remo|
+C|51.32657|9.16942|Oliev|
+C|51.36056|9.13585|Hofladen und Café Kuhaupt|We,Th,Sa,Su 14:00-18:00
+C|51.36957|9.05725|Am Wasserskizentrum|Apr,Oct Sa,Su,PH 13:00-17:00; May-Sep Mo,We,Th,Fr 14:00-20:00; May-Aug Tu 14:00-18:00; May-Aug Sa 12:00-18:00; May-Aug Su,PH 12:00-19:00; Sep Tu 14:00-17:00; Sep Sa 12:00-17:00; Sep Fr,Su,PH 12:00-19:00; Jan-Mar,Nov,Dec off
+C|51.37368|9.06037|Kleine Reise|
+C|51.37822|9.01213|Maranello|Mo-Su 09:30-21:00
+C|51.37947|9.02277|Orangerie|
+C|51.38000|9.02020|Teo|
+C|51.38010|9.01944|Cafe Prinzess Emma|Tu-Su 11:00-18:00
+C|51.38023|9.01509|Residenz-Café|Mo-Fr 06:30-18:00; Sa 06:00-18:00; Su,PH 07:00-18:00
+C|51.38084|9.14880|Spinnstobe|
+C|51.38090|9.00845|Wasch-Kaffee|Mo-Fr 09:00-18:00
+C|51.38097|9.01093|Eiscafé Kristha|
+C|51.38097|9.01138|Café Bloom|
+C|51.38381|9.06238|Cafe - Restaurant im See|Mo,We-Fr 09:30-18:00; PH,Sa,Su 09:00-18:00; Tu off
+C|51.38408|9.06539||Mo-Su,PH 13:00-18:00; "Je nach Wetterlage"
+F|51.30085|9.19019|Friedhof Bründersen|
+F|51.30440|9.19193|Alter Friedhof Wüstung Todenhausen|
+F|51.30450|9.14636|Friedhof Leckringhausen|
+F|51.30885|9.00814|Friedhof Nieder-Waroldern|
+F|51.31483|9.10206|Friedhof Bühle|
+F|51.32194|9.00775|Friedhof Elleringhausen|
+F|51.32383|9.05251|Friedhof Volkhardinghausen|
+F|51.32570|9.17496|Friedhof Wolfhagen|
+F|51.32720|9.17291|Jüdischer Friedhof Wolfhagen|
+F|51.33723|9.08572|Friedhof Landau|
+F|51.33955|9.08693|Alter Jüdischer Friedhof|
+F|51.34113|9.19569||
+F|51.34159|9.08366|Alter Friedhof|
+F|51.35154|9.04127|Friedhof Braunsen|
+F|51.35910|9.13337|Friedhof Viesebeck|
+F|51.37213|9.01571|Friedhof Bad Arolsen|
+F|51.37472|9.11874|Friedhof Lütersheim|
+F|51.38100|9.05930|Friedhof Wetterburg|
+F|51.38163|9.01311|Alter Friedhof|
+F|51.38369|9.00811|Jüdischer Friedhof|
+F|51.38390|9.08661|Friedhof Neu-Berich|
+F|51.38495|9.14638|Friedhof Ehringen|
+F|51.39053|9.00943|Friedhof Helsen|
+F|51.39121|9.19190||
+F|51.39148|9.19379|Friedhof Niederelsungen|
+M|51.32177|9.16244|Nahkauf|
+M|51.32227|9.18084|Herkules SB Warenhaus|
+M|51.32722|9.17723|Lidl|Mo-Sa 07:00-21:00
+M|51.32956|9.17324|Aldi|Mo-Fr 08:00-20:00; Sa 08:00-20:00
+M|51.33005|9.17404|tegut|Mo-Sa 07:00-21:00
+M|51.37763|9.01016|E-Center Herkules|Mo-Sa 08:00-21:00
+M|51.38082|9.00822|Ogaret|Mo-Fr 10:00-19:00; Sa 10:00-17:00
+M|51.38138|9.01052|Basar Market|Mo-Sa 09:30-20:30
+M|51.38153|9.01057|Kristall|Mo-Fr 09:00-18:00; Sa 09:00-16:00
+M|51.38153|9.01159|REWE|Mo-Sa 07:00-22:00
+M|51.38187|9.00668|Lidl|Mo-Sa 07:00-21:00
+M|51.38217|9.14655|Edeka-Jäger|
+M|51.38445|9.00058|Regiomat Volkmarser Freilandeier|24/7
+T|51.32421|9.16822||
+T|51.33134|9.17833||
+T|51.36142|9.05877||
+T|51.37222|9.01469||
+T|51.37339|9.05992||
+T|51.37714|9.01136||
+T|51.37764|9.00367||
+T|51.37813|9.01557|WC Herren|
+T|51.37814|9.01553|Beh. WC|
+T|51.37814|9.01554|WC Damen|
+T|51.37928|9.01673||
+T|51.38026|9.02155||
+T|51.38074|9.01689||Mo-Su 06:30-20:30
+T|51.39018|9.00865||
+W|51.32494|9.16816||24/7
+W|51.37175|9.01595||
+W|51.37218|9.01494||
+W|51.37224|9.01392||
+W|51.37261|9.01558||
+W|51.37285|9.01688||
+W|51.37613|9.02147|Trink- und Wandelhalle|May-Oct 14:00-16:00; Apr Mo-Fr, Su 14:00-16:00
+W|51.38311|9.06717||
+W|51.38439|9.06546||
+W|51.39032|9.00856||
+W|51.39048|9.00964||
+W|51.39082|9.01029||

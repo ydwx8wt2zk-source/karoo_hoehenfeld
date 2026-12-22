@@ -1,0 +1,14 @@
+B|53.82279|12.79000|Zingelmann|
+B|53.87772|12.61608|Bäckerei Jaretzke|
+C|53.80145|12.68313|Gutscafé Pohnstorf|Jun-Aug: Sa-Su 12:00-17:00
+C|53.81949|12.78641|Katja's Bahnhofscafe|May-Sep: 11:00-18:00; Oct-Apr: off // "Nicht geöffnet bei schlechtem Wetter!"
+C|53.82446|12.79394|Peenehuus|
+F|53.80722|12.74811||
+F|53.82723|12.79391||
+F|53.82773|12.69716||
+F|53.85451|12.77406||
+F|53.87673|12.61103||
+F|53.87710|12.61526||
+F|53.89891|12.74189||
+M|53.82237|12.79121|E neukauf Thimian|
+M|53.82910|12.79242|Netto|Mo-Sa 08:00-20:00

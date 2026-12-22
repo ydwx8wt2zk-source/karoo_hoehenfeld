@@ -1,0 +1,61 @@
+B|53.02792|8.52524|Mantau's Berliner|Sa-Su 12:00-17:00
+B|53.03166|8.54363|Meyer Mönchhof|Mo-Fr 06:00-18:00; Sa 06:00-12:00; PH,Su 07:00-11:00
+B|53.03478|8.54662|Landbäckerei Tönjes|Mo-Sa 06:30-20:00; Su 08:00-17:00
+B|53.03525|8.54669|Bäckerei Müller & Egerer|Mo-Fr 06:00-18:00; Sa 06:30-17:00; Su 07:00-17:00
+B|53.03636|8.54253|Bäckermeister Haferkamp|Mo-Sa 06:30-19:30; Su 07:30-14:00
+B|53.04039|8.59339|Bäcker Meyer Mönchhof|Mo-Fr 07:00-19:00; Sa 07:00-18:00
+B|53.04687|8.55021|Bäckerei Weymann|Mo-Fr 06:30-19:00; Sa 07:00-18:00; Su 08:00-12:00
+B|53.04995|8.59189|Landbäckerei Tönjes|Mo-Sa 06:00-13:00; Su 08:00-11:00
+B|53.06060|8.58388|Backstube Elmeloh|
+B|53.08548|8.57903|Bäcker Meyer Mönchhof|Su 08:00-11:00; Mo-Sa 06:00-20:00
+B|53.09008|8.53203|Timmermann|Mo,We,Sa 06:00-13:00; Tu,Th,Fr 06:00-18:00; Su 08:00-11:00
+B|53.09439|8.53089|Bruno der Oldenbäcker|
+B|53.09496|8.53205|Bäckermeister Haferkamp|Mo-Sa 07:00-20:00
+B|53.09527|8.53052|Bäckerei Meyer Mönchhof|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-17:00
+B|53.09684|8.53171|Krützkamp|
+C|53.00872|8.49107|Café am Wald|
+C|53.01718|8.46936|Stauden-Oase|Apr-Oct Sa-Su 14:00-18:00; Nov-Mar Su 14:00-18:00
+C|53.01720|8.51564|Melkhus|We-Fr 14:00-18:00; Sa-Su 11:00-18:00; PH 11:00-18:00 // "nach Vereinbarung"
+C|53.02865|8.47035|Melkhus Bergedorf|May-Oct 10:00-19:00
+C|53.03104|8.54504|Bäcker Krützkamp|Mo-Fr 06:00-15:00; Sa 06:00-12:00; Su, PH 08:00-11:00
+C|53.03156|8.54491|Landbäckerei Tönjes|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su, PH 08:00-17:00
+C|53.03335|8.54500|Kostbar|Tu-Su 09:30-19:00; Mo off
+C|53.03423|8.54360|Eiscafé da Luca|Tu-Su 10:00-19:00; Mo off
+C|53.04171|8.59395|Tönjes|Mo-Sa 06:30-18:00; Su 08:00-13:00
+C|53.04493|8.59317||
+C|53.05903|8.51684|Melkhus Kühlingen Spiel- und Spaßhof|24/7 closed
+C|53.08279|8.47860|Vielstedter Melkhus|closed
+F|53.03240|8.54670|Kirchenfriedhof St. Cyprian und Cornelius|
+F|53.03253|8.54735|Kriegsgräberstätte|
+F|53.03602|8.54830|Friedhof Ganderkesee|
+F|53.04753|8.59614|Neuer evangelischer Friedhof|
+F|53.04831|8.59150|Neuer katholischer Friedhof|
+F|53.08390|8.41153|Ahnenstätte Hilligenloh|
+F|53.09610|8.53536||
+F|53.09720|8.53438||
+F|53.09797|8.47114|Katholischer Friedhof Hude|
+M|53.03037|8.55048|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|53.03211|8.54532|Kornkraft|Mo-Fr 08:00-18:30; Sa 08:00-13:00; Su, PH off
+M|53.03336|8.54439|Weltladen|Mo-Fr 10:00-13:00,15:00-18:00; Sa 10:00-13:00; Su off
+M|53.03439|8.54645|Famila Verbrauchermarkt|Mo-Sa 08:00-20:00
+M|53.03518|8.54390|Albaraka Lebensmittel|
+M|53.03608|8.54231|Aldi Nord|Mo-Sa 07:00-21:00; Su,PH off
+M|53.03651|8.54230|Inkoop|Mo-Sa 07:00-21:00; Su,PH off
+M|53.03943|8.59288|Aldi Nord|Mo-Sa 07:00-20:00; PH,Su off
+M|53.04058|8.59328|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH,Su off
+M|53.04179|8.59423|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|53.04184|8.59531|ALECO BioSupermarkt|Mo-Sa 08:00-20:00; PH off
+M|53.06260|8.58488|Netto Marken-Discount|Mo-Sa 07:00-22:00; Su,PH off
+M|53.06267|8.52452|Blankemeyer`s Hofladen|Mo-Su 08:00-20:00
+M|53.08549|8.57883|Edeka|Mo-Fr 07:00-20:00; Sa 07:30-20:00
+M|53.08734|8.58358|Kiosk Frank Klußmann|Mo-Fr 07:00-21:30; Sa 07:30-21:30; Su 10:00-21:00
+M|53.09481|8.53222|Aldi|Mo-Sa 07:00-21:00
+M|53.09492|8.53169|Inkoop|Mo-Sa 07:00-21:00
+M|53.09961|8.54831|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su, PH off
+T|53.03160|8.54473||Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su,PH 08:00-17:00
+T|53.03301|8.54424||
+T|53.03552|8.50769||
+T|53.04579|8.46626||24/7
+T|53.04593|8.46389||24/7
+T|53.05457|8.50069||24/7
+T|53.05572|8.50205||

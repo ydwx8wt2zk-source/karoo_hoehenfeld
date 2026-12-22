@@ -1,0 +1,138 @@
+B|53.81774|8.76677|Bäckerei und Konditorei Tiedemann|
+B|53.82185|8.66484|Bäckerei Tiedemann - Hauptgeschäft Altenwalde|Mo-Fr 06:00-18:00; Sa 05:15-13:00; Su 07:00-12:00; PH off
+B|53.82203|8.66391|Bäckerei und Konditorei - Tiedemann GmbH & Co. KG|
+B|53.82289|8.66779|Bäckerei Tiedemann - Filiale Altenwalde|Mo-Sa 08:00-19:00; Su,PH off
+B|53.82448|8.77115|Kraßmann's Backstube|Mo-Fr 06:00-11:00; Sa 06:00-12:00; Su,PH 06:30-11:00
+B|53.84514|8.69104|Bäckerei & Konditorei Itjen|Mo-Sa 08:00-19:00; PH off
+B|53.85418|8.71185|Itjen|Mo-Sa 07:00-13:00
+B|53.85530|8.68664|Krassmann|Mo-Sa 06:00-12:00; Su 07:30-11:00; PH off
+B|53.85701|8.70370|Tiedemann|Mo-Fr 06:15-18:00; Sa 06:00-12:30; Su 08:00-11:00
+B|53.85841|8.69890|Il Panificio|
+B|53.86044|8.67427|Bäckerei & Konditorei Itjen|Mo-Sa 07:00-21:00; Su 07:00-11:00
+B|53.86135|8.69905|Backwerk|Mo-Fr 07:00-18:00; Sa 07:30-18:00; Su 09:00-16:00
+B|53.87048|8.68767|Bäckerei Tiedemann|Mo-Sa 06:15-20:00; Su 07:00-11:00
+B|53.87090|8.68661|Bäckerei Itjen|Mo-Fr 07:00-18:30; Sa 07:00-18:00; Su 08:00-12:00
+B|53.87871|8.68323|Tiedemann|Mo-Fr 06:30-12:00,14:30-17:30; Sa 06:00-12:00; Su 07:00-10:30
+B|53.88011|8.62712|Tiedemann|Mo-Su 07:30-10:30
+B|53.88341|8.67310|Itjen|Mo-Fr 07:00-12:00; Sa-Su 07:00-11:00
+B|53.88510|8.66427|Bäckerei Sandkorn byTiedemann|Mo-Su 07:00-18:00
+B|53.88546|8.64370|Sandkorn|Mo-Su 07:00-18:00
+B|53.88865|8.67118|Sandkorn by Tiedemann|Mo-Su 07:00-18:00
+B|53.88928|8.66654|Fiby‘s Backmobil|
+C|53.82322|8.77274|Café Löwenzahn|Tu-Su 13:00-18:00
+C|53.85746|8.70157|SOLO|Tu-Su 09:30-22:00
+C|53.85883|8.69960|Gelateria Puglia|
+C|53.85913|8.69925|Tchibo|Mo-Fr 08:00-19:00; Sa 08:30-16:00
+C|53.85983|8.70223|Sandkorn|Mo-Sa 08:00-18:00; Su, PH off
+C|53.85998|8.69959|Eiscafe Da Dalto|Mar-Sep: Mo-Sa 09:00-19:00; Oct-Feb Mo-Sa 08:30-20:00
+C|53.86085|8.69949|Eiscafé Venezia|
+C|53.86090|8.69916|Curry & Café|Mo-Fr 07:00-18:00; Sa 07:00-14:00
+C|53.86108|8.69937|Bäckerei & Konditorei Itjen|Mo-Fr 07:00-18:00; Sa 07:00-14:00; Su,PH off
+C|53.86111|8.70673|Unikat|Mo,Tu 17:00-23:00; We 12:00-23:00; Fr-Sa 12:00+; Su 11:30-21:30
+C|53.86189|8.69668|Sandkorn Tiedemann|Mo-Fr 05:30-18:00; Sa,Su 06:30-17:00
+C|53.86195|8.70089|Café Wasserturm|We-Su 11:30-16:30; Mo,Tu off
+C|53.86199|8.70434|Itjen|Mo-Sa 07:00-19:30; Su, PH off
+C|53.86201|8.69860|Café Mezo|Mo-Sa 09:00-18:30
+C|53.86335|8.69886|Brasserie La Petite|Mo-Sa 09:30-19:30
+C|53.86413|8.63492|Bäckerei und Konditorei Jörg Itjen e.K.|Mo-Fr 06:00-18:30; Sa 06:00-17:00; Su 07:00-17:00
+C|53.86601|8.70168|Frühstücks-Café Kaffeebohne|Mo-Sa 08:00-13:30
+C|53.86609|8.70176|Atlantico|
+C|53.86773|8.70304|Cuxhavener Kaffeerøster - Kaffee Fabrik|Mo-Sa 10:00-17:00; Su 11:30-17:00
+C|53.86957|8.70129|Bäckerei & Konditorei Itjen|Mo-Fr 06:30-18:00; Sa-Su 06:30-17:00; PH 07:00-17:00
+C|53.86977|8.70087|Eiscafé Venezia|
+C|53.86990|8.70003|Cycle Lounge|Tu-Fr 10:00-18:00, Fr 10:00-13:00
+C|53.86994|8.70585|Eiscafé Agnoli|
+C|53.87019|8.69989|Kraßmann's Kaffee-Insel|Mo-Fr 06:30-17:30; Sa,Su 06:30-16:00
+C|53.87129|8.70860|Eiscafé Eismeer|Mo-Su 11:00-19:00
+C|53.87605|8.69107|Café La Bahia|We-Su 12:30-20:00
+C|53.88010|8.68022|Eismanufaktur Cuxhaven|We,Sa,Su 13:00-17:00
+C|53.88265|8.62975|Duhner Spitze|Mo-Su,PH 10:00-20:00
+C|53.88440|8.64006|Bäckerei & Konditorei Itjen|Mo-Su 07:00-17:00
+C|53.88539|8.64155|Don Giovanni|Mo-Su 10:30-18:00
+C|53.88551|8.64390|Italia Gelateria E Pizzeria|
+C|53.88562|8.64104|Eiscafé Italia|
+C|53.88655|8.64545|Panorama-Café Konditorei Sternhagen|
+C|53.88681|8.64662|Eiscafé – AdventureGolf Park|May-Aug Mo-Su,PH 10:00-21:00; Sep-Oct; Mar-Apr Mo-Su,PH 11:00-19:00
+C|53.88700|8.64126|Ponton Café|"sind Wetterabhängig"
+C|53.88904|8.67177|Eiscafe Amadeus|
+F|53.80118|8.75981|Friedhof Lüdingworth|
+F|53.81101|8.67091|Friedhof Franzenburg|
+F|53.81709|8.60087|Städtischer Friedhof Berensch|
+F|53.82363|8.66451|Altenwalder Friedhof|
+F|53.82739|8.77047|Friedhof Altenbruch|
+F|53.84005|8.72670|Friedhof Groden|
+F|53.85589|8.70302|Friedhof Ritzebüttel|
+F|53.86301|8.64653|Brockeswalder Zentralfriedhof|
+F|53.86535|8.65213|Jüdischer Friedhof|
+F|53.88141|8.67065||
+F|53.88183|8.67111|Friedhof Döse|
+F|53.88232|8.67189||
+F|53.88308|8.67184||
+M|53.81771|8.76662|Edeka Holling|Mo-Fr 06:30-20:00; Sa 06:30-18:00; Su 08:00-12:00; PH off
+M|53.82298|8.66780|EDEKA Holling|Mo-Sa 07:00-20:00; Su,PH off
+M|53.82321|8.66606|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su 09:00-16:00
+M|53.82418|8.77327|Mein Dorfladen|Mo-Fr 05:30-18:00;Sa 08:00-12:00
+M|53.84280|8.69300|Aldi|Mo-Sa 07:00-20:00; PH off
+M|53.84447|8.72547|CAP-Markt|Mo-Fr 07:30-19:00; Sa 07:30-14:00
+M|53.84461|8.73186|Penny Groden|Mo-Sa 07:00-21:00; PH off
+M|53.84542|8.69206|Marktkauf|Mo-Sa 08:00-21:00; PH off
+M|53.84989|8.71847|JET Papenstraße|Mo,Tu,Th 04:30-23:30; We,Sa 00:00-24:00; Fr 04:30-24:00; Su 00:00-23:30
+M|53.85121|8.71363|Lidl|Mo-Sa 08:00-21:00; PH off
+M|53.85188|8.68658|UMUT MARKT|
+M|53.85395|8.70842|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|53.85849|8.67045|Penny|Mo-Sa 07:00-21:00; Su 10:00-18:00; PH off
+M|53.85907|8.67569|Netto Marken-Discount|Mo-Sa 07:00-22:00; Su 10:00-18:00; PH off
+M|53.86022|8.68137|Lidl|
+M|53.86028|8.67495|Aldi|Mo-Sa 07:00-21:00; Su 10:00-18:00; PH off
+M|53.86059|8.67391|Combi|Mo-Sa 08:00-21:00 open "Bedientheke geschlossen", Mo-Sa 08:00-20:00 open "Bedientheke geöffnet", 2024 Mar 24 - 2024 Oct 27 Su 10:00-18:00; 2024 easter off
+M|53.86148|8.69579|Orient Markt|
+M|53.86178|8.70489|Kaufland|Mo-Sa 07:00-21:00
+M|53.86180|8.69912|Prinz Markt|Mo-Th 10:00-19:00; Fr,Sa 10:00-18:00; PH 12:00-18:00
+M|53.86385|8.63455|Edeka Markt Holling|Mo-Sa 07:00-20:00; Su 07:00-13:00
+M|53.86869|8.70323|ALECO BioMarkt|Mo-Sa 08:00-20:00; Su,PH off
+M|53.86959|8.70015|Lidl|Mo-Sa 07:00-21:00; PH off
+M|53.87008|8.69973|Cuxhavener Gewürzkontor|Mo-Fr 09:00-17:00; Sa 09:00-14:00
+M|53.87065|8.68791|Edeka Golly|Mo-Sa 08:00-20:00
+M|53.87082|8.68634|Lidl|Mo-Sa 07:00-21:00; Su 11:00-17:00
+M|53.87179|8.69826|D' Antonio Italienische Spezialitäten|Mo-Sa 08:30-18:00; PH off
+M|53.88333|8.67234|Eiskönig Tiefkühldiscount|Mo-Sa 09:00-19:00
+M|53.88482|8.64408|Weltladen|Tu-We 10:00-12:30; Th-Fr 15:00-18:00; PH off
+M|53.88502|8.66158|Aldi|Mo-Sa 07:00-21:00; Su 10:00-18:00
+M|53.88531|8.64275|Metscher's Frischemarkt|Mo-Sa 08:00-18:00; PH,Su 10:00-13:00
+T|53.82535|8.77121||Mo-Su, PH 08:00-18:30
+T|53.83318|8.78077||08:00-22:00
+T|53.83536|8.78181|Strandbad Altenbruch|
+T|53.84545|8.64233||Apr-Oct: 08:00-20:00
+T|53.85698|8.70230||07:00-19:00
+T|53.85975|8.70085||
+T|53.86008|8.67676||24/7
+T|53.86041|8.71167|WC – Fischmeile|
+T|53.86097|8.70302||Mo-Su 04:00-23:00
+T|53.86124|8.69751||Mo-Sa 09:00-20:00
+T|53.86349|8.69996||Mo-Su 07:00-19:00
+T|53.86494|8.69041||07:00-19:00
+T|53.86911|8.71528||
+T|53.87167|8.70881||
+T|53.87385|8.69452||
+T|53.87436|8.69899||Apr-Oct: 07:30-19:30
+T|53.87500|8.65395||Apr-Oct: 08:00-20:00
+T|53.87524|8.69099||Mo-Su 07:00-19:00
+T|53.87583|8.68875||24/7
+T|53.87610|8.69382|Bojenbad Grimmershörnbucht|Mo-Su 08:00-22:00
+T|53.88260|8.62963|Dünenweg|Apr-May: 08:00-20:00; Jun-Aug: 08:00-22:00; Sep-Oct: 08:00-20:00
+T|53.88278|8.68291||
+T|53.88428|8.67471||07:30-19:00
+T|53.88471|8.63563||Apr-May: 08:00-20:00; Jun-Aug: 08:00-22:00; Sep-Oct: 08:00-20:00; Oct-Mar: 08:00-dawn
+T|53.88581|8.64177|Panoramahochhaus Duhnen|Apr-May 08:00-20:00; Jun-Aug 08:00-22:00; Sep-Oct 08:00-20:00
+T|53.88598|8.65502||
+T|53.88629|8.64397|Haus der Kurverwaltung|Apr-May: 08:00-20:00; Jun-Aug: 08:00-22:00; Sep-Oct: 08:00-20:00; Oct-Mar: 08:00-sunset
+T|53.88689|8.64666||Apr-May: 08:00-20:00; Jun-Aug: 08:00-22:00; Sep-Oct: 08:00-20:00; Nov-Mar 08:00-18:00
+T|53.88738|8.65125|Stadion am Meer|May 08:00-20:00; Jun-Aug 08:00-22:00; Sep-Oct 08:00-20:00
+T|53.88798|8.68131|Spielplatz Kurpark|Apr-May: 08:00-20:00; Jun-Aug: 08:00-22:00; Sep-Oct: 08:00-20:00
+T|53.88809|8.67742|Kurpark Döse|Apr-May: Mo-Su 08:00-20:00 open;Jun-Aug: Mo-Su 08:00-22:00 open;Sep-Oct: Mo-Su 08:00-20:00 open; Oct-Mar: Mo-Su 08:00-sunset open
+T|53.88859|8.65540|Steinmarne|Apr-May 08:00-20:00; Jun-Aug 08:00-22:00; Sep-Oct 08:00-20:00
+T|53.88947|8.66167||
+T|53.89048|8.66659|Strandhaus Döse - Umkleidegebäude|Apr-May: 08:00-20:00; Jun-Aug: 08:00-22:00; Sep-Oct: 08:00-20:00;Oct-Mar: 08:00-sunset
+T|53.89057|8.67602||07:30-19:00; Mo-Su,PH off
+T|53.89098|8.67840|Messeplatz Döse|24/7
+T|53.89142|8.67669|Strandbad Kugelbake|Apr-May: 08:00-20:00; Jun-Aug: 08:00-22:00; Sep-Oct: 08:00-20:00; Nov-Mar 08:00-18:00

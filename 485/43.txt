@@ -1,0 +1,122 @@
+B|48.50526|8.77504|KALBACHER|Mo-Fr 06:45-12:30; Fr 15:00-18:00; Sa 06:00-12:30
+B|48.51360|8.74850|Bäckerei Miller|
+B|48.51616|8.70915|Bäckerei Miller|Mo-Fr 07:30-12:30, 14:30-18:00; PH off
+B|48.52277|8.64346|Bäckerei Bross|
+B|48.52451|8.64986|Ziegler's Backstube|
+B|48.53782|8.77063|Sehne|Mo-Fr 06:00-20:00; Sa 06:00-20:00
+B|48.53815|8.72353|Bäcker Seeger|
+B|48.54178|8.71456|Seeger|
+B|48.54808|8.72655|Ziegelers Backstube|
+B|48.54812|8.72007|Ziegler's Backstube|Mar-Oct: Mo-Fr 06:00-18:00; Mar-Oct: Sa 06:00-14:00; Mar-Oct: Su,PH 07:00-18:00; Nov-Feb: Mo-Fr 06:00-17:00; Nov-Feb: Sa 06:00-14:00; Nov-Feb: Su,PH 07:00-17:00
+B|48.54952|8.72246|Rentschler|Mo-Sa 07:00-20:00
+B|48.55009|8.72367|Sehne|Mo-Fr 05:30-19:00; Sa,Su 06:30-19:00
+B|48.55057|8.72380|Sehne|Mo-Fr 06:00-19:00; Sa 06:00-18:00; Su 08:00-18:00
+B|48.55080|8.72414|Ziegler|
+B|48.55106|8.72275|Seeger|
+B|48.55119|8.66196|Bäckerei Broß|
+B|48.55193|8.72313|Miller|
+B|48.55767|8.62026|Bäckerei Saur|
+B|48.56461|8.72632|Bäckerei Neuffer|
+B|48.56558|8.78246||
+B|48.56720|8.78159|Sehne|Mo-Fr 06:00-18:30; Sa 06:00-17:00; Su 08:00-17:00; PH 08:00-17:00
+B|48.57049|8.69125|Bäckerei Konditorei Raisch|
+B|48.57601|8.77480|Bäckerei Wörner|
+B|48.57864|8.68617|Backwelt Broß|Tu-Fr 05:30-18:00; Sa 06:00-13:00; Su 08:00-11:00
+B|48.58040|8.68170|Sehne|
+B|48.58507|8.60732|Genuss-Bäckerei|
+B|48.58534|8.61481|Ziegler|
+B|48.58544|8.67655|Bäckerei Konditorei Broß|
+B|48.58688|8.67603|Bäcker Seeger|
+C|48.52555|8.65062|Seniorenanlage Rosengarten|
+C|48.53326|8.77497|Kunst-Cafe|
+C|48.53401|8.77547|Schlosscafe, Bäckerei Seeger|
+C|48.53619|8.77547|Bistro Mocca|
+C|48.54815|8.72653|Back Lounge|
+C|48.55003|8.72483|Delice Eismanufaktur|
+C|48.55054|8.72449||
+C|48.55089|8.72296|Aprilmädchen|We-Fr 10:00-17:00; Sa 09:00-16:00
+C|48.55130|8.72271|Rathaus-Cafe|Mo-Th 10:00-18:00; Fr 10:00-20:00; Sa 09:30-18:00
+C|48.55181|8.72301|Punto Gelato|
+C|48.55224|8.72047|Café am Kleb|
+C|48.57359|8.76665|Ziegler's Backstube|Mo-Sa 06:00-20:00; Su 07:00-20:00
+C|48.57565|8.77448|Cafe Moccaecke|
+C|48.57879|8.68632|Carmy's Eisautomat|Mo-Su,PH 00:00+
+C|48.58464|8.60210|Eis Lounge|
+C|48.58474|8.60671|Fresh|
+C|48.58475|8.60210|Cafe Haag|
+C|48.58485|8.60099|Café Wohnzimmer|We-Su 09:00-18:00
+C|48.58628|8.60123|Cafe Amadeus|
+F|48.50699|8.77811|Friedhof Baisingen|
+F|48.50903|8.69977|Friedhof Schietingen|
+F|48.51163|8.77037|Jüdischer Friedhof Baisingen|
+F|48.51545|8.70669|Friedhof Gündringen|
+F|48.51678|8.61185|Friedhof Altnuifra|
+F|48.52472|8.65343|Friedhof Haiterbach|
+F|48.52571|8.74648|Friedhof Vollmaringen|
+F|48.52632|8.72296|Friedhof Iselshausen|
+F|48.52685|8.77469||
+F|48.53254|8.77795|Alter Friedhof Mötzingen|
+F|48.53291|8.60113||
+F|48.53983|8.68645|Jüdischer Friedhof Unterschwandorf|
+F|48.54004|8.63960|Friedhof Beihingen|
+F|48.54267|8.70417|Ruhewald der Stadt Nagold|
+F|48.54364|8.71264|Friedhof Nagold|
+F|48.54704|8.66208||
+F|48.55161|8.66267|Friedhof Oberschwandorf|
+F|48.55986|8.62067|Nazarener Friedhof|
+F|48.56405|8.61954|Friedhof Egenhausen|
+F|48.56627|8.77795|Friedhof Unterjettingen|
+F|48.56930|8.69065|Friedhof Rohrdorf|
+F|48.57348|8.65194|Friedhof Walddorf|
+F|48.57979|8.77551|Friedhof Oberjettingen|
+F|48.58201|8.70275|Friedhof Mindersbach|
+F|48.58258|8.61760|Waldfriedhof Altensteig|
+F|48.58473|8.73740|Friedhof Emmingen|
+F|48.58569|8.68187|Friedhof Ebhausen|
+F|48.58796|8.60369|Alter Friedhof|
+F|48.59161|8.72173|Friedhof Pfrondorf|
+F|48.59362|8.61342|Friedhof Altensteigdorf|
+M|48.52651|8.65604|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|48.53771|8.72429|Emin Süpermarket|
+M|48.53794|8.77050|Netto Marken-Discount|Mo-Fr 07:00-21:00; Sa 07:00-21:00
+M|48.54151|8.63845|Edeka|
+M|48.54395|8.72855|Aldi Süd|Mo-Sa 08:00-20:00
+M|48.54433|8.73003|Kaufland|Mo-Sa 07:00-22:00
+M|48.54810|8.72673|denn's Biomarkt|Mo-Sa 07:00-20:00
+M|48.54898|8.72700|Rewe to go|
+M|48.54951|8.72262|Rentschler|Mo-Sa 07:00-20:00
+M|48.55133|8.71310|Lidl|Mo-Sa 07:00-21:00
+M|48.55137|8.72653|Kreuzermarkt|
+M|48.55179|8.72724|MIX Markt|Mo-Fr 09:00-19:00; Sa 09:00-18:00
+M|48.55575|8.72491|Lidl|Mo-Fr 08:00-21:00; Sa 08:00-21:00; PH off
+M|48.55911|8.72414|Aldi Süd|Mo-Sa 08:00-20:00; Su off
+M|48.56339|8.77438|Aldi Süd|Mo-Fr 08:00-20:00; Sa 08:00-20:00; PH off
+M|48.56543|8.61857|Nahkauf Beilharz|Mo-Tu,Th-Fr 07:30-13:00,15:30-18:30; Sa 07:00-13:00; PH closed; We 07:30-13:00
+M|48.56910|8.69613|CAP-Markt|Mo-Sa 07:00-20:00
+M|48.57331|8.76379|Kaufland|Mo-Sa 07:00-22:00; Su, PH off
+M|48.58018|8.68176|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|48.58042|8.68114|Penny-Markt Ebhausen|Mo-Sa 07:30-21:00; PH off
+M|48.58056|8.68010|HEM Tankstelle|Mo-Fr 05:00-22:00; Sa 06:00-22:00; Su,PH 07:00-22:00
+M|48.58522|8.60740|EDEKA Rentschler|Mo-Sa 08:00-20:00
+M|48.58546|8.61153|Lidl|
+M|48.58565|8.61080|LOT "Laden Orientierung Treffpunkt" der Diakonie|
+M|48.58571|8.61679|Aldi Süd|Mo-Sa 08:00-20:00
+T|48.51588|8.70649||
+T|48.52486|8.78988||
+T|48.53850|8.78054|Toilette an der Grillhütte|
+T|48.55049|8.71868||
+T|48.55137|8.72268||
+T|48.55161|8.72170||
+T|48.55203|8.72464||
+T|48.55229|8.72047||Mo-Su 10:00-20:00
+T|48.55330|8.71728||
+T|48.55835|8.72376|Digel Kunden|
+T|48.58502|8.60098||
+T|48.58631|8.60429||
+T|48.58889|8.60120||
+W|48.50922|8.69987||
+W|48.52601|8.72280||
+W|48.53391|8.77494||24/7
+W|48.55110|8.72076||
+W|48.55197|8.72378||24/7
+W|48.56972|8.67807||

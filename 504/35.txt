@@ -1,0 +1,29 @@
+B|50.40952|7.15386|Bäckerei Schlich|Mo-Fr 05:30-18:00; We off; Sa 05:30-12:00; Su 07:00-11:00
+B|50.41218|7.15183|Ulrike's Kulturbackhaus|Mo-Fr 06:30-18:00; Sa 06:30-15:00; Su 08:00-11:00
+B|50.41813|7.12202|Die Lohner's|
+B|50.41931|7.12109|Bäckerei Mannebach|
+B|50.45496|7.19884|Bäckerei Genn|Mo off; Tu-Fr 06:00-16:00; Sa 06:00-12:00; Su,PH 07:30-10:30
+C|50.42473|7.15707|Bahnhof Engeln|Tu-Su 11:00-17:00
+C|50.42480|7.15693|Vulkan-Stube|Tu-Su 11:00-17:00
+C|50.47714|7.14459|Gut Schirmau|
+C|50.47753|7.14484|Gutsschenke "Remise"|May-Sep: Su 12:00-18:00
+C|50.48168|7.02517|Jane's Café|We,Fr 07:00-13:00,14:30-17:00; Th 07:00-13:00; Sa 07:00-16:00; Dec-Jan Sa 07:00-14:00 open "nach Absprache länger"; Su,PH 08:00-17:00; Mo,Tu off
+C|50.49702|7.17672|Vinxtbach Cafe|We-Fr 05:30-18:00; Sa 05:30-14:00; Su 08:00-16:00; PH We-Sa off "shop"
+F|50.40480|7.14778|Friedhof Weibern|
+F|50.40585|7.01792|Friedhof Kaltenborn|
+F|50.42007|7.12001|Friedhof Kempenich|
+F|50.43061|7.17356|Friedhof Brenk|
+F|50.43179|7.02160||
+F|50.44372|7.08570|Waldfriedhof|
+F|50.45543|7.13015|Friedhof Oberdürenbach|
+F|50.46502|7.06545|Friedhof Heckenbach|
+F|50.47255|7.10844|Friedhof Blasweiler|
+F|50.48159|7.02273|Friedhof Kesseling|
+F|50.48991|7.09892|Friedhof Ramersbach|
+F|50.49888|7.17583|Friedhof Königsfeld|
+M|50.41199|7.15207|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|50.41840|7.12197|EDEKA Keller|Mo-Sa 08:00-20:00; Su off
+M|50.48862|7.09565|Ernst Konitzko Nachf.|Mo 07:00-14:00,Tu-Fr 07:00-19:00,Sa 07:00-14:00
+M|50.49755|7.17784|Werner's Nahversorgungsmärkte Shop Königsfeld|Mo-Su 05:00-23:00
+T|50.42488|7.15686||
+W|50.45199|7.19895|Sauerbrunnen|

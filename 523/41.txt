@@ -1,0 +1,46 @@
+B|52.31823|8.36121|Bäckerei Schmidt|Mo-Fr 07:00-19:00; Sa 07:00-15:00
+B|52.31923|8.34653|Bäckerei Schmidt|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:30-17:00
+B|52.32072|8.34049|Schäfers Backshop|Mo-Sa 07:00-21:00; Su 08:00-13:00
+B|52.32162|8.34848|Bäckerei Schmidt|Mo-Fr 07:00-18:30; Sa 07:00-16:30; Su 07:30-12:00
+B|52.32563|8.33716||
+B|52.34490|8.22559|Berelsmann|
+B|52.35916|8.30344|Bäckerei Schmidt|Mo-Fr 08:00-19:00; Sa 07:00-14:00
+B|52.36190|8.30977|Bäckerei Schmidt|Mo-Fr 05:00-18:00; Sa 05:00-13:00; Su 07:30-15:00
+B|52.36294|8.30983|Kuhlmanns Backstube|
+B|52.36784|8.31584|Karlchens Backstube|
+C|52.31969|8.33840|Titgemeyer|Mo-Fr 06:00-18:00; Sa,Su,PH 05:30-17:00
+C|52.31983|8.34192|Eiscafe Italia|
+C|52.32004|8.33796|alte apotheke|Mo off; Tu,We 08:30-12:00; Th-Su 08:30-18:00
+C|52.32022|8.33965|Das Kleine Haus & Das Haus Nebenan|09:00-19:00
+C|52.32509|8.23300|Büngeler's Cafe|Sa, Su 14:00-18:00
+C|52.33415|8.33318|Alte Rentei|Feb 01-Dec 15 Fr 14:00-18:00; Feb 01-Dec 15 Sa-Su 11:00-18:00; Dec 16-Jan 31 off
+C|52.34019|8.36166|Ippenburger Café|May-Aug Su 11:00-18:00; May-Aug PH 11:00-18:00
+C|52.34487|8.22560|Berelsmann|
+C|52.36526|8.31330|Eiscafe Terruli|
+F|52.31713|8.39921||
+F|52.32229|8.34216|Friedhof Bad Essen|
+F|52.33441|8.33101||
+F|52.34212|8.22353||
+F|52.34667|8.24875|Friedhof Herringhausen|
+F|52.37340|8.31711||
+M|52.31821|8.36150|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.32082|8.34959|K+K|Mo-Sa 07:00-22:00; Su 08:00-13:00
+M|52.32093|8.34065|EDEKA Kuhlmann|Mo-Sa 07:00-21:00; Su 08:00-13:00
+M|52.32150|8.34840|Aldi|Mo-Sa 07:00-20:00; Oct 03 off; Oct 31 off; Dec 24 07:00-13:00; Dec 25-26 off; Jan 01 off
+M|52.32594|8.33709|Lidl|Mo-Sa 07:00-21:00
+M|52.34153|8.22053|Edeka Kuhlmann|Mo-Sa 07:00-21:00
+M|52.34240|8.23699|Lidl|
+M|52.34281|8.23702|K+K|
+M|52.34379|8.22455|Pusteblume Naturkost|Mo-Fr 08:30-18:00, Sa 08:00-13:00; PH off
+M|52.35870|8.30306|Aldi|Mo-Sa 07:00-20:00; Oct 03 off; Oct 31 off; Dec 24 07:00-13:00; Dec 25-26 off; Jan 01 off
+M|52.35912|8.30281|Victoria|
+M|52.35912|8.30442|K+K|Mo-Sa 08:00-22:00; Su,PH off
+M|52.36327|8.30972|Edeka Kuhlmann|Mo-Sa 07:00-21:00
+M|52.36417|8.31096|Lidl|Mo-Sa 07:00-21:00
+M|52.36779|8.31612|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.37214|8.20715|Calpam-Tankstelle|Mo-Su 06:00-21:00
+T|52.31977|8.34283||
+T|52.32209|8.34898||
+T|52.34002|8.36178||May-Aug Su 11:00-18:00; May-Aug PH 11:00-18:00
+W|52.34756|8.23115||
+W|52.37153|8.22968||

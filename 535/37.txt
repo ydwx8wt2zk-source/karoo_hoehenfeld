@@ -1,0 +1,20 @@
+B|53.50102|7.48822|Lorenz Bäcker Victorbur|
+B|53.53369|7.53874|Uwe Ennen|
+B|53.59193|7.45741|Victorbur|Mo-Fr 06:00-18:00; Sa 06:00-14:00; Su 07:30-11:00
+C|53.51020|7.47765||
+C|53.51021|7.47768|Eis-Café|
+C|53.55496|7.43045|Cafè Zum Ewigen Meer|Apr-Oct: Tu-Su 13:00-18:00; Nov-Mar: Sa-Su,PH 13:00-17:00
+F|53.50859|7.47304|Friedhof Tannenhausen|
+F|53.51121|7.53630|Friedhof Plaggenburg|
+F|53.51999|7.47415|Gedenkstätte Kriegsgefangenenlager Aurich-Tannenhausen|
+F|53.57530|7.54587||
+F|53.59100|7.45829|Friedhof Westerholt|
+F|53.59174|7.45943||
+M|53.51224|7.55232|SCORE-SB-STATION|Mo-Fr 05:00-23:00; Sa 06:00-22:00; Su 08:00-22:00
+M|53.53402|7.54189|A & O Markt|
+M|53.58649|7.46019|Aldi|Mo-Sa 07:00-20:00
+M|53.58935|7.45916|Lidl|Mo-Sa 07:00-21:00
+M|53.58978|7.45708|EDEKA|Mo-Sa 07:00-20:00
+T|53.52240|7.47343||
+T|53.52367|7.47544||
+T|53.55497|7.42951||

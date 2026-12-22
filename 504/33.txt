@@ -1,0 +1,49 @@
+B|50.43773|6.64939|Bäckerei Bell|Mo-Sa 06:30-13:30; PH off
+B|50.44145|6.62570|Bell - Bäckerei, Konditorei, Cafe|Mo-Fr 06:00-18:00; Sa 06:00-14:00; Su 08:00-9:30
+B|50.44711|6.65777|Bäckerei Milz|
+B|50.44984|6.66296|Bäckerei Bell|Mo-Sa 07:00-20:00; PH off
+B|50.47265|6.71152|Bäckerei Bell|Mo-Fr 06:15-17:00; Sa 06:15-13:00
+B|50.49537|6.62128|Kleins Backstube|
+C|50.43693|6.65059|Eiscafé San Marco|
+C|50.43786|6.65438|Ahr Zeit Café & Weinbar|Mo-Th off, We-Sa 14:00-22:00, Su 08:30-17:00
+C|50.43913|6.64340|Café Klösterchen|
+C|50.45014|6.66837||
+C|50.49228|6.62854|sooo lecker Backwaren Kuchen & Torten Service|Tu-Fr 08:30-11:00, 14:30-17:00; Sa-Mo 08:30-17:00
+C|50.49246|6.62825|Solo Qui Eismanufaktur|
+C|50.49441|6.63260|Zur Römerquelle|Mo-Sa 07:00-18:00; Su 08:00-18:00
+C|50.49509|6.70906|Frohngauer Dorftreff "Alte Schule"|Mo,Tu,Th,Fr off "Sommer":; We 15:00-18:00; Sa,Su 08:00-18:00; PH "nach Aushang"; Mo-Fr off "Winter":; Sa,Su 08:00-17:00; PH "nach Aushang"
+F|50.41058|6.72835||
+F|50.41673|6.74635||
+F|50.42388|6.69620||
+F|50.43839|6.65477||
+F|50.44304|6.62503||
+F|50.44477|6.65173||
+F|50.45069|6.68280||
+F|50.45400|6.74063||
+F|50.46208|6.77665|Friedhof Hümmel|
+F|50.46926|6.74896|RuheForst Hümmel|
+F|50.47498|6.71151||
+F|50.49273|6.67662||
+F|50.49281|6.64047||
+F|50.49535|6.71014||
+F|50.49820|6.73876||
+M|50.41372|6.75020|Carmens Dorfladen|Tu-Sa 06:30-11:00; Th-Fr 14:30-17:00; Su 07:30-10:00
+M|50.41516|6.71843||Mo-Su 08:00-11:00; 15:00-18:00
+M|50.44964|6.66057|Lidl|Mo-Sa 07:00-21:00; PH off
+M|50.44995|6.66106|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|50.45005|6.66820||
+M|50.45008|6.66305|REWE|Mo-Sa 07:00-22:00; Su,PH off
+M|50.47358|6.71226|EDEKA|
+M|50.49148|6.62767|naturale - der Bioladen|Tu-Fr 10:00-13:30, 15:00-18:00; Sa 09:30-13:00
+M|50.49245|6.62883|Ina's Scheune|
+M|50.49507|6.70910|Frohngauer Dorftreff "Alte Schule"|Mo,Tu,Th,Fr off "Sommer":; We 15:00-18:00; Sa,Su 08:00-18:00; PH "nach Aushang"; Mo-Fr off "Winter":; Sa,Su 08:00-17:00; PH "nach Aushang"
+M|50.49557|6.62122|REWE|Mo-Sa 08:00-22:00; Su, PH off
+T|50.43636|6.65147||
+T|50.43783|6.65427||
+T|50.45017|6.66844||
+T|50.48718|6.62871||
+T|50.48840|6.67403||
+T|50.48957|6.67517||
+T|50.49238|6.63056||
+W|50.41466|6.63437||
+W|50.43542|6.65509||

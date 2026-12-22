@@ -1,0 +1,126 @@
+B|50.90017|4.73487|Laermans Danny|Tu-Fr 07:00-18:00; Sa 07:00-16:00; Su 07:00-13:00
+B|50.90240|4.67586|Tartinne de|closed
+B|50.90274|4.61796|Brooderij Van Velthem|
+B|50.90328|4.62166|Gielis|
+B|50.90479|4.72150|Brood & Banket|Tu-Fr 07:00-17:00; Sa 07:00-13:00
+B|50.90664|4.67018|Bakkerij Govaerts-Thys|We-Fr 07:30-12:30, 13:30-18:00; Sa 08:00-15:30, Su 07:30-12:00
+B|50.90682|4.67617|De Open Bakker|Tu-Fr 07:00-17:30; Sa 07:30-16:00; Su 07:30-13:00
+B|50.92033|4.75692|Walt en Vicky|Tu-Fr 09:00-16:00; Sa-Su 07:00-13:00
+B|50.92457|4.72116|Au Flan Breton|
+B|50.92630|4.69439|Bakkerij Wijgmaal|
+B|50.92730|4.63702||
+B|50.92946|4.72387|Vleugels|We-Fr 07:00-17:00; Sa-Su 07:00-15:00
+B|50.93400|4.72704|Bakker Stijn|Mo off; Tu-Fr 07:00-18:00; Sa 07:00-17:00; Su 07:00-13:00
+B|50.95149|4.70844|Salt & Sweet Bakery|Tu-We 07:30-17:00; Sa 07:00-14:00; Su 07:00-12:30
+B|50.95566|4.67828|Van Aeken|
+B|50.95916|4.74490|Bakkerij Stijn|Mo off; Tu-Fr 07:00-18:00; Sa 07:00-17:00; Su 07:00-13:00
+B|50.95958|4.63181|Sint Hubertus|
+B|50.96367|4.60953|'t Pateeke|
+B|50.96426|4.79807|Bakkerij Rubbens Gelrode|
+B|50.96510|4.73901|Brood & Banket Van Praet (Rotselaar)|
+B|50.97254|4.69914|bakkerij Wouters|Mo-Tu off; We-Th 07:00-18:00; Fr 07:00-16:00; Sa 07:00-17:00; Su 07:00-14:00
+B|50.97535|4.62999|Bon Appetit|
+B|50.97701|4.63601|Steelandt|
+B|50.97722|4.63415|Van Praet|
+B|50.98531|4.78155|Brood & Banket Van Praet (Betekom)|
+B|50.99461|4.68577||
+C|50.90125|4.62361|Rozenhof|
+C|50.90196|4.62237|Old Time|
+C|50.90246|4.66763|BAR Swings|
+C|50.91244|4.72133|Den ijscontainer|We-Sa 14:00-21:00; Su 10:00-21:00
+C|50.91333|4.69095|'t is goe!|Tu-Fr 09:00-17:00; Sa 09:00-12:00
+C|50.91475|4.71568|Bij Sophie|Mo-Fr 10:00-15:00
+C|50.91632|4.67872|De Vloer|
+C|50.92822|4.72444|Foodmaker|Mo-Tu,Th-Fr 16:00-23:00; We 11:00-23:00; Sa 09:00-20:00; Su 11:00-18:00
+C|50.93947|4.66529|Maritime|Apr-Oct: Tu-Su 11:00+
+C|50.94412|4.76118|'T Hellegat|
+C|50.94647|4.64394|De Brousse|
+C|50.94750|4.60533|Café Afspanning|
+C|50.95007|4.64264|Lust Cold & Creamy|We-Su 14:00-21:00
+C|50.95584|4.67916|'t Schuurke|
+C|50.96193|4.64053|Den Dijk|
+C|50.96308|4.71376|'t IJshoorntje|Tu-Su 14:00-21:00
+C|50.97778|4.63529||
+C|50.98612|4.78660|Eagle Ice|We-Su 14:00-20:00
+C|50.98635|4.77459|Taverne De Pelgrim|
+C|50.98757|4.78528|Cafeteria Sporthal|
+C|50.99087|4.70451|Den Dok|
+C|50.99091|4.70340|Raadshuis|
+C|50.99187|4.70383|Zaal De Lindebloesem|
+C|50.99302|4.70283|Elmiki|
+C|50.99317|4.70675|Miel Van Kest|
+C|50.99546|4.67911|Bij den Bas|
+C|50.99774|4.79653|Cafetaria Gemeentelijk Sportcentrum|
+F|50.90005|4.64083|Begraafplaats Winksele|
+F|50.90085|4.62524||
+F|50.90216|4.69819|Begraafplaats Wilsele-Sint Martinus|
+F|50.90484|4.68035|Begraafplaats Herent|
+F|50.91809|4.74388|Begraafplaats Holsbeek|
+F|50.92601|4.71883|Begraafplaats Wilsele-Putkapel|
+F|50.92937|4.69986|Oude Begraafplaats Wijgmaal|
+F|50.93281|4.68535|Begraafplaats Wijgmaal Kroonstraat|
+F|50.93371|4.63336||
+F|50.93713|4.61767||
+F|50.94108|4.64412|Begraafplaats Tildonk|
+F|50.94473|4.64377||
+F|50.94685|4.76311|Begraafplaats Wezemaal|
+F|50.95270|4.71744|Begraafplaats Rotselaar|
+F|50.95379|4.68069|Begraafplaats Wakkerzeel|
+F|50.95797|4.79824|Dierenbegraafplaats|
+F|50.96192|4.73945|Begraafplaats Heikant|
+F|50.96283|4.62996||
+F|50.97167|4.70233|Begraafplaats Werchter|
+F|50.97844|4.63564|Begraafplaats Haacht|
+F|50.98149|4.61986||
+F|50.98873|4.78357|Begraafplaats Betekom|
+F|50.99083|4.68190|Gemeentelijke begraafplaats Ninde|
+F|50.99553|4.70926|Begraafplaats Tremelo|
+F|50.99638|4.63021|Begraafplaats Keerbergen|
+F|50.99982|4.75087|Begraafplaats Baal|
+M|50.90084|4.63007|Proxy Delhaize|Mo-Sa 08:00-19:00; Su,PH 08:00-13:00
+M|50.90111|4.67957||
+M|50.90123|4.66815|Louis Delhaize|Mo-Fr 08:00-19:00; Sa-Su 08:00-18:00
+M|50.90638|4.67009|Ria dagwinkel|
+M|50.90914|4.67793|The Shop|Mo-Fr 05:30-20:00; Sa 07:00-19:00; Su 08:00-18:00
+M|50.91051|4.67351|Carrefour|Mo-Sa 08:30-19:30
+M|50.91177|4.66389|Colruyt|Mo-Sa 08:00-20:00; Fr 08:00-21:00
+M|50.91192|4.66715|ALDI|Mo-Sa 08:30-19:00
+M|50.91206|4.66163|Bio-Planet|Mo-Sa 09:00-19:00
+M|50.91242|4.71913|AD Delhaize|Mo-Fr 09:00-20:00; Sa 09:00-19:00
+M|50.91296|4.71861|Aldi|Mo-Sa 08:30-19:00
+M|50.91603|4.71631|Carrefour Express|Mo-Fr 06:00-22:00; Sa,Su 09:00-18:00
+M|50.92907|4.72534|Delhaize|
+M|50.93084|4.69738|Eurospar|Sa 08:30-18:00;Su 08:30-12:00;Tu-Fr 08:30-18:30
+M|50.94081|4.73453|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|50.94253|4.64306|Shopeez|Mo,We,Th,Sa,Su,PH 08:00-20:00; Fr 08:00-21:00
+M|50.94776|4.74950|AD Delhaize|Mo 12:00-20:00; Tu-Sa 08:00-20:00; Su 07:00-13:00
+M|50.95808|4.77152|Avia|
+M|50.95945|4.63806|Eurospar|
+M|50.96070|4.60001|Carrefour Express|
+M|50.97289|4.62679|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.97542|4.63008||
+M|50.97740|4.63717|Delhaize|
+M|50.97789|4.62819|ALDI|Mo-Sa 08:30-19:00
+M|50.97822|4.64005|Albert Heijn|
+M|50.98629|4.78127|Proxy Delhaize|
+M|50.98644|4.78439|ALDI|
+M|50.98714|4.78842|Nachtwinkel Moonlight|
+M|50.99048|4.70525|AD Delhaize|
+M|50.99404|4.70236|Carrefour Market|
+M|50.99438|4.69970|Aldi|
+M|50.99490|4.74577|Carrefour Market|
+M|50.99626|4.71132|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+T|50.90308|4.70145||
+T|50.92571|4.70623||
+T|50.93258|4.68544||24/7
+T|50.95053|4.71135||
+T|50.95176|4.70988|Gemeentehuis Rotselaar|
+T|50.95192|4.71721||
+T|50.96123|4.72383||
+T|50.97003|4.69372|Dienstencentrum Oude Pastorie|
+T|50.97833|4.72471||
+T|50.99231|4.70805|Openbaar toilet De Vinneweg|
+W|50.91075|4.70913||24/7
+W|50.92556|4.70590||24/7
+W|50.93052|4.72169||
+W|50.94756|4.76458||

@@ -1,0 +1,59 @@
+B|50.40595|5.06531|Boulangerie Sohet-Laloux|
+B|50.42625|5.02344|Pain & Passion|Mo, Th, Fr 07:30-18:00; Sa 07:00-17:30; Su 07:00-16:30
+B|50.43503|5.11914|Boulangerie Carpentier|Sa 07:30-17:00; Su 07:30-16:00
+B|50.44332|5.01253|Moulin du Samson|We-Fr 11:00-14:00; Sa 09:00-12:00
+B|50.45443|5.11142|La voie des saveurs|Tu-Fr 11:00-18:00; We off; Sa,Su 08:00-12:30
+B|50.45957|5.12636|La FourNilière|
+B|50.48942|5.09722|Dumont|Tu-Su 07:00-18:00
+B|50.49021|5.09665|Le Neufchâtel|We-Sa 07:00-18:00; Su 07:00-16:00
+B|50.49105|5.09669|Tartines & Gourmandises|Mo-We,Fr,Sa 07:00-18:00; Su 07:00-13:00
+B|50.49805|5.08125|Le Temps des Douceurs|Tu 09:00-18:00; We,Th 08:00-18:00; Fr 08:00-17:00; Sa,Su 08:00-15:00
+C|50.48792|5.09770|Café Bon Bec|We,Th 14:00-18:00; Fr 14:00-20:00; Sa 10:00-21:00
+C|50.49177|5.09374|Hollywood Café|
+C|50.49198|5.10045|Le Chocolathé|We,Fr 12:00-17:00; Sa 11:00-17:30
+F|50.40037|5.07305|Cimetière de Gesves|
+F|50.41333|5.17867|Cimetière d'Évelette|
+F|50.42771|5.01762||
+F|50.43645|5.07317||
+F|50.43950|5.12988|Cimetière d'Ohey|
+F|50.44032|5.15085|Cimetière d'Haillot|
+F|50.44666|5.19432|Cimetière de Jallet|
+F|50.45155|5.07438||
+F|50.45617|5.17610|Cimetière de Perwez|
+F|50.46383|5.11720|Cimetière de Coutisse|
+F|50.46419|5.01430||
+F|50.47025|5.07962||
+F|50.47168|5.03364||
+F|50.47665|5.08598||
+F|50.48387|5.09774|Ancien cimetière d'Andenne|
+F|50.48393|5.18314|Cimetière de Solières|
+F|50.49171|5.03444|Cimetière de Sclayn|
+F|50.49213|5.11030||
+F|50.49253|5.09343|Cimetière des fusillés|
+F|50.49471|5.00857|Cimetière de Vézin|
+M|50.40622|5.06617||
+M|50.43117|5.12544|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|50.43294|5.12552|Intermarché|Mo-Su 08:30-19:30
+M|50.44135|5.14899|Chez Paulette|
+M|50.44257|5.11968|Proxy Delhaize|Mo 12:00-19:00; Tu-Sa 08:30-19:00; Su 08:30-12:30
+M|50.44671|5.11779||24/7
+M|50.45293|5.11501|Piragri|Mo-Fr 07:00-19:30; Sa 07:00-19:00; Su 09:00-18:00
+M|50.47196|5.03741||
+M|50.48757|5.02523||
+M|50.48844|5.09746|Andenne Mini Market|
+M|50.48845|5.09715|Bio&Co|Mo-Fr 09:30-18:00; We,Th off; Sa 09:30-13:00
+M|50.48954|5.09837|Bio Délices|Mo-Sa 09:30-18:30; We 13:00-18:30; Jul 13-28 Mo-Sa off
+M|50.49008|5.02929|Au p'tit oubli|
+M|50.49148|5.09623|Alimentation générale|
+M|50.49169|5.08927|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00
+M|50.49208|5.09180|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00; PH off
+M|50.49261|5.09806|Spar|Mo 13:00-19:30; Tu-Sa 08:00-19:30; Su 08:00-13:00
+M|50.49356|5.10370|Intermarché|Mo-Sa 07:00-20:00; Su 08:00-19:00
+M|50.49398|5.10120|ALDI|
+M|50.49417|5.10504|AD Delhaize|Mo-Sa 08:00-19:00; Su 08:00-12:30
+M|50.49584|5.09516|Andenne super market|
+M|50.49817|5.08124|Chez Billy|
+T|50.43360|5.00391||
+T|50.48890|5.09872||24/7
+W|50.47039|5.07986||
+W|50.48409|5.14248||

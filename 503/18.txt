@@ -1,0 +1,55 @@
+B|50.38264|3.71783|La petite boulangère|
+B|50.39667|3.77882|Boulangerie "La mie dorée"|
+B|50.39867|3.78586|Boulangerie - patisserie Pierre Saey|
+B|50.39904|3.66860||
+B|50.39918|3.78469|Michel|
+B|50.39997|3.65925|Marie Blachère|Mo-Sa 06:30-19:30; Su off
+C|50.34123|3.72661|Le Beau Vallon|
+C|50.34834|3.73387|Au Bon Vieux Temps|
+C|50.36702|3.73331|L'Oiseau Bleu|
+C|50.38630|3.75592|Maison du Peuple de Wihéries|
+C|50.39821|3.77270|La Cablerie|
+F|50.30515|3.72245|Cimetière de La Flamengrie|
+F|50.32165|3.68053||
+F|50.32406|3.74122||
+F|50.32476|3.67259||
+F|50.32974|3.70630|Tombes de Guerre du Commonwealth|
+F|50.33685|3.65658|Cimetière britannique|
+F|50.33815|3.73835||
+F|50.34896|3.73275||
+F|50.34977|3.69340||
+F|50.35663|3.77244||
+F|50.36135|3.79535||
+F|50.36388|3.71626||
+F|50.36748|3.77654|Cimetière d'Athis|
+F|50.37114|3.69814||
+F|50.37184|3.73659||
+F|50.37609|3.66811||
+F|50.37882|3.66415||
+F|50.38103|3.71332||
+F|50.38679|3.74133|Wihéries Cermetery CWGC Plot|
+F|50.38761|3.74087|Cimetière de Wihéries|
+F|50.38761|3.74087||
+F|50.39267|3.77584|Cimetière de Dour|
+F|50.39334|3.77403|Cimetière de Dour|
+F|50.39442|3.69055||
+F|50.39691|3.67081|Category:Quievrechain Communal Cemetery, Commonwealth Plot|
+F|50.39798|3.67100|Cimetière de Quiévrechain|
+F|50.39912|3.75097||
+M|50.30985|3.71661|Beaumont|
+M|50.33293|3.69389|Louis Delhaize|Mo-Fr 07:30-18:30; Sa-Su 08:00-12:30
+M|50.36365|3.64755|Ferme Dupont|
+M|50.38751|3.75596|Louis Delhaize|
+M|50.39162|3.69556|Bio’pic|
+M|50.39331|3.78763|Épicerie "Chez Christiane"|Tu-Sa 08:00-18:00; Su 08:00-12:00
+M|50.39418|3.77706|Louis Delhaize|
+M|50.39524|3.77501|AD Delhaize|
+M|50.39570|3.67099|Ô Discount|
+M|50.39583|3.76802|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.39705|3.76666|Lidl|
+M|50.39734|3.77144|Carrefour Market|
+M|50.39809|3.77091|ALDI|Mo-Sa 08:30-19:00
+M|50.39849|3.78666|Traiteur|
+M|50.39902|3.75339|Carrefour Market|
+M|50.39980|3.66129|Match|
+W|50.32430|3.74088||

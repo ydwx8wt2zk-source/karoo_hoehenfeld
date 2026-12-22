@@ -1,0 +1,85 @@
+B|51.12221|9.54074|Back-Stop|Mo-Sa 05:00-18:00; Su 07:30-18:00
+B|51.12591|9.54399|Guter Gerlach|Mo-Sa 07:30-20:00; Su 07:30-11:00
+B|51.12903|9.43800|Schwälmer Brotladen|Mo-Sa 07:00-20:00; Su 07:30-11:00
+B|51.13280|9.54190|Pappert|
+B|51.13407|9.42885|Most|
+B|51.13537|9.42778|Bäckerei Apel|Mo-Sa 07:00-20:00; PH Su off
+B|51.17245|9.51392|Schwälmer Brotladen|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-17:00; PH off
+B|51.17355|9.51259|Bäckerei Schade|
+C|51.12059|9.53677|Schwälmer Brotladen|Mo-Fr 05:00-18:30; Sa 05:30-17:00; Su 06:30-17:30
+C|51.12320|9.55179|Bistro Flair|
+C|51.12625|9.54614|Cafe am Bahnhof|Mo-Fr 06:00-17:00
+C|51.13136|9.54443|Schwälmer Brotladen Rathaus-Café|Mo-Fr 07:30-18:30; Sa 07:30-17:00; Su 08:30-17:00
+C|51.13152|9.54331|Eiscafé Granziera|Feb-Oct: Mo-Su 09:00-22:00
+C|51.13161|9.54356|MarkTplatz|We,Fr 10:00-17:00; Th 09:00-17:00; Sa 10:00-14:00
+C|51.13179|9.54331|Galata|
+C|51.13183|9.54588|Gelateria al Ponte|
+C|51.13223|9.54602|Krone|Tu-Sa 11:00-19:00; Su 11:00-18:00; Mo off
+C|51.13285|9.54263|Eiscafé Elisa|Tu-Su 10:30-19:00
+C|51.13544|9.42208|Einfach nur so|Fr-Su 14:00-18:00
+C|51.13571|9.42271|Eiscafé Venezia|
+C|51.13581|9.53884|Café Auszeit & Sportsbar Time-out|We-Sa 14:00-22:00, Su 14:00-18:00
+C|51.19903|9.43206|Henners Cafe|Sa-Su 11:00-17:00
+F|51.10553|9.47222|Friedhof Hilgershausen|
+F|51.11244|9.57484|Friedhof Adelshausen|
+F|51.11412|9.41745||
+F|51.11842|9.46853|Friedhof Beuern|
+F|51.12047|9.52938|Friedhof Obermelsungen|
+F|51.12274|9.52962|Friedhof Obermelsungen|
+F|51.12905|9.53629|Jüdischer Friedhof Melsungen|
+F|51.12939|9.54284|Alter Friedhof|
+F|51.13196|9.44082|Friedhof Gensungen|
+F|51.13450|9.55226|Neuer Friedhof|
+F|51.13541|9.41321|Neuer Friedhof|
+F|51.13559|9.48328|Friedhof Heßlar|
+F|51.13578|9.41518|Alter Friedhof|
+F|51.13727|9.41623|Jüdischer Friedhof Felsberg|
+F|51.14019|9.59574|Friedhof Kirchhof|
+F|51.14508|9.49072|Friedhof Melgershausen|
+F|51.14577|9.56746|Friedhof Schwarzenberg|
+F|51.15310|9.41585|Friedhof Böddiger|
+F|51.15616|9.54481|Friedhof Röhrenfurth|
+F|51.16631|9.51448|Friedhof Lobenhausen|
+F|51.16762|9.44498|Friedhof Altenbrunslar|
+F|51.17204|9.51700|Friedhof Körle|
+F|51.17228|9.44194|Friedhof Neuenbrunslar|
+F|51.17785|9.41628|Friedhof Deute|
+F|51.17822|9.49778|Friedhof Wagenfurth|
+F|51.18094|9.44808|Friedhof Wolfershausen|
+F|51.18291|9.55206|Friedhof Empfershausen|
+F|51.18315|9.48295|Friedhof Büchenwerra|
+F|51.18681|9.46587|Friedhof Ellenberg|
+F|51.18924|9.59250|Friedhof Eiterhagen|
+F|51.19054|9.49348|Friedhof Grebenau|
+F|51.19264|9.40743|Friedhof Dissen|
+F|51.19862|9.51588|Friedhof Albshausen|
+F|51.19958|9.48363|Friedhof Guxhagen|
+F|51.19969|9.49575||
+M|51.12569|9.54354|EDEKA|Mo-Sa 07:30-20:00
+M|51.12875|9.53547|Lidl|Mo-Sa 08:00-21:00; Su off
+M|51.12888|9.54918|Aldi|Mo-Sa 07:00-21:00
+M|51.12932|9.43801|EDEKA|Mo-Sa 07:00-20:00
+M|51.12936|9.53545|star|Mo-Fr 05:00-22:00; Sa-Su 07:00-22:00
+M|51.13190|9.54313|Jazia Markt|
+M|51.13212|9.54556|Melsunger Frischemarkt|Mo-Sa 08:30-19:00
+M|51.13454|9.42628|Esso Rietschle|Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 08:00-21:00
+M|51.13463|9.54157|tegut|Mo-Th 07:00-21:00; Fr,Sa 07:00-22:00
+M|51.13505|9.42742|Aldi|Mo-Su 07:00-20:00
+M|51.13549|9.42766|REWE|Mo-Sa 07:00-21:00; PH Su off
+M|51.16821|9.51999|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|51.18062|9.41252|Autohaus Schäfer|
+M|51.18548|9.46669|Bohn|
+T|51.11515|9.42414||
+T|51.13150|9.54400||
+T|51.13319|9.54449||
+T|51.13399|9.55282||
+T|51.13657|9.42013||
+T|51.14373|9.46464||
+T|51.17368|9.51287||
+T|51.17657|9.47178||
+T|51.18036|9.47419||
+T|51.19907|9.43200||
+W|51.12374|9.56227||
+W|51.13157|9.54554|Melsunger Partnerschaftsbrunnen|
+W|51.13200|9.54270||
+W|51.13319|9.54124||

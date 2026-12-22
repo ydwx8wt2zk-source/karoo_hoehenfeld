@@ -1,0 +1,168 @@
+B|49.30075|7.36794|Sprengard|Mo-Sa 05:30-12:00
+B|49.30156|7.36960|Bäckerei Heusser|Tu-Fr 05:30-13:30; Sa 05:30-12:30; Su 08:00-11:00; Mo off
+B|49.30966|7.31588|Bäckerei Ecker|
+B|49.31041|7.27877|Barbarossa|Mo-Fr 06:00-18:00; Sa 07:00-14:00; Su 07:00-18:00
+B|49.31231|7.33623|Gillen|Mo-Sa 05:00-18:00; Su 07:30-17:00
+B|49.31254|7.27915|Bäckerei Hock|Mo-Fr 06:30-12:30, 14:30-18:00; Sa 07:00-12:30
+B|49.31304|7.34408|Bäcker Lenert|
+B|49.31494|7.33336|Biebelhausener Mühle|Mo-Sa 08:00-20:00
+B|49.31531|7.27101|Bäckerei Konditorei Leibrock|Mo,Tu,Th,Fr 05:30-15:00; We,Sa 05:30-12:00; Su,PH off
+B|49.31746|7.34197|Brot und Sinne|Mo-Fr 05:30-18:00; Sa 07:00-18:00
+B|49.31819|7.32289|Stefan Anstadt Bäckerei|
+B|49.31976|7.33897|Balkan Bäckerei Hasi|Mo-Sa 07:00-20:00; Su 08:00-20:00
+B|49.32157|7.33867|Barbarossa Bäckerei|Mo-Sa 07:00-18:00; Su 08:00-18:00
+B|49.32184|7.34165|Brot und Sinne|
+B|49.32281|7.33915|Barbarossa Bäckerei|
+B|49.32369|7.20799|Bäckerei Gachot|
+B|49.32397|7.21915|Zöllner|Mo-Sa 05:00-18:15; PH,Su 07:00-18:00
+B|49.32623|7.28823|Zöllner|
+B|49.32726|7.33801|Balkan Bäckerei|
+B|49.32762|7.33726|Gillen|Mo-Sa 05:00-18:00; Su 07:00-17:00
+B|49.32832|7.33023|Ecker|
+B|49.33155|7.33718|Lenert|Mo-Fr 05:00-13:00; Sa 05:30-12:00; Su 08:00-12:00
+B|49.33359|7.33059|Bäckerei Gerhard Ecker|
+B|49.34281|7.20057|Becker|
+B|49.34335|7.35957|Barbarossa|
+B|49.34762|7.22148|Lenert|
+B|49.34777|7.27135|Zöllner|Mo-Sa 05:00-18:15; Su,PH 07:00-18:00
+B|49.34921|7.22640|Borsdorff|
+B|49.34959|7.26708|Bäckerei Ecker im REWE|
+B|49.35055|7.22293|Bäckerei Ecker|
+B|49.35282|7.26633|Bäckerei-Café Zöllner|
+B|49.35994|7.26453|Bäckerei Kondotorei Reichhart|
+B|49.36391|7.26031|Conrad|
+B|49.36420|7.25942|Kluding|
+B|49.36971|7.32341|Reichhart|Mo-Sa 05:30-12:00
+B|49.38296|7.21069|Klosterbäckerei|
+B|49.38651|7.33425|Barbarossa Bäckerei|Mo-Fr 05:30-18:00; Sa 06:00-13:00; Su 07:00-17:00
+B|49.39039|7.33723|Jung|
+C|49.30747|7.34206|Bistro am Personalkasino|Mar-Oct Mo-Fr 06:30-17:00; Nov-Feb Mo-Fr 06:30-16:00
+C|49.30894|7.34350|Cafeteria in der Frauen- und Kinderklinik|Mo-Fr 07:30-18:00; Sa 12:00-18:00; Su,PH 14:00-18:00
+C|49.31241|7.33565|Eiscafé Amore|
+C|49.31632|7.34886|Cafeteria|
+C|49.31798|7.33751|The Moment|Tu-Fr 11:00-19:00; Sa 11:00-18:00
+C|49.31983|7.33622|Brett und Bohne|Su-Th 18:00-23:30; Fr-Sa 18:00 - 00:30
+C|49.31987|7.33617|akifs lounge|
+C|49.31999|7.33910|Ennie's|Fr-Sa 09:00-14:00; Su 09:00-17:00
+C|49.32002|7.33853|Garaschnick Espresso Bar|
+C|49.32075|7.34021|Eiscafe De Lazzero|
+C|49.32108|7.33331|Café Goethe, Tagescafé für Menschen mit psych. Problemen|
+C|49.32113|7.33710|Café Zauberlehrling|
+C|49.32114|7.34095|Café Chili|Mo-Sa 09:00-15:00; Su off
+C|49.32136|7.33772|Lord|
+C|49.32174|7.33892|dolce amaro|
+C|49.32180|7.34197|Michas Dekoccino|
+C|49.32203|7.34115|Gelat!Oh|Mo-Su 11:00-19:00
+C|49.32398|7.34011|A. Pascha|Su-Th 16:00-01:00, Fr,Sa 16:00-02:00
+C|49.32399|7.34034|Cafe GenussWerkstatt|
+C|49.32420|7.22017|Eiscafe Fortunella|Mo-Sa 09:30-20:00; PH,Su 10:00-20:00
+C|49.32560|7.33936|Café Monaco|Mo-Fr 12:00-18:00+; Sa 15:00-18:00+
+C|49.34338|7.35962||
+C|49.34570|7.27673|Curry Schörry|
+C|49.34643|7.31091|Segafredo|
+C|49.34738|7.25711|Cafe Lana|
+C|49.34830|7.25728|Eiscafé Florenz|
+C|49.34854|7.26318|Zumtobel|
+C|49.34879|7.22474|Toni's Eis|
+C|49.35005|7.25332|Murmels Bistro|
+C|49.35194|7.24216|Barbarossa Bäckerei|
+C|49.36554|7.31536|Eiscafe Il Lago|
+C|49.36925|7.31959|Bistro am Minigolf|Mo off
+C|49.37148|7.32150|Café Restaurant am Schlossweiher|We-Su 11:30-18:00
+C|49.37297|7.37513|Segafredo|24/7
+C|49.38773|7.33382|W4 - Das Stadtcafé Waldmohr|Mo-Tu, Th 08:00-17:00; We, Fr 08:00-12:00
+C|49.38846|7.33427|Gelat!Oh|Tu-Su 11:00-19:00
+F|49.30546|7.39937||
+F|49.30750|7.34026||
+F|49.31352|7.31541|Städtischer Friedhof Beeden|
+F|49.31790|7.26909||
+F|49.31810|7.21847|Zentralfriedhof|
+F|49.32044|7.24185|Friedhof Kohlhof|
+F|49.32176|7.28069||
+F|49.32387|7.34953||
+F|49.32410|7.35468||
+F|49.32433|7.35604|Ehrenfriedhof|
+F|49.32628|7.35615|Friedhof Homburg|
+F|49.32921|7.21691|Friedhof Ludwigsthal|
+F|49.33418|7.25962|Friedhof Niederbexbach|
+F|49.34033|7.36226|Friedhof Sanddorf|
+F|49.34195|7.29308|Friedhof Kleinottweiler|
+F|49.34299|7.34036||
+F|49.35140|7.26128|Friedhof Bexbach - Mitte|
+F|49.35235|7.23416|Friedhof Wellesweiler|
+F|49.35254|7.32631||
+F|49.35989|7.26138|Friedhof Oberbexbach|
+F|49.37527|7.32497||
+F|49.37622|7.26431||
+F|49.37791|7.27549|Friedhof Websweiler|
+F|49.37919|7.29590|Friedhof Altbreitenfelderhof|
+F|49.38015|7.21942|Friedhof Hangard|
+F|49.38492|7.33961||
+F|49.38619|7.26993||
+F|49.39472|7.25297||
+M|49.30057|7.36615|CAP-Markt|Mo-Sa 08:00-20:00
+M|49.30228|7.26424|ALDI Süd|Mo-Sa 08:00-20:00
+M|49.31237|7.33586|The Market|Mo-Fr 06:30-22:00; Sa 08:00-22:00; Su,PH 10:00-18:00
+M|49.31314|7.28254|Netto Marken-Discount|Mo-Sa 07:00-20:00;PH off
+M|49.31356|7.33064|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|49.31607|7.33337|Lidl|Mo-Sa 07:00-20:00; Su, PH off
+M|49.31612|7.27382|Wasgau|Mo-Fr 08:00-19:00; Sa 08:00-16:00
+M|49.31860|7.33595|Edeka Bittner|Mo-Sa 08:00-20:00
+M|49.31874|7.33214|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|49.31905|7.33645|Mix Markt|Mo-Sa 09:00-20:00
+M|49.31963|7.33893|Asia Markt|Mo-Fr 09:30-18:00; Sa 09:30-16:00
+M|49.32014|7.33677|DONAT's|
+M|49.32036|7.33671|Bereket Supermarkt|
+M|49.32038|7.33954|Reformhaus Joachim Escher|Mo-Th 09:00-18:00; Fr 08:30-18:00; Sa 09:00-12:30
+M|49.32095|7.34031|Jung's Biofrischmarkt Biodelikatessen|Mo-Fr 09:00-18:00; Sa 09:00-13:00
+M|49.32194|7.21765|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|49.32382|7.33835|Supermarkt Homburg|
+M|49.32830|7.33060|Pahler|
+M|49.33043|7.33906|Kaufland|Mo-Sa 07:00-20:00
+M|49.33254|7.33976|Lidl|Mo-Sa 07:00-20:00
+M|49.33476|7.35078|Karl-Heinz Feß Obst- und Gemüsegroßhandel|
+M|49.33504|7.32395|Delta-Markt|Mo-Sa 08:30-18:00
+M|49.33563|7.32379|Edeka Lieblang|Mo-Sa 08:00-20:00; Su,PH off
+M|49.33949|7.33709|Aldi Süd|Mo-Sa 08:00-20:00;PH off
+M|49.34017|7.33298|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|49.34351|7.21227|Top-markt|
+M|49.34517|7.27859|Spar express|
+M|49.34640|7.25542|Snack Shop 24/7|24/7
+M|49.34676|7.25616|Naturzweig|
+M|49.34759|7.27404|ALDI Süd|Mo-Sa 07:00-20:00
+M|49.34875|7.26733|Lidl|Mo-Sa 07:00-20:00
+M|49.34945|7.26724|Rewe|Mo-Sa 07:00-20:00
+M|49.35089|7.22315|Edeka|
+M|49.35125|7.20280|Pfälzer Kartoffeln|
+M|49.35136|7.20464|Lidl|Mo-Sa 07:00-20:00
+M|49.35203|7.22117|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.37299|7.37503|Raststätte Waldmohr|24/7
+M|49.37996|7.33038|PENNY|Mo-Sa 07:30-22:00
+M|49.38029|7.25213|Friedas24|
+M|49.38161|7.32951|Edeka|Mo-Sa 08:00-20:00
+M|49.38175|7.20982|Antonias Laden|Mo-We 07:00-12:00; Th-Fr 07:00-12:00,14:30-18:00; Sa 07:00-12:30
+M|49.38568|7.34257|Norma|Mo-Sa 08:00-20:00
+T|49.30401|7.32459||
+T|49.31892|7.21823||
+T|49.32047|7.34256||
+T|49.32132|7.34055||
+T|49.32221|7.33867||
+T|49.34115|7.25890||
+T|49.34236|7.26130||
+T|49.34493|7.20674||
+T|49.34540|7.20600||
+T|49.34638|7.31069||24/7
+T|49.34684|7.38393||
+T|49.34709|7.20438||
+T|49.34782|7.25560||
+T|49.34982|7.34861||
+T|49.35152|7.23337||
+T|49.35720|7.25647||
+T|49.36089|7.26016||
+T|49.36259|7.30867||
+T|49.36265|7.26325||
+T|49.36425|7.31379||
+T|49.37290|7.37490||24/7
+W|49.32221|7.33919||
+W|49.34023|7.36281||
+W|49.38728|7.20353|Rohnerbrunnen|

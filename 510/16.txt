@@ -1,0 +1,70 @@
+B|51.00155|3.20974|Krist|
+B|51.00271|3.20902||
+B|51.01575|3.26115|Bakkerij Vandenberghe Hein|
+B|51.03642|3.20832|Bakkerij Billiet|
+B|51.03672|3.21531|Bakkerij Schatteman|
+B|51.03675|3.21108|Bakkerij Vermeersch|
+B|51.03849|3.21315|Vermeersch Phillippe|
+B|51.04091|3.21849|Bakkerij Geert|
+B|51.04275|3.39312|Rutsaert|Mo-We 06:30-18:00; Th-Fr off; Sa 06:30-15:00; Su 06:30-12:00
+B|51.04313|3.39965|Brook en Banket Pascalino|
+B|51.04723|3.22562|Bakkerij Danny|
+B|51.05816|3.27917|Jacobs|
+B|51.07477|3.35363|Bart en Mieke|
+B|51.09551|3.20644|Rommelaere|
+C|51.00008|3.32591|Stanish by Kelly|
+C|51.00013|3.32607|Twin's|Su,Mo,Th,Fr,Sa 08:30-18:00; Tu,We off
+C|51.00169|3.32207|Cosi|
+C|51.00239|3.31075||
+C|51.02738|3.33122||
+C|51.03786|3.21062||
+C|51.04267|3.39907|Den Tap|
+C|51.04771|3.22768|Den Engel|
+C|51.04887|3.35196|De Klimop|
+C|51.05856|3.27378|Peggy’s|
+C|51.06040|3.20032|Wingene|
+C|51.06040|3.20032||
+C|51.07374|3.26493|Smart-ijs|
+C|51.09928|3.37210|Koffiehuisje Touché|
+F|51.00072|3.31895|sterrenweide Tielt|
+F|51.00110|3.21579|Begraafplaats Koolskamp|
+F|51.00131|3.32024|Begraafplaats Tielt|
+F|51.01447|3.25963|Begraafplaats Egem|
+F|51.03336|3.21338|Begraafplaats Zwevezele|
+F|51.03565|3.33144|Begraafplaats Schuiferskapelle|
+F|51.06158|3.27455|Begraafplaats Wingene|
+F|51.06355|3.31886||
+F|51.06602|3.38879|Begraafplaats Kruiskerke|
+F|51.07047|3.35709||
+F|51.08218|3.35005|Begraafplaats op het Sint-Pietersveld|
+F|51.08673|3.30374|Begraafplaats Wildenburg|
+F|51.09688|3.20686|Ruddervoorde Communal Cemetery|
+F|51.09733|3.20652||
+F|51.09876|3.37170||
+M|51.00100|3.32597|Bokaal|We 10:00-12:00; Fr 16:30-18:00; Sa 10:00-12:00; Jul-Aug: Fr off
+M|51.00303|3.21034|Vera_Voeding|
+M|51.00486|3.32151|By Cindy|Mo-We 07:00-18:30; Fr-Su 07:00-18:30;PH off
+M|51.01216|3.36342|Swojak Market|Mo-Su 09:00-20:00
+M|51.03293|3.33430|'t Een en 't Ander|We-Fr 11:00-20:00; Sa-Su 07:30-20:00
+M|51.03889|3.21517|Carrefour Market|
+M|51.04017|3.39439|Huis Maria|Tu-Fr 08:30-18:30; Sa 08:30-18:00; Su 08:30-12:00
+M|51.04555|3.22562|Nachtwinkel Shaan|Tu-Su 19:00-02:00
+M|51.05310|3.22618|Texaco|Mo-Sa 07:30-19:00,Tu off, Su 09:00-12:00
+M|51.05531|3.28455|Comme Chez Nous|
+M|51.05772|3.27394|ALDI|Mo-Sa 08:30-19:00
+M|51.05942|3.27560|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|51.06001|3.28262|Proxy Delhaize|
+M|51.09286|3.20577|Spar|Mo 12:00-19:00; Tu-Fr 08:00-19:00; Sa 08:00-18:00; Su 07:30-12:00
+M|51.09629|3.20742|De Grutterij|
+M|51.09667|3.36821|De Baets|
+M|51.09672|3.20658|Carrefour|
+T|51.00126|3.32653||Mo-Tu 15:00-19:30; We 13:30-19:30; Th 09:00-12:00, 15:00-19:30; Fr 15:00-19:30; Sa 09:00-12:00
+T|51.03291|3.33363||
+T|51.04844|3.22829||
+T|51.06697|3.38743||24/7
+T|51.07113|3.35701||24/7
+W|51.00123|3.32658||
+W|51.00218|3.31094||
+W|51.03740|3.39466||
+W|51.04077|3.39946||24/7
+W|51.07059|3.38992||24/7

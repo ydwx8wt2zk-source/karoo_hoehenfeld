@@ -1,0 +1,107 @@
+B|53.22058|7.47493|Bäcker Ganseforth im Multi Süd|Mo-Sa 08:00-20:00; PH off
+B|53.22062|7.44341|CAPpuccino Backshop|
+B|53.22081|7.47541|Das Backhaus Meyer-Ehlers GmbH|Mo-Sa 08:00-21:00
+B|53.22603|7.44590|Bäckerei Bruhns|Mo-Fr 06:00-18:00; Sa 06:00-12:00; Su,PH off
+B|53.22657|7.47427|Bäckerei Th. Bruns|Mo 06:00-12:00; Tu-Fr 06:00-13:00; Sa 06:00-12:00; Su 08:00-11:00
+B|53.22967|7.45466|Café Moya|Mo-Su 09:00-18:00
+B|53.23120|7.45989|Hoppmanns Kornkammer|Mo-Fr 08:00-18:00; Sa 08:00-17:00; Su off; PH off
+B|53.23143|7.46093|Musswesssels|Mo-Fr 08:00-18:30, Sa 08:00-18:00
+B|53.23144|7.46476|Hoppmann|Mo-Fr 06:00-20:00; Sa 06:30-20:00; Su,PH 08:00-20:00
+B|53.23494|7.44812|Lübbers|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-11:00
+B|53.23691|7.49251|Bäckerei Bruhns|
+B|53.23700|7.49588|Musswessels|
+B|53.24163|7.46041|Ganseforth|Mo-Sa 07:00-20:00; Su 08:00-11:00
+B|53.24320|7.45703|Bootsmann|Mo off; Tu-Fr 06:00-13:00,14:30-18:00; Sa 06:00-13:00; Su 07:30-11:00; PH off
+B|53.24390|7.51309|Musswessels|Mo-Fr 06:00-18:00; Sa 06:00-16:00; Su 08:00-11:00
+B|53.24617|7.45801|Berliner Bäckerei|Sa, Su, PH 13:00-18:00
+B|53.28902|7.48155|Bäckerei & Konditorei Hoppmann|Mo-Sa 06:30-18:00; Su 08:00-11:00; PH 08:00-11:00; Jan 01 off; Dec 25 off; Dec 26 off
+B|53.29105|7.49257|Familienbäckerei Musswessels|Mo-Sa 06:00-19:00; Su 08:00-11:00; PH 08:00-11:00; Jan 01 off; Dec 25 off; Dec 26 off
+C|53.22275|7.41456|Café Kuchenliebe|
+C|53.22593|7.45050|Schuhcafé by desenrasco|Mo-Su 12:30-17:30
+C|53.22661|7.45148|Ostfriesische Teestube am Hafen|Mo-Su 11:00-18:00; Dec 24 off
+C|53.22890|7.45095|Antik-Café Poppinga|Tu-Sa 09:30-18:00
+C|53.22907|7.45556|Nordbar|Mo-Su 10:00-18:00; PH unknown
+C|53.22913|7.45157||
+C|53.22937|7.45170|Musswessels|
+C|53.22944|7.45133|J. Bünting Coloniale|Mo-Sa 08:00-17:30; Su off; PH off
+C|53.22964|7.45791|Schöne Aussichten|Mo-Sa 09:00-24:00; Su 10:00-24:00; PH 10:00-24:00
+C|53.22980|7.45428|Kaffeerösterei Baum|Mo,Tu,Th,Fr 10:00-18:00; We,Sa 08:00-18:00
+C|53.22982|7.45559|Gute Stube|Mo-Su 10:00-22:00
+C|53.22991|7.45528|Eiscafe Italia|
+C|53.23000|7.45577|Eiscafé Milano|
+C|53.23033|7.45957|Cafe Extrablatt|Mo-Su,PH 08:30-24:00
+C|53.23056|7.45833|Kaffeebohne|Mo-Su 09:00-18:00, Apr-Dec: Mo-Sa 18:00-19:00; Jan 01: off; PH 09:00-18:00
+C|53.23105|7.45976|Eis Cafe Venezia|Mo-Sa 09:30-18:30; Su 13:00-18:30
+C|53.23108|7.46399|Zollhaus Cafe 1 OG|
+C|53.23151|7.46175|Stefan's Eis|
+C|53.23172|7.42984|Leuchtturm|
+C|53.23175|7.46275|Eiscafe bei Bruno|
+C|53.23191|7.49336|Cafe Schloss Evenburg|Tu-Su 10:00-18:00
+C|53.23775|7.45589|Sophien-Cafe|Mo-Th 13:30-18:00; Fr-Su 14:30-18:00; PH 14:30-18:00
+C|53.24657|7.57162|Gulfhof Café|
+C|53.26062|7.45715|Hoppmann|
+C|53.27639|7.50482|Melkhuske|May-Oct: Sa 13:00-17:00; May-Oct: Su 13:00-17:00
+C|53.28120|7.58013|Mühlencafé Holtland|Su 14:00-17:00
+F|53.20026|7.40447||
+F|53.21090|7.44148|Evangelisch-Reformierte Gemeinde Esklum|
+F|53.21430|7.53418||
+F|53.21782|7.44486|Jüdischer Friedhof Leer|
+F|53.22075|7.56597||
+F|53.22193|7.41233||
+F|53.22243|7.41335|Bingum|
+F|53.22906|7.44051|Alter reformierter Friedhof|
+F|53.23240|7.49320||
+F|53.23630|7.45548|Friedhof Heisfelder Straße|
+F|53.23845|7.46088|Augustenstraße|
+F|53.23850|7.48671||
+F|53.23985|7.49119||
+F|53.24022|7.49202|Jüdischer Friedhof Loga|
+F|53.24769|7.52084|Logabirum|
+F|53.24783|7.56274||
+F|53.25971|7.43419|Friedhof Nüttermoor|
+F|53.27606|7.58593||
+F|53.29051|7.45472||
+F|53.29231|7.49364||
+M|53.21980|7.47613|Aldi|Mo-Sa 07:00-20:00; Su off; PH off
+M|53.22042|7.47575|Multi Süd|Mo-Sa 08:00-21:00; Su off; PH off
+M|53.22058|7.44324|CAP-Markt|Mo-Fr 07:00-19:00; Sa 07:00-18:00
+M|53.22240|7.41425|cBox|Mo-Su 06:00-23:00
+M|53.22733|7.45073||
+M|53.22747|7.45076|Weltladen|Mo-Fr 10:30-18:00; Sa 10:30-15:30; PH off; Tu-Sa 11:00-13:00, Th 15:00-17:00, Fr 15:00-18:00; Mo off
+M|53.22973|7.45369|Asian Shop|Mo-Fr 10:00-12:00,14:30-17:30; Sa 10:00-15:00
+M|53.22981|7.43935|Lidl|Mo-Sa 07:00-21:00
+M|53.23038|7.45761|CBox|Mo-Su 07:00-21:00
+M|53.23194|7.46307|Woolworth|Mo-Fr 09:00-18:30; Sa 09:00-18:00; Su off; PH off
+M|53.23198|7.47725|Lidl|Mo-Sa 08:00-21:00; Su off
+M|53.23209|7.46286|Shisha Dream|
+M|53.23225|7.43900|nah und gut Blank|
+M|53.23235|7.46254|Demir Market|
+M|53.23262|7.47731|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su off; PH off
+M|53.23365|7.45685|Biolandhof-Laden Freese|Mo-Fr 09:00-18:30; Sa 08:00-13:00; Su off; PH off
+M|53.23461|7.45265|Mix Markt|Mo-Fr 09:00-19:00; Sa 09:00-18:00
+M|53.23701|7.49247|Combi|Mo-Fr 07:00-20:00; Sa 07:30-19:00
+M|53.23986|7.49804|nah & gut Mahmood|Mo-Sa 07:00-21:00
+M|53.24172|7.46098|Multi Nord|Mo-Fr 08:00-20:00; Sa 08:00-18:00; Su off
+M|53.24199|7.50629|Aldi|
+M|53.24292|7.46031|ALDI Nord|Mo-Sa 08:00-20:00; PH off
+M|53.24315|7.50981|Kücks Biomarkt|Mo-Fr 09:00-18:30; Sa 09:00-18:00
+M|53.24555|7.45696|Lidl|Mo-Sa 08:00-21:00; Su off; PH off
+M|53.24684|7.57172|cBox|06:00-23:00
+M|53.24735|7.45861|REWE To Go|24/7
+M|53.25341|7.52769|SCORE Shop|Mo-Fr 04:00-24:00; Sa 06:00-24:00; Su 07:00-24:00; PH off
+M|53.25989|7.45399|Aldi|Mo-Sa 07:00-21:00; Su off; PH off
+M|53.26087|7.45723|Kaufland|Mo-Sa 08:00-21:30
+M|53.27872|7.57476|Markant|Mo-Sa 07:30-19:00
+M|53.29110|7.49248|Markant|Mo-Sa 07:00-19:00; Su off; PH off
+M|53.29813|7.59593|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su off; PH off
+M|53.29908|7.59555|Lidl|Mo-Sa 07:00-21:00; Su off; PH off
+M|53.29964|7.59348|Aldi|Mo-Sa 07:00-20:00
+T|53.22652|7.45169||08:00-20:00
+T|53.22958|7.45871||07:00-20:00
+T|53.23061|7.43900||
+T|53.23158|7.46503||
+T|53.25899|7.58645|Toiletten Rastplatz Brinkum|
+T|53.25904|7.57825||
+T|53.29722|7.48327||"saisonal"
+T|53.29935|7.43810||Mo-Su,PH 00:00+
+W|53.23009|7.45676||

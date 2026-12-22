@@ -1,0 +1,37 @@
+B|48.14282|10.25245|Backhaus Häussler|
+B|48.14392|10.24163|Bäckerei-Konditorei Back-Mayr|
+B|48.18120|10.25755|Bäckerei Montalo|
+C|48.14247|10.24979|Eiscafé by Rino|
+C|48.14266|10.25068|Cafe Rosa|Mo-Tu, Th-Fr 08:30-17:00; Sa 08:30-12:30; Su 09:30-17:00
+C|48.14294|10.25151|Ambiente Café, Bistro|
+C|48.14441|10.25654|Café Fahrenschon|
+C|48.14458|10.25729|Eddy's Café BaRock|
+C|48.18363|10.25981|Ideenreich|We-Sa 09:00-12:00,14:00-18:00; Su-Tu off
+F|48.10435|10.31940||
+F|48.11383|10.39574|Friedhof Bedernau|
+F|48.11748|10.25451|Friedhof Klosterbeuren|
+F|48.11951|10.22350|Friedhof Winterrieden|
+F|48.12905|10.24023|Naturfriedhof Babenhausen|
+F|48.13048|10.27137|Friedhof Weinried|
+F|48.14541|10.25906|Friedhof Babenhausen|
+F|48.14929|10.30959||
+F|48.14957|10.30638||
+F|48.15978|10.39810|Friedhof Loppenhausen|
+F|48.18484|10.26153|Friedhof Kettershausen|
+F|48.18762|10.36665||
+F|48.19585|10.39441||
+F|48.19657|10.27257|Friedhof Mohrenhausen|
+M|48.13657|10.24666|REWE|Mo-Sa 07:00-20:00
+M|48.14102|10.24356|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|48.14202|10.24926|Biokuma|Mo-Sa 09:00-13:00,15:00-19:00
+M|48.14232|10.25034|Anne Walcher Tees-Düfte-Naturkosmetik-Biolebensmittel|
+M|48.14240|10.24790|Norma|Mo-Sa 07:00-20:00
+M|48.14277|10.25250|Fruchtoase|
+M|48.14389|10.24195|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|48.14634|10.25681|Feneberg|Mo-Fr 08:00-19:00, Sa 07:30-16:00
+M|48.18404|10.25798|Raiffeisen-Markt Kettershausen|
+M|48.19668|10.38766|Bäckerei Hubert Kolbinger|
+T|48.12971|10.24110||
+T|48.18485|10.26106||
+W|48.11380|10.39563||
+W|48.16388|10.38971||

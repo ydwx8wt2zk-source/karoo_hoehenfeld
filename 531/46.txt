@@ -1,0 +1,40 @@
+B|53.10314|9.39583|Stadtbäckerei Freitag|Mo-Fr 05:30-18:00, Sa 05:30-12:30, Su 07:00-11:00
+B|53.10425|9.39749|Bäckerei Stelling|Mo - Fr durchgehend 05:00 - 18:00h geöffnet Sa: 5:00h - 12:30h So: 8:00h - 11:00h alle Feiertage von 8:00-11:00h geöffnet (außer 01. Januar, Ostermontag, Pfingstmontag. 1+2 Weihnachtstag)
+B|53.11424|9.32085|Bäckerei Fricke|Mo-Sa 05:30-12:00; Tu-Fr 05:30-12:00,14:30-17:30; Su 07:30-10:30
+B|53.11427|9.23096|Igel-Bäckerei Holste|Mo-Fr 07:00-18:00; Sa 07:00-16:00; Su off
+B|53.11444|9.22681|Bäckerei + Cafe Holste|Mo-Fr 05:15-18:00; Sa 05:15-13:00; Su 07:00-11:00
+B|53.11632|9.23003|Bäckerei Fricke|Tu-Fr 05:30-18:00; Sa 05:30-12:00; Su 07:00-12:00
+B|53.17640|9.22700|Fricke|Mo-Sa 05:30-12:00; Tu-Fr 14:30-18:00; Su 07:30-11:00
+C|53.10812|9.39958|Pinocchio Espressobar|We-Sa 11:00-14:00, 16:30-22:00; Su 12:30-14:00, 16:30-22:00
+C|53.19463|9.39538|Hofcafé im Grünen|
+F|53.10753|9.31253|Friedhof Waffensen|
+F|53.11599|9.23753||
+F|53.11626|9.26813||
+F|53.11769|9.39618|Kriegsgräbergedänkstätte/Jüdischer Friedhof|
+F|53.12787|9.20743|Friedhof Reeßum|
+F|53.13319|9.29061||
+F|53.13342|9.31864||
+F|53.14571|9.25735|Friedhof Schleeßel|
+F|53.15210|9.20455|Friedhof Taaken|
+F|53.15235|9.35642|Friedhof Borchel|
+F|53.17448|9.22984||
+F|53.17743|9.20816||
+F|53.17797|9.28331||
+F|53.18821|9.39619||
+F|53.19212|9.38466||
+M|53.10147|9.39816|Aldi|Mo-Sa 07:00-21:00
+M|53.10220|9.39523|E-neukauf|
+M|53.10358|9.39637|Aleco Bio Supermarkt|Mo-Sa 08:00-20:00
+M|53.10433|9.39680|Penny|
+M|53.10741|9.39906|Mini Mix|Mo-Fr 09:00-19:00, Sa 09:00-16:00
+M|53.11382|9.23145|REWE To Go|Mo-Su 05:00-22:00
+M|53.11414|9.23056|Lidl|Mo-Sa 07:00-21:00
+M|53.11576|9.23360|Aldi|Mo-Sa 07:00-20:00
+M|53.11584|9.23199|EDEKA Bientzle|Mo-Sa 08:00-20:00
+M|53.11614|9.22650|ALECO BioMarkt|Mo-Sa 08:00-20:00; PH off
+M|53.13589|9.31568|Dorfladen Bötersen|Mo-Fr 06:30-13:00,15:00-18:30; Sa 07:00-13:00; Su 07:30-10:00; 2026 Dec 24 06:30-12:00; 2026 Dec 25 off; 2026 Dec 26 07:30-10:00; 2026 Dec 31 06:30-12:00; 2027 Jan 01 off
+M|53.19356|9.28858|Aral|24/7
+T|53.11237|9.39183||
+T|53.12004|9.27796||
+T|53.19286|9.33706||
+W|53.12009|9.27801||

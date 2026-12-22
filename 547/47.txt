@@ -1,0 +1,156 @@
+B|54.75413|9.52855|Medelbyer Landbäckerei|Mo-Fr 06:30-20:00; Sa 06:30-18:00; Su 07:30-11:00
+B|54.76163|9.43195|Bäcker Meesenburg|Mo-Sa 08:00-20:00; Su,PH off
+B|54.76487|9.57911|Stadtbäckerei Nissen|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su 08:00-11:00
+B|54.76677|9.57091|Bäcker Thaysen|Mo-Fr 06:30-19:00; Sa 06:30-18:00; Su 07:00-10:30
+B|54.77240|9.46900|von Allwörden|
+B|54.77886|9.41569|Medelbyer Landbäckerei|
+B|54.78198|9.41679|Bäcker Meesenburg|Mo-Fr 06:15-18:00; Sa 06:15-13:00; Su 08:00-11:00
+B|54.78250|9.43764|Stadtbäckerei Nissen|
+B|54.78262|9.43685|von Allwörden|Mo-Su 07:00-18:00
+B|54.78264|9.42400|Klosterbäckerei|Mo-Fr 07:00-16:00; Sa 07:00-16:30; PH,Su 07:30-16:30
+B|54.78277|9.44055|Thaysen|Mo-Fr 06:45-18:00; Sa 07:00-13:00; Su 07:00-11:00
+B|54.78327|9.43779|von Allwörden|Mo-Sa 08:00-20:00
+B|54.78365|9.42316|Stadtbäckerei Nissen|Mo-Sa 07:00-20:00; Su 07:30-10:30
+B|54.78394|9.43565|Backwerk|Mo-Fr 07:00-18:00; Sa 08:00-18:00
+B|54.78402|9.43558|Ditsch|Mo-Sa 09:00-19:00; Su 09:00-18:00
+B|54.78536|9.43715|Bäckerei Andresen|Mo-Sa 05:00-18:00
+B|54.78644|9.43668|Backhouse|Mo-Fr 06:00-19:00; Sa 07:30-16:00; Su 07:30-18:00; PH off
+B|54.78657|9.43664|Backhouse|Mo-Fr 06:00-19:00; Sa,Su 07:30-18:00
+B|54.78728|9.43361|Preusser Backstube im Hof|off "nur in den Wochen vor Ostern und Weihnachten Mo-Sa 11:00-16:00"
+B|54.79009|9.43141|Migge’s Danish Bakery|Mo-Fr 07:00-18:00; Sa 07:30-16:00; Su 08:00-14:00
+B|54.79071|9.43132|Soete Deern|Th-Tu 07:00-17:00
+B|54.79221|9.43120|Bäcker Thaysen|Mo-Sa 07:00-13:00, Su 08:00-12:00
+B|54.79262|9.47039|Bäckerei Hansen|
+B|54.79338|9.42074|Medelbyer Landbäckerei|Mo-Sa 07:00-19:00
+B|54.79390|9.47012|Thaysen|
+B|54.79460|9.47180|Stadtbäckerei Nissen|
+B|54.79834|9.47486|Bäcker Meesenburg|Mo-Sa 08:00-21:00; Su off
+B|54.79909|9.47686|Thaysen|
+B|54.79975|9.42330|Tunesischer Bäcker|
+C|54.71393|9.44074|kiek in|
+C|54.76382|9.43628|Bauhaus-Bistro|
+C|54.77546|9.45300|Café Lounge|Mo-Th 08:00-16:30; Fr 08:30-14:00
+C|54.77577|9.41664|Campus Suite|Mo-Th 07:00-13:15; Fr 07:00-12:00; PH off
+C|54.77610|9.45879|Mind & Mocha|Mo-Th 08:00-18:30; Fr 08:00-17:30; Sa 10:30-15:00; PH off
+C|54.77987|9.44742|Stadtteilcafé Sandberg|
+C|54.78110|9.42633|Janny's Eis|Feb-Mar: 12:00-18:00; Apr-May: 11:00-20:00; Jun-Aug: 10:00-21:00; Sep: 11:00-20:00; Oct: 12:00-18:00; Nov-Jan: off
+C|54.78133|9.47699|Klosterbäckerei|Mo-Fr 06:00-18:00; Sa 07:00-13:00; Su 08:00-16:00
+C|54.78173|9.43549|Alte Kaffeerösterei|Mo-Fr 10:00-17:00; Sa 10:00-16:00
+C|54.78234|9.45079|Medelbyer Landbäckerei|Mo-Sa 06:30-19:00; Su 07:30-12:00
+C|54.78271|9.43589|Café K|Mo-Su 09:00-18:00
+C|54.78273|9.43679|Klosterbäckerei|Mo-Fr 07:30-18:00; Su 08:00-17:00; Sa 08:00-16:00
+C|54.78281|9.42376|Stadtteilcafé Friesischer Berg|Mo-Su 11:30-13:30
+C|54.78290|9.44034|Spielezeit|Th 16:00-22:00; Sa 14:00-22:00
+C|54.78324|9.43672|Cafe Extrablatt|"Öffnungszeiten bzw. Schließzeiten je nach Gästen. spätestens jedoch 22 Uhr"
+C|54.78325|9.43756|Giovanni L.|Mo-Sa 10:00-20:00; Su,PH off
+C|54.78332|9.43660|Giovanni L.|Mo-Sa 11:00-18:00
+C|54.78351|9.43754|Milano Eiscafé|
+C|54.78409|9.43682|Café Barista|Mo-Sa 09:00-18:30; Su 10:00-17:00
+C|54.78412|9.43509|Café Holm 62|Tu-Sa 09:00-18:00; Su,Mo off
+C|54.78434|9.43527|Coffee Fellows|Mo-Sa 08:30-18:00; Su off
+C|54.78636|9.43105|Café Wolff|Tu-Su 10:00-17:00; Mo off; Dec 24 - Dec 26, Dec 31-Jan 01 off, easter +1, easter + 50. May 01 10:00-17:00
+C|54.78662|9.43357|Eiscafé Milano|off
+C|54.78736|9.43410|Onoma|Mo-Fr 10:00-18:00; Sa-Su 10:00-17:00
+C|54.78751|9.42190|Idræts Caféen|
+C|54.78809|9.43222|WonderWaffel|Mo-Sa 12:00-18:00; Su 14:00-18:00; PH 14:00-18:00
+C|54.78813|9.43254|Che Bello|Mo-Sa 11:00-22:00; Su 12:00-22:00
+C|54.78834|9.43207|Cafe Extrablatt|Mo-Sa 08:30-23:00+; Su,PH 09:00-18:00+
+C|54.78882|9.43193|Lykke|Su-Th 09:00-22:00; Fr,Sa 09:00+
+C|54.78917|9.43764|Flensburger Beach|PH,Mo-Th 11:00-23:00; Fr,Sa 10:00-24:00
+C|54.78938|9.43265|Café-Bistro Kritz|Mo-Sa 08:00+; Su 09:00+
+C|54.78942|9.43229|Café Mette|Mo-Su 11:00+
+C|54.78947|9.43196|Kulturhof-Café|Th-Su 14:00-18:00
+C|54.78950|9.42665|Oase|Mo-Fr 07:00-17:00
+C|54.78973|9.43151|Norderliebe|Tu-Su 09:00-18:00; Mo off
+C|54.79053|9.43037|mosaic|Tu,Fr,Sa 15:00-20:30; Su 12:00-17:30
+C|54.79076|9.43209|STOP TRDLO|Tu-Fr 12:00-19:00; Sa,Su 12:00-17:00; Mo off
+C|54.79082|9.46646|Café Piccolo|Mo-Su 12:00-18:00
+C|54.79156|9.43155|Gelateria la Dolce Vita|Mo-Tu,Th,Sa-Su 12:00-18:00; We,Fr off
+C|54.79161|9.42035|Cafeteria & Kiosk|Mo-Fr 07:00-17:00; Sa,Su,PH 09:00-10:00,12:00-17:00
+C|54.79195|9.43150|Plan B Kaffeebar|Mo-Su,PH 10:00-18:00
+C|54.79245|9.43118|isa Café & Eis|Mo-Su 10:00-18:00
+C|54.79295|9.43114|Café Pera|
+C|54.79307|9.43316|Museumscafé|Tu-Su 10:00-17:00; Mo off; Dec 24 - Dec 26, Dec 31-Jan 01 off, easter +1, easter + 50. May 01 10:00-17:00
+C|54.79333|9.43116|Lille Lykke Café & Bar|Mo-Th 09:00-17:00; Fr-Su 09:00-18:00
+C|54.79411|9.43359|Werftcafé|Tu-Th 11:00-18:00; Fr 11:00-24:00; Sa-Su 11:00-18:00
+C|54.79533|9.43014|Café Funke|
+C|54.79540|9.43051|Café Jetzt|Fr,Sa,Su 14:00-18:00
+C|54.79571|9.42975|K Lounge|Mo-Th 09:00-19:00; Fr 10:00-18:00
+C|54.79590|9.42939|Café Rojava|
+C|54.79795|9.45300|Café Riebe|We-Su 08:00-17:30
+C|54.79855|9.45213|Siemers Antik Café|Th,Fr 14:00-18:00; Sa,Su,PH 10:00-18:00
+C|54.79901|9.41573|Jin Bao - Tee & mehr|Th-Su 17:00-21:00
+C|54.79931|9.42354|Café Clean|
+F|54.70003|9.51356||
+F|54.70455|9.43377||
+F|54.70717|9.51921|Urnenfriedhof Bronzezeit|
+F|54.72794|9.49176||
+F|54.74810|9.53018||
+F|54.76264|9.57759||
+F|54.76264|9.57947||
+F|54.77279|9.40363|Friedenshügel|
+F|54.78266|9.53342||
+F|54.78385|9.46919|Friedhof St. Johanniskirche zu Adelby|
+F|54.78405|9.41954|Mühlenfriedhof|
+F|54.78578|9.42942|Alter Friedhof|
+M|54.72297|9.43241|Unser kleiner Hofladen|Mo-Fr 13:00-18:00; Sa 09:00-14:00
+M|54.74408|9.43842|EDEKA Jörg Neumann|Mo-Sa 07:00-20:00; Su 08:00-18:00
+M|54.75432|9.52821|Edeka Sorgenfrey|Mo-Sa 06:30-20:00; PH,Su off
+M|54.75991|9.43182|Aldi|Mo-Sa 08:00-20:00; Su,PH off
+M|54.76082|9.43663||
+M|54.76217|9.43148|Kaufland|Mo-Sa 08:00-21:30; Su,PH off
+M|54.76694|9.57067|Markant|Mo-Sa 07:00-20:00; Su,PH off
+M|54.77062|9.44504|Lebensgarten e.V. Bioladen|Mo-Fr 08:00-13:00; PH,Sa,Su off
+M|54.77164|9.43339|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|54.77253|9.46916|REWE Hansen|Mo-Sa 07:00-21:30
+M|54.77292|9.47030|PENNY Hochfeld|Mo-Sa 07:00-21:30
+M|54.77463|9.42534|REWE To Go|
+M|54.77769|9.41621|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|54.77824|9.41405|Denns BioMarkt|Mo-Sa 08:00-20:00; Su,PH off
+M|54.77900|9.41620|REWE|Mo-Sa 07:00-21:45; Su,PH off
+M|54.77903|9.41536|Aldi|Mo-Sa 07:00-21:00; Su,PH off
+M|54.77969|9.42177|Asia Markt Yuan|Mo-Sa 09:30-18:00
+M|54.78182|9.43529|Lillegrøn|Mo-Fr 11:00-17:00; Sa 10:00-16:00; Su,PH off
+M|54.78223|9.45083|EDEKA Blask|Mo-Sa 07:00-21:00; Su,PH off
+M|54.78244|9.43698|ZamZam Markt|Mo-Sa 08:00-20:00
+M|54.78246|9.44287|biosager|Mo-Fr 09:00-18:00; Sa 09:00-14:00; Su,PH off
+M|54.78250|9.43783|EDEKA|Mo-Sa 08:00-19:00
+M|54.78288|9.44888|PENNY Adelbylund|Mo-Sa 07:00-22:00; Su off
+M|54.78300|9.44086|Amiri Markt|Mo-Sa 09:00-20:00; Su,PH off
+M|54.78354|9.42331|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|54.78358|9.43860|REWE Hansen|Mo-Sa 08:00-21:00; Su,PH off
+M|54.78369|9.43837|Netto Marken-Discount|Mo-Sa 08:00-21:00; Su,PH off
+M|54.78523|9.43494|Reformhaus Hintz|Mo-Fr 08:30-18:30; Sa 09:00-18:00; PH off
+M|54.78743|9.43282|Contigo|Mo-Sa 10:00-18:30; Su,PH off
+M|54.79048|9.44452|De lütte Koopmann|Mo-Fr 06:00-12:00,15:00-18:00; Sa 06:30-12:00; Su 07:30-11:00
+M|54.79105|9.43165|Casa Italiana|Su,Mo,PH off; Tu-Fr 12:00-17:00; Sa 12:00-15:00
+M|54.79152|9.43124|MOMO Naturbutik|Mo-Fr 09:00-19:00; Sa 09:00-18:00; PH off
+M|54.79347|9.42076|REWE|Mo-Sa 07:00-22:00
+M|54.79371|9.47017|EDEKA Jörg Hösel|Mo-Sa 07:00-20:00; Su,PH off
+M|54.79403|9.46999|Aldi|Mo-Sa 07:00-21:00
+M|54.79609|9.47806|Lidl|Mo-Sa 07:00-21:00; PH,Su off
+M|54.79632|9.42860|Lena Markt|Mo-Sa 08:30-20:00; PH,Su off
+M|54.79697|9.42642|Lidl|Mo-Sa 07:00-21:00
+M|54.79799|9.47488|famila|Mo-Sa 07:00-20:00; Su off
+M|54.79846|9.42489|Kismet Market|
+M|54.79899|9.42402|Al-Furat Markt|Mo-Sa 09:00-20:00
+M|54.79900|9.42452|Orient Tor|Mo-Sa 09:00-20:00; Su 12:00-17:00
+M|54.79924|9.42363|Mezeluri|Mo-Sa 09:00-19:00; Su,PH off
+M|54.79960|9.42300|Al Noor Markt|Mo-Sa 08:30-20:00
+M|54.79968|9.42404|Købmandsgården Flensborg|Mo-Sa 08:00-20:00; Su,PH off
+M|54.79981|9.42541|Aldi|Mo-Sa 07:00-21:00
+M|54.79996|9.42580|Edeka|Mo-Sa 07:00-20:00
+T|54.71904|9.44587||
+T|54.74781|9.53048||
+T|54.76189|9.43128||
+T|54.77419|9.40530||
+T|54.77445|9.44737||
+T|54.77483|9.44780||
+T|54.78306|9.43628||
+T|54.78319|9.43826||
+T|54.78362|9.43795||
+T|54.78406|9.46646||
+T|54.78592|9.43749||Mo-Su 08:00-20:00
+T|54.79053|9.43200||
+T|54.79061|9.43788||Apr-Oct: 09:00-19:00
+T|54.79594|9.43073||

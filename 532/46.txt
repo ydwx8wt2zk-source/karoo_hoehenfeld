@@ -1,0 +1,39 @@
+B|53.24323|9.35227|Bäckerei und Konditorei Schwarz|
+B|53.27634|9.29504|Stadtbäckerei Freitag|Mo-Sa 07:00-21:00; Su off
+B|53.29302|9.28105|Backmanufaktur Latzel seit 1884|Mo-Sa 08:00-19:30
+B|53.29440|9.28088|Backmanufaktur Latzel seit 1884|Mo-Sa 05:00-17:00; Su 07:00-17:00
+B|53.29604|9.27274|Bäckerei Gilbert|Mo-Fr 05:30-18:00; Sa 05:30-13:00; Su 07:00-11:00
+B|53.29969|9.27610|Steffens|Mo-Fr 07:00-19:00; Sa 07:00-18:00; Su 07:30-10:30
+C|53.27306|9.39616|Das Café - Zum Dübel|Sa-Su 12:00-17:00
+C|53.27306|9.39617|Café im Kliemannsland|
+C|53.29329|9.27797|Jeanne's Café|
+C|53.29389|9.27812|Café Müller|
+C|53.29535|9.27816|Ratscafe am Markt|
+F|53.20026|9.21323||
+F|53.20374|9.23972|Friedhof Nartum|
+F|53.20650|9.33378||
+F|53.21923|9.30803||
+F|53.22225|9.20815|Friedhof Steinfeld|
+F|53.23816|9.34815||
+F|53.25365|9.32792||
+F|53.27990|9.20340||
+F|53.29173|9.27308|Friedhof Kirchhofsallee|
+F|53.29601|9.38676|Friedhof Weertzen-Freyersen|
+F|53.29639|9.28556|Jüdischer Friedhof|
+M|53.20153|9.34389|Edeka|Mo,Tu,Th,Fr 16:00-18:00
+M|53.23057|9.34278|Total|
+M|53.24023|9.35217|Frischemarkt Lieder|Mo-Fr 07:30-12:30, Mo,Tu,Th,Fr 14:30-18:00, Sa 07:00-12:00
+M|53.27642|9.29515|E-Center|Mo-Sa 07:00-21:00
+M|53.28862|9.28073|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|53.29017|9.27826|ALECO BioMarkt|Mo-Sa 08:00-20:00
+M|53.29085|9.27989||
+M|53.29277|9.28126|famila|Mo-Sa 08:00-20:00
+M|53.29284|9.28063|ALDI Nord|Mo-Sa 07:00-20:00; PH off
+M|53.29352|9.27803|Beirut Markt|
+M|53.29864|9.27503|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|53.29974|9.27624|REWE|Mo-Sa 07:00-22:00
+T|53.20064|9.29689||24/7
+T|53.20158|9.29616||24/7
+T|53.23051|9.34297||
+T|53.29373|9.28022||
+T|53.29600|9.27927||

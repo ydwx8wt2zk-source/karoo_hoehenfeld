@@ -1,0 +1,33 @@
+B|51.10870|8.62675|Eckhardt|Mo-Sa 07:00-21:00
+B|51.11081|8.62325|Peter Isken GmbH|Mo-Fr 05:30-17:00; Sa 05:30-13:00; Su 07:00-17:00
+B|51.11083|8.62279||
+B|51.12590|8.78970|Dirk Weber|
+B|51.16986|8.66833|Frankenstein|Mo-Sa 06:30-10:00
+B|51.19639|8.70555|Restaurant - Café Pöllmann|We-Fr 17:00-22:00; Sa-Su,PH 12:00-22:00
+B|51.19864|8.70360|Bäckerei Gerke|Mo-Fr 06:00-16:00; Sa 06:00-12:30; PH off
+C|51.11110|8.62245|Helga's Waffelstübchen|We-Su 14:00-18:00
+C|51.14882|8.79197|Alte Mühle Dalwigksthal|Su 14:00-18:00
+F|51.10653|8.62776|Friedhof Hallenberg|
+F|51.10713|8.69639|Friedhof Rengershausen|
+F|51.11355|8.67855|Friedhof Braunshausen|
+F|51.12125|8.67571|Ruhewald Hallenberg|(sunrise+01:30)-(sunset-01:30)
+F|51.12749|8.78825|Friedhof Sachsenberg|
+F|51.13233|8.72251|Friedhof Neukirchen|
+F|51.13346|8.61963|Friedhof Liesen|
+F|51.14665|8.63231|Friedhof Hesborn|
+F|51.15024|8.74826|Friedhof Münden|
+F|51.15135|8.79436|Friedhof Dalwigsthal|
+F|51.15138|8.68947|Friedhof Dreislar|
+F|51.16888|8.71721|Friedhof Berge|
+F|51.16938|8.79783|Friedhof Rhadern|
+F|51.17134|8.67724|Friedhof Medelon|
+F|51.19784|8.71165||
+M|51.10873|8.62655|Rewe|Mo-Fr 07:00-21:00
+M|51.11596|8.62192|Netto Marken-Discount|Mo-Sa 08:00-21:00
+M|51.12261|8.79023|Frischmarkt|Mo-Fr 08:00-18:00; Sa 08:00-13:00; PH closed
+M|51.14947|8.62677|Zur Post|
+M|51.19411|8.70770|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|51.19551|8.70626|Edeka|
+T|51.10867|8.62682||
+T|51.19798|8.70492||
+W|51.16315|8.61874||

@@ -1,0 +1,207 @@
+B|48.73496|8.25413|Backstube Geroldsauer Mühle|Mo-Sa 07:00-19:00; Su 07:00-18:00
+B|48.74316|8.26153|Fitterers Marktbäckerei|Mo-Sa 07:00-21:00; Su 08:00-11:00
+B|48.74426|8.25938|Peter's gute Backstube|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-13:00
+B|48.74562|8.25726|Vortagsladen|Mo-Fr 07:00-18:00; Sa 07:30-13:00
+B|48.75921|8.24071|Peter's gute Backstube|Mo-Sa 06:00-19:00; Su 08:00-18:00
+B|48.76083|8.24015|Peters gute Backstube|Mo-Sa 06:30-18:00; Su 08:00-18:00
+B|48.76258|8.24254|Brot Manufaktur Wagner|Mo-Fr 09:00-14:00
+B|48.76365|8.33826|Fischer|Mo-Fr 06:00-18:00; Sa 06:00-12:30
+B|48.76369|8.33740|Bäckerei Haag|Mo-Fr 06:00-17:00, Sa 06:00-12:00
+B|48.76409|8.23738|Peters gute Backstube|Mo-Fr 07:30-13:30; Sa 08:30-13:30; Su off
+B|48.76630|8.23394|Peters gute Backstube|
+B|48.76701|8.33527|Markt-Bäckerei Fitterer|Mo-Sa 07:00-20:00; Su 08:00-16:00
+B|48.76976|8.34321|Torben's Backparadies|
+B|48.77565|8.22077|Dreher|Mo-Sa 07:00-14:00; Su 08:00-12:00
+B|48.77687|8.21918|Donat Bäckerei|
+B|48.77761|8.21818|Peters gute Backstube Vortagsladen|Mo-Sa 07:30-12:30;Su off
+B|48.77781|8.21775|Crostamo|Mo-Sa 10:00-18:00
+B|48.77990|8.20672|Brotmanufaktur Wagner|Mo,PH off; Tu-Fr 06:30-14:00; Sa 07:00-12:30; Su 08:00-11:00
+B|48.78022|8.31747|Ottenauer Backstüble|Mo-Sa 06:00-12:00
+B|48.78039|8.31143|'s Becke|
+B|48.78164|8.34230|Markt-Bäckerei|Mo-Sa 08:00-20:00; Su, PH off
+B|48.78185|8.34347|Murgtal-Bäckerei|Mo-Fr 05:00-11:00; Sa 05:00-12:00
+B|48.78444|8.21625|Peters gute Backstube|Mo-Sa 07:00-18:00; Su,PH 08:00-18:00
+B|48.79098|8.33702|Bäckerei Berg|Mo,Th,Fr 06:00-13:30,14:30-17:30; Sa 06:15-12:30
+B|48.79182|8.32889|Ottenauer Backstübl|Mo-Fr 05:30-17:00; Sa 05:30-12:30; Su 08:00-11:00; PH 08:00-11:00
+B|48.79241|8.33634|Bäckerei Pfistner|Tu-Fr 05:30-12:30,14:30-18:00; Sa 05:30-12:00
+B|48.79765|8.20014|Dreher|Mo-Th 07:00-18:30; Fr,Sa 07:00-19:00
+C|48.72549|8.35458|Marktbäckerei Fitterer|Mo-Fr 07:00-20:00; Sa 07:00-18:00; Su 08:00-16:00
+C|48.74592|8.25536|Café Lumen|We-Su 11:00-17:30
+C|48.75262|8.24318|Park-Café|
+C|48.75454|8.24396|SweetsClub Cafe|We-Sa 10:00-18:00; Su,PH 12:00-18:00
+C|48.75501|8.24356|Café Brunnen|
+C|48.75504|8.24416|Fluka|
+C|48.75514|8.24352|Il Goloso|
+C|48.75852|8.24207||
+C|48.75867|8.24287|Familien-Café "Känguru"|Tu 09:30-11:30
+C|48.75944|8.24141|Bruder & Schwester|Th-Su 18:00-23:00
+C|48.75990|8.23745|Kurhaus Eismanufaktur|Mo-Su 11:00-18:00
+C|48.75994|8.23975|Hayal|
+C|48.75995|8.23766|Kaffeerösterei Rubin|Mo-Sa 09:30-19:30; Su 11:00-19:30
+C|48.76013|8.24015|Café König|Mo-Sa 08:30-18:30; Su 09:30-18:30
+C|48.76060|8.23914|Eiscafé Capri|Mo-Sa 08:00-24:00; Su 09:00-24:00
+C|48.76066|8.23996|Steh-Café Böckeler|Mo-Fr 08:00-17:00; Sa 08:00-13:00; Su,PH off
+C|48.76067|8.23926|Valmeo|Mo-Sa 10:00-20:00; Su,PH 11:30-19:00
+C|48.76147|8.23992|Collegelato|
+C|48.76158|8.23980|Martinelli Gelato|11:00-20:00
+C|48.76169|8.24138|Macarons Bay|
+C|48.76176|8.23987|Caffè Centro|Mo-Su 10:00-19:00
+C|48.76184|8.24062|Café am Rathaus|Mo-Su 07:30-18:30
+C|48.76184|8.24102|Kaffeesack|Mo-Sa 09:00-17:00; Su off
+C|48.76187|8.23953|Grand Pas|Mo-Su 10:00-19:00
+C|48.76195|8.24146|Kaffeehaus in Baden-Baden|Mo-Sa 09:00-17:00; Su,PH 12:00-17:00
+C|48.76211|8.24193|röstfrisch|Mo-Sa 09:00-18:00; Su 11:00-17:00; PH off
+C|48.76246|8.23848|Crema Gelato|Mar-Oct: Mo-Su,PH 10:00-22:00
+C|48.76259|8.24403|Café Lehrerzimmer|Mo-Fr 07:00-18:00; Sa 10:00-18:00; Su,PH off
+C|48.76289|8.24335|Patisserie by Anna|Mo-Su 09:00-18:00; We off; Fr,Sa 09:00-21:00
+C|48.76293|8.24345|marella|We-Sa 09:00-15:00; Su-Tu, PH off
+C|48.76303|8.23825|Black Forest Coffee|Mo-Sa 10:00-18:30; Su off
+C|48.76311|8.33595|Café Felix|We-Su 09:00-17:00; Mo,Tu off
+C|48.76324|8.33629|Cafee Brückenmühle|Mo-Su 09:00-17:00; We off
+C|48.76325|8.23750|Café Diandra|Mo-Sa 09:00-18:00; We 07:30-18:00; Su 10:00-17:00
+C|48.76329|8.23772|Gran Caffè Italia|
+C|48.76371|8.33685|Eiscafe Rizzardini|Mo-Su 10:00-22:00
+C|48.76376|8.33467|Eiscafe FranRosa|
+C|48.76392|8.23769|Kaffeehaus Böckeler|Mo-Sa 09:00-18:00; Su 09:30-18:00; PH off
+C|48.76414|8.23736|Mini Pancakes|
+C|48.76725|8.23897|Kiosk|
+C|48.77483|8.22198|Wannenmacher's röstfrisch|Mo-Fr 08:00-18:00; Sa 08:00-15:00; PH Su,PH off
+C|48.79044|8.33312|Eis-Wolf|
+C|48.79199|8.33345|Sonderbar|Mo,Th 13:00-18:00; Fr-Su 13:00-20:00
+F|48.70627|8.31963|Emil und Lina Gartner|
+F|48.70749|8.36394|Friedhof Langenbrand|
+F|48.71854|8.36079|Friedhof Au im Murgtal|
+F|48.72864|8.35222|Friedhof Weisenbach|
+F|48.72990|8.38834||
+F|48.74135|8.35085|Friedhof Hilpertsau|
+F|48.74161|8.34312|Friedhof Obertsrot|
+F|48.74957|8.25557|Ehrenfriedhof Lichtental|
+F|48.75119|8.26211|Friedhof Lichtental|
+F|48.75157|8.26282|Jüdischer Friedhof Baden-Baden|
+F|48.75781|8.36760|Friedhof Lautenbach|
+F|48.75830|8.25087|Hauptfriedhof Baden-Baden|
+F|48.76179|8.33469|Evangelischer Friedhof|
+F|48.76358|8.32945|Katholischer Friedhof|
+F|48.76752|8.31096|Friedhof Staufenberg|
+F|48.77464|8.38762|Friedhof Loffenau|
+F|48.77935|8.27274|Alter Friedhof Ebersteinburg|
+F|48.77943|8.30652|Friedhof Selbach|
+F|48.78015|8.27774|Neuer Friedhof Ebersteinburg|
+F|48.78467|8.35130|Friedhof Hörden|
+F|48.79087|8.23225|Friedhof Balg|
+F|48.79465|8.34011|Friedhof Ottenau|
+M|48.72496|8.35486|Edeka Neukauf Fitterer|Mo-Fr 08:00-20:00; Sa 08:00-18:00; PH closed
+M|48.72866|8.38926|Dorfladen Reichental|
+M|48.74099|8.34856|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|48.74293|8.26133|EDEKA Fitterer|Mo-Sa 08:00-21:00
+M|48.74439|8.25925|Unverpackt am Brahmsplatz|Mo-Fr 09:00-12:30,15:00-18:00; We 09:00-12:30; Sa 10:00-14:00
+M|48.74998|8.25444|REWE To Go|Mo-Su 06:00-22:00
+M|48.75529|8.24347|Mix Markt|Mo-Sa 09:00-20:00
+M|48.75556|8.24320|PENNY Markt Baden-Baden|Mo-Sa 07:30-21:00
+M|48.75821|8.24160|Netto City|Mo-Sa 07:00-22:00
+M|48.76103|8.24051|Super 24/7|24/7
+M|48.76150|8.24202|City Kiosk|Mo-Fr 10:30-22:00; Sa 12:00-22:00; Su 13:00-20:00
+M|48.76175|8.23871||
+M|48.76300|8.23705|Deckers Biohof Luisenstraße|Mo-Fr 08:00-18:00; Sa 08:00-14:00
+M|48.76394|8.33448|Naturkostfachgeschäft am Färbertor|
+M|48.76417|8.23778|Markthalle in der Wagener Galerie|Mo-Sa 09:00-19:00
+M|48.76445|8.23722|Manni's Frische-Shop|
+M|48.76635|8.23405|Netto City|Mo-Sa 07:00-22:00
+M|48.76699|8.33498|EDEKA|Mo-Sa 07:00-20:00
+M|48.76821|8.33512|Lidl|Mo-Sa 07:00-21:00
+M|48.76849|8.33942|Rewe|
+M|48.76895|8.33620|Shell Select|Mo-Su 06:00-22:00
+M|48.76911|8.33868|Aldi Süd|Mo-Sa 07:00-21:00
+M|48.76925|8.23065|Shell Select|Mo-Fr 06:00-22:00; Sa 07:00-22:00; Su 08:00-22:00
+M|48.77075|8.22861|REWE To Go|24/7
+M|48.77449|8.22256|Deckers Biohof Rheinstraße|Mo-Fr 08:00-18:00; Sa 08:00-13:00
+M|48.77477|8.22269|Nahkauf|Mo-Fr 08:00-19:00; Sa 08:00-16:00
+M|48.77720|8.21431|Aldi Süd|Mo-Sa 08:00-21:00; Su,PH off
+M|48.77992|8.26936|Darwish Dorfladen|Mo-Th 09:00-13:00,15:00-19:00; Fr,Sa 09:00-19:00; Su 12:00-16:00
+M|48.78190|8.34238|EDEKA Huck|Mo-Sa 08:00-20:00; Su, PH off
+M|48.78264|8.20828|Kaufland|Mo-Sa 07:00-22:00; Su,PH off
+M|48.78708|8.33897|PENNY|Mo-Sa 07:30-21:00
+M|48.79905|8.31703|Lidl|Mo-Sa 07:00-21:00
+T|48.70946|8.28641||
+T|48.73493|8.25432||
+T|48.74492|8.25919||
+T|48.74644|8.25597||24/7
+T|48.75036|8.26077||
+T|48.75048|8.24500||Mar 15-Nov 30: Mo-Su 08:00-22:00
+T|48.75442|8.23830||
+T|48.75530|8.24143||
+T|48.75602|8.22879||
+T|48.75830|8.24070||24/7
+T|48.75863|8.25130||
+T|48.75953|8.33903||
+T|48.76002|8.23624||
+T|48.76060|8.23840||
+T|48.76079|8.34340||
+T|48.76290|8.26456||
+T|48.76336|8.24085||24/7
+T|48.76336|8.33110||
+T|48.76366|8.33843|WC mit Euro- Schlüssel|
+T|48.76368|8.33688||
+T|48.76397|8.32035||
+T|48.76430|8.23773||Mo-Sa 09:00-19:00
+T|48.76508|8.27991||
+T|48.76508|8.33407||
+T|48.76751|8.33623||
+T|48.76781|8.31064||
+T|48.77001|8.22740||
+T|48.77378|8.38484||
+T|48.77651|8.24378||
+T|48.78255|8.20840||Mo-Sa 07:00-22:00; Su,PH off
+T|48.79433|8.33976||
+T|48.79808|8.29527||
+T|48.79843|8.29726||
+W|48.70041|8.28657||
+W|48.70153|8.38067||
+W|48.70180|8.36785||
+W|48.70256|8.39033||
+W|48.70676|8.25136||
+W|48.70742|8.23245|Wolfsbrunnen|
+W|48.70987|8.39366|Wetzsteinbrunnen|
+W|48.71010|8.39278||
+W|48.71122|8.24798||
+W|48.71333|8.24983||
+W|48.71693|8.26048|Markgrafenbrunnen|
+W|48.71746|8.20728||
+W|48.71860|8.23161|Malschbacher Brünnele|
+W|48.72017|8.24429|Brahms-Brunnen|
+W|48.72510|8.37490||
+W|48.72721|8.31267||
+W|48.72991|8.27304|Bußacker Brunnen|
+W|48.73162|8.24606|Ibach Brünnele|
+W|48.73180|8.22344||
+W|48.73264|8.26065||
+W|48.73358|8.38552||
+W|48.73807|8.39426||
+W|48.74045|8.25541||
+W|48.74322|8.21541|Hirschbrünnele|
+W|48.74350|8.33754||
+W|48.74438|8.34687||
+W|48.74597|8.30667|Ludwigsbrunnen|
+W|48.74707|8.25073||
+W|48.74738|8.36390|Rehackerbrunnen|
+W|48.74931|8.27342||
+W|48.75040|8.38686|Haselbrunnen|
+W|48.75449|8.36316||
+W|48.75474|8.21314||
+W|48.75509|8.35039|Kaffeebrunnen|
+W|48.75743|8.22957|Eidechsenbrunnen|
+W|48.75810|8.33577|Hambrechtbrunnen|
+W|48.75832|8.22167|Trinkwasserbrunnen|
+W|48.75915|8.33519|Wingolfsbrunnen|
+W|48.75950|8.33904||
+W|48.75952|8.26824||
+W|48.76270|8.24023||
+W|48.76297|8.33579|Hofstättebrunnen|
+W|48.76474|8.28011||
+W|48.76501|8.36612||
+W|48.76644|8.34462|Brunnen Scheffelstraße|
+W|48.77191|8.24761||
+W|48.77350|8.38390||
+W|48.77374|8.21402||
+W|48.77425|8.22311||
+W|48.79030|8.23104||

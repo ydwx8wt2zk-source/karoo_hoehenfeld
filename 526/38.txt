@@ -1,0 +1,28 @@
+B|52.62125|7.74286|Bäckerei Büscher,Filiale Berge|
+B|52.62195|7.75217|Wolke|Mo-Sa 08:00-17:00; PH off
+B|52.62209|7.75443|Biener Landbäckerei Wintering|Mo-Fr 06:00-18:30; Sa-Su 06:00-17:00
+B|52.67966|7.60024|Lehrter Bäckerei|
+B|52.68104|7.60146|Bäckerei, Konditorei Hagedorn|Mo-Sa 06:00-13:00, Mo,We-Fr 14:30-18:00, Su 07:00-11:00
+B|52.68191|7.60230||
+B|52.68281|7.60507|Biener Landbäckerei & Cafe Wintering|Mo-Su 07:00-18:00
+B|52.68414|7.60818|Biener Landbäckerei Wintering|
+B|52.68448|7.60897|Musswessels|
+B|52.69078|7.60866|Pati-Versand|
+C|52.62076|7.74364|Eiscafe Etna|
+C|52.64923|7.69865|Bistro Stiftschänke|
+C|52.65707|7.64362|Torfwerk Hahnenmoor|"Montags bis Samstags Reservierungen und Gruppen nach Absprache, Sonntags von 12:00 bis 18:00"
+C|52.67042|7.73048|Landcafe Hahnenmoor|
+F|52.62203|7.74426|Evangelischer Friedhof Berge|
+F|52.62428|7.74303||
+F|52.62554|7.67517|Katholischer Friedhof|
+F|52.64712|7.69650|Waldfriedhof des Stiftes Börstel|
+F|52.68714|7.60542|Friedhof Herzlake|
+F|52.69682|7.71153|Bestattungswald Ehrener Wald|
+M|52.62195|7.75190|Combi|Mo-Sa 08:00-20:00; PH off
+M|52.62244|7.75520|Aldi|Mo-Sa 07:00-20:00; Su off
+M|52.62451|7.67221|Dorfladen Grafeld|
+M|52.68387|7.60738|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|52.68440|7.60933|Edeka|Mo-Sa 08:00-21:00; Su,PH off
+M|52.68462|7.60787|Aldi|Mo-Sa 07:00-20:00; Su,PH off
+T|52.68109|7.60491||Apr-Oct: open
+W|52.60898|7.72648||May-Sep: 00:00-24:00; May-Sep: PH 00:00-24:00

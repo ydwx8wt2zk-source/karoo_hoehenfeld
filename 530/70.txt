@@ -1,0 +1,20 @@
+B|53.01649|14.00023|Wriezener Backstube|Mo-Fr 06:30-18:00; Sa 07:00-12:00
+B|53.01695|14.01641|Brotmeisterei Steinecke|Mo-Fr 06:30-18:30; Su 07:00-10:30; PH off
+B|53.01719|14.00175|Schreibers Backstube|Mo-Fr 06:30-18:00; Sa 06:30-12:00
+B|53.01763|14.00405|Hilde & Heinz|
+C|53.01681|14.00036|Cafe & Konditorei Striegler|Tu-Fr 09:00-12:30,13:30-17:00; Sa 09:00-12:00; Mo,Su,PH off
+C|53.01760|14.00405|Stadtcafé Hilde & Heinz|Mo-Su,PH 07:00-17:00
+C|53.02439|14.00233|Café Seeblick|Tu-Th 15:00-21:00; Fr 15:00-22:00; Sa 09:30-12:30,15:00-22:00; Su 09:30-12:30,15:00-21:00; Mo off
+C|53.05982|14.08298|Eisschmiede Uckermark|Mar 14 - Dec 14 Mo,We,Th,Sa,Su 12:00-19:00; Mar 14 - Dec 14 Fr 12:00-21:00; PH off; Jun-Aug SH Tu 12:00-19:00 "Sommerferien"
+F|53.00940|14.14192||
+F|53.01591|14.02265||
+F|53.05947|14.08457||
+F|53.06971|14.00177||
+F|53.08098|14.03959||
+F|53.08798|14.13073||
+M|53.01567|14.01374|Aldi|Mo-Sa 07:00-20:00; PH off
+M|53.01692|14.00140|Regionalliebe Angermünde|Tu-Fr 11:00-18:00, Sa-Su 08:00-18:00
+M|53.01695|14.01712|Lidl|Mo-Sa 07:00-20:00; Su,PH off
+M|53.01724|14.00428|Wildblume|Mo-Fr 10:00-17:00, Sa 10:00-12:00
+T|53.01806|14.00461||
+W|53.01796|14.00402||

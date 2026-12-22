@@ -1,0 +1,50 @@
+B|52.10262|8.29913||
+B|52.10341|8.30212|Welpinghus - Café|Mo-Fr 06:00-18:30; Sa 06:00-13:00; Su 08:00-11:00
+B|52.10929|8.36892|Bäckerei Welter|
+B|52.11340|8.20180|Bäckerei Brinkhege|Mo-Fr 05:30-19:00; Sa 05:30-18:00; Su 08:00-11:00
+B|52.13550|8.39090|Karlchen's Backstube|Mo-Sa 07:00-19:00; Su 08:00-11:00
+B|52.13604|8.38571|Hensel|
+B|52.13715|8.38861|Bäckerei Schulte|
+B|52.15971|8.26628|Bäckerei Brinkhege|Mo-Sa 06:00-12:00; Su 07:00-11:00
+B|52.16007|8.26663|Bäckerei Prinz|Mo-Fr 06:00-12:30,14:30-18:00; Sa 06:00-12:00
+B|52.19745|8.34176||
+B|52.19933|8.34084|Bäckerei Schmidt|
+C|52.10180|8.29967|Schulze Laden & Café|Mo-Fr 08:30-18:30, Sa 08:30-13:00, Su 14:00-18:00
+C|52.10183|8.30119|Eiscafe Ferreira|
+C|52.10185|8.30117|Eiscafé Ferreira|
+C|52.11283|8.20007|Tortencafe|
+C|52.11357|8.20142|Bäckerei Schmidt|
+C|52.11397|8.20233|Literaturcafé Jean Paul|Tu-Su 14:00-18:00
+C|52.11553|8.20332|Eiscafé am Rathaus|
+C|52.15884|8.26579|Eiscafe bei Uschi|
+C|52.19471|8.31738|Van der Valk|
+C|52.19606|8.38466|Coffee Fellows|
+C|52.19726|8.38784|Coffee Fellows|
+F|52.10619|8.30180||
+F|52.11576|8.20951||
+F|52.13595|8.38934|Friedhof Oberdorf|
+F|52.13727|8.39326|Friedhof Unterdorf|
+F|52.15826|8.26246|Friedhof Wellingholzhausen|
+F|52.16378|8.33673|Friedhof Sondermühlen|
+F|52.19587|8.33756||
+M|52.10003|8.29649|Aldi|Mo-Sa 08:00-21:00
+M|52.10136|8.29712|Edeka Niehoff|Mo-Sa 07:00-21:00
+M|52.10416|8.30187|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.11323|8.20195|K+K|
+M|52.11670|8.20680|Aldi|Mo-Sa 07:00-21:00
+M|52.11683|8.20366|E-Center|
+M|52.13567|8.39086|Combi|Mo-Sa 07:00-21:00
+M|52.13591|8.38567|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|52.15692|8.27085|EDEKA Wondrak Poppe|Mo-Sa 07:00-21:00
+M|52.15979|8.35906|Bioland-Hof Meyer|Tu,Fr 14:00-18:00
+M|52.16082|8.26587|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.19180|8.35282|Aldi|Mo-Sa 07:00-20:00; PH off
+M|52.19220|8.35591|MARKTKAUF|Mo-Sa 08:00-21:00
+M|52.19322|8.35342|Lidl|
+M|52.19948|8.34096|K+K|
+M|52.19970|8.33039|E-Center|Mo-Sa 07:00-21:00
+T|52.13435|8.39040||
+T|52.19595|8.38463||
+T|52.19736|8.38782||
+W|52.10554|8.30276||
+W|52.19958|8.32301|H2Oase Wasserspender|

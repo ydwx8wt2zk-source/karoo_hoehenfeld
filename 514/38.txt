@@ -1,0 +1,113 @@
+B|51.40367|7.69695|Niehaves|
+B|51.41886|7.71245|Niehaves|
+B|51.42151|7.71498|Büsch|
+B|51.42178|7.67004|Stadtbäckerei Kamp|
+B|51.43348|7.75859|Bäckerei Tillmann|
+B|51.43518|7.76835|Bäckerei Tillmann|
+B|51.43655|7.79009|Büsch|Mo-Sa 07:00-21:00
+B|51.43713|7.76275|Bäckerei Niehaves|Mo-Fr 06:00-18:00; Sa 06:00-14:00; Su,PH 07:30-14:00
+B|51.43834|7.79435|Backwerk|Mo-Fr 07:00-18:00; Sa 08:00-16:00; Su, PH off
+B|51.43897|7.79324|Niehaves|Mo-Fr 07:00-18:00; Sa 07:00-13:00; Su,PH off
+B|51.44247|7.65080|Bäckermeister Grobe|
+B|51.44704|7.77121|Niehaves Westfalenbäckerei|
+B|51.44743|7.78348|Niehaves Westfalenbäckerei|Mo-Fr 06:00-19:00; Sa 07:00-18:00; Su 08:00-13:00
+B|51.45113|7.78751|Niehaves Westfalenbäckerei|Mo-Fr 06:00-18:00; Sa-Su 07:00-17:00
+B|51.45873|7.77766|Landbäckerei Sommer|Mo-Sa 07:00-20:00
+B|51.46016|7.72827|Snack Treff|Mo-Sa 07:00-13:00, Su 08:00-12:00
+B|51.47197|7.76056|Niehaves|
+B|51.47394|7.78236|Niehaves|Mo-Fr 06:00-18:00; Sa 06:00-14:00; Su,PH 07:00-16:00
+B|51.47419|7.77623|Landbäckerei Sommer GmbH|
+B|51.47612|7.70431|Bäckermeister Grobe|
+B|51.47858|7.69275|Schmidt Backwaren&Café|Tu-Sa 07:00-17:00; Su 08:30-17:00
+B|51.48659|7.61917|Höltezmann|
+B|51.49858|7.61569|Hosselmann|
+B|51.49951|7.61900|Malzers Backstube|Mo-Sa 07:00-20:00; Su,PH 07:30-16:00
+C|51.40063|7.61685|Hofcafe Böckelühr|Tu,We,Fr 14:30-18:00; Sa 14:00-18:00; Su 11:30-18:00
+C|51.40416|7.77691|Café Hof Mesterscheid|
+C|51.40834|7.69364|Café Barendorf|Mo-Sa 11:00-22:00; Su 09:00-22:00; Oct-Mar: Mo off
+C|51.43071|7.78666||
+C|51.43584|7.79841|Café Cramersche Fabrik|
+C|51.43602|7.79806|Kult - Rösterei & Cafè|Tu-Fr 10:00-18:00; Sa 10:00-14:00; PH,Su,Mo off
+C|51.43627|7.79849|Café Roth|
+C|51.43690|7.79113|Kuhbar Menden|
+C|51.43699|7.76232|Italienisches Eiscafé Adria|
+C|51.43854|7.79494|Schokoladenmanufaktur Sauerland|Mo-Sa 09:00-18:00; Su, PH 09:00-18:00
+C|51.43879|7.79550|café arte|
+C|51.44005|7.65058|Eis und Lecker|Tu-Su 13:00-18:00
+C|51.44030|7.65059|Café-Konditorei Niehaves|Mo-Fr 06:15-17:30;Th 06:15-18:00;Sa 06:00-14:00;PH,Su 07:30-17:00
+C|51.46896|7.60418|Café am Schwimmteich|Mo-Fr 09:00-19:00; Sa 09:00-18:00; Su 10:30-15:30
+C|51.47160|7.76899|Eiscafé Dolce Vita|Mo-Su 13:00-18:00
+C|51.47217|7.76586|Eiscafe Rialto|
+C|51.47226|7.76747|Cafe Melange|
+C|51.47239|7.76875|Ruhr-Café|
+C|51.47244|7.76581|Cafe & Bistro am Brunnen|
+C|51.47255|7.76546|Allee-Café|
+C|51.48151|7.72391|Dorfcafe "Buntes Sofa"|
+C|51.48234|7.69372||
+C|51.48744|7.64665|Bistro Haus Opherdicke|Tu-Su 11:00-17:30
+C|51.48924|7.78243|Hohenheider Lädchen & Café|
+F|51.40664|7.66001||
+F|51.40768|7.68912|Friedhof Barendorf|
+F|51.41750|7.71550|Friedhof Sümmern|
+F|51.42815|7.60611|Friedhof Villigst|
+F|51.43209|7.77872|Evang. Friedhof 'Am Hahnenbusch'|
+F|51.43429|7.79134|Alter Evangelischer Friedhof|
+F|51.43544|7.68798||
+F|51.43944|7.79623|Alter jüdischer Friedhof|
+F|51.44171|7.64802|Alter jüdischer Friedhof|
+F|51.44445|7.65248|Evangelischer Friedhof|
+F|51.44598|7.65286|Evangelischer Friedhof|
+F|51.44790|7.75193|Wietholz|
+F|51.45571|7.76202||
+F|51.45600|7.72894|Katholischer Friedhof Halingen|
+F|51.46073|7.60824|Friedhof Geisecke|
+F|51.47461|7.76930|Alter Friedhof|
+F|51.47763|7.76661|Jüdischer Friedhof|
+F|51.47908|7.69569||
+F|51.47912|7.69331|Evangelischer Friedhof Dellwig|
+F|51.48075|7.77877|Neuer Friedhof|
+F|51.48656|7.64411|kath. Friedhof|
+F|51.48676|7.63793|ev. Friedhof|
+F|51.49704|7.67643|Friedhof Billmerich|
+M|51.40367|7.69688|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.41872|7.71215||
+M|51.42156|7.71549|EDEKA Enste|Mo-Sa 07:00-21:00
+M|51.42208|7.71590|ALDI Nord|Mo-Fr 08:00-20:00
+M|51.42419|7.67076|Lidl|Mo-Sa 07:00-21:00
+M|51.43332|7.75853|Ellinikon Market|Mo-Fr 09:00-18:00
+M|51.43345|7.70117|Hof Drepper|24/7
+M|51.43626|7.79058|EDEKA center Enste|Mo-Sa 07:00-21:00
+M|51.43794|7.78779|Aldi|Mo-Sa 07:00-21:00; PH off
+M|51.44054|7.79152|Denns BioMarkt|Mo-Fr 09:00-19:00; Sa 09:00-16:00
+M|51.44120|7.65116|REWE|Mo-Sa 07:00-22:00
+M|51.44235|7.76912|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su, PH off
+M|51.44293|7.65157|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.44447|7.78482|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su off
+M|51.44610|7.76194|ALDI Nord|Mo-Sa 08:00-20:00
+M|51.44675|7.78323|teka Tiefkühlmarkt|Mo-Fr 09:00-18:00, Sa 09:00-13:00
+M|51.45004|7.75846|Lidl|Mo-Sa 07:00-21:00
+M|51.45091|7.77818|Lidl|Mo-Sa 07:00-21:00
+M|51.45544|7.61294|Teka Tiefkühlmarkt|
+M|51.45580|7.61428|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|51.45643|7.61272|Aldi|Mo-Sa 08:00-20:00
+M|51.45651|7.61321|REWE|Mo-Sa 07:00-20:00
+M|51.45885|7.77837|Kaufland|Mo-Sa 07:00-22:00
+M|51.46805|7.76911|REWE To Go|
+M|51.47196|7.75978|Lidl|
+M|51.47207|7.75887|trinkgut|
+M|51.47419|7.77591|Edeka|
+M|51.47473|7.79201|PENNY|Mo-Sa 07:00-22:00
+M|51.47502|7.79189|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|51.47625|7.70421|REWE|Apr-Sep 07:00-21:00; Oct-Mar 07:00-20:30; PH off
+M|51.47777|7.75527|Mühlenberger Lädchen|
+M|51.49843|7.61576|Rewe|Mo-Sa 07:00-21:00
+M|51.49934|7.61916|EDEKA|Mo-Sa 07:00-21:00
+T|51.45901|7.77803||
+T|51.47213|7.78468||
+T|51.47877|7.77365||
+T|51.48079|7.77893||
+T|51.48217|7.69384||
+W|51.46041|7.73352||Apr-Oct
+W|51.47245|7.76776||
+W|51.47259|7.76493||
+W|51.49024|7.61202||

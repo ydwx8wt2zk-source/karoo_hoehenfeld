@@ -1,0 +1,123 @@
+B|51.60041|6.92363|Malzers|Mo-Sa 07:00-22:00
+B|51.60384|6.91948|Kläsener|
+B|51.61313|6.97212|Berger's kleiner Kuchenladen|Su 08:00-11:00
+B|51.61410|6.97783|Waffelbäckerei|
+B|51.62104|6.97486|Bakery|
+B|51.65180|6.95809||
+B|51.65200|6.98192|Malzers|Mo-Sa 07:00-20:00; Su 07:30-12:00
+B|51.65223|6.96014|Krietemeyer|Mo-Fr 06:00-13:00; Tu-Fr 15:00-18:00; Sa 07:00-13:00
+B|51.65772|6.90170|Bäckerei Schult|Mo,Sa 06:00-13:00; Tu-Fr 06:00-13:00,14:30-18:30; Su 14:00-16:00
+B|51.65838|6.94275|Bäckerei Kleinespel|Mo-Fr 06:30-18:30; Sa 06:00-16:00; Su 08:00-12:00
+B|51.65967|6.96420|Bäckerei Schult|Mo-Fr 07:00-18:30; Sa 07:00-14:00; PH off
+B|51.66046|6.96828|Imping|Mo-Sa 07:00-18:30; PH off
+B|51.66100|6.95652|Imping|Mo-Fr 06:00-18:30; Sa 06:00-13:00; Su 07:30-11:00
+B|51.66143|6.96319|Kleinespel-Imping|Mo-Fr 07:00-18:45; Sa 07:00-17:00; Su 08:00-11:00
+B|51.66331|6.96407|Kamps|Mo-Sa 09:30-20:00; PH off
+B|51.66332|6.96489|Kleinespel + Imping|Mo-Sa 07:00-20:00; PH off
+B|51.66985|6.98107|Kleinespel Imping|
+B|51.67091|6.98099|Malzers|Mo-Fr 07:00-18:30; Sa 07:00-17:00; Su 07:30-17:00
+B|51.67152|6.98568|Büsch|Mo-Sa 07:00-21:00; Su 07:00-14:00
+B|51.67322|6.96274|Kleinespel Imping|
+B|51.67722|6.94453|Klein Espel - Imping|
+B|51.67779|6.93798|Kleinespel-Imping|Mo-Fr 06:30-19:30; Sa 06:30-18:00; Su 08:00-11:00
+B|51.67863|6.95977|Schollin|Mo-Fr 05:00-18:00; Sa 05:00-16:00; Su 06:30-16:00
+B|51.67896|6.97231|Bäckerei Spangemacher|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-11:00
+B|51.68053|6.95708|Kleinespel & Imping|Mo-Fr 06:00-19:00, Sa 06:00-18:00, Su 07:00-18:00
+B|51.68137|6.95351|Büsch|Mo-Sa 07:00-20:00; Su,PH 07:00-12:00
+B|51.68445|6.95374|Spangemacher|Mo-Fr 05:30-18:00, Sa 05:30-13:00; Su 07:30-11:00
+B|51.69268|6.87061|Bäckerei Schult|Mo-Fr 07:30-18:00, Sa 07:00-14:00
+B|51.69423|6.87367|Imping|Mo-Sa 07:00-18:00; Su,PH 07:00-18:00
+B|51.69509|6.87404|Kleinespel & Imping|Mo-Fr 05:30-18:30; Sa 05:30-13:00
+C|51.60291|6.91644|Café und Bäckerei Schollin|
+C|51.60292|6.92144|Café Kläsener|
+C|51.60372|6.92378|Bäckerei Sporkmann|Mo-Sa 06:30-18:00; Su 07:00-18:00
+C|51.60394|6.92182|Eiscafe Pisa|
+C|51.60397|6.92243|Bäckerei Sporkmann|Mo-Fr 06:00-18:00; Sa 06:00-13:00
+C|51.61335|6.97195|Restaurant & Cafe Berger|
+C|51.61679|6.92239|Café Haus Pels|We-Su 09:00-18:30; PH off
+C|51.62045|6.97590|California Gafé|
+C|51.63764|6.88390|Sonnenhof-Café|May-Sep: Mo-Fr 13:00-18:00, Sa-Su 11:00-18:00; Aug-Sep: We off; Oct-Apr off
+C|51.65614|6.96500|Cafe Haus am Kamin|
+C|51.65735|6.84972|An'ne Lehmkuhle|We-Fr 14:00-19:00; Sa,Su 11:00-20:00
+C|51.65940|6.96434|Eiscafé San Remo|Mo-Sa 09:00-19:00; Su 11:00-19:00
+C|51.66007|6.94186|Café Anneliese|Tu,We,Fr,Sa,Su 09:00-12:00,14:00-18:00; Th 14:00-18:00; Mo off
+C|51.66016|6.96478|Joe's|Tu-Sa 09:00-21:30; Su 09:00-17:00; Mo off
+C|51.66027|6.96486|Eiscafé Michele|09:00-21:00
+C|51.66045|6.96396|La Dolce Vita|
+C|51.66049|6.96777|Dolce Vita|
+C|51.66050|6.96423|Cafe Extrablatt|Mo-Sa 08:30-24:00; Su,PH 09:30-24:00
+C|51.66084|6.96373|Saiyo|
+C|51.66185|6.96428|Das Kaffeekännchen|Mo-Fr 08:30-18:00; Sa 08:30-15:00
+C|51.66398|6.95544|Hafen-Café|
+C|51.67222|6.98281|Riviera Eis & Cocktailbar|
+C|51.67592|6.87375|Café Haferkamp|Tu-Fr 13:00-20:00; Sa-Su 10:00-20:00
+C|51.68031|6.95783|Gianni's no.17|
+C|51.68146|6.95379|Eiscafé Cortina|
+C|51.69175|6.86870|La Fontana|
+C|51.69566|6.87481|Eiscafe Crema Gelato|Mo-Su,PH,SH 11:00-21:00
+F|51.60652|6.91655|Alter Friedhof Kirchhellen|
+F|51.61136|6.97198|Katholischer Friedhof St. Mariä Himmelfahrt|
+F|51.61198|6.91984|Neuer Friedhof Kirchhellen|
+F|51.65013|6.96825|Katholischer Friedhof Gladbecker Straße (Altstadt / St. Agatha)|
+F|51.65024|6.94541|Friedhof Dorsten-Hardt|
+F|51.65190|6.96746|Evangelischer Friedhof Gladbecker Straße|
+F|51.65992|6.98474|Jüdischer Friedhof Hasselbecke|
+F|51.66367|6.81033|Schloßfriedhof Gartrop|
+F|51.66600|6.86988|Evangelischer Friedhof|
+F|51.67539|6.93265|Friedhof der St. Antonius Pfarrgemeinde|
+F|51.68331|6.97361|Marienfriedhof Riedweg|
+F|51.68752|6.85974|Evangelischer Friedhof|
+F|51.69274|6.95210|Russenfriedhof|
+F|51.69310|6.87796|Kath. Friedhof|
+F|51.69426|6.94872|Waldfriedhof Tüshausweg|
+F|51.69545|6.86806|Alter Jüdischer Friedhof|
+M|51.60018|6.92372|REWE Ihr kaufpark|Mo-Sa 07:00-22:00
+M|51.60270|6.91602|Spickermanns Bioladen|Mo-Fr 08:00-19:00; Sa 08:00-15:00
+M|51.60305|6.92266|Rewe|
+M|51.60417|6.92470|Aldi Süd|Mo-Sa 07:00-21:00
+M|51.65164|6.98212|PENNY|Mo-Sa 07:00-22:00; Su,PH off
+M|51.65190|6.95817|Edeka|Mo-Sa 07:00-22:00; PH off
+M|51.65198|6.98204|REWE Kornhof|Mo-Sa 07:00-22:00; Su,PH off
+M|51.65830|6.94361|REWE Brinkmann|Mo-Fr 06:45-18:30; Sa 06:45-14:00; PH off
+M|51.65961|6.94245|ALDI Nord|Mo-Sa 08:00-20:00; PH off
+M|51.65993|6.96376|Reformhaus Kaubisch|Mo,Tu,Th,Fr 09:00-13:30,14:30-17:00; We 09:00-13:30; Sa 09:00-14:00; PH off
+M|51.66049|6.96836|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.66256|6.96457|Dorsten City Markt|
+M|51.66331|6.96309|Kaufland|Mo-Sa 07:00-21:00; PH off
+M|51.66845|6.98120|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|51.66875|6.96560|Lidl|Mo-Sa 07:00-21:00; PH off
+M|51.66924|6.97976|Mühle Mense|Mo-Fr 09:00-13:00,15:00-18:00; Sa 09:00-13:00; PH off
+M|51.67136|6.98552|EDEKA Honsel|Mo-Sa 07:00-22:00; Su,PH off
+M|51.67193|6.98137|Aldi|Mo-Sa 08:00-20:00; Su,PH off
+M|51.67784|6.93799|Ihr frischmarkt|Mo-Fr 07:00-19:30; Sa 07:00-16:00; Su,PH off
+M|51.68122|6.95326|EDEKA Honsel|Mo-Sa 07:00-22:00; PH off
+M|51.68166|6.95665|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.68363|6.95492|Aldi|Mo-Sa 07:00-21:00, Su,PH off
+M|51.68922|6.86429|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.69012|6.86723|Rewe|Mo-Sa 07:00-21:00
+M|51.69295|6.87970|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|51.69521|6.87342|Norma|Mo-Sa 08:00-20:00; PH off
+T|51.60259|6.92111||
+T|51.61340|6.97732||
+T|51.61362|6.97784||
+T|51.62028|6.97655||
+T|51.62083|6.97278||
+T|51.62107|6.97447||
+T|51.62184|6.97467||
+T|51.62336|6.97581||
+T|51.62358|6.97460||
+T|51.65941|6.96442||Mo-Sa 09:00-19:00; Su 11:00-19:00
+T|51.66064|6.96449||Mo-Fr 11:00-22:00; Sa 10:00-22:00
+T|51.66366|6.96424||Mo-Sa 07:00-21:00; PH off
+T|51.66515|6.95712||
+T|51.66602|6.96355||Mo-Fr 07:00-21:45; Sa 10:00-13:00; PH off; SH Mo-Fr 07:00-18:00
+T|51.67025|6.96887|Schwerbehindertentoilette|
+T|51.68286|6.97324||
+T|51.68324|6.91932||
+T|51.68367|6.92116||
+T|51.69397|6.94929||Mo-Su 10:00-24:00
+W|51.60369|6.92096||
+W|51.65812|6.96979||
+W|51.66231|6.80626|Artesischer Brunnen|
+W|51.66395|6.96450||
+W|51.66567|6.96708||

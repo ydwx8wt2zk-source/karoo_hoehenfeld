@@ -1,0 +1,59 @@
+B|52.04020|9.25614|Der Hajener|
+B|52.04579|9.38994|Wittbold|
+B|52.04742|9.26057|Bäckerei Engel|
+B|52.04868|9.38340|Hajener Landbrot|
+B|52.04880|9.38727|Schäfer's|
+B|52.06525|9.37241|Bäckerei Mensing|Mo-Sa 06:00-13:00, Tu,Th,Fr 15:00-18:00, Su 08:00-10:30; PH off
+B|52.06804|9.30469|Bäckerei Engel|Mo-Fr 06:00-18:00; Sa 06:00-16:00; Su 07:30-11:00
+B|52.06858|9.30683|Backhaus Wegener|Mo-Fr 06:00-17:00; Sa 06:00-12:00; Su 07:30-11:00
+B|52.07204|9.22460|Vollkornblume|Th 14:00-17:00; Fr 09:00-12:00; Sa 15:00-16:30
+B|52.08428|9.35521|mein Backhaus Wegener|Mo-Fr 06:00-18:00; Sa 06:00-15:00; Su 07:30-10:30
+B|52.09840|9.37612|Schäfer's|Mo-Fr 07:00-18:00; Sa 07:30-17:00
+B|52.09966|9.37626|Hajener|Mo-Sa 07:00-19:00
+C|52.02777|9.34470|Cafe Rittergut Hämelschenburg|Tu-Fr 12:30-16:30; Sa,Su,PH 12:00-17:00
+C|52.04551|9.26114|Die Café Stube|
+C|52.04786|9.26358|Eiscafe Venezia|
+C|52.06224|9.35308|Colohr|
+C|52.08284|9.34139|Café Wangelist|
+C|52.08303|9.33857||
+C|52.09820|9.35517|Café Sumpfblume|Tu-Th 12:00-22:00; Fr-Sa 10:00-24:00; Su 10:00-14:00
+F|52.00073|9.34969||
+F|52.01038|9.33461|Friedhof Amelgatzen|
+F|52.01244|9.31269|Friedhof Gellersen|
+F|52.01584|9.21046|Friedhof Griessem|
+F|52.02546|9.34220||
+F|52.02665|9.23072||
+F|52.02972|9.34328||
+F|52.04159|9.25636|Jüdischer Friedhof Aerzen|
+F|52.04982|9.26831||
+F|52.05169|9.37595|Friedhof Emmern|
+F|52.05628|9.39695|Friedhof Hagenohsen|
+F|52.06232|9.38100|Friedhof Tündern|
+F|52.06255|9.34896||
+F|52.06288|9.30650|Friedhof der ev.-luth. St.-Johannis-Kirchengemeinde|
+F|52.07383|9.23443||
+F|52.07541|9.34165||
+F|52.07869|9.26803||
+F|52.08387|9.23495||
+F|52.08823|9.24917|Friedhof Dehmke|
+M|52.03950|9.25441|Edeka Röthemeier|Mo-Sa 07:00-22:00
+M|52.04005|9.25628|REWE|Mo-We 07:00-21:00; Th-Sa 07:00-22:00; Su,PH off
+M|52.04781|9.38644|Lidl|Mo-Sa 07:00-21:00
+M|52.04882|9.38320|nahkauf|
+M|52.04888|9.38699|Edeka Verbarg|Mo-Sa 07:00-21:00
+M|52.06166|9.35514|Bio-Frischmarkt Ohr|Mo-Fr 09:00-18:00; Sa 09:00-13:00; PH off
+M|52.06698|9.37329|Nahkauf|Mo-Fr 08:00-18:00, Sa 08:00-16:00
+M|52.06826|9.30460|Penny Groß Berkel|Mo-Sa 07:00-21:00
+M|52.07506|9.32914|Kaufland|Mo-Sa 07:00-22:00
+M|52.07558|9.33002|Aldi|Mo-Sa 07:00-21:00
+M|52.08250|9.34112|Marktkauf|
+M|52.08439|9.35531|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|52.09837|9.35165|Avore|
+M|52.09842|9.36245|New Asia|Mo-Th 09:00-18:30; Fr,Sa 09:00-16:00; PH off
+M|52.09917|9.36199|Lidl|Mo-Sa 07:00-21:00
+M|52.09947|9.36238|Afrin Markt|
+M|52.09950|9.37546|Bioladen im HefeHof|Mo-Fr 08:00-18:30; Sa 08:00-14:00; Su,PH off
+M|52.09959|9.37639|REWE|Mo-Sa 07:00-22:00; PH off
+T|52.04021|9.25597||
+T|52.04831|9.39088||Mo-Su 06:00-19:00
+T|52.09691|9.32121||

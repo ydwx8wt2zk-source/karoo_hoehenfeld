@@ -1,0 +1,93 @@
+B|50.90665|13.67273|Bäckerei Kästner|Mo-Fr 07:00-19:00; Sa 07:00-13:00
+B|50.90820|13.60105|Bäckerei & Konditorei Sauer|Mo-Fr 06:00-17:30; Sa 06:30-11:00; Su,PH off
+B|50.91052|13.69916|Cafe - Bäckerei - Grill|Mo-Sa 06:00-17:00; Su 07:30-10:00,13:00-17:00
+B|50.93432|13.64174|Bäckerei Leiteritz|
+B|50.94450|13.74951|Bäckerei Hiekel|Mo 06:00-10:00;Tu-Fr 06:00-11:00;Sa 06:00-10:00
+B|50.94590|13.76047|Krause|Mo-Fr 05:30-18:00; Sa 05:30-11:00; Su 07:00-10:00
+B|50.94998|13.66647|Feinbäckerei Meyer|Tu-Th 07:00-17:30; Sa 07:00-10:00; Mo,Su,PH off
+B|50.95412|13.77405|Landbäckerei Schmidt|
+B|50.96379|13.64154|Bäckerei Laube|Mo-Fr 06:00-17:00; Sa 06:00-10:30
+B|50.96566|13.71241|Bäckerei Kai Göhler|Th-Fr 06:30-17:00; Sa 06:30-10:00; Su 07:00-10:00
+B|50.97612|13.62342|Bäckerei Bärenhecke|
+B|50.97632|13.62195|Bäckerei Laube|
+B|50.97897|13.71713|Laube|
+B|50.97983|13.62900|Bäckerei Langholz|Mo-Sa 07:00-20:00; Su,PH off
+B|50.98145|13.71031|Bäckerei Kaiser|
+B|50.98446|13.63454|Krahl|Tu-Fr 06:00-17:30; Sa 06:00-12:00
+B|50.98782|13.66915|Bäckerei Langholz|Mo-Fr 06:00-13:00; Sa 06:30-10:00
+B|50.99099|13.71137|Eiscafé + Kleine Konditorei|We-Su 13:00-18:00
+B|50.99115|13.65987|Bäckerei Langholz|Mo-Fr 07:00-19:00; Sa 07:00-18:00
+B|50.99220|13.64258|Landbäckerei Schmidt|Mo-Sa 07:00-20:00; Su,PH off
+B|50.99325|13.71705|Bärenhecke|Mo-Fr 06:30-18:00; Sa 06:30-16:00; Su 06:30-10:00
+B|50.99449|13.78826|Bäckerei Gehre|Tu-Fr 05:00-17:00; Sa 05:00-11:00
+B|50.99467|13.65131|Bäckerei Krahl|PH,Su,Mo off; Tu-Fr 06:00-17:30; Sa 06:00-10:30
+B|50.99645|13.79982|Kamps|
+B|50.99875|13.64803|Bäckerei Laube|Mo-Fr 06:00-18:00; Sa-Su,PH off
+B|50.99939|13.71888|Emil Reimann|Mo-Tu off; We-Fr 08:00-14:00; Sa 07:00-13:00
+C|50.91789|13.64782|Eis-Oase|
+C|50.91914|13.64897||
+C|50.92171|13.65642|Eiscafé Pinguin|Apr-Oct: Mo-Su 11:00-18:30
+C|50.94532|13.76081|Café am Park|Mo-Fr 06:00-19:00; Sa 06:00-17:00; Su 07:00-17:00
+C|50.94549|13.76051|Eisverkauf|Mar-Nov Mo-Su 12:00-18:00 "bei schlechten Wetter geschlossen"
+C|50.94559|13.76181|Altes Rittergut|Mo-Fr 07:30-17:00; Sa-Su 12:00-17:00
+C|50.95415|13.75472|Cafeteria|
+C|50.97607|13.62373|Eis-Café Panda|Apr-Oct Mo-Sa 11:00-18:00; PH,Su 13:00-17:30, Nov-Mar Mo-Sa 13:00-17:30; PH,Su off
+C|50.99160|13.64595|Cafeteria|
+C|50.99636|13.64716|Willy Vanilli|Apr-Oct Mo-Su 12:00-18:30
+C|50.99769|13.79995|Starbucks|Mo-Sa 09:00-20:00; PH 10:00-14:00
+C|50.99814|13.79714|Bäckerei Laube|
+F|50.90664|13.60136||
+F|50.90689|13.60181||
+F|50.92156|13.71338|Tierfriedhof "Lieblingsruh"|
+F|50.92426|13.74701|Bestattungswald Kreischa am Willisch|
+F|50.93424|13.64108|Friedhof Seifersdorf|
+F|50.93474|13.64019|Friedhof Seifersdorf|
+F|50.94344|13.76096|Friedhof Kreischa|
+F|50.94414|13.76159||
+F|50.94940|13.66403|Friedhof|
+F|50.94940|13.66403||
+F|50.96430|13.71137||
+F|50.96454|13.64529|Friedhof Rabenau|
+F|50.96479|13.70904||
+F|50.97687|13.60329|Neuer Friedhof|
+F|50.97779|13.60309|Alter Friedhof|
+F|50.98034|13.63364||
+F|50.99097|13.65104|Johannisfriedhof Freital-Deuben|
+F|50.99256|13.69626|Kleinnaundorf|
+F|50.99660|13.71973|Friedhof Bannewitz|
+M|50.90668|13.67246|diska|Mo-Sa 07:00-20:00
+M|50.90821|13.60122|Landmarkt "Alte Schule"|Mo-Fr 06:00-17:30; Sa 06:30-11:00; Su,PH off
+M|50.91584|13.65082|Minimarkt|Mo-Su 08:00-10:00
+M|50.93966|13.69395|Einkaufsquelle|Mo 08:00-13:00; Tu-Fr 08:00-13:00,14:00-17:30; Sa 08:00-10:00
+M|50.94523|13.76119|diska|Mo-Sa 07:00-20:00
+M|50.94546|13.75966|Unser Laden|
+M|50.95393|13.77393|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.95712|13.66073|Nahkauf|Mo-Sa 07:00-20:00; Su,PH off
+M|50.96465|13.64163|Lebensmittel Rabenau|Mo-Fr 08:00-18:00; Sa 08:00-12:00
+M|50.96759|13.71439|PENNY|Mo-Sa 07:00-20:00
+M|50.96971|13.71125|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.97606|13.62340|Premium-Wein, Tee, Schokolade, Tabak|
+M|50.97615|13.62370|Tabak, Presse, Lotto|
+M|50.97626|13.62145|Kaufland|Mo-Sa 07:00-22:00
+M|50.97900|13.71680|Konsum|Mo-Sa 07:00-20:00
+M|50.97975|13.62899|Netto|Mo-Sa 07:00-20:00; Su,PH off
+M|50.99095|13.65991|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.99171|13.64341|Pasta Saxonia - Nudelmanufaktur|Mo 09:00-13:00; Tu 13:00-17:00; We 09:00-13:00; Th 13:00-17:00; Fr 09:00-13:00; PH,Sa,Su off
+M|50.99180|13.64206|Aldi Nord|Mo-Sa 07:00-20:00
+M|50.99233|13.64276|REWE|Mo-Sa 07:00-22:00
+M|50.99448|13.71844|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.99473|13.64892|Bio Quant|
+M|50.99519|13.65272|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.99970|13.79272|Aldi Nord|Mo-Sa 07:00-20:00
+M|50.99984|13.64923|Penny|Mo-Sa 08:00-20:00; PH,Su off
+T|50.90103|13.66786||
+T|50.91789|13.64789||
+T|50.92083|13.65040||
+T|50.92112|13.65549||
+T|50.97456|13.62087||
+T|50.97664|13.62250||
+T|50.97665|13.62244||
+T|50.99878|13.64791||Mo-Fr 06:00-18:00
+T|50.99959|13.71917||
+W|50.91514|13.65229||
+W|50.91664|13.65231||

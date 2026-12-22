@@ -1,0 +1,53 @@
+B|50.81691|9.84322|Holzofenbäckerei Reichhardt|
+B|50.81877|9.84902|Pappert|
+B|50.82660|9.90690|Brandaus Backstube|Mo-Sa 05:45-12:00; Su 07:30-10:00
+B|50.84037|9.99131|Pappert|
+B|50.85423|9.95496|Landcafé Brack|Mo-Fr 05:00-17:00; Sa 06:00-13:00; Su 07:30-11:00
+B|50.88143|9.85588|Brandaus Backstube|Mo-Fr 06:00-17:00; Sa 06:00-13:00; Su 07:30-10:30
+B|50.88415|9.86672|Guter Gerlach|Mo-Sa 08:00-20:00
+C|50.81907|9.84883|Eiscafé Carlo|
+C|50.83970|9.99574|Guter Gerlach|Mo-Sa 05:00-18:00; Su 07:00-18:00; PH 07:00-18:00
+F|50.80621|9.82110|Friedhof Landershausen|
+F|50.80807|9.92277|Friedhof Oberbreitzbach|
+F|50.81375|9.89162|Friedhof Wehrshausen|
+F|50.81380|9.93422|Friedhof Glaam|
+F|50.81533|9.85240|Jüdischer Friedhof Schenklengsfeld|
+F|50.81682|9.97366|Friedhof Unterbreizbach|
+F|50.82109|9.84270|Friedhof Schenklengsfeld|
+F|50.82635|9.81759|Friedhof Wüstfeld|
+F|50.82898|9.91217||
+F|50.83057|9.91536||
+F|50.83449|9.99643||
+F|50.84069|9.86949||
+F|50.84387|9.95915|Friedhof Röhrigshof|
+F|50.84420|9.91707||
+F|50.84565|9.80542|Friedhof Dinkelrode|
+F|50.84576|9.82760|Friedhof Schenksolz|
+F|50.85385|9.85361||
+F|50.85444|9.82303|Friedhof Malkomes|
+F|50.85722|9.89300||
+F|50.85741|9.95388|Friedhof Heimboldshausen|
+F|50.85794|9.97543||
+F|50.85966|9.91936|Friedhof Unterneurode|
+F|50.86159|9.91324||
+F|50.86589|9.99653||
+F|50.87099|9.88519||
+F|50.87764|9.99143|Friedhof Wölfershausen|
+F|50.87785|9.85085|Friedhof Friedewald|
+F|50.88932|9.91802|Friedhof Herfa|
+F|50.89281|9.97972|Friedhof Bengendorf|
+M|50.81685|9.97941|tegut|Mo-Sa 07:00-20:00
+M|50.81860|9.84936|Edeka|Mo-Sa 08:00-20:00
+M|50.82302|9.84841|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.82602|9.90536|EDEKA Mannel|
+M|50.83865|9.98966|Aldi|
+M|50.83928|9.98968||
+M|50.84031|9.99182|PENNY|Mo-Sa 07:00-20:00
+M|50.84961|9.95717|Eni|
+M|50.87533|9.99101||
+M|50.88400|9.86641|EDEKA|Mo-Sa 07:00-20:00
+M|50.88569|9.86609|Norma|Mo-Sa 07:00-20:00
+T|50.82784|9.91146||
+T|50.85656|9.92375||
+T|50.88008|9.85651||
+W|50.80800|9.92298||24/7

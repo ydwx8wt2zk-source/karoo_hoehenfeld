@@ -1,0 +1,71 @@
+B|51.60346|6.04938|Arts Bakkers|
+B|51.62784|6.19917|Bäckerei Groß|
+B|51.66522|6.17357|Bäckerei Bolten|Mo-Sa 07:30-18:00
+B|51.66685|6.17667|Büsch|
+B|51.67468|6.15835|Kamps|
+B|51.67487|6.15502|Bäckerei Bruns|
+B|51.67563|6.15608|Steak Brothers|
+B|51.67613|6.15531|Mido Restaurant & Café|
+B|51.67901|6.15818|heicks & teutenberg|
+B|51.68018|6.16029|Konditorei Günther|
+B|51.69353|6.11604|Reffeling|Mo-Fr 06:00-12:30,14:30-18:30; Sa 06:00-13:00; Su 07:00-11:00
+B|51.69606|6.14145|Jocki´s Drive in|Mo-Fr 05:00-18:00; Sa 06:00-17:00; Su 07:00-17:00
+C|51.60361|6.04953|Cafetaria 't Centrum|
+C|51.60385|6.04900|Cafetaria 't Pleintje|
+C|51.62662|6.19873|Eiscafé Calabria von Antonio Romano|
+C|51.62819|6.19984|Markt-Café|
+C|51.63557|6.03421|Eetcafé-Feesterij 't Vertier|
+C|51.63974|6.01198|Theetuin de Appelgaard|Mo-Su 10:00-17:00
+C|51.63993|6.08761||
+C|51.66209|6.02435|IJsboerderij op ons Erf|We-Sa 12:00-19:00
+C|51.66282|6.02190|Hoeve "Carpe Diem"|
+C|51.67410|6.17263|Eis Dolomiti|Mo-Su 11:00-21:00
+C|51.67480|6.08484|Bauerncafé Mönichshof|Mar,Oct-Dec: Sa-Su 14:00-18:00; Apr-Sep: Tu-Su 14:00-18:00; Jan-Feb off
+C|51.67505|6.15784|Cafe van Goch|Mo-Fr 06:30-18:00; Sa 06:30-16:00; PH closed; Su 08:00-17:00
+C|51.67521|6.15725|Eiscafé Italia|
+C|51.67531|6.15626|Eiscafé Romano II|
+C|51.67564|6.15806|Café am Steintor|
+C|51.67581|6.15627|Fisch-Café am Markt|Mo-Su 08:00-19:00
+C|51.67588|6.15637|Teatro|
+C|51.67625|6.15735|Café Lesezeichen|
+C|51.67647|6.15574||
+C|51.67713|6.18029|Cafe Weyers|
+C|51.67820|6.16645|Eisbüdchen Dellnitz|
+F|51.60055|6.03165||
+F|51.63443|6.01311||
+F|51.64959|6.14975|Friedhof Hülm|
+F|51.65336|6.11978||
+F|51.65513|6.10541||
+F|51.66883|6.15157|Stadtfriedhof|
+F|51.67858|6.07280|Friedhof Hassum|
+F|51.68006|6.16212||
+F|51.68181|6.17483|Jüdischer Friedhof|
+F|51.68199|6.03446|Friedhof Hommersum|
+F|51.69289|6.11310|Friedhof Asperden|
+M|51.60305|6.05011|Albert Heijn Jan Linders|Mo-Sa 08:00-21:00; Su 09:00-20:00
+M|51.60351|6.04897|Lidl|Mo-Sa 08:00-20:00; Su 09:00-18:00
+M|51.60377|6.05520|Jumbo|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00; Su 09:00-19:00
+M|51.62840|6.19554|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|51.63556|6.00797|Dorpswinkel|
+M|51.64762|6.10807|2 Brüder|Mo-Fr 08:30-19:00; Sa 08:30-18:00; Su 09:00-18:00
+M|51.66664|6.17653|Edeka Kusenberg|Mo-Fr 08:00-21:00; Sa 07:30-20:00
+M|51.67322|6.16061|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|51.67344|6.16422|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|51.67588|6.15690|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|51.67619|6.15828|Goch Supermarkt|
+M|51.67881|6.16206|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|51.68161|6.14536|Edeka|Mo-Sa 07:00-21:00
+M|51.68265|6.16017|bft-Station Kuttenkeuler GmbH|Mo-Fr 05:00-23:00; Sa 06:00-23:00; Su 07:00-23:00
+M|51.68435|6.16051|Rewe|Mo-Sa 07:00-22:00
+M|51.68464|6.16540|Aldi Süd|Mo-Sa 08:00-20:00
+M|51.68655|6.16029|Lidl|Mo-Sa 07:00-21:00
+M|51.68966|6.11231|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+T|51.62433|6.19839||
+T|51.62903|6.19896||
+T|51.65211|6.19840||
+T|51.65308|6.19900||
+T|51.68197|6.15999||24/7
+W|51.60321|6.04927||
+W|51.67494|6.15790||
+W|51.67573|6.15587||
+W|51.67573|6.16953||

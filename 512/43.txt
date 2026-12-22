@@ -1,0 +1,65 @@
+B|51.20050|8.69908|Sommer|Mo-Sa 06:00-20:00
+B|51.20076|8.71039|Plücker|
+B|51.22246|8.60316|Astenblick|Tu,Fr 10:00-18:00, Sa 06:45-13:00; Su,Mo,We,Th off
+B|51.28220|8.67141|Bäckerei Isken|
+B|51.28249|8.66489|Bäckerei und Café Schumann|Mo-Fr 06:30-18:00; Sa07:00-18:00; Su 08:00-18:00
+B|51.29465|8.61302|Schumann|Mo-Fr 06:30-18:00; Sa07:00-18:00; Su 08:00-18:00
+B|51.29676|8.60982|Wilke|Mo-Fr 05:45-13:00; Sa 06:30-13:00; Su 07:00-11:00
+C|51.20046|8.69916|Sommer|Mo-Sa 06:00-20:00
+C|51.20083|8.69975|Isken|Mo-Fr 05:30-18:00; Sa 05:30-17:00; Su 07:00-17:00
+C|51.22243|8.60317|Astenblick|Tu,Fr 10:00-18:00, Sa 06:45-13:00; Su,Mo,We,Th off
+C|51.22856|8.74378|Café Tannenhof|
+C|51.23625|8.77175|Storkes Biohof|We 14:30-18:00; Fr, Sa, Su 14:30-20:00; Sa, Su 07:30-10:00
+C|51.27239|8.65799|Pön Hütte|Fr 14:00-19:00; Su 11:00-17:00; Sa 11:00-19:00
+C|51.27507|8.61663|Café Aufwind|10:30-18:00; Mo off
+C|51.28220|8.66507|Milchcafé im Muhseum|Su-Mo off; Tu-Sa 11:00-17:00; PH closed
+C|51.28222|8.66659|Das kleine Landhaus|Mo-Su,PH 14:00-18:00
+C|51.28248|8.66495|Schumann|Mo-Fr 07:00+; Su 08:00-12:00; Sa off
+C|51.28529|8.60805|Sahnehäubchen|
+C|51.29114|8.60330|Seilbar|Mo-Fr, Su 10:00-18:00; Sa 09:00-20:00
+C|51.29241|8.61692|Cafe Alt Willingen|
+C|51.29472|8.61294|Schumann's Café am Brunnenplatz|
+C|51.29483|8.60715|Eiscafe Venezia|
+C|51.29526|8.61183|Eiscafé Venezia|
+C|51.29598|8.61134|Linnenkerl|
+C|51.29623|8.60940|Isken|
+F|51.20183|8.70200|Evangelischer Friedhof|
+F|51.20184|8.69523||
+F|51.21718|8.75237|Friedhof Hillershausen|
+F|51.22486|8.60588||
+F|51.23472|8.76718|Friedhof Eppe|
+F|51.24402|8.66501|Friedhof Deifeld|
+F|51.24554|8.71957|Kommunalfriedhof Oberschledorn|
+F|51.24763|8.74400|Friedhof Nieder-Schleidern|
+F|51.24845|8.68203|Friedhof Referinghausen|
+F|51.25167|8.66048||
+F|51.26310|8.69602||
+F|51.26709|8.76214|Friedhof Alleringhausen|
+F|51.27377|8.73309|Friedhof Welleringhausen|
+F|51.27873|8.66312|Neuer Friedhof|
+F|51.28232|8.66181|Alter Friedhof|
+F|51.28325|8.76330|Friedhof Bömighausen|
+F|51.28882|8.61412|Neuer Friedhof|
+F|51.29033|8.79752|Friedhof Rhena|
+F|51.29316|8.73250|Friedhof Neerdar|
+F|51.29446|8.61176|Alter Friedhof|
+F|51.29904|8.61409|Ehrenfriedhof|
+F|51.29955|8.69896|Jüdischer Friedhof|
+M|51.20066|8.69865|REWE|Mo-Sa 07:00-20:00
+M|51.20080|8.70967|Aldi|Mo-Sa 07:00-20:00
+M|51.24735|8.71488|Frische Kiste|Mo-Sa 07:00-12:00, Mo-Fr 15:00-18:00, Su 08:00-09:00
+M|51.28209|8.67122|REWE|Mo-Sa 07:00-22:00
+M|51.29474|8.60107|Lidl|Mo-Sa 07:00-21:00
+M|51.29478|8.60065|REWE|Mo-Sa 07:00-22:00, Su 11:00-18:00
+T|51.21134|8.68521||
+T|51.21167|8.68508||
+T|51.27330|8.62094||
+T|51.27550|8.61178||
+T|51.28147|8.62861||"wie Skywalk"
+T|51.29128|8.60356||
+T|51.29233|8.60354||24/7
+T|51.29350|8.60401||
+T|51.29411|8.61321||
+T|51.29420|8.60879||
+T|51.29923|8.70113||
+W|51.24557|8.71941||

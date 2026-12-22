@@ -1,0 +1,180 @@
+B|51.50255|6.75871|Bäckerei Sofra Prizreni|
+B|51.50466|6.75269|Alibaba|
+B|51.50856|6.74730||
+B|51.50893|6.79230|Büsch|Mo-Th 05:30-20:00; Fr-Sa 05:30-21:00; Su 07:00-12:00
+B|51.51156|6.77446|Büsch|
+B|51.51240|6.77547|Kornbäcker|
+B|51.52400|6.68954|Café Hagemann|Tu-Fr 06:00-13:00,15:00-17:00; Sa 06:00-13:00; Su,PH 08:00-17:00
+B|51.52463|6.78762||
+B|51.52478|6.78894|Kornbäcker|
+B|51.52574|6.74408|Bolten|
+B|51.52596|6.74305|Bolten|
+B|51.52749|6.74217|Brinker|
+B|51.52769|6.74305|Walsumer Frische|
+B|51.52838|6.75623|Bäckerei Bienemann|
+B|51.52891|6.79708||
+B|51.53075|6.76668||
+B|51.53384|6.63839|Schollin|Mo-Fr 06:00-18:00; Sa 06:00-14:00; Su 07:00-11:00
+B|51.53824|6.72262|Büsch|
+B|51.53997|6.73820|Schollin|Mo-Fr 05:30-18:00; Sa 05:30-14:00
+B|51.54004|6.60677|Malzers|Mo-Sa 07:00-21:00; Su 07:30-15:00
+B|51.54359|6.71514|Schollin|
+B|51.54765|6.72998|Schollin|
+B|51.55146|6.74661|Bäckerei Bienemann|Mo-Fr 06:00-18:30; Sa 06:00-14:00; Su,PH 07:00-11:00
+B|51.56110|6.76462|Schollin|Mo-Fr 05:30-18:30; Sa 05:30-15:00; Su 07:00-14:00
+B|51.56134|6.73247|Schollin|Mo-Fr 06:30-17:00; Sa 06:30-15:00; Su 07:00-17:00
+B|51.56175|6.76457|Bäckerei Bienemann|Mo-Fr 06:00-18:30; Sa 06:00-14:00; Su,PH 07:30-12:00
+B|51.56176|6.73955|Bäckerei Brinker|
+B|51.56193|6.73465|Altstadt-Café Bienemann|
+B|51.56278|6.75097|Malzers|Mo-Fr 06:00-19:00; Sa 06:00-18:00; Su 07:30-17:00
+B|51.56303|6.73972|Bäckerei Ernsting|
+B|51.56315|6.73470||
+B|51.56323|6.73894|Schollin|Mo-Fr 07:00-18:00; Sa 07:00-15:00; Su,PH off
+B|51.56522|6.77591|Bäckerei Schollin|Mo-Fr 05:30-18:00; Sa 05:30-14:00; Su 07:00-15:00
+B|51.56610|6.74784|Bäckerei Schollin|Mo-Fr 07:30-19:30; Sa 07:30-18:00
+B|51.56902|6.71840|Schollin|
+B|51.57050|6.72124|Bäckerei Bienemann|Mo-Sa 07:00-20:00; PH,Su 07:00-11:00
+B|51.57231|6.73004|Bienemann Bäckerei und Backshop|
+B|51.57258|6.73117|Naturhof Dinslaken|Mo-Fr 07:00-19:00; Sa 07:00-17:00
+B|51.57833|6.74325|Schollin|
+B|51.58008|6.72477|Ernsting|
+B|51.58261|6.69964|Schollin|
+B|51.59645|6.68034|Bäckerei Schollin|Mo-Fr 06:00-18:00; Sa 06:00-15:00; Su 07:00-15:00
+B|51.59713|6.68108|Ernsting|
+B|51.59872|6.68362|Bäckerei Bienemann|
+B|51.59926|6.75320||
+C|51.50211|6.74379|Café Schwelgern|
+C|51.50286|6.75559|Cafe Femm|Mo-Fr 08:00-00:00; Sa 08:00-01:00; Su 08:00-24:00
+C|51.50420|6.75398|Coffeeteria|
+C|51.50529|6.75226|Mastika|
+C|51.50587|6.75090|Cay‘la Cafe|
+C|51.52314|6.68697|Frau Ella|Mo, Tu, Th, Fr 13:00-18:00; Sa, Su 12:00-18:00
+C|51.52397|6.68951|Café Hagemann|Tu-Fr 06:00-13:00,15:00-17:00; Sa 06:00-13:00; Su,PH 08:00-17:00
+C|51.52472|6.78790|Eiscafe Dolomiti|
+C|51.52528|6.74210|Eiscafe Paradiso|
+C|51.52595|6.74416||
+C|51.53328|6.70895|Cafe Muth|
+C|51.53915|6.72122|La Fonte, Eis & Cafe|
+C|51.54457|6.60138|Eiscafe Venezia|Mo-Su 09:30-19:00
+C|51.54502|6.60269|EisCafe Dolce Vita|Mo-Sa 09:00-19:00; Su 10:00-19:00
+C|51.54759|6.72995|Schollin|
+C|51.55899|6.79517|Kaffee Kännchen|Tu-Sa 09:00-18:00;Su 10:00-18:00;PH 10:00-18:00
+C|51.56008|6.73421|L'antje|
+C|51.56037|6.76388|Eiscafè De Rocco|Apr-Oct: Mo-Su 11:00-21:00
+C|51.56117|6.73293|Eis-Café Boutique|
+C|51.56167|6.73365|Cottage Café|Tu-Th,Su 09:00-19:00; Fr-Sa 09:00-22:00; Mo off
+C|51.56186|6.73439|gustav|Mo-Fr 10:00-18:00; Sa 10:00-16:00
+C|51.56216|6.73470|Joko Bene|
+C|51.56237|6.73993||
+C|51.56246|6.73974|Labbis Eisstube|
+C|51.56259|6.76457|Eiscafe Venezia|
+C|51.56264|6.73666|eis pieruz cafe|Mo-Fr 10:00-19:00; Sa 10:00-18:00; Su 14:00-18:00
+C|51.56267|6.73678|Q Café|
+C|51.56268|6.73928|People of Coffee__|Mo-Sa 09:00-20:00; Su 09:00-18:00
+C|51.56278|6.73723|BARESE|
+C|51.56290|6.76313|Alt Hiesfelder Kaffeestübchen und Kramladen|Mo 09:00-14:00; Tu off; We 09:00-18:00; Th 09:00-16:30; Fr 09:00-18:00; Sa 09:00-16:30; PH,Su 09:00-18:00
+C|51.56310|6.69714|Cafè Hof Emschermündung|Mo,Fr 14:00-18:00; Tu-Th closed; Sa,Su,PH 09:30-18:30
+C|51.56310|6.73916|Tchibo|Mo-Fr 09:00-18:00; Sa 09:00-17:00
+C|51.56319|6.74093|Eis Cafè Vaniglia|
+C|51.56723|6.73652|Kaffeklatsch|
+C|51.57807|6.74447|Golosia|Mo-Su 12:00-21:30
+C|51.59643|6.68023|Bäckerei Schollin|Mo-Fr 06:00-18:00; Sa 06:00-15:00; Su 07:00-15:00
+C|51.59657|6.68272|Eiscafé Venezia|Mo-Su 11:00-20:30
+C|51.59708|6.68102|Ernsting Cafe Flair|Mo-Sa 06:00-18:00, Su 08:00-18:00
+C|51.59906|6.69362|Roma|
+F|51.50513|6.76679|Evangelischer Friedhof Marxloh|
+F|51.51629|6.78787|Kath. Friedhof Lindgensstraße|
+F|51.51912|6.67301|Jüdischer Friedhof Orsoy|
+F|51.51946|6.68471|Friedhof „In der Bendstege“|
+F|51.52108|6.68660|Friedhof „Am Südwall“|
+F|51.52225|6.78883||
+F|51.52326|6.77878||
+F|51.52399|6.77867|Evangelischer Friedhof Holten|
+F|51.52442|6.73248|Friedhof Aldenrade|
+F|51.52475|6.68343|Friedhof „Am Westwall“|
+F|51.52841|6.63428|Friedhof „Budberg“|
+F|51.52975|6.60921||
+F|51.53418|6.71200|Friedhof Alt-Walsum|
+F|51.53658|6.63411||
+F|51.56079|6.72162|Städtischer Friedhof Dinslaken|
+F|51.56148|6.76694|Alter evangelischer Friedhof Hiesfeld|
+F|51.56163|6.77033|Neuer evangelischer Friedhof Hiesfeld|
+F|51.56490|6.70965|Friedhof Eppinghoven|
+F|51.57530|6.78161||
+F|51.58099|6.66234|Ev. Friedhof Götterswickerhamm|
+F|51.59168|6.79210|Waldfriedhof Oberlohberg|
+F|51.59823|6.66541||
+M|51.50063|6.77039|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.50255|6.78434|Aldi Süd|Mo-Sa 08:00-20:00
+M|51.50318|6.76513|Lidl|
+M|51.50393|6.78563|Penny|Mo-Sa 07:00-22:00
+M|51.50562|6.75191|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.50698|6.74994|Havin|
+M|51.50801|6.78299|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.50882|6.79216|Edeka Jucknies|Mo-Sa 08:00-21:00
+M|51.51131|6.77477|Edeka Center Engel|Mo-Sa 07:00-22:00
+M|51.51476|6.78899|Hofladen Enninghorst|Sa 10:00-13:00
+M|51.52087|6.74300|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.52165|6.78822|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|51.52365|6.67635|EDEKA Kevin Daniels e.K.|Mo-Sa 07:00-21:00
+M|51.52471|6.76985|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.52573|6.74421|Kaufland|Mo-Sa 07:00-22:00; PH off
+M|51.52757|6.74223|NKD|
+M|51.52786|6.74213|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.52883|6.79715|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.52928|6.75508|Lidl|
+M|51.52999|6.74160|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|51.53089|6.76680|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.53260|6.64043||
+M|51.53407|6.63862|Penny|Mo-Sa 07:00-22:00
+M|51.53827|6.72304|Aldi Süd|Mo-Sa 07:00-20:00
+M|51.53828|6.72244|Edeka Luft|Mo-Sa 08:00-21:00
+M|51.53983|6.60730|REWE Blankenagel|Mo-Sa 07:00-22:00
+M|51.54463|6.73398|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.54887|6.78640|Hofladen Reissner|Mo,Th,Th-Sa 10:00-13:00, We 15:00-17:00; PH off
+M|51.55135|6.74708|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.55907|6.77810|EDEKA Büscher|
+M|51.56094|6.74171|Aldi Süd|Mo-Sa 08:00-21:00
+M|51.56125|6.74008|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su off
+M|51.56132|6.79310|Aldi Süd|Mo-Sa 08:00-21:00
+M|51.56225|6.74212|bioladen*Dinslaken|Mo-Fr 08:00-19:00; Sa 08:00-16:00
+M|51.56226|6.76315|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.56306|6.74996|Penny|Mo-Sa 07:00-22:00
+M|51.56322|6.73475|Penny|Mo-Sa 07:00-22:00
+M|51.56326|6.74124|Sultan Bazar|
+M|51.56724|6.73785|avec|Mo-Sa 07:00-18:00; Su,PH off
+M|51.56754|6.74402|Edeka Bienemann|Mo-Fr 08:00-21:00; Sa 07:00-21:00
+M|51.56762|6.74603|Lidl|Mo-Sa 07:00-21:00
+M|51.56867|6.72431|Hagen Shop|Mo-Fr 07:00-21:00; Sa 08:00-21:00; Su 10:00-21:00
+M|51.57063|6.72111|Edeka Bienemann|Mo-Fr 08:00-21:00; Sa 07:00-21:00
+M|51.57233|6.74570||
+M|51.57320|6.73026|Lidl|Mo-Sa 08:00-21:00
+M|51.57376|6.76786|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su off
+M|51.57754|6.74742|Aldi Süd|Mo-Sa 08:00-20:00
+M|51.57772|6.74584|Penny|Mo-Sa 07:00-18:00
+M|51.57835|6.74196|Edeka Bienemann|Mo-Sa 08:00-21:00
+M|51.57992|6.73596|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|51.58130|6.76176|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.59755|6.68237|PENNY|Mo-Sa 07:00-22:00; Su off
+M|51.59891|6.68386|E-Center|Mo-Sa 07:00-22:00
+M|51.59932|6.75429|Edeka|
+T|51.50230|6.74475||
+T|51.52053|6.77918||
+T|51.53477|6.71169||
+T|51.55949|6.72178||
+T|51.56193|6.73127||
+T|51.56194|6.76377||
+T|51.56226|6.73966||
+T|51.56341|6.73002||
+T|51.56502|6.76888||
+T|51.56552|6.70991||
+T|51.56739|6.73755||Mo-Su 08:00-20:00
+T|51.57433|6.74158||
+T|51.58439|6.75803||
+T|51.59478|6.71576||
+W|51.52601|6.78508||
+W|51.54582|6.60320||
+W|51.55480|6.75172||
+W|51.55493|6.75116||
+W|51.56317|6.69713||
+W|51.56616|6.77563||

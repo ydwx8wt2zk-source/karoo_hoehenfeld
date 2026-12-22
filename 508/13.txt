@@ -1,0 +1,71 @@
+B|50.81500|2.76578|Slembrouck|
+B|50.81868|2.76031||
+B|50.85126|2.72002|Broodbakkerij Warlop|
+B|50.85406|2.72921|Vandecasteele|
+B|50.89084|2.65579|Stefaan|
+C|50.82863|2.65437|De Nieuwe Appel|
+C|50.85409|2.72915|Poussecafé|
+C|50.85510|2.72237|De stadsschaal|
+C|50.85579|2.72529|Goeste Boetiek|
+C|50.85612|2.72620|Belfort|
+C|50.85640|2.72691|Passage|
+C|50.85642|2.73380||
+C|50.85851|2.62073|Katia's Patisserie|
+C|50.88017|2.69522|Trefpunt|
+C|50.88115|2.69744|Jules & Jolies|
+C|50.89023|2.65698|De tramstatie|
+C|50.89123|2.69508|'t Bardehof|Mo-Su 09:00-21:00
+F|50.80022|2.74529|Westoutre British Cemetery|
+F|50.80064|2.79874||
+F|50.80133|2.79938|La Clytte Military Cemetery (CWGC)|
+F|50.80365|2.69040||
+F|50.81540|2.65724|Abeele Aerodrome Military Cemetery (Abele - WOI) (ID: 872)|
+F|50.81663|2.75950|Reninghelst New Military Cemetery (CWGC)|
+F|50.81686|2.76463|Reninghelst Churchyard Extension|
+F|50.81720|2.76401||
+F|50.81811|2.66574|Cimetière d'Abele|
+F|50.82607|2.78223|Grootebeek British CWGC Cemetery|
+F|50.82929|2.70118|Lijssenthoek Military Cemetery|
+F|50.84763|2.73317|Poperinghe New Military Cemetery|
+F|50.85036|2.69706|Nine Elms British Cemetery (CWGC)|
+F|50.85058|2.72802|Poperinge Old Military Cemetery|
+F|50.85193|2.78787|Brandhoek New Military Cemetery N° 3|
+F|50.85211|2.72807|Begraafplaats Poperinge Rekhof|
+F|50.85296|2.78817|Brandhoek New Military Cemetery|
+F|50.85313|2.79110|Brandhoek Military Cemetery|
+F|50.85489|2.78050|Red Farm Military Cemetery|
+F|50.85793|2.66527|St. Jan-ter-Biezen Communal Cemetery|
+F|50.85800|2.66518||
+F|50.85852|2.61697||
+F|50.85881|2.61796|Begraafplaats Watou|
+F|50.85882|2.74270|Begraafplaats Poperinge Elverdingseweg|
+F|50.85889|2.66453||
+F|50.85925|2.62000|Watou Churchyard|
+F|50.86152|2.78157|Hagle Dump CWGC Cemetery|
+F|50.86976|2.79912|Hospital Farm Cemetery|
+F|50.87629|2.76429|Gwalia Cemetery|
+F|50.88517|2.79899|Ferme-Olivier Cemetery|
+F|50.88829|2.78224|Canada Farm Cemetery|
+F|50.89087|2.65718|Proven Churchyard|
+F|50.89093|2.65671||
+F|50.89233|2.70291|Dozinghem Military Cemetery|
+F|50.89716|2.64272|Mendinghem Military Cemetery|
+M|50.82491|2.78407||
+M|50.85101|2.74231|TotalEnergies Shop|Mo-Sa 07:00-19:00
+M|50.85296|2.75924|PMO|
+M|50.85463|2.71797|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.85527|2.72936|Carrefour Express|We-Mo 06:30-19:30
+M|50.85547|2.74749|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00; PH off
+M|50.85553|2.74892|AD Delhaize|Mo 12:00-19:00; Tu-Sa 08:00-19:00; Su 08:00-12:00; PH off
+M|50.85591|2.72539|Spar|
+M|50.85849|2.61976|Mini Market|
+M|50.89026|2.65569||
+M|50.89439|2.64924|Vandenbroucke|
+T|50.80028|2.79935||08:00-20:00
+T|50.83042|2.70134||
+T|50.85499|2.72695||08:30-18:30
+T|50.85904|2.61942||
+W|50.81737|2.76439||
+W|50.83040|2.70132||
+W|50.85710|2.73006||
+W|50.85876|2.74384||

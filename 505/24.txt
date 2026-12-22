@@ -1,0 +1,61 @@
+B|50.50245|4.87615|A La Gourmandise|Mo-Su 07:00-18:30; Tu off
+B|50.50496|4.99488|Acke / Jean-Marie|
+B|50.51190|4.84523|Coenen Joël|Mo-Fr 06:30-18:00; Sa-Su 07:00-18:00
+B|50.53436|4.90461|Gérard|
+B|50.55555|4.98644|Le Gout de ma Passion|Tu-Fr 07:45-18:30; Sa 07:45-17:00; Su 07:45-12:00
+B|50.55593|4.90732|Boulangerie moderne BRUT|Tu-Sa 06:30-18:00; Su 06:30-13:00
+B|50.58935|4.91206|Olivier Mathy|
+B|50.59460|4.90889|Le Coin gourmand|Mo-Fr 07:00-17:30, Sa 07:00-18:00, Su 07:00-17:00
+B|50.59988|4.83431|Beurre & Moi|
+C|50.50334|4.87268|Le Grognard|
+C|50.55369|4.89667|Dolcino|
+C|50.58360|4.83558|Marchal / Marcel|
+C|50.59478|4.91044||
+C|50.59648|4.91060|chez Piet|
+C|50.59973|4.83568|Café de l’Eglise|
+F|50.50069|4.80618||
+F|50.50281|4.98922||
+F|50.50398|4.87376|Cimetière de Vedrin centre|
+F|50.50442|4.80378||
+F|50.50502|4.91708|Cimetière Militaire du Fort de Marchovelette|
+F|50.50956|4.95460|Cimetière de Gelbressée|
+F|50.51056|4.84211|Cimetière d'Émines|
+F|50.51360|4.90711|Cimetière de Cognelée|
+F|50.51686|4.87369|Cimetière de Daussoulx|
+F|50.51966|4.97813||
+F|50.52595|4.94044|Cimetière de Marchovelette|
+F|50.53475|4.84415||
+F|50.53952|4.87246|Cimetière de Warisoulx|
+F|50.54424|4.92822|Cimetière de Warêt|
+F|50.54439|4.94636|Cimetière de Tillier|
+F|50.54518|4.89124||
+F|50.55009|4.80482|Cimetière de Meux|
+F|50.55040|4.98065||
+F|50.55878|4.86795||
+F|50.56052|4.91095||
+F|50.56555|4.95484||
+F|50.57042|4.84528|Nouveau cimetière de Saint-Germain|
+F|50.57129|4.87183||
+F|50.57870|4.89778||
+F|50.58332|4.94406|Cimetière d'Hanret|
+F|50.58407|4.82726||
+F|50.58521|4.82636||
+F|50.59277|4.90754|Cimetière d'Éghezée|
+F|50.59399|4.87603|Ancien cimetière de Mehaigne|
+F|50.59639|4.88270|Nouveau cimetière de Mehaigne|
+M|50.50458|4.87333|Carrefour Market|Tu-Sa 08:30-19:00; Mo 13:00-19:00; Su,PH 09:00-13:00
+M|50.52120|4.99477|Proxy Delhaize|
+M|50.54558|4.90671|Delhaize|08:00-20:00
+M|50.54561|4.97754|Spar|
+M|50.54990|4.90736|AD Delhaize|Mo-Su 08:00-20:00
+M|50.58423|4.90895|Aldi|
+M|50.58483|4.91235|Lidl|
+M|50.58838|4.91140|Colruyt|Mo-Sa 08:00-20:00; Fr 08:00-21:00
+M|50.59117|4.91298|La superette|
+M|50.59487|4.87251|Agricovert|Tu,Fr 16:00-18:30; Th 14:00-18:30
+M|50.59895|4.90578|Intermarché|
+M|50.59911|4.83281|Petite épicerie "Chez nana"|
+T|50.52810|4.98341||
+T|50.52945|4.98655||
+W|50.50307|4.98930||
+W|50.50830|4.95545|Fontaine|

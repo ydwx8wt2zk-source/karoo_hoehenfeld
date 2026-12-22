@@ -1,0 +1,66 @@
+B|52.02309|7.78009|Ackermann|
+B|52.03080|7.74375|Wolke|Mo-Sa 06:30-12:00; Mo, We-Fr 15:00-18:00
+B|52.03117|7.74483||Mo-Fr 07:00-19:00; Sa 07:00-15:00; Su 08:00-11:00
+B|52.07938|7.77721|Bäckerei Wolke|
+B|52.08471|7.61948|Bäckerei Muhmann|Mo-Th 06:00-13:00, 14:30-18:00; Fr 06:00-18:00; Sa 06:00-12:30
+B|52.08581|7.61694|Essmann's Backstube|
+B|52.09106|7.61352|Middelberg Bäckerei|
+B|52.09227|7.61085|Schrunz|Mo-Fr 06:30-18:00; Sa 06:00-17:00; Su 08:00-17:00
+B|52.09258|7.61276|Bäckerei Kiepenkerl|Mo-Fr 06:30-18:30;Sa 06:30-14:00;Su 07:30-17:00
+B|52.09287|7.60968|Essmann|
+B|52.09363|7.61230|Halstrup|
+B|52.09784|7.61181|Essmann's Backstube|06:00-19:00
+B|52.09827|7.61925||
+C|52.03678|7.61966|Melograno Café & Restaurant|Tu-Th 11:00-21:30; Fr 11:00-22:30; Sa 10:00-22:30; Su 10:00-21:30
+C|52.05562|7.77169|Heidelbeerhof Wassermann|May-Sep: Tu-Su 10:00-18:00; Mo off
+C|52.06077|7.64205|Dorfcafé Gimbte|Mo-Fr 09:00-12:00, 14:00-17:00; Sa 09:00-13:00; Su 14:00-17:00
+C|52.08339|7.61909|SC Greven 09 Clubhaus|An und vor Fussballspielen
+C|52.08944|7.62267|Auszeit eSG|Mo 10:00-10:20,12:25-13:25; Tu 10:00-10:20; We-Fr,Mo 10:00-10:20,12:25-13:25
+C|52.09161|7.60925|Greven's Shisha|
+C|52.09180|7.61238|Eiszeit Café|
+C|52.09203|7.61174|Fontanella|
+C|52.09262|7.61300|Cafe Bar Ambiente|
+C|52.09288|7.61722|Schröer Meister Bäcker GmbH Bäckerei|Mo-Fr 06:00-18:00; Sa 06:00-12:00; Su 08:00-17:00
+C|52.09308|7.61268|Cafe Liesenkötter|Tu-Fr 08:00-18:00; Sa 07:00-16:30; Su,PH 10:30-16:30
+C|52.09317|7.61024||
+C|52.09336|7.61042|Gelateria Gregori|10:00-22:00
+C|52.09339|7.61081|Stilkontor - Coffee & Shop|Tu,Th-Fr 10:00-18:00; We,Sa 10:00-14:00
+C|52.09362|7.61236|Halstrup|
+C|52.09376|7.60803|Cafe Niederort|Tu-Fr 09:00-12:00; Sa-Su 10:00-12:30
+C|52.09389|7.60899|Eiscafe Gelati & Frullati|
+C|52.09404|7.60883|Cafe Täglich|Mo-Th 09:00-23:00, Fr,Sa 09:00-01:00, Su 09:00-22:00
+C|52.09414|7.61195|Eiscafé Fontanella|
+F|52.00243|7.75145|Anonyme Gräberwiese|
+F|52.00363|7.75281|Waldfriedhof Lauheide|
+F|52.00510|7.75802|Britischer Ehrenfriedhof|
+F|52.00587|7.75967|Friedhof polnischer Kriegsopfer|
+F|52.00681|7.75252||
+F|52.02157|7.72157|Ehrenfriedhof für sowjetische Kriegsgefangene und Zwangsarbeiter|
+F|52.02187|7.78185||
+F|52.03026|7.67963||
+F|52.03435|7.62300|Friedhof Sprakel|
+F|52.05892|7.69846|Katholischer Friedhof|
+F|52.06056|7.64484||
+F|52.07483|7.78379||
+F|52.09346|7.62630|früherer evangelischer Friedhof|
+M|52.02308|7.78013|nah & gut|Mo-Fr 06:30-12:30,14:30-18:00; Sa 06:00-12:30
+M|52.02900|7.67777|Gelmer Markt|Mo-Fr 06:30-19:00, Sa 07:00-16:00
+M|52.03129|7.74503|Gleis3|Mo-Fr 07:00-19:00; Sa 07:00-15:00
+M|52.03831|7.62020|EDEKA Laufmöller|Mo-Fr 08:00-19:00; Sa 08:00-18:00
+M|52.06080|7.64211|Dorfladen Gimbte|Mo-Fr 07:30-12:00, 14:00-18:00; Sa 07:30-13:00
+M|52.08577|7.61632|Edeka|Mo-Sa 07:00-21:00
+M|52.09121|7.61287|Akdeniz Market|
+M|52.09280|7.60960|K+K|Mo-Sa 07:00-22:00
+M|52.09340|7.60495|Webers Genussreich|
+M|52.09383|7.60590|Aldi|Mo-Sa 07:00-21:00
+M|52.09724|7.61186|Lidl|Mo-Sa 08:00-21:00
+M|52.09791|7.61873|Marktkauf|Mo-Sa 08:00-21:00; PH off
+M|52.09814|7.61898|Bio Nientied|Mo-Sa 08:00-21:00; PH off
+T|52.00143|7.75275||
+T|52.02396|7.76513||
+T|52.02879|7.65477||
+T|52.03185|7.60397||
+T|52.03249|7.60177||
+T|52.09343|7.61328||
+T|52.09988|7.67656||24/7
+W|52.09332|7.61125|BergPark|

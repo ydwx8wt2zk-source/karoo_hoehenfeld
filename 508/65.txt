@@ -1,0 +1,79 @@
+B|50.80071|13.16604|Bäckerei Göpfert|Mo-Fr 07:00-17:00; Sa 07:00-12:00; Su,PH off
+B|50.80307|13.13644|Lieberwirt Backshop|Mo-Sa 06:00-18:00
+B|50.80562|13.10242|Bäckerei Göpfert|Mo-Sa 07:00-20:00; Su,PH off
+B|50.80772|13.09941|Cafe Friedrich|24/7
+B|50.81371|13.10166|Konditorei & Panoramacafé Schreier|Mo-Sa 06:30-17:00; Su,PH 08:00-17:00
+B|50.81493|13.10163|Feinbäckerei Fischer|Th-Sa 05:30-11:00; Mo-We off
+B|50.81957|13.13732|Bäckerei Rhiza|Tu-Fr 07:00-12:30,14:00-17:00; Sa 06:00-11:00; Mo,Su,PH off
+B|50.82056|13.07903|Konditorei & Bäckerei Waldhelm|Tu-Fr 06:30-17:00; Sa 06:30-10:00
+B|50.84803|13.06952|Bäckerei Adler|Mo-Fr 07:00-18:00; Sa 07:00-12:00; Su,PH off
+B|50.84988|13.07713|Frankenberger Backwaren|Mo-Sa 06:00-20:00; Su,PH off
+B|50.85419|13.11361|Forberger|Tu-Th 07:00-12:00,14:00-18:00; Fr 07:00-12:00,14:00-17:00; Sa 06:30-11:00; Su,Mo,PH off
+B|50.85601|13.07341|Göpfert|Mo-Sa 07:00-20:00; Su, PH off
+B|50.85616|13.17570|Bäckerei Möbius|
+B|50.85794|13.17409|Bäckerei Möbius|Mo-Sa 07:00-20:00; Su,PH off
+B|50.85828|13.06930|Walthelm|Tu-Fr 06:00-17:00; Sa 06:00-10:00; Su 07:00-10:00
+B|50.86067|13.16667|Bäckerei Meseg|Tu-Fr 06:00-17:00; Sa 06:00-10:00; Mo,Su,PH off
+B|50.86164|13.16532|Bäckerei Adler|Mo-Sa 05:00-12:00; Su 07:00-12:00
+B|50.86182|13.07589|Härtig|Tu-Fr 06:00-18:00; Sa 06:00-10:00
+B|50.86212|13.06233|Bäckerei "Meseg"|Tu-Fr 06:00-18:00; Sa,Su 06:00-11:00; Mo off
+B|50.86371|13.02349|Erzgebirgische Landbäckerei GmbH Drebach|Mo-Fr 07:00-17:30; Sa 07:00-13:00; Su,PH off
+B|50.86373|13.02160|Frankenberger Backwaren|Mo-Fr 06:30-18:00, Sa 06:30-11:00
+B|50.86489|13.17709|Bäckerei Möbius|Mo-Fr 07:00-20:00; Sa 07:00-18:00; Su 07:00-10:00
+B|50.86507|13.02715|Bäckerei Rantzsch|
+B|50.86582|13.02201|Bäckerei Wagner|Mo-Fr 06:00-18:00; Sa 06:00-10:00
+B|50.88907|13.08113|Bäckerei Meseg|Tu,Fr 05:00-17:00; Th 05:00-12:00; Sa 05:00-11:00; Su 05:00-09:00; Mo,We off
+C|50.80774|13.10258|Augustusburger Hutzenwerkstatt|
+C|50.81459|13.09943|Röstcafé Augustusburg|Fr-Su 13:00-18:00
+C|50.85065|13.11034|Café Design&Stil Madame Olga|Mo-We,Fr 09:00-18:00; Sa,Su,PH off
+C|50.85631|13.07604|Alte Post Flöha|Mo-Fr 08:00-18:00; Sa 08:00-12:00 open "Post + Café", 12:00-18:00 open "Café"; Su 12:00-18:00 open "Café"; PH off
+C|50.85897|13.17383|Stadtcafé Oederan|Th-Fr 17:00+, Sa 14:00+, Su,PH 11:00+; Dec-Feb Sa 17:00+
+C|50.85903|13.16765|Eiscafe Börner|Mo-Su, PH 13:00-18:00
+C|50.86100|13.16768|Adler|
+C|50.86537|13.02174|Eis-Eck|Mo-Fr 12:00-18:00; PH,Sa,Su 13:00-18:00
+C|50.88500|13.00806|Eisdiele & Partyservice Schöne|Tu-Fr 14:00-18:00; Sa,Su 13:00-18:00
+F|50.80181|13.01740|Friedhof Kleinolbersdorf|
+F|50.80610|13.13063||
+F|50.81771|13.09994|Städtischer Friedhof|
+F|50.81999|13.07500|Friedhof Erdmannsdorf|
+F|50.82364|13.12997||
+F|50.83248|13.01908||
+F|50.84141|13.07121|Friedhof Flöha-Plaue|
+F|50.85837|13.11704|Friedhof Falkenau|Apr-Sep 07:00-21:00; Oct-Feb 08:00-18:00
+F|50.86121|13.01928||
+F|50.86269|13.07351|Friedhof Flöha-Georgen|Mar-Oct 07:00-sunset; Nov-Feb 08:00-sunset
+F|50.86322|13.17375||
+F|50.86409|13.17560||
+F|50.88463|13.00882|Alter Gräflicher Friedhof|
+F|50.88684|13.10042|Friedhof Hausdorf|
+F|50.88753|13.00373||
+M|50.80570|13.10226|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|50.80764|13.07148|Einkaufsmarkt Evelyn Stumpe|
+M|50.84923|13.07973|Lidl|Mo-Sa 07:00-20:00
+M|50.84966|13.07670|Edeka|Mo-Sa 07:00-20:00
+M|50.84999|13.07662|Aldi Nord|Mo-Sa 07:00-20:00; Su,PH off
+M|50.85265|13.07150|Penny|Mo-Sa 07:00-21:00; Su,PH off
+M|50.85274|13.07177|REWE Ralf Ruscher|Mo-Sa 07:00-22:00
+M|50.85291|13.11296|Tante Enso Falkenau|Tu,Sa 08:00-12:00 open "mit Personal"; Th,Fr 08:00-12:00,14:00-18:00 open "mit Personal" // open "24/7 mit TanteEnso-Karte"
+M|50.85618|13.07345|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su, PH off
+M|50.85784|13.17425|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|50.86079|13.16225|Nahkauf Oederan|Mo-Fr 07:00-21:00; Sa 07:00-18:00; Su, PH off
+M|50.86367|13.02336|Edeka|Mo-Fr 08:00-20:00; Sa 08:00-18:00
+M|50.86428|13.05753|star|Mo-Fr 05:00-22:00; Sa,Su 07:00-22:00
+M|50.86498|13.17684|Edeka|Mo-Sa 07:00-20:00; PH off
+M|50.86514|13.17762|Aldi|Mo-Sa 07:00-20:00; Su,PH off
+T|50.80589|13.13080||
+T|50.80961|13.10060||Mo-Su,PH 07:00-21:00
+T|50.81267|13.09902||
+T|50.83180|13.11703||
+T|50.83329|13.07842||
+T|50.84194|13.07461||
+T|50.85278|13.11282||
+T|50.85562|13.07571||Mo-Su 06:00-20:00
+T|50.86153|13.16776||Mo-Fr 08:30-18:00; Sa,Su,PH off
+T|50.86200|13.17555||
+T|50.88238|13.00959||
+T|50.88374|13.01070||
+T|50.88431|13.00934||
+W|50.81124|13.05469||
+W|50.86218|13.07296||

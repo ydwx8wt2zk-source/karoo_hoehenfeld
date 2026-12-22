@@ -1,0 +1,77 @@
+B|52.30275|8.69297|Bäckerei Schmidt|Mo-Sa 07:00-18:00; Sa 07:00-17:00
+B|52.30290|8.60334|Karlchens Backstube|Mo-Fr 06:30-18:30; Sa 06:30-17:00; Su 08:00-12:00
+B|52.30317|8.60205|Bäckerei Schmidt|Mo-Sa 07:30-20:30
+B|52.30367|8.61638|Bäckerei Schmidt|Mo-Fr 06:30-18:00; Sa 06:30-16:00; Su 08:00-18:00
+B|52.30409|8.61949|Bäckerei Schmidt|Mo-Fr 07:30-18:00; Sa 07:30-16:00
+B|52.30707|8.62234|Karlchen's Backstube|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:00-17:00
+B|52.30845|8.64925|Bäckerei Oltersdorf|
+B|52.30883|8.65240|Bäckerei Schmidt|Mo-Sa 08:00-19:00
+B|52.31019|8.62998|Bäckerei Schmidt|Mo-Fr 05:30-18:00; Sa 06:00-16:00; Su 07:00-17:00
+B|52.31212|8.60465|Bäckerei Schmidt|Mo-Fr 05:30-18:00; Sa 06:00-13:00; Su 07:30-12:00
+B|52.32472|8.62412|Bäckerei Karl Schmidt GmbH|Mo-Fr 09:00-20:00; Sa 09:00-16:00
+B|52.33570|8.74463|Bertermann|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-17:00
+B|52.33604|8.74504|Bäckerei Schmidt|Mo-Fr 05:30-18:00; Sa 06:00-16:00; Su 07:30-16:00
+B|52.33663|8.74475|Cafe Novecento|Mo-Sa 07:00-20:00
+B|52.35219|8.60767|Landbäckerei Niemeier|Sa 06:00-12:00; Su 08:00-11:00; Mo-Fr 06:00-17:00
+B|52.37153|8.62770|Schäfer's|Mo-Sa 08:00-20:00
+B|52.37659|8.63199|Landbäckerei Niemeyer|Mo-Fr 07:00-17:00; Sa 07:00-13:00
+B|52.37694|8.63014|Bäckerei Schmidt, Brot und Kaffeehaus|Mo-Fr 06:00-18:00; Sa 07:00-16:00; Su 07:30-17:00
+B|52.37702|8.62676|Bäckerei Schmidt|Mo-Fr 06:00-18:30; Sa 06:30-12:30; Su 07:30-12:00
+B|52.37725|8.62271|Bäckerei Middelberg|Mo-Fr 06:00-18:00, Sa 07:00-13:00, Su 08:00-13:00
+B|52.37754|8.62997|Bäckerei Schmidt, das Gute von gestern|Tu-Fr 07:30-13:00; Sa 07:30-12:00
+B|52.37857|8.60854|Bäckerei Schmidt|Mo-Fr 07:00-18:00; Sa 07:00-15:00
+B|52.38118|8.60454|Bäckerei Röbelt|Su 08:00-11:00; Mo-Fr 06:15-11:00; Sa 06:00-11:00
+B|52.38717|8.62780||
+B|52.38718|8.62879|Bäckerei Kölling|Mo-Fr 07:30 - 18:00; Sa 07:00 - 13:00
+C|52.30301|8.61649|KIZ Café Toni|Tu-Fr 17:30-20:30; Sa 09:00-12:00,15:00-18:00; Su 15:00-18:00; PH off
+C|52.30301|8.61814|Küpers Bistro & Kaffeeerösterei|Mo-Th 09:00-22:00; Fr-Su 09:00-23:00
+C|52.30314|8.61746|Bistro Pinker Rettich|Tu-Fr 11:30-14:30,17:30-21:30; Sa 09:30-14:30,17:30-21:30
+C|52.30375|8.61661|Vine´s Café|We-Fr 09:00-18:00; Sa,Su 10:00-18:00; Mo,Tu off
+C|52.30398|8.61821|Eiscafé Pacini|
+C|52.33186|8.66815|Cafe Volgelnest|Th-Su 14:00-18:00
+C|52.37659|8.62917|Eiscafé Aida|
+C|52.37745|8.63188|Aida 2|
+C|52.37781|8.62261|Eisdiele|
+C|52.37899|8.61377|Real Life|
+F|52.30329|8.69079|Friedhof Nettelstedt|
+F|52.30457|8.62534|Friedhof Lübbecke|
+F|52.30564|8.74076|Friedhof Eickhorst|
+F|52.30617|8.62631|Jüdischer Friedhof|
+F|52.30898|8.64741|Friedhof Gehlenbeck|
+F|52.32097|8.78564|Friedhof Südhemmern|
+F|52.32814|8.61207|Jüdischer Friedhof|
+F|52.33403|8.79884|Friedhof Nordhemmern|
+F|52.33501|8.75077|Friedhof Hille|
+F|52.34357|8.65831|Friedhof Isenstedt|
+F|52.35990|8.66880|Friedhof Frotheim|
+F|52.39021|8.63549|Waldfriedhof|
+M|52.30267|8.61387|Emil Markt|Mo-Fr 08:00-19:00; Sa 08:00-17:00
+M|52.30279|8.69226|Combi|Mo-Sa 08:00-20:00
+M|52.30356|8.60203|Kaufland|Mo-Sa 07:00-22:00
+M|52.30371|8.60420|ALDI Nord|Mo-Sa 08:00-20:00
+M|52.30453|8.61515|Marktkauf|Mo-Sa 07:00-21:00
+M|52.30505|8.60101|Lidl|Mo-Sa 07:00-21:00
+M|52.30672|8.62343|Penny|Mo-Sa 07:00-21:00
+M|52.30868|8.72076|Michelle's Specialities British Shop|Tu-Sa 10:00-16:00
+M|52.30884|8.65282|Edeka Röthemeier|Mo-Sa 07:00-21:00
+M|52.30952|8.62406|nah und gut|Mo-Sa 07:00-21:00; Su, PH off
+M|52.31291|8.60407|nah und gut Lilienthal|Mo-Sa 07:00-21:00
+M|52.33506|8.74687|Lidl|Mo-Sa 07:00-20:00
+M|52.33676|8.74501|WEZ|Mo-Sa 07:00-21:00
+M|52.34820|8.64437|Nah und Gut Röthemeier|Mo-Sa 07:00-20:00
+M|52.37083|8.63728|Classic|
+M|52.37204|8.62791|MARKTKAUF|Mo-Sa 08:00-22:00
+M|52.37384|8.63444|Rewe To Go|
+M|52.37413|8.62906|Mix Markt|Mo-Fr 08:00-19:00; Sa 08:00-18:00
+M|52.37606|8.63126|Lidl|Mo-Sa 07:00-21:00
+M|52.37614|8.63076|Aldi|Mo-Sa 07:00-20:00
+M|52.37772|8.62443|Nahkauf|Mo-Sa 07:00-20:00
+M|52.37856|8.60820|nah und gut|Mo-Sa 07:00-21:00
+M|52.38387|8.61131|AKAY|
+M|52.38788|8.62581|Edeka Center WEZ|Mo-Sa 07:00-21:00
+T|52.30406|8.62029||
+T|52.30514|8.61587||
+T|52.32680|8.77878||
+T|52.37665|8.62721||
+T|52.37855|8.77167||
+W|52.30387|8.61703||

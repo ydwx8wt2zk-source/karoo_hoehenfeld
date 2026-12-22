@@ -1,0 +1,53 @@
+B|53.10710|9.78999|Bäckerei Schlumbohm|Mo-Sa 07:00-20:00
+B|53.11301|9.79707|Bäckerei Schlumbohm|Mo-Sa 07:00-20:00
+B|53.11374|9.79363|Bäckerei Hoppe|Mo-Fr 06:00-17:00; Sa 06:00-13:00; Su 07:00-11:00
+B|53.11785|9.78849|Aehrenvoll|
+B|53.11847|9.78320|Stadtländer Bäckerei|Mo-Sa 07:00-19:00
+B|53.11847|9.78538|Bäckerei Hoppe|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:00-17:00
+B|53.11925|9.78748|Bäckerei Schlumbohm|
+B|53.11938|9.78557|Tamke|
+B|53.11958|9.78799|Bäckerei Tamke|Mo-Fr 06:30-17:00; Sa 06:00-17:00; Su 07:00-17:00
+B|53.17189|9.66792|Bäckerei Schlumbohm|
+B|53.17280|9.66788|Bäckerei Stelling|
+C|53.10708|9.78993|Cafe Schlumbohm|Mo-Sa 07:00-20:00
+C|53.11714|9.78841|Frau Rehfeld|
+C|53.11838|9.78324|Stadtländer Cafe|Mo-Sa 07:00-19:00
+C|53.11846|9.78549|Cafe Hoppe|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:00-17:00
+C|53.11896|9.78975|Café Heideglück|
+C|53.11907|9.78515|Eiscafé Venezia|
+C|53.11927|9.78736|Cafe Schlumbohm|
+C|53.11937|9.78797|Eiscafe Cortina|Mo-Su 10:00-21:00
+C|53.11957|9.78807|Cafe Tamke|Mo-Fr 06:30-18:00; Sa 06:00-17:00; Su 07:00-17:00
+C|53.12049|9.78816|Cafe Schnittchen|Mo-Sa 08:00-15:00; We off; Su 08:00-17:00
+C|53.12717|9.78575|Heidecafe|Mo-Su 14:00-18:00
+C|53.13039|9.79781|Schafstall am Heidegarten|Mo-Su 11:00-18:00; Oct Mo-Su 12:00-17:00; Nov-Jun off
+C|53.13400|9.79533|Cafe Höpen Idyll|We-Mo 14:00-18:00;Tu off
+F|53.10048|9.67622||
+F|53.11112|9.79501|Neuer Friedhof|
+F|53.11130|9.70855||
+F|53.11573|9.79125|Alter Friedhof|
+F|53.13461|9.70783||
+F|53.17360|9.66345|Friedhof Fintel|
+F|53.18320|9.63905|Friedhof Vahlde|
+F|53.19152|9.73634||
+M|53.10720|9.79024|famila Schneverdingen|Mo-Sa 07:00-21:00
+M|53.11173|9.69099||Mo,Tu,Th,Fr 06:00-12:30,15:00-18:00; We 06:00-12:30; Sa 06:00-12:00
+M|53.11319|9.79711|Edeka Ehlers|Mo-Sa 07:00-21:00
+M|53.11392|9.79213|Penny|Mo-Sa 07:00-22:00; Su, PH off
+M|53.11518|9.79177|Heidjer Tee & Kaffeehus|
+M|53.11674|9.78706|Weltladen|Mo-Fr 10:00-12:00, 16:00-18:00; Sa 10:00-12:00; PH off
+M|53.11850|9.78295|REWE|Mo-Sa 07:00-22:00
+M|53.11960|9.78579|Edeka Ahrens|Mo-Sa 07:00-20:00
+M|53.11972|9.78801|PointToBio|Sa 09:00-13:00; We 09:00-13:30; Mo,Tu,Th,Fr 09:00-18:00
+M|53.11986|9.79092|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|53.12051|9.78244|Aldi|Mo-Sa 07:00-21:00
+M|53.12168|9.79780|Polnische Lebensmittel|
+M|53.17288|9.66823|Edeka Ahrens|Mo-Fr 08:00-19:00; Sa 07:00-18:00
+M|53.18332|9.75125|Der Schnuckenhof|Mo-Fr 07:00-11:00,16:00-18:00; Sa 07:00-12:00
+T|53.10700|9.79020|Toilette bei famila|Mo-Sa 07:00-21:00
+T|53.11059|9.79866||06:00-20:00
+T|53.11208|9.78609||
+T|53.11651|9.78815|Öffentliche Toiletten|Mo-Su 08:00-18:00
+T|53.11934|9.78583|Toilette Edeka Ahrens|Mo-Sa 07:00-20:00
+T|53.12023|9.78821|Öffentliche Toiletten|
+T|53.13022|9.79769||

@@ -1,0 +1,465 @@
+B|49.20074|6.92843|D. Paté|
+B|49.20777|6.84429|Boulangerie Huck|
+B|49.20822|6.96182|Barbarossa Brotkultur|Mo-Sa 05:30-18:00; Su 07:00-18:00
+B|49.21846|6.86392|Les délices de Julien et Mathias|
+B|49.21870|6.96679|Fuchs Markt-Bäckerei|Mo-Sa 07:00-20:00; PH,Su closed
+B|49.22010|6.98456|Backwaren Sommer|Mo,We-Sa 06:00-11:30; PH,Su 07:30-11:30; Tu closed
+B|49.22063|6.92292|Au bon pain|Mo-Sa 05:00-12:30,14:00-18:00; Su 05:00-13:00
+B|49.22086|6.92298|Schwander Hervé|
+B|49.22550|6.97795|Mischo|Mo-Fr 05:30-18:00; Sa 05:30-13:00; Su 08:00-11:00
+B|49.22754|6.90124|Biebelhausener Mühle|
+B|49.23117|6.89600|Heck|Mo-Tu,Th-Fr 05:30-16:00; We 05:30-12:30; Sa 05:30-13:00; PH,Su closed
+B|49.23131|6.83059|Markt-Bäckerei Lonsdorfer|Mo-Sa 07:00-20:00
+B|49.23163|6.98601|Brot & Sinne|Mo-Fr 06:00-17:30; Sa 07:00-13:00; Su 08:00-12:00
+B|49.23183|6.99826|Stadtcafé|Mo-Fr 06:00-18:00; Sa 07:00-14:00; Su 08:00-18:00; PH unknown
+B|49.23188|6.97825|Original Balkan Bäckerei|Mo-Sa 06:00-20:00; PH,Su 08:00-20:00
+B|49.23203|6.97431|Cafe Pusse|Mo-Sa 05:00-18:00; PH,Su closed
+B|49.23204|6.92334|Laune|
+B|49.23229|6.99799|Stefan Anstadt Aroma Bäckerei|Mo-Fr 07:00-18:00; Sa 07:00-14:00
+B|49.23314|6.99616|Baumstriezel Original|Mo-Th 13:00-20:00; Fr-Sa 13:00-21:00; Su 14:00-19:00
+B|49.23337|6.99617|Brot und Sinne|Mo-Fr 07:30-19:30; Sa 08:00-19:30; Su,PH 08:30-18:00
+B|49.23375|6.83260|Bäckerei Durand|Mo-Sa 05:30-12:00; Su 07:00-11:00
+B|49.23401|6.97665|Markt-Bäckerei|Mo-Sa 08:00-20:00; Su,PH off
+B|49.23418|6.98843|Anteplioğlu Baklavalari|
+B|49.23424|6.99471|Brot & Sinne|Mo-Th 10:00-16:00; Fr-Sa 10:00-17:00; PH,Su closed
+B|49.23434|6.99456|Barbarossa Bäckerei|Mo-Sa 08:00-19:00; Su,PH off
+B|49.23527|6.99471|Moccali Bäckerei|Mo-Sa 08:00-20:00; PH,Su closed
+B|49.23533|6.99388|Ecker|
+B|49.23536|6.98911|Krämer|Mo-Fr 06:00-14:30; PH,Sa,Su closed
+B|49.23566|6.99943|Bäckerei & Konditorei Lagaly|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-12:00
+B|49.23586|6.99365|Backwerk|Mo-Fr 08:00-19:00; Sa 09:00-19:00; Su 10:00-17:00
+B|49.23611|6.99957|Sander|Mo-We,Fr 06:30-19:00; Th 06:30-13:00; Sa 07:00-14:00; Su 07:00-12:00
+B|49.23623|6.99587|Ziegler|Mo-Fr 06:00-17:00; Sa-Su,PH off
+B|49.23645|6.99614|Backwerk|Mo-Fr 06:00-17:00, Sa 07:00-17:00, Su 07:30-17:00
+B|49.23672|6.93023|Teig & Go|
+B|49.23718|6.95911|Biebelhausener Mühle|Mo-Sa 07:00-20:00; PH,Su closed
+B|49.23756|6.99141|Ditsch|Mo-Sa 08:00-20:00; Su closed
+B|49.23775|6.99122|Bäckerei Heil|Mo-Sa 06:00-19:00; PH,Su closed
+B|49.23789|6.99115|Ecker|Mo-Fr 06:30-19:30, Sa 08:00-19:30; PH,Su off
+B|49.23979|6.98180|Lujeyn Patisserie|
+B|49.23991|6.94206|Gillen|Mo-Sa 07:00-20:00; PH,Su closed
+B|49.24001|6.98920|Kamps|
+B|49.24074|6.99076|Kamps|
+B|49.24094|6.94679|Bäckerei Müller|Mo-Fr 06:30-17:00; Sa-Su 06:30-12:30
+B|49.24096|6.99088|Ditsch|Mo-Fr 04:30-20:00; Sa,Su 08:00-20:00
+B|49.24123|6.94538|The Village Bakery — Die Dorfbäckerei|Mo-Fr 05:00-14:00; Sa-Su 06:00-12:00
+B|49.24197|6.99132|Kamps|
+B|49.24326|6.97173|Bäckerei Café Krämer|Mo-Fr 06:00-18:00; Sa 07:00-16:00; PH,Su 07:00-17:00
+B|49.24446|6.95027|Bäckerei Weilhammer|
+B|49.24476|6.99381|Markt-Bäckerei Czajka|Mo-Sa 07:00-20:00; Su 07:00-15:00
+B|49.24576|6.92032|Bio-Bäckerei Sander|Mo-Fr 05:00-18:00; Sa 05:00-12:00; PH,Su closed
+B|49.24616|6.96874|Gillen der Bäcker|Mo-Sa 07:00-20:00; PH,Su closed
+B|49.24619|6.91793|Gillen|Mo-Sa 07:30-20:00; PH,Su closed
+B|49.24626|6.83806|Simito|
+B|49.24666|6.91235|Bäckerei Pusse|Mo-Fr 05:00-12:00; Sa 05:30-12:00; PH,Su closed
+B|49.24740|6.82397|Adolph’s Brotladen|Mo-Fr 04:30-18:00; Sa,Su 04:30-17:00
+B|49.24867|6.87061|Biebelshausener Mühle|
+B|49.24897|6.87101|Brezel|
+B|49.24908|6.85460|Saar|
+B|49.24912|6.85418|Bäckerei Speicher|Mo-Sa 06:00-12:00; PH,Su closed
+B|49.24917|6.84992|Ecker|
+B|49.25005|6.85182|Eymen|Mo-Fr 06:00-14:00; Sa,Su off
+B|49.25043|6.85721|Bäckerei & Konditorei Becker|
+B|49.25046|6.96383|Gillen Der Bäcker|Mo-Sa 06:00-19:00, PH,Su 08:00-11:00
+B|49.25049|6.85404|S. Krämer|
+B|49.25107|6.96363|Handwerksbäckerei Schaefer|Mo-Sa 07:00-20:00
+B|49.25358|6.87736|Adolph's Brotladen|Mo-Fr 05:30-18:00; Sa 05:30-13:00; Su 06:30-17:00
+B|49.25533|6.85556|Speicher|
+B|49.25621|6.88446|Bäckerei Speicher|
+B|49.25733|6.85588|Gillen|
+B|49.25877|6.85053|Adolph's Brotladen|
+B|49.25881|6.81192|Adolph’s Brotladen|
+B|49.26175|6.91691|Brot und Sinne|Mo-Fr 07:00-18:00; Sa 07:00-12:00; PH,Su closed
+B|49.27201|6.83826|Pusse|Mo-Sa 05:00-12:00; Su,PH 06:00-10:30
+B|49.27822|6.80908|Adolph's Brotladen|
+B|49.27983|6.91124|Café & Snack Stübchen|Mo-Fr 06:00-13:00; Sa 07:00-13:00; Su 08:00-12:00
+B|49.28815|6.88227|Adolph's Brotladen|
+B|49.28836|6.88262|Bost|Mo-Fr 05:30-18:00; Sa 05:30-12:30; Su 07:00-11:00
+B|49.28864|6.88566|Pata Negra|
+B|49.29051|6.84126||
+B|49.29715|6.93892|Bäckerei Bost|
+C|49.20568|6.96051|Bonjour Tabac Bistro|Mo-Fr 06:00-20:00; Sa 07:00-20:00; PH,Su closed
+C|49.20676|6.96204|Café Chance|
+C|49.21226|6.95403|Café Sonne|
+C|49.21922|6.96720|Folschder Cafétass|
+C|49.22093|6.99691|Bistro-Café A votre Santé|Mo-Fr 08:00-16:00; Sa-Su 11:00-15:00
+C|49.22309|6.80991|Eiscafé Venezia|
+C|49.22392|6.98588|Wirzhaus|Tu-Sa 08:00-12:00,16:00-20:00; PH,Mo,Su closed
+C|49.22529|6.99460||
+C|49.22542|6.96333|Lesepavillon|We,Sa,Su 13:00-19:00 closed "Bei schlechtem Wetter"
+C|49.22643|6.96201|Bel étage Café Bistro|11:00+
+C|49.22763|6.98219|Café Reyhhan|Tu,Th-Su 09:30-18:30; We off
+C|49.22908|6.89759|Ragno d'Oro|Mo-Su 09:00-21:00
+C|49.23032|6.99897|Kunstherz|Tu, Th-Su 10:00-18:00; We 10:00-20:00
+C|49.23156|6.97915|Gelateria traditionale Rialto|Mo-Fr,Su 09:30-20:00; Sa 09:30-19:00
+C|49.23195|6.99634|Moccachili|Mo-Sa 09:00-20:00, Su 14:00-18:00
+C|49.23196|6.99908|Batela|Mo-Fr 09:00-17:00; Sa 09:30-17:00; Su 09:30-16:00
+C|49.23231|6.99686|De Lorenzo|
+C|49.23263|6.99680|Kulturcafé|Mo-Sa 09:00+; Su 10:00+
+C|49.23268|6.99486|Café Liebich|Mo-Fr 08:30-18:00; Sa 10:00-18:00; PH,Su closed
+C|49.23276|6.99644|Maison Douce|We-Th 09:30-18:00; Fr-Su 09:30-20:00; PH,Mo-Tu closed
+C|49.23283|6.99633|Frozen|
+C|49.23283|6.99847|Yume|Tu-Sa 09:00-20:00
+C|49.23285|6.99628|Bon Voyage – avec Plaisir|Tu-Fr 10:00-19:00; PH,Mo,Su closed
+C|49.23288|6.99856|LUUC Café Deli Wein|Mo-We,Su 09:30-18:00; Th-Sa 09:30-22:00
+C|49.23296|6.99652|Henry's Eismanufaktur|12:00-19:00
+C|49.23310|6.99791|Thonet|Mo-Fr 08:30-20:00; PH,Su 10:00-15:00
+C|49.23311|6.99509|Kooa|Mo-Sa 09:00-18:00; PH,Su closed
+C|49.23324|6.99701|Comame Coffee|Mo-Sa 08:30-18:00; PH,Su closed
+C|49.23356|6.97445|Konditorei Café Lolo|Tu-Sa 07:00-18:00; Su,PH 08:00-18:00; Mo off
+C|49.23364|6.99571|Palazzo Sandro|Mo-Sa 10:00-22:00; Su 12:00-22:00
+C|49.23364|6.99611|Riva|Mo 09:00-18:00; We-Sa 09:00-22:00; Su 10:00-14:00; Tu closed
+C|49.23374|6.99565|Cafe extrablatt|09:00-24:00
+C|49.23385|6.99645|the bakery|Mo-Fr 09:00-18:00; Sa 09:00-18:00
+C|49.23410|6.99517|Segafredo|
+C|49.23417|6.98186|Café Mon amie Marie|Mo-Fr 06:30-14:00; PH,Sa-Su closed
+C|49.23419|6.97537|Café Jolema|
+C|49.23422|6.99524|Eiscafé Jesolo|
+C|49.23439|6.99304|Eiscafé Rimini|
+C|49.23447|6.99295|La Gelateria Aurora|
+C|49.23448|6.99561|Lesecafé|Tu-Fr 11:00-19:00; Sa 10:00-14:00; Su,Mo,PH off
+C|49.23472|6.99479|Café Froehlich|Mo-Sa 09:15-18:00; Su closed
+C|49.23482|6.97402|Café Samra|Mo-Fr 08:30-16:30; Sa 09:00-16:30; PH,Su closed
+C|49.23489|6.99862|AWO Stadtcafé|Mo-Fr 09:00-14:00
+C|49.23501|6.98605|Fredrik|Mo-Fr 07:00-18:00; PH,Sa,Su 10:00-18:00
+C|49.23503|6.99280|Eiscafé Gran Caffé|
+C|49.23544|6.99299|Am Steg Café|Tu-Su 10:00-17:00; PH,Mo closed
+C|49.23549|6.99317|Ital. Eiscafé Capuccino|Mo-Sa 09:30-24:00; Su 12:00-24:00
+C|49.23566|6.99250|Eiscafe Toscana|
+C|49.23573|6.98936|Eiscafé Capri|Mo-Sa 10:30-20:00+; Su 11:00-20:00+
+C|49.23593|6.99865|Tesorito|Mo-Sa 10:00-17:00
+C|49.23617|6.99346|Literatur Café Lolo|Mo-Sa 09:30-18:00; PH,Su closed
+C|49.23621|6.99850|Ubu le Roi|Mo-We 09:00-20:00; Th-Su 09:00-22:00
+C|49.23624|6.99440|Mayfair|Mo-Fr 08:30-20:00; Sa-Su 09:30-21:00
+C|49.23629|6.99727|Jederman|Mo-Fr 09:30-17:00; Su,PH 14:00-18:00; Sa off
+C|49.23632|6.99416|Kosmos|We 19:00+ open "Futter 4 All"
+C|49.23645|6.99544|Freya|
+C|49.23647|6.99861|Café Schrill|Mo-Tu closed; We 15:30-18:00; Th-Su 10:00-18:00
+C|49.23701|6.99858|Café de Paris|Mo-Sa 18:00-22:00
+C|49.23703|6.99357|Segafredo|Mo-Fr 07:30-18:30; Sa 08:00-18:30; Su 09:00-18:30
+C|49.23713|6.83674|Selisch|
+C|49.23723|6.98968|Café de Luxe|
+C|49.23777|6.98960|Hav tu Try|
+C|49.23810|6.99086|Starbucks|Mo-Fr 07:00-20:30; Sa 08:00-22:00; PH,Su 09:00-20:00
+C|49.23829|6.99067|Eiscafé Trento|
+C|49.23908|6.98548||
+C|49.23914|6.99055|Yosefine|Mo-Sa 11:00-20:00; PH,Su off
+C|49.23921|6.97149|Family Home|
+C|49.23947|6.97244|Eiscafé Venezia|PH,Mo-Su 08:00-22:00; Dec 25-Dec 26 closed
+C|49.23964|6.91462|Eiscafé Enzo's|Mo-Fr 11:30-21:30 open "im Sommer (ca. ab Anfang Mai)"; Sa closed; PH,Su 14:00-21:30 open "im Sommer (ca. ab Anfang Mai)"
+C|49.23969|6.94487|Kulturcafé|Mo-Th 09:00-13:00,14:00-17:00; Fr 09:00-14:00; PH,Sa-Su closed
+C|49.23969|6.99047|Florenz|
+C|49.23970|6.98143|Tyros 24|
+C|49.24009|6.96969|Café63|Mo-Th 08:00-14:00; Fr,Sa,Su,PH off
+C|49.24024|6.95446|Cafeteria MarketingCenter|
+C|49.24075|6.94553|Eiscafe Favretti|
+C|49.24136|6.94502|Stadtteiltreff "Haltestelle"|Mo,We,Fr 09:00-12:00; Th 14:00-18:00
+C|49.24160|6.94885|Café Dienhart|Mo-Tu,Th-Fr 07:45-18:00; We,Sa 07:30-13:00; PH,Su closed
+C|49.24186|6.95471|Alex Cafe|
+C|49.24190|6.96085|Die Liebe|
+C|49.24229|6.94183|Bello's Gelateria|Mo-Fr,Su 14:00-21:00; Sa closed
+C|49.24369|6.96644|MultiKulti|
+C|49.24437|6.94893|Cafe Tesoro|Mo-Tu,Th-Fr 05:00-14:00; We 05:00-13:00; Sa 07:00-12:00; PH,Su closed
+C|49.24640|6.98509|Stadtteilcafé Ludwigsberg|Mo-Fr 08:00-11:00; Sa,Su,PH closed
+C|49.24702|6.93902|Café Scheib|
+C|49.24802|6.90512|Damat Café|
+C|49.24850|6.97055|Anja's Brot- und Caféshop|
+C|49.24984|6.85472||
+C|49.25015|6.85388|Eiscafé Ritual|
+C|49.25028|6.85658|PK Kaffeehaus|Mo-Fr 06:30-18:00; Sa 07:00-13:00; Su 07:30-17:00
+C|49.25102|6.85737|Eis-Café Via Veneto|
+C|49.25260|6.85387|café Völklingen|
+C|49.25319|6.93558|kidsloft|We-Su 09:00-18:00
+C|49.25547|6.96101|Grillhaus|
+C|49.26020|6.91662|Café Lounge|
+C|49.26027|6.81047|Gelateria Del Corso|Mo-Su 11:00-21:00
+C|49.26431|6.87221|Café Gel & Gör|
+C|49.26632|6.84695|Trauercafe|
+C|49.28859|6.88561|Blank|
+C|49.28884|6.88420|Zimt & Zucker Conceptcafé|
+C|49.28896|6.88375|Gelateria Italiana Món-Reale|
+C|49.28897|6.88389|Markt 7|
+C|49.29058|6.84126|Bäckerei Kräuter|
+C|49.29955|6.89778|Gelato Donatello|Mo-Sa 13:00-21:30; Su,PH 12:00-21:30
+F|49.20013|6.96711|Cimetière Militaire Franco-Allemand du Giffertwald 1870–1871|24/7
+F|49.20120|6.96761|Cimetière militaire allemand des hauteurs de Spicheren|24/7
+F|49.20409|6.96005|Israelitischer Friedhof an der Goldenen Bremm|Apr-Sep: Mo-Fr,Su 09:00-16:00; Oct-Mar: Mo-Fr,Su 09:00-13:00; Sa closed // "Geschlossen an jüdischen Feiertagen (mit Arbeitsverbot)"
+F|49.20431|6.83838||
+F|49.20606|6.95432|21a|
+F|49.20639|6.95528|20|
+F|49.20646|6.95353|21b|
+F|49.20650|6.95474|21|
+F|49.20655|6.95659||
+F|49.20658|6.95607|19|
+F|49.20670|6.95559|18|
+F|49.20680|6.95386|22a|
+F|49.20684|6.95681|16|
+F|49.20688|6.95507|17|
+F|49.20697|6.95638|15|
+F|49.20698|6.95402|22|
+F|49.20712|6.95591|14|
+F|49.20726|6.95712|12|
+F|49.20729|6.95542|13|
+F|49.20739|6.95670|11|
+F|49.20740|6.95507|13a|
+F|49.20747|6.95852|2a|
+F|49.20752|6.95626|10|
+F|49.20762|6.95455|22b|
+F|49.20778|6.95360|Fliegeropfer|
+F|49.20789|6.95903|3|
+F|49.20797|6.95769|9|
+F|49.20801|6.95859|2b|
+F|49.20839|6.95936|5|
+F|49.20851|6.95847|2c|
+F|49.20853|6.95724|6|
+F|49.20854|6.95890|4|
+F|49.20855|6.95616|3|
+F|49.20874|6.95597|2a|
+F|49.20885|6.95855|6|
+F|49.20901|6.97278|Cimetière militaire allemand du Rotherberg|24/7
+F|49.21020|6.96110|Tierfriedhof Saarbrücken|24/7
+F|49.21101|6.95486|33|
+F|49.21121|6.95322|Hauptfriedhof|Nov-Feb: PH,Mo-Su 08:00-17:00; Mar: PH,Mo-Su 08:00-18:00; Apr: PH,Mo-Su 07:00-19:00; May-Aug: PH,Mo-Su 07:00-20:00; Sep: PH,Mo-Su 07:00-19:00; Oct: PH,Mo-Su 08:00-18:00 // "Allerheiligen 08:00-19:00; Totensonntag 08:00-17:30"
+F|49.21179|6.94287|Cimetière de Stiring-Wendel|Nov-Feb: 08:00-17:00; Mar: 08:00-18:00; Apr: 08:00-19:00; May-Aug: 08:00-20:00; Sep: 08:00-19:00; Oct: 08:00-18:00
+F|49.21184|6.95173|85a|
+F|49.21197|6.95218|85b|
+F|49.21223|6.95256|85c|
+F|49.21228|6.84788|Cimetière de Petite-Rosselle|
+F|49.21248|6.95286|85|
+F|49.21278|6.95331|93|
+F|49.21283|6.95249|92|
+F|49.21304|6.95111|Fötengrabfeld|
+F|49.21316|6.95161|91|
+F|49.21319|6.95341|93c|
+F|49.21322|6.95241|92b|
+F|49.21326|6.95295|93d|
+F|49.21334|6.95105|91a|
+F|49.21350|6.95233|92a|
+F|49.21350|6.95335|93a|
+F|49.21363|6.95230|92a|
+F|49.21369|6.95335|93b|
+F|49.21370|6.95050|123|
+F|49.21377|6.95109|122|
+F|49.21382|6.95155|120|
+F|49.21388|6.95360|95|
+F|49.21411|6.95040|124|
+F|49.21421|6.95100|121|
+F|49.21427|6.95144|119|
+F|49.21453|6.95028|125|
+F|49.21474|6.95113|126|
+F|49.21479|6.95288|131|
+F|49.21483|6.95203|132|
+F|49.21522|6.95362|130|
+F|49.21860|6.92006||
+F|49.22064|6.92468|Cimetière de Schoeneck|
+F|49.22121|6.90276|Friedhof Krughütte|
+F|49.22236|6.97104|Ehrenfriedhof|24/7
+F|49.22266|6.80713|Alter Friedhof|
+F|49.22728|6.92496|Waldfriedhof Gersweiler|Nov-Feb: Mo-Su,PH 08:00-17:00; Nov 01: 08:00-19:00 open "Allerheiligen"; Mar: Mo-Su,PH 08:00-18:00; Apr: Mo-Su,PH 07:00-19:00; May-Aug: Mo-Su,PH 07:00-20:00; Sep: Mo-Su,PH 07:00-19:00; Oct: Mo-Su,PH 08:00-18:00 // "Totensonntag 08:00-17:00"
+F|49.23048|6.89998|15|
+F|49.23058|6.89974|16|
+F|49.23069|6.90012|17|
+F|49.23081|6.89939|Klarenthaler Friedhof|Nov-Feb: Mo-Su,PH 08:00-17:00; Nov 01: 08:00-19:00 open "Allerheiligen"; Mar: Mo-Su,PH 08:00-18:00; Apr: Mo-Su,PH 07:00-19:00; May-Aug: Mo-Su,PH 07:00-20:00; Sep: Mo-Su,PH 07:00-19:00; Oct: Mo-Su,PH 08:00-18:00 // "Totensonntag 08:00-17:00"
+F|49.23109|6.89985|5|
+F|49.23114|6.97496|Alter Jüdischer Friedhof|
+F|49.23842|6.83457||
+F|49.24122|6.87372|Friedhof Fürstenhausen|
+F|49.24628|6.82350||
+F|49.25151|6.96282||
+F|49.25188|6.94978|Waldfriedhof Burbach|Nov-Feb 08:00-17:00; Mar 08:00-18:00; Apr 07:00-19:00; May-Aug 07:00-20:00; Sep 07:00-19:00; Oct 08:00-18:00; 08:00-19:00 open "Allerheiligen"; 08:00-17:30 open "Totensonntag"
+F|49.25301|6.90516|Friedhof Luisenthal|
+F|49.25729|6.81961||
+F|49.26098|6.85738|Ehrenfriedhof|
+F|49.26296|6.88644|Friedhof Völklingen-Heidstock|
+F|49.26467|6.92004|Friedhof Altenkessel|
+F|49.26529|6.85075|Waldfriedhof|
+F|49.26646|6.80538|Ehrengrabfeld|
+F|49.26691|6.80550|Spurker Friedhof|
+F|49.27263|6.80972|Klosterfriedhof|
+F|49.27581|6.89982|Friedhof Ritterstraße|
+F|49.27674|6.80377|Friedhof Bous|
+F|49.27790|6.87557|Friedhof Engelsfeld|
+F|49.28215|6.97030|Friedwald Saarbrücken|
+F|49.28795|6.81452||
+F|49.28921|6.84332||
+F|49.28965|6.84236|Ehrengrabfeld 14/18|
+F|49.29001|6.84216|Ehrengrabfeld 39/45|
+F|49.29386|6.81831||
+F|49.29429|6.81659|Waldfriedhof|
+F|49.29548|6.95541|Waldfriedhof Riegelsberg|Apr-Sep 08:00-20:00; Oct-Mar 08:00-17:00
+F|49.29948|6.80282||
+M|49.20027|6.92847|Carrefour Contact|Mo-Sa 08:00-20:00; Su 09:00-13:00
+M|49.20457|6.95457|Auchan Supermarché|Mo-Fr 08:00-20:00; Sa 08:00-19:30; PH,Su closed
+M|49.20600|6.84405|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.20604|6.84216|Rewe|
+M|49.20771|6.83807|Lidl|
+M|49.20854|6.96776||24/7
+M|49.20945|6.96382|Bonjour|24/7
+M|49.21608|6.96746|CiaoAgip|Mo-Fr 05:00-23:00; PH,Sa-Su 06:00-23:00
+M|49.21859|6.96889|Aldi Süd|Mo-Sa 07:00-20:00; PH,Su closed
+M|49.21863|6.96639|Edeka Fuchs|Mo-Sa 07:00-20:00
+M|49.22147|6.80815|nah und gut|Mo-Sa 08:00-20:00
+M|49.22323|6.81158|NORMA|Mo-Sa 07:00-20:00
+M|49.22488|6.97831|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH,Su closed
+M|49.22741|6.90151|Rewe|Mo-Sa 07:00-20:00
+M|49.23010|6.82898|Lidl|
+M|49.23045|6.82976|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.23111|6.83049|EDEKA Lonsdorfer|Mo-Sa 07:00-20:00
+M|49.23196|6.97942|Tankcenter Saarbrücken|Mo-Fr 06:00-22:00, PH,Sa-Su 07:00-22:00
+M|49.23203|6.99643|Weltladen „Kreuz des Südens“|Mo-Fr 10:00-18:00; Sa 10:00-15:00; Su,PH off
+M|49.23274|6.97168|Bistro Vital|Mo-Su 00:05-23:50
+M|49.23323|6.96700|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH,Su closed
+M|49.23368|6.99414|Galeria Markthalle|Mo-Sa 10:00-20:00; PH,Su closed
+M|49.23398|6.99488|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|49.23408|6.97645|Edeka|Mo-Sa 08:00-20:00; Su,PH off
+M|49.23427|6.99515|Martinshof|Mo-Fr 09:00-19:00, Sa 09:00-17:00; PH,Su closed
+M|49.23446|6.97588|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|49.23447|6.98763|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH,Su closed
+M|49.23466|6.99317|Habesha Shop|
+M|49.23473|6.99299|Naija Afro Shop|
+M|49.23475|6.99305|Ocean de Grâce Afro Shop|Mo-Sa 10:00-20:00; PH,Su closed
+M|49.23501|6.99389|Go Asia|Mo-Sa 09:00-20:00; Su,PH off
+M|49.23544|6.99493|Big Markt|Mo-Sa 09:00-13:00,14:00-19:00; Su,PH off
+M|49.23566|6.98931|Azizi|Mo-Sa 08:00-20:00; PH,Su closed
+M|49.23583|6.90324|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|49.23594|6.99553|HD – Fourty Seven Store|
+M|49.23600|6.99560|1 buy 1 in|
+M|49.23671|6.94233|Bonjour|Mo-Fr 05:00-23:00; Sa 07:00-23:00; PH,Su 08:00-23:00
+M|49.23680|6.99849|Cristina's Colmado Latino|Mo-Fr 10:00-13:00, 14:00-20:00; Sa 10:00-18:00
+M|49.23683|6.99544|My Shop|
+M|49.23684|6.93996|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.23685|6.99798|Bagdad|
+M|49.23707|6.95855|Mix Markt|Mo-Sa 08:00-20:00; Su,PH closed
+M|49.23776|6.99067|Yüksel City|Mo-Fr 08:00-19:00; Sa 08:00-20:00; PH,Su off
+M|49.23800|6.99703|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH closed
+M|49.23836|6.99684|Josy Afroshop|
+M|49.23845|6.99810|Cyberpoint|Mo-Su 09:00-20:00
+M|49.23871|6.97670|Rewe To Go|Mo-Su 00:00-24:00
+M|49.23878|6.97995|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH,Su closed
+M|49.23889|6.94429|Ensar Market|
+M|49.23905|6.97523|Aslan Markt|Mo-Sa 08:00-20:00; PH,Su closed
+M|49.23907|6.97410|Sham Markt|
+M|49.23913|6.98678|Saar Kiosk|Mo-Fr 08:15-20:00; Sa 10:00-20:00; PH,Su closed
+M|49.23917|6.97367|Jleilati|
+M|49.23918|6.97261|Aleppo Basar|
+M|49.23918|6.97293||Mo-Sa 11:00-18:00; Su,PH closed
+M|49.23918|6.97329|Orient Pazar|
+M|49.23919|6.97221|Alf Market|
+M|49.23933|6.99908|Polnische und Schlesische Spezialitäten|Mo-Fr 09:00-18:00; Sa 09:00-16:00; PH,Su closed
+M|49.23956|6.99947|Denns BioMarkt|Mo-Sa 08:00-19:00
+M|49.23968|6.98787|Asia's 4 Seasons Markt|
+M|49.23981|6.97062|Yüksel-Markt|Mo-Sa 07:00-19:00; Su,PH closed
+M|49.24003|6.91578|Wasgau|Mo-Sa 08:00-20:00; PH,Su closed
+M|49.24003|6.98835|REWE|Mo-Sa 08:00-20:00
+M|49.24009|6.94178|Rewe|Mo-Sa 07:00-20:00; PH,Su closed
+M|49.24013|6.96676|Lidl|Mo-Sa 07:00-20:00
+M|49.24061|6.97831|Sri Murugan Asia Shop|Mo-Sa 09:00-19:00; Su,PH off
+M|49.24080|6.96693|MTB-Shop|Mo-Fr 06:00-22:00; Su 07:00-22:00; Su 08:00-22:00
+M|49.24101|6.94705|Gustul Românesc|Mo-Sa 10:00-19:00; PH,Su closed
+M|49.24108|6.94625|Burbacher Markthalle|
+M|49.24108|6.94859|Basar Baiyt al Karam|
+M|49.24123|6.94453|Palmyra|10:00-24:00
+M|49.24128|6.94521|An & Verkauf Kiosk|Mo-Sa 10:00-22:00; Su 10:00-15:00
+M|49.24186|6.94878|Maggis Afro Shop By His Grace|
+M|49.24201|6.94190|Familienbazar|Mo-Sa 09:00-20:00; PH,Su closed
+M|49.24271|6.95158|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH,Su closed
+M|49.24293|6.97200|Syrien Market|
+M|49.24339|6.96565|Bilkay Supermarkt|Mo-Sa 08:00-19:00; Su,PH off
+M|49.24359|6.84024|REWE To Go|24/7
+M|49.24386|6.84089|Kaufland|Mo-Sa 07:00-20:00; PH off
+M|49.24400|6.97080|Makola Shop|Mo-Sa 10:00-20:00; PH,Su closed
+M|49.24456|6.99407|EDEKA Czajka|Mo-Sa 07:00-20:00; Su,PH off
+M|49.24457|6.97058|Alf Market 3|
+M|49.24520|6.94445|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|49.24532|6.96987|Youssef Markt|
+M|49.24553|6.96941|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH,Su closed
+M|49.24560|6.91661|Norma|Mo-Sa 08:00-20:00; PH,Su closed
+M|49.24568|6.96922|Saar Kassr Center|Mo-Sa 07:00-20:00; PH,Su closed
+M|49.24613|6.86515|Edeka C+C Großmarkt|
+M|49.24614|6.96885|CAP-Markt|Mo-Sa 07:00-20:00; PH,Su closed
+M|49.24629|6.91807|Edeka Kunzler|Mo-Sa 07:30-20:00; PH,Su closed
+M|49.24683|6.91287|IbrahiMarkt|Mo-Sa 09:00-19:00; PH,Su closed
+M|49.24695|6.96976|Hannan Markt|
+M|49.24721|6.99050|Norma|Mo-Sa 08:00-20:00; Su,PH off
+M|49.24727|6.86775|Lidl|
+M|49.24816|6.90762|ALDI Süd|Mo-Sa 08:00-20:00; PH,Su closed
+M|49.24852|6.96597|Shell Tankstelle Markus Paul|Mo-Fr 06:00-22:00; Sa-Su 07:00-22:00
+M|49.24865|6.90167|Lidl|Mo-Sa 07:00-20:00; Su,PH closed
+M|49.24872|6.89677|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH,Su closed
+M|49.24875|6.86271|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.24878|6.84988|Globus|
+M|49.24928|6.95548|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH,Su closed
+M|49.24980|6.97879|Lidl|Mo-Sa 07:00-20:00; Su,PH off
+M|49.24987|6.85933|City Markt|
+M|49.25005|6.85763|Taj Store Asia Markt|Mo-Sa 09:00-19:00
+M|49.25020|6.97861|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|49.25063|6.96363|Aldi Süd|Mo-Sa 07:00-20:00; Su,PH off
+M|49.25072|6.85801|Dünya Markt|Mo-Sa 07:00-20:00; Su off
+M|49.25109|6.85324|Afro Shop|
+M|49.25110|6.85249||
+M|49.25119|6.96368|Rewe|Mo-Sa 07:00-20:00; Su,PH off
+M|49.25156|6.81781|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|49.25168|6.81736|Lidl|Mo-Sa 07:00-20:00
+M|49.25190|6.85433|Ensar Market|
+M|49.25359|6.85215|Seyyid Bilal Market|
+M|49.25748|6.85566|EDEKA Kunzler|Mo-Sa 08:00-20:00; PH,Su closed
+M|49.25985|6.84676|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|49.26053|6.86818|Lidl|Mo-Sa 07:00-20:00
+M|49.26256|6.80680|Edeka Kunzler|
+M|49.26460|6.80696|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|49.28180|6.89737|Wasgau|Mo-Sa 08:00-20:00; Su,PH off
+M|49.28574|6.88485|Rewe|Mo-Sa 07:00-20:00
+M|49.28626|6.88509|Lidl|Mo-Sa 07:00-20:00
+M|49.29118|6.83249|EDEKA Berghoff|Mo-Sa 07:00-20:00
+M|49.29991|6.81041|Edeka Kunzler|
+T|49.20209|6.92839||
+T|49.20672|6.95778||
+T|49.20849|6.96767||
+T|49.20864|6.95076||
+T|49.20886|6.95590||
+T|49.20931|6.96695||
+T|49.21271|6.95027|Neue Halle|
+T|49.22102|6.90299||
+T|49.22530|6.96346||Jan-Feb: 08:00-18:00; Mar: 08:00-20:00; Apr: 08:00-21:00; May-Aug: 08:00-22:00; Sep: 08:00-21:00; Oct: 08:00-20:00; Nov-Dec: 08:00-18:00
+T|49.22697|6.92544||
+T|49.22913|6.96137||Jan-Feb: 08:00-18:00; Mar: 08:00-20:00; Apr: 08:00-21:00; May-Aug: 08:00-22:00; Sep: 08:00-21:00; Oct: 08:00-20:00; Nov-Dec: 08:00-18:00
+T|49.23014|6.89862||
+T|49.23023|6.99695||
+T|49.23088|6.99167||
+T|49.23354|6.98249||24/7
+T|49.23368|6.99677||24/7
+T|49.23377|6.99407||
+T|49.23417|6.99588||
+T|49.23452|6.99389||24/7
+T|49.23475|6.99679||24/7
+T|49.23562|6.97339||
+T|49.23565|6.97531||
+T|49.23568|6.97605||
+T|49.23572|6.97413||
+T|49.23581|6.97682||
+T|49.23701|6.95936||
+T|49.23836|6.98432||
+T|49.23958|6.98949||
+T|49.23985|6.99044||
+T|49.23999|6.93918||
+T|49.24094|6.99119||Mo-Su,PH 05:00-23:00
+T|49.24161|6.99982||Mo-Su 05:00-21:00
+T|49.24732|6.98397||
+T|49.24778|6.84625||
+T|49.25048|6.95198||
+T|49.25064|6.85688||
+T|49.25477|6.96771||
+T|49.25578|6.93153||
+T|49.26497|6.91904||
+T|49.26672|6.80636||
+T|49.28784|6.88363||
+T|49.29410|6.89222||
+W|49.23069|6.99147||
+W|49.23254|6.99614||
+W|49.23401|6.99547||
+W|49.24217|6.94622||
+W|49.24851|6.84260||
+W|49.27615|6.80224||
+W|49.27662|6.80452||
+W|49.27668|6.80417||
+W|49.27695|6.80575||

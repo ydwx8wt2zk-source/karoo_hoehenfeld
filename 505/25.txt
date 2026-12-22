@@ -1,0 +1,54 @@
+B|50.52403|5.04508|Boulangerie Mokaline|
+B|50.52831|5.13924|Tartine & Gourmandise|
+B|50.54007|5.19342|Champain|Tu-Fr 09:00-18:30; Sa 07:30-18:30; Su 07:30-13:00
+B|50.54484|5.01968|Boulangerie Pom Canel|
+B|50.56809|5.16486|Boulangerie Umami|Fr,Sa 07:00-17:00; Su 07:00-14:00
+B|50.57873|5.14300|Boulangerie-Patisserie|
+C|50.52112|5.18927|Buvette|
+C|50.55068|5.18354||We-Su 14:00-18:00
+C|50.55552|5.03645|ô Bonheur des Gens|
+C|50.55697|5.18711|Cafeteria du Tennis|
+C|50.58260|5.12075||
+F|50.50120|5.07499|Cimetière de Seilles|
+F|50.50661|5.15619||
+F|50.51375|5.06495||
+F|50.51477|5.17890||
+F|50.51690|5.11916|Cimetière de Surlemez|
+F|50.52312|5.18433|Cimetière de Bas-Oha|
+F|50.52472|5.00819||
+F|50.52964|5.14769||
+F|50.52979|5.04298|Cimetière de Petit-Warêt|
+F|50.53521|5.13214||
+F|50.54626|5.17951|Cimetière de Moha|
+F|50.54891|5.11910|Cimetière de Lavoir|
+F|50.54995|5.01763|Saint Martin|
+F|50.55384|5.10012|Cimetière d'Héron|
+F|50.55605|5.06255||
+F|50.56153|5.03464||
+F|50.56327|5.15741|Cimetière de Huccorgne|
+F|50.57459|5.00160|Cimetière de Forville|
+F|50.57651|5.14388|Ancien cimetière de Marneffe|
+F|50.57959|5.04959||
+F|50.58218|5.12754|Cimetière d'Oteppe|
+F|50.58306|5.09015||
+F|50.58656|5.07732|Cimetière de Burdinne|
+F|50.58674|5.14300|Cimetière de Marneffe|
+F|50.58709|5.18451||
+F|50.59419|5.04940||
+M|50.52834|5.13860|Louis Delhaize|
+M|50.52873|5.05373|Spar|Mo-Fr 08:00-19:00; Sa 08:00-18:30
+M|50.52919|5.00819|Night & Day Hingeon|
+M|50.53984|5.19324|Champain|Tu-Fr 09:00-18:30; Sa 07:30-18:30; Su 07:30-13:00
+M|50.54814|5.13346|La boutique|Tu-Fr 09:00-16:00; Sa 10:00-17:00; Su 12:00-17:00
+M|50.55060|5.18303|Epicerie du Coin|Mo-Fr 07:30-18:00; Sa 08:00-16:00
+M|50.55550|5.03600|Night'n'day|
+M|50.57183|5.00518|Delhaize|Mo-Su
+M|50.57333|5.05463|Comarché|Mo-Su 08:30-19:30
+M|50.58071|5.12573|Spar la forge|
+T|50.51452|5.16852||
+T|50.53901|5.12356||
+T|50.53967|5.12235||
+T|50.54799|5.13352||
+T|50.54962|5.08598||
+W|50.54996|5.01808||
+W|50.55414|5.09986||

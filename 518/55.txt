@@ -1,0 +1,71 @@
+B|51.80543|11.05228|Bäckerei Koch|Mo-Fr 06:00-18:00; Sa 06:00-11:00
+B|51.80553|11.05916|Bäckerei Koch|
+B|51.83453|11.19659|Bremmels Backparadies|Tu-Sa 06:30-11:30; Mo,Su,PH off
+B|51.86780|11.09800|Novitzki|
+B|51.88147|11.07064|E center Altzschner Backshop|Mo-Sa 08:00-20:00; Su,PH off
+B|51.88167|11.16193|Fachgeschäft Backhaus Siemer|Mo-Fr 07:00-18:30; Sa 07:00-17:00; Su 07:30-10:00; PH off
+B|51.88200|11.05552|Halberstädter Bäcker & Konditoren|Mo-Fr 06:30-18:00; Sa 06:30-11:00; Su 14:00-16:00
+B|51.88439|11.17315|Bäckerei Seidenstücker|Tu-Fr 06:30-12:00,15:00-17:30; Sa 06:30-11:00; Su 07:30-10:00; Mo off
+B|51.88928|11.05888|Ihr Landbäcker|Mo-Fr 06:30-20:00; Sa 06:30-19:00; Su 07:00-10:00
+B|51.89403|11.05690||
+B|51.89458|11.05226|Schäfer's|
+B|51.89461|11.04570|Halberstädter Bäcker|
+B|51.89491|11.05152|Halberstädter Bäcker|Mo-Fr 07:00-19:00; Sa 07:00-16:00
+B|51.89537|11.05264|Steinecke|Mo-Fr 06:30-18:00; Sa 07:00-16:00; Su 07:00-10:00
+B|51.89558|11.03541|Fachgeschäft Backhaus Siemer|Mo-Fr 06:30-19:00; Sa 06:30-16:00; Su,PH off
+B|51.89828|11.04591|Halberstädter Bäcker|
+B|51.89847|11.03980|Steinecke|
+B|51.89909|11.07293|Halberstädter Bäcker & Konditoren|Mo-Fr 05:30-18:00; Sa,Su 07:00-17:00
+C|51.80657|11.05757|Damköhler|
+C|51.88147|11.07070|Cafe im Edeka|
+C|51.88466|11.06917|mocca - der tag beginnt mit einem lachen|Mo-Fr 08:00-17:00; Sa-Su 09:00-17:00
+C|51.88953|11.07002|Eiscafe Roseneck|12:00-18:30; Th off
+C|51.89133|11.04911|Milchbar|
+C|51.89494|11.05248||
+C|51.89534|11.04155|Cafe zum Steinhof|Tu-Su 11:00-18:00; Mo,PH off
+C|51.89553|11.05438|Eiscafé Venezia|
+C|51.89562|11.05518|Twin Bells|Apr-Sep Mo-Fr 09:00-20:00; Apr-Sep Sa,Su 11:00-20:00; Oct-Mar Mo-Fr 10:00-18:00; Oct-Mar Su 12:00-18:00
+C|51.89606|11.04718|Stephanus Café -Restaurant|We-Sa 10:00-20:00; Su 10:00-18:00
+C|51.89707|11.04187|Café Hirsch|
+C|51.89866|11.04495|Caffee Löper|Tu-Sa 10:00-18:00; Su 14:00-18:00; Mo off
+F|51.80656|11.05177||
+F|51.81933|11.02935||
+F|51.82986|11.19110||
+F|51.86635|11.10239||
+F|51.87643|11.03597|Sowjetischer Ehrenfriedhof|
+F|51.87989|11.17411||
+F|51.88073|11.17334||
+F|51.89047|11.18621||
+F|51.89408|11.03882||
+M|51.80455|11.05484|Tiebes Hofladen|Tu, Fr 08:30-12:00; We-Fr 15:00-18:00; Sa 07:30-11:00
+M|51.80697|11.05631|NP|Mo-Sa 08:00-20:00
+M|51.80890|11.12840|TOTAL Halberstädter Straße|24/7
+M|51.83449|11.19650|Ditfurter Markt|Mo-Fr 09:00-12:00,15:00-18:00; Sa 09:00-12:00; Su,PH off
+M|51.86717|11.09967|Hofladen|Mo-Fr 07:00-16:00
+M|51.86967|11.09887|nah und gut Kruse|
+M|51.88113|11.07086|E-Center|Mo-Sa 08:00-20:00; Su,PH off
+M|51.88174|11.16186|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|51.88184|11.16325|nah & gut|Mo-Sa 07:00-20:00; Su,PH off
+M|51.88316|11.07245|Shell Select|
+M|51.88622|11.03504|Rewe|Mo-Fr 06:00-22:00, Sa 06:00-20:00
+M|51.88797|11.06482|Shell Select|
+M|51.88897|11.06194|Lidl|Mo-Fr 07:00-21:00; Sa 07:00-20:00
+M|51.88908|11.05898|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|51.88965|11.05712|Karim Markt|
+M|51.89035|11.04644|Edeka|Mo-Sa 07:00-20:00
+M|51.89245|11.07576|NP|Mo-Sa 07:00-20:00
+M|51.89445|11.05212|Edeka|Mo-Fr 08:00-19:00; Sa 08:00-18:00
+M|51.89566|11.03524|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|51.89725|11.07037|NORMA|
+M|51.89746|11.05979|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|51.89803|11.03974|Kaufland|Mo-Fr 07:00-22:00; Sa 07:00-20:00
+M|51.89804|11.06152|Penny|
+M|51.89816|11.05840|NP|Mo-Sa 07:00-20:00
+M|51.89821|11.06220|Aldi|Mo-Sa 07:00-20:00; PH off
+T|51.80064|11.06486||
+T|51.80120|11.16606||
+T|51.85334|11.09549||
+T|51.89460|11.05282||
+T|51.89567|11.05137||
+T|51.89667|11.04801||
+T|51.89913|11.07329||

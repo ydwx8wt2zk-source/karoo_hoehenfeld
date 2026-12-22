@@ -1,0 +1,6 @@
+B|47.77596|17.03285|Bäckerei - Cafe Locsmandy|Mo-Th, Sa 05:00-12:00; Fr 05:00-12:00, 15:00-18:00; Su off
+C|47.77442|17.03040|Cafe Thell|
+F|47.77331|17.02918|Friedhof Andau|
+M|47.77261|17.02126|Billa|Mo-Fr 07:15-19:30; Sa 07:15-18:00; PH off
+M|47.77427|17.03463|ADEG Gelbmann|Mo-Fr 06:30-12:30; Sa 06:30-12:00
+M|47.78300|17.02798|Spar|

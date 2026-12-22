@@ -1,0 +1,39 @@
+B|52.30272|8.59903|Bäckerei Schmidt|Mo-Fr 06:00-18:00; Sa 06:00-16:00; Su 07:00-17:00
+B|52.30349|8.49815|Bäckerei Schmidt|Mo-Fr 05:30-18:00; Sa 05:30-16:00; Su 07:30-17:00
+B|52.30431|8.49781|Bäckerei Bertermann|Mo-Sa 06:00-18:00; Su,PH 07:00-17:00
+B|52.30514|8.49783|Bäckerei Schmidt|Mo-Fr 07:00-18:00, Sa 07:00-16:00; PH off
+B|52.30683|8.49131|Bäckerei Schmidt|Mo-Fr 07:00-20:00, Sa 07:00-19:00
+B|52.30885|8.49744|Bäckerei Konditorei Schröder|Mo-Fr 06:00-18:00, Sa 06:00-13:00, Su 07:30-10:00
+B|52.33033|8.43284|Bäckerei Huge|Mo-Fr 07:30-13:00; Sa 06:00-12:30; Su 11:00-12:00
+B|52.34155|8.53814|Bäckerei Schmidt|
+B|52.38510|8.44865|Bäckerei Schmidt|Mo-Sa 07:00-20:00; Su 07:30-11:00
+C|52.30420|8.49698|Eiscafé Gentile|
+C|52.34442|8.57572|Die Rentei|Sa,Su,PH 09:00-18:00
+C|52.37401|8.45357|Eiscafé Alte Kantorei|Mo,Th off; Tu,We 13:00-19:00; Fr-Su 11:00-19:00
+C|52.37965|8.59836||
+F|52.30339|8.56441|Blasheim|
+F|52.30747|8.48938|Friedhof Preußisch Oldendorf|
+F|52.31065|8.43086|Friedhof Lintorf|
+F|52.31076|8.48747|Friedhof Harlinghausen|
+F|52.32484|8.53671|Ruhewald Hollwinkel|
+F|52.33545|8.55674|Friedhof Alswede|
+F|52.34311|8.57415||
+F|52.34860|8.55070|Erbbegräbnis Hollwinkel|
+F|52.37450|8.45592|Friedhof Levern|
+F|52.38718|8.47560|Jüdischer Friedhof|
+F|52.39189|8.52287||
+M|52.30209|8.59364|Bioladen Klusmeier|Mo-Fr 08:30-19:00; Sa 08:00-14:00; Su,PH off
+M|52.30250|8.56182|Shop - Tankstelle Schmale|
+M|52.30435|8.49809|Aldi|Mo-Sa 07:00-20:00; PH off
+M|52.30487|8.49640|Lidl|Mo-Sa 07:00-21:00; PH off
+M|52.30519|8.49759|K+K|Mo-Sa 08:00-21:00; PH off
+M|52.30661|8.49125|EDEKA Hartmann|Mo-Sa 07:00-20:00
+M|52.31134|8.42890|EDEKA Hartmann|
+M|52.33031|8.43296|Huge|
+M|52.38531|8.44831|Edeka Center Hartmann|Mo-Sa 08:00-20:00
+T|52.33575|8.55536||
+T|52.37185|8.56110||
+T|52.37960|8.59839||
+W|52.34484|8.57584||
+W|52.36267|8.47458|Trinkwasserspender am Wasserwerk in Stemwede-Destel|
+W|52.37380|8.45322||

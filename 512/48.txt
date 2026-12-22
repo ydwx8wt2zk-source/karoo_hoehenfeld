@@ -1,0 +1,62 @@
+B|51.21242|9.69113|Bäckerei Hobein's|
+B|51.21274|9.69399|Backstop|
+B|51.25727|9.73040|Bäckerei Voland|
+B|51.25751|9.78488|Helmeke|Mo-Fr 04:30-18:00; Sa 04:30-12:30; Su 06:00-11:00,14:00-16:30
+B|51.28321|9.63272|Diederich|Mo-Fr 06:00-18:00; Sa 06:00-12:00
+B|51.28396|9.60039|Schwälmer Brotladen|
+B|51.28430|9.60211|Bäckerei Diederich|Mo-Fr 06:00-18:00; Sa 06:00-12:00; Su 06:00-11:00
+B|51.28449|9.63574|Ahrendts|Mo-Fr 06:00-13:00,14:30-18:30; Sa 07:00-12:00; Su 13:30-16:00
+B|51.28686|9.62929|Amthor|Mo-Sa 07:00-21:00
+C|51.20014|9.64384|Cafe im Garten|
+C|51.22717|9.66106|Cafehaus Schmidt|Tu-Th,Sa-Su 14:00-18:00
+C|51.23711|9.78409|Exberghütte|We-Su 12:00-18:00
+C|51.25816|9.78103|Eiscafe Zara|
+C|51.28197|9.63447|Kaufunger Café|Tu-Su 09:00-13:00
+C|51.28348|9.63288|Eis Café Cortina|Mo-Su 09:00-20:00
+C|51.29624|9.64559|Das Hofcafé|Apr-Oct: We 14:00-18:00, Apr-Oct: Su 14:00-18:00
+F|51.20070|9.64555|Friedhof Quentel|
+F|51.20188|9.72138|Alter Friedhof|
+F|51.21008|9.68556|Friedhof Fürstenhagen|
+F|51.21266|9.79967|Friedhof Velmeden|
+F|51.21809|9.64760|Friedhof St. Ottilien|
+F|51.22223|9.66295|Neuer Friedhof|
+F|51.22327|9.74428|Friedhof Friedrichsbrück|
+F|51.22811|9.66068|Alter Friedhof|
+F|51.23153|9.76753|Friedhof Rommerode|
+F|51.24618|9.79153|Friedhof Epterode|
+F|51.25394|9.78988|Friedhof Großalmerode|
+F|51.25593|9.72926|Friedhof Wickenrode|
+F|51.26188|9.68328|Alter Friedhof|
+F|51.26480|9.68210|Friedhof Helsa (Neuer)|
+F|51.26721|9.62996|RuheForst Stiftswald Kaufungen|
+F|51.28239|9.63824|Friedhof Oberkaufungen|
+M|51.20635|9.70580|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.20713|9.71254|Lidl|Mo-Sa 07:00-20:00
+M|51.22834|9.65806|Tante Enso Eschenstruth|Mo,Fr 08:00-12:00,15:00-18:00; Tu,Th,Sa 08:00-12:00; We off
+M|51.25684|9.77183|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|51.25726|9.78374|EDEKA|Mo-Sa 07:00-20:00
+M|51.25868|9.69400|Edeka Zeuch|Mo-Fr 07:30-20:00; Sa 07:30-18:00; Su,PH off
+M|51.25870|9.69633|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|51.28203|9.63408|Mila O.|Tu 10:00-19:00; We-Fr 10:00-18:00; Sa 09:00-13:30
+M|51.28380|9.60013|Aldi|Mo-Sa 07:00-20:00
+M|51.28405|9.60045|REWE|Mo-Sa 07:00-21:00
+M|51.28414|9.60286|pier one|Mo-Fr 06:00-22:00; Sa 07:00-22:00; Su 08:00-22:00
+M|51.28678|9.62936|Edeka|Mo-Sa 07:00-21:00
+T|51.22253|9.66323||
+T|51.25446|9.79010||
+T|51.25652|9.78457||
+T|51.25755|9.68792||
+T|51.26303|9.61396||
+T|51.28958|9.61866|DIXI-Toilette|
+T|51.29046|9.61813||
+W|51.21813|9.64771||
+W|51.22237|9.66288||
+W|51.22255|9.66326||
+W|51.24467|9.79062||
+W|51.25364|9.78804||
+W|51.25406|9.79019||
+W|51.25457|9.78990||
+W|51.25830|9.79356||
+W|51.28119|9.63235||
+W|51.28277|9.63800||
+W|51.28604|9.61936||

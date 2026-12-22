@@ -1,0 +1,147 @@
+B|48.10033|7.88159|Mellert|Tu-Fr 07:00-12:30; Sa 06:00-12:30
+B|48.10187|7.97307|Buongiorno|
+B|48.10536|7.97186|Markt-Bäckerei|Mo-Sa 07:00-19:00
+B|48.10580|7.86208|Markt-Bäckerei|Mo-Fr 08:00-20:00; Sa 08:00-18:00
+B|48.10666|7.97186|Bäckerei Burger|Mo-Fr 06:00-18:00; Sa 06:00-12:30; Su 07:30-10:30
+B|48.10900|7.85421|Kaisers Gute Backstube|Mo-Fr 06:30-18:30; Sa 06:30-13:00; Su,PH 08:00-11:00
+B|48.11315|7.85282|Heitzmann|Mo-Sa 06:00-18:30; Su,PH 07:00-18:00
+B|48.11510|7.98521|Bäckerei Burger|Mo-Sa 06:00-18:00; Su 07:30-10:30
+B|48.11749|7.88146|Bäckerei Baier|Mo-Fr 06:30-11:00; Sa 06:30-12:00; Su,PH off
+B|48.11767|7.84799|Heizmann|
+B|48.11896|7.84950|Dreher|Mo-Sa 07:00-19:00; PH closed
+B|48.11924|7.84855|Heitzmann|Mo-Fr 05:00-19:00, Sa,Su,PH 06:00-18:30
+B|48.12148|7.85070|Dorfbäckerei Ritter|Mo-Fr 07:30-18:30; Sa 08:00-13:00; PH off
+B|48.12281|7.84363|Bäckerei Burger|Mo,We,Th,Fr 06:00-13:00,15:00-18:00, Tu 06:00-13:00, Sa 06:00-13:00, Su closed
+B|48.12344|7.81661|Dorfbäckerei Ritter|Mo,Tu,Th,Fr 06:30-13:00,15:00-18:00; We 06:30-13:00; Sa 06:30-12:30; Su 08:00-11:00
+B|48.12437|7.84349|Schmieders Kaffeekännchen|Tu-Fr 07:00-18:00; Sa 07:00-18:00; Su,PH 07:00-18:00
+B|48.12684|7.81036|Balkan Bäckerei|Mo-Sa 06:00-20:00; Su 07:00-20:00
+B|48.12689|7.83075|Stadtbäckerei Dreher|Mo-Sa 07:00-20:00
+B|48.12741|7.80992|Café Konditorei Fleig|Tu-Fr 06:45-13:00; Sa 06:45-12:30; Mo,Su off
+B|48.12781|7.82842|Stadtbäckerei Dreher|Mo-Sa 07:00-22:00; Su 7:30-10:30
+B|48.15758|7.92296|Bäckerei Mellert|
+B|48.18287|7.88255|Bäckerei Gerber|
+C|48.10573|7.97231|Lehmann|
+C|48.10609|7.86130|Café Mati|Tu-Su 09:00-18:00; Mo off
+C|48.10614|7.86150|Cafe Mati|Mo-Fr 07:00-13:00,14:30-17:00; Sa 07:00-13:00; Su 08:00-17:00
+C|48.10889|7.85437|gelatogioia|
+C|48.10923|7.86158|Eis-Galaxie|
+C|48.11068|7.94282|Wanderheim Kohlenbach|Sa 13:00-19:00; Su 11:00-16:00
+C|48.11733|7.85351|Kati's Stehcafe|
+C|48.11763|7.85337|ICE Galaxy|
+C|48.11813|7.85290|Espressowelt|
+C|48.11846|7.84924|Shisha Time|
+C|48.11878|7.84226|Jürgen's Kiosk|
+C|48.11968|7.85182|Café im Hinterhaus|Tu-Sa 17:00-24:00
+C|48.12004|7.84828|Medici|Mo-Fr 14:00+; Sa 11:00+; Su,PH 14:00+
+C|48.12057|7.84830|Mahlwerkk|Mo-Fr 08:30-18:00; Sa 09:00-17:00; Su off
+C|48.12108|7.84944|Kaffeehaus Dackler|Mo-Fr 08:00-19:00; Sa 09:00-19:00; Su,PH 10:00-19:00
+C|48.12112|7.84862|Eismanufaktur Santin|Tu-Su 10:00-22:00
+C|48.12115|7.85027|Straßencafe|
+C|48.12131|7.84792|Emotion|
+C|48.12138|7.84898|Café Pasticceria Narona|Mo-Fr 09:00-17:30; Sa 09:00-15:00; PH,Su off
+C|48.12138|7.85028|Eis Saviane|"saisonal"
+C|48.12159|7.85099|Valenzuela Cafe & Saftbar|Mo 11:00-14:00; Tu-Fr 09:00-17:30; Sa 09:00-16:00; Su 10:00-15:00
+C|48.12235|7.84647|Markt 15 - Laden & Café der besonderen Art|
+C|48.12248|7.84609|Ca Phé Sen|
+C|48.12305|7.84123|Eiscafe Parla|
+C|48.12695|7.81089|Sen Eis|Mo-Su 11:00-21:00
+C|48.12764|7.81094|ENJOY Teningen Bar, Cafe , Lounge|Mo-Fr 18:00-00:00; Sa-Su 12:00-02:00 open "bei Sky Fußbal Live Übertragungen"
+C|48.15746|7.92277|Café an der Mühle - Mühlenbäckerei Mellert|
+C|48.16213|7.96166|Gasthof zur Sonne|
+C|48.17806|7.81734|Bombacher KroneEis-Manufaktur|
+C|48.17988|7.90338|Caféduft|We-Fr 14:00-18:00; Sa 13:00-18:00; Su 12:00-20:00
+C|48.18681|7.89874|Cafe Hipp|
+C|48.18996|7.94198|Traudel`s Café Vesper-und Weinstube|Mo-We 14:00-18:00; Sa,Su,PH 13:00-18:00; Th,Fr off
+C|48.19709|7.84652|Café K|Mo-Sa off; Su 14:00-18:00
+F|48.10060|7.90921||
+F|48.10321|7.88426|Friedhof Kollmarsreute|
+F|48.10586|7.96448|Friedhof Kollnau|
+F|48.11616|7.99693|Friedhof Gutach im Breisgau|
+F|48.11657|7.85650|Alter jüdischer Friedhof|
+F|48.11677|7.99126||
+F|48.11854|7.85086|Alter Friedhof Emmendingen|
+F|48.12125|7.88326||
+F|48.12154|7.88346||
+F|48.12279|7.86988||
+F|48.12586|7.85399|Bergfriedhof|
+F|48.12932|7.89197||
+F|48.13041|7.80527||
+F|48.13422|7.83384|Friedhof Mundingen|
+F|48.14241|7.80683|Friedhof Köndringen|
+F|48.14404|7.92073||
+F|48.14428|7.91987||
+F|48.14632|7.97664||
+F|48.14931|7.90192||
+F|48.15628|7.92403|Friedhof Reichenbach|
+F|48.16499|7.83208||
+F|48.17192|7.89032|Friedhof Mußbach|
+F|48.17632|7.81404||
+F|48.17845|7.99259||
+F|48.18024|7.88406|Friedhof Ottoschwanden|
+F|48.19029|7.94261||
+F|48.19215|7.81233|Friedhof Nordweil|
+F|48.19216|7.86108|Bestattungswald Freiamt|
+M|48.10315|7.90744|EMMA'S SEXAU|Mo-Fr 07:00-19:00; Sa 08:00-13:00
+M|48.10531|7.97184|Edeka Kools|Mo-Sa 08:30-19:00
+M|48.10554|7.86125|Kliver|Mo-Fr 09:00-19:00; Sa 09:00-18:00
+M|48.10563|7.87553|Edeka Kohler|Mo-Sa 07:00-21:00
+M|48.10571|7.86208|Edeka Kohler|Mo-Sa 08:00-20:00
+M|48.10606|7.86248|EurA|Mo-Sa 09:00-20:00
+M|48.10619|7.97170|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|48.10912|7.86168|Ariana-Orient-House 3|Mo-Fr 08:00-19:00; Sa 08:00-18:00
+M|48.10942|7.85640|Da Marcello|Mo-Fr 11:00-20:00,Sa 10:00-16:00
+M|48.11137|7.86589|Lidl|Mo-Sa 07:00-21:00
+M|48.11319|7.85982|Waage Naturkost|Mo-Fr 09:00-19:00; Sa 09:00-16:00; PH off
+M|48.11404|7.85084|Norma|
+M|48.11603|7.86738|Kaufladen|
+M|48.11703|7.85223|Penny|Mo-Sa 07:30-21:00
+M|48.11758|7.84788|Kaufland|Mo-Sa 07:00-22:00
+M|48.11804|7.85292||
+M|48.11839|7.85304|Asiashop|Mo-Fr 09:30-18:00; Sa 10:00-16:00
+M|48.11891|7.84964|REWE|Mo-Sa 07:00-21:00; PH closed
+M|48.12144|7.84776|Preis-Prinz|
+M|48.12150|7.85062|Alnatura Super Natur Markt|Mo-Sa 08:00-20:00
+M|48.12167|7.85183|Hamada|Mo-Sa 08:30-20:00
+M|48.12278|7.99438|Shell|
+M|48.12609|7.84311|Edeka Kohler|Mo-Sa 08:00-20:00
+M|48.12725|7.82943|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|48.12748|7.82556|Tankhof Grün|Mo-Fr 06:30-22:00; Sa 07:30-22:00; Su 08:00-22:00
+M|48.12772|7.82822|Rewe|Mo-Sa 07:00-22:00; PH off
+M|48.12871|7.82706|Tankhof Grün|Mo-Fr 06:30-22:00; Sa 07:30-22:00; Su 08:00-22:00
+M|48.12928|7.81503|Lidl|Mo-Sa 07:00-21:00
+M|48.13042|7.81118|Edeka Kohler|Mo-Sa 07:00-21:00
+M|48.13138|7.80934|Penny|Mo-Sa 07:30-20:00
+M|48.15769|7.92462|Ihre Kette|Mo,We-Fr 07:00-13:00,15:00-18:30; Sa 07:00-13:00
+M|48.18683|7.89905|Edeka Hipp|Mo-Fr 06:30-12:30, 14:30-19:00; Sa 06:30-13:00
+T|48.10257|7.90628||24/7
+T|48.10536|7.96475||
+T|48.11875|7.85000||
+T|48.11965|7.84834||24/7
+T|48.12020|7.84992||24/7
+T|48.12196|7.85035||Mo-Su,PH 00:00-24:00
+T|48.12257|7.84575||
+T|48.12438|7.85163||
+T|48.12734|7.85837||
+T|48.13017|7.90275||24/7
+T|48.13028|7.80565||
+T|48.17263|7.80420||
+T|48.17910|7.90146||
+T|48.18240|7.80833||
+W|48.10077|7.82615|Allmendhütte|
+W|48.11146|7.96084||
+W|48.11789|7.93536|Jägerbrünnle|
+W|48.11858|7.84104||
+W|48.11899|7.98296|Kein Trinkwasser|
+W|48.12024|7.84997|Trinkwasserbrunnen|
+W|48.12078|7.84776||
+W|48.12156|7.84975|Trinkbrunnen|
+W|48.13659|7.83703||
+W|48.13848|7.95653||
+W|48.15803|7.92473||
+W|48.16167|7.82940|Kreuzbrünnele|
+W|48.16334|7.83149||
+W|48.16374|7.83023||
+W|48.16379|7.83332||
+W|48.16395|7.82878||
+W|48.16403|7.83228||
+W|48.16449|7.83126||

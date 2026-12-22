@@ -1,0 +1,49 @@
+B|52.30980|9.11934|Bäckerei Bertermann|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:30-10:30
+B|52.31126|9.19643|Bäckerei & Cafe Otto|Mo-Fr 06:00-18:00; Sa 06:00-14:00; Su 07:30-10:30
+B|52.31267|9.19403|Karlchen's Backstube|Su 08:00-11:00; Mo-Fr 07:00-20:00
+B|52.31276|9.11555|Schäfer's|Mo-Sa 06:30-19:00; Su 08:00-11:00
+B|52.32422|9.19370|Bäckerei Bertermann|Mo-Fr 07:00-18:00, Sa 07:00-15:00, Su 07:30-12:00
+B|52.32732|9.18575|Firat Bäckerei|
+B|52.32745|9.19963|19hundert cafe novecento|
+B|52.33160|9.18937|Backshop ASLAN|
+B|52.34415|9.15714|Bäckerei Schäfer's|Mo-Sa 07:00-20:00, Su 08:00-11:00
+B|52.36335|9.00968|Bäckerei Schäfer's|Mo-Sa 07:00-19:30
+B|52.36837|9.00074|Bäckerei-Cafe Bertermann|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-17:00
+B|52.37143|9.18622|Bäckerei Otto|Mo-Sa 06:00-13:00; Su 07:00-10:30
+B|52.38282|9.00324|Bäckerei Bertermann|Mo-Fr 06:00-18:00; Sa 06:00-14:00
+C|52.30512|9.18468|Café Bruchhof|Th-Fr 13:00-17:00
+C|52.38115|9.12017|Cafe Busch-Keller|
+C|52.38441|9.11958|Dörp Kaffee|We-Su 14:00-18:00
+C|52.38664|9.18383|Dettmer's Hofladen & Hofcafé|Sa, Su 09:30-12:30
+F|52.31274|9.11271||
+F|52.32283|9.19859|Jüdischer Friedhof Stadthagen|
+F|52.33376|9.00952||
+F|52.34407|9.14464||
+F|52.35861|9.02174|Friedhof Quetzen|
+F|52.36548|9.08823|Friedhof Raderhorst|
+F|52.36755|9.03329|Friedhof Bierde|
+F|52.36799|9.01856|Ehrenfriedhof Bierde|
+F|52.37348|9.18089||
+F|52.38333|9.11881|Wiedensahl|
+F|52.38466|9.01645|Friedhof Gorspen-Vahlsen|
+F|52.38660|9.04432|Friedhof Ilserheide|
+M|52.31047|9.19116|ALDI|Mo-Fr 07:00-20:00; Sa 07:00-20:00
+M|52.31258|9.19462|REWE|Mo-Sa 07:00-22:00
+M|52.31264|9.11535|EDEKA Köpper|Mo-Fr 08:00-20:00; Sa 07:30-20:00; PH off
+M|52.31315|9.19791|nah & gut Bernotti|Mo-Sa 07:00-21:00
+M|52.32190|9.10768|Lidl|Mo-Sa 07:00-20:00
+M|52.32376|9.19206|PENNY|Mo-Sa 07:00-21:00
+M|52.32452|9.19360|Lidl|Mo-Sa 07:00-21:00
+M|52.32754|9.19842|ALDI Nord|Mo-Sa 07:00-20:00
+M|52.32759|9.19940|EDEKA center WEZ|Mo-Sa 07:00-21:00
+M|52.33047|9.18456|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.34389|9.15725|Edeka Köpper|Mo-Sa 07:30-20:00; PH off
+M|52.34406|9.15873|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|52.35726|9.18309|Hofladen Runge|Fr 09:00-18:00
+M|52.36334|9.01003|WEZ Petershagen-Lahde|Mo-Sa 07:00-21:00
+M|52.36515|9.01057|Penny|Mo-Sa 07:00-21:00
+M|52.36701|9.00749|Frostland-Supermarkt (Tiefkühlkost)|Mo-Fr 10:00-18:00
+M|52.37679|9.14810|Naturwarenladen Mittelbrink|We,Sa 09:00-12:30; Tu,Fr 09:00-12:30, 14:00-18:30; Th 09:00-12:30, 14:00-20:00
+M|52.38269|9.00299|ALDI Nord|Mo-Sa 07:00-20:00
+T|52.38288|9.12055||
+W|52.36778|9.00547|Euro-Trinkbrunnen|

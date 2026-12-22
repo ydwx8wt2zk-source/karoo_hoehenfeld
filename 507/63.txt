@@ -1,0 +1,156 @@
+B|50.70687|12.75821|Schäfer's|Mo-Sa 07:00-19:00
+B|50.70850|12.73479|Bäckerei und Konditorei Walter|Tu-Fr 06:00-17:30; Sa 06:00-11:00; Su 07:30-10:00,13:00-17:30; Mo off
+B|50.70934|12.61928|Holzofen-Schaubäckerei Werner|Tu-Fr 06:30-11:00,14:00-17:00; Sa 06:00-10:00; Mo,Su,PH off
+B|50.70945|12.77846|Walter|Mo-Sa 07:00-20:00
+B|50.70991|12.78210|Bäckerei Weißbach|Mo-Fr 06:00-18:00; Sa 06:00-12:00
+B|50.71210|12.76859|Weißbach|Mo-Fr 06:30-18:00; Sa 06:30-12:00
+B|50.71321|12.78092||
+B|50.71524|12.78371|Bäckerei Brückner|Mo-Sa 06:00-20:00
+B|50.71836|12.68236|Bäckerei Fröhlich|Tu,Th,Fr 06:30-17:00; We 06:30-13:00,14:30-17:00; Sa 06:00-10:00
+B|50.72125|12.75391|Konditorei Bäckerei Bauernfeind|Sa 05:30-11:00; Tu-Fr 05:30-18:00
+B|50.72204|12.78361|Weißbach|Mo-Fr 06:30-18:00; Sa 06:30-12:00
+B|50.72252|12.72693|Bäckerei Wagner|Mo 05:30-12:30; Sa 05:30-11:00; Tu-Fr 05:30-12:30,14:30-17:30
+B|50.72277|12.73716||
+B|50.72305|12.70173|Bäckerei Müller|Mo-Sa 07:00-20:00
+B|50.72354|12.72698||
+B|50.72430|12.70329|Bäckerei & Cafe` Schönfelder|Mo-Fr 06:00-18:00; Sa 06:00-11:00; Su,PH 13:00-17:00
+B|50.72560|12.64129|Bäckerei Franke|
+B|50.72653|12.70145|Bäckerei Bauerfeind|
+B|50.72791|12.76858|Bäckerei Wagner|
+B|50.72792|12.70002|Bäckerei Schönfelder|Mo-Fr 07:00-18:00; Sa 07:00-12:00
+B|50.72852|12.70922|Bäckerei Schönfelder|
+B|50.73692|12.68539|Konditorei Bauerfeind|
+B|50.73802|12.68332|Bäckerei & Konditorei Roscher|
+B|50.73842|12.74568|Nobis|Mo-Fr 05:30-18:00, Sa 05:30-11:00; Su,PH off
+B|50.73880|12.66101|Bäckerei Vogel|
+B|50.74054|12.68068||
+B|50.74362|12.75121|Bäckerei Müller|Mo-Fr 05:50-17:00; Sa 05:30-10:30; Su 07:00-10:00; PH off
+B|50.74414|12.74860|Müller|Mo-Sa 07:00-20:00; Su,PH off
+B|50.74511|12.66158|Bäckerei Pilz|
+B|50.74868|12.71655|Bäckerei Göpfert|Mo-Sa 07:00-20:00; Su,PH off
+B|50.74880|12.66380||
+B|50.74996|12.62542|Die Brotfreunde|
+B|50.75284|12.63002|Bäckerei Hüttel|
+B|50.75580|12.63304|Bäckerei Vogel|
+B|50.75627|12.63481|Bäckerei "Am Wald"|
+B|50.75708|12.63040|Bäckerei Müller|
+B|50.75830|12.63244|Feinbäckerei Klaus Funke|
+B|50.75852|12.62479||
+B|50.76237|12.70853|Konditorei Bauerfeind, Filiale Gersdorf|
+B|50.76366|12.79869|Gerd Müller|Tu-Fr 06:30-18:00; Sa 06:30-11:00
+B|50.76597|12.70695|Feinbäckerei Groth|Tu,Fr 06:00-14:00; Sa 06:00-10:00
+B|50.77247|12.78619|Bäckerei & Konditorei Seifert Leukersdorf|Mo-Fr 05:30-17:00; Sa 05:30-10:30; Su,PH off
+B|50.77313|12.62501|Bäckerei Förster|Mo-Fr 08:00-20:00; Sa 08:00-18:00; Su,PH off
+B|50.78158|12.70201|Feinbäckerei "Friedemann" (in Penny)|Tu-Fr 07:00-18:00; Mo,Sa 07:00-13:00
+B|50.78279|12.70915|Bäckerei Förster|
+B|50.78455|12.61959|Café und Filiale St.Egidien|Tu-Fr 07:00-17:00; Sa 07:00-12:00
+B|50.78775|12.61621|Bäckerei Förster|Mo-Fr 06:30-18:00; Sa 06:30-14:00; Su,PH off
+B|50.79047|12.73979|Bäckerei Wetzel|Mo-Fr 06:00-17:30, Sa 06:00-11:00
+B|50.79264|12.60792|Fränzelbäckerei|Mo-Fr 07:00-17:00, Sa 07:00-10:00
+B|50.79455|12.78862|Bäckerei Seifert|
+B|50.79748|12.69056|Beyer|
+B|50.79844|12.70232|Stangengrüner Mühlenbäckerei|
+B|50.79982|12.72722|Sternenbäck|
+B|50.79985|12.70769|Mühlenbäckerei Clauß|Mo-Sa 06:30-20:00; Su,PH off
+C|50.70234|12.77419|Walkbeach Cafe & Bar|Tu-Su 11:00-19:00
+C|50.70510|12.77835|Bistro Catering Kempe|Mo-Th 08:00-14:00; Fr 08:00-16:00
+C|50.70763|12.77810|Bäckerei & Café Hempel|Mo-Fr 06:00-18:00; Sa 06:00-12:00
+C|50.70912|12.77364|Bistro Point am Gleis 1|Mo-Th 11:00-14:00
+C|50.70957|12.78134|Cafe Seidel|We-Sa 07:00-18:00; Su,PH 13:00-17:00
+C|50.71337|12.76813|Das Dürer|
+C|50.72440|12.72891|Jannys Eis|Mo-Su 12:00-18:00
+C|50.73586|12.69269|Cup & Cino|
+C|50.74349|12.74902|Eiscafé Capri|
+C|50.75247|12.62351|Café Vogel|We-Su,PH 10:30-17:00
+C|50.75566|12.63442|Eis Café Rocco|
+C|50.75635|12.63533|Museumscafe|
+C|50.75670|12.63301|Barth Optik Café|
+C|50.75676|12.63077|Eiscafé Kampanele|
+C|50.76867|12.71108|Eiscafe Waldschösschen|
+C|50.78057|12.69905|Eisdiele Dietz Gersdorf|We-Su 13:00-18:00
+C|50.78972|12.69532|Beierleins Cafeteria|
+C|50.79948|12.79957|Ackermanns Eiscafé|
+F|50.70267|12.61575||
+F|50.70458|12.77322||
+F|50.70840|12.64310||
+F|50.71025|12.73364||
+F|50.72194|12.73422|Friedhof Neuoelsnitz|
+F|50.72380|12.69391|Friedhof Oelsnitz/E.|
+F|50.72461|12.75537|Friedhof Niederwürschnitz|
+F|50.72760|12.64074|Friedhof Heinrichsort|
+F|50.74217|12.73612|Friedhof Lugau|
+F|50.74319|12.65255|Friedhof Rödlitz|
+F|50.74677|12.67415|Friedhof|
+F|50.75315|12.63782|Friedhof St.Laurentius|
+F|50.75338|12.62812||
+F|50.76040|12.70630|Friedhof Gersdorf|
+F|50.76231|12.76182|Friedhof Kirchberg|
+F|50.76405|12.73934|Friedhof Erlbach|
+F|50.77479|12.66180|Friedhof Bernsdorf|
+F|50.78014|12.77593|Friedhof Ursprung|
+F|50.78721|12.73055||
+F|50.78738|12.72122||
+F|50.78867|12.61206|Friedhof St. Egidien|
+F|50.79809|12.79662|Friedhof Mittelbach|
+F|50.79875|12.72344|Friedhof Ernstthal|
+M|50.70582|12.73734|nah und gut|Mo-Fr 08:00-20:00; Sa 08:00-16:00; PH,Su off
+M|50.70672|12.75813|KKiosk|Mo-Sa 08:00-19:00
+M|50.70697|12.75756|Kaufland|Mo-Sa 07:00-22:00
+M|50.70826|12.63838|Röhner|
+M|50.70962|12.77829|EDEKA|Mo-Sa 07:00-20:00
+M|50.71002|12.77770|Aldi Nord|Mo-Sa 08:00-20:00
+M|50.71049|12.78218||Mo-Sa 08:30-18:30; Su 10:00-14:00
+M|50.71052|12.78391||Mo 09:00-14:00; Tu-Fr 09:00-18:00; Sa 09:00-13:00
+M|50.71243|12.76742|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.71283|12.76417|STAR Tankstelle|Mo-Fr 05:00-23:00; Sa-Su 06:00-23:00
+M|50.71334|12.78084|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.71523|12.78353|Lidl|Mo-Sa 07:00-20:00
+M|50.72103|12.75608|Lidl|Mo-Sa 07:00-20:00; PH off
+M|50.72295|12.70227|REWE|Mo-Sa 07:00-22:00
+M|50.72334|12.69913|Zaumseil Lebensmittel|Mo 09:00-12:30,14:30-18:00; Tu-Fr 08:30-12:30,14:30-18:00; Sa 09:00-11:30
+M|50.72351|12.72691|Edeka|Mo-Sa 07:00-20:00
+M|50.72410|12.71105|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.72480|12.78455|Norma|Mo-Sa 08:00-20:00
+M|50.72794|12.70041|Aldi Nord|Mo-Sa 08:00-20:00
+M|50.73089|12.66533|Getränke und Frischmarkt|
+M|50.73458|12.74286|Netto|Mo-Sa 07:00-20:00; Su,PH off
+M|50.73668|12.74776|Kaufhaus Treffpunkt|Mo-Fr 09:00-18:00; Sa 09:00-12:00
+M|50.73808|12.68342|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.74405|12.74866|REWE|
+M|50.74477|12.74764|Aldi|Mo-Sa 07:00-20:00; Su,PH off
+M|50.74854|12.71670|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|50.74861|12.66338|PENNY|Mo-Sa 07:00-20:00
+M|50.75150|12.63534|Edeka|Mo-Fr 08:00-20:00; Sa 08:00-16:00
+M|50.75320|12.62159|Penny Lichtenstein|Mo-Sa 07:00-20:00; Su,PH off
+M|50.75616|12.63415|Einkaufsmarkt Lorenz|
+M|50.75700|12.63017|REWE|Mo-Sa 06:00-22:00
+M|50.75778|12.70858|Gersdorfer Einkaufsmarkt|
+M|50.75839|12.62478|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.76780|12.66449|Getränkemarkt Andrea und Partner|
+M|50.77321|12.62526|Simmel|Mo-Sa 07:00-20:00; Su,PH off
+M|50.77359|12.62471|Aldi Nord|Mo-Sa 08:00-20:00; Su,PH off
+M|50.77987|12.69598|diska|Mo-Sa 07:00-20:00; Su,PH off
+M|50.78158|12.70234|PENNY|Mo-Sa 07:00-20:00
+M|50.78265|12.70920|CAP-Markt|Mo-Fr 07:00-19:00; Sa 07:00-16:00
+M|50.78462|12.71956|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.78790|12.61631|PENNY|Mo-Sa 07:00-19:00; Su,PH off
+M|50.79851|12.70239|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|50.79983|12.70718|EDEKA|Mo-Sa 07:00-20:00; Su,PH off
+T|50.70063|12.77368||
+T|50.70085|12.63711||
+T|50.70260|12.71548||
+T|50.70827|12.77785||
+T|50.72259|12.69935||
+T|50.73219|12.69814||
+T|50.73474|12.76742||
+T|50.73962|12.74755||
+T|50.74348|12.74895||
+T|50.74882|12.66369||
+T|50.75307|12.63123||
+T|50.75759|12.62670||Mo-Su 05:00-21:00
+T|50.76081|12.64151||
+T|50.77272|12.78621||
+T|50.78365|12.67233||
+T|50.79215|12.69404||
+T|50.79874|12.70660||
+W|50.79226|12.68709||

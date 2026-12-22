@@ -1,0 +1,13 @@
+C|53.61590|12.07553|Klostercafe und Restaurant Brauhaus|Tu-Fr 11:30-17:30; Sa, Su 11:30-18:00; Tu-Fr 11:30-16:30; Sa, Su 11:30-17:00
+C|53.68355|12.07183|Café Rehabilitationsklinik Garder See|Mo-Su 11:30-19:00
+C|53.69053|12.16255|Mücket|Mo, Tu, Th, Fr 11:00-13:30, 15:00-18:00; Sa 11:00-14:00
+F|53.61912|12.06705|Alter Friedhof|
+F|53.61918|12.08167|Klosterfriedhof Dobbertin|
+F|53.62398|12.02598||
+F|53.65001|12.15946||
+F|53.66209|12.15499||
+F|53.68598|12.10025|Lohmer Friedhof|
+M|53.62248|12.07436|CAP-Markt|Mo-Fr 08:00-18:00; Sa 07:00-12:00
+T|53.69194|12.05990||
+T|53.69265|12.06477||
+T|53.69409|12.06226||

@@ -1,0 +1,82 @@
+B|50.83483|9.29197|Schromm|
+B|50.86693|9.34555|Bernhardt|
+B|50.86954|9.34357|Bäckerei Gronowski|
+B|50.87124|9.34254|Bäckerei Möller|
+B|50.88456|9.25291|Feinbäckerei Nolte|Mo-Fr 06:00-17:00; Sa 06:00-13:00; Su 07:00-10:30
+C|50.86882|9.34372|Schwälmer Brotladen|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su 07:00-17:00
+C|50.86925|9.34354|Eiscafé Karamell|
+C|50.86954|9.34354|Bäckerei Gronowski|
+C|50.87023|9.34945|Schulcafeteria|
+C|50.87079|9.34397|Schwälmer Brotladen|
+C|50.87135|9.34257|Café Zeitlos|Mo-Fr 08:30-17:00; Su 10:00+
+F|50.80566|9.38994|Friedhof Ottrau|
+F|50.80959|9.25593|Friedhof Heidelbach|
+F|50.81131|9.35854|Friedhof Immichenhain|
+F|50.81890|9.21945|Friedhof Fischbach|
+F|50.82352|9.38374|Friedhof Kleinropperhausen|
+F|50.82950|9.25478|Friedhof Holzburg|
+F|50.83497|9.29027||
+F|50.84055|9.33686|Friedhof Wincherode|
+F|50.84128|9.36596|Friedhof Nausis|
+F|50.84723|9.21815|Friedhof Merzhausen|
+F|50.84792|9.32581||
+F|50.84998|9.22504|Jüdischer Friedhof Merzhausen|
+F|50.85425|9.29669|Alter Friedhof|
+F|50.85580|9.37907|Friedhof Asterode|
+F|50.85597|9.29332|Friedhof Röllshausen|
+F|50.86355|9.26755|Friedhof Salmshausen|
+F|50.86450|9.23430|Friedhof Gungelshausen|
+F|50.86720|9.33623|Anonyme Gräber|
+F|50.86766|9.33594||
+F|50.86778|9.33764||
+F|50.86784|9.33537|Städtischer Friedhof|
+F|50.86829|9.33559|Städtischer Friedhof|
+F|50.86841|9.33744||
+F|50.86850|9.33652|Städtischer Friedhof|
+F|50.86867|9.33682||
+F|50.86877|9.33464||
+F|50.87184|9.34673|Jüdischer Friedhof Neukirchen|
+F|50.87307|9.25146||
+F|50.87436|9.22726|Friedhof Leimbach|
+F|50.87512|9.39175|Friedhof Christerode|
+F|50.87696|9.32375|Friedhof Rückershausen|
+F|50.87977|9.30878|Friedhof Riebelsdorf|
+F|50.87979|9.30879||
+F|50.88125|9.24669||
+F|50.88279|9.24945|Friedhof Loshausen|
+F|50.88554|9.23129|Friedhof Ransbach|
+F|50.89325|9.27012|Friedhof Steina|
+F|50.89685|9.34773||
+M|50.80579|9.38423|Gutkauf|
+M|50.81271|9.35757|Ölmühle und Kräutergarten Zwei Lindenhof|Mo-Fr 08:00-18:00, Sa 08:00-14:00
+M|50.83448|9.28501|Edeka Breitzke|
+M|50.84021|9.28689|Edeka|Mo-Sa 07:00-20:00
+M|50.85466|9.28235||
+M|50.86690|9.34561|Edeka|
+M|50.86844|9.34415||
+M|50.87079|9.34421|REWE Knapp|Mo-Sa 07:00-22:00; Su off
+M|50.87184|9.33741|Aral Diegelmann|Mo-Fr 06:00-20:00; Sa 07:00-20:00; Su 09:00-20:00
+M|50.87212|9.33630|Q1 Ross|Mo-Fr 06:00-20:00; Sa 07:30-20:00; Su 08:00-19:00
+M|50.87378|9.33369|ALDI Nord|Mo-Sa 07:00-20:00
+T|50.83477|9.28673||
+T|50.83504|9.28953||
+T|50.84358|9.34236||
+T|50.86437|9.35908||
+T|50.86626|9.34165||
+T|50.86708|9.34104||
+T|50.86830|9.33935||
+T|50.86867|9.34308||
+T|50.87002|9.34408||
+T|50.87183|9.33745||
+T|50.87940|9.32073||
+T|50.89236|9.29170||
+T|50.89238|9.29130||
+T|50.89254|9.29209||
+T|50.89361|9.29331||
+T|50.89377|9.29352||
+W|50.86667|9.34010|Kaiserbrunnen|
+W|50.86823|9.33509||
+W|50.86829|9.33589||
+W|50.86833|9.33687||
+W|50.87285|9.25145||
+W|50.87680|9.32378||

@@ -1,0 +1,80 @@
+B|50.30068|8.50701|Die Mühlenbäcker|Mo-Fr 07:00-19:00; Sa 07:00-15:00; Su 07:00-11:00
+B|50.30070|8.56848|Kraus|
+B|50.30288|8.56970|Der Bach Bäcker|Mo-Fr 06:15-19:00, Sa 06:15-13:00, Su 07:30-11:00
+B|50.30328|8.56772|Bäckerei Simon|Mo-Sa 07:00-20:00
+B|50.30416|8.51689|Schäfer Dein Bäcker|Mo-Sa 07:00-20:00; Su 08:00-12:00
+B|50.30620|8.51354|Bach Bäcker|
+B|50.30665|8.51312|Praum GmbH|Th 08:30-16:00; Fr 08:30-13:00
+B|50.32889|8.52338|Die Mühlenbäcker|Mo-Sa 06:00-19:00
+B|50.33266|8.53097|Schäfer Dein Bäcker|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:00-17:00
+B|50.33312|8.52933|Bäckerei Bach|Mo-Fr 06:15-19:00; Sa 06:15-16:00; Su 07:30-11:00
+B|50.33425|8.53508|Hinnerbäcker|Mo-Fr 06:00-18:00; Sa 06:00-14:00; Su 07:00-11:30
+B|50.33430|8.53284|Mühlenbäcker|Mo-Sa 07:00-21:00
+B|50.35518|8.53591|BachBäcker|Mo-Fr 06:15-18:30; Sa 06:15-13:00; Su 07:30-11:00
+B|50.38883|8.45781|Folsche's Backhaus|
+C|50.30029|8.50504|Primavera Eiscafé & Bistro|Mo off; Tu-Su 10:00-19:00
+C|50.30031|8.50488|CATALEYA Café Lounge Bar|12:00-24:00
+C|50.30334|8.56876|Café Klatsch|Mo-Fr 07:00-23:30; Sa 08:00-23:30; Su 08:00-21:00
+C|50.30335|8.56843|Boskoop|
+C|50.33416|8.53636|Rathaus-Cafe|Mo-Tu off; We-Su 09:00-18:00
+C|50.33437|8.53708|Schloß-Cafe Keth|Mo off; Tu-Fr 08:30-18:00; Sa 10:00-18:00; Su 09:30-18:00
+C|50.33444|8.53367|Puro|Mo-Su,PH 11:00-20:00
+C|50.33509|8.53613|Beluka|Mo,Tu,Th 10:00-18:00, Fr 10:00+, Sa 13:00-18:00, Su 10:00-17:00
+F|50.30028|8.49818|Friedhof Mitte|
+F|50.30074|8.48779|Friedhof Rod am Berg|
+F|50.30352|8.58630|Alter Jüdischer Friedhof|
+F|50.30463|8.57695|Friedhof Wehrheim|
+F|50.30967|8.50098|Alter Friedhof Hausen-Arnsbach|
+F|50.31162|8.50395|Friedhof Seibelhohl|
+F|50.31280|8.52727|Friedhof Westerfeld|
+F|50.31384|8.43053|FriedWald Weilrod|
+F|50.31406|8.41175|Friedhof Neuweilnau|
+F|50.31675|8.42225|Friedhof Altweilnau|
+F|50.31935|8.46806|Friedhof Merzhausen|
+F|50.33495|8.43452|Friedhof Oberlauken|
+F|50.33772|8.54090|Friedhof Usingen|
+F|50.34375|8.58952|Friedhof Kransberg|
+F|50.34768|8.43030|Friedhof Niederlauken|
+F|50.35262|8.47692|Friedhof Wilhelmsdorf|
+F|50.35737|8.53877|Friedhof Eschbach|
+F|50.35997|8.43106|Friedhof Laubach|
+F|50.36060|8.40494|Friedhof Gemünden|
+F|50.36280|8.57020|Friedhof Wernborn|
+F|50.37147|8.53454|Friedhof Michelbach|
+F|50.37176|8.46855|Friedhof Hundstadt|
+F|50.37692|8.45048|Friedhof Naunstadt|
+F|50.37767|8.56819|Friedhof Maibach|
+F|50.38100|8.40531|Friedhof Heinzenberg|
+F|50.38568|8.45239||
+F|50.38852|8.45911|Friedhof Grävenwiesbach|
+F|50.39058|8.42960|Friedhof Mönstadt|
+M|50.30074|8.50705|Rewe|Mo-Sa 07:00-22:00; PH off
+M|50.30304|8.56902|Käsehaus|Mo-Fr 09:00 - 18:30, Sa 08:00 - 13:00
+M|50.30326|8.56754|REWE|Mo-Sa 07:00-21:30
+M|50.30391|8.51703|EDEKA Kauffmann|Mo-Sa 07:00-20:00
+M|50.30543|8.51292|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.30650|8.51194|Lidl|Mo-Sa 07:00-21:00
+M|50.31610|8.42047||
+M|50.32906|8.52519|Penny|
+M|50.33340|8.53097|NUR-Markt|Mo-Fr 08:00-19:30; Sa 08:00-18:30
+M|50.33374|8.53232|Lidl|Mo-Sa 07:00-21:00
+M|50.33393|8.52943|ALDI Süd|Mo-Sa 08:00-20:00
+M|50.33419|8.53222|EDEKA Reckelkamm|Mo-Sa 08:00-21:00
+M|50.33728|8.53506|Eine-Welt-Laden Usingen|Su 10:30-11:00,12:00-13:00
+M|50.33991|8.53688|PENNY Buchfinkenland|Mo-Sa 07:30-21:00
+M|50.34153|8.53382|REWE|Mo-Sa 07:00-21:30
+M|50.38585|8.45548|Rewe|Mo-Sa 08:00-22:00
+T|50.30098|8.51483||
+T|50.30331|8.56938|Toilette|
+T|50.30503|8.57666||
+T|50.30639|8.42968||
+T|50.31863|8.42968||
+T|50.33090|8.52772||Mo-Sa 11:00-21:30; Su,PH 13:00-21:30
+T|50.33295|8.59092||
+T|50.34419|8.50808||
+T|50.37034|8.56853||
+T|50.38252|8.45731||
+W|50.30414|8.56969|Gusseiserner Brunnen|
+W|50.30926|8.50219||
+W|50.31091|8.42639||
+W|50.33174|8.52975||

@@ -1,0 +1,59 @@
+B|50.30275|8.26081|Schäfer Dein Bäcker|
+B|50.30658|8.25620|Bäckerei Heck|Mo-Fr 06:00-18:30; Sa 06:00-12:30; Su 08:00-11:00
+B|50.30849|8.25587|Bäckerei am Brunnenplatz|
+B|50.33683|8.22351|Bäckerei Heck|
+B|50.33717|8.38259|Die Mühlenbäcker|Mo-Sa 07:00-20:00; Su 07:00-11:00
+B|50.33948|8.25740|Bäckerei Heck|Mo-Sa 06:00-12:00, Mo-Fr 14:00-18:00
+B|50.36711|8.22482|Bäckerei Laux|Mo-Sa 06:00-11:00; Su 08:00-11:00
+B|50.39206|8.33348|Mühlenbäcker|Mo-Sa 07:00-20:00; Su 07:00-11:00
+B|50.39464|8.20368|Die Lohners|
+B|50.39557|8.20098||
+C|50.30107|8.23700|Segafredo|
+C|50.30887|8.25492|Sellinis Café und Eisparadies|Th 18:00-21:30; Fr 09:00-13:30,18:00-21:30; Sa 09:00-17:00; Su 14:00-18:00
+C|50.30904|8.21486|Gnadenthal Pavillon|09:00-18:30
+C|50.31343|8.29423|Klosterstube|Sa 19:00-24:00; Su 14:00-18:00
+C|50.33188|8.34398||
+C|50.33449|8.22541|Pelmo|
+C|50.33657|8.22426|Café Löwenmäulchen|We-Th 14:00-17:30; Fr-Su 09:00-11:30
+C|50.33797|8.34972|Café Vier Jahreszeiten|
+C|50.39397|8.20013|Die Mühlenbäcker|
+F|50.30009|8.27420||
+F|50.30025|8.27614||
+F|50.30052|8.27565||
+F|50.30290|8.32021|Friedhof Dombach|
+F|50.30305|8.39993|Friedhof Riedelbach|
+F|50.30607|8.21023|Friedhof der Jesus-Bruderschaft|
+F|50.30953|8.21665||
+F|50.31042|8.25599|Städtischer Friedhof Erbach|
+F|50.31189|8.29142|Friedhof Schwickershausen|
+F|50.32015|8.24246|Friedhof Oberselters|
+F|50.32689|8.38379|Friedhof Cratzenbach|
+F|50.33764|8.34179||
+F|50.33852|8.34643|Friedhof Hasselbach|
+F|50.34016|8.38142|Friedhof Rod an der Weil|
+F|50.34074|8.21755|Friedhof Niederselters|
+F|50.34123|8.25273|Friedhof Eisenbach|
+F|50.34134|8.25332||
+F|50.36256|8.31860|Friedhof Haintchen|
+F|50.36636|8.26652|Friedhof Münster|
+F|50.36658|8.37912|Friedhof Emmershausen|
+F|50.36718|8.22262|Friedhof Weyer|
+F|50.38135|8.39061|Friedhof Winden|
+F|50.38456|8.31797|Friedhof Wolfenhausen|
+F|50.38657|8.28225|Friedhof Langhecke|
+F|50.39265|8.20033|Friedhof Villmar|
+F|50.39549|8.33653|Friedhof Laubuseschbach|
+F|50.39929|8.37383|Friedhof Langenbach|
+M|50.30044|8.23679|Aral - Bad Camberg Ost|24/7
+M|50.30089|8.23697||
+M|50.30277|8.25919|Rewe|Mo-Sa 07:00-22:00; PH off
+M|50.33398|8.23387|Rewe|
+M|50.33572|8.23162|PENNY Selters|Mo-Sa 07:30-20:00
+M|50.33695|8.38288|REWE Weiß|Mo-Sa 07:00-21:00
+M|50.39212|8.33374|Nahkauf|Mo-Sa 07:00-19:00
+M|50.39416|8.20011|REWE|Mo-Sa 07:00-22:00
+M|50.39418|8.20205|Netto Marken-Discount|Mo-Sa 07:00-22:00
+T|50.30106|8.23714||
+T|50.30116|8.23468||
+T|50.36369|8.31542||
+T|50.38917|8.33554||

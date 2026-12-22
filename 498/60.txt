@@ -1,0 +1,47 @@
+B|49.80090|12.16728|Zetzl|Mo-Th 05:30-13:00; Th 14:00-18:00; Fr 05:30-18:00; Sa 05:30-12:30; Su off
+B|49.80225|12.15537|Biobäckerei Georg Forster (im Supermarkt)|
+B|49.80321|12.15582|Bäckerei Birler|
+B|49.80653|12.15160|Bäckerei Brunner|Mo-Sa 07:00-20:00
+B|49.83523|12.05733|Brunner Bäcker|
+B|49.83626|12.05257|Backhaus Kutzer|
+B|49.84179|12.04802|Stadtbäckerei Schaller|
+B|49.89014|12.19651|Härtl Bäckerei Inh. Katrin Schaumberger|
+C|49.80115|12.15648|Cafe "Baumgärtl"|
+C|49.80166|12.15585|Eiscafe "La Strada"|
+C|49.81613|12.12009|Cafeteria|
+C|49.83664|12.17247|Segafredo|
+C|49.83950|12.04741|Konditorei Cafe Kohr|
+C|49.83983|12.17309|Segafredo|
+C|49.84475|12.11838|Café & Bistro Ortsrichter Stüberl|
+F|49.80308|12.15850|Friedhof Windischeschenbach|
+F|49.80370|12.07690|Friedhof|
+F|49.83300|12.09111|Waldfriedhof|
+F|49.83619|12.15447|Friedhof|
+F|49.84247|12.04629|Friedhof|
+F|49.84508|12.13669|Friedhof|
+F|49.85428|12.10468||
+F|49.88202|12.10893|Friedhof Firedenfels|
+F|49.88528|12.11008|Waldfriedhof|
+F|49.88529|12.11037||
+M|49.80220|12.15541|Georg Forster|
+M|49.80647|12.15167|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|49.81988|12.14549|Schweinmühle|Mo off; Apr-Sep: Tu-Su,PH 08:00-12:00,14:00-18:00; Oct-Mar: Tu-Su,PH 08:00-09:00; PH +1 day Tu off
+M|49.83106|12.10050|Dorfladen Krummennaab|Mo,We,Fr,Sa 07:00-12:30,14:30-18:00; Tu,Th 07:00-12:30
+M|49.83245|12.06390|Rewe|Mo-Sa 06:00-20:00; We 06:00-18:00
+M|49.83516|12.05746|EDEKA|
+M|49.83538|12.05411|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.83544|12.05913|BERMAS-Shop|09:00-17:00
+M|49.84170|12.04804|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|49.88276|12.10575|Dorfladen "Zimmerhütte"|Mo-Th, Sa 07:00-12:00, Mo, We, Th 14:00-18:00, Fr 07:00-18:00
+T|49.80073|12.15646|öffentliche Toiletten (im Rathaus)|
+T|49.80277|12.15945|Öffentliche Toilette am Friedhof|
+T|49.80291|12.15570||
+T|49.81624|12.12006||
+T|49.83649|12.17246||
+T|49.83814|12.04759||
+T|49.83997|12.17310||
+T|49.88108|12.10225||
+W|49.81738|12.17401||
+W|49.81900|12.06854||
+W|49.82280|12.19484|Fischerbrunnen|
+W|49.84079|12.18974||

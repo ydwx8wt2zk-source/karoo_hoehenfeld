@@ -1,0 +1,30 @@
+B|52.82249|8.98699|Kaffeehaus Orlamünde|
+B|52.82729|8.98967|Baalk Backbord|Mo-Sa 07:00-19:00; Su 07:30-10:30
+B|52.82835|8.98999|Bäckerei Kornau|Mo-Tu,Th-Sa 06:00-12:30;Mo-Tu,Th-Fr 14:00-18:00; PH closed
+B|52.87316|8.86769|Landbäckerei Niemeyer|Mo-Fr 06:30-20:00; Sa 06:30-16:00; Su 08:00-11:00
+B|52.87962|8.87318|Bäckerei Wilhelm|Mo-Sa 05:30-12:00; Th,Fr 14:30-17:00; Su,PH off
+C|52.80792|8.89969|Cafe Forellenhof|
+C|52.82249|8.98700|Vilser Kaffeehus|Mo, Tu off; We-Su 14:00-18:00
+C|52.82277|8.98702|Bäckerei und Café Orlamünde|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-17:00
+C|52.82397|8.98629|Eiscafé da Angelo|We off; Th-Tu 10:00-22:00
+C|52.82772|8.98938|Mia Cookies|Tu-Th,Su 09:00-20:00; Fr,Sa 09:00-22:00; Mo off
+C|52.83018|8.86478|Hofcafé Pankalla|Th 09:00-12:00; Fr-Su 09:00-12:00,14:00-18:00
+F|52.81971|8.98643||
+F|52.83600|8.83197||
+F|52.87865|8.87606|Friedhof Heiligenfelde|
+M|52.82157|8.98413|Mandalin|
+M|52.82700|8.98966|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|52.82829|8.99061|Bioladen am Bahnhof|Mo-Th 09:00-12:30,14:30-18:00; Fr 09:00-18:00; Sa 09:00-13:00
+M|52.82902|8.99478|Rewe|Mo-Sa 07:00-22:00
+M|52.82935|8.99085|Aldi|Mo-Sa 07:00-21:00
+M|52.83920|8.83041|Dorfladen Bothe|
+M|52.84062|8.84198|EMMAS|Tu 09:00-11:00; Th 15:00-18:00
+M|52.84774|8.94431|Aufderheide|
+M|52.87325|8.86755|Edeka Stellmann|Mo-Sa 06:30-20:00; PH off
+M|52.87766|8.86529||Mo-We 06:00-21:00; Th 08:00-18:00; Fr 06:00-21:00; Sa 07:00-21:00; Su 08:00-18:00
+M|52.88417|8.84300||
+T|52.81800|8.98743||
+T|52.82652|8.99517||
+T|52.82758|8.98977||Mo-Fr 09:00-12:00; Tu,Th 14:00-17:00; May 01-Oct 03: Sa 13:00-16:00; Su,PH 10:00-16:00
+T|52.82794|8.81227||
+W|52.82653|8.99496||

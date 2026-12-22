@@ -1,0 +1,5 @@
+C|53.72936|10.82339|Café Grenzstein|Mo-Fr 12:00-16:00; Sa, Su 12:00-18:00
+F|53.72958|10.82544|Friedhof Schlagsdorf|
+F|53.74144|10.98606||
+F|53.76443|10.93952||
+M|53.75918|10.93955|Edeka Frischemarkt Friedberg|Mo-Fr 08:00-18:00; Sa 08:00-13:00

@@ -1,0 +1,21 @@
+B|53.31477|7.91974|Josephines Confiserie|
+B|53.35977|7.98274|Bäckerei Fröllje|Mo-Fr 05:30-18:00; Sa 05:30-12:00; Su 08:00-11:00
+B|53.38679|7.95205|Bäckerei Schuirmann|Mo-Fr 07:00-18:30; Sa 07:00-13:00; Su off
+C|53.32890|7.82722|Lüttje Café am Hahnenmoor|Sa,Su 14:00-18:00
+C|53.35797|7.92896|Landcafe Astederfeld|Mo-Su 14:00-18:00
+C|53.35907|7.98176|Café Meinen's|Su[1] 13:00+
+C|53.39115|7.93200|Café Rutteler Mühle|Mo off; Tu-Fr 14:00-18:00; Sa 12:00-18:00; Su,PH 10:00-18:00
+F|53.31117|7.92748|Friedhof Halsbek|
+F|53.32522|7.83190|Friedhof Stapel|
+F|53.33594|7.95580|Friedhof Bredehorn|
+F|53.33621|7.85266|Friedhof Stapelermoor|
+F|53.35188|7.80018||
+F|53.39163|7.82992|Friedhof Bentstreek|
+F|53.39231|7.95331||
+M|53.31621|7.92381|Naschwerk 24/7|24/7
+M|53.38672|7.95228|nah und gut Neuenburg|
+M|53.38964|7.95698|Score-SB-Station Neuenburg|
+T|53.30301|7.95172||
+T|53.37158|7.91545||
+T|53.38769|7.95031||
+T|53.38836|7.94928||

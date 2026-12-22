@@ -1,0 +1,99 @@
+B|50.70398|4.61601|Patachoux|Mo-Sa 07:00-18:00; Su,PH 07:00-17:00
+B|50.70473|4.65119|L'Atelier de Séraphine|
+B|50.71606|4.78694|La Magie du Pain|We-Sa 06:30-18:00; Su 06:30-17:00
+B|50.71617|4.60946|Le Pain Quotidien|
+B|50.71677|4.61558|Les Tartes de Françoise|
+B|50.71705|4.60691|Le Pain d'Antan|
+B|50.71765|4.62278|Le Pain d'Antan|
+B|50.72332|4.62320|Maison Demaret|Mo-Fr 07:00-18:00; Sa 07:00-17:00; Su 07:00-14:00
+B|50.73518|4.65034|Boulangerie Laurent Dumont|Mo-Sa 06:30-18:30; Tu off; Su 06:30-13:00
+B|50.73724|4.70076|L'Atelier du Pain|
+B|50.74711|4.61609|Lanaux|
+B|50.76666|4.79558|Paintintin|
+B|50.78236|4.71534|Maison Dufour|Mo-Sa 06:00-19:00; Su 06:00-13:00
+B|50.78419|4.67817|Graines de vie|
+C|50.71488|4.61043|Seventeen|Tu-Sa 09:00-17:00; Su 10:00-17:00
+C|50.71508|4.65839|Tchoupy ice cream|
+C|50.71588|4.61037|Chez Monsieur Moustache|We-Su 10:00-18:00
+C|50.71617|4.60883|H & V|
+C|50.71674|4.61030|Carette|Mo-Tu 12:00-18:00; We 10:00-18:00; Th-Fr 12:00-18:00; Sa 10:00-18:00
+C|50.71688|4.61010|L'Escale|
+C|50.71692|4.61003|Le Namurois|Mo-Sa 08:00-19:00
+C|50.72043|4.62004|LARA Hockey - Club House|
+C|50.73869|4.69580|Le Sphinx|
+C|50.75154|4.69639|La Terrasse|Mo,Th 11:30-14:30,17:00-24:00; Tu 17:00-24:00; We 12:00-14:30,17:00-24:00; Fr 11:30-14:30,17:00-01:00, Sa 12:00-14:30,17:00-01:00, Su 10:30-14:30,17:00-24:00
+C|50.75325|4.66691|Café de l'Abeille|
+C|50.77486|4.61132|Hof Ter Vaeren|
+C|50.77792|4.71659|Delica'Tess|
+C|50.77880|4.71728|La Bomba|
+C|50.77944|4.74389|Café Demaret|
+C|50.78216|4.68946|Belle Vue|
+F|50.70223|4.68991|Ancien cimetière de Bonlez|
+F|50.70239|4.73940||
+F|50.70241|4.69095|Nouveau cimetière de Bonlez|
+F|50.70549|4.73598||
+F|50.70899|4.78434||
+F|50.70927|4.78413|Cimetière de Roux-Miroir|
+F|50.71627|4.66261||
+F|50.71701|4.62634|Cimetière de Wavre|
+F|50.72800|4.70749||
+F|50.72830|4.76460||
+F|50.73025|4.66502||
+F|50.73151|4.74385||
+F|50.73545|4.69403|Cimetière de Grez-Doiceau|
+F|50.74759|4.67485|Nouveau cimetière d'Archennes|
+F|50.75132|4.67133|Ancien cimetière d'Archennes|
+F|50.75238|4.61507||
+F|50.75672|4.71343||
+F|50.76190|4.69451||
+F|50.76393|4.78924||
+F|50.77048|4.60269||
+F|50.77184|4.65140||
+F|50.77220|4.74267|Nouveau cimetière de Nodebais|
+F|50.77306|4.73344|Ancien cimetière de Nodebais|
+F|50.77824|4.74708||
+F|50.77985|4.68078|Nouveau cimetière de Nethen|
+F|50.78063|4.77328||
+F|50.78404|4.67461|Ancien cimetière de Nethen|
+F|50.78703|4.71542||
+F|50.78710|4.61044||
+F|50.78730|4.63403||
+F|50.78816|4.77406||
+M|50.70055|4.67024||
+M|50.70455|4.65456|Carrefour Market (Mestdagh)|
+M|50.70469|4.65013|La Biosphère|Mo 13:00-19:00; Tu-Su 08:30-19:00
+M|50.70759|4.60110|Moulin de Bierges|
+M|50.71081|4.61593|Bonjour|Mo-Fr 06:00-22:00; Sa 07:00-22:00; PH,Su 07:30-22:00
+M|50.71155|4.61343|Le Baobab - alimentation africaine|
+M|50.71225|4.60310|Carrefour|
+M|50.71261|4.61184|L'abondance|
+M|50.71361|4.60969|Supermarché asiatique Mandarin|
+M|50.71403|4.61038|Esso Shop|
+M|50.71432|4.61492|La Bottega|
+M|50.71459|4.60899|Macavrac|We-Sa 10:30-18:30; Tu 13:30-18:30; Su 10:00-13:00
+M|50.71518|4.60974|Żabka|
+M|50.71526|4.60769|Moon Mini Market|
+M|50.71563|4.60907|Carrefour Express|
+M|50.71637|4.61714|Intermarché|Mo-Su 08:00-19:30
+M|50.71701|4.61900|Delhaize|Mo-Su 08:00-20:00
+M|50.71718|4.62247|Carrefour Express|Mo-Fr 06:00-21:00; Sa 07:00-20:00; PH,Su 08:00-20:00
+M|50.71739|4.61040|Magasin du monde-Oxfam|
+M|50.71746|4.61651|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.71750|4.61456|Kiosque|Mo-Fr 08:00-18:00; Sa 09:00-16:00
+M|50.71788|4.61162|Le Jardin d'Eden|Mo-Sa 09:00-16:15
+M|50.72006|4.62314|Extra|
+M|50.72289|4.62640|Ekivrac Wavre|
+M|50.73605|4.65307|Bi'OK|Tu-Sa 09:00-19:00; Mo 13:00-19:00; Su 09:00-13:00
+M|50.73820|4.65762|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.73881|4.69362||
+M|50.74049|4.69028|Comarché|Mo-Sa 08:00-20:00; Su 08:00-18:00
+M|50.74301|4.67812|Proxy Delhaize|
+M|50.78118|4.71350|Intermarché|Mo 08:00-13:00; Tu 13:00-20:00; We-Su 08:00-20:00
+M|50.78129|4.71469|Lidl|
+M|50.78147|4.77627|Spar|
+M|50.78750|4.62377|Benoit & Veerle|Mo-We 08:30-18:30; Fr 07:00-18:30; Sa 07:00-16:00; Su 07:00-12:00; Th off
+T|50.71623|4.60557||
+T|50.71623|4.60813||
+T|50.79858|4.66613||
+T|50.79876|4.66657||
+W|50.79460|4.66254|Hertebron|

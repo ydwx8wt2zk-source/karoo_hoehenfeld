@@ -1,0 +1,68 @@
+B|50.31172|7.80080|Schäfer|Mo-Sa 06:00-19:00, Su 08:00-11:30
+B|50.35122|7.89596|Martin Spieß|
+B|50.35465|7.89883|Mühlenbäckerei Fetter|
+B|50.37234|7.99445|Bäckerei Huth|Mo-Fr 07:00-17:00; Sa 07:00-14:00
+B|50.37301|7.84841|Bäckerei Schink|
+C|50.31661|7.84989|Eisdiele Obernhof|Mo-Su 12:00-18:30
+C|50.34555|7.96765||
+C|50.34686|7.96790|Kaffeehaus Stellwerk|Sa,Su 10:00-18:00; Mo,Fr 10:00-18:00
+C|50.35663|7.89906|Bäckerei Schäfer|
+C|50.36030|7.90194|Cafe am See|
+C|50.39110|7.84635|Heimathaus, Dorfcafé|May-Sep Su,PH 14:00-17:00 "Summer"
+F|50.30286|7.99059|Friedhof Schönborn|
+F|50.30360|7.92291|Friedhof Bremberg|
+F|50.30982|7.87322|Friedhof Seelbach|
+F|50.31024|7.95255|Friedhof Biebrich|
+F|50.31051|7.82195|Jüdischer Friedhof Nassau|
+F|50.31151|7.86291|Denkmalzone Jüdischer Friedhof|
+F|50.31203|7.85144||
+F|50.31612|7.89510||
+F|50.31614|7.97077|Jüdischer Friedhof|
+F|50.31747|7.85409|Friedhof Obernhof|
+F|50.31885|7.91996|Friedhof Gutenacker|
+F|50.31995|7.96369|friedhof Wasenbach|
+F|50.32132|7.84561|Friedhof Weinähr|
+F|50.32184|7.94617|Friedhof Steinsberg|
+F|50.32208|7.88882|Friedhof Dörnberg|
+F|50.33052|7.91634|Friedhof Laurenburg|
+F|50.33101|7.91632||
+F|50.33729|7.83448|Friedhof Winden|
+F|50.34232|7.93870|Friedhof Cramberg|
+F|50.34406|7.91320|Ruhewald Scheidt Lahnhöhe|
+F|50.34469|7.97560|Friedhof Balduinstein|
+F|50.34500|7.89037|Jüdischer Friedhof|
+F|50.34745|7.88141|Friedhof Charlottenberg|
+F|50.34873|7.90095|Friedhof Holzappel|
+F|50.34965|7.93407|Jüdischer Friedhof (Cramberg)|
+F|50.35018|7.92715|Friedhof Geilnau|
+F|50.35216|7.97064|Jüdischer Friedhof Balduinstein|
+F|50.35290|7.99917|Friedhof Birlenbach|
+F|50.35965|7.88866|Friedhof Horhausen|
+F|50.35989|7.94607|Friedhof Langenscheid|
+F|50.36218|7.84565|Friedhof Hübingen|
+F|50.36487|7.99352|Friedhof Fachingen|
+F|50.36762|7.86247|Friedhof Gackenbach|
+F|50.36848|7.98344|Friedhof Altendiez|
+F|50.37090|7.85212|Friedhof Horbach|
+F|50.37697|7.98603|Friedhof Heistenbach|
+F|50.37954|7.92353|Friedhof Hirschberg|
+F|50.38630|7.81149|Friedhof Oberelbert|
+F|50.38644|7.89012|Friedhof Isselbach|
+F|50.38884|7.84676|Friedhof Daubach|
+F|50.39304|7.87972||
+F|50.39586|7.98067|Friedhof Hambach|
+F|50.39771|7.85882|Friedhof Stahlhofen|
+M|50.31157|7.80311|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.34187|7.94143|Dorfladen|
+M|50.35670|7.89882|REWE|May-Oct: Mo-Sa 07:00-22:00; Nov-Apr: Mo-Sa 07:00-21:00
+M|50.37241|7.99422|NORMA|Mo-Sa 07:00-21:00
+M|50.39053|7.81773|Unser Dorfladen|
+T|50.31012|7.85138||
+T|50.31172|7.80046||
+T|50.31942|7.91977||
+T|50.36137|7.90163||
+T|50.39734|7.83224||
+W|50.33097|7.91613||
+W|50.36112|7.99068||
+W|50.36505|7.99384||
+W|50.38591|7.96226||

@@ -1,0 +1,134 @@
+B|53.50311|8.01132|Bäckerei Schultze-Mühlenfeld|
+B|53.51340|8.14385|Willi's Brezelstube|
+B|53.51862|8.11647|Kempe Backshop|
+B|53.51914|8.11658|Stadtbäckerei Siemens|Mo-Fr 06:30-20:00; Sa 06:30-18:00; PH off
+B|53.51959|8.11650|Familienbäckerei Musswessels|Mo-Sa 07:00-18:00; Su 08:00-18:00
+B|53.52026|8.11018|Orient Backhaus|Mo-Sa 09:30-17:00
+B|53.52790|8.12647|Zollenkopp|Mo off; Tu-Fr 06:30-13:00,14:30-18:00; Sa 06:30-12:30; Su off
+B|53.52824|8.10970|Stadtbäckerei Siemens|Mo-Fr 07:00-18:00; Sa 07:00-13:00; PH off
+B|53.52889|8.09258|Bäcker Kempe|
+B|53.52889|8.09662|Stadtbäckerei Siemens|Sa 06:00-12:00; Su 08:00-11:00; Mo-Th 06:00-17:00; Fr 06:00-14:00
+B|53.52938|8.13314|Bäcker Becker|Mo-Sa 08:00-18:00
+B|53.53191|8.06688|Berlinerscheune|We-Su 12:00-16:00; PH 12:00-16:00
+B|53.53480|8.10681|Familienbäckerei Musswessels|Mo-Sa 07:00-19:00, Su,PH off
+B|53.55452|8.09489|Stadtbäckerei Siemens|Mo-Fr 06:00-17:00; Sa 06:00-12:00; Su 08:00-11:00
+B|53.57056|8.09296|Familienbäckerei Musswessels|Mo-Sa 07:00-22:00
+B|53.57418|8.09126|Stadtbäckerei Siemens|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-11:00
+B|53.57483|8.09198|Becker|Mo-Sa 06:00-17:00; Su 08:00-17:00
+B|53.58806|8.10194|Bäckerei Winter, Laib und Seele|Mo off; Tu-Fr 06:00-13:00; Sa 06:00-12:00; Su 07:00-11:00
+C|53.50122|8.01312|Cafe Mittendrin|Tu 14:00-17:00
+C|53.50393|8.01326|Eiscafé Venezia|Mo-Su 11:00-19:00
+C|53.50798|8.09369|Strandcafe Fährhaus|
+C|53.51233|8.13788|Südstrand Waffel|
+C|53.51257|8.13950|Suutsche|Tu-Su 12:00-18:00
+C|53.51294|8.14289|Teehäuschen|
+C|53.51300|8.01248|Marienstübchen|Sa-Su,PH 14:00-18:00
+C|53.51304|8.14076|Museumscafé|Apr-Oct: Mo-Su,PH 10:00-18:00; Nov-Mar: Mo-Su,PH 10:00-17:00
+C|53.51316|8.14316|Kaffeehaus am Südstrand|Mo-Su 09:00-18:00
+C|53.51317|8.11615|Pastisserie Frenchie|Th-Su 12:00-18:00
+C|53.51418|8.11519|Kush's Café und Bar|Tu,We,Th 17:00-23:00; Fr,Sa 17:00-01:00; Mo,Su off
+C|53.51540|8.11523|Kempe Haven Cafe|Mo-Sa 06:30-18:00; Su 07:30-18:00
+C|53.51699|8.11049|Freiblock|Tu-We 12:00-22:00, Th-Sa 12:00-00:00; Su 12:00-22:00
+C|53.51773|8.12284|Eiscafe Venicia|Mo-Su,PH 10:00-20:00
+C|53.51854|8.11780|Café Domani|
+C|53.51984|8.11400|Gelateria Ungaro|
+C|53.51998|8.11361|Café Gröön|Mo-Sa 09:30 - 17:30; Su off
+C|53.52016|8.11332|San Marco|Mo-Sa 10:00-19:30; Su 13:00-19:30
+C|53.52018|8.10755|MORGÆN café|
+C|53.52072|8.11374|Central|
+C|53.52118|8.11109|MONTY's Deli Cafe|Tu-Sa 09:00-13:00
+C|53.52164|8.09892|Cafe Bant|
+C|53.52470|8.10836|Bäckerei Kempe|Mo-Fr 06:30-17:00; Sa 06:30-13:00
+C|53.52538|8.03540|Stadtbäckerei Siemens|Mo-Fr 06:00-18:00; Sa 06:00-12:00; Su 08:00-11:00
+C|53.52577|8.11457||
+C|53.52623|8.12718|Stadtbäckerei Siemens|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:30-13:00
+C|53.52882|8.09262|Kempe|
+C|53.52903|8.11713|Müller & Egerer|Mo-Sa 07:00-19:00; Su 07:00-12:00
+C|53.52954|8.12621|Venezia|Mo-Su 10:00-22:00
+C|53.53550|8.12546|Stadtbäckerei Siemens|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:30-17:00
+C|53.53731|8.08054|Eiscafe am Wiesenhof|
+C|53.54610|8.11893|Müller & Egerer|Mo-Fr 06:30-18:30; Sa 06:30-17:30; Su 07:00-15:00
+C|53.54639|8.01957|Accumer Mühle|Apr-Oct: Su[3] 14:00-17:00
+C|53.55358|8.09566|Eiscafe La Dolce Vita|Tu-Su 11:00-20:00
+C|53.56109|8.10949|Stadtbäckerei Siemens|Mo-Tu 06:00-17:00; Sa 06:00-12:00; Su 08:00-11:00
+C|53.57398|8.08751|kv eiscafé|11:00-19:00
+C|53.57682|8.11106|Müller & Egerer|Mo-Sa 08:00-20:00
+C|53.58616|8.10308|Bäckerei Siemens|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:30-13:00
+C|53.58621|8.10299|Siemens|Mo-Fr 06:00-17:00; Sa 06:00-13:00; Su 07:30-17:00
+C|53.58662|8.10255|Eiscafe Stella Di Mare|Fr-Su 12:00+
+F|53.50219|8.01208||
+F|53.50274|8.01574||
+F|53.51340|8.11330|Alter Deichfriedhof|
+F|53.52831|8.13572|Heppenser Friedhof|
+F|53.52941|8.08746|Heilig Land|
+F|53.52978|8.13793|Friedhof Heppens|
+F|53.53173|8.09041|Neuender Kirchhof|
+F|53.54036|8.07512|Friedhof Aldenburg|
+F|53.54108|8.11737|Friedhof Friedenstraße|
+F|53.54644|8.10240|Ehren-Friedhof|
+F|53.56269|8.04057||
+F|53.59316|8.04558|Sengwarder Friedhof|
+M|53.50313|8.01110|EDEKA|Mo-Sa 08:00-20:00
+M|53.50341|8.01193|Aldi|Mo-Sa 07:00-20:00; Su off
+M|53.50427|8.01161|Lidl|Mo-Sa 07:00-21:00
+M|53.51557|8.11528|nah & gut Gruner|Mo-Sa 07:00-20:00; Su, PH off
+M|53.51576|8.10144|ALDI Nord|Mo-Sa 07:00-21:00; PH off
+M|53.51695|8.10159|Netto Marken-Discount|Mo-Sa 07:00-22:00; PH off
+M|53.51887|8.11649|Reformhaus Ebken|Mo-Fr 09:30-20:00, Sa 09:30-18:00; PH off
+M|53.51903|8.11598|Combi|Mo-Sa 07:00-21:00; PH off
+M|53.51996|8.10118|Beirut|
+M|53.52014|8.10519|City-Hafen-Markt|Mo-Fr 08:30-19:00; Sa 08:30-18:00; Su off
+M|53.52022|8.10852|Khtari Lebensmittel|
+M|53.52088|8.10049|Netto Marken-Discount|Mo-Sa 07:00-22:00; Su,PH off
+M|53.52143|8.11106|Thalassophil - unverpackt|Mo-Fr 10:00-18:00; Sa 10:00-16:00
+M|53.52229|8.11170|De Dor - Magazin Romanesc|Mo-Fr 09:30-14:00, 16:30-19:00; Sa 09:30-13:00
+M|53.52295|8.08537|Zimmermann|Mo-Fr 09:00-19:00, Sa 09:00-18:00; PH off
+M|53.52299|8.09048|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|53.52307|8.10798||Tu-Fr 10:00-17:30; Sa 10:00-14:00; PH off
+M|53.52456|8.11213|Balkan-Shop|Mo-Fr 11:00-13:00, 15:30-19:00; Sa 10:00-19:00; Su,PH off
+M|53.52484|8.09245|Baladna - islamische Lebensmittel|
+M|53.52693|8.06536|Aral|24/7
+M|53.52774|8.06407|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|53.52786|8.09832|Mix Markt|Mo-Fr 09:00-19:00; Sa 09:00-17:00; Su,PH off
+M|53.52793|8.10719|Lidl|Mo-Sa 07:00-21:00; PH off
+M|53.52825|8.09895|Aldi|Mo-Sa 07:00-20:00; Su,PH off
+M|53.52871|8.11718|Rewe|Mo-Fr 07:00-24:00; Sa 07:00-23:30; PH off
+M|53.52892|8.09196|Combi|Mo-Sa 08:00-21:00; Su,PH off
+M|53.52895|8.09388|denn's Biomarkt|Mo-Sa 08:00-20:00; PH off
+M|53.52910|8.06940|Aldi|Mo-Sa 07:00-21:00; PH off
+M|53.52917|8.13365|Netto Marken-Discount|Mo-Sa 07:00-22:00; Su,PH off
+M|53.52923|8.12616|Jasmin|Mo-Sa 09:00-20:00
+M|53.52944|8.13338|Supermarkt EDEKA|Mo-Sa 07:00-20:00
+M|53.52954|8.06912|Lidl|Mo-Sa 07:00-21:00; PH off
+M|53.53415|8.12628|Combi|Mo-Sa 08:00-21:00; PH off
+M|53.53523|8.10682|Kaufland|Mo-Sa 07:00-22:00; PH off
+M|53.53570|8.12550|Aldi Nord|Mo-Sa 07:00-20:00; Su,PH off
+M|53.53682|8.08063|Nah und Gut|Mo-Sa 08:00-20:00; Su,PH off
+M|53.54587|8.11931|Lidl|Mo-Sa 07:00-21:00; PH off
+M|53.54957|8.08165|Combi|Mo-Sa 08:00-21:00; PH off
+M|53.55545|8.09504|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|53.56298|8.04347|Doerploden|Mo-Fr 06:00-12:00, 15:00-18:00; Sa 07:00-12:00, 14:00-17:00; Su,PH 08:00-10:00, 14:00-17:00
+M|53.57055|8.09257|Rewe|Mo-Sa 07:00-22:00; PH off
+M|53.57339|8.08298|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|53.57351|8.08093|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|53.57397|8.08474|Aldi Nord|Mo-Sa 07:00-21:00; PH off
+M|53.57673|8.11046|Marktkauf|Mo-Sa 08:00-21:00; PH off
+M|53.57870|8.11187|ALDI Nord|Mo-Sa 07:00-20:00; Su,PH off
+M|53.59138|8.04637|Dorfladen "Zur Mühle"|Mo-Fr 09:00-12:00,15:20-18:00, Sa 06:00-12:00, Su 08:00-12:00
+T|53.50257|8.01270||Mo-Su 06:00-20:00
+T|53.50303|8.01364||
+T|53.50554|8.09786||
+T|53.51185|8.00191||
+T|53.51234|8.13787||
+T|53.51273|8.14032||Mo-Su 08:00-18:00
+T|53.51277|8.14054||Mo-Su 08:00-18:00
+T|53.51342|8.14321||
+T|53.51490|8.14817||
+T|53.51971|8.11116||
+T|53.52838|8.11518||
+T|53.53505|8.09712||
+T|53.53848|8.07638||
+T|53.53904|8.11884||
+T|53.54205|8.10821||
+T|53.54330|8.10973||Tu-Su 09:00-17:30; Mo off
+T|53.58442|8.13780||

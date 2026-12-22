@@ -1,0 +1,31 @@
+B|53.10800|9.15076|Igel-Bäckerei Holste|Mo-Fr 05:30-18:00; Sa 06:00-13:00; Su 07:00-11:00
+B|53.11357|9.14179|Wümmebäckerei|
+B|53.11617|9.05453|SAM Urban Baker|Mo-Fr 06:00-18:00; Sa 06:30-17:00; Su 07:30-13:00
+B|53.19437|9.09298|Wümme Bäcker|
+B|53.19476|9.09402|Bäckerei Benstein|Mo-Fr 06:30-12:30, 14:30-18:30; Sa 06:30-12:30; Su 08:00-10:00
+C|53.10854|9.14255|Zum durstigen Otter|Tu-Fr 09:30-17:00; Sa,Su 10:00-17:00
+C|53.11087|9.14175|SAM urban baker|
+C|53.11371|9.07730|Cafe im Rilke-Haus|
+C|53.11688|9.05911|Haus Berkelmann|
+C|53.12553|9.06314|Café Lindenlaub|
+C|53.16913|9.18420|Eschels Hoff|Mo-Fr 14:00-18:00; Sa 14:00-19:00
+C|53.19622|9.09710|Milchkontor Wilstedt|Apr-Sep We-Fr 14:00-18:00; Apr-Sep Sa,Su,PH 12:00-18:00; Mar,Oct-Nov,Dec-Feb Th 16:00-18:00; Mar,Oct-Nov Su 14:00-17:30; Dec-Feb We,Fr,Su off; Dec-Feb Sa 10:00-12:30; Dec 24-Jan 01 off
+F|53.11804|9.04647|Friedhof Fischerhude|
+F|53.12099|9.13847|Friedhof Ottersberg|
+F|53.12443|9.06294|Friedhof Quelkhorn|
+F|53.12937|9.14896|Jüdischer Friedhof Otterstedt|
+F|53.13663|9.14823|Friedhof Otterstedt|
+F|53.16259|9.10913|Friedhof Buchholz|
+F|53.17423|9.11676|Friedhof Dipshorn|
+F|53.18578|9.16401||
+F|53.19525|9.09124|Friedhof Wilstedt|
+M|53.10882|9.14941|Bio Emma|Mo-Sa 08:00-19:00
+M|53.10981|9.14359|REWE|Mo-Sa 07:00-22:00; PH off
+M|53.11092|9.14115|ALECO|Mo-Sa 08:00-20:00; PH off
+M|53.11383|9.14177|Netto Marken-Discount|Mo-Sa 07:00-22:00; PH off
+M|53.11488|9.14195|ALDI Nord|Mo-Sa 07:00-20:00; PH off
+M|53.13140|9.07615|GutKauf|
+M|53.14035|9.14695|Bergstedt|Mo-Fr 06:30-13:00,14:30-18:30; Sa 07:00-13:00; Su 08:00-10:00
+M|53.19452|9.09302|nah und gut Borgfeldt|Mo-Fr 07:00-12:30; 14:30-18:00; Sa 07:30-12:30
+T|53.11548|9.05703||
+T|53.13375|9.16123||

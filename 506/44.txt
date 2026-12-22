@@ -1,0 +1,59 @@
+B|50.62669|8.82177|Bäckerei Dickel|Mo-Fr 06:00-18:00; Sa 06:01-12:00
+B|50.66808|8.99086|Bäckerei Halbig|Tu-Sa 05:00-12:00
+B|50.67516|8.86319|Dickel Oberhessische Bauernbrotbäckerei|
+B|50.67824|8.82267|Garrecht|
+B|50.67913|8.84795|Bäcker Müller|Mo-Sa 07:00-20:00; Su 08:00-11:00
+C|50.62273|8.89785|Segafredo|
+C|50.62378|8.89526|Segafredo|
+C|50.67673|8.86294|Gemütlich Stub|
+C|50.67728|8.82465|Eiscafé Angermann|off
+F|50.61282|8.98518|Friedhof Lehnheim|
+F|50.61734|8.90793|Friedhof Reinhardshain|
+F|50.61817|8.96978|Friedhof Stangenrod|
+F|50.61890|8.85183|Friedhof Bersrod|
+F|50.62043|8.93572|Friedhof Beltershain|
+F|50.63074|8.82453|Friedhof Beuern|
+F|50.63428|8.93905|Friedhof Lumda|
+F|50.63641|8.97614|Friedhof Atzenhain|
+F|50.64939|8.89121|Friedhof Geilshausen|
+F|50.65593|8.81882|Friedhof Climbach|
+F|50.65675|8.84704|Friedhof Allertshausen|
+F|50.65914|8.89470|Friedhof Odenhausen|
+F|50.66254|8.96213|Friedhof Weitershain|
+F|50.66454|8.98904|Friedhof Bernsfeld|
+F|50.67026|8.87659|Friedhof Kesselbach|
+F|50.67227|8.86251|Friedhof Londorf|
+F|50.67985|8.82815|Friedhof Allendorf|
+F|50.68713|8.90867|Friedhof Rüddingshausen|
+F|50.68876|8.83687|Friedhof Nordeck|
+F|50.69358|8.84131|Jüdischer Friedhof|
+F|50.69383|8.99689|Friedhof Büßfeld|08:00-18:00
+F|50.69587|8.83016|Friedhof Winnen|
+F|50.69619|8.90194|Friedhof Wermertshausen|
+F|50.69662|8.96730|Friedhof Schadenbach|
+M|50.62244|8.89558|shell|Mo-Su,PH 00:00-24:00
+M|50.62386|8.89525||
+M|50.64605|8.89573|Mein Markt|
+M|50.67483|8.81043|Edeka|Mo-Sa 07:00-20:00
+M|50.67919|8.84886|Aldi|Mo-Sa 07:00-20:00
+M|50.67923|8.84758|Rewe|Mo-Sa 07:00-22:00; PH off
+T|50.61907|8.97037||
+T|50.62228|8.89505||
+T|50.62289|8.89775||
+T|50.62358|8.89526||
+T|50.63949|8.96578||
+T|50.64065|8.96356||24/7
+T|50.65654|8.84704||
+T|50.67039|8.87709||
+W|50.61261|8.98546||
+W|50.61885|8.85143||
+W|50.63031|8.82440||
+W|50.63067|8.82480||
+W|50.63091|8.82402||
+W|50.63451|8.93922||
+W|50.63618|8.97616||
+W|50.65924|8.89467||
+W|50.65928|8.89436||
+W|50.66252|8.96159||
+W|50.67005|8.87608||
+W|50.67158|8.86271||

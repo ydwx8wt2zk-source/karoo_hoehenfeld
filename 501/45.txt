@@ -1,0 +1,128 @@
+B|50.10255|9.10331|Huzur Bäckerei|Mo-Sa 05:00-20:30; Su,PH off
+B|50.13903|9.02352|pappert|Mo-Sa 07:00-20:00, Su 07:00-12:00
+B|50.13956|9.16097|Bäcker Kunzmann|
+B|50.13975|9.02649|Schöpf und Sohn|Mo-Fr 06:00-12:30,14:30-18:00; Sa 06:00-12:30
+B|50.14008|9.11069|Freigerichter Backstube|Tu-Fr 05:30-13:00,14:30-18:00; Sa 05:30-12:00
+B|50.14144|9.11434|Pappert|Mo-Fr 07:00-18:00; Sa 07:00-17:00; Su 07:00-17:00; PH 07:00-17:00
+B|50.14701|9.10853|Pappert|Mo-Sa 07:00-19:00
+B|50.14944|9.02747|Pappert|
+B|50.15057|9.02873|Bäckerei Naumann|Mo-Sa 07:00-20:00
+B|50.15460|9.14266|Bäckerei Kiefer|Mo-Sa 05:00-11:00
+B|50.16226|9.09481||
+B|50.17016|9.12471|Bäcker Lavin|Mo,Sa 06:00-12:30; Tu-Fr 06:00-12:30,14:30-18:00
+B|50.17409|9.04478|Pappert|
+B|50.17571|9.04468|Eifler|Mo-Fr 06:00-18:30; Sa 06:00-18:00; Su 07:00-18:00
+B|50.17862|9.04388|Bäckerei und Cafe Philippi|Mo 05:30-13:00; Tu-Sa 05:30-18:00; Su 07:00-17:00
+B|50.18196|9.13676|Pappert|
+B|50.18199|9.03483|Bäckerei Moos|Mo-Fr 06:30-19:00; Sa 06:30-17:30; Su 06:30-17:00
+B|50.18316|9.03365|Pappert|Mo-Sa 07:00-20:00; Su,PH 07:00-12:00
+B|50.18440|9.14351|Hänsel's Backstube|Mo-Th 05:00-13:00,14:30-18:00; We,Sa 05:00-13:00; Fr 05:00-18:00; PH off
+B|50.18684|9.15082|Alex backt's|Tu-Sa 05:00-13:00; Su 07:00-12:00,14:00-17:00; Mo off
+B|50.18815|9.19735|Alex backt's 2|Tu-Fr 06:30-12:30,14:30-18:00; Sa 06:30-13:00; Su 08:00-11:00
+B|50.18909|9.18460|Pappert|Mo-Fr 06:00-19:00, Sa 06:00-18:00, Su 07:00-17:00
+B|50.18917|9.18078|Naumann|
+B|50.19550|9.19797|Pappert|Mo-Sa 08:00-20:00
+B|50.19627|9.19163|Naumann|Mo-Fr 06:00-16:45; Sa 07:00-12:00
+B|50.19704|9.18766|Pappert|Mo-Fr 06:00-19:00; Sa 06:00-17:00; Su 07:00-12:00
+B|50.19855|9.11043|Philippi‘s Backstube|Mo-Fr 05:30-12:00,14:00-17:00; Sa 05:30-12:30; Su 07:00-11:00
+C|50.12731|9.13945|Eiscafé Neuses|
+C|50.13626|9.07891|Dicke Tanne|Tu,Th,Su 13:30+
+C|50.14057|9.11561|Cortina Eiscafé|Tu-Su 09:00-18:00
+C|50.14161|9.11295|Cafehaus|Su 14:00-18:00; We 09:30-13:30; Tu,Th-Sa 09:30-13:30,15:00-18:00
+C|50.14271|9.01802|Brunos Eismanufaktur|
+C|50.14482|9.02009|Eis Café Venezia|
+C|50.14847|9.02242|Landhof Schmidt|
+C|50.14957|9.08706|Edelweißhütte Gondsroth|Apr-Nov: Su,PH 10:30-18:00
+C|50.16276|9.09526|Eiscafé|Tu-Su 11:00-20:00
+C|50.17570|9.04458|Eifler|Mo-Fr 06:00-18:30; Sa 06:00-18:00; Su 07:00-18:00
+C|50.17594|9.04099|Eiscafe GIOIA|
+C|50.17598|9.04070|Das Café Hüftgold|Mo-Su 08:30-17:00
+C|50.17848|9.10994|Aldo's Eisparadies|
+C|50.18197|9.03477|Cafe Topolino|
+C|50.18209|9.03224|Eiscafe Costa|
+C|50.18261|9.03222|Café Mikado|
+C|50.18700|9.15166|La Strada|
+C|50.19488|9.05510|Café Waldhof|
+C|50.19705|9.18955|Café Merlin|Fr,Sa 09:00+; Su-Th 09:00-01:00
+C|50.19785|9.18868|Ceyz bar|
+C|50.19790|9.19116|Walters|
+C|50.19951|9.19077|La Piazza Eiscafé|
+F|50.10823|9.10294||
+F|50.11826|9.11297||
+F|50.12386|9.14025|Friedhof Neuses|
+F|50.13684|9.11513|Friedhof Somborn|
+F|50.13750|9.15966|Friedhof Horbach|
+F|50.13819|9.06530|Friedhof Oberrodenbach|
+F|50.14371|9.13927|Friedhof Altenmittlau|
+F|50.14778|9.02780|Friedhof Niederrodenbach|
+F|50.14964|9.19450||
+F|50.15165|9.04070|Tierfriedhof Waldruhe|
+F|50.15217|9.09997|Friedhof Gondsroth|
+F|50.15663|9.14473||
+F|50.15683|9.14581|Friedhof Bernbach|
+F|50.16263|9.18041|Friedhof Lützelhausen|
+F|50.16454|9.12953|Jüdische Friedhof Niedermittlau|
+F|50.16805|9.08953|Friedhof Neuenhaßlau|
+F|50.16808|9.19260|Friedhof Großenhausen|
+F|50.16916|9.12892|Friedhof Niedermittlau|
+F|50.17203|9.16013|FriedWald Gelnhausen|
+F|50.17498|9.04680|Alter Friedhof|
+F|50.17714|9.15581|Waldfriedhof Hailer|
+F|50.18004|9.03483|Jüdischer Friedhof Langenselbold|
+F|50.18368|9.13860|Friedhof Meerholz|
+F|50.18660|9.15895|Alter Friedhof|
+F|50.18702|9.19464|Alter Friedhof|
+F|50.18857|9.02456|Friedhof Rödelberg|
+F|50.19045|9.02543|Ruhehain Rödelberg|
+F|50.19955|9.18892|Jüdischer Friedhof Gelnhausen|
+M|50.10228|9.10332|Um's Eck|
+M|50.13799|9.16472|Yobsti|24/7
+M|50.13896|9.02369|Edeka|Mo-Sa 07:00-21:00; Su,PH off
+M|50.13930|9.05509|Yobsti|24/7
+M|50.14038|9.12343|Kellerladen|
+M|50.14183|9.11576|Norma|closed; 2020 Jan 01 - 2026 Dec 31 Mo-Sa 07:00-21:00
+M|50.14209|9.11481|REWE Herröder|Mo-Sa 06:30-21:00
+M|50.14556|9.01528|Nahkauf|Mo-Fr 07:00-19:00; Sa 07:00-15:00
+M|50.14632|9.02159|Eine Welt Laden|
+M|50.14703|9.10816|Edeka|Mo-Sa 07:00-21:00
+M|50.14778|9.10781|ALDI Süd|Mo-Sa 07:00-20:00
+M|50.14938|9.02720|Norma|Mo-Sa 07:00-21:00
+M|50.14938|9.14179|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.14966|9.11047|Lidl|Mo-Sa 07:00-21:00
+M|50.15049|9.02856|REWE Center|Mo-Sa 07:00-22:00
+M|50.15078|9.02908|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.16294|9.07924|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.17137|9.11970|Yobsti|Mo-Su 06:00-22:00
+M|50.17154|9.12285|CF-Ital Market|
+M|50.17302|9.04488|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.17408|9.04466|PENNY|Mo-Sa 07:30-20:00; PH off
+M|50.17514|9.04378|REWE|Mo-Sa 07:00-22:00
+M|50.17994|9.02820|EDEKA|Mo-Sa 07:00-21:00; Su,PH off
+M|50.18006|9.02095|Shell|
+M|50.18194|9.03543|Lidl|Mo-Sa 07:00-21:00
+M|50.18211|9.13675|NORMA|Mo-Sa 07:00-21:00
+M|50.18230|9.13489|EDEKA Lauber|Mo-Sa 07:00-20:00
+M|50.18319|9.03374|REWE|Mo-Sa 06:00-22:00; Su,PH off
+M|50.18666|9.16225|Aral|Mo-Fr 06:00-22:00; Sa 07:00-22:00; Su 08:00-21:00
+M|50.18755|9.18509|Mix Markt|Mo-Sa 09:00-20:00
+M|50.18771|9.15532|Dorfladen Hailer|
+M|50.18798|9.15626|Schreibwaren Galle|Mo-Fr 10:00-13:00, 14:30-18:00; Sa 10:00-13:00
+M|50.18846|9.18583||24/7
+M|50.18907|9.18024|Kaufland|Mo-Sa 07:00-22:00; Su,PH off
+M|50.19537|9.19824|E-Center Habig|Mo-Th 07:00-21:00; Fr,Sa 07:00-22:00; PH off
+M|50.19591|9.19522|Niba|Mo-Fr 08:30-19:30; Sa 09:00-20:00
+M|50.19619|9.18650|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.19642|9.19289|Union Market|
+M|50.19835|9.19037|Afghan Supermarkt|Mo-Sa 09:00-21:00
+M|50.19964|9.19126|Yobsti|Mo-Su 05:00-00:00
+T|50.10377|9.10462||
+T|50.11808|9.11349||
+T|50.13633|9.07884||
+T|50.13804|9.16514||24/7 off "nur bei Veranstaltungen auf dem Festplatz geöffnet"
+T|50.18886|9.18076||
+T|50.19678|9.18974||24/7
+T|50.19828|9.00391||24/7
+T|50.19886|9.00583||
+T|50.19969|9.19403||24/7
+T|50.19997|9.19509||
+W|50.12197|9.19994||

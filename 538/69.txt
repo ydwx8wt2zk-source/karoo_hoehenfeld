@@ -1,0 +1,23 @@
+B|53.86836|13.99009|Langhoffs Backstube|Mo-Fr 07:00-17:00; Sa 06:45-12:00
+B|53.87306|13.92022|Bäckerei & Konditorei Haß|Mo-Sa 06:00-18:00; PH closed
+B|53.87504|13.91779|Stadtbäckerei Kühl|Mo-Sa 06:00-18:00; Su 07:00-18:00
+C|53.84317|13.86564|Piratencafe "Zum faulen Paule"|
+C|53.86799|13.99161|Café Schloss Stolpe|Sa-Su 13:00-16:00
+C|53.86843|13.99028|Feinbäckerei und Sommerkaffee|Mo-Fr 07:00-17:00; Sa 06:45-12:00
+C|53.87262|13.91747|Muschestübchen|Mo 13:00-17:00
+C|53.87306|13.92027|Altstadtcafé|Mo-Sa 06:00-18:00; PH closed
+C|53.87322|13.91909|Roseneck|Th-Tu 12:00-14:00,17:00-20:00
+C|53.87691|13.92278|Alter Hof Usedom|
+F|53.80176|13.80645|Friedhof Rosenhagen|
+F|53.84444|13.87131|Friedhof Mönchow|
+F|53.85319|13.95761||
+F|53.87008|13.98509||
+F|53.87256|13.93556||
+F|53.87833|13.93778||
+M|53.87534|13.91907|Aldi|Mo-Sa 07:00-20:00; Su,PH 11:30-18:30
+M|53.87683|13.92359|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+T|53.84246|13.84924||
+T|53.84448|13.85908||
+T|53.86792|13.99150||
+T|53.87346|13.91800||24/7
+W|53.84304|13.86492||

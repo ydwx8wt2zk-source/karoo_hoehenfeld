@@ -1,0 +1,126 @@
+B|50.80067|12.70511|Bäckerei Müller|Tu-Fr 05:00-18:00; Sa 05:00-11:00
+B|50.80103|12.72203|Bäckerei Wetzig|Tu-Fr 07:00-15:00; Sa 06:00-10:00
+B|50.80171|12.71780|Bäckerei Scheer|
+B|50.80829|12.75222|Bäckerei Polster|Th-Fr 06:00-17:00; Sa 06:00-11:30; Su-We closed
+B|50.81229|12.79297|Schäfer's|Mo-Fr 06:00-18:00; Sa 06:00-12:00; Su 07:00-10:30
+B|50.83321|12.70799|Bäckerei Schleif|
+B|50.83611|12.76649|Giersch|
+B|50.83767|12.66348|Bäckerei Wolfgang Schleif|
+B|50.84115|12.68865|Bäckerei Vogel - Filiale Falken|Tu-Fr 06:30-17:00; Sa 06:30-11:00; Mo,Su,PH off
+B|50.85076|12.73016|Bäckerei Vogel|Mo-Fr 06:00-18:00; Sa 06:00-11:30
+B|50.85202|12.78772|Bäckerei Weigand|
+B|50.85236|12.77514|Meyer|
+B|50.85298|12.77636||
+B|50.85551|12.78501|Sternenbäck|
+B|50.85715|12.75716|Bäckerei Hahn|
+B|50.85856|12.77131|Schäfer's|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-10:30
+B|50.85878|12.76263|Schäfer's|Mo-Fr 07:00-18:00; Sa 07:00-12:00
+B|50.85924|12.75334|Bäckerei Kempt|Tu-Fr 05:30-17:00; Sa 06:00-11:00; Mo,Su,PH off
+B|50.85939|12.76188|Bäckerei Käferstein|
+B|50.85941|12.75627|Konditorei Hörnig|Tu-Fr 08:00-17:30; Sa 09:00-12:00; Su 13:30-16:00; Mo off
+B|50.86458|12.73891|Käferstein|
+B|50.86629|12.75193|Vogel|Tu-Fr 06:30-17:00; Sa 06:30-17:00
+B|50.86697|12.77404|Bäckerei Schaarschmidt|Tu-Fr 05:00-18:00; Sa 05:00-11:00; Mo,Su,PH off
+B|50.87046|12.61060|Bäckerei Förster|Mo-Sa 07:00-20:00; Su,PH off
+B|50.87223|12.70766|Bäckerei Vogel|Tu-Fr 05:00-18:00; Sa 05:00-11:30; Mo,Su,PH off
+B|50.87419|12.60284|Bäckerei Reim|Tu-Fr 07:00-17:00; Sa 07:00-10:00
+B|50.88242|12.73871|Vogel|Tu,Th 06:30-12:00; Fr 06:30-15:00; Sa 06:30-11:00
+B|50.88693|12.79925|Bäckerei Lehmann|Mo-Sa 05:15-17:00; Su,PH 13:00-17:00
+B|50.89467|12.79665|Bäckerei Kirchbäck|Mo-Fr 06:00-18:00; Sa 06:00-11:00; Su,PH off
+B|50.89788|12.66531|Landbäckerei Dietze|
+C|50.80219|12.70641|Eiscafe Fantasie|
+C|50.80241|12.70816|Bella Ciao|
+C|50.80683|12.74976|Berries - Cold & Sweet|Mo-Fr 13:00-18:00; Sa-Su 11:00-18:00
+C|50.80857|12.75891|Kaffeefee Sachsen|
+C|50.83559|12.65738|Café-Garten|Th-Su,Mo 14:00-18:00
+C|50.85413|12.78293|Bäckerei Bienenstock|off
+C|50.85508|12.61179|Glänzelmühle|Fr-Su,PH 11:00-17:00
+C|50.85752|12.76683|Café Käthe|Mo-Fr 14:00-18:00
+C|50.85870|12.76086|Gelato Italiano|Mo-Fr 09:00-19:00; PH,Sa,Su 13:00-19:00
+C|50.85880|12.76169|Meyer's Cafe|Su 14:00-18:00; Sa 14:00-24:00; We,Th 12:00-21:00; Fr 12:00-24:00; Tu 12:00-18:00
+C|50.86090|12.66905|HofCafe|
+C|50.86865|12.61031|Biergarten am Schwanenteich|
+C|50.87159|12.61116|Keramikwerkstatt Tauscher Waldenburg|Mo off; Tu-Sa 10:00-16:00; Su 13:00-17:00
+C|50.87413|12.74892|Eiscafe Hoppe|We-Su 13:00-17:00
+C|50.87440|12.60152|Da Papu|
+C|50.87463|12.60320||
+C|50.87466|12.60316|Kleinodd|Mo,Th 10:00-14:00; Tu,Fr,Su 14:00-17:30; Tu,We,Sa off
+C|50.87513|12.60595|Sweet Sophie|Th 13:00-18:00; Fr 11:00-18:00; Sa 11:00-19:00; Su 09:00-19:00
+F|50.80271|12.67356|Sowjetischer Ehrenfriedhof|
+F|50.80349|12.70184|St. Christophori|
+F|50.80841|12.64002|Friedhof kuhschnappel|
+F|50.81160|12.79446|Friedhof Grüna|
+F|50.81480|12.74464||
+F|50.81530|12.61421|Friedhof Lobsdorf|
+F|50.81538|12.74397||
+F|50.83061|12.63102|Friedhof Grumbach|
+F|50.83363|12.70621|Friedhof Langenberg|
+F|50.83643|12.76457|Friedhof Pleißa|
+F|50.83730|12.67570|Waldfriedhof Schönburger Land|
+F|50.84037|12.68365|Friedhof Falken|
+F|50.84568|12.63875|Friedhof Callenberg|
+F|50.84775|12.71816|Friedhof Rußdorf|
+F|50.84889|12.77275|Friedhof Limbach|
+F|50.84962|12.77275||
+F|50.85272|12.79405||
+F|50.85741|12.60893|Friedhof Am Park|
+F|50.86137|12.66093|Friedhof Langenchursdorf|
+F|50.86463|12.61237|Friedhof Waldenburg|
+F|50.86557|12.74923|Friedhof Oberfrohna|
+F|50.87201|12.69261|Friedhof Bräunsdorf|
+F|50.88084|12.74223||
+F|50.88320|12.74077|Neuer Johannisfriedhof|
+F|50.88374|12.63437||
+F|50.88993|12.68181||
+F|50.89831|12.71999||
+M|50.80000|12.70842|Stadtpassage|
+M|50.80022|12.72744|Kaufland|Mo-Sa 07:00-22:00; Su,PH off
+M|50.80330|12.73187|Lidl|Mo-Sa 07:00-20:00; Su,PH off
+M|50.80422|12.73078|Aldi|Mo-Sa 07:00-21:00; Su,PH off
+M|50.80728|12.75011|NORMA|Mo-Sa 08:00-20:00; Su,PH off
+M|50.80963|12.77202|PENNY|Mo-Sa 07:00-20:00
+M|50.81025|12.78692|Edeka Simmel|Mo-Sa 07:00-20:00
+M|50.81112|12.77986|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.81233|12.79787|Drogerie Falk|Th 14:30-18:00
+M|50.81844|12.65977|Meisel's Shop am See|Mo-Su 08:00-13:00; Sep-Apr off
+M|50.84084|12.69119|Lebensmittelmarkt Falken|Mo-Fr 08:00-12:00,14:00-18:00; Sa 08:00-12:00; Su,PH off
+M|50.85302|12.77667|Netto Marken-Discount|Mo-Sa 07:00-20:00;Su,PH off
+M|50.85311|12.73644|Mascher Lebensmittel|
+M|50.85443|12.77786|Lidl|Mo-Sa 07:00-21:00
+M|50.85556|12.78445|Kaufland|Mo-Sa 07:00-22:00
+M|50.85601|12.74366|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.85656|12.77329|MiniMarket|
+M|50.85706|12.76393|Norma|Mo-Sa 07:00-20:00
+M|50.85811|12.75758|Simmel|Mo-Sa 07:00-20:00; Su,PH off
+M|50.85869|12.76066|Trinks|
+M|50.86099|12.76836|PENNY|Mo-Sa 07:00-20:00; Su,PH off
+M|50.86270|12.76084|Netto|Mo-Sa 08:00-20:00
+M|50.86342|12.75753|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.86468|12.73878|diska|Mo-Sa 07:00-20:00
+M|50.86886|12.75093|Aldi Nord|Mo-Sa 07:00-20:00
+M|50.87061|12.61040|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|50.87070|12.69309|Minilädchen Claus|
+M|50.87444|12.60317|Frischemarkt Gutsche|
+M|50.88537|12.66279|MarmeLädchen|Mo,Tu 09:00-12:00,14:00-16:00; Th,Fr 09:00-12:00,14:00-18:00; PH off
+M|50.88649|12.79800|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.88809|12.79558|Penny|Mo-Sa 07:00-20:00
+T|50.82011|12.65924||
+T|50.82141|12.76557||
+T|50.82206|12.65703||
+T|50.82417|12.65584||
+T|50.82466|12.62858||
+T|50.83657|12.67765||
+T|50.85234|12.75142|Toilette / WC|
+T|50.85502|12.61209||
+T|50.85749|12.76731|öffentliche Toilette|
+T|50.85840|12.75644||
+T|50.85960|12.75959||
+T|50.86073|12.76057||
+T|50.86433|12.73958||
+T|50.87145|12.76377||
+T|50.87550|12.60373||
+T|50.88595|12.79458||Mo-Su 07:00-21:00
+T|50.88802|12.74912||24/7
+T|50.88898|12.75099||24/7
+W|50.85284|12.75053||
+W|50.85401|12.75296||

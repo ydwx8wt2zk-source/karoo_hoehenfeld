@@ -1,0 +1,61 @@
+B|51.00311|7.97715|Bäckerei Hesse Littfeld|Mo-Fr 06:30-12:00,14:00-18:00; Sa 06:00-12:00; Su 08:00-11:00
+B|51.01899|7.83924|Sondermann-Brot|
+B|51.02782|7.84464|Bäckerei Zinke|
+B|51.02862|7.84442|Junge|
+B|51.02865|7.84591|Bäckerei Hesse Paul|
+B|51.02947|7.84363|Hesse Bäckerei|
+B|51.02951|7.84928|Bäckerei Hesse|
+B|51.02959|7.85047|Bäckerei Sangermann|
+B|51.02967|7.84433|Junge|
+B|51.02987|7.84319|Konditorei Lüning|
+B|51.03151|7.84562|Bäckerei Sangermann|
+B|51.03977|7.81086|Sondermann Brot|Mo-Sa 06:00-12:00; Su 08:00-11:00
+B|51.05167|7.86002|Bäckerei Sangermann|
+B|51.07650|7.94925|Bäckerei Sangermann|
+C|51.02718|7.84539|Café con Leche|
+C|51.02902|7.84798|Eis Cafe Da Bepo|
+C|51.02933|7.85015|Eiscafé Roma - Olper Pavillon -|
+C|51.02968|7.84519|Krämerei am Markt|
+C|51.02998|7.84523|Da Marco - Frozen Joghurteis|Mo-Su 11:00-18:00
+C|51.03016|7.84453|Bortolot|
+C|51.03226|7.83945|Biggemio|Tu-Fr 13:00-18:30; Sa,Su 11:00-19:30
+C|51.03437|7.83844|Cafe Extrablatt|Mo-Sa 08:30-24:00; Su,PH 09:30-24:00
+C|51.07112|7.84110|Minigolf|
+C|51.07125|7.84253|Café am See|
+C|51.07648|7.94861|Sangermann|
+C|51.07995|7.81602|Hoek|
+F|51.00071|7.83063||
+F|51.00316|7.96915|Friedhof Littfeld|
+F|51.00444|7.88874||
+F|51.00848|7.91781|Friedhof Altenkleusheim|
+F|51.01560|7.97959|Jüdischer Friedhof|
+F|51.02211|7.91457||24/7
+F|51.02845|7.84982|Soldatenfriedhof|
+F|51.03597|7.85534|Kommunalfriedhof Olpe|
+F|51.03808|7.98138||
+F|51.03822|7.85370|Kommunalfriedhof Olpe|
+F|51.04082|7.92007||
+F|51.04278|7.99814||
+F|51.04853|7.86443||
+F|51.06143|7.81819||
+F|51.06577|7.88286|Friedhof zu Neger|
+F|51.06772|7.83741|Sondern|
+F|51.07780|7.95555||
+M|51.02146|7.84280|Aldi|Mo-Sa 07:00-21:00
+M|51.02377|7.84326|Dornseifers Frischemarkt|Mo-Sa 07:00-20:00
+M|51.02746|7.84316|Biomarkt Olpe|Mo-Fr 09:00-18:00; Sa 09:00-13:00
+M|51.02764|7.84376|Damaskus Markt|
+M|51.02873|7.83939|Lidl|
+M|51.02897|7.85078|Kaufland|Mo-Sa 07:00-22:00
+M|51.02969|7.85253|Inter Markt|
+M|51.03001|7.85731|Hasat Markt|Mo-Sa 08:00-20:00
+M|51.03005|7.85464|Dornseifers Frischemarkt|Mo-Sa 07:00-21:00
+M|51.03075|7.84607|Onkels Späti|Mo-Th 10:00-20:00; Fr-Sa 10:00-24:00; Su off
+M|51.03575|7.85625|Aldi Nord|Mo-Sa 07:00-20:00
+M|51.03756|7.86012|Lidl|
+T|51.00859|7.98616||
+T|51.02843|7.84220||
+T|51.02899|7.84501||Mo-Su 09:00-19:00
+T|51.06716|7.84082||Sa, Su
+T|51.07339|7.84215||
+W|51.02870|7.84460||

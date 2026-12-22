@@ -1,0 +1,18 @@
+C|52.61684|14.07294|Biohof Ihlow|Fr-Su 10:00-19:00; Nov-Apr off
+C|52.62991|14.01160|Schwarzer Storch|"Das Café ist geöffnet wenn eine Veranstaltung in der Scheune oder auf dem Hof ist. Keine regelmäßigen Öffnungszeit. Jeden Monat geänderte Öffnungszeiten."
+C|52.67646|14.15853|Cham.Café|We-Su 11:00-18:00
+F|52.60811|14.03759||
+F|52.61984|14.07270||
+F|52.62515|14.00873||
+F|52.63171|14.11761||
+F|52.65825|14.16732||
+F|52.66391|14.10487||
+F|52.67693|14.15823||
+F|52.67926|14.14544||
+F|52.67931|14.14550|Deutscher Soldatenfriedhof|
+F|52.68312|14.00676|Harnekop|
+F|52.68326|14.04468|Friedhof Frankenfelde|
+F|52.68780|14.09908||
+F|52.69251|14.15938||
+F|52.69894|14.08312||
+M|52.60769|14.11180|Dorfladen|Tu-Fr 08:00-17:00; Sa 08:00-13:00; Su,PH off

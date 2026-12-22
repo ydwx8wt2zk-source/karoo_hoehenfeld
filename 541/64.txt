@@ -1,0 +1,13 @@
+C|54.11937|12.99413|Jazz-Café, Skulpturensammlung, Honigproduktion|
+C|54.18668|12.87685||
+C|54.18698|12.87814|Zentrale|
+C|54.19113|12.87497|Peti´s Eiscafe "Am See"|
+F|54.10467|12.83466||
+F|54.11608|12.97093|Friedhof Quitzin|
+F|54.11919|12.91477||
+F|54.13854|12.96653|Friedhof Rolofshagen|
+F|54.14063|12.80106||
+F|54.15984|12.80616||
+F|54.16013|12.89824|Friedhof Wolfsdorf|
+F|54.18098|12.88078||
+F|54.18835|12.93221|Ruheforst Rügen/Abtshagen|

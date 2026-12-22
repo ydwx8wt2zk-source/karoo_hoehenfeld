@@ -1,0 +1,60 @@
+B|50.00645|7.67341|Steigerwald|Mo-Fr 05:30-18:00; Sa 06:00-12:00; Su 14:00-16:00
+B|50.00877|7.67357|Bäckerei Steigerwald|Mo-Fr 05:00-18:00; Sa 05:00-12:30; Su 07:30-10:00
+B|50.05803|7.76838|Backhaus Lüning|Mo-Fr 06:30-17:00; Sa 06:30-12:30; Su 08:00-11:00
+B|50.08816|7.76190|Backhaus Laquai|Mo-Sa 06:30-12:00; Su 07:30-10:30
+C|50.00898|7.67279|Eiscafé Paradies|
+C|50.05960|7.76815|Italia 76 Eiscafé|
+C|50.06010|7.76759|Cafe Burg Stahleck|
+C|50.06147|7.76838|Internetcafe|
+C|50.07359|7.75808|Hofcafé Oldach|Sa-Su 14:00-18:00
+F|50.00646|7.69797||
+F|50.00763|7.69305|Alter Friedhof Dichtelbach|
+F|50.00932|7.67838|Alter Friedhof Rheinböllen 1870-1904|
+F|50.01129|7.62608||
+F|50.01150|7.66967||
+F|50.01867|7.67880|Jüdischer Friedhof Rheinböllen|
+F|50.02110|7.78116|Friedhof Oberheimbach|
+F|50.02328|7.67924||
+F|50.02878|7.77752|Friedhof Oberdiebach|
+F|50.03097|7.76751|Friedhof Manubach|
+F|50.03496|7.63102||
+F|50.03871|7.77201|Friedhof Winzberg|
+F|50.04046|7.78810||
+F|50.04551|7.78210|Friedhof Bacharach|
+F|50.04592|7.77250||
+F|50.04889|7.76757||
+F|50.04937|7.61084||
+F|50.04945|7.60210|Friedhof|
+F|50.05380|7.78673|Friedhof Lorchhausen|
+F|50.05538|7.75383|Friedhof Stadtteil Bacharach-Steeg|
+F|50.05687|7.71052|Friedhof Breitscheid|
+F|50.07255|7.70088|Friedhof Perscheid|
+F|50.07590|7.75389||
+F|50.07598|7.60665||
+F|50.07752|7.63572|Friedhof Wiebelsheim|
+F|50.08064|7.74204||
+F|50.08730|7.72542||
+F|50.09353|7.75471|Friedhof Kaub|
+M|50.00019|7.67568|Wasgau|Mo-Sa 08:00-21:00
+M|50.00095|7.67583|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.00869|7.67278|Norma|Mo-Sa 07:00-20:00
+M|50.05311|7.74480||
+M|50.05348|7.77091|Ginsberg Großhandel|
+M|50.06107|7.76841|Tomi´s Supermarkt|Mo-Sa 08:00-12:30,14:00-18:00;PH off
+M|50.08750|7.76293|Tante Marion|
+M|50.09956|7.74033|ALDI Süd|Mo-Sa 08:00-20:00
+T|50.03374|7.66283||
+T|50.03597|7.76456||
+T|50.03624|7.64451||
+T|50.03670|7.64670||
+T|50.04484|7.79710||
+T|50.04710|7.77159||
+T|50.05974|7.76979||Apr-Oct: Mo-Su 08:30-18:30
+T|50.08379|7.76835||
+T|50.08605|7.76463||
+T|50.08693|7.76431||
+W|50.03775|7.79380||
+W|50.05054|7.76589||
+W|50.05073|7.76653||
+W|50.05117|7.74050||
+W|50.06448|7.67872|Wasserhaus Perscheid|

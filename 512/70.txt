@@ -1,0 +1,54 @@
+B|51.20874|14.00098|Bäckerei Ziller|Mo-Fr 06:00-17:00; Sa 06:00-10:30
+B|51.21693|14.18776|Landbäckerei Roman Bulang|
+B|51.22212|14.12857|Bäckerei Bernd|Mo-Fr 05:30-17:00; Sa 05:30-10:00; Su 07:00-10:00
+B|51.22469|14.06034|Bäcker|
+B|51.23322|14.19441|Bäckerei Vacek|Mo-Fr 06:00-18:00, Sa 06:00-10:00
+B|51.23502|14.04212|Feinbäckerei Förster|
+B|51.23511|14.19437||
+B|51.24509|14.01787|Sybille Schäfer-Janetz Bäckerei und Konditorei|
+B|51.26976|14.09516|Garten|Mo 08:00-13:00, Tu-Fr 07:00-18:00, Sa 07:00-11:00; PH off
+B|51.27110|14.09856|Bäckerei Florian Gärtner|
+B|51.27643|14.10045|Schau-Bäckerei & Café Kahre|Tu-Fr 06:00-17:00; Sa 06:00-10:00
+B|51.27817|14.10118|Bäckerei Selnack|Mo-Fr 06:00-17:30; Sa 06:00-11:00; Su 06:00-10:00,14:00-17:00
+B|51.28329|14.12040|Bäckerei Martin|
+B|51.28578|14.10889|Emil Reimann|
+B|51.28611|14.09479|Sternenbäck|
+B|51.28701|14.10822|Bäckerei Uwe Berndt|Mo-Fr 07:00-18:30; Sa 07:00-14:00
+C|51.23132|14.04896|Eiscafé & Pension Livorno im Goldnen Band|We-Su 14:00-18:00
+C|51.26972|14.09468|Eiscafé Emilia|Tu-Fr 11:00-17:30; Mo off; Su,PH 14:00-17:30
+C|51.27091|14.09390|Café Klostertor|Mo-Fr 10:00-18:00; Sa 14:00-18:00; Su,PH 13:00-18:00
+C|51.27180|14.09372|Marcos Angelladen|Mo-Fr 09:00-12:00,13:00-18:00, Sa 09:00-12:00; PH off
+F|51.21751|14.18959||
+F|51.21777|14.13433|Friedhof Elstra|
+F|51.22643|14.05872||
+F|51.23630|14.13307|Friedhof Prietitz|
+F|51.23816|14.03670||
+F|51.26289|14.15847||
+F|51.26803|14.09506|Hauptfriedhof|Mar-Oct 07:00-20:00; Nov-Feb 08:00-16:00
+F|51.27046|14.10864||
+F|51.27128|14.08814|Sankt-Just-Friedhof|
+F|51.27788|14.04038|Gräflicher Friedhof Brauna|
+M|51.22396|14.13100|Netto|Mo-Sa 07:00-20:00
+M|51.22488|14.04373|SB Halle|Mo-Fr 09:00-18:00; Sa 08:00-12:00
+M|51.22546|14.04384|Nahkauf|Mo-Fr 07:00-19:00; Sa 07:00-16:00
+M|51.23328|14.19236|Sanitätshaus|
+M|51.23520|14.19427|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su, PH off
+M|51.26462|14.15654|Wobchod Einkaufsladen|Tu-Fr 07:30-10:00,15:00-18:00; Sa 07:00-10:00; Mo off
+M|51.26887|14.11245|Kaufland|Mo-Sa 07:00-22:00; PH off
+M|51.26963|14.09523|Mini Markt|Mo-Fr 09:00-18:00; Sa 09:00-12:00; Su,PH off
+M|51.27248|14.10619|Lidl|Mo-Sa 07:00-20:00; PH off
+M|51.27297|14.10771|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|51.27571|14.10425|Aldi|Mo-Sa 07:00-20:00
+M|51.27604|14.10800|Norma|Mo-Sa 08:00-20:00; Su,PH off
+M|51.28586|14.10925|BioMarkt Naturkind|
+M|51.28598|14.10261|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|51.28607|14.10920|EDEKA Center Peltzer|Mo-Sa 07:00-20:00; PH off
+M|51.28647|14.09482|Kaufland|Mo-Sa 07:00-22:00; PH off
+T|51.23254|14.19988||
+T|51.26480|14.16068||
+T|51.27049|14.09626||Mo-Su 06:00-18:00
+T|51.27129|14.09438||Mo-Fr 10:00-18:00; Sa, Su 10:00-13:00, 14:00-18:00
+T|51.27432|14.09307||24/7
+T|51.27834|14.10212||
+T|51.28595|14.09449||"wenn Kaufland geöffnet hat"
+W|51.28728|14.14734||

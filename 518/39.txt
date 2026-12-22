@@ -1,0 +1,24 @@
+B|51.80645|7.94543|Düchting|Mo-Fr 05:45-18:00; Sa 05:45-12:30; Su 08:00-11:00,13:00-16:00
+B|51.82922|7.93705|Laib und Seele|Mo-Fr 06:00-18:30; Sa 06:00-18:00
+B|51.83019|7.94654|Zimmermeier|Mo-Fr 05:30-17:00,Sa 05:30-12:30,Su 07:30-11:00
+B|51.84357|7.82053|Essmann's Backstube|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su,PH 07:00-17:00
+B|51.84459|7.82747|Kiepenkerl|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-12:30,14:00-17:00
+C|51.80989|7.98171|Hofcafe|
+C|51.84369|7.82053|Gelateria Dolce Limone|
+C|51.84388|7.82585|Eis Corazza|
+C|51.86914|7.82502|Woodways - Der kreative Hofladen|Tu,We 10:00-13:00, 15:00-17:30; Th 10:00-13:00; Fr,Sa 10:00-17:00
+F|51.80430|7.93898||
+F|51.82993|7.95461||
+F|51.83155|7.95808|Gedenkstätte jüdischer Friedhof|
+F|51.84394|7.81681|Friedhof Sendenhorst|
+F|51.84465|7.81750|Kriegsgräber|
+F|51.86881|7.91781|Städtischer Friedhof Warendorf-Hoetmar|
+M|51.80812|7.94262|Edeka Kemper|Mo-Sa 08:00-20:00
+M|51.82908|7.93714|K+K|Mo-Sa 07:00-21:00
+M|51.82955|7.94572|Dorfladenbox|24/7
+M|51.84343|7.83413|EDEKA|Mo-Sa 08:00-20:00
+M|51.84357|7.83342|Aldi|Mo-Sa 07:00-21:00; Su,PH off
+M|51.84560|7.83612|Lidl|Mo-Sa 07:00-21:00
+M|51.84846|7.82285|K&K|Mo-Sa 08:00-22:00
+M|51.87148|7.90918|Ihr frischmarkt|Mo-Fr 07:00-18:30; Sa 07:00-14:00
+T|51.84330|7.81636||

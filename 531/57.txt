@@ -1,0 +1,18 @@
+B|53.17608|11.52793|Bioladen Naturbrotbäckerei|Th-Fr 15:00-18:00; Sa 08:00-11:00
+C|53.10763|11.42719||
+F|53.10763|11.42579|Friedhof Seedorf|
+F|53.11546|11.43975|Friedhof Eldenburg|
+F|53.12410|11.43885||
+F|53.12442|11.55928||
+F|53.13545|11.51230|Friedhof Bochin|
+F|53.14971|11.58134||
+F|53.15378|11.58876|Friedhof Mellen|
+F|53.15787|11.54105|Friedhof Steesow|
+F|53.16536|11.44741||
+F|53.17119|11.58315|Friedhof Zapel|
+F|53.17576|11.53091|Friedhof Deibow|
+F|53.18363|11.46098||
+F|53.19089|11.54135|Friedhof Milow|
+F|53.19096|11.43832||
+F|53.19477|11.57387|Friedhof Pröttlin|
+M|53.17599|11.52811|Hofbrauerei, Bioladen und Naturbrotbäckerei Deibow|

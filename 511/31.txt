@@ -1,0 +1,86 @@
+B|51.10210|6.27494|Lütterforst|Mo,Th-Sa 06:30-11:00; Su 07:30-11:00; Tu,We off
+B|51.11465|6.33225|Stinges|
+B|51.13559|6.25171|Bäckerei Esser|
+B|51.13915|6.28268|Stinges|Mo-Fr 07:00-17:00; Sa 07:00-13:00; Su,PH off
+B|51.13976|6.27013|Stinges|Mo-Fr 06:00-18:30; Sa 06:00-16:00
+B|51.13995|6.27538|Die Fleischer-Backstube|
+B|51.14093|6.20962|Kamps|Mo-Sa 06:00-20:00; Su 07:00-11:00
+B|51.14220|6.27816|Hinzen|Mo, Tu, Th, Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-16:00; We off
+B|51.14393|6.28226|Stinges|Mo-Fr 06:00-19:00; Sa 06:00-16:00; Su 07:00-11:00
+B|51.14405|6.28326|Büsch|Mo-Sa 07:00-20:00; Su 07:00-12:00
+B|51.14774|6.36136|Stinges|
+B|51.14858|6.36164|Horsthemke|Mo-Fr 06:00-18:00;Sa 06:00-14:00;Su 07:00-14:00
+B|51.15046|6.36130|Büsch|Mo-Sa 07:00-21:00; Su,PH 07:00-12:00
+B|51.15048|6.35909|Stinges|Mo-Fr 06:30-18:00; Sa 06:30-14:00; Su,PH off
+B|51.17391|6.39259|Stinges|
+B|51.17616|6.24760|Hinzen|Mo,Tu,Sa 06:00-13:00; Th,Fr 06:00-13:00,15:00-18:00; Su 08:00-11:00; We off
+B|51.19797|6.39034|Beines|Sa 05:30-12:30; Su 07:00-11:00; Mo-We 05:30-12:00; Th,Fr 05:30-18:00
+B|51.19937|6.21894|Stinges Niederkrüchten|Mo-Fr 06:00-18:00; Sa 06:00-14:00; Su,PH off
+B|51.19990|6.39585|Stinges|Mo-Fr 07:00-18:30; Sa 07:00-15:00; Su 08:00-11:00
+B|51.19998|6.34971|Pesch|Mo-Fr 06:00-13:00; Sa 06:00-12:30; Su 08:00-11:00
+C|51.11170|6.32857|Café 57|Mo 16:00-21:30; Tu 09:00-21:30; Su,PH 10:00-21:00
+C|51.11766|6.35619|Esser's Plätzchen Café|Mo-Fr 08:00-18:00; Sa 08:00-16:00
+C|51.13174|6.30752|Café Linum|Apr-Oct: Su 14:00-17:00; Mo-Sa off
+C|51.13930|6.28240|Cellino|Mo-Su,PH 12:00-18:00+
+C|51.13972|6.27633|Brunnenbistro|We,Th,Su 17:30-22:00; Fr,Sa 17:30-23:00; Mo,Tu off
+C|51.14016|6.27608|Venloers CoffeeBar|Mo 09:30-14:30; We-Fr 09:30-17:30; Sa-Su 10:00-16:00, PH;Tu off
+C|51.14050|6.27861|BBC Café|Fr,Su-We 09:00-17:00; Sa 09:00-13:30; Th off
+C|51.14129|6.28133|Leonie`s|Mo,We-Fr 11:30-15:00; Tu 10:30-15:00; Su 11:30-16:00; Sa off
+C|51.14168|6.27666|Café Longo - Eis und mehr|
+C|51.14787|6.36128|Café Scarzanella|
+C|51.14796|6.36240|Cafe Herzlich|Tu-Fr 09:00-17:00; Sa 09:00-13:00; Su 10:00-17:00; Mo off
+C|51.14856|6.36193|EisCafé Scarzanella|
+C|51.14969|6.20954|Galerie und Cafe|
+C|51.15269|6.29997|Café am See Holtmühle|Th-Su, PH 09:00-18:00; Mo-We off
+C|51.16994|6.28543|Cellino|Tu-Fr 12:00-19:00; Sa,Su 10:00-19:00; Mo off
+C|51.17131|6.39039|Bistro im Palace St. George|
+C|51.19099|6.25310|Bauerncafe Bolten|We-Fr 14:00-17:00; Sa 13:00-18:00; Su 09:30-18:00
+C|51.19734|6.35152|Heino's Kaffeebud|
+F|51.10157|6.33508|Friedhof Keyenberg|
+F|51.10223|6.24174|Friedhof Gerderhahn|
+F|51.10430|6.27400|Friedhof Schwanenberg|
+F|51.11370|6.33313|Friedhof Rath-Anhoven|
+F|51.11541|6.25136|Friedhof Tüschenbroich|
+F|51.11744|6.35787|Friedhof Buchholz|
+F|51.12127|6.38823|Katholischer Friedhof Wickrathhahn|
+F|51.13550|6.31036|Friedhof Beeck|
+F|51.13744|6.25412|Friedhof Klinkum|
+F|51.14226|6.21475|Friedhof Arsbeck|
+F|51.14412|6.26615|Ehrenfriedhof|
+F|51.14424|6.27809||
+F|51.14462|6.26510|Städtischer Friedhof Wegberg|
+F|51.15206|6.35926|Jüdischer Friedhof Rheindahlen|
+F|51.15207|6.35796|Franz-Nicodem-Park|
+F|51.15680|6.33084|Friedhof Broich-Peel|
+F|51.16159|6.35222|Städtischer Friedhof Rheindahlen|
+F|51.16723|6.31039|Rheindahlen Military Cemetery|
+F|51.17103|6.28560|Friedhof Rickelrath|
+F|51.17249|6.25020|Städtischer Friedhof Merbeck|
+F|51.17921|6.37349|Katholischer Friedhof St. Mariä Heimsuchung Hehn|
+F|51.18233|6.39175|Städtischer Friedhof Holt|
+F|51.18864|6.26182|Friedhof St. Jakobus Lüttelforst|
+F|51.19545|6.35939|Soldatenfriedhof Mönchengladbach-Hardt|
+F|51.19562|6.20373|Friedhof Oberkrüchten|
+F|51.19704|6.22409|Friedhof Niederkrüchten|
+M|51.10281|6.27445|Eine-Welt-Tisch|Tu,Th 10:00-12:00; We 17:00-19:00; Su 10:30-11:30
+M|51.11450|6.33209|Aldi Süd|Mo-Sa 08:00-20:00; Su off
+M|51.11667|6.33063|Shell|
+M|51.13936|6.27146|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su, PH off
+M|51.14045|6.27079|PENNY|Mo-Sa 07:30-21:30
+M|51.14078|6.20970|REWE|Mo-Sa 07:00-21:00
+M|51.14404|6.28375|Edeka|Mo-Sa 07:00-21:00; Su, PH off
+M|51.14462|6.28414|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|51.14508|6.28449|Aldi Süd|Mo-Sa 08:00-20:00
+M|51.14757|6.36110|Kappes und Co Rheindahlen|
+M|51.14777|6.36864|Aldi Süd|Mo-Sa 08:00-20:00
+M|51.15039|6.36130|Edeka|Mo-Sa 07:00-22:00
+M|51.15057|6.35873|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.15131|6.28228|REWE|Mo-Sa 07:00-21:00; Su, PH off
+M|51.15190|6.36297|Lidl|Mo-Sa 07:00-21:00
+M|51.17304|6.39816|Lidl|Mo-Sa 07:00-21:00; Su, PH off
+M|51.17482|6.39079|Edeka E-Center|Mo-Sa 08:00-21:00
+M|51.17556|6.38920|ALDI Süd|Mo-Sa 08:00-20:00
+M|51.18010|6.39395|REWE To Go|24/7
+T|51.15942|6.39738||
+T|51.17674|6.38544||
+T|51.18309|6.39076||

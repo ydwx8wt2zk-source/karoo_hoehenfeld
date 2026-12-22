@@ -1,0 +1,60 @@
+B|50.60049|12.63932|Bäckerei Franke|Mo-Fr 08:00-12:00; Sa 07:30-10:00; Su,PH off
+B|50.60886|12.68842|Stangengrüner Mühlenbäckerei|Mo-Sa 07:00-20:00
+B|50.60887|12.68294|Franke Bäcker|
+B|50.61544|12.71602|Bäckerei Brückner|Mo-Sa 07:00-20:00; Su,PH off
+B|50.61771|12.72994|Stangengrüner Mühlenbäckerei|
+B|50.61996|12.72970|Bäckerei Wiesner|Tu-Fr 06:00-18:00; Sa 06:00-12:00; Mo,Su,PH off
+B|50.62137|12.73314|Bäckerei Friedrich|Mo-Fr 05:00-18:00; Sa 05:00-11:00; Su,PH off
+B|50.63587|12.79428|Bäckerei & Konditorei Roscher|Mo-Th 07:00-19:00; Fr 07:00-20:00; Sa 07:00-19:00; Su,PH off
+B|50.65598|12.76986|Bäckerei Schwarzbach|Tu-Fr 06:00-12:00,12:30-17:30; Sa 06:00-11:00; PH,Mo,Su off
+B|50.65975|12.67028|Bäckerei Kühnert|"Mach Lust und Gesundheitszustand vom Bäckermeister"
+B|50.66072|12.72307|Martina Zierold|
+B|50.66367|12.66651||
+B|50.66768|12.66879|Stangengrüner Mühlenbäckerei|Mo-Sa 07:00-20:00
+B|50.66843|12.60692|Bäckerei & Konditorei Unger|Tu-Fr 06:00-17:00; Sa 06:00-11:00
+B|50.66863|12.61539||
+B|50.69752|12.72471|Konditorei Bauerfeind|
+C|50.60021|12.65836|Eiscafe ReKi|
+C|50.60464|12.63039||
+C|50.61660|12.67004|Clubhaus|
+C|50.62179|12.73171|Café 2019|
+C|50.62251|12.73516|Café-Eis-Bar|
+C|50.66142|12.67104|Café Fleming|
+C|50.66441|12.60486|Kafeestube|We, Th 15:00-18:00
+F|50.60940|12.68136|Friedhof Schlema|
+F|50.61420|12.70724||
+F|50.62120|12.73588|Lößnitzer Stadtfriedhof|
+F|50.63287|12.66579||
+F|50.63835|12.63096||
+F|50.64595|12.75881|Friedhof Affalter|
+F|50.66139|12.66900||
+F|50.66251|12.72219||
+F|50.66436|12.68143|Friedhof Thierfeld|
+F|50.66461|12.60953|Friedhof Wildenfels|
+F|50.67030|12.64870||
+F|50.67482|12.60913||
+F|50.69802|12.71867|Friedhof Neuwürschnitz|
+F|50.69970|12.63771|Waldfriedhof Zwickauer Land|
+M|50.60001|12.62437|Star|
+M|50.60083|12.62493|Aldi|Mo-Sa 07:00-20:00; PH off
+M|50.60506|12.63029|Nahkauf|Mo-Sa 07:00-21:00
+M|50.60556|12.62998|diska|Mo-Sa 07:00-20:00
+M|50.60886|12.68814|Netto Marken-Discount|Mo-Sa 07:00-20:00;Su,PH off
+M|50.61530|12.71574|EDEKA|Mo-Sa 07:00-20:00; Su,PH off
+M|50.61763|12.72969|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|50.62351|12.73459|Stadtladen|Mo-Fr 07:00-17:30; Sa 07:00-11:30; Su,PH off
+M|50.63616|12.79449|Kaufland|Mo-Sa 07:00-20:00; Su,PH off
+M|50.63945|12.62975|Frischemarkt Langenweißbach|Mo-Fr 08:00-18:00, Sa 08:00-11:00
+M|50.66772|12.67024|Penny|Mo-Sa 08:00-20:00
+M|50.66779|12.66881|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.66868|12.61557|Edeka|
+T|50.60042|12.66291||
+T|50.60735|12.65824||
+T|50.61460|12.74248||
+T|50.62046|12.73357||
+T|50.65740|12.66981||
+T|50.66449|12.68167||
+T|50.66770|12.66669||
+T|50.69341|12.72583||
+T|50.69428|12.72483||
+W|50.66494|12.60962||

@@ -1,0 +1,47 @@
+B|49.00298|9.50229|Mildenberger|
+B|49.00319|9.49926|Kaffee Silke|
+B|49.02102|9.45541|Soldner Mühle|
+B|49.07624|9.56010|Bäckerei Kern|Mo-Fr 07:00-19:00, Sa 07:00-16:00
+B|49.08022|9.55765|Bäckerei Kern|Mo-Fr 06:00-18:30, Sa 06:00-13:00, Su 08:00-11:00
+B|49.08335|9.46147|Café Bäckerei Trunk|Mo-Fr 06:00-18:30; Sa 06:00-16:30; Su 07:30-16:30
+C|49.00232|9.50116|Sabines CaféZeit|We,Su 13:00-17:00
+C|49.02990|9.43811|LammZeit Café - Bistro|
+C|49.04210|9.53321|Café Erlacher Höhe|Mo-Fr 12:00-16:30, Mo,Tu,Th,Fr 09:00-11:00
+C|49.04914|9.46979|Klosterhof Großhöchberg|May-Sep 14:00-18:00; Mo-Sa off; PH off
+C|49.08053|9.46176|Bäckerei Kern|Mo-Sa 06:00-18:30; Su,PH 08:00-18:30
+C|49.09005|9.40276|Bistro Stocksbergblick|
+C|49.09242|9.52285|Café Glücksgefühle|Sa, Su 12:00-18:00
+F|49.00449|9.50645|Friedhof Sulzbach an der Murr|
+F|49.03227|9.41272|Friedhof Nassach|
+F|49.03318|9.43689|Friedhof Jux|
+F|49.03678|9.57849|Friedhof Grab|
+F|49.03858|9.44356||
+F|49.04736|9.46490||
+F|49.04994|9.40216|Friedhof Prevorst|
+F|49.05109|9.54229||
+F|49.05669|9.51545||
+F|49.06129|9.50422|Friedhof Neufürstenhütte|
+F|49.06199|9.43023|Friedhof Neulautern|
+F|49.06834|9.45954||
+F|49.06851|9.46052|Friedhof Vorderbüchelberg|
+F|49.07079|9.40924|Friedhof Stocksberg|
+F|49.07800|9.46270|Friedhof Wüstenrot|
+F|49.07855|9.56107|Friedhof Mainhardt|
+F|49.08322|9.49472|Finsterroter Friedhof|
+F|49.09022|9.57932|Friedhof Ziegelbronn|
+F|49.09303|9.51726|Friedhof Ammertsweiler|
+M|49.00240|9.49196|Norma|Mo-Sa 07:00-21:00
+M|49.00383|9.50422|REWE|Mo-Sa 07:00-22:00
+M|49.00526|9.50258|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.03743|9.44601|ORTkauf|24/7
+M|49.05289|9.51435|Tante-M|Mo-Su 05:00-23:00
+M|49.07609|9.56014|PENNY|Mo-Sa 07:30-20:30; Su, PH off
+M|49.07618|9.56468|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.07747|9.56233|Rewe|Mo-Sa 07:00-22:00
+M|49.08385|9.46121|Penny|Mo-Sa 09:00-21:00; Su off
+M|49.08581|9.46306|Rewe|Mo-Sa 09:00-22:00; Su off
+T|49.03725|9.57823||
+T|49.07873|9.46260||"keine genauen Öffnungszeiten; Vornehmlich bei Bestattungen"
+T|49.09044|9.49793||
+W|49.07952|9.47405||
+W|49.08869|9.43444||

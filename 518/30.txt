@@ -1,0 +1,68 @@
+B|51.80089|6.16235|Horsthemke|
+B|51.80111|6.14048|Bäckerei Bolten|Mo-Sa 07:30-18:00
+B|51.80264|6.16841|Horsthemke|Mo-Sa 07:00-19:00
+B|51.85998|6.11812|Brood- en Banketbakkerij Heebing|
+B|51.86015|6.05791|Bakkerij P. Selten|
+C|51.80681|6.07533|Hofcafé Lindenhof|May-Sep: We-Su 11:00-18:00; May-Sep: Mo,Tu off; Oct-Apr: Sa-Su,PH 11:00-18:00; Oct-Apr: Mo-Fr off
+C|51.85137|6.07657|Café im Gärtchen|Th-Mo 00:00-24:00
+C|51.85238|6.10120|Café Taveerne de Bijland|
+C|51.85457|6.15179|Hof Zum Walde|
+C|51.86271|6.00432||
+C|51.86382|6.00573|Waard van Kekerdom|Oct 01-May 01 10:00-20:00
+C|51.86398|6.04741|de Kookdoom|We-Su 11:00-22:00
+C|51.86515|6.05439|IJssalon Clevers|Mar-Sep Mo-Su 10:00-22:00
+C|51.86529|6.17203|Minigolf Hoch-Elten|Apr,May,Jun: Sa,Su 11:00-19:00; We 14:00-19:00; Jul,Aug: Mo-Su 11:00-20:00; Sep,Oct: Sa,Su 11:00-19:00; We 14:00-19:00
+C|51.87230|6.16010|Gelateria La Piazza|"Eisdiele nach Wetter geöffnet. Variable Winterruhe."
+C|51.87337|6.16803|Mühlencafé Elten|We-Su,PH 12:00-09:00
+C|51.89730|6.16608|Segafredo|
+F|51.80184|6.09636||
+F|51.80801|6.16031|Friedhof Kellen|
+F|51.81098|6.05216||
+F|51.81346|6.12818||
+F|51.82138|6.16669|Friedhof Griethausen|
+F|51.82558|6.01932||
+F|51.82979|6.10581||
+F|51.83642|6.11091||
+F|51.84396|6.07874||
+F|51.84968|6.15156||
+F|51.85719|6.04992||
+F|51.85751|6.03846|Drenkelingen Begraafplaats|
+F|51.85888|6.06949||
+F|51.85954|6.12603|Begraafplaats De Hove|
+F|51.86021|6.12171||
+F|51.86098|6.08151|Tolkamer War Cemetery|
+F|51.86134|6.12107|Ned. Herv. Begraafplaats|
+F|51.86138|6.04507||
+F|51.86337|6.00367||
+F|51.86433|6.17212|Friedhof St. Vitus Hoch-Elten|
+F|51.87270|6.16366|Alter Friedhof (u. a. Kriegsgräber)|
+F|51.87407|6.17014|Friedhof Elten|
+F|51.88383|6.10387||
+F|51.88891|6.03780||
+F|51.88965|6.00476||
+F|51.89295|6.04531||
+F|51.89466|6.08096||
+M|51.80036|6.13978||
+M|51.80259|6.16881|Kaufland|Mo-Sa 07:00-22:00
+M|51.81383|6.12150|Frischmarkt Rindern|
+M|51.85650|6.10118|Jumbo|Mo-Sa 08:00-21:00; Su 12:00-18:00
+M|51.85854|6.10850|AVIA Tolkamer|
+M|51.86117|6.12021|PLUS|
+M|51.86209|6.04700|Albert Heijn|
+M|51.86416|6.04703|ALDI|
+M|51.87009|6.15955|NORMA|Mo-Sa 07:00-21:00
+M|51.87012|6.04249|Bunkerstation Heijmen BV|
+M|51.87079|6.14167|De Hut|
+M|51.87351|6.15861|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|51.87371|6.16446|PENNY|Mo-Sa 08:00-22:00
+M|51.88035|6.17385|Kiosk Aral|
+M|51.88958|6.03704|SPAR|Mo-Th 08:00-19:00; Fr 08:00-20:00; Sa 08:00-18:00; Su 13:00-17:00
+M|51.89150|6.00144|SPAR Witjes|Mo-Fr 07:30-19:00; Sa 07:30-18:00; Su 10:00-18:00
+T|51.80232|6.16835||
+T|51.86534|6.17252||
+T|51.87391|6.19534||
+T|51.89725|6.16596||
+W|51.80170|6.09634||
+W|51.80191|6.09676||
+W|51.85033|6.15129||
+W|51.85561|6.16375||

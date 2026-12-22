@@ -1,0 +1,167 @@
+B|51.90718|8.87738|Engel|Mo-Sa 06:30-19:00; Su 07:30-11:00
+B|51.90795|8.87619|Bäckerei Biere|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-11:00
+B|51.91011|8.87560|Wester's Backfuchs|
+B|51.91598|8.90546|Müller|
+B|51.91791|8.88024|Handwerkerhaus, Bäckerei|
+B|51.91893|8.90320|Bäckerei Engel im Markant-Markt|Mo-Sa 06:30-19:00; Su 07:30-11:00
+B|51.92402|8.83956|Karlchens Backstube|Mo-Fr 07:00-20:00; Sa 07:00-20:00; Su 08:00-11:00
+B|51.92451|8.84055|Bio- und Vollkornbäckerei Meffert|Mo-Fr 07:30-18:00; Sa 07:30-13:00
+B|51.92520|8.84751|Biere|
+B|51.93011|8.88331|Bäckerei Karlchen’s Backstube|Mo-Fr 06:00-18:00, Sa 06:00-13:00, Su 08:00-12:00
+B|51.93334|8.87835|Naturkraft|Tu-Fr 08:00-18:00; Sa 07:30-16:00; Mo off
+B|51.93409|8.87887|Café und Bäckerei Engel|Mo-Fr 07:30-18:00; Sa 07:30-17:00; Su 07:30-16:00
+B|51.93444|8.87871|Back-Factory|Mo-Sa 07:00-16:00
+B|51.93447|8.88032|Brotkörbchen|Tu-Fr 09:00-17:30; Sa 09:00-14:00
+B|51.93466|8.87985|Backhaus Nagel|Mo-Fr 07:00-18:00; Sa 07:00-15:00
+B|51.93543|8.88518|Engel|
+B|51.93545|8.87736|Mellies|Mo-Fr 08:00-18:00; Sa 07:30-14:00
+B|51.93572|8.87630|Biere|Sa 07:30-18:00; Mo-Fr 07:30-19:00; Su 08:00-18:00
+B|51.93601|8.88087|Middelberg|Mo-Fr 07:00-19:00; Sa 07:00-18:30
+B|51.93628|8.87434|Heidsiek|Mo-Fr 06:30-18:00; Sa 06:30-17:00; Su 07:30-17:00
+B|51.93630|8.88096|Bäckerei Karlchen’s Backstube|Mo-Sa 07:00-20:00
+B|51.93696|8.85196|Hosselmann|Mo-Sa 07:00-20:00
+B|51.93775|8.88375|Hosselmann|Mo-Sa 07:00-20:00; Su 08:00-11:00
+B|51.93939|8.86680|Bäckerei Engel im Combi-Markt|Mo-Sa 07:00-19:00; Su 07:30-11:00
+B|51.93941|8.87553|Backstation|Mo-Fr 06:00-14:00; Sa,Su,PH off
+B|51.94007|8.87254|Brötchen Schmiede|Mo-Sa 05:30-20:00
+B|51.94114|8.85667|Krome's Backstube|
+B|51.94200|8.87709|Gutes vom Vortrag|Tu-Sa 09:00-17:00
+B|51.94231|8.84268|SB-Bäckerei|
+B|51.94402|8.83994|Hallfeld Andreas Bäckerei|
+B|51.94501|8.87490|Karlchen’s Backstube|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su 07:00-12:00
+B|51.94521|8.83936|Bäckerei Engel|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:30-12:00
+B|51.94932|8.87126|Goeken backen|Mo-Sa 07:00-20:00
+B|51.95100|8.85418|Hensel|
+B|51.95243|8.85632|Bäckerei Karlchen's Backstube|Mo-Sa 07:00-19:00
+B|51.95245|8.88695|Bäckerei Karlchens Backstube|Mo-Sa 07:00-20:00
+B|51.95439|8.81356|Bäckerei Engel im Markant-Markt|
+B|51.98083|8.84775|Bäckerei Wilfried Schlüer|
+B|51.98672|8.81311|SB-Bäckerei|Mo-Fr 05:30-17:00; Sa 05:30-13:00; Su 06:00-11:00; PH unknown
+B|51.98813|8.80372|Bäckerei Hensel|Mo-Fr 06:00-18:00; Sa 06:00-16:30; Su 07:30-16:30; PH off
+B|51.99060|8.91356|Bäckerei Dickewied|
+B|51.99596|8.80614|Brinkmann's Backstube|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su 08:00-11:00
+C|51.92370|8.83510|Café und Bäckerei Dahlhaus|
+C|51.92427|8.84275|Eiscafe Daniele|
+C|51.92437|8.84179|Pafé|off
+C|51.93282|8.87682|Hillmann|Fr-Su 12:00-18:00
+C|51.93386|8.87934|Cup|Tu-Su 09:00-18:30; Mo off
+C|51.93412|8.87739|Verve|Mo-Fr 08:00-19:30; Sa 08:00-18:00; Su 10:30-18:00
+C|51.93456|8.87767|Cafe Geschmackswerkstatt|Mo-Fr 10:00-17:00; Sa 10:00-14:00
+C|51.93457|8.87694|Vollkornbäckerei Meffert|Mo-Fr 08:00-18:00; Sa 08:00-14:00
+C|51.93483|8.87929|Eiscafé Europa|
+C|51.93499|8.87716|Grabbe-Café|Tu-Fr 08:30-18:00; Sa 08:00-18:00; Su,PH 10:00-18:00
+C|51.93542|8.87746|Eisperle|Mo-Sa 11:00-19:00; Su 12:00-18:00
+C|51.93555|8.87689|Eiscafé Salvatore|Mo-Th 09:00-19:00; Fr-Su 09:00-20:00
+C|51.93568|8.87574|Cosmo Lounge|Mo-Sa 09:30-22:00+; Su,PH 09:30-22:00+
+C|51.93579|8.88057|Eiscafé Piccoli|Mo-Su 10:00-19:00
+C|51.93606|8.87520|Albino Café|Tu-Su 08:00-18:00; Mo off
+C|51.93609|8.88066|Cafe Extrablatt|Mo-Sa 09:00-00:00; Su 09:30-00:00
+C|51.93712|8.87505|Halbstark|Mo-Sa 10:00-18:00; Su,PH off
+C|51.93815|8.87230|Cafe Burre|Tu-Fr 07:00-17:30; Sa 07:00-17:00; Su 08:00-17:00; Mo off
+C|51.93929|8.87600|Bistro Petersilchen|Mo-Fr 08:00-18:30; Sa 08:00-17:30
+C|51.94032|8.88765|Brötchenschmiede|Mo-Fr 06:00-18:00; Sa 06:00-12:00
+C|51.94075|8.80324|Al Goloso, Eis|
+C|51.94144|8.87854|Bistro im Medicum|Mo-Fr 08:00-18:00
+C|51.94172|8.87902|Cafeteria|Mo-Su 15:00-18:00
+C|51.94236|8.84235|Eiscafé Gilelli|
+C|51.94953|8.86054|Liebhart's Dorflädchen und Café-Stube|We-Su 14:00-18:00
+C|51.97297|8.80792|Bistro Gut Ottenhausen|
+C|51.98744|8.80396|Karlchens Backstube|Mo-Sa 07:00-21:00; Su 08:00-11:00
+F|51.90573|8.92970|Friedhof Schönemark|
+F|51.90688|8.87133|Friedhof Heiligenkirchen|
+F|51.90982|8.90921|Friedhof Remmighausen|
+F|51.91126|8.94979||
+F|51.91810|8.89240|Bergfriedhof Spork-Eichholz|
+F|51.92026|8.98718|Ruhestätte der Familie Kuhlemeier|
+F|51.92340|8.86729||
+F|51.93187|8.83495|Friedhof Hiddesen|
+F|51.93320|8.87544|Weinbergfriedhof|
+F|51.93385|8.95469|Friedhof Diestelbruch|
+F|51.93513|8.89300|Schorenfriedhof|
+F|51.93587|8.89075|Ehrenfriedhof Blomberger Straße|
+F|51.93598|8.80301|Waldfriedhof Pivitsheide V.H.|
+F|51.93612|8.89051|Landfriedhof Detmold|
+F|51.93668|8.81773|Neuer Friedhof Heidenoldendorf / Kupferberg|
+F|51.93668|8.88860|Alter Friedhof Detmold|
+F|51.93820|8.81427|Waldfriedhof Kupferberg|
+F|51.93869|8.82926|Alter Friedhof Heidenoldendorf (außer Betrieb)|
+F|51.94147|8.88903|Jüdischer Friedhof|
+F|51.94472|8.94359|Friedhof Vahlhausen|
+F|51.94527|8.99645|Friedhof Brüntrup|
+F|51.95044|8.89197|Gutsfriedhof Herberhausen|
+F|51.95117|8.81114|Alter Friedhof Pivitsheide V.H.|
+F|51.95735|8.85866|Friedhof Jerxen-Orbke|
+F|51.95901|8.93063|Friedhof Brokhausen|
+F|51.95928|8.82761|Friedhof Nienhagen|
+F|51.96001|8.82584|Alter Friedhof Nienhagen|
+F|51.96229|8.88764|Friedhof Klüt|
+F|51.97321|8.95223||
+F|51.97437|8.97154|Friedhof Dalborn|
+F|51.98397|8.85368|Friedhof Heiden|
+F|51.98939|8.99926|Friedhof Donop|
+F|51.99022|8.94993|Friedhof Wiembeck|
+F|51.99057|8.88295|Friedhof Bentrup|
+F|51.99380|8.91475|Friedhof Wahmbeck|
+F|51.99598|8.80544|Jüdischer Friedhof|
+F|51.99688|8.86824|Friedhof Trophagen|
+M|51.90710|8.87712|Rewe|Mo-Sa 07:00-21:00
+M|51.91483|8.91186|Aldi|Mo-Sa 07:00-21:00; Su,PH off
+M|51.91887|8.90325|Markant Hoffmann|Mo-Sa 07:00-22:00
+M|51.92140|8.90005||
+M|51.92387|8.83935|Combi Polowyj|Mo-Sa 07:00-21:00
+M|51.92451|8.84216|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.93177|8.95207|Nahkauf|Mo-Sa 07:30-19:00
+M|51.93328|8.87827||
+M|51.93483|8.87836|Alavanyo|Tu,Th,Sa 09:30-13:00, Mo-Fr 15:00-18:00
+M|51.93564|8.87663|Asia Shop|Mo-Sa 10:00-14:00, Mo-Fr 15:00-17:50, Sa 15:00-16:00
+M|51.93711|8.85226|EDEKA|Mo-Sa 07:00-22:00
+M|51.93752|8.88285|König Market|
+M|51.93772|8.88377|REWE|Mo-Sa 07:00-22:00
+M|51.93872|8.87492|Afro Shop|Mo-Fr 09:45-19:00; Sa 09:45-18:30
+M|51.93928|8.87620|Bioladen Petersilchen|Mo-Fr 08:00-19:00; Sa 08:00-18:00; Su,PH off
+M|51.93932|8.86669|Combi|Mo-Sa 07:00-21:00
+M|51.94064|8.85643|Lidl|Mo-Sa 07:00-21:00
+M|51.94097|8.87498|Orient Markt|Mo-Sa 09:00-21:00
+M|51.94241|8.84242|Mix Markt|Mo-Fr 09:00-19:00; Sa 09:00-17:00
+M|51.94267|8.87683|ÜNLÜ Markt|Mo-Sa 08:00-20:00
+M|51.94309|8.86641|Kervan Markt|Mo-Fr 09:00-20:00; Sa 07:00-20:00
+M|51.94314|8.87217|Aldi|Mo-Sa 07:00-21:00
+M|51.94387|8.87899|Star Tankstelle Shop|Mo-Fr 06:00-22:00; Sa 07:00-23:00; Su 08:00-22:00
+M|51.94473|8.83412|Lidl|Mo-Sa 07:00-21:00
+M|51.94514|8.83922|Nahkauf|
+M|51.94725|8.89685|Lidl|Mo-Sa 07:00-21:00
+M|51.94926|8.87155|EDEKA Gebhardt|Mo-Sa 07:00-21:00
+M|51.94963|8.82538|Penny|Mo-Sa 07:00-22:00
+M|51.95094|8.85493|Aldi|Mo-Sa 07:00-21:00
+M|51.95122|8.87992|Spar express|
+M|51.95234|8.88670|CENTERSHOP Detmold|Mo-Sa 09:00-20:00; Su,PH off
+M|51.95259|8.88669|Kaufland|Mo-Sa 07:00-22:00
+M|51.95293|8.86301|AVIA Shop|Mo-Sa 07:00-21:00; Su 09:00-21:00
+M|51.95297|8.85701|Kaufland|Mo-Sa 07:00-22:00
+M|51.95331|8.80321||
+M|51.95332|8.80333|OIL!|Mo-Th 05:00-22:00; Fr 05:00-23:00; Sa 06:00-23:00; Su 07:00-22:00
+M|51.95430|8.81313|Markant|Mo-Sa 07:00-21:00
+M|51.97540|8.82209|Markthalle Heißenberg|We-Sa 08:00-18:00
+M|51.98707|8.80453|MARKTKAUF|Mo-Sa 07:00-21:00
+M|51.98832|8.80379|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.98985|8.81207|Lidl|Mo-Sa 07:00-21:00
+M|51.99411|8.80104|Stoyan Ood|Mo-Sa 07:00-20:00; PH,Su off
+T|51.91049|8.84175||
+T|51.91561|8.87980||
+T|51.91714|8.88209||
+T|51.91959|8.90098||
+T|51.91995|8.83606||Mo-Tu, Th 09:00-12:00; We 12:30-15:30; Fr 13:00-17:00
+T|51.93064|8.95025||
+T|51.93223|8.88097||
+T|51.93522|8.87923||
+T|51.93600|8.88169||
+T|51.93690|8.84857||
+T|51.93700|8.87974||
+T|51.93736|8.88831||
+T|51.93798|8.87459||Mo-Su 07:30-20:15
+T|51.94044|8.87322||
+T|51.94051|8.87296||
+T|51.94170|8.87920||
+T|51.96355|8.89508||
+T|51.99189|8.80064||24/7
+W|51.94003|8.87370||

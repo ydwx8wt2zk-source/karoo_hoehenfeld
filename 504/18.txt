@@ -1,0 +1,61 @@
+B|50.40029|3.65808|Banette|
+B|50.40047|3.75228|Daniel|
+B|50.40059|3.78828|Chez Gaetano|08:00-18:00
+B|50.40274|3.66822|Au Délice|
+B|50.42123|3.66307||
+B|50.42680|3.74189||
+B|50.43385|3.79819|P. Bosmans|
+B|50.43457|3.68351|Boulangerie Pâtisserie Hensitoise|
+B|50.48146|3.69639||
+B|50.48561|3.78895|Cardoen|Tu,Th 07:30-13:00,14:00-17:00; Sa 07:30-17:00; Su 07:30-12:30
+B|50.49545|3.70793|Boulangerie Patrick|
+C|50.40963|3.68686||
+C|50.42250|3.66113|Café des Archers|
+C|50.49143|3.66096|La Volette|
+F|50.40262|3.68954||
+F|50.40408|3.74963||
+F|50.41796|3.78395|Cimetière de Boussu-Bois|
+F|50.41856|3.66238||
+F|50.42213|3.69222||
+F|50.42848|3.76546||
+F|50.43069|3.74224||
+F|50.43132|3.79012|Enfants|
+F|50.43133|3.78960|Columbariums|
+F|50.43147|3.79051|Cimetière de Boussu|
+F|50.43195|3.79022||
+F|50.43791|3.70785||
+F|50.44878|3.65506|Cimetière de Saint-Aybert|
+F|50.46418|3.71587|Cimetière de Pommeroeul|
+F|50.47242|3.78323|Hautrage Military Cemetery|
+F|50.47366|3.73273||
+F|50.47435|3.65251|Cimetière de Bernissart|
+F|50.47934|3.68708|Cimetière d'Harchies|
+F|50.48071|3.76872|Cimetière d'Hautrage|
+F|50.48624|3.79597|Cimetière de Villerot|
+F|50.49561|3.60081|Cimetière de Bonsecours|
+F|50.49775|3.65371|Cimetière de Blaton|
+M|50.40056|3.78344|À l’origine|We 17:00-19:00; Th-Fr 11:00-13:00; Sa 10:00-13:30
+M|50.40094|3.65917|Au Petit Marché du Djurdjura|
+M|50.40166|3.66930|Carrefour Market|Mo-Sa 08:30-19:30; Su 08:30-12:30
+M|50.40230|3.65951|Aldi|Mo-Sa 08:30-19:30; Su off
+M|50.40245|3.75408|Chez Mario Bis|
+M|50.40353|3.75191|Folies maraîchères|Th 14:00-18:00; Fr 10:00-18:00; Sa 10:00-16:00; Su "retrouvez-nous sur le marché de Mons en matinée"
+M|50.40550|3.66695|Lidl|Mo-Sa 08:30-20:00; Su 08:30-12:30
+M|50.40645|3.68328|Carrefour Market|
+M|50.41308|3.71389||
+M|50.41449|3.78293|Carrefour GB Market|
+M|50.42751|3.79333|Extra|
+M|50.42789|3.79353|ALDI|
+M|50.42821|3.79309|Spar|
+M|50.42866|3.73884|Louis Delhaize|
+M|50.43878|3.67016||
+M|50.46211|3.77917|La Cantine du Charbonnage|
+M|50.46953|3.79459|Louis Delhaize|
+M|50.47664|3.63841|franco belge|
+M|50.47845|3.77101|Proxy Delhaize|Mo-Sa 08:00-20:00; Su 08:00-13:00
+M|50.47853|3.69223||Mo-Sa 09:00-12:00,14:00-18:00
+M|50.47982|3.65331|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|50.48251|3.76339|Chez Wendy|
+M|50.49380|3.71853||
+T|50.43966|3.66749||
+T|50.49882|3.71963||

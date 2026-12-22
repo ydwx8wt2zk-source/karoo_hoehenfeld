@@ -1,0 +1,35 @@
+B|48.02707|7.58937|Bäckerei Heitzmann|Mo-Fr 06:00-19:00; Sa-Su,PH 07:00-17:30
+B|48.02790|7.58389|Bäckerei Heizmann|Mo-Fr 06:00-18:00; Sa 06:30-17:30; Su 08:00-17:30
+C|48.02424|7.58540|Kaisers Backstube+Cafe|Mo-Sa 06:00-19:00; Su 07:30-18:30
+C|48.02758|7.58584|Cafe Adria|
+C|48.02780|7.58033|Travellers Kiosk Snacks Souvenirs|Su off
+C|48.02797|7.57998|Eis Pavillon Incontro|
+C|48.02814|7.58321|Eiscafe Sardegna|Mo-Fr 12:30-20:30; Sa,Su 11:30-20:30
+C|48.02823|7.58270|Caffé Porto|Mo-Tu,Th-Su,PH 10:00-18:00
+C|48.02840|7.58245|Cafe Bechtel|We-Mo 08:30-23:30; Tu off
+C|48.02854|7.58361|Eiscafe Vulcano|
+C|48.02875|7.58241|Joel|Tu-Fr 06:30-16:00; Sa 06:30-13:00; Su 08:00-11:00; Mo off
+C|48.02883|7.57898|Café Galerie Etoile|Mo,We,Th,Fr 14:00-22:00; Sa,Su 10:00-22:00; Tu off
+C|48.02988|7.57963|Coffee and More am Rathaus|
+C|48.03241|7.57555|Café Leone|Th-Mo 12:00-17:30
+C|48.09831|7.59697|Kiosk zum Schloßblick|Mo-We, Fr, Sa 12:00-20:00
+F|48.01364|7.57004||
+F|48.03282|7.58637||
+F|48.03460|7.57679|Alter Jüdischer Friedhof|
+F|48.03704|7.57749|Jüdischer Friedhof|
+F|48.04621|7.55385|Cimetière Israélite|
+F|48.09407|7.55640|Cimetière|
+M|48.02613|7.59098|EDEKA|Mo-Sa 08:00-21:00
+M|48.02778|7.57168|Epicerie|
+M|48.02869|7.58978|Rewe|
+M|48.03196|7.58821|argeta market|
+M|48.03240|7.59121|Lidl|Mo-Sa 07:00-21:00
+M|48.03298|7.59328|Aldi Süd|Mo-Sa 08:00-20:00
+T|48.02121|7.57893||Apr-Sep
+T|48.02696|7.58913||
+T|48.02735|7.57197|Sanitaires|
+T|48.02766|7.58206||
+T|48.02814|7.57914||
+T|48.02974|7.57986||09:00-20:00
+W|48.02809|7.58252||
+W|48.03270|7.58729||

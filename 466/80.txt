@@ -1,0 +1,29 @@
+B|46.64225|16.03933|Domača pekarna|
+B|46.64335|16.04013|Kavarna, Slaščičarna Tropicano|Mo-Su 07:00-22:00
+C|46.63729|16.04215|okrepčevalnica Simona|
+C|46.64160|16.04025|Coffee postaja|Mo-Sa 06:00-21:00; Su,PH 07:00-21:00
+C|46.64227|16.04025|Kavarna Pub Weekend|
+C|46.64261|16.03473|Mango bar|Mo-Fr 06:00-20:00; Sa 07:00-20:00; Su 07:30-12:00
+C|46.64269|16.03760|Slaščičarna-KavarnaTamara|
+C|46.64279|16.02959|Fitness Coffe|
+C|46.64296|16.03450|Cafe La Peche|Mo-Th 07:00-22:00; Fr,Sa 07:00-23:00; Su 08:00-20:00
+C|46.64538|16.03262|Center Cafe|
+C|46.64675|16.03670|Erinox Bistro|Mo-Fr 06:00-22:00; Sa 07:00-15:00
+C|46.65287|16.05677|Se daje v najem|
+C|46.66207|16.01376||
+C|46.66351|16.01060|Fingal bar|Mo-Fr 05:00-19:00; Sa 05:00-15:00; Su 08:00-12:00
+C|46.66367|16.00756|Bar Regica|
+C|46.66414|16.00637|Pumpa Bar 2|Mo-Fr 05:30-23:00; Sa 05:30-15:00
+C|46.67918|16.05621||
+F|46.69914|16.00347|Evangelischer Friedhof Radkersburg Umgebung|
+M|46.64122|16.04257|Mercator|
+M|46.64272|16.03504|Jager|
+M|46.64299|16.04017|Mercator|
+M|46.64540|16.03223|Trgovina Spar|
+M|46.66121|16.01500|Hofer|Mo-Sa 08:00-20:00
+M|46.67832|16.05063|Mercator|
+T|46.64231|16.04078||
+T|46.66215|16.01384||
+T|46.67918|16.05613||
+W|46.64972|16.05072||
+W|46.67879|16.04934||

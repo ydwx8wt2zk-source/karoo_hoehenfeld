@@ -1,0 +1,57 @@
+B|51.40073|6.30672|Der Bäcker aus Lüllingen|Mo-Fr 06:00-18:00; Sa 06:00-12:30; PH,Su 07:00-11:00
+B|51.40666|6.34903|Landbäckerei Oomen|Mo-Fr 05:30-14:00; Sa 05:30-13:00; Su 07:00-12:00
+B|51.40857|6.34008|Bäckerei Hoenen|Mo-Sa 07:00-21:00
+B|51.40957|6.33712|Stinges|Mo-Fr 06:30-16:00; Sa 06:30-13:00; Su off
+B|51.40980|6.26331|Der Bäcker aus Lüllingen|Mo-Fr 05:30-18:00;Sa 06:00-12:30; Su 07:00-11:00
+B|51.45700|6.37936|Büsch|Mo-Sa 07:00-21:00; Su,PH 07:00-11:00
+B|51.49192|6.29453|Bäckerei Blunden|
+B|51.49703|6.24415|Café Vloet|
+B|51.49769|6.24269|Polfers|
+C|51.40092|6.31314|Bäckerei & Mühlencafé Hoenen|Mo-Fr 06:00-19:00; Sa 06:00-17:00; Su 07:30-16:00
+C|51.40667|6.33469|Bäckerei-Konditorei-Stadtcafé „Ticheloven“|Tu-Fr 06:00-18:30; Sa 06:00-18:00; Su 08:00-18:00
+C|51.40687|6.33498|Café & Weinstube Harmes „Im Hinterhof“|Tu-Sa 14:00-22:00; Th off; Su 10:00-19:15
+C|51.40968|6.33752|Eiscafe JoJo|Mo-Su 11:00-20:15
+C|51.43435|6.21427|Beejde Grens|
+C|51.43478|6.21600|Bauerncafé Jacobs Straelen am Schmuggelpfad|Tu-Sa 13:00-19:00; Su 10:00-19:00
+C|51.44392|6.26684|Eis Cafe Latino|Tu-Fr 10:00-13:00,15:00-18:00; Sa 10:00-13:00; Mo,Su off
+C|51.44473|6.26618|Eiscafe Venezia|
+C|51.44490|6.26590|Kaffee Krone|Tu-Su 09:00-18:00
+C|51.45396|6.27633|Kuffy's Gartencafé|
+C|51.45663|6.37311|Landbäckerei Stinges|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su,PH 07:30-11:00
+C|51.45713|6.37376|Landbäckerei Oomen|Mo-Sa 06:00-13:00; We off; Su 07:30-16:00
+C|51.45717|6.37220|Colombera|
+C|51.45896|6.37959|Bäckerei Hoenen|Mo-Fr 06:00-18:30; Sa 06:00-13:00; Su 08:00-12:00
+C|51.49612|6.22387||
+C|51.49694|6.24138|Eiscafé Latino|
+C|51.49754|6.34568|Landcafé Steudle|
+C|51.49966|6.24478|Mühlencafé|
+F|51.40091|6.30190|Friedhof Hamesweg|
+F|51.40253|6.30453|Friedhof Straelener Straße|
+F|51.40920|6.26000|Friedhof Broekhuysen|
+F|51.41059|6.33451|Katholischer Friedhof „Sebastianus“|
+F|51.44659|6.27029||
+F|51.46039|6.37087|Friedhof Nieukerk|
+F|51.49216|6.29799|Katholischer Friedhof Pont|
+F|51.49740|6.37383|Städtischer Friedhof Hartefeld|
+F|51.49745|6.37316|Urnenfeld|
+M|51.40083|6.31299|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.40845|6.33991|Edeka|Mo-Sa 07:00-21:00
+M|51.41139|6.34785|ALDI Süd|Mo-Sa 08:00-20:00
+M|51.43816|6.26610|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.44261|6.26423|Kaufland|Mo-Sa 07:00-22:00; PH off
+M|51.44534|6.26776|Straelend Unverpackt|
+M|51.44537|6.26910|Rewe|Mo-Sa 07:00-21:00
+M|51.44712|6.26895|Aldi Süd|Mo-Sa 08:00-20:00; PH,Su off
+M|51.45163|6.38648|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|51.45534|6.38107|Woolworth|Mo-Sa 09:00-19:00; Su,PH off
+M|51.45676|6.37938|EDEKA Brüggemeier|Mo-Sa 07:00-21:00; Su,PH off
+M|51.45720|6.38042|ALDI Süd|Mo-Sa 08:00-20:00; PH off
+M|51.47403|6.22295|Peeters|
+M|51.48137|6.21275|Recra|Mo 08:30-12:00,15:00-19:00; Tu-Th 08:30-12:00,15:00-18:00; Fr 08:30-12:00,15:00-20:00; Sa 08:30-17:00; Su 08:30-12:00,15:00-17:00
+M|51.49677|6.24523|Netto Marken-Discount|Mo-Sa 07:00-21:00
+T|51.40093|6.34427||
+T|51.40131|6.30540||
+T|51.43643|6.38572||
+T|51.44523|6.26534||
+W|51.40654|6.33095||
+W|51.44484|6.26603||

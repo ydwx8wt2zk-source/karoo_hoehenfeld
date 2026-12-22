@@ -1,0 +1,30 @@
+B|51.13724|14.31900|Bäckerei Richter|Tu-Fr 08:00-18:00; Sa 07:00-11:00; Mo,Su,PH off
+B|51.14489|14.24770|Fehrmann|Mo-Th 06:00-12:30, 14:00-18:00; Fr 06:00-18:00; Sa 06:00-11:00; Su 07:00-09:00
+B|51.15024|14.24656|Bäckerei Bleschke|Mo-Fr 08:00-19:00; Sa 07:00-17:00; PH off
+B|51.15283|14.39561|Bäckerei Karin Helas|
+B|51.17947|14.39430|Krägler Bäckerei|
+C|51.17812|14.32909|Bäcker Fehrmann|Mo-Fr 06:00-19:00, Sa 06:00-18:00, Su,PH 07:00-18:00
+C|51.17876|14.39661|Schwerdtners Café|Mo-Fr 08:00-19:00; Sa 08:00-18:00; PH off
+C|51.19843|14.32882|Coffee Fellows|
+C|51.19964|14.33223|Coffee Fellows|
+F|51.10367|14.22034||
+F|51.12373|14.23950||
+F|51.13068|14.31645||
+F|51.13500|14.26557|Sowjetischer Ehrenfriedhof|
+F|51.13610|14.31468||
+F|51.14439|14.24319||
+F|51.14842|14.36704|Friedhof Gnaschwitz|
+F|51.15021|14.38679|Friedhof Doberschau|
+F|51.15524|14.38748|Friedhof Grubschütz|
+F|51.16409|14.21789||
+F|51.17789|14.31840||
+F|51.17996|14.31413|Kriegsgräberfriedhof|
+F|51.19498|14.21911||
+F|51.19935|14.37000|Friedhof Salzenforst|
+M|51.15009|14.24662|Edeka|Mo-Fr 08:00-20:00; Sa 08:00-18:00; PH off
+M|51.15284|14.39575|B. Debik und D. Do Manh Frischemarkt|
+M|51.17909|14.32661|diska|Mo-Sa 07:00-20:00; PH off
+T|51.17881|14.32811||
+T|51.19567|14.21888||
+T|51.19845|14.32854||
+T|51.19971|14.33221||Mo-Su,PH 00:00-00:00

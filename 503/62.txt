@@ -1,0 +1,31 @@
+B|50.35330|12.43096|Landbäckerei Behrendt|Mo-Fr 05:00-17:00; Sa 05:00-11:00; Su,PH off
+B|50.35331|12.43101||
+B|50.35599|12.46985|Wunderlichs Backstuben|Mo-Fr 07:00-19:00; Sa 07:00-18:00
+B|50.35622|12.46865|Bäckerei & Konditorei Helm|Mo-Fr 06:00-18:00; Sa 06:00-12:00; Su, PH off
+B|50.36150|12.45610|Hoppert Bäck|Tu-Fr 07:30-12:30;Sa 06:30-10:30
+B|50.37199|12.47071|Zum Res'l Bäck|Tu-Fr 05:30-17:00; Sa 05:30-10:30
+B|50.38271|12.48399|Bäckerei Schürer|
+C|50.35771|12.46966|Landbäckerei Behrendt|Mo-Fr 06:00-17:00; Sa 06:00-11:00, 13:00-17:00; Su 13:00-17:00
+C|50.37152|12.50939|Bistro Ski centrum Bublava|Mo-Su 09:00-20:00
+F|50.30315|12.42249||
+F|50.34487|12.46292||
+F|50.35246|12.43346|Friedhof Zwota|
+F|50.36030|12.46712|Zum Friedefürsten|Mar-Oct 07:00-sunset; Nov-Feb 08:00-sunset
+F|50.37053|12.46488|Friedhof Klingenthal-Brunndöbra|Apr-Sep 07:00-20:00; Oct-Mar 08:00-17:00
+F|50.37298|12.50157|Hřbitov Bublava|
+F|50.38124|12.48033|Friedhof|
+M|50.33785|12.50174|Minimarket 776|Mo-Su 07:00-21:00
+M|50.34849|12.47814|Schnell|Mo-Fr 05:00-23:00; Sa,Su 06:00-23:00
+M|50.34939|12.47669|Travel Free|Mo-Su 08:00-20:00
+M|50.34999|12.47543||
+M|50.35264|12.47173|Free One Shop|09:00-20:00
+M|50.35351|12.47045|Free One Stop|
+M|50.35583|12.47007|Edeka|Mo-Fr 07:00-20:00; Su, PH off; Sa 07:00-18:00
+M|50.35617|12.45049|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|50.35621|12.45250|Lidl|Mo-Sa 07:00-20:00; Su,PH off
+M|50.35921|12.46967|Lebensmittel Central|
+M|50.36471|12.46848|Penny|Mo-Sa 08:00-20:00; Su,PH off
+M|50.37380|12.50278|Coop Konzum 24/7|Mo,We,Fr 08:00-12:00, 13:00-16:00; Tu,Th 08:00-12:00; Sa 08:00-11:30; Su off
+T|50.35709|12.46365||
+T|50.38567|12.45179||
+T|50.38587|12.45142||

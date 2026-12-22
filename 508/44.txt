@@ -1,0 +1,87 @@
+B|50.81482|8.80569|Schwälmer Brotladen|
+B|50.81488|8.86540|Der Brotzeitladen|
+B|50.81701|8.86151|Großseelheimer Landbäckerei|
+B|50.81971|8.92199|Müller|Mo-Fr 07:00-18:00; Sa 07:00-13:00; Su off
+B|50.82053|8.94032|Schwälmer Brotladen|
+B|50.82349|8.92138|Schäfers Backstuben|Mo-Fr 05:30-17:00; Sa 07:00-13:00; Su 07:30-12:00
+B|50.82529|8.93173|Schäfers Backstuben|Mo-Fr 05:30-18:00; Sa 05:30-16:00
+B|50.82580|8.91910|Schubert GmbH|Mo-Fr 06:00-17:00; Sa 06:00-12:00; Su off
+B|50.82596|8.92883|Schwälmer Brotladen|Mo-Sa 07:00-21:00; Su 07:00-11:30
+B|50.83347|8.85405|Bäckerei Carle|Mo-Sa 06:30-12:00
+B|50.85796|8.82463|Schwälmer Brotladen|
+B|50.87788|8.93220|Müller Bäckerei|Mo-Sa 07:00-21:00
+B|50.88397|8.91462|Bäckerei Bubenheim|Mo-Sa 07:00-12:30, Su 07:30-11:00
+C|50.80246|8.80690|Gartencafe|Apr- Oct Su,PH 11:00-18:00
+C|50.81278|8.80656|Cafeteria Lahnberge|Mo-Th 08:30-18:00, Fr 08:30-16:00
+C|50.81477|8.80546|Schwälmer Brotladen|Mo-Fr 06:00-18:15; Sa 07:00-18:15; Su 07:30-18:00
+C|50.81512|8.80796|Café-Bistro auf den Lahnbergen|Mo-Fr 08:00-14:00
+C|50.81754|8.82934|Pfarrheim St. Elisabeth|PH,Mo-Su 08:00-18:00
+C|50.82082|8.92036|San Remo|Mo-Su,PH 10:30-22:00
+C|50.82115|8.91901|Café Noll|Mo off; Tu-Sa 09:00-19:00; Su,PH 11:00-19:00
+C|50.82195|8.92042|Simit Bäckerei|Mo-Su 06:00-18:00
+C|50.82211|8.92074|Möller|Mo-Fr 07:30-18:00; Sa 07:30-13:00; Su,PH 07:00-17:00
+C|50.82218|8.92080|Eiscafe Lian|Mo-Su 09:00-20:00
+C|50.82817|8.90940|Bizim Cafe|
+C|50.87852|8.93332|Lindenhof|
+C|50.87940|8.82602|Hofcafé + Brasserie|We-Su 12:00-21:00
+C|50.88257|8.91601|Vis à vis|
+C|50.88333|8.83411|Café Lieblingsplatz|
+C|50.88400|8.91462|Cafe Bubenheim|Mo-Sa 07:00-12:30, Su 07:30-11:00
+C|50.88767|8.91254|Damm's Hof|
+F|50.80459|8.88357|Friedhof Kleinseelheim|
+F|50.81766|8.82950||
+F|50.81848|8.86271|Friedhof Großseelheim|
+F|50.82100|8.82842|Friedhof Bauerbach|
+F|50.82155|8.91644||
+F|50.82427|8.92177||
+F|50.82560|8.92386|Friedhof Kirchhain|
+F|50.82804|8.88431|Friedhof Niederwald|
+F|50.83379|8.85481|Friedhof Schönbach|
+F|50.83742|8.95845|Friedhof Langenstein|
+F|50.83948|8.81890|Friedhof Ginseldorf|
+F|50.84268|8.90222|Friedhof Stausebach|
+F|50.84677|8.86275|Friedhof Anzefahr|
+F|50.85279|8.82305|Friedhof Bürgeln|
+F|50.86014|8.91331|Friedhof Himmelsberg|
+F|50.86219|8.84927|Friedhof Betziesdorf|
+F|50.86433|8.98509|Friedhof Emsdorf|
+F|50.86673|8.80808||
+F|50.86703|8.87205|Friedhof Sindersfeld|
+F|50.87274|8.94864|Friedhof Burgholz|
+F|50.88207|8.91330|Friedhof Rauschenberg|
+F|50.88815|8.83896|Friedhof Schönstadt|
+F|50.88870|8.90513||
+F|50.89160|8.95441|Friedhof Ernsthausen|
+F|50.89368|8.98596|Friedhof Wolferode|
+F|50.89570|8.83960|Junkersgrab|
+F|50.89809|8.85882|Friedhof Schwarzenborn|
+F|50.89857|8.88287|Friedhof Schwabendorf|
+M|50.81572|8.80521|Yobsti|Mo-Su 06:00-22:00
+M|50.81963|8.93609|PENNY|
+M|50.81992|8.92195|tegut|Mo-Fr 07:00-20:00; Sa 07:00-19:00
+M|50.82086|8.94035|Herkules|Mo-Sa 08:00-21:00
+M|50.82120|8.91963|Bizim Çarşı|Mo-Sa 08:00-20:00 "Sommer" ; Mo-Sa 09:00-19:00 "Winter"
+M|50.82178|8.92052|Magazin Românesc Ardealu|Mo-Fr 09:00-18:00; Sa 09:00-14:00; Su,PH off
+M|50.82361|8.92834|K Markt|
+M|50.82474|8.93215|Lidl|Mo-Sa 07:00-21:00
+M|50.82599|8.91494|Aldi|Mo-Sa 08:00-20:00; PH off
+M|50.82599|8.92930|REWE|Mo-Sa 07:00-21:00
+M|50.84044|8.81891|Dorfladen Ginseldorf|Mo-Fr 07:00-11:00,15:30-18:00; Sa 07:00-12:00
+M|50.85814|8.82425|NORMA|Mo-Sa 08:00-20:00
+M|50.87784|8.93198|Rewe|Mo-Sa 07:00-21:00; PH off
+M|50.88285|8.83539|Feussner|
+M|50.88333|8.83423|Der Dorfladen|Mo-Fr 07:00-18:00, Sa 07:00-14:00
+T|50.80256|8.80741||
+T|50.80297|8.81031||
+T|50.81326|8.80647||
+T|50.82112|8.92027||
+T|50.82159|8.91618||
+T|50.82868|8.92460||
+T|50.82877|8.92370||
+T|50.82882|8.92308||
+T|50.87159|8.94684||
+T|50.87734|8.81592||
+W|50.82113|8.92015||
+W|50.82133|8.82823||
+W|50.82315|8.92153||
+W|50.86002|8.91326||

@@ -1,0 +1,24 @@
+B|52.04243|13.50943|Steinecke|
+C|52.02153|13.54388|Café im Bahnhof|Su[1] 13:00-18:00 "Im Winter geschlossen"
+C|52.02660|13.58094|Töpferei-Cafe Potteria|PH,We-Su 11:00-17:00
+C|52.02759|13.57785|Albertine Bücher & Schokoladen|Tu-Su 09:00-18:00
+C|52.05349|13.42870|HILDE & KURT – Eismanufaktur & Café|Fr-Su,PH 13:00-18:00
+F|52.00115|13.41145||
+F|52.02722|13.54825|Friedhof Klasdorf|
+F|52.03747|13.53802||
+F|52.04453|13.49984|Friedhof Baruth|
+F|52.04890|13.43254|Friedhof Schöbendorf|
+F|52.04991|13.47221||
+F|52.05374|13.55059|Friedhof Radeland|
+F|52.06669|13.50740|Sowjetischer Ehrenfriedhof|
+F|52.07545|13.48970||
+F|52.08407|13.41365|Friedhof Horstwalde|
+F|52.08613|13.56124||
+M|52.02655|13.58307|Alter Konsum|
+M|52.02717|13.57995|Alter Dorfkonsum|Jan-Mar Th-Su 11:00-15:00; Apr-Dec Tu-Su 11:00-16:00
+M|52.04263|13.50955|Norma|Mo-Sa 07:00-20:00
+M|52.04283|13.50458|Aldi|Mo-Sa 07:00-20:00; PH off
+M|52.04988|13.50493|Nahkauf|Mo-Sa 07:00-20:00
+T|52.01458|13.52388||
+T|52.02845|13.57820||
+W|52.05607|13.46871||

@@ -1,0 +1,83 @@
+B|52.20062|8.45535|Bäckerei Hensel|
+B|52.20066|8.58919|Bäckerei Erdbrügger|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-12:00
+B|52.20133|8.57234|Bäckerei Cafe im Scheunenviertel|Mo-Sa 08:00-20:00
+B|52.20182|8.57373|Karlchens Backstube|Su 07:00-17:00; PH 07:00-17:00; Mo-Fr 06:00-18:00; Sa 06:00-14:00
+B|52.20323|8.56570|Bäckerei Schumacher|Mo-Sa 06:00-13:30, Su 08:00-11:30, Mo,Tu,Th 15:00-18:30, Fr 14:30-18:30
+B|52.20396|8.56720|Bäckerei Hensel|
+B|52.20499|8.55213|Vollmer|Mo-Fr 06:00-18:00; Sa 06:30-13:00
+B|52.20632|8.59313|Bäckerei Hensel|Mo-Th 06:30-18:00; Sa 06:00-14:00; Su 08:00-11:00
+B|52.20733|8.59312|Bäckerei Erdbrügger|Mo-Fr 07:00-18:00; Sa 06:30-13:00
+B|52.22577|8.58015|Bäckerei Schmidt|
+B|52.24518|8.50165|Karlchens Backstube|
+B|52.24603|8.50212|Bäckerei Hensel|
+B|52.24724|8.40620|Hartwig|
+B|52.25376|8.47857|Bäckerei Schmidt|Mo-Fr 06:30-17:00; Sa 06:30-12:00; Su 07:30-11:00
+B|52.25425|8.48719|Backhaus|
+B|52.29111|8.53465|Bäckerei Schmidt|Mo-Fr 05:30-18:00; Sa 06:30-14:00; Su 07:30-14:00
+C|52.20562|8.54404|Café Krümel|Tu-Sa 09:00-18:00, Su 10:00-18:00
+C|52.22592|8.41325|Cafe am Teich|
+C|52.24523|8.50044|OrigiNelly Eiscafé|
+C|52.24675|8.42920|Wobkers Hofcafé|
+C|52.25522|8.47873|Zum alten Wrangel|
+C|52.28448|8.53443|Landhaus Röscher Bauern-Café|Sa-Su 10:00-18:00
+C|52.28689|8.41986|Laurasia|Su
+C|52.28701|8.54087|Café Elise|Mo-Su 08:00-18:00
+C|52.28728|8.53448|Kurparkcafé|Mo,We-Su 10:00-20:00
+C|52.29168|8.54348|Café - Konditorei Schöller|Mo,Tu,Th,Fr 07:30-13:00,14:15-18:00; We 07:30-13:00; Sa 07:00-13:00,14:15-18:00; Su 09:00-18:00
+F|52.20188|8.56531|Friedhof Ennigloh I|
+F|52.20560|8.52401|Friedhof Holsen|
+F|52.20661|8.54894|Friedhof Ennigloh II|
+F|52.21911|8.50815|Hertha König Erbbegräbnis|
+F|52.22148|8.46624|Friedhof Westkilver|
+F|52.22159|8.58788|Friedhof Dünne-Dorf|
+F|52.22310|8.48398|Friedhof Westkilver|
+F|52.22390|8.54502|Friedhof Muckum|
+F|52.22742|8.56240|Friedhof Habighorst|
+F|52.23261|8.46949|Erbbegäbnis Kilver|
+F|52.23723|8.52658|Friedhof Bieren|
+F|52.24418|8.40849||
+F|52.24598|8.57340|Friedhof Dünnerholz|
+F|52.24611|8.40159||
+F|52.25052|8.50013|Friedhof Schwenningdorf|
+F|52.25484|8.47752||
+F|52.25576|8.57265||
+F|52.25636|8.47940||
+F|52.25668|8.49261|Friedhof Ev.-Luth. Johannesgemeinde Schwenningdorf|
+F|52.25740|8.49403||24/7
+F|52.26754|8.58835|Begräbnisstätte der Familie v. Bodelschwingh|
+F|52.27642|8.49200|Friedhof Börninghausen|
+F|52.28004|8.52275|Erbbegräbnis Crollage|
+F|52.28355|8.52282|Erbbegräbnis Von Oheimb|
+F|52.28692|8.41621|Barkhausen|
+F|52.28982|8.53024|Friedhof Bad Holzhausen|
+F|52.29699|8.47920|Jüdischer Friedhof|
+M|52.20088|8.57108|MARKTKAUF|Mo-Sa 08:00-21:30
+M|52.20106|8.57449|Al Shami Market|
+M|52.20177|8.57623|PENNY|Mo-Sa 07:30-20:00
+M|52.20215|8.46196|EDEKA|Mo-Fr 08:00-22:00; Sa 07:00-22:00
+M|52.20246|8.57012|Sinem|Mo-Fr 08:00-19:30; Sa 08:00-19:00
+M|52.20271|8.46161|ALDI Nord|
+M|52.20312|8.56291|Mix Markt|Mo-Fr 09:00-19:00; Sa 09:00-16:00
+M|52.20583|8.55036|EDEKA|Mo-Sa 07:00-21:00
+M|52.20613|8.58477|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su, PH off
+M|52.20617|8.58537|EDEKA|Mo-Sa 08:00-21:00
+M|52.20633|8.52023|nah und gut Allison|Mo-Sa 07:00-20:00
+M|52.20665|8.59447|Lidl|Mo-Sa 07:00-21:00
+M|52.20774|8.59396|Aldi|Mo-Sa 08:00-20:00
+M|52.22569|8.58037|EDEKA Ramöller|Mo-Sa 07:00-20:00
+M|52.24509|8.50126|Edeka Adam|Mo-Sa 08:00-21:00; PH off
+M|52.24609|8.50151|Penny|Mo-Sa 07:00-20:00
+M|52.27913|8.47626|Lebensmittel Weber|Mo-Sa 06:30-13:00, 15:00-18:30; Su, PH off
+M|52.28940|8.53212|GenussExpress|Mo-Fr 08:00-18:00; Sa 08:00-13:00
+M|52.29051|8.53529|EDEKA|Mo-Sa 08:00-21:00
+M|52.29081|8.53730|PENNY|Mo-Sa 07:00-21:00
+M|52.29173|8.53862||
+T|52.20172|8.57525||
+T|52.20197|8.57427||05:30-23:00
+T|52.23336|8.47341||
+T|52.24749|8.40226||
+T|52.25407|8.48035||
+T|52.25427|8.48711||
+T|52.29531|8.48889||
+W|52.28924|8.54011|Trinksäule am Dorfplatz|
+W|52.29127|8.55323|Trinksäule am Quellpark|

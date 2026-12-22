@@ -1,0 +1,110 @@
+B|51.30189|4.57015|Wouters|Mo-We,Fr 07:00-17:00; Sa 07:00-16:00; Su 07:00-14:00
+B|51.30387|4.56765|Goolaerts|
+B|51.30698|4.40407|Bakkerij Ceuppens|
+B|51.30854|4.40890|Bakkerij Braem|Mo-Fr 06:00-18:00; Sa,Su off
+B|51.31219|4.42270|Van Looveren|
+B|51.31375|4.43219|Bakkerij Vollens|Mo,Tu,Fr 06:00-17:45; Sa 06:00-16:00; Su 06:00-14:30; We,Th off
+B|51.31498|4.42979|Bakkerij Wouters|Mo-Th 07:00-17:30; Sa 07:00-17:00; Su 07:00-14:00; Fr off
+B|51.31738|4.42750|Manus|
+B|51.31955|4.42530|Mariman|
+B|51.32274|4.52016|Devers|
+B|51.32347|4.52087|Mortier|
+B|51.34163|4.40296||
+B|51.35461|4.54794|Bakkerij Wouters – Gooreind|
+B|51.35565|4.54584|Bakkerij Brisée|
+B|51.36524|4.46273|Mariman Brood & Banket|Mo, We-Fr 07:30-13:00, 14:00-17:00; Sa-Su 07:30-17:00
+B|51.36545|4.45789|Monida / Dellafaille|Mo 07:15-13:00; Tu off; We-Fr 07:15-17:00; Sa-Su 07:15-13:30
+B|51.37362|4.47157||
+B|51.37998|4.47506|Banketbakkerij Duchesne|We,Th off
+B|51.38199|4.47523|Bakkerij Wouters|Mo-Th,Sa 07:00-17:00; Su 07:00-13:00; Fr off
+B|51.38830|4.59544|Meeussen|
+B|51.39023|4.46434||
+B|51.39330|4.59610|Bakkerij Wouters|Mo off; Tu-Fr 07:00-17:30; Sa 07:00-17:00; Su 07:00-14:00
+B|51.39381|4.47279|Van Thillo|Mo,Tu,Th,Fr 07:00-18:00; Sa 07:00-17:00; Su 07:00-13:00; We off
+C|51.30042|4.48194|Cocorico|
+C|51.30312|4.48559|Phillypain|
+C|51.30709|4.40441|Le Cuisine J.|Su,Mo off; Tu-Sa 07:00-15:00 open "bakkerij" // Tu,Th,Fr,Sa 09:00-15:00 open "bakkerij+bistro" // We 07:00-15:00 open "bakkerij+bistro" // Fr,Sa 17:00-23:00 open "bistro"
+C|51.30770|4.50688|De Koperen Pan|
+C|51.31160|4.42326|Volksvriend|
+C|51.31351|4.42768|Biblo|Mo-Su 10:00-21:00
+C|51.31622|4.42815|'t Ateljeeke|Mo-Fr 07:30-14:00; Sa,Su off
+C|51.31635|4.42844|Me Gusta|Mo-Th 07:00-15:00; Fr 07:00-14:00; SH Mo-Fr 09:00-14:00; Sa,Su,PH off
+C|51.31648|4.42825|Cremerie Jerart|Seizoensgebonden
+C|51.31669|4.42758|De Pastorie|Mo-Th 16:00-00:00; Fr 16:00-01:00, Sa 12:00-02:00; Su 10:00-22:00
+C|51.31774|4.42719|L'Auberge|
+C|51.31776|4.42316||
+C|51.31995|4.43673|Kandinsky|Mo-Fr 08:00-23:00; Sa,Su,PH 09:00-23:00
+C|51.32022|4.50682|Las Vegas|
+C|51.32201|4.58660|Cafeteria|
+C|51.32384|4.52068|Herberg Ter Heide|
+C|51.32767|4.50569|Het Paddockske|
+C|51.33348|4.41086|HuisTen Halve|
+C|51.33656|4.50071|Perron Noord|
+C|51.33662|4.50823|Aeroclub Brasschaat|
+C|51.35466|4.53229|Kochsegoed|Mo 18:00+, Tu-Fr 10:00+, Sa-Su 11:00+
+C|51.35738|4.53067|Kantine K. Gooreind VV|
+C|51.36432|4.46128|De Raaf|We-Su 09:00-17:00 open // May-Aug We-Su 09:00-21:00 open "ijskraam" // Sep 09:00-20:00 "ijskraam"
+C|51.37264|4.50278|Zwarte Hond|
+C|51.39073|4.59241|Rosa di Luna|
+C|51.39166|4.46434|Cafetaria Kalmthout|Mo-Su 10:00-17:00
+C|51.39283|4.47274|'t Klein Verschil|Tu-Sa 08:30-17:00; Su,Mo off
+F|51.30268|4.46738|Begraafplaats Brasschaat Rustoord|
+F|51.31604|4.46157|Begraafplaats Hoogboom|
+F|51.31628|4.42674||
+F|51.31970|4.52303|Begraafplaats Maria Ter Heide|
+F|51.32641|4.44394|Begraafplaats Kapellen|
+F|51.35632|4.55879||
+F|51.35841|4.54098||
+F|51.36281|4.54950|Begraafplaats Mansionstraat|
+F|51.36716|4.45834|Begraafplaats Heide|
+F|51.38286|4.47856|Begraafplaats Kalmthout Kerkeneind|
+F|51.38807|4.59872|Begraafplaats Wuustwezel centrum|
+F|51.39640|4.50306|Begraafplaats Achterbroek|
+M|51.30092|4.41133|Esso|
+M|51.30123|4.43634|Lidl|
+M|51.30341|4.57069|Aldi|
+M|51.30442|4.41089|ALDI|Mo-Sa 08:30-19:00
+M|51.30450|4.56641|Delhaize|
+M|51.30490|4.56975|Avia|
+M|51.30613|4.56533|Lidl|
+M|51.30731|4.40667|Proxy Delhaize|Mo 13:00-19:00; Tu-Fr 08:00-19:00; Sa 08:00-18:30; Su 08:00-13:00
+M|51.30796|4.40336|Carrefour Market Hoevenen|Mo,We-Sa 08:00-20:00; Su 08:00-18:00; PH 08:00-18:00; Tu off
+M|51.30988|4.50900||
+M|51.31276|4.43054|Carrefour Market|
+M|51.32335|4.52103|Alvo|Mo-Fr 08:30-18:30; Sa 08:30-18:00; Su 08:30-13:00
+M|51.32393|4.59737|De Merel|
+M|51.32765|4.41841|ALDI|Mo-Sa 08:30-19:00
+M|51.35142|4.54316|Carrefour|
+M|51.35872|4.54181|Proxy Delhaize|
+M|51.36365|4.46425|Aldi|
+M|51.36458|4.46143|Natuurbron|
+M|51.36499|4.46598|Carrefour|Mo 13:00-19:00; Tu-Sa 08:30-19:00; Su 08:30-13:00
+M|51.38179|4.47345|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|51.38555|4.50296|The Shop|
+M|51.38624|4.58790|ALDI|Mo-Sa 08:30-19:00
+M|51.38819|4.59683|Delcroix Pascale|
+M|51.38866|4.58814|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|51.38941|4.59799|Margriet|
+M|51.39205|4.59526|Delhaize|
+M|51.39232|4.47232|AD Delhaize|Mo 13:00-19:00; Tu-Sa 08:30-19:00; Su 08:00-13:00
+M|51.39314|4.47249|Oxfam Wereldwinkel|Tu 09:00-12:30; We,Fr 09:00-12:30,13:30-17:00; Sa 09:00-16:00; Mo,Th,Su,PH off
+M|51.39356|4.59569|Lidl|
+M|51.39660|4.50102|Spar|
+T|51.30550|4.40311||
+T|51.30590|4.58775||
+T|51.30684|4.58626||
+T|51.31545|4.53707||Tu-Su 09:00-20:00
+T|51.35810|4.54236||
+T|51.37603|4.44921||
+T|51.37654|4.48012||
+T|51.38239|4.47798||Mo-Fr 14:00-20:00;PH off;Sa 09:00-12:00
+T|51.38732|4.59566||
+T|51.38791|4.59512||Mo-Tu 08:30-12:00, 13:00-17:00, 18:00-20:00; We 08:30-12:00, 13:00-17:00; Th 08:30-12:00, 13:00-17:00, 18:00-20:00; Fr 08:30-12:00, 13:00-17:00; Sa 10:00-12:00
+T|51.38861|4.47472||Mo 07:30-08:30, 16:30-21:00; Tu 12:00-13:00, 16:30-19:00; We 07:30-08:30, 12:00-21:00; Th 10:00-11:00, 16:30-20:00; Fr 07:30-08:30, 16:30-19:30; Sa 13:00-17:00; Su 09:00-12:00;PH off
+T|51.38912|4.59811||
+T|51.39151|4.46420|Cafetaria Kalmthout|Mo-Su 10:00-17:00
+W|51.31382|4.42755||
+W|51.31558|4.53039||
+W|51.37613|4.44920||
+W|51.37657|4.48003||
+W|51.38164|4.45028||

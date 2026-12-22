@@ -1,0 +1,41 @@
+B|49.32079|9.36248|Bäckerei Denzer|Mo-Fr 08:00-18:00; Sa 08:00-13:30; Su off
+B|49.32176|9.36447|Bäckerei Denzer|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-11:00
+B|49.36365|9.34025|Zettls Backstube|Mo-Fr 06:00-12:30; Sa 06:00-12:00
+B|49.36541|9.34347|Brotkunst Dreschflegel|Su 08:00-11:00
+B|49.38146|9.38364|Dörrebäck|Mo-Fr 05:30-14:30, Sa 05:00-12:30
+B|49.39684|9.39306|Genusswolke 7|"Unregelmäßige Öffnungszeiten"
+C|49.32112|9.36327|Eiscafé & Pizzeria Mabrouka|
+C|49.32163|9.35828|Café Zuckerwürfel|Tu-Th 09:00-17:00; Sa 09:00-12:00; Su 09:30-17:00
+C|49.32315|9.36056|Welt-Laden Stehcafé|Mo-Fr 08:30-12:00, Mo-We 14:00-16:00, Th 14:00-18:00
+C|49.32331|9.36112|Eiscafe Dolce Vita|Mo-Su 10:00-22:00
+C|49.34758|9.25456|Waffelfabrikle Schefflenztal|Nov-Mar We-Fr 09:30-20:00; Apr-Oct Tu-Fr 08:00-20:00; Sa,Su,PH 09:00-20:00; Mo,Tu off
+F|49.30033|9.30664|Friedhof Siglingen|
+F|49.31171|9.24540|Friedhof Allfeld|
+F|49.32320|9.37867|Friedhof Ruchsen|
+F|49.32821|9.35474|Friedhof Möckmühl|
+F|49.34027|9.31363|Friedhof Bittelbronn|
+F|49.34912|9.25047|Friedhof Billigheim|
+F|49.35470|9.22687|Friedhof Sulzbach|
+F|49.35526|9.39682||
+F|49.36182|9.27974|Friedhof Waldmühlbach|
+F|49.36508|9.33904|Friedhof Roigheim|
+F|49.37406|9.26355|Friedhof Katzental|
+F|49.37899|9.38631|Friedhof Sennfeld|
+F|49.38387|9.39359|Judenfriedhof Sennfeld|
+F|49.39441|9.26821|Friedhof Unterschefflenz|
+M|49.31857|9.36300|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.31902|9.36343|Lidl|Mo-Sa 07:00-22:00
+M|49.31917|9.36443|EDEKA Damer|Mo-Sa 07:00-20:00
+M|49.32056|9.36408|Penny|Mo-Sa 07:30-22:00; Su, PH off
+M|49.35035|9.24784|Aldi Süd|08:00-20:00; Su,PH off
+M|49.35274|9.21735|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.36547|9.34339|P/R Photo|
+M|49.39646|9.39286|Aldi Süd|Mo-Sa 08:00-20:00; Su off
+M|49.39678|9.39283|REWE|Mo-Sa 07:00-20:00
+M|49.39736|9.39277|Lidl|Mo-Sa 07:00-21:00
+M|49.39943|9.22348|Bäckerei und Dorfladen Auerbach|
+T|49.32250|9.36144||24/7
+W|49.36387|9.34310|Schwefelquelle|
+W|49.36435|9.34035||
+W|49.36448|9.33901||
+W|49.39426|9.26817||

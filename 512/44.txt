@@ -1,0 +1,93 @@
+B|51.20643|8.93893|Plücker|Mo-Sa 08:00-19:00; Su, PH 07:00-11:00
+B|51.26841|8.87887|Bäcker Schwarz|Mo-Sa 07:00-21:00; Su 07:00-11:00
+B|51.27103|8.85781|Meyer's|Mo-Fr 07:00-18:00; Sa 07:00-17:00; Su 07:30-11:00
+B|51.27138|8.88814|Plücker|Mo-Sa 07:00-18:00; PH closed
+B|51.27296|8.87100|Kaffeemühle|Th,Fr 13:00+;Sa,Su 11:00+
+B|51.27641|8.87175|Isken|Mo-Fr 07:00-18:00; Sa 07:00-17:00; Su 08:00-17:00
+B|51.27680|8.88801|Plücker|
+B|51.27777|8.86466|Jäger|
+B|51.27804|8.86314|Plücker|
+B|51.27812|8.87367|Brotcafé|Mo-Fr 07:00-13:00; Sa 08:00-13:00; Su 08:00-12:00; PH closed
+B|51.27828|8.87140|BackCafé am Hanseplatz|Mo-Fr 08:00-18:00; Sa 08:00-13:00; Su 07:30-11:00
+B|51.27840|8.85771|Dirk Weber|Mo-Fr 05:30-18:00; Sa 07:00-13:00
+B|51.28037|8.85531|Lamm|
+B|51.28248|8.87721|Plückers Backstube|Mo-Fr 05:00-18:00; Sa 05:00-13:00; Su 07:00-11:00
+C|51.20743|8.96969|Maislabyrinth|
+C|51.23248|8.90517|Emmas Kaffeescheune|Sa-Su 14:00-18:00
+C|51.27080|8.87220|Altstadt-Cafe Tent|Tu-Sa 14:00-17:00; Su, PH 13:00-17:00
+C|51.27352|8.86979|KostBar|Tu-Fr 09:00-18:00; Sa 08:00-13:00
+C|51.27353|8.87174|Eiscafe Deluxe|Mo-Sa 08:00-20:00; Su 09:00-19:00
+C|51.27401|8.87155|Goldstück|We-Sa 10:00-17:00; Su 12:00-17:00
+C|51.27568|8.87171|Eiscafé La Piazza - San Marco|
+C|51.27604|8.87242|Café Aroma|05:00-18:00
+C|51.27632|8.87097|Naschkatze|Tu-Su 09:00-14:00; We,Th "Nach Vereinbarung auch Nachmittags"
+C|51.27658|8.87185|Eiscafè La Fortuna|Mo-Tu,Th-Su 09:00+; PH open
+C|51.27688|8.87465|Eis Dolomiti|
+C|51.27717|8.87262|Eiscafé Delizia|
+F|51.20023|8.94664|Neuer Friedhof|
+F|51.20081|8.80995|Friedhof Goddelsheim|
+F|51.20739|8.98241|Friedhof Basdorf|
+F|51.20833|8.94829|Alter Friedhof Vöhl|
+F|51.20841|8.94290|Jüdische Friedhof Vöhl|
+F|51.20923|8.85248|Friedhof Immighausen|
+F|51.21296|8.91000|Friedhof Marienhagen|
+F|51.22215|8.89959|Friedhof Thalitter|
+F|51.22457|8.98098|Friedhof Ober-Werbe|
+F|51.22731|8.98157|Alter Friedhof|
+F|51.22979|8.83964|Friedhof Ober-Ense|
+F|51.23330|8.85730||
+F|51.23381|8.88906||
+F|51.23466|8.90735|Friedhof Obernburg|
+F|51.23513|8.86096|Friedhof Nieder-Ense|
+F|51.23518|8.90714||
+F|51.24105|8.89193|Friedhof Dorfitter|
+F|51.24165|8.83882|Friedhof Nordenbeck|
+F|51.24209|8.83814||
+F|51.24231|8.97263||
+F|51.24248|8.97306|Friedhof Alraft|
+F|51.24659|8.81614|Friedhof Goldhausen|
+F|51.24893|8.81075|Tierfriedhof Goldhausen|
+F|51.25697|8.94853|Friedhof Meineringhausen|
+F|51.26775|8.86373|Neuer Friedhof|
+F|51.26944|8.82743|Friedhof Lengefeld|
+F|51.26977|8.99327||
+F|51.27124|8.99196|Friedhof Höringhausen|
+F|51.27136|8.87885|Jüdischer Friedhof|
+F|51.27151|8.86849|Totenhagen|
+F|51.27267|8.86727|Friedhof Totenhagen|
+F|51.28354|8.93998|Friedhof Strothe|
+F|51.28971|8.82325|Friedhof Lelbach|
+F|51.29783|8.82467||
+M|51.20017|8.80774|Edekamarkt Knipp|Mo-Fr 07:00-18:00; Sa 07:00-13:00
+M|51.20655|8.93871|Edeka|Mo-Sa 08:00-20:00; Su,PH off
+M|51.25522|8.94121|elli nebenan G. Degenhof|
+M|51.26392|8.86569|Aldi|Mo-Sa 07:00-21:00; Su,PH off
+M|51.26851|8.87922|REWE|Mo-Sa 07:00-22:00; PH closed
+M|51.27052|8.85605|Lidl|Mo-Sa 07:00-21:00
+M|51.27090|8.85788|PENNY|Mo-Sa 07:00-21:00
+M|51.27148|8.88814|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|51.27334|8.98704|Unser Dorfladen Höringhausen|Mo-Fr 06:00-12:00,15:00-18:00; Sa 07:00-12:00; PH closed
+M|51.27348|8.86968|Weltladen Korbach|Tu-Fr 09:00-18:00; Sa 08:00-13:00
+M|51.27462|8.88249|Kara|Mo-Fr 09:00-19:00; Sa 08:00-18:00
+M|51.27466|8.87034|Aras Market|Mo-Sa 08:00-20:00; PH off
+M|51.27562|8.87051||
+M|51.27684|8.88793|Edeka|Mo-Sa 07:00-20:00
+M|51.27761|8.86974|Kaufland|Mo-Sa 07:00-22:00
+M|51.27825|8.86259|Herkules (Edeka)|Mo-Sa 08:00-21:00
+M|51.28176|8.87606|Lidl|Mo-Sa 07:00-21:00
+T|51.20042|8.80857||
+T|51.20731|8.96898||
+T|51.21014|8.90997||
+T|51.23255|8.90684||
+T|51.27277|8.87018||
+T|51.27563|8.87207||
+T|51.27691|8.85796||
+T|51.27726|8.87114||
+T|51.27888|8.87375||Mo-Su 06:30-19:30
+T|51.28200|8.87666||Mo-Fr 05:30-22:30; Sa 06:30-22:00; Su 07:30-22:00
+T|51.28722|8.87302||24/7
+W|51.20051|8.94651||
+W|51.22667|8.99838|Hollenstein Brunnen|
+W|51.27400|8.87171||
+W|51.27555|8.87401||
+W|51.27786|8.87302||24/7; winter off

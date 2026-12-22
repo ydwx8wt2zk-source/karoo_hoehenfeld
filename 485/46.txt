@@ -1,0 +1,210 @@
+B|48.50258|9.37604|Café Barbara|Mo-Su 07:00-18:00; PH 07:00-18:00
+B|48.50355|9.21139|Keim|Mo-Fr 08:00-22:00; Sa 08:00-22:00; PH off
+B|48.50629|9.20255|Bio-Bäckerei Berger|Mo-Fr 06:00-18:30; Sa 06:00-13:00; Su 08:00-11:00; PH off
+B|48.50649|9.22084|Markt-Bäckerei|Mo-Sa 08:00-20:00
+B|48.50738|9.22525|Cafe Lieb|
+B|48.51202|9.20405|Bäckerei Sehne|Mo-Su 05:00-19:00
+B|48.51936|9.22828|Bio-Bäckerei Berger|Mo-Fr 07:00-18:00, Sa 07:00-13:00
+B|48.51976|9.22762|Café Bäcker Mayer|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 08:00-17:00
+B|48.52067|9.20781|Keim|
+B|48.52725|9.34740|Bäckerei Keim|Mo-Sa 07:00-20:00
+B|48.52770|9.20470|Markt-Bäckerei|Mo-Fr 08:00-21:00; Sa 08:00-21:00
+B|48.52886|9.34726|BeckaBeck `Zum Becki`|Mo-Fr 06:00-18:30; Sa 06:00-17:30; Su,PH 07:30-17:30
+B|48.52967|9.30817|BeckaBeck|Mo-Fr 07:00-19:00; Sa 07:00-17:00; Su,PH 08:00-11:00
+B|48.53033|9.30605|Bäckerei Mayer|Mo-Fr 06:00-18:30; Sa 06:30-12:30; PH,Su 08:00-11:00
+B|48.53046|9.33275|Café Bäcker Mayer|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:30-17:00
+B|48.53298|9.20079|Stauch|Mo-Sa 06:15-12:30, Tu-Fr 14:30-18:00
+B|48.53333|9.20351|Café Bäcker Mayer|Mo-Fr 06:00-18:00; Sa 06:00-16:00; Su,PH 07:30-17:00
+B|48.53598|9.28047|Bäckerei Keim|Mo-Sa 09:00-20:00; Su off
+B|48.53798|9.28337|Dorte's Torten und Marzipan Atelier|Tu-Sa 10:00-18:00; Su,PH 14:00-18:00; Mo off
+B|48.53824|9.28469|Laura's feine Pastisserie|
+B|48.53845|9.28361|Beckabeck|Mo-Fr 07:00-18:00; Sa 07:00-16:00
+B|48.53997|9.28968|Bäckerhaus Veit|Mo-Fr 04:30-18:30; Sa 06:00-14:00; Su 07:00-11:00; PH 07:00-11:00
+B|48.54013|9.28716|Cafe Bäcker Mayer|Mo-Fr 06:30-18:00; Sa 06:30-16:00; Su,PH 07:30-17:00
+B|48.54040|9.27890|Bäckerhaus Veit|
+B|48.54101|9.28517|BeckaBeck `Zum Becki`|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su,PH 08:00-11:00
+B|48.54383|9.28926|Bäckerei Keim|Mo-Sa 07:00-22:00; Su 08:00-11:00
+B|48.54391|9.28693|Leo's Backshop|Mo-Fr 06:00-18:00; Sa 07:00-17:00
+B|48.54917|9.20748|Bäckerei Bayer|Mo-Fr 06:30-18:00; Sa 06:30-12:30
+B|48.54958|9.20471|Bäckerei Stauch|
+B|48.55480|9.37561|Café Bäcker Mayer|Sa 06:00-17:00; Su 08:00-17:00; PH off; Mo-Fr 06:00-18:00
+B|48.55536|9.37431|Bäckerhaus Veit Café|
+B|48.55631|9.37614|Bäckerei Keim|Mo-Sa 07:00-22:00
+B|48.55785|9.26809|Bäckerhaus Veit Café|Mo-Fr 06:00-18:00; Sa 06:30-17:00; Su 08:00-16:00; PH 07:00-16:00
+B|48.55840|9.20518|Brotkult Bäckerei Schmid|Mo,Tu,Th, Fr 06:30-18:00; We,Sa 06:30-14:00
+B|48.55896|9.24484|Bäckerei Keim|Mo-Fr 06:00-14:00; Sa 06:00-12:00
+B|48.55950|9.33279|Bäckerei Ochsenbeck|
+B|48.56039|9.26733|Bäcker Mayer|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su,PH 07:30-17:00
+B|48.56209|9.34106|Bäckerei Mayer|Mo-Fr 06:00-13:00; Sa 06:00-12:00; Su 08:00-11:00
+B|48.56451|9.22740|Bäckerei Linde|Tu-Fr 06:15-12:30,14:30-18:00; Mo 06:15-12:30; Sa 06:00-12:30; PH,Su off
+B|48.56605|9.30426|Bäcker-Beck|
+B|48.56660|9.30658|Café Bäcker Mayer|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 08:00-17:00; PH 08:00-17:00
+B|48.57240|9.26438|Bäckerei & Konditorei Nonnenmacher|Tu-Fr 06:00-12:30,14:30-18:00; Sa 06:00-12:00
+B|48.57261|9.26697|Bäckerhaus Veit Café|Mo-Fr 06:00-18:00; Sa 07:00-17:00; Su 08:00-17:00
+B|48.57766|9.25564|Bäckerhaus Veit|Mo-Fr 07:00-18:00; Sa 07:00-16:30; Su 08:00-11:00
+B|48.57973|9.37051|Bäckerei Konditorei Bohnacker|Mo-Fr 06:00-18:00; Sa 06:00-12:00; Su 07:30-12:00
+B|48.58444|9.36489|Café Bäcker Mayer Linsenhofen|Mo-Fr 06:00-18:30; Sa 06:00-17:00; Su 08:00-17:00
+B|48.58535|9.22805|Bäckerei Keim|Mo-Sa 07:30-22:00
+B|48.58680|9.22878|Starbäck Café Haus|Mo-Fr 07:00-18:00; Sa 07:00-17:00; Su 08:00-16:00
+B|48.59004|9.23614|Bäckerhaus Veit|Mo-Fr 06:00-18:00; Sa 06:00-16:00; Su 07:00-17:00
+B|48.59018|9.23693|Cafe Bäcker Mayer|Mo-Fr 06:00-18:00; Sa 06:00-17:00; PH,Su 08:00-17:00
+B|48.59128|9.22157|Café Bäckerei Mayer|Mo-Fr 06:00-18:00; Sa 06:30-12:00; Su 07:30-16:00
+B|48.59376|9.27244|Bäckerei und Konditorei Schmid|Su 08:00-11:00; Mo-Fr 06:30-18:30; Sa 06:30-13:00
+C|48.50263|9.37609|Café Barbara|PH,Mo-Su 09:00-18:00
+C|48.50413|9.37690|Cafeteria - Klinik Hohenurach 1|
+C|48.50624|9.28953|Stausee-Hotel|
+C|48.50765|9.20395|Tsimpo|Mo-Fr 09:00-20:00; Sa,Su,PH 10:00-21:00
+C|48.50846|9.21008|Café Heimatküche|PH,Mo-Fr 11:30-13:30; Sa 14:00-17:00; Su 11:00-17:00
+C|48.51194|9.20400|Bäckerei Sehne|Mo-Su 05:00-19:00
+C|48.52040|9.20724|Cafe Art|
+C|48.52064|9.20786|Keim|
+C|48.52791|9.34842|La Dolce Vita|
+C|48.52845|9.34602|Alte Schule|Tu,We,Fr 09:00-18:00; Th 09:00-22:00; Sa 09:00-13:00
+C|48.53050|9.34641|Café Konditorei Peschke|Tu-Th 12:00-18:30; Fr-Sa 10:00-18:30; Su,PH 11:00-18:30
+C|48.53180|9.20237|Café Vesperdösle|
+C|48.53567|9.28178|Tommy's Coffee|Mo-Tu,Th-Fr 11:00-18:00; Sa 10:00-18:00; PH closed
+C|48.53701|9.28010|Starbucks|Mo-Fr 09:00-21:00, Sa 08:00-21:00, Su 10:00-18:00; PH off
+C|48.53781|9.29369|Café Bäcker Mayer|Mo-Fr 06:00-18:00; Sa 06:00-16:00; Su 08:00-17:00
+C|48.53871|9.28822|Café Bäcker Mayer|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su 07:30-13:00 closed
+C|48.53926|9.28448|Sahnehäubchen|Tu,Th-Fr 10:00-18:00; We 09:00-18:00; Sa 09:00-13:00
+C|48.53937|9.28363|Bäcker Mayer|Mo-Fr 07:00-18:00; Sa 07:00-17:00; Su 07:30-17:00
+C|48.53955|9.28290|Florafee Café|Tu-Fr 09:00-18:00; Sa 09:00-14:00; PH closed
+C|48.53959|9.28597|Liri's|Mo-Sa 08:00-22:00; Su 09:00-13:00; PH closed
+C|48.53963|9.28368|Grande Gusti|10:00+
+C|48.54066|9.28385|Sottozero|We-Mo 11:00-18:00+
+C|48.54100|9.28875|Wunderkind|Mo-Fr 09:00-12:00,14:00-18:00; Sa 09:00-18:00; Su open "für private Feiern"
+C|48.54386|9.29166|Café am Weinberg|
+C|48.55495|9.37546|HIPO15 Wirtshaus & Cafe|PH,We-Fr,Su 11:00-22:00; Sa 16:00-22:00; Mo,Tu off
+C|48.55544|9.37366|Eiscafe Tonin|
+C|48.55826|9.20494|Eiscafé Fantasia|
+C|48.55869|9.20681|Café Kännle|Tu-Th 14:00-17:00
+C|48.55898|9.20579|Bäckerei Mayer|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 08:00-17:00
+C|48.56132|9.20938|Rainer Kettinger|Jan-Dec: Mo-Fr 06:30-19:00; Jul-Sep: Sa 06:30-13:00; Jul-Sep: Su 08:00-14:00
+C|48.56395|9.23116|Bäckerei Bayer|Mo-Fr 06:00-18:15; Sa 06:00-12:30
+C|48.56581|9.39881|Sauna-Bistro|
+C|48.57599|9.33044|Nonnenmacher Bäckerei & Konditorei|
+C|48.58496|9.22712|Cafe Lounge Shisha Bar Classico|
+C|48.59009|9.23630|Cafehaus O'Hara|Mo-Fr 06:00-18:00; Sa 06:00-16:00; PH,Su 07:00-17:00
+C|48.59266|9.35859|Eiscafé Löwen|Tu-Th 09:30-18:00; Fr,Sa 09:30-19:00
+C|48.59332|9.36062|Cafe-Bäckerei Mayer|
+C|48.59402|9.35895|Atabey Börek|
+C|48.59414|9.30825|Bäckerhaus Veit Café|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 08:00-17:00
+F|48.50687|9.30822|Friedhof Glems|
+F|48.52112|9.22253|Friedhof Sondelfingen|
+F|48.52154|9.22478|Friedhof Sondelfingen|
+F|48.52307|9.20596|ehemaliger Friedhof Rappertshofen|
+F|48.52770|9.30674|Friedhof Neuhausen|
+F|48.52965|9.28685|Auchtert|
+F|48.53053|9.34064|Friedhof Dettingen an der Erms|
+F|48.53500|9.20396|Friedhof Rommelsbach|
+F|48.53508|9.28476|Mühlwiesenfriedhof|
+F|48.53593|9.28458|Mühlwiesenfriedhof|
+F|48.54247|9.23012|Friedhof Reicheneck|
+F|48.54885|9.20658|Alter Friedhof|
+F|48.55007|9.32406|Friedhof Kappishäusern|
+F|48.55101|9.21145||
+F|48.55695|9.20903|Alter Friedhof|
+F|48.55826|9.26928|Friedhof Riederich|
+F|48.55914|9.37054||
+F|48.56496|9.39636|Friedhof Beuren|
+F|48.56516|9.38723||
+F|48.56698|9.22961|Friedhof Mittelstadt|
+F|48.56810|9.33012|Friedhof Kohlberg|
+F|48.57096|9.30163||
+F|48.57231|9.27012|Friedhof Bempflingen|
+F|48.57268|9.29036|Friedhof Kleinbettlingen|
+F|48.57481|9.32580||
+F|48.57783|9.37400|Friedhof Linsenhofen|
+F|48.58737|9.31465|Neuer Friedhof|
+F|48.58775|9.35666||
+F|48.59234|9.23770|Friedhof Neckartenzlingen|
+F|48.59256|9.21813|Friedhof|
+F|48.59568|9.26945|Friedhof Altdorf|
+M|48.50243|9.20825|Aldi Süd|Su off; PH off; Mo-Sa 07:00-21:00
+M|48.50253|9.20923|Netto Marken-Discount|Mo-Fr 07:00-21:00; Sa 07:00-21:00; Su off; PH off
+M|48.50349|9.21151|REWE Steinbeck|Mo-Sa 07:00-24:00
+M|48.50539|9.20933|Lidl|Su off; PH off; Mo-Sa 07:00-21:00
+M|48.50612|9.20727|Topkar|Su off; Mo-Fr 08:00-19:30; Sa 08:00-20:00
+M|48.50631|9.22097|E-Center|Mo-Sa 08:00-22:00; Su off
+M|48.50765|9.30896|Tante-M|Mo-Su 05:00-23:00; PH 05:00-23:00
+M|48.50981|9.21717|NORMA|Mo-Sa 07:00-21:00
+M|48.51289|9.21793|Aldi Süd|Mo-Fr 08:00-21:00; Sa 08:00-21:00; Su off; PH off
+M|48.52079|9.20771|CAP-Markt|Mo-Fr 08:00-18:30; Sa 08:00-13:00
+M|48.52735|9.34729|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|48.52785|9.20499|Edeka Höschele|Mo-Fr 08:00-21:00; Sa 08:00-21:00
+M|48.53127|9.32958|E-Center|Mo-Sa 08:00-22:00
+M|48.53138|9.33125|Aldi Süd|Mo-Fr 08:00-20:00; Sa 08:00-20:00
+M|48.53219|9.28956|Esso|
+M|48.53296|9.20264|Netto Marken-Discount|Mo-Fr 07:00-21:00; Sa 07:00-21:00; Su off; PH off
+M|48.53367|9.29582|SB Tank|Mo-Fr 06:00-22:00; Sa-Su 08:00-22:00
+M|48.53640|9.29349|Italienische Feinkost Cammarata|
+M|48.53674|9.29178|Lidl|Mo-Sa 07:00-22:00
+M|48.53735|9.28561|Löwenzahn|Mo-Fr 09:00-18:30; Sa 08:00-13:00
+M|48.53834|9.28203|Netto City|Mo-Sa 07:00-20:00; PH closed
+M|48.53971|9.28139|Hussein Market|Mo-Sa 09:30-19:30; PH closed
+M|48.54055|9.28395|24/7 City Store|Mo-Su,PH 00:00-00:00
+M|48.54069|9.22827|Dorfladen Reicheneck|Mo-Fr 16:00-19:00; Tu-Fr 08:00-11:00; Sa 08:00-12:00
+M|48.54098|9.27891|Kaufland|Mo-Sa 07:00-22:00
+M|48.54280|9.27411|Miller Treibstoffe|
+M|48.54378|9.28712|Messina|Mo-Fr 09:30-18:00; Sa 09:30-16:00
+M|48.54409|9.27846|Lidl|Mo-Sa 07:00-21:00; PH closed
+M|48.54413|9.28932|REWE|Mo-Sa 07:00-22:00; Su,PH off
+M|48.54871|9.27424|Aldi Süd|Mo-Sa 07:00-21:00
+M|48.55447|9.37577|Die NudelMacher|We 16:30-19:00, Sa 09:30-13:00
+M|48.55485|9.37520|Radiesle|Mo-Fr 08:30-18:30; Sa 08:00-12:30
+M|48.55559|9.37498|PENNY|Mo-Sa 07:30-21:00
+M|48.55649|9.37641|REWE|Mo-Sa 08:00-22:00
+M|48.55833|9.20515|Edeka Kreiser & Iwanowski|Mo-Sa 06:30-20:00
+M|48.55917|9.33390|Tante-M|24/7
+M|48.56053|9.25817|EDEKA Schöck|Mo-Sa 07:00-20:00
+M|48.56076|9.26932|Königswinkel|
+M|48.56112|9.26905|Mevlana Frischmarkt und Döner|
+M|48.56581|9.39677|Beurener Genuss Markt|Mo-Su 07:00-23:00
+M|48.56600|9.30429|Mein Markt|Mo-Su 06:00-22:00
+M|48.56718|9.31320|Aldi Süd|Mo-Sa 08:00-20:00
+M|48.56745|9.31410|REWE To Go|Mo-Su 06:00-22:00
+M|48.57564|9.33014|Tante-M|Mo-Su 05:00-23:00
+M|48.57640|9.25626|Lidl|Mo-Fr 08:00-21:00; Sa 08:00-21:00
+M|48.58369|9.36690|EDEKA|Mo-Sa 08:00-20:00
+M|48.58513|9.36705|Lidl|Mo-Sa 08:00-21:00
+M|48.58524|9.22784|Rewe Huber|Mo-Sa 08:00-21:00; Su, PH off
+M|48.58603|9.22850|Aldi Süd|Mo-Fr 08:00-20:00; Sa 08:00-20:00
+M|48.58751|9.22911|Lidl|Mo-Sa 07:00-21:00
+M|48.58788|9.22839|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|48.58997|9.23566|Frischmarkt Neckartenzlingen|Mo-Fr 08:00-18:30; Sa 07:30-14:30
+M|48.59272|9.36099|Eco Supermarkt|Mo-Sa 07:00-20:00
+M|48.59650|9.30939|Edeka|Mo-Sa 08:00-20:00
+M|48.59755|9.27643|Naturkosterei Bullinger|Tu-Sa 09:00-12:00, Tu-Fr 15:00-18:00
+T|48.52060|9.20896||
+T|48.52149|9.22411|WC Friedhof|
+T|48.52173|9.22556|WC Friedhof|
+T|48.52217|9.25191||
+T|48.52596|9.27605||
+T|48.52801|9.34418||24/7
+T|48.52880|9.34651|Öffentliches Toilettenhaus|
+T|48.53047|9.30655||
+T|48.53145|9.27699||
+T|48.53258|9.27810||
+T|48.53541|9.28153||
+T|48.53557|9.28428|Friedhofs-WC|
+T|48.53587|9.28037||24/7
+T|48.53632|9.27870||Mo-Sa 09:00-20:00
+T|48.53708|9.28430||
+T|48.53720|9.28024||
+T|48.53950|9.28984||24/7
+T|48.53954|9.28983||
+T|48.53977|9.28920||
+T|48.53991|9.28303||Mo-Fr 08:00-22:00; PH closed
+T|48.54022|9.28605|Kelternplatz|
+T|48.54038|9.27911||
+T|48.54384|9.28915||
+T|48.55545|9.37618||
+T|48.55575|9.39250||
+T|48.56521|9.39626||
+T|48.56612|9.22930|Friedhof|
+W|48.52844|9.34792||
+W|48.52914|9.34536||
+W|48.55471|9.37593||
+W|48.56403|9.22933||
+W|48.56623|9.30538||
+W|48.59536|9.24618||

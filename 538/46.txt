@@ -1,0 +1,20 @@
+B|53.82538|9.28515|Bäckerei Holst|
+B|53.89035|9.25514|der Elbbäcker|Mo-Fr 05:30-20:00; Sa 08:00-17:00; PH closed
+C|53.82490|9.28736|Garten-Café|
+C|53.85936|9.33108|Marlens Konditorei|"Saisonale Öffnungszeiten. Webseite beachten"
+C|53.86586|9.31551|Elbblick Brokdorf Hotel Sell|We-Su 11:00-22:00
+F|53.80209|9.23699||
+F|53.82296|9.28656|Friedhof Freiburg/Elbe|
+F|53.83032|9.20952||
+F|53.86219|9.32998||
+F|53.89126|9.25666||
+F|53.89207|9.25754||
+M|53.82594|9.28704|Edeka|
+M|53.83122|9.20460|Nah & Frisch|
+M|53.86279|9.32160|Nahkauf|Mo-Fr 06:00-12:30,14:30-18:00; Sa 06:00-12:00
+M|53.89040|9.25511|Markt Treff Schmedtje|Mo-Fr 05:30-20:00; Sa 08:00-17:00; PH closed
+T|53.82548|9.29129||
+T|53.82720|9.39903||
+T|53.83016|9.20318||
+T|53.83151|9.20148||
+T|53.84427|9.39937||

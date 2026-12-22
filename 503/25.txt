@@ -1,0 +1,35 @@
+B|50.30782|5.11702|Vander cammen|
+B|50.31322|5.12414|Boulangerie Délice|
+B|50.32230|5.00537|Boulangerie Dechamps|Mo-Sa 07:00-18:00; We off; Su 07:00-15:00
+B|50.33684|5.15111|Eviga|
+B|50.34004|5.15572|Rolland-Warnon|Fr-Tu 07:45-18:30
+B|50.37124|5.02297|Nélis & Fils SA|Mo-Su 07:00-19:00
+B|50.38705|5.19417|L'Annexe Boulangerie|
+B|50.39742|5.11980|Kempinaire|
+C|50.30392|5.09798|Le Mont Blanc|
+C|50.36377|5.13250|Le p'tit Moressée|
+F|50.30447|5.10216|Cimetière de Ciney|
+F|50.31166|5.05526|Cimetière de Braibant|
+F|50.32056|5.18722|Cimetière de Scoville|
+F|50.32448|5.00340|Cimetière de Spontin|
+F|50.32974|5.12054|Cimetière d'Emptinne|
+F|50.33202|5.06556|Cimetiere de Natoye|
+F|50.33643|5.18029|Cimetière de Achet|
+F|50.34602|5.15721|Cimetière de Hamois|
+F|50.35595|5.11972|Cimetière de Schaltin|
+F|50.37205|5.06712|Cimetière de Florée|
+F|50.37457|5.02970|Cimetière d'Assesse|
+F|50.38524|5.15213|Cimetière de Barsy|
+F|50.38814|5.18409|Cimetière de Flostoy|
+F|50.38937|5.02749||
+F|50.39543|5.12149||
+M|50.30156|5.11168|ALDI|Mo-Sa 08:30-19:00
+M|50.30729|5.11762|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.30927|5.12022|Biorganix|
+M|50.31274|5.14006|Esso Shop|
+M|50.32251|5.00160|Le Panier de Victor|Mo-Fr 07:00-19:30; Sa-Su,PH 08:30-19:30
+M|50.33917|5.05439|Panier de Victor|
+M|50.34149|5.15744|Mini Market Hamois|Mo-Sa 07:30-19:00; Su 08:00-14:00
+M|50.36786|5.04331|Ecomarché Assesse|
+M|50.36830|5.02582|Li Bia Bokal|Mo-We,Fr,Sa 10:00-18:00; Th off
+W|50.34582|5.15763||24/7

@@ -1,0 +1,98 @@
+B|49.31716|8.81379|Seppl's Backstube|Mo-Sa 06:00-20:00; Su 08:00-11:00
+B|49.32276|8.81784|Bäckerei Grimminger|
+B|49.32610|8.97558|Schieck|Mo-Tu,Th-Fr 06:00-13:00,15:00-18:00; We 06:00-13:00; Sa 06:00-12:00; Su,PH off
+B|49.33715|8.91111|Allgeier|Mo-Fr 06:00-18:00; Sa 06:00-12:30; Su 08:00-17:00
+B|49.33935|8.80044|Frick|Mo,Tu,Th,Fr,Sa 07:00-12:00; Su 08:00-11:00
+B|49.35366|8.99165|Tannis Backwerk|
+B|49.35542|8.94470|H. Kaltschmitt|Mo,Tu,Th,Fr 06:30-13:00,15:00-18:00; We 06:30-13:00; Sa 06:30-12:30; Su 08:00-11:00
+B|49.35621|8.94381||
+B|49.35643|8.98587|Frick|
+B|49.36025|8.80420|Allgeier|
+B|49.37527|8.96185|Streib - Bäckerei, Konditorei|
+B|49.38879|8.80382|Südstadtbäckerei Reinhold|Mo,Tu,Th,Fr 06:00-17:00; We,Sa 06:00-12:00
+B|49.39654|8.80526|Frick|Mo-Sa 07:00-21:00
+C|49.32181|8.82011|Eiscafe und Pizzaria da Maria|PH,Tu-Su 09:30-21:00
+C|49.35364|8.94940|El Gringo|
+C|49.35454|8.94511|Lille Café|Tu,We,Sa 09:00-14:00; Th,Fr 09:00-17:00
+C|49.35492|8.98938|Ice Time|
+C|49.35496|8.87053|Café Montanari|
+C|49.35558|8.98763|Alltagsglück Cafe & Mehr|We-Su 09:00-18:00
+C|49.35944|8.81190|Eiscafé Tremiti|
+C|49.35975|8.81125|Antoniushof|
+C|49.37832|8.98635|Caféteria|
+C|49.38875|8.80382|Cafe Münzenbach|
+C|49.39306|8.80015|m&e|Tu-Fr 08:30-17:00; Sa,Su 09:30-17:00
+C|49.39855|8.83616|Goldrand|Sa-We,PH 12:00-18:00
+C|49.39876|8.83611|Chocolaterie im Gasthaus zur Burg|We-Sa 11:30-18:00; Su 11:30-17:00
+F|49.30007|8.82740|Friedhof Zuzenhausen|
+F|49.31546|8.88084||
+F|49.31622|8.86466|Friedhof Eschelbronn|
+F|49.31646|8.88822|Evangelischer Friedhof|
+F|49.32001|8.82439|Friedhof Meckesheim|
+F|49.32040|8.82432|Jüdischer Friedhof Meckesheim|
+F|49.32619|8.96897|Friedhof Helmstadt|
+F|49.33678|8.85235|Friedhof Mönchzell|
+F|49.33953|8.80273|Friedhof Mauer|
+F|49.34084|8.91145|Friedhof Epfenbach|
+F|49.34664|8.88272|Friedhof Spechbach|
+F|49.35051|8.99012|Friedhof Aglasterhausen|
+F|49.35449|8.94314|Friedhof Reichartshausen|
+F|49.35657|8.86550|Friedhof Lobenfeld|
+F|49.35994|8.80519|Friedhof Wiesenbach|
+F|49.36113|8.93576|Ruhehain unter den Eichen|sunrise-sunset
+F|49.37326|8.96130|Friedhof Michelbach|
+F|49.37618|8.98218|Friedhof Unterschwarzach|
+F|49.37686|8.89319|Friedhof Waldwimmersbach|
+F|49.38032|8.84045||
+F|49.38572|8.99559|Friedhof Oberschwarzach|
+F|49.39169|8.86084|Friedhof Mückenloch|
+F|49.39375|8.93146|Friedhof Haag|
+M|49.30171|8.91567|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.30256|8.90923|Lidl|Mo-Sa 07:00-21:00; Su off
+M|49.30294|8.91004|Rewe|Mo-Sa 07:00-22:00; Su off
+M|49.31729|8.81376|REWE|Mo-Sa 07:00-22:00
+M|49.31967|8.81511|Penny Meckse|Mo-Sa 07:30-21:00; PH off
+M|49.32168|8.86838|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.32317|8.81469|Lidl|Mo-Sa 07:00-21:00
+M|49.32370|8.81364|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.32471|8.96981|PENNY|Mo-Sa 08:00-21:00;Su,PH off
+M|49.33769|8.91102|Dorfladen Epfenbach|Mo,We 08:00-14:00; Tu,Th,Fr 08:00-18:00; Sa 08:00-13:00
+M|49.34709|8.98300|Aldi Süd|Mo-Sa 08:00-20:00;Su,PH off
+M|49.34800|8.98415|Lidl|Mo-Sa 08:00-20:00;Su,PH off
+M|49.34897|8.98815|EDEKA|Mo-Sa 08:00-20:00
+M|49.35428|8.94249|Yobsti|Mo-Su 06:00-22:00
+M|49.35583|8.87053|Yobsti|Mo-Su 06:00-22:00
+M|49.35961|8.98226|PENNY|Mo-Sa 07:00-21:00
+M|49.36988|8.87744|PENNY|Mo-Sa 07:30-21:00
+M|49.37253|8.98098|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su, PH off
+M|49.38000|8.80099|Penny|Mo-Sa 08:00-20:00
+M|49.38816|8.80321|Kornblume Neckargemünd|Mo-Fr 09:00-18:30;Sa 09:00-13:00
+M|49.38823|8.85756|Conny's Lädchen|Mo-Sa 06:00-13:00; Tu,Th,Fr 15:00-18:00; PH off
+M|49.39310|8.80006|Naggisch - Dein unverpackter Bioladen GbR|Mo-Fr 09:00-18:00
+M|49.39584|8.80701|Lidl|Mo-Sa 07:00-21:00
+M|49.39636|8.80557|REWE|Mo-Sa 07:00-22:00; Su,PH off
+M|49.39688|8.80210|Aldi Süd|Mo-Sa 08:00-20:00, PH off
+M|49.39732|8.85123|Edeka|
+M|49.39738|8.84957|Netto Marken-Discount|Mo-Sa 07:00-21:00
+T|49.31936|8.81923||08:00-22:00
+T|49.31981|8.82502||
+T|49.35155|8.86839||
+T|49.36052|8.93801||08:00-20:00
+T|49.36446|8.86484||
+T|49.36911|8.98627||
+T|49.39217|8.80007||
+T|49.39874|8.83704||
+W|49.30261|8.86118|Hoffenheimer Brünnle|
+W|49.31526|8.88053||
+W|49.31548|8.87989||
+W|49.31554|8.88035||
+W|49.31555|8.88085||
+W|49.31565|8.88217||
+W|49.31607|8.86433||
+W|49.31613|8.88827||
+W|49.31634|8.86503||
+W|49.31680|8.86486||
+W|49.31955|8.81925||
+W|49.31993|8.82356||
+W|49.37037|8.98993||
+W|49.39306|8.80017|Refill-Station|Mo closed, Tu-Fr: 09:00-17:00, Sa,Su: 09:30-17:00

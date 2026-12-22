@@ -1,0 +1,53 @@
+B|51.60401|6.37692|Tebart|Mo-Fr 06:00-18:30; Sa 06:00-13:00; Su 07:30-11:00
+B|51.61259|6.37435|Siebrecht|
+B|51.62542|6.20057|Reffeling|Sa 06:00-17:00; Su 07:00-17:00; Mo-Fr 06:00-18:30
+B|51.62643|6.20015|Hosselmann|Mo-Sa 06:00-20:00; Su,PH off
+B|51.63283|6.27704|Kürvers|
+B|51.64445|6.37977|Gerads|
+B|51.66249|6.26553|Büsch|Mo-Sa 07:00-21:00; Su 07:00-12:00
+B|51.66757|6.27149|Spiegelhoff|Su-Mo off; Tu-Th 07:00-13:00,15:00-18:30; Fr 12:00-18:30; Sa 07:00-12:30
+B|51.66846|6.27247|Heicks-Teutenberg|Mo-Fr 05:30-18:00; Sa 05:30-13:00; Su 07:00-12:00
+B|51.66858|6.27270|Groß|Mo-Fr 05:30-18:00; Tu off; Sa 05:30-17:00; Su 07:00-17:00; PH Tu 07:00-17:00
+B|51.69578|6.38130|Bäckerei Gerads|Mo-Th 07:00-19:00; Fr-Sa 07:00-18:00; Su 07:00-12:00
+C|51.60745|6.37629|Egon's Eiscafe|
+C|51.60899|6.37603|Lieblingsplatz by Egons Eiscafé|Mo 11:00-21:30; Tu-Th 09:00-21:30; Fr-Sa 09:00-22:00; Su 09:00-21:30
+C|51.62532|6.20118|Eiscafé Alpago|
+C|51.62939|6.20375|Café Eselsohr|Mo-Th 09:00-12:00; Fr-Su 09:00-17:00
+C|51.66712|6.27159|Café Konkret|Th 15:00-16:30; Sa 10:00-11:30
+C|51.66878|6.27322|Eisdiele|
+C|51.67112|6.28985|Hohe Mühle|Sa-Su 14:30-17:00 // "nach Vereinbarung"
+C|51.69813|6.37652|Eiscafé Da Tony|Mo,We-Su 15:00-21:00; Tu off
+F|51.61243|6.37847||
+F|51.61715|6.37963||
+F|51.62594|6.20982||
+F|51.63115|6.20464||
+F|51.63327|6.27434|Friedhof Kervenheim|
+F|51.63725|6.20859|Kriegsgräberstätte|
+F|51.64548|6.38008|Katholischer Friedhof Labbeck|
+F|51.65072|6.32673|Friedhof Uedemerbruch|
+F|51.67154|6.27680|Friedhof Uedem|
+F|51.67154|6.27700||
+F|51.67166|6.27623||
+F|51.68091|6.39424||
+F|51.68945|6.26273|Friedhof Keppeln|
+M|51.60204|6.38185|Lidl|Mo-Sa 07:00-21:00
+M|51.60334|6.37656|Rewe Peeters|Mo-Sa 07:00-22:00
+M|51.60568|6.37563|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.61258|6.37403|K+K|Mo-Sa 07:00-22:00
+M|51.62095|6.20933|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|51.62534|6.20031|Penny|
+M|51.62650|6.20029|Rewe Lamers|Mo-Sa 06:00-22:00; Su,PH off
+M|51.66208|6.26571|Aldi Süd|Mo-Sa 08:00-20:00
+M|51.66228|6.26539|Edeka Puleo|Mo-Sa 07:00-20:00
+M|51.66668|6.26952|Wenkler-Warenhandel|
+M|51.66739|6.27482|Netto Marken-Discount|Mo-Sa 07:00-22:00; PH off
+M|51.69577|6.38109|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su off
+T|51.61729|6.35412||
+T|51.62635|6.20932||
+T|51.62683|6.29346||
+T|51.66156|6.37317||
+T|51.66211|6.37193|Sanitärhaus Fliederweg|
+T|51.67073|6.28806||
+T|51.69975|6.37696||
+W|51.61054|6.37048||
+W|51.66866|6.27347||

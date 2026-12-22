@@ -1,0 +1,43 @@
+B|53.46124|12.02973|Lau|Mo-Fr 06:30-13:00; Sa 06:30-11:30; Su, PH off
+B|53.46125|12.02976|Bäckerei und Konditorei Lau|Mo-Fr 06:30-13:00; Sa 06:30-11:30; Su, PH off
+B|53.46233|12.02035|Landbäckerei Lutz Blum|Mo-Fr 07:00-19:00; Sa 07:00-14:00; Su,PH off
+B|53.46293|12.04264|Landbäckerei Lutz Blum|Mo-Fr 07:00-19:00; Sa 07:00-14:00
+B|53.46306|12.03657|Bäckerei Lau GmbH & Co. KG|Mo-Sa 06:30-18:00; Su,PH off
+B|53.46467|12.02614|Lau|Mo 06:00-13:00; Tu-Fr 06:00-17:00; Sa 06:00-11:00, Su off
+B|53.46598|12.03957|Lau|Mo-Sa 07:00-18:00; Su,PH closed
+C|53.46127|12.02971|Lau|Mo-Fr 06:30-13:00; Sa 06:30-11:30; Su, PH off
+C|53.46202|12.02944|Die Eisdiele Lübz|11:00-18:00
+C|53.46602|12.03949|Lau|Mo-Sa 07:00-18:00; Su,PH closed
+F|53.40283|12.01116|Friedhof Burow|
+F|53.40304|12.12088|Friedhof Karbow|
+F|53.40745|12.05519|Friedhof Kreien|
+F|53.42491|12.15454|Friedhof Schlemmin|
+F|53.43716|12.01099|Friedhof Gischow|
+F|53.44219|12.08329|Friedhof Benzin|
+F|53.44674|12.12607|Friedhof Kritzow|
+F|53.45431|12.06232|1. Ehrenhein Soldatenfriedhof 1.WK|
+F|53.45563|12.02760|Friedhof Lübz|
+F|53.45699|12.00040|Friedhof Lutheran|
+F|53.45907|12.04293|Jüdischer Friedhof|
+F|53.46318|12.10874|Friedhof Broock|
+F|53.46571|12.18236|Friedhof Barkow|
+F|53.48525|12.04547|Friedhof Ruthen|
+F|53.49524|12.15120|Friedhof Kuppentin|
+F|53.49900|12.07423|Friedhof Weisin|
+M|53.46231|12.02058|Netto|Mo-Sa 08:00-20:00; Su,PH off
+M|53.46295|12.04299|Norma|Mo-Sa 07:00-20:00; Su,PH off
+M|53.46318|12.03661|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|53.46325|12.04680|Aral|Mo-Su,PH 06:00-20:00
+M|53.46499|12.04249|Shell|24/7
+M|53.46586|12.04062|Aldi|Mo-Sa 07:00-20:00; Su,PH off
+M|53.46588|12.02399|Lidl|Mo-Sa 07:00-20:00; Su,PH off
+M|53.46635|12.03937|Rewe|Mo-Sa 07:00-22:00; Su,PH closed
+M|53.46916|12.02357|Raiffeisen|Mo-Fr 06:30-18:00; Sa 08:00-12:00; Su,PH off
+T|53.40129|12.01379||
+T|53.45775|12.13234||
+T|53.46032|12.02679||
+T|53.46239|12.02969||
+T|53.46547|12.03068||Tu-Th 05:30-13:00; Mo,Fr 06:00-10:00
+T|53.46601|12.03974||Mo-Th 06:00-22:00; Fr 06:00-16:00; Sa,Su,PH off
+T|53.46911|12.02357||
+T|53.49081|12.13877||

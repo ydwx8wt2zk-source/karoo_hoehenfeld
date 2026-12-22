@@ -1,0 +1,34 @@
+B|52.70497|8.49338|Bäckerei Behrens-Meyer|Mo-Fr 06:30-18:00; Sa 06:30-17:00; Su 08:00-11:00
+B|52.70635|8.49403|Wolke|Mo-Sa 08:00-19:00; PH off
+B|52.70828|8.50585|Landbäckerei Niemeyer|Mo-Fr 08:00-20:00; Sa 08:00-18:00
+B|52.71009|8.50273|Wolke|Mo-Fr 05:30-19:00; Sa 05:30-17:00; Su 07:30-11:00
+B|52.73718|8.56329|Bramstedt's Backstube|Tu-Sa 05:30-12:30
+B|52.78855|8.43378|Café zum Hartensbergsee|
+B|52.79000|8.42839|Landbäckerei Diekhaus|Mo-Fr 05:30-18:00; Su 07:30-12:00; Sa 05:30-16:30
+C|52.70787|8.50876|Welthaus Barnstorf|
+C|52.71019|8.50340|Eiscafé Serenissima|
+C|52.72747|8.55522|Cafediele Schmolterho|We 15:00-18:00; Su 14:00-18:00; PH 14:00-18:00 // "nach Vereinbarung"
+C|52.76247|8.43733|Sarah's Tortenstübchen|
+C|52.77214|8.48701|Anne's Bauerngartencafé|
+C|52.77441|8.54524|Kaffeezeit|
+C|52.78604|8.43075|Eiscafe Cortina|11:00-21:00
+C|52.79361|8.44094|Zur Quelle|Su 14:00+
+F|52.70695|8.50016|Jüdischer Friedhof|
+F|52.70708|8.50541||
+F|52.71181|8.49924||
+F|52.73582|8.55616||
+F|52.77154|8.55247|Friedhof|
+F|52.78400|8.43063||
+F|52.78684|8.43321||
+M|52.70521|8.49338|Lidl|Mo-Sa 08:00-21:00; Su,PH off
+M|52.70614|8.49392|Combi|Mo-Sa 08:00-21:00; PH off
+M|52.70849|8.50567|EDEKA Kruber|Mo-Fr 08:00-20:00; Sa 08:00-18:00
+M|52.71023|8.50248|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|52.71291|8.51017|PENNY|Mo-Sa 07:00-21:00; Su,PH off
+M|52.77336|8.54657|nah und gut Humpe|Mo-Fr 07:00-18:30; Sa 07:00-18:00
+M|52.77680|8.40433|Heide-Kauf|Mo-Fr 05:30-18:00; Sa 06:00-13:00; Su 08:00-12:00
+M|52.78279|8.43040|Aldi|Mo-Sa 07:00-20:00; PH off
+M|52.78877|8.43391|EDEKA Nielsen|Mo-Fr 08:00-20:00, Sa 07:30-20:00
+M|52.79289|8.42444|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+T|52.71910|8.50122||closed
+T|52.79213|8.44804||

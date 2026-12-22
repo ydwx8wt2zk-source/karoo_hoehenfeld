@@ -1,0 +1,37 @@
+B|52.43833|8.38498|Bäckerei Schmidt|Mo-Fr 05:30-16:00; Sa 05:30-12:00; Su 07:30-11:00
+B|52.44327|8.34547|Bäckerei Overmeyer|
+B|52.46929|8.37507|Overmeyer Bäckerei und Konditorei|Mo-Sa 08:00-20:00
+B|52.46984|8.37304|Hartmann|Mo-Sa 07:00-18:00
+B|52.47068|8.37418|Bäckerei Schmidt|Mo-Fr 05:30-19:00; Sa 05:30-18:00; Su 07:30-16:00
+B|52.47107|8.37338|Landbäckerei Niemeyer|
+B|52.49563|8.35683|Bäckerei Overmeyer|Mo-Fr 06:00-18:00; Su 08:00-17:00; Sa 06:00-17:00
+C|52.43744|8.27439|Eiscafé Casa del Sol|
+C|52.46114|8.36325|Das Cafe|Mo-Fr 14:00-18:30; Sa 11:00-18:00
+C|52.46552|8.37569|Schooti's|
+C|52.47241|8.30424|Schäferhof Cafe|Sa-Su 14:00-18:00
+C|52.48589|8.35606|Café Landlust|
+C|52.49077|8.35607|Hofcafé Möller|Tu-Su 12:00-17:00
+C|52.49468|8.35385|Marina`s Café & More am Dümmersee|Mo 09:00-13:00; We-Su 09:00-18:00;Dec off
+C|52.49548|8.35678|Eismanufaktur Hüde|Mo-Su 11:00-19:00
+F|52.42454|8.20658||
+F|52.42663|8.33783|Friedhof Drohne|
+F|52.43654|8.27581||
+F|52.43928|8.38909|Friedhof Haldem|
+F|52.43959|8.29034||
+F|52.43963|8.27455||
+F|52.44143|8.34908|Friedhof Dielingen|
+F|52.44992|8.36822|Stemshorn|
+F|52.45965|8.37890|Friedhof Lemförde|
+M|52.43421|8.39605|Hahme Frische Markt|Mo-Fr 06:00-22:00
+M|52.43634|8.27325|Tabakwaren Dörfler|
+M|52.43643|8.27086|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|52.44181|8.35268|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|52.46911|8.37474|Combi|Mo-Sa 08:00-21:00
+M|52.46965|8.37343|EDEKA Hartmann|Mo-Sa 08:00-21:00
+M|52.47087|8.37336|Aldi|Mo-Sa 07:00-21:00
+M|52.49091|8.35636|Hofladen am Dümmer - Die Gemüsegärtner - 100% Bio|Tu-Fr 09:30-18:00; Sa-Su 08:30-18:00
+T|52.44314|8.28211||
+T|52.48060|8.34355||
+T|52.49643|8.35334||
+T|52.49824|8.35317||
+W|52.43583|8.32123|Trinkwasserspender am Wasserwerk in Dielingen|

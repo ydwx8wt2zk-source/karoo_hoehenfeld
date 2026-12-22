@@ -1,0 +1,70 @@
+B|52.54923|5.91992|Bakkerij Happen|Mo-Sa 07:00-16:00
+B|52.55487|5.91674|G. Klappe|
+B|52.55532|5.92024|MultiVlaai|Mo-Fr 09:00-17:30; Sa 09:00-17:00
+B|52.55552|5.91998|Bakker Bart|Mo-Th 08:00-18:00; Fr 08:00-21:00; Sa 08:00-17:00
+B|52.55770|5.91605|Bakkerij Breet|Mo-Fr 08:00-17:30; Sa 07:00-17:00; Su off
+B|52.55851|5.91607|Lalaloes|
+B|52.55975|5.90115|René Vermeij|Mo-Fr 08:30-18:00; Sa 08:00-17:00
+B|52.55978|5.91559|Banketbakkerij Smit|
+B|52.56516|5.92963|De Echte Bakker|Tu-Sa 08:30-12:30
+B|52.56583|5.92954|Bakkerij Vermeij - De Echte Bakker|Mo-Th 08:30-18:00; Fr 08:30-21:00; Sa 08:00-17:00
+C|52.51239|5.95963|Rustpunt Het Jachthuis|
+C|52.51336|5.87371|Rustpunt Noorderrust|
+C|52.52881|5.96329|IJsselzicht|
+C|52.53301|5.94274|Rustpunt Fruitverkoop Hamberg|
+C|52.55408|5.95794|Rustpunt Sonnenberg|
+C|52.55540|5.92049|Shisha Lounce|
+C|52.55551|5.91840||
+C|52.55564|5.91874|Karin's Dapur|
+C|52.55566|5.91880|Zin|
+C|52.55614|5.91875|Hapje Heppie|
+C|52.55692|5.91803|d' Uutschieter|Mo-Th 08:30-18:00; Fr 08:30-21:00; Sa 08:30-18:00; Su off
+C|52.55705|5.91792|Kamper Genot|
+C|52.55726|5.91803|De Groene Vlinder|
+C|52.55752|5.91778|Bokadillos|
+C|52.55793|5.91588|De Moriaan|
+C|52.55840|5.91600|Cafetaria t'middelpunt (snackmuur)|
+C|52.55843|5.91582|Eetcafe De Tijd|
+C|52.55916|5.91611|Smit|
+C|52.55946|5.91759|Ponton|
+C|52.55986|5.91552|IJssalon Marena|
+C|52.55989|5.91549|FILTER|We-Sa 09:30-17:00; Su 09:30-16:00
+C|52.57828|5.94496|Rustpunt Plukken bij Het|
+C|52.59249|5.95767|Rustpunt ERF-1|
+F|52.52886|5.96698|Algemene Begraafplaats Wilsum|
+F|52.54040|5.91383|Begraafplaats Bovenbroek|
+F|52.56333|5.93356|Kerkhof Parochie O.L. Vr. Onbevlekte Ontvangenis|
+F|52.56850|5.93556|Algemene begraafplaats IJsselmuiden|
+F|52.56937|5.93570|Algemene begraafplaats "De Zandberg" Kampen|
+F|52.56974|5.93415|Joodse Begraafplaats|
+F|52.57030|5.93550|RK Begraafplaats|
+F|52.57805|5.93447|Begraafplaats Grafhorst|
+M|52.50538|5.97104|SPAR express|Mo-Fr 06:00-21:00; Sa-Su 08:00-21:00
+M|52.53320|5.91656|Albert Heijn|Mo-Sa 07:00-22:00; Su 12:00-18:00
+M|52.53371|5.91639|ALDI|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00; Su 12:00-18:00
+M|52.54275|5.91924||24/7
+M|52.54835|5.91058|Albert Heijn|Mo-Sa 08:00-20:00; Fr 08:00-21:00
+M|52.54929|5.91982|De Buurtsuper|
+M|52.55319|5.90047|Jumbo|Mo-Sa 08:00-21:00; Su 12:00-18:00
+M|52.55466|5.94236|Vermeulen|
+M|52.55523|5.91765|Slagerij Atakan|
+M|52.55697|5.88576|Shell Shop|Mo-Fr 06:00-21:00; Sa 08:00-21:00; Su 09:00-20:00
+M|52.55751|5.88306|ALDI|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00; Su off
+M|52.55896|5.91193|Albert Heijn|Mo-Sa 08:00-22:00; Su 12:00-18:00
+M|52.55932|5.90034|Jumbo|Mo-Sa 08:00-21:00; Su 12:00-18:00
+M|52.55945|5.90038|Lidl|Mo-Sa 08:00-21:00; Su 12:00-18:00
+M|52.56442|5.94073|Nettorama|Mo-Sa 07:00-21:00
+M|52.56513|5.93059|PLUS Anne-Jan van Dijk|Mo-Sa 07:00-21:00
+M|52.56667|5.89629|Nettorama|Mo-Sa 08:00-21:00; Su12:00-18:00
+M|52.56744|5.87795||24/7
+M|52.57524|5.93318|Lidl|Mo-We 08:00-20:00; Th,Fr 08:00-21:00; Sa 08:00-20:00
+T|52.50996|5.85277||
+T|52.55501|5.81250||
+T|52.55877|5.91399|Urinal|
+T|52.56010|5.92111||24/7
+T|52.56115|5.91485||
+T|52.56398|5.93857||Mo-Sa 00:00-24:00
+W|52.53334|5.91345||
+W|52.55886|5.91711||
+W|52.55994|5.92165||
+W|52.56114|5.91482||

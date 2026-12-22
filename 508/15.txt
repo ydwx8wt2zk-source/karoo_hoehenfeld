@@ -1,0 +1,86 @@
+B|50.80257|3.12322|Emmanuel|
+B|50.80456|3.11188|Wevan|
+B|50.80566|3.11194|Brood banket Ons Dorp|
+B|50.80762|3.07427|Bakkerij Galloo|
+B|50.80913|3.08113|Bakkerij beyls|
+B|50.81085|3.17163|Debal|
+B|50.81150|3.19175|Casteleyn-Vandaele|
+B|50.81170|3.07674|Bakkerij Bernard|Tu-Th 07:00-18:30; Fr-Su 06:30-18:30
+B|50.81210|3.19455|Baguette Bar|Mo-Fr 05:00-16:00
+B|50.81283|3.19751|Huybrecht|Mo,We 05:00-13:00,16:00-18:00; Su 05:00-13:00
+B|50.83603|3.19688|Gaeremynck|Mo,We 07:00-19:00; Tu off; Th 07:00-19:00; Fr,Sa 07:00-18:00; Su 07:00-15:00
+B|50.83785|3.16538|Tartatoeje|
+B|50.84948|3.02401|Brood en Banket Wouter|
+B|50.85891|3.12467|Decock|
+B|50.89079|3.06458|Simon & Katlijn|Tu-Su 06:30-18:30
+B|50.89122|3.06276|Bakkerij Guy|Mo,We,Fr,Sa 06:30-18:30; Su 06:30-12:30
+B|50.89938|3.02065|Fijnbakkerij Passchendaele|
+B|50.89991|3.02142|Bakkerij Moeyaert|
+C|50.80939|3.18574|Caramello|
+C|50.82227|3.02255|Het Visputje|Mo,We,Fr-Su 10:00-00:00; Th 10:00-20:30
+C|50.82675|3.04092|Geluwebroekhoeve|Su 13:00-20:00
+C|50.83474|3.09448|Automaat|
+C|50.84732|3.02332|De Geite|
+C|50.84774|3.02461|Den Olijf|
+C|50.84888|3.14676||
+C|50.84914|3.02437|Brouwershof|
+F|50.80006|3.11230|Menen Communal Cemetery|
+F|50.80022|3.11235|Begraafplaats Menen Zandputstraat|
+F|50.80838|3.17714||
+F|50.80859|3.17819|Wevelgem Communal Cemetery|
+F|50.80879|3.17111|Begraafplaats Wevelgem|
+F|50.80933|3.17040||
+F|50.80975|3.15094|Deutscher Soldatenfriedhof Menen|
+F|50.81080|3.08085|Begraafplaats Geluwe|
+F|50.81168|3.11249|Begraafplaats Menen Dadizelestraat|
+F|50.81579|3.02050|Begraafplaats Kruiseke|
+F|50.83312|3.12333|Kezelberg Military Cemetery|
+F|50.83919|3.16880|Kerkhof|
+F|50.83962|3.16815|Moorsele Communal Cemetery|
+F|50.84046|3.16737|Moorseele Military Cemetery|
+F|50.84857|3.08712||
+F|50.84863|3.08860|Dadizele Communal Cemetery|
+F|50.84869|3.08772|Dadizeele New British Cemetery|
+F|50.84881|3.08845||
+F|50.85074|3.12721|Begraafplaats Ledegem|
+F|50.85196|3.01945||
+F|50.85748|3.12744|Ledeghem Military Cemetery|
+F|50.85776|3.19896||
+F|50.86732|3.08454||
+F|50.86801|3.14691|Begraafplaats Rollegem-Kapelle|
+F|50.87727|3.17484|Begraafplaats Sint-Eloois-Winkel|
+F|50.89125|3.11798|Begraafplaats Beitem|
+F|50.89211|3.06823||
+F|50.89230|3.06979|Begraafplaats Moorslede|
+F|50.89237|3.06760|Moorslede Communal Cemetery|
+M|50.80314|3.10456|Jumbo|Mo-Su 08:00-20:00
+M|50.80434|3.16360|Spar|Mo 13:00-20:00; Tu-Fr 08:00-20:00; Sa 08:00-19:00; Su 08:00-12:00
+M|50.80468|3.09693|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.80532|3.11105|Ons Dorp|
+M|50.80589|3.09353|Lidl Wervik|
+M|50.80731|3.17813|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|50.80818|3.11167|Mini Market Jacintha & Rik|
+M|50.80870|3.07993|Aldi|
+M|50.80908|3.18345|Nachtshop|
+M|50.80979|3.12209|Arta|
+M|50.81411|3.17394|Roby|Tu-Fr 08:30-12:00,14:00-18:30; Sa 08:30-12:00,14:00-18:00; Su 08:00-12:00
+M|50.81942|3.16711|Voedingsmarkt Gerda|
+M|50.83853|3.16343|Spar|Mo 13:00-19:00; Tu-Fr 08:30-19:00; Sa 08:30-18:00; Su 08:30-12:00
+M|50.85011|3.02493|Spar|
+M|50.85183|3.09853|Spar Dadizele|Mo-Sa 08:00-19:00; Su 08:00-12:00
+M|50.86150|3.13580|Alvo|
+M|50.86878|3.14697|Superette Capellehof|
+M|50.87518|3.18073|Spar|
+M|50.87584|3.00157|Shop N Go|24/7
+M|50.89174|3.05273|Buurtwinkel|
+M|50.89287|3.06139|Carrefour Market|Tu-Sa 08:00-19:00; Mo 12:00-19:00; Su 08:00-12:30
+M|50.89341|3.04640|ALDI|Mo-Sa 08:30-19:00
+M|50.89619|3.03390|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+T|50.81256|3.07676||
+T|50.85072|3.09480||Mo-Su 07:30-18:30
+T|50.85141|3.09619||Mo-Su 10:00-16:00
+T|50.88731|3.00082||PH open
+T|50.88926|3.05504||Mo-Th 07:30-08:30, 14:00-21:00; Fr 07:30-08:30, 13:00-21:00; Sa 14:00-18:00; Su 07:30-12:00, 14:00-18:00
+T|50.89113|3.06131||Mo-Fr 08:00-19:00
+W|50.86783|3.14663||
+W|50.89135|3.06842||

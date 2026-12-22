@@ -1,0 +1,11 @@
+B|54.41290|10.41396|Glüsing|"Saisonbedingter Wechsel der Öffnungszeiten"
+B|54.41433|10.41339|Probsteier Bäcker|Mo-Su 07:30-16:30
+C|54.41281|10.41690|Oma’s Kaffeestuuv|Mo-Su 12:00-17:30; Nov 20-Dec 23 off
+C|54.41430|10.41347|Eis-Meyer|
+M|54.41304|10.41399|Frischemarkt Alpen|Mo-Sa 07:00-20:00; Su 11:00-17:00
+T|54.41029|10.41038||
+T|54.41124|10.41271||
+T|54.41214|10.41765||
+T|54.41268|10.41474||Mo-Su 09:00-16:00
+T|54.41446|10.41287||"seasonal"
+T|54.41739|10.40736||

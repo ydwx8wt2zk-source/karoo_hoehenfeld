@@ -1,0 +1,29 @@
+B|51.30327|14.24634|Dampfbäckerei Scholze|Tu-Fr 06:00-12:00,13:00-16:00, Sa 06:00-10:00; PH off
+B|51.30869|14.32725|Feinbäckerei Bresan|
+B|51.30910|14.33417|Zur Alten Mühle|
+B|51.31001|14.32933|Feinbäckerei Bresan|Mo-Fr 06:00-17:00; Sa 06:00-10:00; Su 07:00-10:00,13:00-17:00; PH off
+B|51.34799|14.21698|Brězanec pjekarnja|
+B|51.36825|14.30857|Knappenseebäcker|Mo-Fr 05:00-17:00; Sa 05:00-10:30; Su,PH off
+B|51.38338|14.23422|Bäckerei Bresan|
+B|51.38382|14.24711|Konditorei-Bäckerei-Partyservice Kupke|Mo-Fr 07:00-17:00; Sa 07:00-11:00; Su 14:00-16:30; PH off
+B|51.38487|14.24342|Bäckerei Bresan|Mo-We 06:00-12:00; Fr 06:00-13:00; Sa 06:00-11:00; Su 06:00-10:00
+B|51.39479|14.39945||
+C|51.30976|14.32621|Bäckerei-Café-Konditorei Dörfer|Mo-Fr 05:30-18:00; Sa 05:00-11:00; Su 13:30-17:00
+C|51.36497|14.31025|Rudis Cafe|
+C|51.36747|14.37021|Burg-Cafe|Sa 13:00-18:00; Su 10:00-19:00; Mo-Fr,PH off
+C|51.38382|14.23608|Café Schwupp|Tu-Su,PH 14:00-21:00; Mo off
+C|51.38566|14.24362|die Bleibe|Tu-Fr 08:00-13:30
+F|51.30222|14.24642|Ralbičanski kěrchow|
+F|51.30882|14.33330|Friedhof Königswartha|
+F|51.31017|14.32796|Alter Friedhof|
+F|51.34142|14.38379|Friedhof Steinitz|
+F|51.36710|14.30700|Friedhof Groß Särchen|
+F|51.38335|14.24003|Katholischer Friedhof Wittichenau|
+M|51.30888|14.32717|Netto Marken-Discount|Mo-Sa 06:30-21:00; Su,PH off
+M|51.31400|14.33079|diska|Mo-Sa 07:00-20:00; Su,PH off
+M|51.37837|14.27164|Latta Geflügelhof|
+M|51.38359|14.23405|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|51.38460|14.24360|Nah & Gut|Mo-Fr 08:00-18:00; Su,PH off; Sa 08:00-12:00
+M|51.39498|14.39938|Netto Marken-Discount|Mo-Sa 07:00-20:00
+T|51.30282|14.28690||
+T|51.38429|14.24305||

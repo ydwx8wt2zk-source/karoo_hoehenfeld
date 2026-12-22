@@ -1,0 +1,157 @@
+B|51.12275|14.98293|Bäckerei & Konditorei Alexander Pätzold|
+B|51.12391|14.98249|Bäckerei Geißler|Mo-Fr 07:00-18:00; Sa 07:00-12:00; Su,PH off
+B|51.12646|14.98315|Bäckerei Schwerdtner|
+B|51.13604|14.95108|Bäckerei Geißler|Mo-Fr 06:15-12:00,14:00-16:30; Sa 06:15-11:00; Mo,Su,PH off
+B|51.13851|14.98151|Bäckerei Geißler|Mo-Fr 07:00-18:30; Sa 07:00-16:00; Su,PH off
+B|51.13919|14.98097|Goethe-Back|
+B|51.14163|14.80158|Bäckerei Schulze|Tu-Fr 05:00-13:00,Sa 05:00-09:15; Su,PH off
+B|51.14450|14.98261|Bäckerei Kämmer|Mo-Fr 06:00-17:00; Sa 06:00-10:00; PH,Su off
+B|51.14504|14.97680|Bäckerei Tschirch|Mo-Fr 05:30-17:30; Sa 06:00-11:30; PH off
+B|51.14728|14.97947|Wiener Feinbäcker Heberer|Mo-Fr 06:00-19:00; Sa-Su 07:00-17:00
+B|51.14752|14.89223|Bäckerei & Konditorei Wittig|Tu-Fr 06:30-17:00, Sa 07:00-11:00; PH off
+B|51.14786|14.94969|Café II Dreißig|Mo-Fr 05:30-18:00; Sa,Su 06:00-18:30
+B|51.14805|14.98009|Konditorei & Café Kretschmer|Mo-Fr 07:00-17:00; Sa 07:00-12:00; PH off
+B|51.14827|14.95148|Bäckerei Wittig|Mo-Fr 06:00-19:00; Sa 06:00-17:00; Su 07:00-17:00; PH off
+B|51.14836|14.94824|Bäckerei Bräsel|Tu-Fr 05:30-18:00; Sa 05:30-11:00; Mo,Su,PH off
+B|51.14856|14.94692|Bäckerei Geißler|Mo-Fr 07:00-18:00; Sa 07:00-12:00; Su,PH off
+B|51.14888|14.97586|Tschirch|Mo-Sa 06:30-19:00; Su 07:00-11:00; PH off
+B|51.15015|14.98493|Bäckerei Geißler|Mo-Fr 07:00-18:30, Sa 07:00-16:00; PH off
+B|51.15042|14.98062|Bäckerei Geißler|Mo-Fr 07:00-19:00, Sa 07:00-16:00; PH off
+B|51.15152|14.98489|Sternenbäck|Mo-Fr 07:00-18:00; PH off
+B|51.15268|14.98838|Sternenbäck|Mo-Fr 07:00-19:00; Sa 07:00-18:00; PH off
+B|51.15273|14.98618|Back2|Tu-We, Fr 08:30-16:00; Sa 09:00-12:00; Th 08:30-18:00
+B|51.15343|14.98939|Feinbäckerei Simon's|Tu-Th 06:00-14:00, Fr 06:00-15:00, Sa 06:00-11:00; Su,Mo,PH off
+B|51.15354|14.98966|Bäckerei Geißler|Mo-Fr 06:30-17:30; Sa 06:30-11:30; Su,PH off
+B|51.15423|14.98673|Bäckerei und Konditorei Schwerdtner|Mo-Fr 07:00-18:00; Sa,Su,PH 07:30-18:00
+B|51.15500|14.96941|Bäckerei Wittig|
+B|51.15501|14.98730|Wittigs Eis- & Tortenatelier|Mo-Fr 06:00-18:00; Sa 07:00-18:00; Su 08:00-18:00
+B|51.15542|14.99185|Die Altstadtbäcker|We-Fr 08:00-17:00
+B|51.15626|14.98635|Görlitzer Brotschmiede|Mo-Fr 06:30-12:30; PH off
+B|51.15843|14.98892|Bäckerei Tschirch|Mo-Fr 05:30-17:30; Sa 06:00-11:30; Su 07:00-11:00
+B|51.16405|14.97752|Sternenbäck|Mo-Fr 07:00-20:00, Sa 07:00-19:00; PH off
+B|51.16653|14.93477|Bäckerei Wittig|
+B|51.16956|14.97790|Bäckerei Geißler|Mo-Fr 07:00-19:00; Sa 07:00-18:00; PH off
+B|51.18666|14.84827|Feinbäckerei E. Melzer|Tu-Sa 06:00-17:30; Mo,Su,PH off
+C|51.13219|14.94152|Burghof|
+C|51.13730|14.80356|Eiscafe Berndt|"Vorübergehend geschlossen (Winterpause)"
+C|51.13955|14.95973|Schwerdtner|Mo-Fr 07:00-20:00; Sa 07:00-19:00; Su,PH 07:00-11:00
+C|51.14241|14.96702|Eisdiele Büchtemannhaus|Tu-Su 14:00-18:00
+C|51.14349|14.97847|Schwerdtner|
+C|51.14398|14.97965|Modellbahn-Café|
+C|51.14753|14.88986|Huckaufs Eistankstelle|Apr-Oct Mo-Su 13:30-18:00
+C|51.14756|14.89202|Kunstcafé & Atelier|Fr 14:00-18:00; Sa,Su 11:00-18:00; PH off
+C|51.14871|14.95615|Schwerdtner|
+C|51.14960|14.99651|Calvary Chappel Görlitz|Tu,Th 13:00-19:00
+C|51.14969|14.98195|Schwerdtner|Mo-Sa 07:00-19:00; Su 07:30-19:00
+C|51.14975|14.98198|Café Central|Mo-Sa 07:00-19:00; Su,PH 07:30-19:00
+C|51.14986|14.98252|Mond|Mo-Su 10:30-22:00
+C|51.15162|14.98582|Schwerdtner|Mo-Fr 07:00-18:30; Sa 07:00-18:00
+C|51.15227|14.98641|Dreißig|Mo-Su,PH 07:00-18:00
+C|51.15259|14.96641|Kaffeerösterei Büttner|Mo-Fr 10:00-16:00; Sa,Su,PH off
+C|51.15282|14.98643|La Gondola|Mo-Su 11:00-19:00
+C|51.15377|14.98769|Punkt Kaffee|Mo-Fr 09:00-17:00; Sa 09:00-14:00
+C|51.15393|14.99949|Czarna Caffka|Tu-Th 09:00-18:00; Fr-Sa 09:00-20:00; Su 09:00-18:00
+C|51.15394|14.97931|Lebensschule|
+C|51.15401|14.98224|Nachbarschaft leben|Tu 14:30-17:00; PH off
+C|51.15460|14.98817|Heine Kinobar|We-Su 17:30-23:00+
+C|51.15500|14.98575|Café 1900|Mo-Sa 09:00-18:00; Su 11:00-18:00
+C|51.15507|14.98747|Café Rosengarten|Mo-Su 10:00-20:00
+C|51.15509|14.99220|Gartencafé Emilia|Mo-Th 10:00-21:00, Fr 10:00-22:00, Sa,Su 11:00-22:00
+C|51.15584|14.98920|Dolce é Cafe|
+C|51.15589|14.98945|Café Flair|12:00-18:00
+C|51.15673|14.99265|Kränzel|Th-Mo,PH 12:00-18:00
+C|51.15687|14.99074|Kaffee am Flüsterbogen|Mo-Fr 14:00-23:59, Sa-Su 11:00-23:59
+C|51.15690|14.99125|RatsCafé|Mo-Su 12:00-18:00; Tu off
+C|51.15762|14.99299|Eisstern|Mo-Fr 14:00-18:00; Sa,Su 13:00-18:00
+C|51.15768|14.99114|Caféhaus Lucullus|Mo 12:00-17:00; Tu-Sa 10:00-18:00
+C|51.15775|14.99469|Sweet Border|
+C|51.15820|14.99106|Café Oriental|Tu-Th 15:00-22:00, Fr,Sa 15:00-24:00, Su 15:00-19:00
+C|51.15859|14.98912|Nikolai Café|Mo-Su 12:00-17:00; Th off; "nach Vereinbarung"
+C|51.16166|14.97057|BISTRO zur Magistrale|Mo-Fr 08:00-18:00, Sa 11:00-17:00, Su,PH 14:00-17:00
+C|51.16940|14.97172|Schwerdtner|Mo-Sa 07:00-20:00; PH off
+C|51.17092|14.97463|Eisdealer|Apr-Sep: Mo,We-Su 14:00-18:00; Tu,PH off
+C|51.18650|14.84823|Café am Holzbackofen|Tu-Sa 06:00-17:30; Su,PH 13:00-17:30; Mo off
+F|51.10112|14.82676|Friedwald Markersdorf|
+F|51.11758|14.98664||
+F|51.11820|14.93257||
+F|51.12407|14.85264||
+F|51.14176|14.96712||
+F|51.14206|14.80911|Sowjetischer Ehrenfriedhof|
+F|51.14271|14.88046||
+F|51.14306|14.80737|Friedhof Reichenbach|
+F|51.14371|14.93502|Friedhof Rauschwalde|Apr 01-Oct 31 Mo-Su,PH 07:00-20:00; Nov 01-Mar 31 Mo-Su,PH 08:00-19:00
+F|51.14433|14.93644|Sowjetischer Soldatenfriedhof|
+F|51.14449|14.93700|Sowjetischer Zivilfriedhof|
+F|51.14479|14.93704|Deutscher Soldatenfriedhof|
+F|51.14503|14.97948||
+F|51.15240|14.98765||
+F|51.16000|14.98760|Nikolaifriedhof|
+F|51.16314|14.98581|Alter Friedhof|
+F|51.16708|14.98291|Neuer Friedhof|
+F|51.17969|14.93751||
+F|51.17991|14.88599||
+F|51.18026|14.88353||
+M|51.12359|14.98225|Görlitzer Allerlei|
+M|51.12390|14.97822|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.12656|14.98291|Kaufland|Mo-Sa 07:00-22:00; PH off
+M|51.13867|14.98142|diska|Mo-Sa 07:00-20:00; Su,PH off
+M|51.13944|14.95913|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.14330|14.97830|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.14417|14.96758|Limit Nahkauf|Mo-Fr 07:30-18:30; Sa 07:30-12:00
+M|51.14618|14.98717|Aldi|Mo-Sa 08:00-20:00; PH off
+M|51.14773|14.95044|Lidl|Mo-Sa 07:00-21:00; PH off
+M|51.14879|14.95610|REWE|Mo-Sa 07:00-22:00
+M|51.14893|14.94703|Aldi|Mo-Sa 07:00-20:00; PH off
+M|51.14899|14.97565|PENNY. Am Bahnhof|Mo-Sa 08:00-21:00; PH off
+M|51.15056|14.98055|EDEKA|Mo-Sa 07:00-20:00; PH off
+M|51.15119|14.98607|Emma's Tante|Mo,Tu 09:00-17:00; We 09:00-15:00; Th,Fr 09:00-18:00; Sa 09:00-13:00; PH off
+M|51.15158|14.98597|Reformhaus Bio Point|Mo-Fr 09:00-18:30; Sa 09:00-13:00; Su,PH off
+M|51.15270|14.98867|Norma|Mo-Fr 08:00-20:00; Sa 08:00-18:00; PH off
+M|51.15285|14.96540|Norma|Mo-Sa 08:00-20:00; PH off
+M|51.15370|14.97585|NaturkostArche|Mo-Fr 09:30-18:30
+M|51.15374|14.98448|Bio Markt "Der grüne Laden"|Mo-Fr 09:00-18:00; Sa 09:00-12:30; PH off
+M|51.15398|14.98777|InterSupermarkt|Mo-Sa 09:00-22:00
+M|51.15416|14.98856|Weltladen|Tu-Fr 10:00-18:00; Sa 09:00-13:00
+M|51.15471|14.97921|REWE Benjamin Geschwill|Mo-Sa 06:00-22:00; PH off
+M|51.15506|14.96916|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|51.15572|14.97522|Lidl|Mo-Sa 07:00-21:00; PH off
+M|51.15695|14.99999|Biedronka|Mo-Sa 06:00-22:00; Su 09:00-20:00
+M|51.15696|14.99577|Delikatesy|
+M|51.15711|14.99538|Żabka|Mo-Sa 06:00-23:00; Su 11:00-20:00
+M|51.15729|14.99972|Lewiatan|
+M|51.15811|14.98358|Aldi|Mo-Sa 07:00-21:00; PH off
+M|51.16330|14.97267|Aral|
+M|51.16427|14.97761|Kaufland|Mo-Sa 07:00-21:00; PH off
+M|51.16957|14.97219|Marktkauf|Mo-We,Sa 07:00-20:00; Th,Fr 07:00-21:00; PH off
+M|51.16972|14.97796|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.17001|14.97070|Aldi|Mo-Sa 08:00-20:00; PH off
+T|51.10087|14.81724||
+T|51.10298|14.97722||
+T|51.11050|14.96597||
+T|51.12968|14.93248||
+T|51.13838|14.99008||
+T|51.14702|14.97963||
+T|51.14740|14.97931||Mo-Su,PH 08:15-17:30
+T|51.14830|14.97718||
+T|51.14947|14.98478||
+T|51.15030|14.98469||
+T|51.15138|14.99372||
+T|51.15238|14.98822||
+T|51.15288|14.98689||
+T|51.15466|14.97890||
+T|51.15618|14.98984||
+T|51.15631|14.99188||
+T|51.15791|14.98949||
+T|51.16076|14.98781||
+T|51.16181|14.98423||
+T|51.16452|14.96619||
+T|51.16900|14.97217||
+T|51.18007|14.88238||
+T|51.18645|14.98556||
+T|51.18688|14.99317||
+W|51.15181|14.98540||24/7
+W|51.15276|14.98587||
+W|51.15392|14.98839||
+W|51.15453|14.98513||
+W|51.15549|14.98864||
+W|51.16824|14.97710||

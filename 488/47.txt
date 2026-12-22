@@ -1,0 +1,179 @@
+B|48.80045|9.52912|Schulze|Mo-Fr 06:30-18:00; Sa 06:30-13:00; PH,Su off
+B|48.80125|9.47903|Stritzelberger|Tu-Sa 06:30-17:00; Su 12:00-17:00
+B|48.80265|9.52626|Antep Backstube und Imbiss|
+B|48.80287|9.53264|Bäckerei Efsane|Mo-Fr 06:00-18:00; Sa 07:00-16:00; Su 08:00-16:00
+B|48.80407|9.52844|Zucker-Kunst|"nach Vereinbarung"
+B|48.80518|9.47816|Schulze|Mo-Fr 08:00-20:00; Sa 08:00-18:00; Su off
+B|48.80535|9.52877|Weigele|Mo-Fr 06:30-18:30; Sa 07:00-13:00; Su,PH off
+B|48.80536|9.52892|Maurer|Mo-Fr 06:30-18:30; Sa 06:30-16:00; Su 08:00-17:00
+B|48.80597|9.52861|mayers|Mo-Fr 06:30-18:00; Sa 06:00-14:00; Su,PH 08:00-11:00
+B|48.80618|9.52682|Balkan Bäckerei|
+B|48.80628|9.51393|Schöllkopf|
+B|48.80638|9.52678|Maurer|Mo-Fr 07:30-18:00; Sa 07:00-14:00; PH off
+B|48.80653|9.51715|Markt Bäckerei|Mo-Sa 08:00-21:00; PH off
+B|48.80666|9.53014|Maurer|Mo-Fr 07:00-19:00; Sa 07:00-17:00; Su 08:00-17:00
+B|48.80687|9.54210|Mildenberger|Mo-Sa 07:00-21:00; Su, PH off
+B|48.80694|9.52645|Mayers|Mo-Fr 05:00-18:00; Sa 07:30-13:00
+B|48.80886|9.52725|Baklavaci Hasan Usta|
+B|48.81005|9.44270|Stritzelbäck|We-Fr 06:30-13:00; Tu, Sa 06:00-13:00; Su 08:00-11:00
+B|48.81038|9.56963|Schulze|Mo-Fr 06:00-18:30; Sa 06:00-16:00
+B|48.81042|9.44179|Maurer|
+B|48.81071|9.57784|Schulze|Mo-Sa 07:00-20:00
+B|48.81365|9.41804|Bäckerei Weller|Mo-Fr 08:00-19:00; Sa 07:30-18:00
+B|48.81472|9.53109|Schöllkopf|Mo-Fr 06:00-18:30; Su 08:00-17:00; Sa 06:00-18:00
+B|48.81631|9.41939|Bäckerei Schreiber|Mo-Fr 06:30-12:30; Sa 06:00-13:00
+B|48.81672|9.57577|MayerS|
+B|48.82833|9.55026|Thilo's Backstube|Tu-Fr 06:00-12:30,14:00-18:00; Sa 06:00-12:30
+B|48.82996|9.55047|MayerS|Mo-Fr 06:00-18:00; Sa 06:00-12:30; Su,PH 08:00-11:00
+B|48.83146|9.51111|Tilo's Backstube|
+B|48.84633|9.54095||
+B|48.86500|9.43084|Bäckerei Maurer|Mo-Fr 06:00 - 18:30, Sa 06:00 - 13:00
+B|48.87341|9.40443|Bäckerei Maurer|Mo-Fr 06:00-18:00, Sa 06:00-13:00, Su 08:00-17:00
+B|48.87516|9.40100|Schöllkopf's Backstube|Mo-Fr 06:30-19:00; Sa 06:30-17:00; PH closed; Su 08:00-17:00
+B|48.87602|9.40351|Schulze|Mo-Fr 07:00-20:00; Sa 07:00-13:00
+B|48.88371|9.52927|Bäckerei Lämmle|
+B|48.88496|9.53063|Bäckerei Mildenberger|Mo-Fr 06:30-18:00; Sa 06:00-13:00; Su 07:30-10:30
+B|48.88535|9.52919|Schulze|Mo-Fr 06:00-18:00; Sa 06:00-14:00
+B|48.88650|9.53160|Bäcker Chris|
+B|48.88680|9.42142|Maurer|Mo-Fr 06:30-12:30; Sa 06:00-12:30
+C|48.80486|9.52178|Harlem Shake|We-Th 19:30-23:00; Fr-Sa 16:30-01:00; Su 13:30-23:00
+C|48.80493|9.52829|Rosato|
+C|48.80494|9.52794|Café de Ville|Mo-Th 09:30-22:00; Fr-Sa 09:30-24:00; Su off
+C|48.80509|9.52663|Incontro|
+C|48.80525|9.52784|Cafe Conditorei Schreyer|Mo-Tu 08:30-18:30; Th-Fr 08:30-18:30; Sa 08:00-18:00; Su 10:30-18:00
+C|48.80536|9.52917|Tchibo|Mo 09:00-19:00; Tu 08:30-19:00; We-Fr 09:00-19:00; Sa 08:00-15:00; Su, PH off
+C|48.80538|9.52590|Sahra Icecream|
+C|48.80544|9.52751|Ama Deli|Tu-Su 08:00-18:00
+C|48.80560|9.52758|Alfreds Eismanufaktur|
+C|48.80562|9.52406|Jugend Stil|
+C|48.80565|9.52702|Tr3pazzi Celebre|
+C|48.80570|9.52885|Nautilus|Tu-Sa 09:00-17:00
+C|48.80618|9.52820|Santa Lucia|Mo-Sa 09:00-22:00; Su 10:00-22:00
+C|48.80622|9.52610|Loft|We-Su 10:00-16:00
+C|48.80647|9.52795|Café S 6|07:00-03:00, Fr,Sa 07:00-05:00
+C|48.80655|9.52668|Magia Gelato|Mo-Sa 10:00-22:00; Nov-Feb off
+C|48.80662|9.52616|Coffreez|Mo-Sa 11:00-22:00; Su 12:00-22:00; PH 12:00-22:00
+C|48.80663|9.52759|Emil Reimann|Mo-Fr 06:00-18:30; Sa 06:00-17:00; Su 07:30-17:00
+C|48.81033|9.57737|M1 // Gelato // Café // Bar|Su-Th 12:00-24:00, Fr 08:30-01:00, Sa 12:00-01:00
+C|48.81533|9.57701|Eine-Welt-Café|Jun 06-Aug 02 Sa 17:00-21:00; Jun 06-Aug 02 Su 14:30-19:00; Jul 11-12 off
+C|48.85402|9.46539|Klenks Konditorei Café Lädle|Mo-Sa 07:00-22:00; Su 13:00-17:00
+C|48.87434|9.40026|Glückskind Winnenden|Mo-Th 10:00-23:00, Fr-Sa 10:00-01:00
+C|48.87460|9.40103|Red Internet Cafe|
+C|48.87499|9.40127|Eiscafe Venezia|
+C|48.88303|9.52888|Bäcker Chris|Mo-Fr 07:00-18:00; Sa 08:00-18:00; Su 09:00-17:00
+C|48.88469|9.53058|Beas Eisbistro|
+C|48.88558|9.52785|Dolce Vita|
+C|48.89631|9.58820|Café am Viadukt|"vorübergehend geschlossen"
+F|48.80190|9.52898|Alter Friedhof|
+F|48.80905|9.45360||
+F|48.80951|9.44608|Alter Friedhof|
+F|48.81320|9.46437||
+F|48.81466|9.58248|Urbacher Friedhof|
+F|48.81569|9.44265|Neuer Friedhof|
+F|48.81831|9.41770|Alter Friedhof|
+F|48.81851|9.42545|Friedhof Grunbach|
+F|48.82081|9.41810|Nazarenerfriedhof|
+F|48.82928|9.55459||
+F|48.83007|9.45754|Friedhof Hößlinswart|
+F|48.83338|9.50914|Friedhof Schornbach|
+F|48.83429|9.42365|Friedhof Buoch|
+F|48.84248|9.47129|Friedhof Kottweil|
+F|48.84250|9.45521|Friedhof Steinach|
+F|48.84373|9.44218||
+F|48.84765|9.53954||
+F|48.84954|9.50096||
+F|48.84957|9.44056|Friedhof Lehnenberg|
+F|48.85017|9.51542|Friedhof Buhlbronn|
+F|48.85177|9.46477|Friedhof Ödernhardt|
+F|48.85375|9.58516||
+F|48.85417|9.40999|Friedhof Breuningsweiler|
+F|48.85452|9.49295|Friedhof Birkenweißbuch/ Vorderweißbuch|
+F|48.85909|9.45683|Friedhof Bretzenacker|
+F|48.85978|9.55340||
+F|48.86048|9.52716|Friedhof Asperglen|
+F|48.86148|9.50740|Friedhof Krehwinkel|
+F|48.86226|9.43453|Friedhof Birkmannsweiler|
+F|48.86258|9.47198|Friedhof Oppelsbohm|
+F|48.86263|9.49560|Friedhof Necklinsberg|
+F|48.87215|9.47538|Friedhof Rettersburg|
+F|48.87246|9.42338|Friedhof Höfen|
+F|48.87457|9.40406|Stadtfriedhof|Apr-Sep 07:00-20:00; Oct-Mar 08:00-18:00; PH
+F|48.87545|9.53307|Friedhof Schlechtbach|
+F|48.88019|9.43487|Friedhof Baach|
+F|48.88321|9.44084|Friedhof Bürg|
+F|48.88429|9.42505|Friedhof Hertmannsweiler|
+F|48.88904|9.53173||
+F|48.88918|9.46572||
+F|48.89804|9.40491|Friedhof Nellmersbach|
+F|48.89833|9.57179||
+M|48.80035|9.59229|Edeka Mangold|Mo-Sa 08:00-21:00; Su, PH off
+M|48.80348|9.53595|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|48.80530|9.47822|Abramzik|Mo-Fr 08:00-20:00; Sa 08:00-18:00
+M|48.80533|9.52638|Da Fonte|
+M|48.80533|9.52853|Reformhaus Kaliss|Mo-Fr 08:30-19:00; Sa 08:30-18:00; Su, PH off
+M|48.80539|9.52398|Beit Shalom|
+M|48.80572|9.43920|PENNY|Mo-Sa 07:30-21:30
+M|48.80574|9.52514|Sahin Supermarkt|Mo-Fr 08:00-19:00; Sa 08:00-17:00; PH off
+M|48.80595|9.43879|Aldi Süd|Mo-Sa 08:00-20:00
+M|48.80650|9.52641|Asia-Lädle|Tu-Fr 09:00-18:30; Sa 09:30-15:00
+M|48.80675|9.52149|NORMA|Mo-Sa 07:00-20:00; PH off
+M|48.80688|9.51750|Edeka Capruso|Mo-Sa 08:00-21:00; PH off
+M|48.80706|9.52861|Denns BioMarkt|Mo-Sa 08:00-20:00
+M|48.80707|9.54164|Kaufland|Mo-Sa 07:00-22:00; PH off
+M|48.80712|9.53001|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|48.80715|9.52819|Bergerei - Unverpackt Laden & Tagescafé|Tu-Fr 10:00-18:00; Sa 09:00-14:00
+M|48.80793|9.52981|Lidl|Mo-Sa 07:00-22:00; Su,PH off
+M|48.80807|9.51057|EDEKA|Mo-Fr 07:00-19:00; Sa 08:00-16:00; Su, PH off
+M|48.80931|9.43099|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|48.81086|9.57767|REWE|Mo-Sa 07:00-22:00
+M|48.81099|9.57787|Lidl|Mo-Sa 08:00-20:00; PH off
+M|48.81351|9.41802|REWE|Mo-Fr 08:00-19:00; Sa 07:30-18:00
+M|48.81375|9.52322|Aldi Süd|Mo-Sa 07:00-21:00
+M|48.81677|9.57564|s’Körble|Mo-Su 05:00-23:00
+M|48.81775|9.53882|E-Center|Mo-Sa 08:00-22:00
+M|48.82907|9.54998|Waibel's Minimarkt|Mo-Su 05:00-23:00
+M|48.84615|9.54094|Netto Marken-Discount|Mo-Sa 07:00-22:00; PH Su off
+M|48.85848|9.46561|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|48.87152|9.41054|Aldi Süd|Mo-Sa 08:00-21:00
+M|48.87588|9.40050|REWE|Mo-Sa 07:00-20:00
+M|48.87623|9.40476|Edeka Reinhardt|Mo-Sa 07:00-21:00
+M|48.87897|9.52806|Lidl|Mo-Sa 07:00-22:00
+M|48.88110|9.52924|EDEKA Lämmle|Mo-Sa 08:00-20:00
+T|48.80378|9.53136||24/7
+T|48.80476|9.52591||
+T|48.80576|9.52956|Bantel Kunden-WC|
+T|48.80577|9.52734||Mo-We 08:30-16:00; Th 08:30-18:00; Fr 08:30-13:00; Sa 10:00-13:00; Su,PH off
+T|48.80619|9.45919||
+T|48.80692|9.50866|Larca (Kundentoilette)|
+T|48.80693|9.52771||
+T|48.80883|9.52887||
+T|48.81720|9.53464|Keine öffentliche Toilette|
+T|48.82622|9.58840||
+T|48.87038|9.40104||
+T|48.87448|9.40291||
+T|48.87634|9.42534||
+T|48.88609|9.52788|WC im Rathaus|
+W|48.80217|9.41841||
+W|48.80585|9.52715||
+W|48.84156|9.45364||
+W|48.85399|9.41006||
+W|48.86209|9.43465||
+W|48.86238|9.43409||
+W|48.86249|9.55074||
+W|48.87238|9.42337||
+W|48.87396|9.40304||
+W|48.87424|9.40358||
+W|48.87445|9.40488||
+W|48.87470|9.40553||
+W|48.87481|9.40312||
+W|48.87483|9.40124||
+W|48.87483|9.40353||
+W|48.87499|9.40474||
+W|48.88016|9.43528||
+W|48.88311|9.44108||
+W|48.88433|9.42484||
+W|48.88466|9.42512||
+W|48.89811|9.40508||
+W|48.89836|9.40448||
+W|48.89852|9.40475||
+W|48.89858|9.40410||

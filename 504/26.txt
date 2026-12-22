@@ -1,0 +1,31 @@
+B|50.42847|5.32311|Alliance du Pain|Tu-Fr 07:00-18:00; Sa 07:00-16:00; Su 07:00-14:00
+B|50.45122|5.28406|Pâtissier-Boulanger 1001 Saveurs|We-Sa 07:00-18:00; Su 07:00-17:00
+B|50.48301|5.29578|Boulangerie-Glace Nystens|
+C|50.45229|5.28368|Capoue Artisan Glacier|Mo-Su,PH 12:30-22:00
+F|50.40561|5.24384|Cimetière de Saint-Lambert|
+F|50.41164|5.35806||
+F|50.41195|5.30316||
+F|50.41315|5.22157|Cimetière d'Ossogne|
+F|50.41376|5.24421||
+F|50.41969|5.35761||
+F|50.42434|5.26020|Cimetière de Pailhe|
+F|50.43913|5.30110|Cimetière de Modave|
+F|50.44144|5.21751|Cimetière de Goesnes|
+F|50.44320|5.34950||
+F|50.44496|5.26506|Cimetière de Vyle-Tharoul|
+F|50.46262|5.24056|Cimetière de Grand-Marchin|
+F|50.46449|5.32450||
+F|50.48296|5.38939||
+F|50.48569|5.30002||
+F|50.48724|5.33118|Cimetière de Strée|
+F|50.48834|5.32405||
+F|50.49021|5.23048|Cimetière de Bel-Air|
+F|50.49992|5.37949|Cimetière d'Abée - Scry|
+M|50.42782|5.32273|Spar|
+M|50.44335|5.34978|Clos des abeilles|
+M|50.44654|5.35031|Ferme Verhulst|
+M|50.46340|5.32364|Le Tige de Vyle|
+M|50.47908|5.22424|Louis Delhaize|
+M|50.48371|5.29786|Ferme de la Tour|
+M|50.48692|5.22509|Spar express|
+M|50.49299|5.31975|Proxy Delhaize Strée|

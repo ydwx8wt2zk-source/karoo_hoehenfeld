@@ -1,0 +1,76 @@
+B|52.30067|6.93566|Twents Broodhoes Berghuizen Oldenzaal|
+B|52.30903|6.92466|Bakkerij Olde Keizer by Frans|
+B|52.31320|6.92646|Bakkerij Nollen|
+B|52.31379|6.92744|Bakker Bart|
+B|52.31428|6.99066|Bakkerij Wantia|
+B|52.31486|6.90645|Twents Broodhoes|
+B|52.31549|6.93053|MultiVlaai|
+B|52.31715|6.93078|Twents Broodhoes|
+B|52.33420|6.80776|Bakkerij Schabbink|
+B|52.39408|6.84274|Mensink|
+C|52.30599|6.86995|Rustpunt Villapark Eureka|
+C|52.31258|6.92813|J&H Winebar|
+C|52.31325|6.92790|De Tijd|Mo 12:00-19:00; Tu-Th 10:00-19:00; Fr 10:00-22:30; Sa 10:00-18:00
+C|52.31353|6.92880||
+C|52.31403|6.92806|HEMA Horeca|
+C|52.31418|6.92900|Café Riek|
+C|52.31456|6.98805|Lutters Kwartier|
+C|52.31485|6.98836|De Vereeniging|We-Su 10:00-24:00
+C|52.31503|6.93041|Van der Poel|
+C|52.31525|6.98739|La Venezia|We-Mo 13:00-21:00; Tu closed
+C|52.31548|6.98713|'t Theeluttke|
+C|52.32130|6.98316|Rustpunt Camping Sproakstee|
+C|52.32398|6.91893|Rustpunt NMEco de Höfte|
+C|52.32898|6.86175|Rustpunt De Büter|
+C|52.33426|6.80797|Rustpunt Bakkerij Schabbink|
+C|52.33776|6.84540|Rustpunt Melktap 't Zoekerveld|
+C|52.34074|6.99842|Rustpunt De Pipokeet|Mo-Su 06:00-22:00
+C|52.34940|6.85522|Cafe van Olffen|
+C|52.35132|6.92671|Hutten|
+C|52.35255|6.92281|Jimmy's Eetcafé|
+C|52.35488|6.94133|Koffie & theehuis 't Stekkie|
+C|52.35960|6.93014|Erve Ensman 'De Schuur'|
+C|52.37863|6.82858|Rustpunt de Weust|
+C|52.38441|6.96404|Rustpunt Singraven|
+C|52.39910|6.81054|Rustpunt camping Klein Baasdam|
+F|52.30093|6.83889||
+F|52.30610|6.92610||
+F|52.30768|6.91675|Begraafplaats Hengelosestraat|
+F|52.31212|6.89183||
+F|52.31431|6.98556||
+F|52.33001|6.80992|R.K. Begraafplaats|
+F|52.35151|6.92250||
+F|52.35171|6.85797||
+F|52.35498|6.84180||
+F|52.35835|6.99755||
+F|52.38084|6.80337||
+F|52.38622|6.99624|Oude Joodse Begraafplaats|
+F|52.39042|6.84515||
+M|52.30088|6.93577|Albert Heijn Zuid-Berghuizen|
+M|52.30896|6.90483|Shell|
+M|52.31242|6.92766|Kookcomfort "De Sola Shop van Twente"|
+M|52.31346|6.92626|Albert Heijn|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00
+M|52.31453|6.90621|Oriental de Thij|
+M|52.31486|6.90712|Albert Heijn|
+M|52.31536|6.93153|Lidl|Mo-Sa 08:00-21:00; Su 09:00-19:00
+M|52.31634|6.93114|ALDI|
+M|52.31693|6.92764|Jumbo|Mo-Sa 08:00-21:00; Su 12:00-18:00
+M|52.32034|6.91531|ALDI|
+M|52.32094|6.92613|OK Shop|
+M|52.32346|6.92588|PLUS|
+M|52.34694|6.85937|Hoogendijk|
+M|52.35048|6.85393|PLUS Daniëlle Tijhuis|Mo-Sa 08:00-20:00; Su 10:00-18:00
+M|52.36597|6.84339||
+T|52.30521|6.81145||
+T|52.30617|6.89362||
+T|52.30764|6.86232||
+T|52.31262|6.92957||
+T|52.36688|6.84056||
+T|52.37868|6.82855||
+W|52.30516|6.88703||
+W|52.30650|6.93388||
+W|52.31218|6.92929|Watertap|
+W|52.31334|6.92924||
+W|52.35000|6.85546||
+W|52.37861|6.82858||
+W|52.39215|6.88682||

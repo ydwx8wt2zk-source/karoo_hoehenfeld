@@ -1,0 +1,71 @@
+B|49.00023|8.81574|Bäckerei Reinhardt|Mo-Fr 06:00-12:30,14:30-18:00; Sa 06:00-12:30; Su 07:30-11:30
+B|49.00613|8.85838|Bäckerei Schmid|
+B|49.04745|8.99819|Bäckerei Kern|
+B|49.05878|8.92665|Bäckerei Keppler|Mo-Fr 06:00-18:00; Sa 06:00-12:30; Su 08:00-11:00; PH 08:00-11:00
+B|49.05957|8.92329|Fessler's Backhaus|Mo-Sa 07:00-20:00; PH off
+B|49.06235|8.80157|Thollembeek|Mo-Fr 05:30-18:00; Sa 05:30-12:30; Su 07:30-11:00
+B|49.06281|8.80147|Bäckerei Weigel|Mo-Fr 05:30-18:00; Sa 05:30-13:00; Su 07:00-13:00
+B|49.06325|8.80136|A. Hedrich|Mo,Fr 05:30-13:00,15:00-18:00; Tu-Th 05:30-13:00; Sa 06:00-12:00; Su 07:00-10:00
+B|49.06338|8.97493|Bäckerei Wahl|
+B|49.06736|8.80485||Mo-Sa 08:00-21:00
+B|49.07760|8.84472|Thollembeek|Mo-Fr 06:00-18:00; Sa 05:00-13:00; Su 08:00-11:00
+B|49.07854|8.83966|Thollembeek|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-18:00
+B|49.09977|8.97305|Keppler|
+C|49.00041|8.81070|Wagnerhaus|Mo-Tu,Fr-Su,PH 11:00-17:00; We-Th off
+C|49.02670|8.85315|Die Speisekammer|
+C|49.04946|8.84980||
+C|49.05064|8.85078|Thollembeek|Mo-Sa 06:00-18:00; PH,Su 07:00-18:00
+C|49.05768|8.92468|Landcafe Leinberger im Stromberghof|Apr-Oct: Tu-Su 09:00-19:00; Nov-Mar: Tu-Su 09:00-18:00
+C|49.06120|8.80183|Eiscafe Arapelli|11:30-22:00
+C|49.06161|8.80185|Kaffeehaus Aschinger|Mo,Tu 09:00-14:00; We 09:00-20:00; Th-Sa 09:00-22:00; Su 09:00-18:00
+C|49.06354|8.80057|Eiskönig Baklava|
+C|49.06681|8.99833|Café Primas|Mo-Tu 09:00-17:00, Th-Su 09:00-17:00
+F|49.00100|8.80906|Alter Friedhof Maulbronn|
+F|49.00655|8.85568|Friedhof Zaisersweiher|
+F|49.01882|8.99640|Friedhof Spielberg|
+F|49.02200|8.98719|Friedhof Ochsenbach|
+F|49.02274|8.92310|Friedhof Häfnerhaslach|
+F|49.02484|8.80751|Friedhof Hohenklingen|
+F|49.02601|8.85157|Friedhof Diefenbach|
+F|49.03210|8.81964|Friedhof Freudenstein|
+F|49.04818|8.84850||
+F|49.04891|8.99681|Friedhof Eibensbach|
+F|49.05757|8.92366|Friedhof Zaberfeld|
+F|49.06002|8.94916||
+F|49.06472|8.89887|Friedhof Leonbronn|
+F|49.06511|8.80366|Friedhof Oberderdingen|
+F|49.06550|8.97733|Friedhof Pfaffenhofen|
+F|49.06754|8.99051|Friedhof Güglingen|
+F|49.07311|8.94247|Friedhof Michelbach|
+F|49.07360|8.89957|Friedhof|
+F|49.07610|8.84195|Friedhof Kürnbach|
+M|49.00007|8.81070|Kräuterhexe|Fr-Su 12:00-17:00
+M|49.01756|8.99708|Hofladen Vollmer|Fr 17:00+; PH,Sa,Su 11:00+
+M|49.02662|8.85319|Die Speisekammer|Mo,Tu,Fr 08:30-18:00; Th 08:30-14:00; Sa 08:30-12:00
+M|49.03155|8.81892|A & O|
+M|49.05132|8.84998|Frischmarkt Scharff|Mo 06:00-13:00,15:00-18:00; Tu 06:00-13:00; We-Fr 06:00-13:00,15:00-18:00; Sa 06:00-13:00; Su,PH off
+M|49.05973|8.92354|Netto Marken-Discount|Mo-Sa 07:00-22:00; PH off
+M|49.06112|8.80771|Penny|Mo-Sa 08:00-21:00
+M|49.06274|8.80217|Uzun Market|Mo-Fr 09:00-20:00; Sa 09:00-19:00; PH off
+M|49.06308|8.80119|Central Natur- und Feinkost|Mo,Tu,Th,Fr 08:30-12:30,15:00-18:00; We,Sa 08:30-12:30
+M|49.06588|8.98100|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|49.06748|8.80510|Edeka|Mo-Sa 08:00-21:00
+M|49.07783|8.84044|Kiebitz Markt|
+M|49.09590|8.85160|Aldi Süd|Mo-Sa 08:00-20:00
+T|49.00062|8.81208||
+T|49.00139|8.81141|Kloster Maulbronn|
+T|49.02216|8.98733||
+T|49.02745|8.84597||
+T|49.03524|8.83417||
+T|49.03619|8.83177||
+T|49.03669|8.83470||
+T|49.05795|8.91189||
+T|49.06699|8.99949||
+T|49.06764|8.99080||
+W|49.03183|8.81964||
+W|49.03217|8.81948||
+W|49.04514|8.86503||
+W|49.04520|8.94588|Robertsbrunnen|
+W|49.05245|8.84942||
+W|49.05986|8.94913||
+W|49.07656|8.84206||

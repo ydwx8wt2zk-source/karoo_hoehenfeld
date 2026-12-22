@@ -1,0 +1,90 @@
+B|52.20234|9.01334|Karlchen's Backstube|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-11:00
+B|52.22931|9.09456|Karlchens Backstube|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:00-11:00
+B|52.23881|9.03392|Bertermann|
+B|52.23915|9.10692|Backstube Bohlinger|
+B|52.26026|9.04886|Bäckerei Achter|Tu-Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-11:00; Mo off
+B|52.26052|9.04892|Bäckerei Schmidt|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-17:00
+B|52.26060|9.05093|Bäckerei Bertermann|Mo-Fr 08:00-17:00; Sa 08:00-14:00; Su 08:00-13:00
+B|52.26098|9.02403|Bäckerei Schäfers|Mo-Sa 08:00-21:00
+B|52.26239|9.03782|Bäckerei Bertermann|Sa 06:30-13:00; Mo-Fr 06:00-16:00; Su 08:00-11:00
+B|52.26306|9.00369|Dirks Hof-Bäckerei|We, Th 06:00-13:00; Fr 16:00-18:00; Su 08:00-11:00
+B|52.26472|9.06754|19hundert Café novecento|Mo-Sa 07:00-20:00
+B|52.26688|9.06534|Karlchen's Backstube|Mo-Sa 07:00-20:00
+B|52.27137|9.12785|Bäckerei Achter GmbH|Mo-Fr 05:30-18:00; Sa 05:30-13:00; Su 08:00-11:00
+B|52.27252|9.13127|Lucks|
+B|52.27374|9.13074|Karlchens Backstube|
+B|52.27761|9.13737||
+B|52.29129|9.15817|Café zur Glashütte|
+C|52.21515|9.04833|Café Waltraut|
+C|52.23905|9.09891|Eilser Kaffeemühle|We-Su 09:00-18:00
+C|52.24010|9.03784|Mavandus|Sa 10:00-17:00; Su 12:30-18:00
+C|52.24088|9.10099|Stramer's Cafe im Kurpark|
+C|52.24136|9.10670|Omas Kaffeestube|Tu-Fr 12:00+; Sa,Su,PH 10:00+
+C|52.24162|9.09935|Eiscafé Alte Post|Th-Tu 12:00-21:00; We off
+C|52.25942|9.04535|Bistro Le Pavillon|PH,Mo-Su 11:00-19:00
+C|52.26024|9.04719|Kleine Markthalle Bückeburg|Th-Sa 10:00-18:00; Su 11:00-17:00
+C|52.26031|9.04663|Eiscafé Venezia|
+C|52.26044|9.04710|Café-Bar Augusta|
+C|52.26046|9.05032|Mavandus|Tu-Sa 10:00-17:00; Su 13:00-17:00
+C|52.26052|9.04884|Adria|Mo-Sa 09:00-22:00+; Su 10:00-22:00+
+C|52.26067|9.04819|Petras Frühstücks-Café|Tu-Sa 09:00-14:00; Su,Mo off; PH 10:00-14:00
+C|52.27081|9.12820|Venezia|
+C|52.27091|9.13028|Café Da Capo|
+C|52.28515|9.11330|Eggelmann's Hofcafe|Sa[2,4] 14:00-17:00; Su[2,4] 10:00-12:30,14:00-17:00
+C|52.28789|9.08291|Achumer Meierhof|Fr-Su 14:00-18:00
+F|52.20189|9.05279|Ruhestätten Familie Ditfuhrt|
+F|52.20294|9.11991|Friedhof Steinbergen|
+F|52.20319|9.16518||
+F|52.20404|9.16532||
+F|52.20764|9.02814|Friedhof Eisbergen Weinsberg|
+F|52.21429|9.04528||
+F|52.22299|9.16113|Friedhof Bernsen|
+F|52.22572|9.08176|Friedhof Luhden|
+F|52.23017|9.19693|Friedhof Borstel|
+F|52.23387|9.09903|Friedhof Bad Eilsen|
+F|52.23417|9.04469||
+F|52.23446|9.15503|Friedhof Rolfshagen|
+F|52.24399|9.06947|RuheForst Schaumburger Land / Bückeburg|
+F|52.25414|9.05752|Jüdischer Friedhof Birkenallee|
+F|52.26350|9.13187|Friedhof Obernkirchen|
+F|52.26542|9.04196|ev.-ref. Friedhof|
+F|52.26822|9.05735|Friedhof Bückeburg|
+F|52.26851|9.13992|Jüdischer Friedhof Obernkirchen|
+F|52.27050|9.00555||
+F|52.27294|9.09364||
+F|52.28744|9.14884||
+F|52.29404|9.05626|Friedhof Meinsen|
+M|52.20248|9.01448|EDEKA Röthemeier|Mo-Sa 07:00-21:00
+M|52.22921|9.09475|Penny|Mo-Sa 07:00-21:00
+M|52.23162|9.09530|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.23243|9.15312|Dorfladen|Mo-Fr 07:00-13:00,15:00-18:00; Sa 08:00-12:00; Su 08:00-11:00
+M|52.23890|9.03413|Edeka Tebbe|Mo-Sa 07:00-19:00
+M|52.23896|9.10704|EDEKA Bolinger|Mo-Sa 07:00-21:00
+M|52.23999|9.10589|Tabak Lotto Post Laden Sylvia Müller|Mo-Fr 08:00-18:00; Sa 08:00-13:00
+M|52.24711|9.05296|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|52.25952|9.13773|nah&frisch Markt Grimm|Mo-Sa 07:00-19:00; Su off
+M|52.26043|9.04760|Bioladen Bückeburg|Sa 08:30-13:30; Mo,Tu,Th 08:30-13:00,14:00-18:00; We 08:30-13:00; Fr 08:00-18:00
+M|52.26053|9.04872|Unverpackt und gut|Mo-Fr 09:00-18:00; Sa 09:00-14:00
+M|52.26098|9.05173|Nahkauf|
+M|52.26110|9.02340|E-Center Fabig|Mo-Sa 08:00-21:00
+M|52.26315|9.03195|Penny|Mo-Sa 07:30-20:00
+M|52.26344|9.06188|Lidl|Mo-Sa 07:00-21:00
+M|52.26435|9.06753|WEZ|Mo-Sa 07:00-22:00
+M|52.26630|9.07053|Aldi|Mo-Sa 08:00-20:00
+M|52.26673|9.06655|Alte Molkerei|
+M|52.26706|9.06566|Kaufland|Mo-Sa 07:00-22:00
+M|52.27077|9.11707|Lidl|Mo-Sa 07:00-20:00; PH off
+M|52.27106|9.13038|Italienische Lebensmittel|
+M|52.27390|9.13162|ALDI Nord|Mo-Sa 07:00-20:00; PH off
+M|52.27391|9.13078|REWE|
+M|52.27773|9.13789|E-Center Obernkirchen|Mo-Sa 07:00-21:00
+M|52.29140|9.15793|Edeka Krüger|Mo-Sa 07:00-20:00
+T|52.20163|9.05640||
+T|52.21756|9.05429||24/7
+T|52.21903|9.05544||
+T|52.25969|9.04786||24/7
+T|52.25989|9.05155||
+T|52.26113|9.04584||
+T|52.27034|9.14757||
+T|52.27049|9.12797||
+W|52.28497|9.19535|Fürstenbrunnen|

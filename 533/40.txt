@@ -1,0 +1,74 @@
+B|53.32708|8.19039|Betty's Best Western Saloon|Mo-Su,PH 11:00-17:45
+B|53.33768|8.18655|Müller & Egerer|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 06:30-17:00
+B|53.37565|8.10374|Müller & Egerer|Mo-Fr 06:00-19:00; Sa 06:00-18:00; Su 07:00-13:00
+B|53.37762|8.10542|Schultze Mühlenfeld|Tu,We 06:00-13:00; Th-Sa 06:00-17:00; Su 08:00-17:00
+B|53.37951|8.14184|Fröllje Bäckerei|Mo-Fr 06:00-18:00; Sa 06:00-12:00; Su 07:00-11:00
+B|53.39311|8.02113|Bäckerei Kempe|
+B|53.39365|8.01410|Bäckerei & Konditorei Fröllje|
+B|53.39374|8.13862|Bäckerei Tönjes|Mo-Fr 06:30-18:00; Sa 06:30-17:00; Su 08:00-17:00
+B|53.39383|8.01278|Müller & Egerer|Mo-Sa 07:00-19:00; PH off
+B|53.39530|8.14017|Hoppmann|
+B|53.39550|8.09783|Bäckerei Uwe Casper|
+B|53.39566|8.13829|Müller & Egerer|Mo-Fr 07:00-18:00; Sa 07:00-17:00; Su 07:00-12:00
+B|53.39723|8.01612|Bäckerei Hoppmann|
+B|53.39993|8.14109|Bäckerei Schultze-Mühlenfeld|Mo-Sa 06:00-18:00
+C|53.30382|8.05806|Melkhus Spohle|
+C|53.32287|8.07098||
+C|53.32287|8.07111|von Richthofen- Klause|Sa,Su
+C|53.32513|8.06219||
+C|53.32657|8.18881|Leckerli|Mo-Su,PH 11:00-17:45
+C|53.32702|8.19029||
+C|53.32802|8.18602|Eisberg Jade|13:00-20:00 "summer"
+C|53.33195|8.18844|Hofcafe Jaderberg|
+C|53.35893|8.00178|Landcafe Lüttje Ankerplatz|Sa-Su 13:00-17:00
+C|53.37816|8.16913|Gartencafé|
+C|53.39358|8.01977|Die Kleine Eisfabrik|
+C|53.39487|8.00957|Heiß auf Eis am Kreis|
+C|53.39504|8.13878|Kochen und Kunst|
+C|53.39506|8.13844|Schlikker Huus Cafe|
+C|53.39509|8.13940|Eis-Constantin|Mo-Su 11:00-21:00
+C|53.39520|8.01375|Bockhorner Eiscafe|
+C|53.39595|8.13735|La Vida - Cafe, Shishalounge|
+C|53.39621|8.13687|Rialto|
+C|53.39694|8.13757|Schloss-Cafe|Mo-Fr 09:00-17:00; Sa 09:00-14:00; Su 13:00-17:00
+C|53.39721|8.13898|Dart-Cafe Royal|
+C|53.39897|8.08895|Baumann|
+F|53.32287|8.06396|Waldfriedhof|
+F|53.36948|8.01629|Ruheforst Grabhorn|
+F|53.38821|8.13776|Vareler Friedhof|
+F|53.38821|8.13776||
+F|53.38925|8.13745|Ehrenfriedhof Varel|
+F|53.39020|8.01048||
+F|53.39342|8.17103|Jüdischer Friedhof|
+M|53.33803|8.18603|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|53.34082|8.18496|Edeka|Mo-Sa 07:00-20:00
+M|53.34973|8.13549|Tankstelle Neuenwege|Mo-Fr 06:30-20:00; Sa 07:30-19:30; Su 09:00-19:30
+M|53.37210|8.09768|Reformhaus Obenstrohe|
+M|53.37552|8.10339|EDEKA Driebolt|Mo-Sa 07:00-20:00
+M|53.37642|8.10351|Netto Marken-Discount|Mo-Sa 07:00-22:00; PH off
+M|53.39152|8.13664|ESSO Station Frank Buschmann|
+M|53.39202|8.00875|Aldi|Mo-Sa 07:00-20:00
+M|53.39296|8.02103|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|53.39371|8.09346|Raiffeisen|Mo-Fr 05:30-21:00; Sa 07:00-21:00; Su 08:00-20:00
+M|53.39394|8.01260|Combi|Mo-Sa 08:00-21:00; PH off
+M|53.39450|8.13933|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|53.39463|8.13032|Aldi|Mo-Sa 07:00-21:00
+M|53.39466|8.13154|famila|Mo-Fr 08:00-21:00; Sa 08:00-20:00
+M|53.39525|8.13962|Pure|
+M|53.39711|8.01621|Lidl|Mo-Sa 07:00-21:00; PH off
+M|53.39800|8.12187|Lidl|Mo-Sa 07:00-21:00
+T|53.32274|8.06072||
+T|53.32366|8.06189||
+T|53.32505|8.06227||
+T|53.32579|8.06312||
+T|53.32631|8.19199||
+T|53.32695|8.18636||
+T|53.32700|8.18814||
+T|53.32745|8.06093||
+T|53.32830|8.18732||
+T|53.32854|8.19126||
+T|53.33068|8.06397||
+T|53.37337|8.09591|Lehrkräfte Toilette|
+T|53.37360|8.09574||
+T|53.39057|8.00897||
+T|53.39658|8.13615||

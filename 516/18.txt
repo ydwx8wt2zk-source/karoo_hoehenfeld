@@ -1,0 +1,19 @@
+B|51.69020|3.73172|Brood- en Banketbakkerij Sonnemans|We-Mo 08:00-18:00
+B|51.69067|3.73252|In De Soete Suikerbol|
+B|51.69728|3.74269|Castello|
+C|51.67453|3.70346|de Zeeuwse Gasthut|
+C|51.69738|3.74407|la baguette|PH,Mo-Su 08:30-17:00
+C|51.69867|3.74224|IJssalon Jacino|Mo-Su 10:00-22:00
+F|51.69088|3.73582||
+M|51.67394|3.71006|Lokaal Westenschouwen|Mo-Sa 08:00-18:00; Su 08:00-13:00
+M|51.68594|3.72853|Mini Market|
+M|51.69218|3.73591|Albert Heijn|PH "unknown"; Mo-Sa 08:00-21:00, Su 08:00-20:00
+M|51.69373|3.73812|Het Molenwinkeltje|Mo-Su 12:00-20:00
+M|51.69923|3.74311|ALDI|Mo-Sa 08:00-20:00; Su 09:00-18:00
+T|51.63680|3.71360||
+T|51.63738|3.71458||
+T|51.67111|3.70557||
+T|51.67414|3.75476||
+T|51.68421|3.71686||
+W|51.68419|3.71689|Westerschouwen|
+W|51.69061|3.70652||

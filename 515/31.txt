@@ -1,0 +1,106 @@
+B|51.51695|6.32195|Bäckerei Hoenen|Mo-Fr 06:30-18:00; Sa 06:30-17:00; Su 08:00-17:00
+B|51.51776|6.32208|Der Bäcker aus Lüllingen|Mo-Fr 06:00-18:00; Sa 07:00-15:00; Su 08:00-17:00
+B|51.51834|6.32420|Bäckerei Tebart|Mo-Fr 06:00-18:00, Sa 06:00-12:30, Su 07:00-11:00
+B|51.51835|6.34125|Bäckerei Hoenen|
+B|51.52115|6.33842|Stinges|Mo-Fr 06:30-18:00; Sa 06:30-14:00; Su,PH off
+B|51.52329|6.30216|Tebart|
+B|51.53661|6.24505|Der Bäcker aus Lüllingen|Mo-Fr 06:00-17:00; Sa 06:00-12:00; Su 07:30-10:30
+B|51.56951|6.29338|Steegmanns|Tu-Fr 05:15-18:00; Sa 05:15-12:30; Su 07:15-16:00
+B|51.57080|6.36401|Bäckerei Tebart|Mo-Fr 06:00-18:00; Sa 06:00-12:30; Su 08:00-11:00
+B|51.57762|6.24052|Ihr Niers-Bäcker Toen|Mo-Fr 06:00-18:00, Sa 06:00-13:00, Su 07:30-11:30
+B|51.57992|6.25572|Bäckerei Büsch|Mo-Sa 06:00-22:00; Su,PH off
+B|51.58291|6.24657|Kamps|Mo-Fr 08:00-18:00; Sa,Su 08:00-17:00
+B|51.58344|6.24118|Die gläserne Hostienbäckerei|Mo-Th 09:00-12:00,15:00-17:00; We,Fr 09:00-12:00
+B|51.58905|6.23998|Der Niersbäcker|Mo-Fr 05:30-16:00; Sa 05:30-13:00; Su,PH 07:30-11:00
+B|51.58973|6.24686|Stinges|Mo-Fr 06:00-18:00; Sa 06:00-16:00; PH,Su off
+B|51.59750|6.28784|Notz|
+B|51.59765|6.27876||
+B|51.59810|6.28124|Büsch|Mo-Sa 07:00-21:00; PH,Su 07:30-11:00
+B|51.59847|6.28459|Der Niersbäcker|
+C|51.51337|6.31950||
+C|51.51488|6.31633|Stinges|Mo-Fr 06:30-18:00; Sa 06:30-14:00; Su,PH 08:00-11:00
+C|51.51624|6.32182|Caritas|
+C|51.51645|6.32399|Eiscafe San Remo|Jan-Apr,Sep,Oct: Mo-Su,PH 09:00-18:00; May-Aug: Mo-Su,PH 09:00-20:00; Nov,Dec: Mo-Su,PH off
+C|51.51659|6.32438|Cafe Extrablatt|Mo-Su 09:00-22:00
+C|51.51660|6.32116|Eis Manufaktur de Luxe|
+C|51.51679|6.32277|Cacadoo Deli|
+C|51.51735|6.32437|Kanelkaffe|Mo-Su 09:00-17:30; Th off
+C|51.51790|6.32287|Eiscafé Augusto|Mo-Sa 09:00-22:00, Su 10:00-22:00
+C|51.51804|6.32152|La Fonte Eiscafé|Mo-Fr 11:00-18:30; Sa-Su 12:00-18:30
+C|51.52796|6.29611|Niersbäcker|Mo-Fr 06:00-18:00, Sa 06:00-13:00, Su 07:30-13:00
+C|51.56988|6.36521|Niersbäcker|
+C|51.57920|6.31767|Bauernhofcafe Binnenheide|Tu-Su,PH 09:30-18:00
+C|51.58091|6.25193|Bahnhofskiosk|Mo-Fr 05:30-18:00; Sa 08:00-14:00
+C|51.58125|6.24472|Antik-Café|Tu-Su 09:00-18:00; Mo off
+C|51.58198|6.24730|Eiscafe TEATRO|
+C|51.58212|6.24749|Kevelaerer Kaffeehaus|PH,Mo-Su 09:00-18:00
+C|51.58220|6.24398|Janssen Heursen|
+C|51.58223|6.24768|Confiserie Genussmomente|
+C|51.58267|6.24338|Glücklich.|
+C|51.58301|6.24636|La Fonte|Mo-Su,PH 10:30-19:00
+C|51.58314|6.25001|Coffee Jule's|
+C|51.58325|6.24567|Cafe Heilen GmbH|
+C|51.58374|6.24968|Vloet|
+C|51.58401|6.24453|Nederkorn|Mo-Fr 11:00-18:00; Sa,Su 09:00-18:00
+C|51.58436|6.24307|Europa Eiscafe|Mo-Su,PH 10:30-21:00
+C|51.58457|6.23964|Büsch|Mo-Sa 07:00-22:00; Su,PH 07:00-12:00
+C|51.59760|6.28729|Eiscafe Bistro Capri|Mo closed; Tu-Su 12:00-19:00
+F|51.50023|6.24448|Städtischer Friedhof Walbeck|
+F|51.50732|6.37535|Cholerafriedhof|
+F|51.51296|6.33408|Städtischer Friedhof|
+F|51.52401|6.33275|Jüdischer Friedhof|
+F|51.52468|6.29866|Neuer Katholischer Friedhof Veert|
+F|51.52657|6.29715|Alter Katholischer Friedhof Veert|
+F|51.53320|6.37807|Katholischer Friedhof Aengenesch|
+F|51.53523|6.23756|Städtischer Friedhof Lüllingen|
+F|51.55519|6.20946|Friedhof Twisteden|
+F|51.56907|6.36657|Städtischer Friedhof Kapellen|
+F|51.56907|6.38986|Friedhof Hamb|
+F|51.57106|6.29134|Friedhof Wetten|
+F|51.57869|6.24945|Friedhof der katholischen Kirchengemeinde St. Marien Kevelaer|
+F|51.59495|6.28620|Friedhof Winnekendonk|
+M|51.51096|6.33417|Aldi Süd|Mo-Sa 08:00-20:00
+M|51.51556|6.32409|Duyar Market|Mo-Sa 08:00-20:00
+M|51.51630|6.31982|Kaufland|Mo-Sa 07:00-22:00; PH off
+M|51.51758|6.32623|EDEKA Brüggemeier Geldern-Zentrum|Mo-Sa 07:00-22:00
+M|51.51793|6.34043|Edeka Brueggemeier|Mo-Sa 07:00-21:00
+M|51.51843|6.32455||
+M|51.51863|6.32441|Biomarkt Geldern|Mo-Fr 08:30-18:30; Sa 08:30-14:00
+M|51.51951|6.32817|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.51961|6.31815|REWE|
+M|51.51983|6.31280|ALDI Süd|Mo-Sa 08:00-20:00; PH off
+M|51.52034|6.31752|Lidl|Mo-Sa 07:00-21:00
+M|51.52079|6.31770|Kaas Frischedienst|Tu-Fr 10:00-18:00; Sa 09:00-13:00
+M|51.52129|6.33833|Prima Markt|
+M|51.52178|6.33837|PENNY|Mo-Sa 07:00-22:00
+M|51.52204|6.30244|Lidl|Mo-Sa 07:00-21:00
+M|51.55474|6.21145|Frischmarkt Twisteden|
+M|51.57059|6.36375|Cäcilia Brey-Widlund|
+M|51.57180|6.24155|ALDI Süd|Mo-Sa 08:00-20:00
+M|51.57789|6.24152|Penny|Mo-Sa 07:00-22:00
+M|51.57894|6.25252|Netto Marken-Discount|Mo-Fr 07:00-21:00; Sa 07:00-21:00
+M|51.57974|6.25582|Edeka|Mo-Sa 06:00-22:00
+M|51.58057|6.25391|Orient Supermarkt|Mo-Sa 08:00-19:00
+M|51.58190|6.24715|Kiosk|
+M|51.58290|6.24968|Polski Sklep|Mo-Fr 10:00-19:00; Sa 10:00-16:00
+M|51.58407|6.25382|REWE To Go|
+M|51.58432|6.23961|EDEKA Brüggemeier|Mo-Sa 07:00-22:00
+M|51.58838|6.24846|Lidl|Mo-Sa 07:00-21:00
+M|51.58942|6.24048|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|51.59224|6.23575||
+M|51.59226|6.23570|Kiosk Oase|
+M|51.59403|6.28548|Amselweg|
+M|51.59768|6.27860||
+M|51.59803|6.28155|Edeka Brüggemeier|Mo-Sa 07:00-21:00; Su,PH off
+M|51.59952|6.38427|ALDI Süd|Mo-Sa 08:00-20:00
+T|51.55626|6.21073|Irrland|
+T|51.55651|6.20327||
+T|51.57796|6.23752||Apr 01-Oct 31 08:30-21:00; Nov 01-Mar 31 08:30-19:00
+T|51.58086|6.25200||
+T|51.58189|6.24630||
+T|51.58444|6.23948||
+T|51.58447|6.24513||
+W|51.51649|6.33094||
+W|51.57797|6.23679||
+W|51.58162|6.24573||
+W|51.58378|6.24370||

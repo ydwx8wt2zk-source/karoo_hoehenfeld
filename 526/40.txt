@@ -1,0 +1,21 @@
+B|52.65492|8.12077|Wolke|Mo-Fr 05:30-18:00; Sa 05:30-12:30; Su, PH 07:30-11:00
+B|52.66298|8.12261|Overmeyer|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 08:00-18:00
+B|52.66515|8.11771|Behrends-Meyer|Mo-Sa 06:30-19:00; Su 08:00-10:30
+B|52.66840|8.11492|Wolke|Mo-Fr 05:00-18:00, Sa 05:00-14:00; Su 07:30-12:00
+C|52.65335|8.11338|Bussjans Hofcafé|Su,PH 14:00-18:00
+C|52.65479|8.13473|Klosterkaffee und Klosterladen|We-Sa 14:30-17:30; Su 15:00-17:00
+C|52.66101|8.12354|Eiscafe Venezia|Tu-Su 10:30-20:00; Su off
+C|52.66206|8.12270|Cafe Heitmann|Mo-Fr 06:00-18:00; Sa,Su,PH off
+F|52.65143|8.17568||
+F|52.66059|8.11432|Friedhof St. Catharina|
+F|52.66264|8.13001|Evangelischer Friedhof Dinklage|
+F|52.69710|8.04991||
+M|52.62669|8.02057|Bioland-Imkerei Honigsüß|
+M|52.66120|8.11661|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|52.66148|8.12117|K+K|Mo-Sa 07:30-22:00; Su,PH off
+M|52.66474|8.11811|Aldi|Mo-Sa 07:00-20:00; Su,PH off
+M|52.66535|8.11764|EDEKA|Mo-Sa 07:30-20:00; Su,PH off
+M|52.66948|8.11531|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+T|52.61212|8.12603||
+T|52.61439|8.12572||
+T|52.65732|8.13804||08:00-19:00

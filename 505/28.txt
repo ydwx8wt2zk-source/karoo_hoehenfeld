@@ -1,0 +1,102 @@
+B|50.50020|5.76965|Coco Cannelle - boutique de desserts|
+B|50.50269|5.66235|Boulangerie Lily|We-Fr 06:30-17:30; Sa 07:00-16:00; Su 07:00-13:00; Mo,Tu off
+B|50.50496|5.66298|La Bonbonnière|
+B|50.50609|5.66436||
+B|50.51145|5.65926||
+B|50.52918|5.71989||
+B|50.52959|5.72005|Boulangerie Maréchal|We-Fr 06:00-18:00; Sa,Su 07:00-18:00
+B|50.54078|5.65256|L'Atelier du Théâtre du Pain|
+B|50.55177|5.78435|Au Péché Mignon|Mo,Th-Fr 07:00-18:00; Sa-Su 08:00-18:00; Tu-We off
+B|50.55886|5.63865|Pâtisserie Jean-Pierre|Tu-Sa 06:00-18:00; Su 06:00-16:00
+B|50.56429|5.63521|Le Merveilleux|We-Th 07:00-17:30; Fr-Sa 07:00-18:00; Su 07:00-15:00
+B|50.56552|5.63216|Chez Blanche|Tu-Sa 07:00-18:00; Su 07:00-17:00
+B|50.56786|5.62666|Point Chaud|Mo-Sa 06:00-18:00; Su 06:30-17:00; 2026 Dec 24,2026 Dec 31 06:00-17:00; 2026 Dec 25 07:00-16:00; 2027 Jan 01 off
+B|50.56800|5.67944||
+B|50.57707|5.68048|Boulangerie Denis|Mo-Sa,PH 06:00-17:00
+B|50.59025|5.74994|Boulangerie Honnay Galka|We,Fr 07:00-17:00; Su 07:30-13:00; Sa 07:30-17:00; Mo,Tu,Th off
+B|50.59149|5.60605|Folie’s|We-Sa 07:00-17:00; Su 07:00-14:00
+B|50.59164|5.60569|Nana Cookies et Donut's|We-Fr 11:00-18:00; Sa 10:00-14:00
+B|50.59206|5.78887|Theunissen|Th,Fr off
+B|50.59641|5.60785||
+C|50.50046|5.74149|Service Rapide|
+C|50.50306|5.66163|Le Nicoli|Tu-Fr,Su 15:00-21:30, Fr,Sa 15:00-22:00
+C|50.51056|5.77268||
+C|50.51196|5.77858|MARMOT - Café -|
+C|50.52371|5.72307|Point Chaud|Mo-Sa 05:30-18:00; Su 05:30-17:00; 2026 Dec 24,2026 Dec 31 05:30-17:00; 2026 Dec 25 07:00-17:00; 2027 Jan 01 off
+C|50.52831|5.71933|Au P'ti Schrapou|
+C|50.52920|5.71985||
+C|50.53023|5.71654|La Perreon|
+C|50.55144|5.78387|Au Vieux Tancrémont|Tu-Su,PH 09:00-18:00; Mo off
+C|50.55179|5.78445||
+C|50.56078|5.63723|La terrasse romaine|
+C|50.56717|5.62756|Le café by Uhoda|Mo-Fr 07:00-17:00; Sa 08:00-15:00
+C|50.56759|5.62760|LE P'TIT GIVRE|Mo-Tu 13:00-22:00; We 14:00-22:00; Th-Su 13:00-22:00
+C|50.57448|5.74235|Salle Louise D. Michel|
+C|50.57462|5.68771|Chez Piou|Mo-Sa 10:00-18:00
+C|50.57907|5.67151|Chez Piou|Mo-Sa 10:00-18:00
+C|50.58524|5.64595|Les délices de Nora|Mo-Su 14:00-00:00
+C|50.59153|5.60649|Gérard Le Glacier|Mo-Fr 14:00-22:30; Sa-Su 12:00-22:30
+F|50.50141|5.66721||
+F|50.50360|5.78662|Cimetière de Becco|
+F|50.50512|5.73183||
+F|50.51670|5.63109||
+F|50.53172|5.71905||
+F|50.53627|5.62458||
+F|50.54421|5.68695|Cimetières Gomzé-Andoumont|
+F|50.54852|5.74383||
+F|50.55720|5.74564||
+F|50.56204|5.64866|Cimetière de Beaufays|
+F|50.56628|5.71931|Cimetière de Fraipont|
+F|50.56846|5.77051|Cimetière de Goffontaine|
+F|50.57528|5.78630|CIMETIÈRE DE CORNESSE|
+F|50.57833|5.67636||
+F|50.58059|5.63808|Cimetière de Ninane I|
+F|50.58184|5.63843|Cimetières de Ninane II et III|
+F|50.58261|5.67776|Cimetière de Prayon|
+F|50.58429|5.70060|Cimetière de Forêt|
+F|50.58497|5.73407|Cimetière de Nessonvaux|
+F|50.58528|5.61031|Cimetières d'Embourg II et III|
+F|50.58702|5.62464|Cimetière de Chaudfontaine II|
+F|50.58794|5.62723|Cimetière de Chaudfontaine I|
+F|50.58953|5.72200|Cimetière de Saint-Hadelin|
+F|50.58982|5.60472|Cimetière d'Embourg I|
+F|50.58986|5.75373|Cimetière d'Olne|
+F|50.59230|5.64165|Cimetière militaire de Chaudfontaine|
+F|50.59241|5.79090||
+F|50.59725|5.62206|Cimetière du Carmel|
+F|50.59832|5.63680|Cimetière de Vaux I|
+F|50.59964|5.68708||
+M|50.50271|5.66150|Chez Grignet|
+M|50.50525|5.66344|Proxy Delhaize|Mo 13:00-20:00; Tu-Sa 08:00-20:00
+M|50.50836|5.66100|Lidl|
+M|50.51415|5.69061|Uhoda l'épicerie|
+M|50.52367|5.72292|Night and Day|
+M|50.52369|5.72349|Proxy Delhaize|Tu-Sa 08:00-19:00; Su 08:30-12:30; Mo 13:00-19:00
+M|50.52484|5.65807|Intermarché|
+M|50.53979|5.65294||
+M|50.54029|5.65276|Färm|
+M|50.54843|5.65003|Spar|Mo-Sa 08:00-20:00; Su 08:00-19:00
+M|50.55034|5.64788|ALDI|Mo-Sa 08:30-19:00
+M|50.55872|5.63914|Au comptoir local|Tu 12:00-18:00, We-Fr 10:00-18:00, Sa 09:30-17:30
+M|50.56687|5.63090|Proxy Delhaize|Mo-Sa 08:00-20:00; Su,PH 08:00-18:00
+M|50.56700|5.62763|Uhoda|Mo-Fr 07:00-21:00; Sa,Su,PH 08:00-20:00
+M|50.56726|5.62995|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.57148|5.73789|Intermarché|PH,Mo-Su 08:30-19:30
+M|50.57524|5.68723|Alimentation Générale de Trooz|
+M|50.57823|5.67306|Carrefour Market|Mo-Su 08:30-19:30
+M|50.57898|5.67189|SUN7 - TROOZ|Mo,Tu 06:00-22:00; We-Fr 06:00-23:00; Sa 07:00-23:00; Su 09:00-23:00; PH Mo,Tu 09:00-22:00; PH We-Su 09:00-23:00
+M|50.59220|5.63163|AD Delhaize|Mo-Sa 08:00-19:00
+M|50.59311|5.60559|Carrefour Market|Mo-Sa 08:00-20:00; Su 08:00-19:00
+M|50.59406|5.60808|Delhaize|Mo-Sa 08:00-20:00; Su 08:00-19:00
+M|50.59644|5.62190|Vent de Terre|We 11:00-18:00; Fr 14:00-18:00; Sa 10:00 -17:00
+M|50.59908|5.61553|La petite épicerie|Tu-Fr 10:00-18:30; Sa 10:00-16:00
+T|50.50007|5.74743||
+T|50.50066|5.74182||
+T|50.51041|5.77261||
+T|50.51154|5.77321||
+T|50.51213|5.77853||
+T|50.53828|5.74934||
+W|50.53882|5.75067|Source de Banneux-Notre Dame|
+W|50.56251|5.64866||
+W|50.56628|5.71893||
+W|50.58391|5.70009||24/7

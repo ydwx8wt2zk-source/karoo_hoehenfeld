@@ -1,0 +1,96 @@
+B|51.40986|9.11742|Plücker|Mo-Sa 07:00-19:00
+B|51.41202|9.11996|Apel|Mo-Fr 07:00-20:00; Sa 07:00-20:00
+B|51.47456|9.01026|Randazzo|
+B|51.48944|9.15672|Bäckerei Henke mit Drive-In|Mo-Fr 06:00-17:00; Sa 06:00-13:00; Su 07:30-11:00
+B|51.48994|9.14021|Henke|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:30-12:00
+B|51.49077|9.13281|Lange|Mo-Sa 06:00-20:00; Su 07:00-11:00
+B|51.49319|9.13533|Plücker|Mo-Sa 08:00-19:00
+C|51.41214|9.11575|Eiscafé Venezia|
+C|51.45353|9.11249|Café im Gutshaus|Fr,Sa,Su,PH 13:30-17:30
+C|51.48220|9.18577|Dalheimer Kaffeegarten|Th-Su 14:00-20:00
+C|51.48458|9.14668|Musikcafé zur Tenne|Mo-Th 12:00-22:00; Fr-Sa 12:00-24:00, Su 12:00-21:00
+C|51.48513|9.14728|Bäckerei Henke Altstadtcafé|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:30-12:00
+C|51.48525|9.13100|Strandbär|
+C|51.48603|9.16541|Cafe Eversburg|
+C|51.48734|9.13776|Strandbär|
+C|51.48759|9.14053|Tipp Bistro Nr.2|Mo-Fr 08:30-16:30; Sa,Su,PH 14:00-16:00; Apr-Nov Mo-Fr 07:30-18:00; Apr-Nov Sa,Su,PH 13:30-17:00
+C|51.48785|9.14734|Blome|Tu-Sa 08:00-17:30; Mo off; Su 10:00-17:30
+C|51.48847|9.14977|Eiscafé Adria|Mo-Su 10:00-22:00
+C|51.48869|9.15412|Time Out|Mo-Tu 09:00-15:00; We 09:00-15:00; Fr 09:00-15:00; Sa 09:00-15:00; Su 09:00-18:00; Th off
+C|51.48881|9.15320|Kökers Bistro und Catering|
+C|51.48890|9.14578|Goeken backen|Mo-Sa 07:00-17:00; Su 07:30-17:00
+C|51.48908|9.14641|Donut & Bubble Tea Factory|
+C|51.48912|9.14182|Cafe Johannes|
+C|51.48940|9.14790||Tu-Fr 10:00-18:00; Sa 10:00-14:00
+C|51.48950|9.14247|Augusta|
+C|51.48972|9.14691|wedde.bio|Mo-Fr 08:30-18:30; Sa 08:30-13:30
+C|51.49389|9.12996|Lange|Mo-Sa 08:00-18:00
+C|51.49895|9.00701|Bauern-Cafe|
+F|51.40198|9.07179|Friedhof Külte|
+F|51.41040|9.11860|Katholischer Friedhof Volkmarsen|
+F|51.41129|9.19298|Jüdischer Friedhof Breuna|
+F|51.41370|9.18918|Friedhof Breuna|
+F|51.41749|9.12305|Evangelischer Friedhof Volkmarsen|
+F|51.41887|9.10335|Städischer Friedhof Volkmarsen|
+F|51.41943|9.18787|Kriegsgräberstätte|
+F|51.41951|9.18902|Kriegsgräberstätte|
+F|51.42849|9.05452|Friedhof Herbsen|
+F|51.42967|9.02779|Friedhof Schmillinghausen|
+F|51.44188|9.07031|Friedhof Hörle|
+F|51.44307|9.05100|Friedhof Ammenhausen|
+F|51.44987|9.18842|Friedhof Wettesingen|
+F|51.45049|9.18879||
+F|51.45160|9.10847|Alter Friedhof|
+F|51.45599|9.10812||
+F|51.45715|9.04484|Friedhof Dehausen|
+F|51.46726|9.16656||
+F|51.47126|9.01461|Alter Friedhof|
+F|51.47336|9.13234|Kolumbarium Kloster Wormeln|
+F|51.47348|9.12935||
+F|51.47462|9.01875|Neuer Friedhof|
+F|51.47496|9.01844|Jüdischer Friedhof Rhoden|
+F|51.48300|9.15190|Altstadtfriedhof|
+F|51.48561|9.09893|Friedhof Germete|
+F|51.48693|9.14444|Burgfriedhof|
+F|51.48712|9.14292||
+F|51.48768|9.14313|Jüdischer Friedhof|
+F|51.48866|9.12779|Stiepenwegfriedhof|
+F|51.48979|9.01431|Alt-Rhoden|
+F|51.49058|9.08003|Friedhof Wethen|
+F|51.49511|9.15017||
+M|51.40264|9.18356|Shell|24/7
+M|51.40426|9.11317|Aldi|Mo-Sa 07:00-21:00
+M|51.40664|9.12293|Volkmarser Freilandeier von Leis|24/7
+M|51.40985|9.11705|REWE|Mo-Sa 07:00-22:00
+M|51.41192|9.18235|Rewe|Mo-Sa 06:00-21:00
+M|51.41216|9.11995|Edeka|Mo-Sa 07:00-20:00
+M|51.45222|9.18786||
+M|51.48456|9.00816|REWE|Mo-Sa 06:00-22:00; PH off
+M|51.48789|9.15043|Fair Welt Laden Warburg|Tu 10:00-12:00,16:00-18:00; Fr 16:00-18:00
+M|51.48938|9.14115|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.48940|9.14788|Papperlapack|Tu-Fr 10:00-18:00; Sa 10:00-14:00
+M|51.48966|9.16112||
+M|51.48972|9.14715|wedde.bio|Mo-Fr 08:30-18:30; Sa 08:00-14:00
+M|51.49048|9.13752|Shell|Mo-Sa 07:00-21:00; Su 09:00-21:00
+M|51.49062|9.13266|Rewe|Mo-Sa 06:00-22:00
+M|51.49138|9.13571|Lidl|Mo-Sa 07:00-21:00
+M|51.49244|9.13086|Total|Mo-Fr 06:00-22:00; Sa 07:00-22:00; Su 08:00-22:00
+M|51.49275|9.16351|Enjoy the moment|We-Mo 08:00-21:00
+M|51.49320|9.13475|Herkules|Mo-Sa 08:00-21:00
+M|51.49341|9.13539|Aldi|Mo-Sa 07:00-20:00
+M|51.49469|9.12574|REWE To Go|Mo-Su,PH 00:00-23:59
+M|51.49583|9.15275|FoodRescue24|We 16:00-20:00; Sa 14:00-16:00; PH off
+T|51.40816|9.11734||
+T|51.41331|9.13070||10:00-20:00
+T|51.41548|9.15955||
+T|51.41611|9.16192||
+T|51.48726|9.14408|Toilettenhaus|
+T|51.48879|9.14819||
+T|51.48923|9.12817||
+T|51.48958|9.13849||Mo-Fr 08:00-18:00, Sa 09:00-18:00, Su 10:00-18:00
+T|51.49075|9.13289||
+T|51.49284|9.16378||
+W|51.40547|9.13789||
+W|51.43826|9.12137||
+W|51.48351|9.09833||
+W|51.48889|9.14835||

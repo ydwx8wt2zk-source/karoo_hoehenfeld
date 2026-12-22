@@ -1,0 +1,125 @@
+B|51.90492|6.35941|Hatty's Taarten|
+B|51.90775|6.38283|Jos de Bakker|
+B|51.91096|6.38044|Bakkerij Ten Have|
+B|51.92888|6.34594|Tonnie Knippenborg|
+B|51.96071|6.25708|Bakkerij Kaspers|
+B|51.96108|6.21256|Bram De Echte Bakker|
+B|51.96343|6.28996|Banketbakkerij Jolink|
+B|51.96464|6.28662|Bakkerij Kaspers|
+B|51.96513|6.28886|Bakker Bart|Mo-Th 08:00-17:30; Fr 08:00-18:00; Sa 08:00-17:00; Su 09:00-16:00
+B|51.96644|6.28967|Gaabs|
+B|51.96697|6.29017|Broodje Doetinchem|
+B|51.96842|6.29648|Aloys Lurvink|
+B|51.97345|6.31635|Kaspers|
+B|51.97489|6.26826|Bakker Wiltink|
+B|51.97512|6.29312|Dunya Bakkerij|
+C|51.91186|6.39183|'t molentje|
+C|51.91969|6.36160|Lunchroom Met Liefde|
+C|51.91971|6.36174|Met de jas aan|
+C|51.91986|6.36129|Van der Eem|Mo, We-Su 11:00-23:00
+C|51.92280|6.31067|Rustpunt WarmGroen|
+C|51.93203|6.26683|De Smulgaard|Fr-Su 17:00-20:00
+C|51.93735|6.27181|Beachclub|
+C|51.94907|6.27544|Le Petit Pain Lunchroom|
+C|51.95204|6.31211|Cafe Masselink|
+C|51.95396|6.31744|Lounge & Lunch|
+C|51.95903|6.22339|Rustpunt landwinkel De Verse Kers|
+C|51.96110|6.36150|Het Koetshuis|Tu-Su 10:00-17:00; 2026 Dec 19,Dec 25-26,Dec 31 off; 2027 Jan 01 off
+C|51.96135|6.21060|Reuring, Smaak en Vermaak|
+C|51.96178|6.28993|Wielercafé Parijs is nog ver|Fr 10:00-20:00; Sa-Su 10:00-18:00
+C|51.96373|6.29001|IJssalon Friûl|Feb-Sep Tu-Sa 10:00-22:00; Feb-Sep Su 13:00-22:00; Feb-Sep PH 13:00-22:00
+C|51.96402|6.29076|Lunchroom Picknick|
+C|51.96409|6.28956|Eef's Brasserie|
+C|51.96411|6.28983|Eethuis 't Hoekje|
+C|51.96521|6.28902|Stadscafe Simons|Su-Th 09:00-24:00; Fr-Sa 09:00-02:00
+C|51.96532|6.28813|De Bank Grandcafe|
+C|51.96546|6.28801|Paddy's Foods & Drinks|
+C|51.96579|6.28921|Bagels & Beans|Mo-Fr 08:00-17:30; Sa 09:00-17:00, Su 10:00-17:00
+C|51.96592|6.28807|Feestcafé Bubbels|Fr-Sa 22:00-04:00
+C|51.96601|6.28831|Merleyn|Mo 18:00-02:00, Tu-Th 14:00-02:00, Fr-Su 14:00-04:30
+C|51.96650|6.28730|Grandcafe Hendrixen|Th-Fr 16:00-24:00; Su 15:00-24:00
+C|51.96669|6.28735|Paradiso Lounge|
+C|51.97456|6.33211|Theetuin 't Höfken|May-Sep Mo-Sa 10:00-17:00
+C|51.97458|6.33215|Rustpunt Theetuin 't Höfken|May-Sep Mo-Sa 10:00-17:00 "approximately; weather permitting"; Su off
+C|51.99651|6.30311|Rustpunt Wittebrinkse Sferen|
+F|51.90235|6.37412||
+F|51.90301|6.26266|RK Begraafplaats|
+F|51.90814|6.25685|Begraafplaats Protestantse Gemeente 's-Heerenberg - Zeddam|
+F|51.91075|6.38603|R.K. Begraafplaats en Urnenkerkhof|
+F|51.91232|6.38154||
+F|51.91724|6.33384|Hervormde Begraafplaats|
+F|51.91728|6.37199|Joodse Begraafplaats|
+F|51.91751|6.37135|Algemenen en Hervormde Begraafplaats|
+F|51.91801|6.37078|RK Begraafplaats|
+F|51.91868|6.33430|Begraafplaats H. Martinusparochie|
+F|51.92535|6.26540||
+F|51.93759|6.23267||
+F|51.93925|6.34947||
+F|51.94981|6.36891||
+F|51.95367|6.28655|Begraafplaats Wijnbergen|
+F|51.95797|6.34770|Begraafplaats Slangenburg|
+F|51.95936|6.29724|R.K. Kerkhof "Vredeshof"|
+F|51.96005|6.36556|Begraafplaats Passmann|
+F|51.96330|6.20555|Begraafplaats Protestantse Kerk|
+F|51.96390|6.21043||
+F|51.96401|6.34225|Begraafplaats Kommendijk|
+F|51.96532|6.30098|Stads- en Ambtsbegraafplaats|
+F|51.96925|6.28986|Voormalige begraafplaats Stad Doetinchem|
+F|51.97035|6.32553||
+F|51.97198|6.28371||
+F|51.97208|6.29389|Joodse Begraafplaats|
+M|51.90326|6.25916|Gewoon Coop|Mo-Sa 08:00-20:00; Su 10:00-18:00
+M|51.90732|6.39277|PLUS Peperkamp|
+M|51.91050|6.39507|Kuster Energy Point|
+M|51.91564|6.34319|SPAR express|Mo-Fr 06:00-21:00; Sa 07:00-21:00; Sa 08:00-21:00
+M|51.91961|6.35734|Nettorama|Mo-We, Sa 08:00-20:00; Th-Fr 08:00-21:00; Su 10:00-18:00
+M|51.92052|6.36000|PLUS|
+M|51.92127|6.36051|Lidl|Mo-Su 08:00-21:00
+M|51.92519|6.26350|Servicepunt Braamt|Mo-Fr 08:30-12:30,13:30-17:30; Sa 08:00-12:00
+M|51.92907|6.34606|PLUS|
+M|51.92930|6.34747|ALDI|
+M|51.93224|6.26789|Parkshop|Fr 08:00-19:00; Sa,Su 08:00-17:00,09:00-18:00; Mo 08:00-18:00; Tu-Th 08:00-11:00
+M|51.93697|6.23170|Lanke|
+M|51.94626|6.28374|Kuster Energy Point|
+M|51.94844|6.30728|Tony's Coffee & More|Mo-Fr 06:00-22:00; Sa 07:00-22:00; Su 09:00-22:00
+M|51.95127|6.31183|SPAR van Duuren|
+M|51.95242|6.26489|PLUS|Mo-Sa 07:00-21:00; Su 09:00-19:00
+M|51.95891|6.29119|DekaMarkt|Mo-Sa 08:00-21:00; Su 09:00-19:00
+M|51.95969|6.21383|PLUS|Mo-Sa 07:00-21:00; Su 08:00-18:00
+M|51.96042|6.29442|FoodPlus|
+M|51.96096|6.25728|ALDI|
+M|51.96202|6.27946|SPAR express|24/7
+M|51.96342|6.30676|SPAR Legebeke|Mo-Fr 08:00-20:00; Sa 08:00-19:00; Su 10:00-18:00
+M|51.96532|6.29435|Odin|Mo-Th,Sa 08:30-18:00; Fr 08:30-19:00
+M|51.96588|6.25715|PLUS|
+M|51.96666|6.29680|Lidl|Mo-Fr 08:00-21:00; Sa 08:00-20:00; Su 10:00-20:00
+M|51.96746|6.29592|Albert Heijn|Mo-Fr 08:00-21:00; Sa 08:00-20:00,13:00-18:00
+M|51.96748|6.29053|Toko Bagoes|We-Fr 13:00-20:00; Sa 11:00-20:00; Su-Tu off
+M|51.96961|6.29655|Jumbo|Mo-Sa 08:00-21:00; Su 09:00-19:00
+M|51.96983|6.28052|Lidl|Mo-Sa 08:00-21:00; Su 10:00-20:00
+M|51.97035|6.27260|Albert Heijn|Mo-Sa 07:00-22:00; Su 09:00-22:00
+M|51.97345|6.31579|Albert Heijn|
+M|51.97358|6.31578|ALDI|
+M|51.97515|6.29301|Dunya Market|
+M|51.97563|6.30647|R&R Shop|
+T|51.92903|6.26094||
+T|51.93054|6.34875||
+T|51.93174|6.25756||
+T|51.93227|6.26806||
+T|51.93313|6.26212||24/7
+T|51.93542|6.26281||
+T|51.93789|6.26489||
+T|51.95123|6.32250||08:00-16:00
+T|51.95735|6.21385||
+T|51.95751|6.37869||
+T|51.95851|6.29600||24/7
+T|51.96400|6.28504||
+T|51.96512|6.29025|HEMA|
+T|51.96565|6.28839||
+W|51.92578|6.35639||
+W|51.93053|6.34880||
+W|51.93249|6.35664||
+W|51.95732|6.21390|Join The Pipe|
+W|51.95924|6.26006||
+W|51.96401|6.28515||
+W|51.96534|6.28942||

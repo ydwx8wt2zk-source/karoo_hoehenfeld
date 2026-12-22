@@ -1,0 +1,91 @@
+B|50.60025|3.63074|Antoine|Mo,We,Fr-Sa 06:00-17:00; Su 06:00-12:00; PH off
+B|50.62494|3.77301|Au pavé de pain|
+B|50.62969|3.77982|Masson|Tu-Fr 08:00-17:00; Sa 08:00-16:00
+B|50.63143|3.78584|S. Moeckx|
+B|50.63156|3.77843|Antoine|Mo,We,Fr,Sa 07:00-17:00; Su 07:00-12:00
+B|50.63446|3.77160|L'artisanal|Tu-Sa 07:00-18:00; Su 07:00-14:00
+B|50.63542|3.79026|Dernoncourt|
+B|50.65327|3.62012|Au Bon Pain d'Aubain|
+B|50.66693|3.61950|Deconinck|
+C|50.62363|3.77550|Au break café|
+C|50.62909|3.77684|Joy'Co'fe Ath|
+C|50.63084|3.77751|Estaminent|
+C|50.63119|3.77630|Glam|
+C|50.63122|3.77749|Le 18eme|
+C|50.63154|3.77835|Le Tisserin|Tu 11:00-21:00; We 11:00-18:00; Th 08:00-18:00; Fr 08:00-18:30; Sa,Su 10:00-18:30
+F|50.60171|3.71467|Cimetière de Moulbaix|
+F|50.61428|3.65509|Espace de dispersion|
+F|50.61460|3.65520||
+F|50.61794|3.73456|Ancien cimetière|
+F|50.61800|3.73473||
+F|50.62006|3.74735|Cimetière d'Irchonwelz|
+F|50.62143|3.60451|Cimetière de Thieulain|
+F|50.62199|3.73033|Cimetière de Villers-Saint-Amand|
+F|50.62233|3.63212|Cimetière de Grandmetz|
+F|50.62455|3.70422|Cimetière de Ligne|
+F|50.62785|3.78978|Ancien cimetière d'Ath|
+F|50.62826|3.78992|Commonwealth War Graves|
+F|50.63334|3.79882|Espace de reconnaissance et de mérite|
+F|50.63357|3.79985||
+F|50.63364|3.79713|Commonwealth War Graves|
+F|50.63371|3.79785|Sœurs de la Communauté Saint François|
+F|50.63382|3.79841|Cimetière Lorette|
+F|50.63386|3.79691||
+F|50.63391|3.79664|Pelouse Enfants A|
+F|50.63392|3.79812|Sœurs de Notre-Dame de Bonne Espérance|
+F|50.63484|3.79785|Pelouse Enfants B|
+F|50.63932|3.68137|Cimetière d'Houtaing|
+F|50.64720|3.60065|Crématorium Les Blancs Arbres Crematorium De Witte Bomen|
+F|50.64790|3.76371|Cimetière de Bouvignies|
+F|50.64994|3.71820|Cimetière de Mainvault|
+F|50.65536|3.62472|Cimetière|
+F|50.65556|3.62432|Pelouse de dispersion|
+F|50.65940|3.78006|Cimetière de Rebaix|
+F|50.66423|3.65581||
+F|50.67000|3.62628|Pelouse d'honneur|
+F|50.67010|3.62591||
+F|50.67049|3.62642|Parcelle des enfants|
+F|50.67058|3.62648|Pelouse de dispersion|
+F|50.67759|3.71281||
+F|50.67788|3.70792||
+F|50.67870|3.75959|Ancien cimetière d’Ostiches|
+F|50.68062|3.75630|Cimetière d'Ostiches|
+F|50.69501|3.72594|Cimetière de Lahamaide|
+F|50.69513|3.72575||
+F|50.69525|3.72579|Aire de dispersion|
+M|50.60117|3.63337|Intermarché|Mo-Su 08:00-20:00
+M|50.60329|3.61724|Aldi|Mo-Sa 08:30-19:00
+M|50.60469|3.61653|Lidl|
+M|50.60558|3.74540|Spar|Tu-Sa 06:30-20:00; Su 07:00-19:00
+M|50.61317|3.79650|Night & Day 86 Maffle|Mo-Fr 06:00-24:00; Sa-Su 07:00-24:00
+M|50.61720|3.78581|Intermarché|Mo 10:00-19:00; Tu-Sa 08:30-19:00; Su 08:00-13:00
+M|50.61895|3.78560|Carrefour Market|Mo-Sa 08:30-19:30; Su 08:00-18:00
+M|50.62287|3.77797|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00; Su,PH off
+M|50.62396|3.77559|Q8|
+M|50.62740|3.77898|Sho'Patath|Mo-Th 07:30-22:30; Fr 07:30-24:00; Sa 00:00-01:00,11:00-24:00; Su 00:00-01:00,11:00-22:30; PH off
+M|50.62895|3.77701|Croquez nature|Tu-Sa 10:00-13:00,14:00-18:00
+M|50.62941|3.78798|ALDI|Mo-Sa 08:30-19:00
+M|50.63066|3.77901|Felix|Mo,We-Sa 09:30-18:30; Su 10:30-18:00
+M|50.63071|3.77825|Carrefour Express|Tu-Sa 07:30-19:00; Su 09:00-12:00; Mo 12:00-19:00
+M|50.63100|3.77895|Shems|Mo,We-Sa 09:30-18:30; Su 10:30-18:00
+M|50.63131|3.77620|EcoPoêlePellet|Tu-Fr 10:00-17:00; Sa 10:00-12:00
+M|50.63146|3.77652|Chez pino|We-Sa 10:00-18:00
+M|50.63166|3.78900|Comarché|Mo-Sa 08:00-20:00; Su 08:30-13:00
+M|50.63356|3.78995|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.63446|3.77023|Dépôt vrac|Mo 13:00-19:00; Tu-Sa 09:00-19:00; Su 09:00-13:00
+M|50.63612|3.78992|Delhaize|
+M|50.63962|3.77989||
+M|50.64309|3.69341||
+M|50.64835|3.71625|Fattincasa|
+M|50.64962|3.72001|SPAR|Fr-We 08:00-12:30, Mo-Sa 14:00-19:00
+M|50.65878|3.60363|Intermarché|Mo-Sa 08:00-19:00; Su 08:00-18:00
+M|50.66279|3.61221|Proxy Delhaize|Mo 12:30-20:00; Tu-Sa 08:00-20:00; Su 08:00-12:30
+M|50.66881|3.62525|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+T|50.62872|3.77541||24/7
+T|50.63052|3.78271||
+T|50.63080|3.77497||
+T|50.63201|3.78133||
+T|50.63436|3.79713||
+T|50.64768|3.76391||
+T|50.66814|3.61556||
+W|50.62725|3.77718||

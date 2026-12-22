@@ -1,0 +1,46 @@
+B|51.00293|8.94874|Bäckerei Metz|
+B|51.02360|8.80661|Bäckerei Theiß|
+B|51.02769|8.81245|Bäcker Müller|
+B|51.05846|8.80209|Bäckerei K. Vöhl|Tu,We,Fr 06:30-16:30; Sa 06:00-12:00
+B|51.05924|8.80433|Himmelmann|
+B|51.07339|8.85965|Bäckerei Metz|
+B|51.09342|8.93438|Bäckerei Metz|Mo-Fr 07:00-12:15,14:00-18:00; Sa 07:00-12:30
+C|51.06021|8.80041|mein Kaffee|
+C|51.06540|8.97922|Bäckerei Metz|Mo-Sa 06:00-12:00, Mo-Fr 14:00-17:30, Su 07:00-10:00
+C|51.09669|8.87429|Pension und Cafe Trotzek|
+F|51.00159|8.94814|Friedhof Grüsen|
+F|51.00276|8.86356|Friedhof Willershausen|
+F|51.00356|8.96677|Friedhof Herbelhausen|
+F|51.01341|8.89275|Friedhof Oberholzhausen|
+F|51.02162|8.93851|Friedhof Bockendorf|
+F|51.02300|8.84632|Friedhof Willersdorf|
+F|51.02480|8.91687|Friedhof Mohnhausen|
+F|51.02511|8.98045|Friedhof Haina|
+F|51.02633|8.97838||
+F|51.02648|8.80734|Friedhof Bottendorf|
+F|51.03045|8.93910|Friedhof Halgehausen|
+F|51.03631|8.90123|Friedhof Römershausen|
+F|51.04404|8.85499|Friedhof Friedrichshausen|
+F|51.04736|8.94544|Friedhof Altenhaina|
+F|51.05215|8.89650|Friedhof Haubern|
+F|51.05713|8.87962|Friedhof Dörnholzhausen|
+F|51.05902|8.80892|Friedhof Frankenberg (Eder)|
+F|51.06416|8.97910|Friedhof Löhlbach|
+F|51.06625|8.90744|Friedhof Dainrode|
+F|51.07517|8.90948|Friedhof Allendorf / Hardtberg|
+F|51.07730|8.86782|Friedhof Geismar|
+F|51.07934|8.88979|Alter Friedhof Ellershausen|
+F|51.07948|8.89655|Neuer Friedhof|
+F|51.08814|8.80019|Friedhof Schreufa|
+F|51.09281|8.93754|Friedhof Frankenau|
+F|51.09747|8.87479|Friedhof Louisendorf|
+M|51.05655|8.80104|Edeka Schwebel|Mo-Sa 07:00-20:00
+M|51.05959|8.80257|Kranni's FKB|Mo-Fr 08:00-18:00; Sa 08:00-14:00
+M|51.05986|8.80308|Edeka (Baltz in der Altstadt)|Mo-Fr 07:00-19:00; Sa 07:00-18:00
+M|51.06525|8.97946|Frischmarkt|Mo-Fr 08:00-18:00; Sa 08:00-13:00
+M|51.07354|8.81462|Alte Hütte|
+M|51.08897|8.93516||Mo-Sa 07:00-20:00
+M|51.08897|8.93529|Edeka Paul|Mo-Sa 07:00-20:00
+T|51.05884|8.80147||
+T|51.06898|8.80054||
+T|51.09197|8.93532||

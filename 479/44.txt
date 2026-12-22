@@ -1,0 +1,76 @@
+B|47.93200|8.85377|Herr|
+B|47.93950|8.91056||
+B|47.97170|8.90755|Meisterbäckerei Schneckenburger|
+B|47.97356|8.82696||
+B|47.97364|8.92804|Bäckerei Wölki|Mo-Fr 06:00-19:00; Sa 06:00-13:00; Su 08:00-11:00
+B|47.97505|8.84307|Schneckenburger|
+B|47.97988|8.81538|Bäckerei Schäfle|Tu-Fr 07:00-18:30; Sa 06:30-13:30
+B|47.98311|8.84061|Kutmühle|Tu-Fr 07:00-18:00; Sa 06:30-12:30
+B|47.98325|8.81228|Stadtbäckerei Sauter|
+B|47.98387|8.81545|Brotmanufaktur Schneckenburger|Mo-Fr 06:30-19:00; Sa 06:30-17:00; Su 07:30-17:00
+B|47.98425|8.81896||Mo-Fr 07:00-18:00; Sa 07:00-17:00; Su 08:00-17:00
+B|47.98429|8.81832|Meisterbäckerei Schneckenburger|
+B|47.98484|8.82025|Bäckerei Café Nestel|
+B|47.98512|8.81823|Backhaus Licht|
+B|47.99237|8.82930||
+B|47.99437|8.81573|Meisterbäckerei Schneckenburger|
+B|47.99570|8.82885|Felsenbeck|
+C|47.97150|8.91889||Tu-Fr 09:00-13:00, 14:00-18:00, Sa "auf Anfrage"; PH off
+C|47.98239|8.81555|Tricolore Cafe&Bar|
+C|47.98295|8.81710|People's|
+C|47.98303|8.81988|Café Konditorei Walter|
+C|47.98388|8.81837|Café Herzlich|
+C|47.98406|8.81892|Eiscafé Cremagelato|
+C|47.98411|8.81666|Da Claudio|
+C|47.98433|8.81606|Venezia|
+C|47.98460|8.81915|COMO Coffee & More|
+C|47.98479|8.82008|manuto Café|Mo-Th 09:00-19:00; Fr 08:30-19:00; Sa,Su 10:00-19:00
+C|47.98513|8.81819|Rathaus Café|
+C|47.98535|8.82011|C7 Caffé Bar|
+C|47.98555|8.81921|Café-Lounge Da Vinci|
+F|47.90709|8.92208|Friedhof|
+F|47.90868|8.82905|FriedWald Hegau|
+F|47.91071|8.83376|FriedWald Hegau|
+F|47.91385|8.93128||
+F|47.91656|8.81599|Friedhof Biesendorf|
+F|47.92542|8.99148||
+F|47.93389|8.85087||
+F|47.93930|8.90885||
+F|47.94245|8.99844|Friedhof Holzach|
+F|47.95051|8.99522|Friedhof Unterschwandorf|
+F|47.96164|8.98075|Friedhof Oberschwandorf|
+F|47.97555|8.92508||
+F|47.98039|8.82802|Friedhof Tuttlingen|Apr-Sep 07:00-20:00, 08:00-18:00
+F|47.98125|8.93042||
+F|47.99208|8.99386||
+M|47.93050|8.85432|Edeka|Mo-Sa 08:00-20:00
+M|47.94042|8.82408||
+M|47.97274|8.83245|Lidl|Mo-Sa 07:00-21:00; PH off
+M|47.97332|8.82681|Kaufland|Mo-Sa 07:00-22:00
+M|47.97440|8.93462|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|47.98087|8.84498|Edeka|Mo-Sa 07:00-20:00
+M|47.98128|8.81443|Aksa Supermarkt|
+M|47.98191|8.80235|REWE|Mo-Sa 07:00-22:00
+M|47.98254|8.80280|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|47.98342|8.81858|Reformhaus Eppler|
+M|47.98383|8.81740|KK African Shop|
+M|47.98533|8.82089|Nahkauf|Mo-Fr 07:00-22:00; Sa 07:00-20:00
+M|47.98572|8.81935|WaageMut|Mo,Th 10:00-13:00,15:00-19:00; Fr 09:00-19:00; Sa 09:00-14:00
+M|47.98585|8.81992|Safa|Mo-Sa 09:00-20:00
+M|47.99033|8.82791|Lidl|Mo-Sa 07:00-21:00
+M|47.99234|8.81813|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|47.99323|8.82864|denn's Biomarkt|Mo-Fr 08:00-20:00; Sa 08:00-18:00
+M|47.99488|8.83035|Kaufland|Mo-Sa 07:00-22:00; PH off
+M|47.99871|8.83025|Aldi Süd|Mo-Sa 08:00-20:00
+M|47.99977|8.83026|Netto Marken-Discount|Mo-Sa 07:00-21:00
+T|47.91018|8.83410||
+T|47.97363|8.82686|Kundentoilette Kaufland|
+T|47.97997|8.92868||
+T|47.98106|8.82917||
+T|47.98175|8.93165||
+T|47.98555|8.80760||
+T|47.98576|8.81486||24/7
+W|47.92687|8.85247||
+W|47.93335|8.82191||
+W|47.98285|8.81934||
+W|47.98515|8.81712||

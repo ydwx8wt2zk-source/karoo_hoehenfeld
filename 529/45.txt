@@ -1,0 +1,56 @@
+B|52.92354|9.13391|Baalk Backbord KG Blender|Mo-Fr 06:30-12:30,14:30-18:00; Sa 06:30-12:00; Su 07:30-10:30
+B|52.95640|9.08245|Uhde Stadtbäckerei|Mo-Sa 07:00-19:00
+B|52.96058|9.01893|Schäfer's|Mo-Sa 06:30-20:00; Su 08:00-11:00
+B|52.96176|9.02063|Kaffeehaus Orlamünde Thedinghausen|Mo-Fr 06:00-18:00; Sa 06:00-16:00; Su 07:00-17:00
+B|52.96268|9.02423|Baalk Backbord|Mo-Sa 07:00-18:00
+B|52.97590|9.19159|Orlamünde|
+B|52.97647|9.18487|EDEKA Backstube Redling|Mo-Sa 06:45-21:00
+B|52.97818|9.17141|Baalk Backbord|
+B|52.98036|9.17562|Bäckerei Rotermundt|
+B|52.99414|9.11748|Baalk Backbord|
+B|52.99672|9.11768|Bäckerei Rotermundt|Mo-Fr 06:00-12:30,14:30-18:00; Sa 06:00-12:30; Su 07:30-10:30
+B|52.99960|9.06751|Baalk Backbord|Mo-Fr 06:30-18:00; Sa 07:00-16:00; Su 07:30-16:00
+C|52.91404|9.15868||
+C|52.95470|9.13805|Intscheder Bauernhofeis Stöver|Sa-Su 14:00-18:00
+C|52.96217|9.02031|Das kleine Café|Tu-Fr 09:00-18:00; Sa 14:00-18:00; PH,Su 13:00-18:00
+C|52.96392|9.02221|Litta's Bauerndiele|
+C|52.97627|9.18888|Eiscafé Dal Cin|
+C|52.97975|9.00953|Hofcafé Böse-Hartje|Su 14:00-18:00
+C|52.98880|9.14353|Kaffeepott|
+C|52.99490|9.11551|Eiscafe Melisa|Tu-Su 11:00-19:00
+C|52.99853|9.08176|Eiscafe La Delizia|Feb-Oct 11:00-21:00
+C|52.99897|9.18047|Segafredo|
+F|52.90331|9.02183||
+F|52.91275|9.15557|Friedhof Oiste|
+F|52.92369|9.13187|Friedhof Blender|
+F|52.93513|9.16374||
+F|52.94033|9.09300|Friedhof Wulmstorf|
+F|52.95556|9.13169|Friedhof Intschede|
+F|52.95795|9.18663|Friedhof Eissel|
+F|52.96360|9.02561|Friedhof Thedinghausen|
+F|52.96791|9.04782|Friedhof Lunsen|
+F|52.97512|9.17160|Friedhof Daverden|
+F|52.99658|9.12100||
+M|52.95645|9.08256|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|52.95960|9.02032|Lidl|Mo-Sa 07:00-21:00; PH off
+M|52.96053|9.01850|EDEKA|Mo-Sa 07:00-20:00
+M|52.96202|9.02519|Kramerei|
+M|52.96294|9.02447|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|52.97602|9.18429|Aldi|Mo-Sa 07:00-20:00; PH off
+M|52.97641|9.18505|EDEKA|Mo-Sa 06:45-20:00
+M|52.97947|9.16674|Lidl|Mo-Sa 07:00-21:00; PH off
+M|52.99420|9.11712|PENNY|Mo-Sa 07:00-21:00; PH off
+M|52.99777|9.08257|ALECO BioMarkt Achim|Mo-Sa 08:00-20:00
+M|52.99778|9.08185|nah & gut Schinck|Mo-Sa 08:00-21:00; Su, PH off
+M|52.99992|9.09978|Aldi|Mo-Sa 07:00-20:00; PH off
+T|52.90275|9.02110||
+T|52.92151|9.13582||
+T|52.96068|9.03040||
+T|52.96261|9.02697||
+T|52.96322|9.02565||
+T|52.99579|9.11297||
+T|52.99668|9.18558||24/7
+T|52.99809|9.18094||24/7
+T|52.99896|9.18055||24/7
+T|52.99967|9.18161||24/7
+W|52.98396|9.11914||

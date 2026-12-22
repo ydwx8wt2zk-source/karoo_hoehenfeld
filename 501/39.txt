@@ -1,0 +1,48 @@
+B|50.13047|7.89031|Bäckerei Weller|
+B|50.19901|7.85665|Backhaus Laquai|Mo-Fr 07:30-18:30, Sa 07:00-13:00, Su 08:00-11:00
+C|50.19912|7.85369||
+C|50.19981|7.85500|Eiscafe San Marco|
+F|50.10254|7.84320|Friedhof Ransel|
+F|50.10674|7.93681|Friedhof Geroldstein|
+F|50.10705|7.98407|Friedhof Niedergladbach|
+F|50.11334|7.90524|Friedhof Espenschied|
+F|50.11477|7.85561|Friedhof Wollmerschied|
+F|50.12103|7.80282|Friedhof Weisel|
+F|50.12390|7.94253|Friedhof Dickscheid|
+F|50.13269|7.88313|Friedhof Welterod|
+F|50.13683|7.86646|Friedhof Lipporn|
+F|50.13693|7.86622||
+F|50.13981|7.94202|Friedhof Hilgenroth|
+F|50.14102|7.98680|Friedhof Springen|
+F|50.14141|7.88065|Friedhof Strüth|
+F|50.14429|7.94098|Friedhof Nauroth|
+F|50.14867|7.83455|Friedhof Rettershain|
+F|50.15468|7.87692|Friedhof Weidenbach|
+F|50.15539|7.97270|Friedhof Wisper|
+F|50.15691|7.91048|Friedhof Zorn|
+F|50.16186|7.82655|Friedhof Oberwallmenach|
+F|50.16370|7.87332|Friedhof Diethardt|
+F|50.16719|7.88658|Friedhof Algenroth|
+F|50.16870|7.81005|Friedhof Niederwallmenach|
+F|50.16965|7.84371|Friedhof Lautert|
+F|50.17125|7.96341|Friedhof Langschied|
+F|50.17381|7.88194|Friedhof Münchenroth|
+F|50.17570|7.90043|Friedhof Niedermeilingen|
+F|50.17797|7.90189||
+F|50.19099|7.93698|Friedhof Egenroth (Altenberg)|
+F|50.19234|7.85571|Jüdischer Friedhof|
+F|50.19647|7.81105|Friedhof Ruppertshofen|
+M|50.15949|7.91763|Bäckerei Haas|
+M|50.19693|7.84421|ED Tankstelle Nastätten|Mo-Fr 06:00-22:00; Sa 07:00-22:00; Su,PH 08:00-22:00
+M|50.19800|7.85198|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.19920|7.85661|Die Kornkammer|Mo-Fr 09:00-18:30; Sa 09:00-13:00; Su off
+M|50.19928|7.85772|Onkel's|
+M|50.19936|7.85536|PENNY|Mo-Sa 07:00-21:00
+M|50.19940|7.84978|EDEKA Pessios|Mo-Sa 07:00-20:00
+M|50.19965|7.85362|REWE|Mo-Sa 07:00-22:00
+T|50.11324|7.90599||
+T|50.18540|7.86727||
+T|50.18543|7.86770||
+W|50.13735|7.93891||
+W|50.14933|7.94736||
+W|50.15429|7.88377||

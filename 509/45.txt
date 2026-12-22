@@ -1,0 +1,60 @@
+B|50.91151|9.18575|Stadtbäckerei Möller|
+B|50.91207|9.19834|Bäckerei Jungclas|
+B|50.91252|9.18781|Stadtbäckerei Möller|
+B|50.91455|9.18104|Pappert|
+B|50.91720|9.18720|Schwälmer Brotladen|
+C|50.91030|9.16805|Lounge Cafeteria & Eiscafé|
+C|50.91086|9.18134|Café Bäckerei Dickel|
+C|50.91192|9.18924|Eisdiele Venezia|We-Mo 10:30-18:00
+C|50.91208|9.18349|Schwälmer Brotladen|Mo-Fr 06:30-18:00; Sa 06:30-16:30; Su 07:00-18:00
+C|50.91287|9.18767|Internet Café "Grotte"|
+C|50.92476|9.15676|Landcafé 1721|Sa,Su 14:00-18:30
+C|50.95048|9.06293|Schwälmer Brotladen & Café|
+C|50.96234|9.19795|Alte Molkerei|
+C|50.99615|9.14563|Eiscafe Fantuz|
+F|50.90243|9.10421||
+F|50.90249|9.10338|Friedhof Mengsberg|
+F|50.90905|9.18902|Jüdischer Friedhof Treysa|
+F|50.91066|9.19275|Friedhof Treysa|
+F|50.91262|9.17200|Hephata Friedhof|
+F|50.91316|9.13555|Friedhof Florshain|
+F|50.91374|9.00068|Friedhof Josbach|
+F|50.91816|9.02127|Friedhof Lischeid|
+F|50.91931|9.07652|Friedhof Appenhain|
+F|50.92189|9.15234|Friedhof Frankenhain|
+F|50.92526|9.03880|Friedhof Winterscheid|
+F|50.92737|9.06619|Friedhof Itzenhain|
+F|50.92871|9.18367|Friedhof Rommershausen|
+F|50.92911|9.18288||
+F|50.93249|9.00656|Friedhof Heimbach|
+F|50.93322|9.09169|Friedhof Sachsenhausen|
+F|50.93706|9.19259|Friedhof Dittershausen|
+F|50.94461|9.04374||
+F|50.94923|9.06533|Friedhof Gilserberg|
+F|50.96002|9.09794|Friedhof Sebbeterode|
+F|50.96162|9.16580|Friedhof Elnrode|
+F|50.96353|9.19542|Friedhof Schlierbach|
+F|50.96426|9.14912||
+F|50.96836|9.05290|Friedhof Moischeid|
+F|50.97377|9.07446|Friedhof Schönau|
+F|50.97882|9.14152|Friedhof Hundshausen|
+F|50.99012|9.06044|Friedhof Schönstein|
+F|50.99313|9.09486|Friedhof Densberg|
+F|50.99479|9.13428|Jüdischer Friedhof Jesberg|
+F|50.99569|9.14236|Friedhof Jesberg|
+M|50.90135|9.09984|Gutkauf|Mo, Tu, Th, Fr 07:30-12:30, 15:00-18:30, We 07:30-12:30, Sa-Su closed
+M|50.90999|9.19821|Horizont Lebensmittelmarkt|
+M|50.91064|9.18328|REWE|
+M|50.91067|9.16815|Kaphingst|
+M|50.91116|9.18149|Aldi|Mo-Sa 07:00-20:00
+M|50.91243|9.18842|Griewerk e. V.|Sa 09:00-13:00
+M|50.91243|9.19824|Kaufland|Mo-Sa 07:00-22:00
+M|50.91266|9.17666|SB-Laden Hephata|
+M|50.91452|9.18062|Edeka|Mo-Sa 07:00-21:00
+M|50.93205|9.00615|Dorfladen Heimbach|
+M|50.95272|9.06594|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.99585|9.14500|Wochenendlädchen|Sa-Su
+M|50.99894|9.14847|EDEKA|Mo-Fr 08:00-20:00; Sa 07:30-20:00
+T|50.91111|9.18530||
+T|50.91161|9.19192||
+T|50.99536|9.14958||

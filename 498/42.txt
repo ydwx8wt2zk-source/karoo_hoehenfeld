@@ -1,0 +1,114 @@
+B|49.80361|8.59716|Schäfer Dein Bäcker|Mo-Fr 06:00-18:00; Sa 06:00-16:00; Su 07:00-17:00
+B|49.80705|8.59716|Bäckerei Cafe Liebig|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-13:00
+B|49.80840|8.46596|Liebig|Mo-Sa 06:30-12:30
+B|49.81074|8.58908|Markt-Bäckerei|
+B|49.81230|8.51097|Bäckerei Liebig|Mo,Tu,Th,Fr 06:30-18:00, We,Sa 06:30-12:30, Su 08:00-11:00
+B|49.83472|8.48318|Schäfer Dein Bäcker|Mo-Sa 06:00-19:00, Su 07:00-18:00
+B|49.83548|8.47962|Wiener Feinbäcker Heberer|Mo-Sa 07:00-20:00; Su 08:00-11:30
+B|49.83694|8.46477|Bäckerei Moser|Mo-Fr 06:00-17:00; Sa 07:00-14:00; Su 07:00-12:00
+B|49.85215|8.55522|Schäfer Dein Bäcker|Mo-Fr 06:00-19:00; Sa 06:00-18:00; Su 08:00-16:00
+B|49.85411|8.48668|Schäfer Dein Bäcker|
+B|49.85584|8.48478|der Bäckerladen|
+B|49.85758|8.44377|Die Hinnerbäcker|Mo,We,Fr,Sa 06:00-11:30; Tu,Th 06:00-11:30, 14:30-17:30
+B|49.85930|8.44899|Der Bäckerladen|Su
+B|49.85990|8.55823|Hofmann|Mo-Fr 06:00-18:00; Sa 06:00-12:30; Su 07:30-11:00
+B|49.86042|8.55961|Schäfer Dein Bäcker|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-12:00
+B|49.86045|8.55993|Bäckerei Rauen|Mo-Fr 06:00-18:00; Sa 06:00-11:30; Su 07:00-11:00
+B|49.86047|8.56261|Markt-Bäckerei|Mo-Sa 07:00-20:00; Su 07:00-12:00
+B|49.86058|8.56378|Bäckerei Grimminger|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su 07:00-17:00
+B|49.86085|8.59121|Schäfer Dein Bäcker|Mo-Fr 06:00-19:00; Sa 06:00-18:00; Su 08:00-17:00
+B|49.87692|8.48157||
+B|49.87721|8.48262|Die Hinnerbäcker|
+B|49.88883|8.40416|Markt-Bäckerei|Mo-Fr 08:30-13:30
+B|49.89670|8.51906|Der Bäckerladen|Mo-Sa 06:00-19:00; Su 08:00-11:00
+B|49.89917|8.59381|Bäckerei Bormuth|Mo-Sa 07:00-21:00
+C|49.80234|8.59537|Café, Tee & Co|
+C|49.80372|8.59744|nova|Mo,Tu,Th,Fr 08:30-17:00,Sa,Su 09:00-17:00
+C|49.80401|8.59969|Da Massimo|
+C|49.80747|8.59566|Gelateria Da Massimo|
+C|49.81114|8.46718|De Massimo|
+C|49.81550|8.45885|Schafstall Cafe &Co|Sa 12:00-17:00; PH,Su 11:00-17:00
+C|49.81900|8.50429|Cafeteria Ginkgo|closed
+C|49.83103|8.50004|Il Momento|Mo-Fr 08:30-18:30; Su,PH 10:00-18:30; Sa off
+C|49.83410|8.46887|Eiswölkchen|Mo,We-Fr 13:00-19:00; Sa,Su,PH 12:00-20:00; "Im WInter geschlossen"
+C|49.83563|8.49778|Eiscafe Passione|11:30-20:30; "Im Winter geschlossen"
+C|49.86004|8.57972|Gelato Italiano Da Nazario|
+C|49.86044|8.55982|Eislabor|Mo-Su 10:00-20:00
+C|49.86045|8.56383|Hotel Café Nothnagel|
+C|49.86109|8.56451|Linie Neun|Mo-Th 17:00-24:00, Fr 17:00-23:59, Su 14:30-18:00,00:00-01:00
+C|49.86134|8.55412|Geleitcafé|
+C|49.86329|8.57963|Gelateria Da Massimo|
+C|49.86594|8.56981|Cafehaus Waldeck|Tu-Su 14:00-20:00
+C|49.86920|8.55282|Bormuth|Mo-Fr 06:00-18:00; Sa 06:00-14:00
+C|49.88200|8.48535|Eisautomat Breitwieser Eismanufaktur|24/7
+C|49.89280|8.54385|Coffee Fellows|
+C|49.89913|8.59386||
+F|49.80387|8.56540|Friedhof Eich|
+F|49.80901|8.47367||
+F|49.81331|8.56975|Friedhof Eschollbrücken|
+F|49.81406|8.51124|Friedhof Crumstadt|
+F|49.81675|8.50108|Friedhof Philippshospital, Goddelau|
+F|49.83865|8.49816|Friedhof Goddelau|
+F|49.83912|8.46796|Friedhof Erfelden|
+F|49.85465|8.49609|Friedhof Wolfskehlen|
+F|49.86195|8.45003|Friedhof Leeheim|
+F|49.86654|8.56294|Friedhof Griesheim|
+F|49.86810|8.56371||
+F|49.87427|8.47544|Friedhof Dornheim|
+F|49.87460|8.47658||
+F|49.89937|8.48084|Friedhof Berkach|
+M|49.81003|8.51946|PENNY Crumscht|Mo-Fr 07:30-21:00
+M|49.81046|8.58930|EDEKA Leist & Steiner|Mo-Sa 08:00-21:00; PH closed
+M|49.81208|8.56495|Yobsti|Mo-Su 06:00-22:00
+M|49.81265|8.47888|Netto Marken-Discount|Mo-Sa 06:30-21:00; PH off
+M|49.83143|8.49537|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|49.83424|8.48511|Kahloon Food|
+M|49.83570|8.47943|REWE|Mo-Sa 07:00-22:00
+M|49.85155|8.55535|REWE|Mo-Sa 07:00-22:00
+M|49.85181|8.55528|PENNY|Mo-Sa 07:30-21:00
+M|49.85354|8.48725|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|49.85497|8.48651|tegut|Mo-Sa 07:00-21:00
+M|49.85502|8.48598|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.85509|8.48517|Lidl|Mo-Sa 07:00-21:00
+M|49.85937|8.44880|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.85966|8.55476|Feinkost Diehl|Mo-Th 07:30-12:30,14:30-18:30; Fr 07:30-18:30; Sa 07:30-13:00
+M|49.86019|8.56030|Istanbul Feinkost|Mo-Fr 07:30-19:00; Sa 08:00-18:30
+M|49.86037|8.56225|EDEKA Winkler|Mo-Sa 07:00-20:00
+M|49.86042|8.59010|ALDI Süd|Mo-Sa 08:00-21:00; PH off
+M|49.86176|8.58823|REWE Center|Mo-Sa 07:00-22:00
+M|49.86180|8.58976|Rewe Center Griesheim|Mo-Sa 07:00-22:00
+M|49.86842|8.55464|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.86916|8.56078|Netto Marken-Discount|Mo-Fr 07:00-20:00; Sa 07:00-20:00; PH off
+M|49.86996|8.55403|Lidl|Mo-Sa 07:00-21:00
+M|49.87045|8.55369|EDEKA Winkler|Mo-Sa 08:00-20:00
+M|49.87121|8.54535|Fegro/Selgros|Mo-Sa 07:00-20:00
+M|49.88881|8.40403|Edeka Ercan|Mo-Sa 08:00-20:00
+M|49.89680|8.51884|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|49.89771|8.59808|Lidl|Mo-Sa 07:00-21:00
+M|49.89923|8.59343|PENNY|Mo-Sa 07:30-21:00
+M|49.89929|8.59392|tegut|Mo-Sa 07:00-21:00
+M|49.89951|8.48309|Andreas Lädchen|
+T|49.81080|8.57795||
+T|49.81125|8.46722||
+T|49.81378|8.57837||
+T|49.81603|8.45910||
+T|49.83335|8.47000||
+T|49.85993|8.55586|Behinderten WC|
+T|49.86089|8.56203||
+T|49.86094|8.56229|Behinderten WC|
+T|49.86109|8.56256||
+T|49.86119|8.44945||
+T|49.86131|8.56510|Behinderten-WC|
+T|49.86136|8.42644||
+T|49.86157|8.42349||
+T|49.86565|8.57862||
+T|49.89284|8.54369||
+T|49.89460|8.54349||
+T|49.89817|8.58857||
+T|49.89905|8.58812||
+W|49.80856|8.47294||
+W|49.82643|8.53440|Goller Brünchen|
+W|49.86099|8.42721||
+W|49.86132|8.42634||
+W|49.86167|8.42484||
+W|49.86179|8.42649||

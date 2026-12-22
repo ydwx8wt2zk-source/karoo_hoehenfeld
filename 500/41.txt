@@ -1,0 +1,735 @@
+B|50.00021|8.27069|Werners Backstube|Mo-Sa 06:30-18:00
+B|50.00028|8.27213|Damascus|
+B|50.00031|8.27375|Ditsch|Mo-Fr 09:00-19:30; Sa 09:00-19:00
+B|50.00040|8.24786|Lüning|Mo-Fr 06:30-19:00; Sa 06:30-18:00; PH,Su 08:00-11:30
+B|50.00040|8.27224|Kamps|Mo-Fr 08:00-17:00; Sa 08:00-17:00
+B|50.00058|8.27174|Schäfer Dein Bäcker|Mo-Fr 06:00-18:00; Sa 06:00-16:00; Su 07:00-16:00
+B|50.00059|8.30777|Chez Dali|Mo-Fr 06:00-16:00; Sa 06:00-17:00; Su 07:00-18:00
+B|50.00077|8.26485|Werner's Backstube|Mo-Fr 06:30-18:00; Sa 07:00-17:00; Su,PH off
+B|50.00078|8.26592|Tebah Sweets طيبة|Mo-Tu 14:00-21:00; We-Sa 11:00-22:00; Su,PH 14:00-22:00
+B|50.00091|8.27147|Ditsch|Tu-Sa 09:30-19:00; Mo 09:30-18:00
+B|50.00092|8.26962|Ditsch|Mo-Sa 09:00-19:00
+B|50.00109|8.26023|Happy Baker|Mo-Sa 06:00-21:00; Su 08:00-20:00
+B|50.00109|8.27059|Wiener Feinbäcker Heberer|Mo-Sa 08:00-19:00; Su,PH off
+B|50.00114|8.27034|Happy Baker|Mo-Su 08:00-20:00
+B|50.00119|8.24802|Markt-Bäckerei|Mo-Sa 08:00-20:00; Su,PH off
+B|50.00125|8.25966|Ditsch|Mo-Fr 05:00-19:00; Sa 07:00-18:00; Su,PH off
+B|50.00129|8.25918|Backwerk|Mo-Fr 05:30-20:00; Sa,Su 06:30-20:00
+B|50.00137|8.25906|Heberer's|Mo-Su,PH 05:00-20:00
+B|50.00138|8.25910|Le Crobag|Mo-Su,PH 04:00-20:00
+B|50.00145|8.25860|Ditsch|Mo-Sa 04:00-22:00; Su 05:00-22:00
+B|50.00151|8.27154|Lüning|Mo-Fr 07:00-13:00
+B|50.00154|8.26764|Backwerk|
+B|50.00168|8.27110|Kaiser|Mo-Sa 08:00-20:00
+B|50.00197|8.26385|Marrakesch Bäckerei|
+B|50.00205|8.26655|Kaiser Biobäckerei|Mo-Fr 07:00-18:00; Sa 08:00-14:00
+B|50.00211|8.20727|Mainzer Brotboutique|Mo-Fr 08:00-17:00; Sa 07:00-13:00
+B|50.00248|8.26512|Günay's Café & Konditoeri|Mo-Sa 10:00-19:00
+B|50.00258|8.29712|Bäcker Dries|Mo-Fr 06:30-18:00; Su 07:30-12:00; Sa 06:30-17:00
+B|50.00268|8.20930|Barbarossa Bäckerei|Mo-Fr 06:00-18:00; Sa,Su 07:00-17:00
+B|50.00273|8.21038|Backhaus Lüning|Mo-Fr 06:00-18:30; Sa 06:00-13:00; Su 07:00-12:00
+B|50.00284|8.25981|Die Lohner's|
+B|50.00309|8.21081|Werners Bäckerladen aus Kindertagen|Mo-Fr 06:00-18:00; Sa 06:00-14:00; Su 07:00-17:00
+B|50.00328|8.29742|Werners|Mo-Sa 06:30-20:00; Su 07:00-12:00
+B|50.00357|8.26598|Backhaus Schröer|Mo-Fr 06:00-21:00; Sa 07:00-21:00
+B|50.00471|8.25966|Werner's Backstube|Mo-Fr 06:00-18:00; Sa 06:00-16:00; Su 07:00-12:00
+B|50.00474|8.25887|Backhaus Schröer|Mo-Fr 06:00-18:30; Sa 06:00-16:00; Su 07:00-13:00
+B|50.00540|8.22150|Backhaus Lüning|Mo-Sa 06:00-22:00; Su 07:00-12:00
+B|50.00586|8.20364|Geppert|Su 08:00-18:00; PH 08:00-18:00
+B|50.00592|8.30148|Der Köstner|Tu-Fr 05:30-13:00; Sa 05:30-12:00; Su off
+B|50.00605|8.28792|Werner's Backstube|Mo-Sa 06:00-20:00; Su 07:30-11:30
+B|50.00653|8.24403|Der Leckerbäcker|
+B|50.00725|8.24256|Der Leckerbäcker|Mo-Fr 06:00-14:00; Su,PH,SH off
+B|50.00767|8.20880|Backhaus Lüning|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-11:00
+B|50.00788|8.25290|Nazar|Mo-Su 06:00-22:00
+B|50.00791|8.28438|Kasteler Bäckerei Café|Mo-Fr 06:00-18:00; Sa-Su 07:00-18:00; PH 07:00-18:00
+B|50.00807|8.29314|Die Lohner's|Mo-Sa 07:00-20:15
+B|50.00825|8.25247|Bäckerei Istanbul|Mo-Su 05:00-21:00
+B|50.00839|8.28554|Brezelbäckerei Geppert|Mo-Fr 07:00-14:00; Sa 08:00-13:00
+B|50.00842|8.26189|Backhaus Lüning|Mo-Fr 06:15-18:00; Sa 06:15-13:00; Su 08:00-11:00
+B|50.00965|8.21676|Die Lohner's|Mo-Sa 07:00-20:00
+B|50.01026|8.25924|Bäckerei & Conditorei Berg|Mo-Sa 06:00-13:00; Mo-Fr 14:00-18:00; Su off
+B|50.01193|8.26224|liesbeth Hofbäckerei|We-Sa 09:00-15:00
+B|50.01287|8.29449|Preis Bäckerei Konditorei GmbH|Mo-Fr 07:00-18:00; Sa 07:00-12:00
+B|50.01313|8.35186|Bäckerei Preis|Mo-Fr 06:00-18:30; Sa 06:00-13:00; Su 07:00-11:00
+B|50.01436|8.25826|Die Lohner´s|Mo-Sa 07:00-18:00
+B|50.01617|8.35097|Das Brotbackstübchen|Mo-Fr 07:00-18:30; Sa 07:00-16:30; Su 08:00-16:30
+B|50.01622|8.21800|Backhaus Lüning|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-11:00
+B|50.01623|8.24100|Akan Backwaren|
+B|50.01680|8.34519|Die Lohner's|
+B|50.01712|8.29101|Backhaus Schröer|Mo-Fr 05:00-18:00; Sa 06:00-14:00; Su 06:00-12:00
+B|50.01745|8.27494|Backhaus Schröer|Mo-Fr 06:30-17:00; Sa 07:00-12:00
+B|50.01858|8.37258|Schäfer Dein Bäcker|Mo-Fr 06:00-18:00+; PH,Sa,Su 07:00-18:00+
+B|50.01962|8.35264|Die Lohner's|Mo-Sa 07:30-20:30
+B|50.02057|8.22988|Hanedan Bäckerei|Mo-Sa 05:00-21:00; Su 08:00-18:00
+B|50.02185|8.22794|Werner's Backstube|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-11:00
+B|50.02206|8.26953|Die Lohner's|Mo-Fr 07:00-20:00, Sa 07:00-16:00, Su 08:00-12:00
+B|50.02332|8.26809|Backhaus Schröer|Mo-Fr 07:00-19:00; Sa 06:30-13:00
+B|50.02613|8.22094|Werner's Backstube|Mo-Fr 06:30-18:30; Sa-Su 06:30-17:00
+B|50.02633|8.22928|Backhaus Schröer|Mo-Sa 07:00-22:00
+B|50.02784|8.29080|Schäfer Dein Bäcker|Mo-Sa 07:00-20:00; Su off
+B|50.02918|8.26422||
+B|50.02934|8.22204|Backhaus Lüning|Mo-Sa 07:00-20:00
+B|50.03734|8.35546|Bäckerei Schießer|Mo-Fr 07:00-18:00; Sa 07:00-16:00
+B|50.03758|8.32302|Domänen Backwaren|Tu-Fr 09:00-19:00, Sa 08:00-15:00
+B|50.03867|8.23838|Dost|Mo-Fr 05:30-19:00; Sa 06:00-18:00; Su 07:30-13:30
+B|50.03968|8.23869|Backhaus Schröer|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-11:00
+B|50.04331|8.24025|Bäcker Dries|Mo-Fr 06:30-18:00; Sa 06:30-18:00; Su 07:00-17:00
+B|50.04350|8.24167|Backhaus Schröer GmbH|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:00-17:00
+B|50.04429|8.21729|Schäfer Dein Bäcker|Mo-Sa 06:00-18:00; PH,Su 08:00-16:00
+B|50.04457|8.20542|Die Mühlenbäcker|Mo-Sa 07:00-19:00
+B|50.04490|8.23089|Schröer|Mo-Fr 07:00-13:00; Sa 06:00-13:00; PH,Su 07:00-11:00
+B|50.04611|8.21631|Kamps|Mo-Sa 07:00-20:00
+B|50.04624|8.24091|Faust|
+B|50.04781|8.21034|Faust|
+B|50.04834|8.21873|Lüning|Mo-Sa 09:00-19:00; Su 10:00-15:00
+B|50.04910|8.22107|Schäfer Dein Bäcker|Mo-Fr 06:00-17:00; Sa 06:00-16:00; Su 07:00-14:00
+B|50.05008|8.23703|Der Köstner|Mo-Fr 06:00-17:00; Sa 06:00-12:00
+B|50.05374|8.29981|Die Lohners|Mo-Sa 07:00-20:00; Su 08:00-12:00
+B|50.05538|8.30524|Schroer|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-11:00
+B|50.05650|8.21957|Seli's Bäckerei|
+B|50.05695|8.33510|Bäckerei Lüning|Mo-Fr 06:00-18:30; Sa 06:00-17:00; Su 07:00-11:00
+B|50.05729|8.34025|Backhaus Lüning|Mo-Fr 08:00-18:00; Sa 08:00-13:00
+B|50.05768|8.29028|Die Lohner's|Mo-Sa 07:00-21:30; Su 08:00-11:00
+B|50.05892|8.33978|Schäfer Dein Bäcker|Mo-Sa 07:00-19:00; Su 08:00-11:00
+B|50.05955|8.25836|Kamps|Mo-Sa 08:00-22:00
+B|50.06139|8.21744|Dries|Mo-Sa 07:00-22:00; Su 07:30-11:30
+B|50.06206|8.26160|Schroër|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-12:00
+B|50.06297|8.37329|Bäckerei Schwenk|Mo-Fr 06:00-13:00,15:00-18:00; Sa 06:00-13:00
+B|50.06391|8.22776|Schröer|
+B|50.06442|8.34596|Bäckerei Schröer|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-16:00
+B|50.06493|8.38858|Bäckerei Schiesser|
+B|50.06607|8.24998|Backhaus Schröer|Mo-Fr 05:00-18:00; Sa 05:00-17:00; Su,PH 05:00-18:00
+B|50.06753|8.22359|Happy Baker|Mo-Su 06:00-21:00
+B|50.06961|8.22697|Backhaus Schröer|Mo-Sa 07:00-20:00
+B|50.07060|8.24364|Wiener Feinbäcker Heberer|Mo-Su,PH 05:00-20:00
+B|50.07065|8.24387|Le Crobag|Mo-Sa 05:00-20:00; Su,PH 06:00-20:00
+B|50.07095|8.24411|Ditsch|Mo-Su 05:00-23:00
+B|50.07096|8.24393|Biokaiser|Mo-Fr 06:00-20:00; Sa 07:00-20:00; Su 08:00-20:00
+B|50.07110|8.24203|Kamps|Mo-Sa 07:00-20:00; PH off
+B|50.07175|8.23287|Schröer|Mo-Fr 06:00-17:30; Sa 06:00-14:00; Su 07:00-12:00
+B|50.07231|8.24332|SHAIKH TRAB Wach & Süß|
+B|50.07293|8.23427|Sonnenschein|
+B|50.07384|8.21602|Die Limo|
+B|50.07403|8.22333|Bäcker Dries Rheingau|Mo-Sa 07:00-21:00
+B|50.07445|8.23193|Bäckerei am Ring|Mo-Su 03:30-17:00
+B|50.07453|8.37160|Bäckerei Schießer|Mo-Sa 06:00-20:00
+B|50.07462|8.24218|Britmania|Tu-Sa 11:00-17:00
+B|50.07541|8.25315|Harmonie|Mo-Fr 07:00-15:00
+B|50.07564|8.23479|Brotfabrik|Mo-Fr 07:00-17:15; Sa,Su 08:00-13:00
+B|50.07584|8.23873|Bäckerei Klein|Mo-Fr 06:00-18:30; Sa 06:00-16:00; Su 07:30-13:00
+B|50.07658|8.21038|Werner's Backstube|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-11:00
+B|50.07686|8.23284|Wörthmühle|
+B|50.07714|8.22027|Bäcker Dries - Rheingau|Mo-Fr 06:30-18:00; Sa 06:30-17:00; Su 07:30-13:00
+B|50.07750|8.21978|Schäfer Dein Bäcker|Mo-Fr 06:00+; Sa 07:00+; Su 07:00+
+B|50.07752|8.22373|Bäckerei Biokaiser|Mo-Fr 07:00-18:30; Sa 07:00-17:00; Su 07:30-12:30
+B|50.07755|8.20238|Die Lohner's|
+B|50.07773|8.22676|Bäckerei Klein|Mo-Fr 06:00-18:30; Sa 06:00-16:30; Su 07:30-12:30
+B|50.07817|8.23842|backWERK|Mo-Fr 07:00-19:30; Sa 08:00-19:30; Su 08:00-18:00
+B|50.07857|8.23619|Brezelbäckerei Geppert|
+B|50.07867|8.23594|Wiener Feinbäcker Heberer|
+B|50.07891|8.23953|Geppert|
+B|50.07910|8.23796|Happy Baker Balkan Bäckerei Konditorei|
+B|50.07931|8.24204|Backhaus Schröer|Mo-Fr 06:00-18:30; Sa 06:00-13:00
+B|50.07984|8.37028|Bäckerei Bohrmann|Mo-Fr 06:30-12:30; Sa 07:00-12:00; Su 08:00-11:00
+B|50.08033|8.22728|Dunja's Bäckerei|Mo-Fr 06:00-19:00; Sa,Su 08:00-14:00
+B|50.08036|8.23776|Happy Baker|Mo-Sa 06:00-21:00, Su 08:00-20:00
+B|50.08041|8.22931|Happy Baker|Mo-Sa 06:00-21:00; Su 08:00-20:00
+B|50.08044|8.23924|Schröer|Mo-Fr 06:00-18:30; Sa 07:00-14:00
+B|50.08048|8.22586|Bäckerei am Blücherplatz|Su 07:00-16:00; Sa 06:00-17:00; Mo-Fr 06:30-18:00
+B|50.08053|8.23487|Der Bäckerladen|Mo-Sa 07:00-18:00
+B|50.08057|8.23287|Balkan Bäckerei & Cafe Hoti (2)|
+B|50.08065|8.23085|Hayat Bäckerei|
+B|50.08065|8.23787|Ditsch|Mo-Fr 09:00-19:30; Sa 09:00-19:00
+B|50.08068|8.22979|Bäckerei Klein|Mo-Fr 06:00-18:30; Sa 06:00-16:00
+B|50.08154|8.23920|Schröer|Mo-Fr 07:00-18:00; Sa 07:00-16:00
+B|50.08189|8.23143|Köylüm Bäckerei|Mo-Su,PH 00:00+
+B|50.08196|8.23965|Kaiser Biobäckerei|Mo-Fr 08:00-18:30; Sa 08:00-18:00
+B|50.08240|8.22481|Laziza orientalische Backwaren|Mo-Sa 08:00-21:00; Su 09:00-21:00
+B|50.08254|8.23289|Bäckerei Yildiz|
+B|50.08277|8.23305|Bäckerei Palandöken|Mo-Sa 08:00-20:00,Su 08:00-17:00
+B|50.08286|8.23524|Günay Bäckerei|
+B|50.08298|8.28614|Broterben Bierstadt|Mo-Fr 07:00-18:00; Sa 07:00-13:00; Su 08:00-13:00
+B|50.08353|8.24384|Petite Violette|Mo-Fr 07:00-17:00; Sa 07:00-16:00
+B|50.08355|8.22756|hier & jetzt Backstube|We-Fr 11:00-18:00; Sa,Su 08:00-17:00
+B|50.08363|8.28221|Göbels Backstube|Mo-Fr 06:15-18:00; Sa 06:15-13:00
+B|50.08395|8.24256|Klein|Mo-Fr 07:00-18:30, Sa 07:00-16:00
+B|50.08427|8.24257|Schäfer Dein Bäcker|Mo-Sa 07:00-18:00+, Mo-Su 08:00-18:00+
+B|50.08481|8.24139|Dries|Mo-Sa 07:00-19:00; Su 07:30-12:00
+B|50.08612|8.28283|Backhaus Schröer|Mo-Fr 06:00-18:00; Sa 06:00-12:00; Su 07:00-12:00
+B|50.08682|8.23532|Bäcker Dries - Rheingau|Mo-Fr 06:30-13:00; Sa 06:30-13:00; Su 07:30-11:00
+B|50.08693|8.23184|Backhaus Schröer|Mo-Fr 06:00-18:00; Sa 06:00-12:00; Su 06:30-12:00
+B|50.08747|8.23706|Backhaus Bürger|Mo-Fr 06:45-18:00; Sa 06:45-13:00
+B|50.08769|8.22045|Bäckerei Dries|Mo-Sa 06:30-20:00
+B|50.08911|8.23685|Nero Bäckerei|
+B|50.08922|8.22780|Backhaus Lüning|Mo-Sa 07:00-18:00
+B|50.09225|8.22608|Schäfer Dein Bäcker|Mo-Fr 06:00-18:00; Sa 07:00-16:00; Su,PH 07:00-17:00
+B|50.09342|8.25697|Bäcker Dries|Mo-Fr 07:00-19:00; Sa 07:00-18:00; Su 07:30-13:00
+C|50.00010|8.27625|Woods|Tu-Su,PH 10:00-18:00; Mo off
+C|50.00012|8.26675|Eiscafé Piccolino|
+C|50.00033|8.27090|Tea Amore|Mo-Th 11:30-18:00; Fr-Sa 11:30-19:00
+C|50.00041|8.27086|Croissant Bar|Mo-Sa 10:00-18:00
+C|50.00044|8.27367|Rizzeli Am Brand|
+C|50.00049|8.27123|Café B20|Mo-Sa 09:00-18:00, Su,PH 10:00-18:00
+C|50.00055|8.27115|simplynata. mainz|Mo-Fr 10:00-18:00; Sa 10:00-16:00
+C|50.00056|8.27850|Eis am Rhein|
+C|50.00092|8.25591|Kiosk am Medienhaus|
+C|50.00100|8.26691|Nina|Mo-Sa 09:00-18:00; Su 10:00-18:00
+C|50.00101|8.26787|Pinsel & Bohne|
+C|50.00103|8.26223|Ukiyo Coffee|Mo-Su 10:00-17:00; PH off
+C|50.00107|8.26977|Eiscafé La Gelateria|
+C|50.00110|8.25872|Starbucks|Mo-Fr 06:00-20:00; Sa 08:00-21:00; Su 08:00-20:00; PH 10:00-17:00
+C|50.00113|8.26874|Eis Florenz|
+C|50.00121|8.26394|Günay‘s Café|Mo-Sa 09:00-21:00; Su 09:00-20:00
+C|50.00122|8.26795|Eis Cafe Florenz|
+C|50.00123|8.20452|Eispavillon Mario|
+C|50.00137|8.27161|mEISter Manufaktur|Mo-Su 12:00-21:00
+C|50.00140|8.25824|Haferkater|Mo-Fr 06:00-20:00; Sa-Su 07:00-20:00
+C|50.00153|8.26721|Lucky Pearls|Apr-Oct: Mo-Sa 11:30-20:30; Apr-Oct: Su,PH 12:00-20:00; Nov-Mar: Mo-Sa 12:00-20:30; Nov-Mar: Su,PH 12:30-20:00
+C|50.00154|8.25892|Haferkater|Mo-Fr 06:00-20:00; Sa,Su,PH 07:00-20:00
+C|50.00161|8.30981|Bistro 79|Mo-Su 17:00-01:00
+C|50.00165|8.25881|Nini|Mo-Su 08:00-20:00
+C|50.00211|8.26031|Royal Café|
+C|50.00211|8.26773|Ciao Amore|Su-Tu 10:00-18:00; We-Th 10:00-22:00; Fr-Sa 10:00-00:00
+C|50.00233|8.27199|après|Mo-Su 09:30-18:30
+C|50.00241|8.20835|Noldas Cafe|Tu-Sa 08:00-18:30; Su,PH 09:00-18:30
+C|50.00331|8.21168|Nordliebe|Mo-Fr 08:00-18:00; Sa 08:00-14:00; Su 09:00-17:00
+C|50.00344|8.26754|Museumscafé Arte|
+C|50.00376|8.25883|hygge|Mo-Sa 10:00-18:00
+C|50.00387|8.26165|Teeamo|
+C|50.00401|8.20143|Café Raab|Mo,We-Su 09:00-18:00; Tu off
+C|50.00401|8.21415|piano piano|
+C|50.00414|8.26901|Café Blumen|Mo,Tu 08:00-03:00; We,Th 08:00-04:00; Fr 08:00-06:00; Sa 09:00-06:00; Su 10:00-21:00
+C|50.00417|8.27080|schnack.|Su-Tu 09:30-15:00; We, Fr 09:30-00:00; Th 09:30-18:00; Sa 09:30-15:00
+C|50.00419|8.26152|Bellini´s|Th-Mo 16:00-24:00; Tu,Su off
+C|50.00485|8.26168|The Kiwi Corner|Tu-Th 09:00-17:00; Fr 09:00-18:00; Sa-Su 10:00-18:00
+C|50.00497|8.25668|Das Nest|Mo-Sa 10:00-20:00; Su 10:00-18:00
+C|50.00555|8.22262|Eis Café Rialto|12:00-18:00
+C|50.00559|8.26051|fette Henne|10:00-18:00
+C|50.00593|8.25659|kavé studio.|
+C|50.00596|8.25955|N'Eis - Das Neustadteis|Mo-Su 12:00-18:00
+C|50.00673|8.26155|George|Mo-Su 10:00-18:00
+C|50.00683|8.24037|Café Patrönchen|Su[1] 15:00-17:00
+C|50.00718|8.26387|Café Moonlight|Mo-Fr 06:00-01:00, Sa-Su 10:00-03:00
+C|50.00751|8.26279|Via del Wir|Mo-Fr 08:00-17:00; Sa-Su 10:00-16:00; PH closed
+C|50.00754|8.28363|Eiscafé La Scala|Mo, We-Sa 09:30-21:00; Su 11:30-21:00
+C|50.00807|8.25683|unplugged|
+C|50.00807|8.26214|Café am Frauenlobplatz|Mo-Fr 09:00-18:00; Sa 09:00-14:00; PH,Su 09:00-18:00
+C|50.00818|8.28508|Kaffeerösterei Kastel|We-Fr 09:00-18:00; Sa 09:00-13:00; Su-Tu,PH off
+C|50.01036|8.35309|Cafe im Altenwohnheim|
+C|50.01079|8.35092|Eis & More|Mo 12:00-20:00; Tu-Th 10:30-20:00; Fr 10:30-21:00; Sa 09:00-21:00; Su 09:00-20:00
+C|50.01088|8.35263|Der Bäckerladen GmbH|
+C|50.01118|8.34977|Hotel Weingut Duchmann|
+C|50.01128|8.35466|Eiscafe Orchidea|Tu-Su 11:00-21:00; Mo off
+C|50.01131|8.35087|BrotHaus|Mo-Sa 06:00-18:00; Su 07:00-17:00
+C|50.01177|8.35211|Cafe Jenseits (ev. Kirche)|
+C|50.01192|8.26215|liesbeth Cafè|We-Sa 09:00-15:00
+C|50.01260|8.29387|Eiscafe Dolce Vita|Mo-Sa 09:00-22:30; Su 10:00-22:30
+C|50.01306|8.34767|Cafe Antonius-Haus|
+C|50.01311|8.25054|Café Hilda|Tu-Fr 09:30-18:00; Sa-Su 10:00-16:00
+C|50.01378|8.29959|Cafe Pars|
+C|50.01402|8.25363|Krumm & Schepp|Sa-Su 10:00-19:00; We-Th 13:00-22:00; Fr 13:00-19:00
+C|50.01416|8.21806|Deli2go Dein Kaffee|Mo-Fr 06:00-22:00; Sa 07:00-21:00; Su 08:00-21:00
+C|50.01429|8.25379|Lina|Mo-Su 10:00-22:00
+C|50.01540|8.36577|Backhaus Lüning|Mo-Fr 06:00-18:30; Sa 06:00-14:00; Su 07:00-11:00
+C|50.01612|8.21797|Eiscafe Nora|
+C|50.01627|8.34491|Cafe Auszeit|
+C|50.01636|8.34483|Society Gardens|
+C|50.01842|8.28640|asay.|Mo-Su 11:00-23:00
+C|50.01852|8.28647|Anteplioğlu Baklavaları|Mo-Su 11:00-23:30
+C|50.01893|8.35206|Polnische Spezialitäten|Mo,Tu,Th,Fr 10:00-18:00; We 10:00-14:00; Su,PH off; Sa 09:00-14:00
+C|50.01963|8.23173|Mombacher Internetcafé|
+C|50.02189|8.22780|Eis Cafe Venezia|Mo-Fr 11:00-18:30; Su,PH 12:00-18:30; Sa off
+C|50.02233|8.20199|Wald Café|Mo-Fr 10:00-18:00; Sa,Su,PH 11:00-18:00
+C|50.02956|8.21947|Coffee Stop|Mo-Fr 06:00-16:00
+C|50.03602|8.24237|Die kleine Seifenblase|
+C|50.03637|8.20577|Insel-Café|
+C|50.03643|8.23701|Cafe Bar Deka|Su-Th 09:00-01:00; Fr 09:00-03:00; Sa 09:00-05:00
+C|50.03658|8.23657|Eiscafe am Rhein|10:00-22:30
+C|50.03677|8.23606|Hotel & Café am Schloss Biebrich|Mo-Fr 07:00-21:00; Sa,Su,PH 08:00-21:00
+C|50.03749|8.23784|Bistro Yüksel|Mo-Su 12:00-04:00
+C|50.03794|8.32231|Cafe "Bohne"|Tu-Su 09:00-17:00
+C|50.03818|8.23964|Bake & Brew|Mo-Fr 05:30-18:00; Sa-Su 07:00-18:00
+C|50.03848|8.23562|Amphipolis|
+C|50.03970|8.23867|Eiscafé Rialto|Mo-Fr 08:00-18:00; Sa 08:00-16:00
+C|50.03975|8.23955|Casal|10:00-21:00
+C|50.04342|8.24029|Toto's|
+C|50.04388|8.24048|Eis Cafe Rialto|Mo-Su,PH 09:00-21:00
+C|50.05518|8.29809|Café Sonne|We-Mo 10:00-18:00
+C|50.05519|8.29954|CafeTeeRia|Mo-Sa 06:00-20:00, Su 08:30-20:00
+C|50.05544|8.29771|Eis Casal|
+C|50.06220|8.37196|Cafe & Korn|
+C|50.06547|8.34437|Pension & Café Rosalie|
+C|50.06679|8.25152|Musikpalast|
+C|50.07055|8.24346|Saftbar|Mo-Fr 06:00-20:00; Sa,Su,PH 07:00-20:00
+C|50.07108|8.24403|Haferkater|Mo-Fr 06:00-20:00; Sa,Su 07:00-20:00
+C|50.07194|8.24263|Paradiso|Su-Fr 09:00-21:00; Sa off
+C|50.07204|8.23916|Copacabana|Tu-Th 11:00-19:30; Fr,Sa 11:00-20:00; Su 12:00-19:30
+C|50.07313|8.23906|Al Gusto|Tu 12:00-14:30; We-Sa 12:00-14:30,18:00-22:00
+C|50.07393|8.23861|Mino|
+C|50.07404|8.23418|LX Café|Tu-Fr 09:30-17:30; Sa-Su 10:00-17:30
+C|50.07411|8.22850|WAKKER|
+C|50.07480|8.23883|Filly|
+C|50.07519|8.23219|Besser Samstag Cafe|Th,Fr 15:00-20:00; Sa 10:00-18:00
+C|50.07538|8.25446|MedicIN|
+C|50.07543|8.23843|Koala Café|
+C|50.07568|8.23553|ahoï Café|Mo-Fr 08:00-18:30; Sa 09:00-17:30; Su 09:30-13:30
+C|50.07570|8.20395|Café Gude|Tu-Sa 08:00-18:00; Su,PH 11:00-18:00
+C|50.07618|8.25428|MedicIN|
+C|50.07650|8.23048|Tillys Café Walz|We-Su 09:00-16:00
+C|50.07670|8.22061|Cafe Bar Paris|
+C|50.07681|8.22643|Café Klatsch|Mo 17:00-00:00; Tu off; We,Th 16:00-00:00; Fr,Sa 16:00-01:00; Su 10:00-21:00
+C|50.07715|8.23703|April Cafe|Mo-Fr 11:00-19:00; Sa,Su 09:00-19:00
+C|50.07726|8.22108|Cafe Latte Art|
+C|50.07732|8.24587|Trüffel Museumscafé|Tu-Su 12:00-17:00
+C|50.07753|8.22769|Werner Gehlhaar Konditorei|Tu-Fr 08:30-18:00; Sa 08:30-16:00; Su 11:00-17:00
+C|50.07766|8.24267|Portofino|Mo-Fr 11:30-15:00,17:30-22:00; PH,Sa 17:30-22:00; Su off
+C|50.07787|8.22406|Eiscafe Cortina|Mo-Su 09:30-22:30; Tu off
+C|50.07796|8.23933|Umami|Mo-Fr 12:00-15:00,17:00-22:00; Sa,Su 12:00-21:30
+C|50.07797|8.23844|WonderWaffel|Mo-Th 12:00-22:00; Fr,Sa 12:00-23:00; Su 12:00-22:00
+C|50.07805|8.24179|Rialto Eismanufaktur|12:00-19:00
+C|50.07812|8.23932|Gastwerk Degenhardt|Su-Th 09:00 - 24:00; Fr-Sa 09:00 - 02:00
+C|50.07837|8.22850|Café Wunderbar|Mo-We 12:30-17:30; Th,Sa 10:30-17:30; Fr 10:30-18:30
+C|50.07879|8.22952|Detailreich|Mo,Tu,Fr 12:00-19:00; Sa,Su 11:00-19:00
+C|50.07884|8.22951|Dreams Café Bar|Mo-Th 10:00-23:00, Fr-Sa 10:00-02:00, Su 10:00-23:00
+C|50.07885|8.23771|Lavazza|
+C|50.07897|8.24207|Café 11|We-Fr 11:00-15:00; Sa 11:00-17:00
+C|50.07903|8.24207|Café Tera|Tu-Sa 07:00-18:00; Su 10:00-15:00; Mo off
+C|50.07949|8.21625|Café THINK meet.connect.create|Mo-Fr 08:00-17:00
+C|50.07958|8.22940|Santini Gelati e Caffè|Mo-Su 12:00-18:00; Dec-Feb off
+C|50.07971|8.23821|Eiscafe Fontana|
+C|50.07978|8.23279|Café-Bar Mauerwerk|Mo-Su 09:00-05:00
+C|50.07984|8.23928|Nio Café|Mo-Fr 08:30-19:00; Sa 10:00-19:00
+C|50.08022|8.22630|hier & jetzt|We-Mo 09:30-18:00
+C|50.08028|8.23597|Waffel House|Mo-Th 11:00-21:00; Fr-Su 11:00-22:00
+C|50.08045|8.23940|Nini|
+C|50.08053|8.22541|Anderswo|Mo-Fr 07:30-18:00
+C|50.08055|8.23411|WonderWaffel|Mo-Th 12:00-21:00; Fr-Sa 12:00-22:00; Su 13:00-22:00
+C|50.08066|8.24187|Les deux Messieurs|Mo-Sa 08:00-19:00; Su,PH 08:00-18:00
+C|50.08069|8.24379|Ba Em|Mo-Sa 11:00-21:00
+C|50.08099|8.23307|Dilemma Café & Bar|
+C|50.08118|8.24178|Eiscafé Rialto|
+C|50.08119|8.24080|Maldaner Coffee Roasters|
+C|50.08120|8.24051|Paninoteca|
+C|50.08146|8.23860|Starbucks|
+C|50.08152|8.24012|Der Wiener Café|
+C|50.08161|8.22913|Un Petit Café|Tu-Fr 10:00-17:00; Sa-Su 09:30-17:00; Mo off
+C|50.08165|8.23713|HEPA Café|Mo-Sa 09:00-19:00
+C|50.08165|8.23893|Espresso House|Mo-Th 08:00-01:00, Fr,Sa 08:00-02:00, Su 10:00-01:00
+C|50.08169|8.22480|Westeck Café & Bar|
+C|50.08172|8.24088|Caffè Nero|Mo-Sa 08:00-19:00; Su 10:00-19:00
+C|50.08176|8.24137|Kaufmann’s|Mo-Tu,Th-Fr 10:00-18:00; We 09:00-18:00; Sa 09:00-15:00
+C|50.08177|8.23775|Monchi Tea|
+C|50.08197|8.22965|Cafe-Centro|
+C|50.08200|8.25541|Living Bakery|Mo-Fr 07:00+; Sa,Su 08:00+
+C|50.08212|8.23248|Bulgarischer Cafe|
+C|50.08213|8.23268|Allahverdi’nin Yvrine Cafe|
+C|50.08216|8.23992|Chez Madlen|Tu-Sa 09:00-18:00
+C|50.08236|8.23292|Café Ayhan|
+C|50.08238|8.24366|Purple Açaí|
+C|50.08239|8.22565|Josephine Soul Food Café|Tu-Th 18:00-22:00; Fr,Sa 18:00-23:00; Su 18:00-22:00
+C|50.08240|8.22640|Westend|"Winter: Mo - Fr 15:00 - 24:00"
+C|50.08244|8.23078|Café WellRitz|
+C|50.08248|8.24023|La Maison du Pain|
+C|50.08249|8.23922|Café Maldaner|Tu-Sa 09:00-17:30; Su,PH 09:30-17:30
+C|50.08257|8.23212|Westend Bäckerei|
+C|50.08258|8.23265|Cafe MOCCA|
+C|50.08262|8.23876|Vadirito|
+C|50.08262|8.24358|La Luna Piena|
+C|50.08264|8.23025|Café Bar Lounge Afendis|Su-Th 08:00-02:00, Fr,Sa 08:00-18:00+
+C|50.08272|8.23105|Habab's Café|Mo-Th 11:00-03:00, Fr-Su 11:00-05:00
+C|50.08279|8.23337|Bäckerei Eiscafé Palandöken|
+C|50.08305|8.28212|Eiscafé Casal|Mo-Su 10:00-22:00
+C|50.08323|8.24054|Café a'petit|
+C|50.08332|8.28142|Eis Capri|
+C|50.08354|8.24875|Hotel KLEE am Park|
+C|50.08362|8.23159|Bistro la strada|
+C|50.08377|8.24135|Cream|Tu-Th 11:00-23:00; Fr 11:00-02:00; Sa 12:00-02:00; Su 12:00-23:00; Mo off
+C|50.08379|8.24118|Café Immenso|Mo-Th 09:00-20:00, Fr-Sa 09:00-24:00, Su 12:00-18:00
+C|50.08390|8.24168|Overflow|
+C|50.08390|8.24330|Café Kuck Kuck|Mo-Su,PH 10:00-08:30
+C|50.08406|8.24507|Mazzucco|
+C|50.08414|8.23977|Patavium|Mo-Su 10:00-22:00
+C|50.08417|8.23614|Café Hilda|We-Su 10:00-17:00
+C|50.08432|8.24312|Bebek|
+C|50.08447|8.24034|Latte Art|
+C|50.08451|8.24009|Cafe Extrablatt|Mo-Sa 08:30-24:00; Su,PH 09:00-24:00
+C|50.08466|8.24312|La Maison du Pain|Mo-Sa 08:00-20:00; Su,PH 09:00-20:00
+C|50.08496|8.24042|Mia Gelateria|
+C|50.08515|8.24064|Coffee Fellows|Mo-Fr 08:00-18:00; Sa 10:00-18:00; Su,PH 12:00-18:00
+C|50.08556|8.23974|Wild & Wood|Mo-Fr 09:00-18:00; Sa-Su 10:00-18:00
+C|50.08563|8.24411|Café Blum|Mo-Su 10:00-18:00
+C|50.08591|8.23925|Stadtkrokodile|Tu 12:30-17:30; We,Th 10:00-17:30; Fr 10:00-12:30
+C|50.08700|8.24156|Amigos Coffee Wiesbaden|Tu-Fr 09:30-18:00; Sa-Su 11:00-16:00
+C|50.08708|8.24113|Dales Cake Café|Mo-Sa 09:00-18:00; Su 10:00-18:00
+C|50.08751|8.23187|FRE!raum|Th 15:00-18:00
+C|50.08764|8.24056|Kaufmanns|Tu-Fr 10:00-18:00; Sa 10:00-15:00
+C|50.08791|8.23980|THE FRIDAY Cupping Room|We-Sa 11:00-18:00; Su 11:00-18:00
+C|50.08847|8.24064|Coccola|Th-Su 12:00-18:00
+C|50.08847|8.28570|Eismanufaktur Dolcemania|Mo-Fr 10:00-20:00; Sa,Su,PH 11:00-20:00
+C|50.08897|8.27083|Orangerie Aukamm|Apr-Oct: PH,Mo-Fr 12:00-18:00
+C|50.09141|8.26644|Median Cafeteria|Mo-Fr 08:30-21:30; Sa,Su,PH 13:30-22:30
+C|50.09172|8.23572|Cafe Eden|Mo-Su 09:30-23:00
+C|50.09451|8.35209|Segafredo|
+C|50.09741|8.35335|Starbucks|
+C|50.09761|8.26117||
+C|50.09821|8.24851|Son(n)derBar|Mo-We 09:00-17:00; Su 09:30-18:00; Th-Fr 09:00-21:00
+C|50.09911|8.26273|Huth|
+F|50.00539|8.25078|Judensand - Alter Jüdischer Friedhof Mainz|
+F|50.00717|8.39607|Jüdischer Friedhof|
+F|50.00778|8.36978|Jüdisch-Russischer Friedhof|
+F|50.00952|8.20286|Gonsenheimer Waldfriedhof|
+F|50.00981|8.35475|Alter Friedhof|
+F|50.01131|8.30581||
+F|50.01550|8.28215|Friedhof Kastel|
+F|50.02001|8.24034|Tierfriedhof|
+F|50.02095|8.36080|Neuer Friedhof|
+F|50.03816|8.38290|Friedhof Massenheim|
+F|50.04457|8.36736|Friedhof Delkenheim|
+F|50.04873|8.30336|Friedhof Erbenheim|
+F|50.04979|8.24997|Friedhof Biebrich|
+F|50.05933|8.26764|Südfriedhof|
+F|50.06065|8.37238|Friedhof Wallau|
+F|50.06140|8.27399|Tierfriedhof Wiesbaden|
+F|50.06655|8.34371|Friedhof Nordenstadt|
+F|50.07068|8.38064|Jüdischer Friedhof|
+F|50.07588|8.37121|Friedhof Breckenheim|
+F|50.08472|8.33118|Friedhof Igstadt|
+F|50.08710|8.28313|Friedhof Bierstadt|
+F|50.08881|8.24640|Jüdischer Friedhof Schöne Aussicht|
+F|50.09198|8.31041|Friedhof Kloppenheim|
+F|50.09792|8.27154|Friedhof Sonnenberg|
+F|50.09856|8.23641|Russischer Friedhof|
+M|50.00047|8.24819|Aldi Süd|Mo-Sa 08:00-21:00; Su,PH off
+M|50.00049|8.26451|Omari Supermarkt|Mo-Sa 09:00-21:00
+M|50.00055|8.27139|Reformhaus Reinhard|Mo-Fr 09:00-18:00; Sa 09:00-16:00
+M|50.00057|8.26419|Meenzer Kiosk|Su 14:00-22:00; Mo-Sa 12:00-22:00
+M|50.00073|8.26372|Al-Shaalan|
+M|50.00084|8.26827|Rossmann|Mo-Sa 08:00-20:00; Su off
+M|50.00094|8.26241|Tabak & Presse|Mo-Fr 06:00-19:00; Sa 08:00-19:00; PH off
+M|50.00111|8.25930|REWE To Go|Mo-Su 05:00-24:00
+M|50.00115|8.26531|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.00125|8.26175|City Markt|Mo-Sa 10:00-19:30
+M|50.00127|8.26072|Be Hamta|
+M|50.00134|8.26512|PENNY|Mo-Sa 07:30-22:00
+M|50.00135|8.26409|Günay|Mo-Sa 08:00-20:00
+M|50.00137|8.24800|EDEKA Deckenbach|Mo-Sa 08:00-21:00; Su,PH off
+M|50.00149|8.26111|Edeka|Mo-Sa 07:00-22:00
+M|50.00151|8.26310|Shaiyans -Indische Lebensmittel|Mo-Sa 09:30-19:30
+M|50.00169|8.26915|Güte und Segen - الخير و البركة|
+M|50.00174|8.27092|Go Asia|Mo-Sa 09:30-20:00
+M|50.00186|8.27086|Denns BioMarkt|Mo-Sa 08:00-20:00; Su, PH off
+M|50.00193|8.26440|Asia Markt Rahimi|Mo-Fr 09:00-19:00; Sa 09:00-18:00
+M|50.00216|8.26758|Asia-Vu-Lebensmittel|Mo-Sa 10:00-19:00
+M|50.00223|8.26284|Kabul Market|Mo-Sa 09:30-20:00
+M|50.00224|8.27190|Weltladen Unterwegs|Mo-Fr 10:00-19:00; Sa 10:00-16:00
+M|50.00229|8.26260|Nador Markt|
+M|50.00229|8.26326|Achraf Markt|
+M|50.00237|8.26239|Kiosk Al Furat|Mo-Sa 08:00-22:00; Su 12:00-20:00
+M|50.00282|8.29856|Aldi Süd|Mo-Sa 08:00-21:00; PH off
+M|50.00288|8.25972|REWE City|Mo-Sa 07:00-22:00; PH off
+M|50.00291|8.25887|Aldi Süd|Mo-Sa 08:00-21:00
+M|50.00304|8.21061|Ihr Guter Nachbar|Mo-Fr 08:00-18:30; Sa 07:00-14:00
+M|50.00308|8.26715|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|50.00338|8.29744|REWE|Mo-Sa 07:00-22:00; PH off
+M|50.00361|8.26583|REWE|Mo-Sa 07:00-21:00
+M|50.00365|8.26434|Unverpackt Mainz|Mo-Fr 10:00-19:00; Sa 10:00-16:00
+M|50.00441|8.26031|Bulgarische Lebensmittel|Mo-Sa 08:00-20:00
+M|50.00459|8.25924|PENNY|Mo-Sa 07:30-22:00; Su,PH off
+M|50.00528|8.22115|REWE|Mo-Sa 07:00-22:00
+M|50.00567|8.23935|Norma|Mo-Sa 08:00-20:00
+M|50.00596|8.25578|YuanFa Asia Markt|Mo-Fr 09:00-18:30; Sa 09:00-16:00
+M|50.00603|8.28809|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|50.00638|8.28537|GM Griechische Top Markt|Mo,Tu,Th,Fr 09:00-19:30; We 09:00-15:00; Sa 09:00-17:00
+M|50.00683|8.25636|REWE City|Mo-Sa 08:00-22:00
+M|50.00702|8.25453|IndiGro|
+M|50.00734|8.26216|Babylon Mini Markt|Mo-Fr 09:00-22:00; Sa-Su 10:00-22:00
+M|50.00742|8.26421|REWE City|Mo-Sa 08:00-22:00
+M|50.00762|8.20850|Spätify|
+M|50.00764|8.26300|Konya Market|
+M|50.00786|8.20887|Net Supermarkt|Mo-Sa 08:00-20:00
+M|50.00820|8.28385|Transilvania|Mo-Sa 10:00-20:00
+M|50.00823|8.30061|Birlik Markt|Mo-Sa 08:00-19:30; PH off
+M|50.00831|8.29666|PENNY Mainz-Kostheim|Mo-Sa 07:30-20:00; PH off
+M|50.00842|8.25225|Pammukale Market|Mo-Fr 07:30-19:00; Sa 07:30-18:00
+M|50.00846|8.29328|HIT|Mo-Sa 07:00-22:00; PH off
+M|50.00878|8.30281|Lidl|Mo-Sa 07:00-22:00; Su,PH off
+M|50.00957|8.21657|REWE|Mo-Sa 08:00-22:00; Su,PH off
+M|50.00987|8.21751|Aldi|Mo-Sa 08:00-21:00; Su,PH off
+M|50.01027|8.26096|Nahkauf|Mo-Sa 07:00-22:00
+M|50.01034|8.26211|Natürlich|Mo-Fr 08:00-20:00, Sa 08:00-18:00
+M|50.01044|8.24979|Norma|Mo-Sa 08:00-21:00; Su,PH off
+M|50.01071|8.28134|Hanuri Markt|Tu-Fr 09:30-18:30; Sa 09:30-17:00; Mo 12:00-18:30; PH off
+M|50.01086|8.27966|Nur Markt|Mo-Sa 08:00-20:00; PH closed
+M|50.01186|8.34723||Fr 15:00-18:00; Sa 09:30-13:00
+M|50.01193|8.25710|Liman Supermarkt|Mo-Sa 07:30-20:00; PH off
+M|50.01203|8.34780|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.01245|8.24698|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|50.01307|8.29451|Nahkauf|Mo-Sa 07:00-20:00; PH off
+M|50.01381|8.25872|Alnatura Super Natur Markt|Mo-Sa 07:00-20:00
+M|50.01382|8.24862|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.01410|8.36386|Aldi|Mo-Sa 08:00-20:00; Su off
+M|50.01418|8.25796|REWE|Mo-Sa 07:00-21:30
+M|50.01424|8.36453|REWE|Mo-Sa 07:00-22:00
+M|50.01452|8.28336|Xue Mei Liu Supermarkt|Mo-Sa 08:30-17:00
+M|50.01500|8.36490|E&L|
+M|50.01571|8.36668|Alnatura Super Natur Markt|Mo-Sa 08:00-20:00
+M|50.01668|8.21831|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|50.01672|8.34505|Rewe|Mo-Sa 08:00-22:00; PH,Su closed
+M|50.01692|8.22661|BG-Shop Detelina|Mo-Fr 11:00-23:00; Sa,Su 12:00-23:00
+M|50.01951|8.35309|HIT|Mo-Sa 07:30-22:00
+M|50.02006|8.21692|Polnische Spezialitäten Lukullus|Mo-Fr 09:00-19:00; Sa 09:00-16:00
+M|50.02016|8.22037||
+M|50.02099|8.23072|Yaz Supermarkt|Mo-Sa 08:00-20:00
+M|50.02117|8.22994|PENNY|Mo-Sa 07:30-21:00
+M|50.02242|8.26920|Rewe|Mo-Sa 07:00-22:00
+M|50.02370|8.22181|Lidl|Mo-Sa 07:00-22:00; Su,PH off
+M|50.02381|8.26728|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|50.02431|8.22013|Nespeca|Mo-Fr 09:00-17:00; Sa 09:00-13:00
+M|50.02547|8.27849|Italienischer Supermarkt Celpro|Mo-Fr 09:30-19:00; Sa 08:30-18:00
+M|50.02587|8.22566|Aldi|Mo-Sa 08:00-20:00; Su,PH off
+M|50.02625|8.27643|Öz Vatan|Mo-Sa 07:30-19:30
+M|50.02680|8.22931|Kaufland|Mo-Sa 07:00-22:00
+M|50.02862|8.28036|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|50.03732|8.32266|Markthalle Domäne Mechtildshausen|Tu-Fr 09:00-19:00, Sa 08:00-15:00
+M|50.03738|8.35561|REWE Markus Brzezina|Mo-Sa 07:00-22:00
+M|50.03809|8.24533|Aldi Süd|Mo-Sa 07:00-20:00; PH off
+M|50.03836|8.23907|Emek Supermarkt|Mo-Sa 08:00-20:00
+M|50.03897|8.24039|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|50.03932|8.23846|REWE|Mo-Sa 08:00-22:00
+M|50.04288|8.21099|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.04326|8.21692|Denns BioMarkt|Mo-Sa 08:30-20:00
+M|50.04385|8.21800|Norma|Mo-Sa 08:00-20:00
+M|50.04414|8.24252|Penny|Mo-Sa 07:30-21:00
+M|50.04441|8.23135|Kliver|Mo-Fr 09:00-19:00; Sa 09:00-19:00; PH off
+M|50.04456|8.20568|PENNY Schierstein|Mo-Sa 07:00-20:30
+M|50.04467|8.20526|Edeka|Mo-Sa 07:00-22:00
+M|50.04610|8.22128|Lidl|Mo-Sa 07:00-22:00
+M|50.04625|8.21631|Kaufland|Mo-Sa 07:00-22:00
+M|50.04771|8.21736|Aldi Süd|Mo-Sa 08:00-21:00
+M|50.04823|8.22061|Asia Supermarkt|Mo-Sa 09:30-18:30
+M|50.04920|8.22720|PENNY|Mo-Sa 07:30-20:00
+M|50.04931|8.23063|Mix Markt|Mo-Sa 09:00-20:00; PH off
+M|50.04984|8.21001|Yaz|
+M|50.05362|8.29952|Rewe|Mo-Sa 07:00-22:00
+M|50.05643|8.25679|Lidl|Mo-Sa 07:00-22:00
+M|50.05696|8.25651|Aldi Süd|Mo-Sa 08:00-21:00
+M|50.05749|8.33850|Denns BioMarkt|Mo-Fr 08:00-20:00; Sa 08:00-19:00; Su,PH off
+M|50.05753|8.24358|Nahkauf|Mo-Sa 07:00-21:00; PH off
+M|50.05773|8.29009|REWE|Mo-Sa 07:00-21:30
+M|50.05785|8.34328|Globus|Mo-Sa 08:00-22:00
+M|50.05902|8.33424|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.05905|8.34013|REWE|Mo-Sa 07:00-22:00
+M|50.05917|8.30258|Istanbul Market|
+M|50.05937|8.33880|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.06012|8.25816|HIT|Mo-Sa 08:00-22:00
+M|50.06014|8.33483|Lidl|Mo-Sa 07:00-21:00
+M|50.06025|8.37044|Nahkauf|Mo-Fr 08:00-20:00; Sa 08:00-18:00; Su off
+M|50.06141|8.21712|REWE|Mo-Fr 07:00-24:00; Sa 07:00-23:30
+M|50.06368|8.38381|Lidl|Mo-Sa 07:00-21:00
+M|50.06431|8.20913|Sauerland-Markt|Mo-Fr 08:00-19:00; Sa 08:00-16:00; Su off
+M|50.06535|8.22534|Nahkauf|Mo-Fr 08:00-22:00; Sa 07:00-22:00
+M|50.06553|8.38176|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|50.06679|8.22272|Esso|
+M|50.06691|8.22522|Yuan-Fa Asia Markt|Mo-Fr 09:00-18:30; Sa 09:00-16:00
+M|50.06800|8.22463|Aldi Süd|Mo-Sa 08:00-21:00
+M|50.06937|8.22701|REWE|Mo-Sa 07:00-22:00
+M|50.06940|8.22658|Yaz|Mo-Sa 08:00-20:00
+M|50.07043|8.24152|Aldi Süd|Mo-Sa 08:00-22:00; Su,PH off
+M|50.07046|8.24136|REWE|Mo-Sa 07:00-22:00; Su,PH off
+M|50.07076|8.24170|Go Asia|Mo-Sa 09:00-21:00
+M|50.07289|8.25038|Balkan Lebensmittel|
+M|50.07322|8.23900|Asia-Afro Markt|Mo-Sa 10:00-20:00
+M|50.07403|8.22368|Edeka Nolte|Mo-Sa 07:00-21:00
+M|50.07416|8.23594|Der Dorfladen|Th,Fr 17:00-22:00; Sa 10:00-16:00
+M|50.07443|8.22477|Al Kazan|Mo-Sa 08:00-20:00
+M|50.07464|8.37171|REWE|Mo-Sa 08:00-22:00
+M|50.07502|8.23917|REWE City|
+M|50.07565|8.23872|Reformhaus Freya|
+M|50.07594|8.22628|REWE|Mo-Sa 08:00-22:00
+M|50.07622|8.23867|Öz-Hak Markt|
+M|50.07641|8.21279|Netto Marken-Discount|
+M|50.07666|8.21581|PENNY Am Künstlerviertel|Mo-Sa 07:30-21:00
+M|50.07667|8.21505|Lidl|Mo-Sa 07:00-21:00; Su off
+M|50.07686|8.23035|Safran|Mo-Fr 09:30-19:00; Sa 09:30-18:00
+M|50.07702|8.23036|Der Bringer|Mo-Th 10:30-24:00, Fr 10:30-02:00, Sa 10:30-24:00, Su 15:00-21:00
+M|50.07707|8.25024|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|50.07740|8.20263|REWE|Mo-Sa 07:00-21:30; PH off
+M|50.07756|8.21456|Dehmani Markt|
+M|50.07764|8.22516|Edeka|Mo-Sa 07:00-21:00
+M|50.07768|8.24315|Späti Wiesbaden|Mo-Th 10:30-22:30; Fr 10:30-24:00
+M|50.07779|8.23589|Afro Shop|Mo-Fr 10:00-19:30, Sa 10:00-18:00
+M|50.07836|8.23273|Asian Food Center|Mo-Sa 10:00-20:00
+M|50.07840|8.23317|Netto Marken-Discount|Mo-Sa 07:00-22:00; PH off
+M|50.07845|8.23443|Alnatura Super Natur Markt|Mo-Sa 08:00-20:00
+M|50.07906|8.24074|ALDI Süd|Mo-Sa 08:00-20:00
+M|50.07907|8.24133|RABY|Mo-Fr 08:00-22:00; Sa 09:00-22:00
+M|50.07914|8.23833|Lidl|Mo-Sa 07:00-22:00; PH off
+M|50.07926|8.20265|Aldi Süd|Mo-Sa 07:00-21:00; Su off
+M|50.07929|8.24155|Lemongrass|Mo-Sa 09:00-20:30
+M|50.07968|8.20496|REWE|Mo-Sa 07:00-22:00
+M|50.07983|8.22937|PENNY Bismarckring|Mo-Sa 07:30-21:30
+M|50.08038|8.22472|Smakosz Polnische Spezialitäten|Mo-Fr 09:00-18:00; Sa 09:00-14:00
+M|50.08040|8.23848|avec|
+M|50.08053|8.23163|Darin Fisch & Fleisch|Mo-Sa 09:00-20:00
+M|50.08055|8.23525|REWE|Mo-Sa 07:00-22:00
+M|50.08070|8.23120|Faruqi Supermarket|Mo-Sa 09:00-20:00
+M|50.08077|8.23248|Yaz Supermarkt|Mo-Sa 08:00-20:00
+M|50.08079|8.23971|Reformhaus Freya|Mo-Fr 09:00-19:00; Sa 09:00-18:00
+M|50.08081|8.23338|Emessa Markt Gemüse Obst Fleisch Fisch|
+M|50.08084|8.23281|Somar Coffee & Supermarkt|Mo-Fr 06:00-22:00
+M|50.08104|8.24112|Denns BioMarkt|Mo-Fr 09:00-19:00; Sa 08:00-18:00
+M|50.08105|8.23476|Asia Afro Orient Lebensmittel|Mo-Sa 09:00-18:00
+M|50.08106|8.23975|Persische Lebensmittel Noruz|
+M|50.08116|8.22502|PENNY|Mo-Sa 07:30-21:30
+M|50.08119|8.24108|Lebe Gesund|Mo-Sa 08:00-19:00
+M|50.08131|8.23477|SMS World Food|
+M|50.08142|8.23473|Lebensmittel und Getränkemarkt|Mo-Sa 09:00-22:00
+M|50.08165|8.22635|Hofladen Haselnuss|off
+M|50.08177|8.23273|Dobrudzanka Bulgarische Lebensmittel|
+M|50.08187|8.23472|Sila Market|Mo-Sa 08:00-20:00
+M|50.08211|8.23233|Bulgarische Lebensmittel Shumen|
+M|50.08225|8.23434|Lian Supermarkt|
+M|50.08229|8.23294|Netto City|Mo-Sa 07:00-21:00; Su off
+M|50.08230|8.23464|Kabul Market|
+M|50.08258|8.26294|Edeka|Mo-Sa 08:00-20:00
+M|50.08261|8.22955|Kandahar Market|
+M|50.08273|8.23632|Bai Bua Asia Markt|Mo-Sa 09:00-19:00
+M|50.08281|8.23972|Pheng's Asia Markt|Mo-Sa 10:00-19:00; Su,PH off
+M|50.08334|8.28172|Reformhaus Hermann|Mo-Fr 09:00-18:30; Sa 09:00-14:30
+M|50.08337|8.23873|Aldi Süd|Mo-Sa 08:00-21:00
+M|50.08429|8.20746|REWE|Mo-Sa 07:00-22:00
+M|50.08439|8.23999|REWE|Mo-Sa 07:00-22:00
+M|50.08488|8.28104|Netto City|Mo-Sa 07:00-20:00; PH off
+M|50.08735|8.20003|PENNY Klarenthal|Mo-Sa 07:30-21:30
+M|50.08765|8.22024|Rewe|Mo-Sa 07:00-22:00
+M|50.08851|8.29048|REWE|Mo-Sa 07:00-22:00; PH off
+M|50.08854|8.28929|Aldi Süd|Mo-Sa 08:00-21:00
+M|50.08867|8.23893|PENNY|Mo-Sa 07:30-21:00
+M|50.08899|8.22794|Rewe City|Mo-Sa 07:00-22:00
+M|50.08934|8.29061|Lidl|Mo-Sa 08:00-20:00
+M|50.09007|8.23760|REWE|Mo-Sa 08:00-22:00
+M|50.09322|8.25692|REWE City|Mo-Sa 08:00-22:00
+M|50.09426|8.24989|Netto Marken-Discount|Mo-Sa 07:00-21:00
+T|50.00031|8.26327||24/7
+T|50.00083|8.27824||06:00-23:00
+T|50.00103|8.26797||
+T|50.00145|8.25897||Mo-Su,PH 00:00-00:00
+T|50.00171|8.20712||06:00-23:00
+T|50.00262|8.25978||24/7
+T|50.00297|8.26808||Mo-Fr 06:00-22:00
+T|50.00353|8.27490||06:00-23:00
+T|50.00474|8.30840|Mobile Toilette Kindertreff Kostheim|Apr-Oct: 24/7
+T|50.00554|8.24934||
+T|50.00590|8.20019||06:00-23:00
+T|50.00668|8.28159||11:00-23:00
+T|50.00802|8.26309||
+T|50.00850|8.20208||
+T|50.00930|8.27904|Mobile Toilette Freizeitgelände Kransand|Apr-Oct: 24/7
+T|50.00942|8.26881||24/7
+T|50.00951|8.35496||Mo-Su 08:00-18:00
+T|50.01033|8.25387||06:00-23:00
+T|50.01047|8.35262||
+T|50.01060|8.30461|Toilette Friedhof Kostheim|Mo-Su 07:00-20:00
+T|50.01171|8.27816|Mobile Toilette Kinderspielplatz Eleonorenstraße, Kastel|Apr-Oct: 24/7
+T|50.01223|8.24056||06:00-23:00; Nov-Mar off
+T|50.01240|8.26519||06:00-23:00
+T|50.01262|8.24914||06:00-23:00
+T|50.01563|8.29153|Mobile Toilette Kinderspielplatz Königsfloß|Apr-Oct: 24/7
+T|50.01594|8.28237|Toilette Friedhof Kastel|Mo-Su 07:00-20:00
+T|50.01686|8.34775||
+T|50.02122|8.36041||
+T|50.02144|8.26827|Mobile Toilette Kinderspielplatz An der Helling|Apr-Oct: 24/7
+T|50.02280|8.22467||06:00-23:00
+T|50.03604|8.23739|City Toilette|24/7
+T|50.03604|8.23739||24/7
+T|50.03740|8.23697|Toilette Nachbarschaftshaus Biebrich|Mo-Fr 07:30-20:00
+T|50.04018|8.21684|Mobile Toilette Kinderspielplatz Uferstraße/Rheinwiese|Apr-Oct: 24/7
+T|50.04207|8.23370||Mo-Su 08:00-20:00
+T|50.04262|8.20033|Toilette Hans-Römer-Platz|24/7
+T|50.04294|8.24099|City Toilette|24/7
+T|50.04338|8.23819|Toilette Kinderspielplatz Schlosspark Biebrich|Apr-Oct: 08:00-21:00
+T|50.04471|8.36785|Toilette Friedhof Delkenheim|24/7
+T|50.04602|8.21651||
+T|50.04637|8.23392|Mobile Toilette Kinderspielplatz Parkfeld|Apr-Oct: 24/7
+T|50.04869|8.30271|Toilette Friedhof Erbenheim|24/7
+T|50.05030|8.25017||24/7
+T|50.05712|8.28981||
+T|50.06021|8.26744|Toilette im Südfriedhof|24/7
+T|50.06423|8.33181|Toilette Grünanlage Hainpark|Apr-Oct: 24/7
+T|50.06520|8.26077|Toilette Kinderspielplatz Brunhildenstraße|Apr-Oct: Mo-Fr 09:00-16:30; Sa 10:00-14:00
+T|50.06594|8.33658||Apr-Oct: 24/7
+T|50.06680|8.24807|Toilette Kulturpark Schalchthof|24/7
+T|50.06680|8.24808||
+T|50.06695|8.34339|Toilette Friedhof Nordenstadt|24/7
+T|50.06730|8.23593|Toilette Kinderspielplatz Grillparzerstraße|Apr-Oct: Mo-Fr 09:00-16:30; Sa 10:00-14:00
+T|50.06935|8.22453||Mo-Fr 08:30-21:30
+T|50.06960|8.22566||Mo-Fr 08:30-21:30
+T|50.06971|8.25619||
+T|50.07012|8.22472||Mo-Fr 08:30-21:30; Sa 08:30-13:00
+T|50.07067|8.24294||24/7
+T|50.07091|8.24133|Toilette Lili Wiesbaden|Mo-Su 08:00-22:00
+T|50.07326|8.24516|City Toilette|24/7
+T|50.07342|8.24321|Toilette Wasserspielplatz|24/7
+T|50.07406|8.22868|Toilette Wallufer Platz|Apr-Oct: Mo-Fr 09:00-16:30; Sa 10:00-14:00
+T|50.07562|8.37159|Toilette Friedhof Breckenheim|24/7
+T|50.07725|8.23038||
+T|50.07774|8.23961|City Toilette|
+T|50.07795|8.23747||Mo-Fr 10:00-21:00; Sa-Su 10:00-19:00
+T|50.07834|8.37069||
+T|50.07855|8.23688||Mo-Sa 10:00-20:00
+T|50.07869|8.37238|Toilette am Dorfplatz|"Nur während Veranstaltungen"
+T|50.07887|8.23781||
+T|50.08002|8.23097|Toilette Kinderspielplatz Bertramstraße|Apr-Oct: Mo-Fr 09:00-16:30; Sa 09:00-15:00
+T|50.08093|8.24651|Kinderspielplatz Warmer Damm|Apr-Oct: 08:00-21:00
+T|50.08122|8.23867|Toilette GALERIA Wiesbaden am Mauritiusplatz|Mo-Sa 10:00-20:00
+T|50.08129|8.23958|City Toilette|24/7
+T|50.08139|8.22733|Toilette Kinderspielplatz Blücherplatz|Apr-Oct: Mo-Fr 09:00-16:30; Sa 10:00-14:00
+T|50.08165|8.21525||
+T|50.08186|8.24198||
+T|50.08196|8.24073|Toilette Bürgerbüro Wiesbaden|Mo-Fr 08:00-16:00
+T|50.08196|8.24206|Toilette im Rathaus|Mo-Fr 07:00-18:30; Sa 09:00-15:00
+T|50.08264|8.23745||Tu-Fr 10:00-18:00; Sa 10:00-14:00
+T|50.08303|8.24277|City Toilette|24/7
+T|50.08308|8.24497|City Toilette|24/7
+T|50.08339|8.24761||
+T|50.08395|8.25191|Toilette im Kurpark, Mitte|May-Sep: 04:30-23:00; Oct-Apr: 05:00-20:00
+T|50.08400|8.25183||
+T|50.08426|8.23748|Toilette Kinderspielplatz Schulberg|Apr-Oct: Mo-Fr 09:00-16:30; Sa 10:00-14:00
+T|50.08452|8.33018|Toilette Friedhof Igstadt|24/7
+T|50.08507|8.24750|Toilette im Kurhaus|24/7
+T|50.08537|8.23914|Mobile Toilette Kinderspielplatz Büdingenstraße|Apr-Oct: 24/7
+T|50.08598|8.23779|Toilette Treffpunkt Aktiv Wiesbaden-Mitte|Mo-Fr 10:00-16:00
+T|50.08649|8.24139|City Toilette|24/7
+T|50.08671|8.37614||
+T|50.08707|8.28218|Toilette Friedhof Bierstadt|24/7
+T|50.08901|8.23237|Toilette Freizeitgelände Alter Friedhof|
+T|50.08909|8.23276||
+T|50.08984|8.23093||
+T|50.09166|8.23572||09:00-22:00
+T|50.09188|8.21760|Mobile Toilette Kinderspielplatz Bornhofenweg|Apr-Oct: 24/7
+T|50.09193|8.31074|Toilette Friedhof Kloppenheim|24/7
+T|50.09480|8.22539||
+T|50.09495|8.22601|City Toilette|24/7
+T|50.09585|8.26070|Toilette Kinderspielplatz An der Hofwiese|Apr-Oct: Mo-Fr 09:00-16:30; Sa 10:00-14:00
+T|50.09600|8.35170||
+T|50.09744|8.22082|Toilette Nordfriedhof|Apr-Oct: 07:00-19:00
+T|50.09752|8.35342||
+T|50.09850|8.27180|Toilette Friedhof Sonnenberg|24/7
+W|50.00060|8.26306||
+W|50.00102|8.26898||
+W|50.00384|8.27528||
+W|50.03559|8.22238||
+W|50.03566|8.22126||
+W|50.04262|8.20037||
+W|50.05601|8.21082||
+W|50.06678|8.24809||
+W|50.06706|8.26047||
+W|50.07533|8.23848||
+W|50.07948|8.21632||
+W|50.08027|8.21659||
+W|50.08267|8.23299||
+W|50.08288|8.23968||
+W|50.08341|8.24087|Bäckerbrunnen|
+W|50.08349|8.23875|Schützenhofquelle|
+W|50.08636|8.24187|Kochbrunnen|24/7

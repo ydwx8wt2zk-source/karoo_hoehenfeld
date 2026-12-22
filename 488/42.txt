@@ -1,0 +1,105 @@
+B|48.80091|8.58415|Sehne|
+B|48.80464|8.58373|Bäckerei Rostan|Mo-Fr 06:00-18:00; Sa 06:00-12:00
+B|48.80469|8.44472|Bäckerei Waidner|Tu-Fr 06:00-18:00; Sa 06:00-12:30
+B|48.80625|8.44775|Richard Nussbaumer|Mo-Sa 07:00-21:00; PH off
+B|48.82343|8.41623|Backstube Bernbach|Mo-Sa 06:30-17:30; Su 08:00-16:00
+B|48.84312|8.53739|Bäckerei Haag|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-11:00
+B|48.84393|8.50016|Fricke-Bäck|Tu-Sa 05:00-12:00; Su,PH 07:00-11:00
+B|48.84424|8.52017|Bäckerei Raisch|Mo-Sa 06:00-18:00; Su 08:00-18:00; PH off; easter +39 days,easter +60 days,Oct 03,Nov 01,Jan 06 08:00-18:00
+B|48.84494|8.59802|Bäckerei Rostan|
+B|48.84564|8.52463||Mo-Sa 08:00-20:00; Su off
+B|48.84745|8.54786|Bäckerei Fauth|Mo-Fr 06:00-12:30; Sa 06:30-12:00
+B|48.85210|8.57808|Bäckerei Raisch|
+B|48.85345|8.58188|Bäckerei Katz|
+B|48.85424|8.51503|Bäckerei Ochs|
+B|48.85978|8.56636|Bäckerei Fauth|
+B|48.86110|8.45939|W. Benz Bäckerei|Tu-Fr 06:00-12:30, 15:00-18:00; Sa 06:00-13:00; Su-Mo 00:00-00:00
+B|48.87076|8.58916|Nussbaumer|Mo-Fr 06:00-20:00, Sa 07:00-20:00, Su 08:00-11:00
+B|48.87461|8.54100|de gute Bäck|
+B|48.88156|8.51000|Markt-Bäckerei|Mo-Sa 08:00-21:00
+B|48.88419|8.50956|Bäckerei Nussbaumer|Mo-Fr 05:30-19:00; Sa 05:30-17:30; Su 07:00-17:00
+B|48.89501|8.42106|Bäckerei Nußbaumer|
+B|48.89638|8.47083|Haffner|Mo-Th 06:00-12:30; Fr 06:00-15:00; Sa 06:00-12:00
+B|48.89663|8.46832|Richard Nussbaumer|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-11:00
+C|48.80030|8.43982|Bäckerei Nussbaumer|Mo-Fr 06:00-18:00; Sa 06:00-18:00; Su 08:00-18:00
+C|48.80048|8.44131|Cafe Princess|
+C|48.80141|8.44045|Café Paradiso|"können je nach Wetter variieren"
+C|48.80285|8.44313|Café-Konditorei Schubert|Mo-Fr 12:00-18:00;Sa,Su,PH 08:00-18:00; "Mittagstisch: von 11.30 bis 14.00"
+C|48.80575|8.58344|Café Blaich|Tu-Sa 08:00-18:00; Su,PH 12:00-18:00
+C|48.81532|8.57638|Waldhexe|
+C|48.84533|8.52561|Café M|Mo-Sa 06:00-18:00; PH,Su 08:00-18:00
+C|48.84560|8.54153|Eiscafe Eisblume|Mo off; Th-Su,PH 13:30-18:00
+C|48.84606|8.52283|Katz|Mo-Fr 07:00-19:00; Sa 07:00-18:00; Su 08:00-17:00
+C|48.84621|8.58854|Little Italy Coffee Shop Feinkost|
+C|48.86156|8.44826|Cafe Museum Marxzell|
+C|48.86798|8.57943|Café Hühnerglück|Th-Sa 14:00-20:00; Su 11:00-20:00
+C|48.87582|8.43695|EvenTraum|
+C|48.88773|8.54580|Ecki's Naturkostladen|Mo-Fr 08:00-12:30,15:00-19:00; Sa 08:00-13:00
+C|48.88883|8.57091|Hof Cafe Haus Senfkorn|Tu 09:00-12:00,14:00-18:00
+C|48.89699|8.57481|Café W18|Su 14:30-17:30
+F|48.80629|8.58545|Friedhof Höfen|
+F|48.80726|8.58632||
+F|48.81571|8.46620|Friedhof Rotensol|
+F|48.81795|8.47593|Friedhof Neusatz|
+F|48.81799|8.54845|Friedhof Dennach|
+F|48.82606|8.41472|Friedhof Bernbach|
+F|48.83725|8.59625|Friedhof Neuenbürg|
+F|48.84305|8.49200|Friedhof Langenalb|
+F|48.84577|8.53515|Friedhof Conweiler|
+F|48.84703|8.59023|Alter Friedhof Neuenbürg|
+F|48.84839|8.54149|Friedhof Schwann|
+F|48.84850|8.44868|Friedhof Schielberg|
+F|48.85537|8.53487|Friedhof Feldrennach|
+F|48.85592|8.51437|Friedhof Pfinzweiler|
+F|48.85799|8.57168|Friedhof Arnbach|
+F|48.86147|8.45374|Friedhof Pfaffenrot|
+F|48.86377|8.50762|Friedhof Ittersbach|
+F|48.87080|8.57945|Friedhof Gräfenhausen|
+F|48.87271|8.43600|Friedhof Burbach|
+F|48.87527|8.53966|Friedhof Ottenhausen|
+F|48.87527|8.53966||
+F|48.88131|8.57214|Ruhewald Keltern|
+F|48.88193|8.56949|Friedhof Niebelsbach|
+F|48.89002|8.54584|Friedhof Weiler|
+F|48.89710|8.47349|Friedhof Spielberg|Apr-Sep 07:30-22:00; Oct-Mar 08:30-20:00
+F|48.89984|8.42395|Friedhof Schöllbronn|
+M|48.80087|8.58443|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|48.80170|8.48934|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|48.80203|8.43915|Weltladen|Mo,Tu,Th,Fr 10:00-12:30,14:30-17:30; We,Sa 10:00-12:30
+M|48.80492|8.44492|Avia shop|Mo-Fr 06:00-20:00; Sa 07:00-18:00; Su 09:00-18:00; PH 09:00-18:00
+M|48.80606|8.44783|REWE|Mo-Sa 07:00-21:00; PH off
+M|48.80715|8.44588|PENNY|Mo-Sa 07:00-22:00; PH off
+M|48.84550|8.52439|EDEKA|Mo-Fr 08:00-20:00
+M|48.84593|8.52242|Göpi Biomarkt|Mo-Fr 08:00-19:00; Sa 08:00-18:00; PH closed
+M|48.84619|8.52409|Aldi Süd|Mo-Sa 07:00-20:00; PH off
+M|48.84911|8.59190|JAKOBs Markthalle|Mo-Fr 09:00-13:00; Mo-Fr 15:00-18:00; Sa 09:00-13:00
+M|48.84962|8.52205|Edeka Getsch|Mo-Sa 08:00-20:00
+M|48.85153|8.57721|Aldi Süd|Mo-Sa 08:00-20:00
+M|48.85343|8.58157|Lidl|Mo-Sa 07:00-21:00
+M|48.85373|8.58361|Edeka|Mo-Sa 07:30-21:00; PH closed
+M|48.85458|8.53156|Reiter Keramik + Geschenke|
+M|48.85668|8.46548|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|48.87087|8.58943|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|48.88155|8.51037|Edeka Piston|Mo-Sa 08:00-21:00
+M|48.89259|8.57714|Penny|Mo-Sa 07:30-21:00
+T|48.80172|8.58375||
+T|48.80269|8.43987||Mo-Su 08:00-20:00
+T|48.80777|8.58331||
+T|48.83319|8.59299||
+T|48.84314|8.49194||
+T|48.84579|8.58837||
+T|48.84714|8.59185||
+T|48.86436|8.50713||
+T|48.87035|8.57934||
+T|48.89970|8.42390||
+W|48.80198|8.44006||
+W|48.81044|8.58183||
+W|48.81385|8.56388|Mosebrunnen|
+W|48.81413|8.50462|Soldatenbrunnen|
+W|48.82036|8.46480||
+W|48.82260|8.41261||
+W|48.84413|8.50678|Blumenstielquelle|
+W|48.84506|8.51566|Blumenstielquelle|
+W|48.87233|8.43595||
+W|48.89410|8.41027||
+W|48.89919|8.42280||

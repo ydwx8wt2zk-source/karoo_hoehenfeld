@@ -1,0 +1,114 @@
+B|51.10328|3.27174|Bakkerij Van Acker|
+B|51.11132|3.22064|Bakkerij Kerckhove|
+B|51.11335|3.21846|Krant en Klaar|
+B|51.12764|3.36666|Ten Distel|
+B|51.12844|3.32493|Bakkerij Stefaan|
+B|51.13087|3.33259|St-Andreas|
+B|51.14116|3.33928|Bakkerij Claeys|
+B|51.14560|3.23151|Aernoudt|Mo-Fr 06:00-18:30; Sa,Su 06:00-18:00
+B|51.15142|3.23393|St. - Paulus|
+B|51.15161|3.23405|De Knock|
+B|51.15209|3.23451|Leschouhier|
+B|51.15279|3.23510|Martens|
+B|51.16184|3.26236|Aernoudt|Mo-Fr 06:00-18:30; Sa,Su 06:00-18:00
+B|51.16859|3.33847|Coucke|
+B|51.16913|3.33517|Painture|
+B|51.16981|3.33309|De Langhe|
+B|51.17718|3.23177|Lieven|
+B|51.18762|3.21083|Lucas|
+B|51.18785|3.24388|Bakkerij Verlinde|Mo-Sa 06:30-18:30; Su 06:30-16:00; Tu off
+B|51.18829|3.21354|Cloet|Mo,Th-Sa 06:30-19:00; Tu,Su 06:30-18:00; We off
+B|51.19473|3.23516|Moyaert|Mo-Fr 07:00-19:00; Sa 07:00-17:00; Su 07:00-13:00
+B|51.19849|3.24046|Kerkhove|Tu-Fr 06:30-18:30; Sa 06:30-18:00; Su 06:30-13:00
+B|51.19853|3.23661|De Vijfhoek|Mo-We, Fr-Su 05:00-19:00
+B|51.19981|3.22869|De Fruyt-Thys|
+C|51.11037|3.22122|De Vriendschap|
+C|51.11592|3.29613|Hoeve Colpaert|
+C|51.12526|3.37366||
+C|51.12784|3.29556|Bolzak|
+C|51.12854|3.32447|Koffiehuis FF'ier|
+C|51.15433|3.23609|Estaminet 't Poaterke|
+C|51.15634|3.24211|'t Bloemenhuisje|
+C|51.15952|3.23528|Gelato Queen|
+C|51.16825|3.33649|Schuttershof|
+C|51.16889|3.33905|Cafe Mitra|
+C|51.17327|3.28008|Evelyne's zuivelhoeve|Tu-Fr 14:00-18:00; Su 14:00-18:00
+C|51.18905|3.24501|Cafeteria Kiboe|Jul-Aug 11:30-19:00; Dec 24-25 off; Dec 31 off; Jan 01 off; Mar-Oct We,Sa,Su 11:30-19:00; Mar-Oct Th-Fr 11:30-18:00; Nov-Feb We-Su 11:30-18:00; PH 11:30-19:00
+C|51.19475|3.22652|Bistro Flandria|
+C|51.19594|3.29435|Parkcafé Ryckevelde 1451|Mo,Tu 16:00-21:00; We-Su 11:00-21:00
+C|51.19711|3.21781|Starbucks|Mo-Fr 06:00-20:00; Sa,Su 07:00-20:00
+C|51.19744|3.21921|JeanMax|
+C|51.19753|3.21938|La Dolce Mattina|
+F|51.10569|3.27386|Begraafplaats Hertsberge|
+F|51.11458|3.22357|Begraafplaats Waardamme|
+F|51.11747|3.31496||
+F|51.12463|3.33084|Begraafplaats Heilige Maria Moeder Gods|
+F|51.12614|3.37656|Nieuwe Begraafplaats Sint-Joris|
+F|51.12775|3.37163|Kerkhof Sint-Joris Kerk|
+F|51.14269|3.34232|Begraafplaats Beernem Sint-Amandus|
+F|51.15721|3.24649|Begraafplaats "De Warande"|
+F|51.16019|3.39161|Begraafplaats Oostveld Sint-Petrus|
+F|51.16249|3.35633|Begraafplaats Oedelem Hogenakker|
+F|51.17031|3.33987|Begraafplaats Oedelem Sint-Lambertus|
+F|51.18820|3.21549|Begraafplaats Sint-Michiels|
+F|51.18826|3.27591||
+F|51.19180|3.23981|Centrale Begraafplaats Brugge|08:00-17:00; Apr 1-Oct 15 08:00-18:00
+F|51.19188|3.24135|Brugge General Cemetery|
+M|51.12689|3.34445|Lataire|
+M|51.12776|3.36876|Mini Market|Mo-Fr 08:00-12:15,14:00-20:00; Tu off; Su 08:00-12:15
+M|51.12921|3.32525|Carrefour - Buurtslagers|
+M|51.13024|3.32206|ALDI|
+M|51.13057|3.33234|DB Center|
+M|51.13087|3.32048|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|51.13535|3.32726|'t Kiekske|
+M|51.14945|3.23481|AD Delhaize|Mo-Fr 08:30-19:00; Sa 08:30-18:30
+M|51.15203|3.23449|Leonidas|
+M|51.15348|3.23482|Carrefour|
+M|51.15993|3.23429|ALDI|Mo-Sa 08:30-19:00
+M|51.16841|3.33530|Carrefour Market|Mo-Sa 08:00-19:00; Fr 08:00-19:30; Su 08:00-12:30
+M|51.17386|3.23222|Lidl|
+M|51.17461|3.33895|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|51.17623|3.23451|Colruyt|Mo-Sa 08:00-20:00; Fr 08:00-21:00; PH off
+M|51.17926|3.21981|Louis Delhaize|Tu-Sa 08:00-19:00; Mo 12:00-19:00; Su 08:00-12:30
+M|51.18155|3.23448|AD Delhaize|
+M|51.18517|3.22286|Buurtwinkel|Mo-Fr 08:45-21:30; Su 10:00-21:30
+M|51.18674|3.21015|Bon'Ap|
+M|51.18770|3.21086|Carrefour Express|Mo-Fr 07:30-19:30; Sa 08:30-19:00; Su 08:30-13:00; PH 08:30-13:00
+M|51.18854|3.27884|Supermarkt Euro Alvo|
+M|51.19487|3.23023|ALDI|Mo-Sa 08:30-19:00
+M|51.19733|3.21869|Carrefour Express|Mo-Fr 07:30-19:30; Sa 08:30-19:00; Su 09:00-17:30
+M|51.19768|3.20188|Biovita|Mo-Fr 09:00-18:30; Sa 09:00-18:00
+M|51.19781|3.20107|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00; Su off
+M|51.19840|3.23993|Proxy Delhaize|
+M|51.19924|3.20254|Carrefour Market Brugge Sint-Andries|Mo-Sa 07:30-20:00; Fr 07:30-21:00; Su,PH 07:30-18:00
+T|51.10945|3.31464||
+T|51.10950|3.31459||
+T|51.11060|3.29139||
+T|51.11202|3.22152||
+T|51.11576|3.29423||
+T|51.12810|3.32888||24/7
+T|51.14288|3.34103||
+T|51.14437|3.23811||
+T|51.15705|3.20473||
+T|51.15707|3.24613||
+T|51.16216|3.26308||07:00-23:00
+T|51.16267|3.35655||
+T|51.18520|3.24872||
+T|51.18785|3.21611||
+T|51.18948|3.24520||
+T|51.19084|3.21781||Mo-Tu 08:00-16:30; We 08:00-16:00; Th-Fr 08:00-16:30; PH off
+T|51.19273|3.24189||
+T|51.19294|3.23688||24/7
+T|51.19684|3.21621||Mo-Sa 07:00-21:00; Su 07:00-20:00
+T|51.19701|3.21922||Mo-Tu 08:30-17:00; We 08:30-20:00; Th 08:30-17:00; Fr-Sa 08:30-12:30;PH off
+T|51.19785|3.22570||Apr-Oct 09:00-18:00; Nov-Mar 10:00-17:00
+T|51.19966|3.22334||
+T|51.19993|3.29882||
+W|51.15543|3.23595||24/7
+W|51.18636|3.20653||
+W|51.18808|3.27514||
+W|51.18859|3.21482||
+W|51.19678|3.21622||
+W|51.19864|3.22345||24/7
+W|51.19907|3.22584||
+W|51.19968|3.22545||

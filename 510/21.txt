@@ -1,0 +1,174 @@
+B|51.00232|4.30229|Broodhuys|
+B|51.01190|4.36911|'t Winkeltje|
+B|51.01488|4.22979|M. Van Doorslaer|
+B|51.01930|4.24271|Broodatelier Brent|Tu-Th 06:30-18:00; Sa 07:30-15:00; Su 07:30-12:30; Mo, Fr "Off"
+B|51.02639|4.21668|Van Ransbeek|
+B|51.04347|4.32572|De Boeck|
+B|51.04830|4.25490|Caluwaerts|
+B|51.05566|4.35590|Luverco|
+B|51.05612|4.37620|Bakkerij Moeremans|Mo-Fr 07:00-17:00; We off; Th off; Sa 07:00-16:00; Su 06:30-13:00
+B|51.05615|4.35752|Buelens|
+B|51.05641|4.37127|Wouters-Verheijke Bakkerij|
+B|51.05668|4.20297|Schoofs Banket|
+B|51.05929|4.35979|Meringue|
+B|51.05934|4.36007|Mariman|
+B|51.06012|4.27998|'t Pateeke|
+B|51.06436|4.32175||
+B|51.06515|4.35440|Bakkerij Apers|
+B|51.06530|4.35887|Brood & Banket Philippe|
+B|51.06681|4.24608|Kika|We-Fr 07:00-15:00; Sa-Su 07:00-14:00
+B|51.06860|4.36027|Verhavert|
+B|51.07610|4.27716|Bakkerij A&B|
+B|51.07629|4.28250|Bakkerij Van Eynde|
+B|51.07890|4.33075|L&M|Su-Th 07:00-20:00; Fr,Sa 07:00-19:00
+B|51.08030|4.39681|Dyva|
+B|51.08445|4.22134||
+B|51.08620|4.36695|Loriss|
+B|51.08661|4.36916|Bakkerij Juliens|Mo-Sa 07:00-18:00; Tu off; We off; Su 07:00-17:00
+B|51.09697|4.23336|Bornems Turkse Bakkerij|
+B|51.09734|4.37371|Wim|
+B|51.09847|4.23369|Verhelst|
+B|51.09904|4.23415|Tartine & Co|We-Fr 06:00-17:00; Sa 07:00-17:00; Su 07:00-14:00
+B|51.09978|4.36574|Possemiers brood & banket|
+C|51.00001|4.36907|'t Schippershof|
+C|51.00179|4.21032||
+C|51.00189|4.30164|De Palm|
+C|51.00258|4.30243|Egmont|
+C|51.00421|4.30200|Café Luyckx|
+C|51.00494|4.23405|De Grens|
+C|51.00755|4.30764|In den sportwereld|
+C|51.00842|4.29952|Oud Limburg|
+C|51.00872|4.32984|Sporthuis|
+C|51.01214|4.36394|De Rembrandt|
+C|51.01254|4.35863|Blend koffie|We-Su 10:00-17:00
+C|51.01292|4.35956|De Vriendschap|
+C|51.01480|4.29489|Huis Ten Halve|
+C|51.01563|4.35764|Calandro|
+C|51.01722|4.22812|Boerenijscreem Fertinel Geert|
+C|51.02038|4.24305|Breakfast with flowers|Mo-Su 09:00-16:00; Fr off; Sa off
+C|51.03125|4.35258|Wonderijs|Mo-We 13:00-21:00; Sa-Su 10:00-21:00
+C|51.03950|4.25534|De Wandeling|
+C|51.04391|4.26817|de Markgrave|
+C|51.04556|4.37938|De Statie|
+C|51.05260|4.35528|Willebroekstad|
+C|51.05365|4.39333|De Mezenhoek|
+C|51.05380|4.20324|T'schipken|
+C|51.05780|4.26557|Lotte's Hoeve-ijs|We-Su 14:00-18:00; PH 14:00-18:00
+C|51.05925|4.34600|Rustiek|
+C|51.05998|4.36199|Café Neptunus|
+C|51.06028|4.27987|Oscaaar|
+C|51.06039|4.36321|Arijeta|
+C|51.06066|4.36316|Canal|
+C|51.06101|4.36118|Taverne Den Hardy|
+C|51.06111|4.36111|Café Welcome Chez Biba|
+C|51.06163|4.35439|Palmke|
+C|51.06170|4.36130|Nieuwe Markt|
+C|51.06173|4.32725||
+C|51.06196|4.35291|Plan c|
+C|51.06549|4.35845|Erdem Algemene Voeding|Mo-Su 08:00-20:00; Th off; Fr 08:00-21:00
+C|51.06718|4.28498|Fortcafé De 'Batterie'|Mo,We,Th 12:00-23:00; Fr,Sa 11:00-01:00, Su 12:00-23:00
+C|51.06784|4.36428|Zeehaven|
+C|51.07465|4.28569|TC De Hasselt|
+C|51.07579|4.27953|AD Delhaize|Mo-Fr 08:30-19:30; Sa 08:30-18:30; PH off
+C|51.07626|4.27725|Zjateau Café|Sa-We 10:00-18:00; Tu 08:00-13:00; PH off
+C|51.07627|4.27678|Snack Grace|Mo,We,Fr 08:00-17:00; Th,Sa 07:00-13:30; PH off
+C|51.07759|4.33495|Familieheem|
+C|51.08065|4.36622|Sacchetti’s|
+C|51.08113|4.20176|De Zandstuiver|
+C|51.08276|4.38149|Museumcafé De Musette|
+C|51.08409|4.36588|Trattoria De Kaai|
+C|51.08424|4.22106|de Vier Armen|
+C|51.08552|4.36379|Bjornies|Mo-Su 13:00-22:00
+C|51.08605|4.36438|Goesting|
+C|51.08636|4.36591|Café Lipstick|Mo-Sa 11:00-00:00; Su 11:00-19:00
+C|51.08644|4.27282|De Hollander|
+C|51.08664|4.36749|Pastonella Taverna|
+C|51.08665|4.36951|'t Kelderke|Mo,Th, Fr 09:00+; Tu 09:00-19:00; We off; Sa,Su 10:00+
+C|51.08815|4.23386|'t Karhuis|Mar-Sep Su 12:00-17:00
+C|51.09094|4.39305|'t Katrientje|
+C|51.09721|4.26078|Chalet Mastbroek|
+F|51.00100|4.30836|Oude Begraafplaats Londerzeel|
+F|51.01370|4.33620|Begraafplaats Ramsdonk|
+F|51.01531|4.35595|Begraafplaats Kapelle-op-den-Bos|
+F|51.02173|4.25051|Begraafplaats Malderen|
+F|51.02261|4.22609|Begraafplaats|
+F|51.02285|4.22615||
+F|51.02700|4.29263|Begraafplaats Sint-Jozef|
+F|51.03299|4.36419|Begraafplaats Tisselt|
+F|51.04480|4.32767|Begraafplaats Breendonk|
+F|51.04668|4.26208|Begraafplaats Lippelo|
+F|51.05093|4.20192|Begraafplaats Sint-Amands|
+F|51.05625|4.37254|Begraafplaats Blaasveld|
+F|51.05652|4.20199||
+F|51.05830|4.34606|Begraafplaats Willebroek|
+F|51.05919|4.32946|Rijweg|
+F|51.06021|4.27605|Begraafplaats Liezele|
+F|51.07069|4.28578|Begraafplaats Puurs Fort|
+F|51.07092|4.25397|Begraafplaats Oppuurs|
+F|51.07198|4.30215|Begraafplaats Kalfort|
+F|51.07448|4.28451|Begraafplaats Puurs Kerkhofstraat|
+F|51.07896|4.39635|Begraafplaats Terhagen|
+F|51.07949|4.20230|Begraafplaats Branst|
+F|51.09212|4.30537||
+F|51.09291|4.22898|Begraafplaats Bornem|
+F|51.09306|4.32101|Begraafplaats Ruisbroek|
+F|51.09613|4.38286|Begraafplaats Boom|
+M|51.00355|4.30520|Sarens|
+M|51.00443|4.30107|ALDI|Mo-Sa 08:30-19:00
+M|51.00448|4.29721|Bio-Planet|Mo-Th,Sa 09:00-19:30; Fr 09:00-20:00
+M|51.00459|4.29921|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00; PH off
+M|51.01030|4.33235|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|51.01043|4.20545|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00; Su,PH off
+M|51.01220|4.36236||
+M|51.01402|4.20108|AD Delhaize|
+M|51.01420|4.34724|Carrefour Market|Mo 13:00-19:00; Tu-Fr 08:00-19:00; Sa 08:00-18:30; Su,PH 08:00-12:00
+M|51.02121|4.24693|Spar Malderen|
+M|51.02839|4.29574|Carrefour Express|
+M|51.03912|4.32566|Delhaize|
+M|51.04647|4.25549||
+M|51.04762|4.38152|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|51.04877|4.37483|Louis Delhaize Blaasveld|
+M|51.05072|4.20563|AD Delhaize|
+M|51.05341|4.35004|Spar|
+M|51.05605|4.36243|'t Schipke|
+M|51.05888|4.20747|ALDI|Mo-Sa 08:30-19:00
+M|51.05898|4.34829|Albert Heijn|Mo-Su 08:00-20:00
+M|51.05964|4.35319|Lidl|
+M|51.05984|4.35102||
+M|51.05984|4.36166|Nachtwinkel|
+M|51.05987|4.34945|Delhaize|
+M|51.06035|4.35054|ALDI|
+M|51.06140|4.36162|Carrefour Express|
+M|51.07460|4.29334|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|51.07483|4.28733|Comarkt|Mo 12:30-19:30; Tu-Sa 08:00-19:30; Su 08:00-12:30
+M|51.07566|4.27954|AD Delhaize|Mo-Fr 08:30-19:30; Sa 08:30-18:30; PH off
+M|51.07973|4.26733|'t Lekkerland zelfoogstboerderij|
+M|51.08550|4.36420|Nachtwinkel|
+M|51.08618|4.37048|Jumbo|Mo 13:00-20:00; Tu-Sa 08:00-20:00; Su 08:00-13:00
+M|51.08673|4.36854|Polska Chata|
+M|51.08717|4.37001|Myprice|Mo-Sa 09:00-20:00
+M|51.08940|4.22205|Voeding Hilde|
+M|51.09224|4.23036|Colruyt|Mo-Sa 08:00-20:00; Fr 08:00-21:00; PH off
+M|51.09290|4.23050|Carrefour Market|Su 08:30-17:00; Sa 08:30-18:30; Mo,We-Fr 08:30-19:30; Tu off
+M|51.09474|4.37252|Carrefour Express|Mo-Fr 07:00-20:00; Su, PH 08:00-20:00; Sa off
+M|51.09526|4.36741|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00; PH off
+M|51.09529|4.23567|Bornemse Super Markt|
+M|51.09569|4.38049|ALDI|Mo-Sa 08:30-19:00
+M|51.09732|4.23559|BioShop Bornem|Mo-We,Fr 08:30-18:00; Sa 08:30-17:00
+M|51.09857|4.23504|Aldi|Mo-Sa 08:30-19:00
+T|51.06024|4.39300||
+T|51.07822|4.39414||May-Sep Sa,Su 14:00-17:00
+T|51.08782|4.38189||
+T|51.09215|4.23769||
+T|51.09878|4.23218||
+W|51.00333|4.30851||
+W|51.01526|4.20258||24/7
+W|51.02718|4.21866|Drinkfontein|
+W|51.05667|4.20105||
+W|51.06048|4.39342||
+W|51.07475|4.28426||
+W|51.08261|4.38173||
+W|51.08960|4.37192||
+W|51.09214|4.23798||
+W|51.09959|4.23590||
+W|51.09971|4.36383||

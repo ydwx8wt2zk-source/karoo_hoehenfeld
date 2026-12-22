@@ -1,0 +1,34 @@
+B|52.69124|5.24691|Bakkerij Botman|Mo-Fr 08:00-18:00; Sa 08:00-16:00
+B|52.69350|5.21401|Bakkerij Gerard Besseling|
+B|52.69676|5.23430|Bakkerij 't Broodhuys|Mo-Fr 08:30-18:00; Sa 08:00-17:00
+B|52.69760|5.23458|Bakker Koning|Mo-We,Fr 08:30-18:00; Th 08:30-21:00; Sa 08:30-17:00
+C|52.65081|5.22197|Rustpunt Hoeve de Weed|
+C|52.69603|5.23436|IJssalon Vivaldi Bovenkarspel|Mo-Su 12:00-21:30
+C|52.69645|5.25265|Flora Bar|Tu-Th,Su 15:00-01:00; Fr-Sa 15:00-02:00
+C|52.69960|5.29060|Rijksmagazijn Enkhuizen|Fr 15:00-18:00+; Sa 11:00-18:00+
+F|52.66805|5.21421||
+F|52.69629|5.25159|Algemene Begraafplaats Broekerhaven|
+F|52.69701|5.21868|Algemene Begraafplaats Rustoord|
+F|52.69731|5.20507||
+F|52.69769|5.20126||
+F|52.69855|5.22276|RK begraafplaats St. Johannes de Doper|
+F|52.69869|5.22294||
+F|52.69977|5.24881|RK begraafplaats Sint Martinus|
+M|52.66523|5.20017|OK Shop|Mo-Fr 07:00-21:00; Sa 07:00-20:00; Su 10:00-18:00
+M|52.68814|5.24318|OK Shop|Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 08:00-21:00
+M|52.68999|5.23915|Lidl|Mo-Sa 08:00-20:00; Su 10:00-18:00
+M|52.69056|5.22781|DekaMarkt|Mo-We 07:30-20:00; Th-Sa 07:30-21:00; Su 09:00-19:00
+M|52.69148|5.24690|Babylon Halal Market|Mo 12:00-18:00; Tu-Fr 09:00-18:00; Sa 09:00-17:00
+M|52.69608|5.27208||
+M|52.69668|5.23356|ALDI|Mo-Sa 08:00-20:00; Su 10:00-18:00
+M|52.69691|5.23531|Malinka Mini Market Bovenkarspel|Mo-We,Fr 09:00-18:00; Th 09:00-20:00; Sa 09:00-17:00
+M|52.69733|5.20690|DekaMarkt|Mo-Sa 08:00-20:00
+M|52.69799|5.23423|Albert Heijn|Mo-Sa 07:00-20:00; Su 08:00-20:00
+T|52.65081|5.22190||
+T|52.69974|5.29017||
+T|52.69975|5.28885||
+W|52.65079|5.22194||
+W|52.69526|5.23569||
+W|52.69612|5.23465||
+W|52.69633|5.25181||
+W|52.69979|5.28852||

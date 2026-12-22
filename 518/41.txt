@@ -1,0 +1,117 @@
+B|51.80164|8.20547|Bäckerei & Cafe Teeke|
+B|51.80373|8.37800|Bäckerei Liening|Mo-Fr 06:00-19:00; Sa 06:00-14:00; Su 08:00-11:00
+B|51.82545|8.27994||
+B|51.83213|8.35968|Gerds Backstube|Mo-Fr 05:30-14:00; Sa-Su 06:00-12:00
+B|51.83324|8.30469|Sudbrock|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:30-11:00
+B|51.83374|8.32900|die bäckerei|Mo-Fr 06:00-18:00; Sa 06:00-12:30; Su 07:00-12:00
+B|51.83420|8.31024|Reker|Mo-Fr 07:00-18:30; Sa 07:00-13:00
+B|51.84114|8.31918|Reker|Mo-Fr 06:00-18:00; Sa 06:00-12:30; Su 08:00-11:00
+B|51.84184|8.29510|Hosselmann|
+B|51.84454|8.31162|Vitalbäcker Reker|Mo-Fr 07:00-18:00; Sa 07:00-13:00
+B|51.84857|8.32295|Birkholz|Mo-Fr 06:00-18:00; Sa 06:00-14:00; Su 08:00-16:00
+B|51.85222|8.27968|Bäckerei Reker|Mo-Fr 07:00-13:00, Sa 07:00-12:30
+B|51.85390|8.28960|Reker|Mo-Fr 07:00-18:30; Sa 07:00-13:30
+B|51.85440|8.28966|Zweittag Backoutlet|
+B|51.85816|8.28157|Bäckerei Reker|Mo-Fr 05:30-18:30; Sa 05:30-13:00; Su 08:00-17:00
+B|51.88031|8.23504|Hosselmann|
+B|51.88109|8.39249|Gerd|Mo-Sa 07:00-20:00; Su 08:00-11:00
+B|51.88171|8.23477|Westarp|
+B|51.88221|8.23967|Gerds Backstube|
+B|51.88352|8.37580|Thiesbrummel|Mo-Fr 06:00-18:00; Sa 06:00-12:00; Su 08:00-11:00
+B|51.88631|8.24732|Klosterbäckerei Möllenbrock|
+B|51.88952|8.35960|Reker|Mo-Sa 08:00-20:00
+B|51.89234|8.38282|Liening|Mo-Fr 06:00-18:30; Sa 06:00-13:30; Su 07:00-11:00
+B|51.89412|8.38238|Birkholz Back-Café|Mo-Fr 06:00-18:00; Sa 06:00-14:00; Su 08:00-16:00
+B|51.89629|8.36965|Birkholz|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 08:00-17:00
+B|51.89868|8.37758|Middelberg|Mo-Fr 05:30-17:00; Sa 06:00-13:00; Su 08:00-11:00
+C|51.80160|8.20457|Terholsen|Mo-Tu, Th-Fr 06:30-12:00, 14:00-17:30; Sa 06:30-12:00; Su 07:00-12:00, 13:00-17:00
+C|51.80175|8.20576|Heinrichs|
+C|51.81339|8.21266|Pflaumenhof Stemich|
+C|51.82055|8.23016|Kulturcafé|
+C|51.83274|8.31060|Bäckerei Vorbohle GmbH Co. KG|Mo-Fr 06:30-18:30; Sa 06:00-13:00; Su 08:00-11:00
+C|51.83278|8.33013|Cafeteria Sankt Vinzenz|Mo-Fr 10:00-12:00, 14:00-18:00; Sa, Su 14:00-18:00
+C|51.83329|8.31038|Eiscafe Garda|
+C|51.83345|8.31039|Wiedenbrücker Kaffeekontor|Su, Mo off; Tu-Th 10:00-13:30, 15:30-18:00; Fr 10:00-18:00; Sa 10:00-15:00
+C|51.83355|8.30934|karli|Tu-Fr 09:00-17:00; Sa 09:00-14:00; Su 10:00-14:00
+C|51.83377|8.31118|Ellis Eiscafe|
+C|51.83444|8.31065|Lamäng Brasserie|Mo-Su, PH 09:30-24:00
+C|51.83477|8.31096|Cup&Cino|Mo-Th 09:00-23:00;Fr 09:00-24:00;Sa 00:00-01:00, 09:00-24:00;Su,PH 00:00-01:00,10:00-22:00
+C|51.83525|8.30978|Eiscafé La Luna|Mo-Su 10:00-22:00
+C|51.83597|8.31132|Himmelreich|
+C|51.83612|8.30744|Seecafe - Restaurant|We-Su 09:00-18:00
+C|51.83612|8.31100|Bistro Relax|
+C|51.83894|8.25236|Bühlmeyers Landcafé|
+C|51.84918|8.29198|Bäckerei Birkholz|
+C|51.85146|8.29523|Café in der Schlossmühle|Th-Su 09:00-sunset
+C|51.85368|8.29146|Eiscafe Venezia|Mo,Tu,Th,Fr 10:00-21:00; We,Sa 09:00-21:00; Su,PH 11:00-21:00
+C|51.85387|8.28978|San Remo|
+C|51.85436|8.28874|EisCafe Corazza|
+C|51.85594|8.30578|Nordgerling|
+C|51.85682|8.28654|La Stazione|Mo-Th 06:00-22:00; Fr,Sa 06:00-24:00; Su 07:30-22:00
+C|51.86521|8.37064|Coffee Fellows|
+C|51.86626|8.36867|Coffee Fellows|
+C|51.88173|8.24059|Eiscafe Ti Amo|
+C|51.88298|8.23931|Eiscafe am Denkmal|
+C|51.88436|8.24553|Großkopff|
+C|51.88458|8.23437|St. Josef Café|Mo-Su 11:00-17:00
+C|51.89006|8.37519|Eiscafe Pizzeria Salerno|Mo-Su 11:00-20:00
+C|51.89632|8.35383|Cafe 14|
+C|51.89634|8.37912|Filo di Gelato|
+C|51.89637|8.35017|Café malZeit|Mo-Fr 11:45-15:00; Sa 11:45-14:00; Su 11:45-17:00
+C|51.89780|8.39339|Palmenhaus-Café|Mo-Su 12:00-17:30; Oct 31-Mar 31 off
+C|51.89807|8.37795|Geschmackssache|Mo,We-Sa 10:00-19:00; Su,PH 11:00-19:00; Tu off
+F|51.80053|8.37702||
+F|51.80058|8.21113||
+F|51.82699|8.27484||
+F|51.82832|8.31671||
+F|51.84121|8.30627|Kommunalfriedhof|
+F|51.84973|8.28384|Evangelischer Friedhof Rheda|
+F|51.85989|8.29321||
+F|51.86283|8.28026|Jüdischer Friedhof|
+F|51.88603|8.24966||
+F|51.88769|8.24937||
+F|51.88933|8.25582|Herzebrocker Begräbniswald|
+F|51.89870|8.36790|Neuer Friedhof|
+F|51.89880|8.34709|Klinikfriedhof|
+F|51.89917|8.36485|Friedhof an der Bultmannstraße|
+M|51.80369|8.37813|Frischmarkt Bokel|Mo-Fr 06:00-19:00; Sa 06:00-14:00
+M|51.82318|8.31366|K+K|Mo-Sa 07:00-21:00
+M|51.83335|8.31011|Reformhaus Schmerling|
+M|51.83358|8.31178|Kate & Herr Henke|
+M|51.83622|8.30188|EDEKA Schenke|Mo-Sa 08:00-21:00
+M|51.83708|8.30144|Aldi|Mo-Sa 08:00-21:00
+M|51.83733|8.32366|nah&frisch Markt Hermes|Mo-Fr 07:00-19:00; Sa 07:00-14:00
+M|51.84106|8.31911|Magdalenka - Polnische Spezialitäten|We-Fr 09:30-19:00; Sa 09:00-18:00
+M|51.84167|8.29567|HIT|Mo-Sa 08:00-22:00
+M|51.84180|8.31875|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.84284|8.31738|Lidl|Mo-Sa 07:00-21:00
+M|51.84472|8.32031|Combi|Mo-Sa 07:00-21:00
+M|51.84615|8.32152|denn's Biomarkt|Mo-Sa 08:00-20:00
+M|51.84619|8.29533|Ünlü Market|
+M|51.85279|8.28715|Kaufland|Mo-Sa 07:00-22:00
+M|51.85427|8.29894|Orlen|Mo-Fr 06:00-22:00; Sa 07:00-22:00; Su 08:00-22:00
+M|51.85618|8.30641|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.85761|8.28389|Polonia Market|
+M|51.85869|8.28194|Aldi Nord|Mo-Sa 07:00-21:00
+M|51.86022|8.27396|K+K-Markt|Mo-Fr 08:00-24:00; Sa 08:00-22:00
+M|51.88021|8.23557|K+K|Mo-Sa 07:00-21:00
+M|51.88060|8.23827|Aldi|Mo-Sa 07:00-20:00
+M|51.88097|8.39253|Combi|Mo-Sa 07:00-21:00
+M|51.88207|8.24091|Rewe|Mo-Sa 07:00-21:00
+M|51.88817|8.35707|Aldi|Mo-Sa 07:00-20:00
+M|51.88940|8.35961|Marktkauf|Mo-Sa 07:00-22:00
+M|51.88955|8.37751|Edeka Oktai Oglu|Mo-Sa 07:30-21:00
+M|51.89334|8.38146|Lidl|Mo-Sa 07:00-21:00
+M|51.89359|8.36341|Schenke|Mo-Sa 08:00-21:00
+M|51.89648|8.37903|Polnische Spzialitäten Niko|
+T|51.83118|8.21850||
+T|51.83293|8.33012||
+T|51.83567|8.31075||
+T|51.84378|8.29880||
+T|51.84485|8.30283||
+T|51.84559|8.29876||
+T|51.85684|8.28640||
+T|51.86527|8.37068||
+T|51.86634|8.36894||
+T|51.86665|8.37116||
+T|51.88099|8.24103|Öffentliche Toilette|

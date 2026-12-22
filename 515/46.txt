@@ -1,0 +1,24 @@
+B|51.50419|9.39060|Amthor's Snackeria|
+B|51.56900|9.24035|Amthor|Mo-Fr 06:30-18:00, Sa 06:30-13:00; Su,PH 07:30-11:30
+B|51.57476|9.24385|Goeken backen|Mo-Fr 07:00-19:00; Sa 07:00-19:00; Su,PH 07:30-16:00
+C|51.56970|9.24053|Eiscafé|
+F|51.50655|9.32168|Friedhof Ostheim|
+F|51.50978|9.23990|Jüdischer Friedhof Daseburg|
+F|51.51278|9.22561||
+F|51.52355|9.24301||
+F|51.52747|9.31968|Friedhof Lamerden|
+F|51.53671|9.27669||
+F|51.53885|9.36500|Friedhof|
+F|51.54200|9.20360||
+F|51.54337|9.39975|Friedhof Hümme|
+F|51.54459|9.35963|Friedhof Eberschütz|
+F|51.55510|9.38203|Friedhof Sielen|
+F|51.55914|9.32086||
+F|51.56798|9.23674||
+F|51.57148|9.24214|Friedhof Borgentreich|
+F|51.57430|9.31314||
+F|51.58466|9.33782||
+M|51.57224|9.23608|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.57402|9.30747|Ihr Kaufmann|
+M|51.57466|9.24431|Rewe|Mo-Sa 07:00-21:00
+M|51.57529|9.24303|Aldi|Mo-Sa 07:00-20:00

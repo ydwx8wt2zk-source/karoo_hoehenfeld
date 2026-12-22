@@ -1,0 +1,40 @@
+B|49.20018|10.17378|BrotHaus|
+B|49.21500|10.07294||
+B|49.24739|10.02774|Schrozberger Bäckerei|
+B|49.27867|10.08636|Schmidt|
+C|49.24744|10.02768||
+C|49.25234|10.02506|Burkard|Tu-Fr 06:00-18:30; Sa 06:00-13:30; Su 08:00-17:00
+C|49.25848|10.15609||
+C|49.25861|10.15705|D&N Imbis und Bar|
+C|49.29632|10.03447|Dela90 Hohenloher Laden|Mo-Fr 06:30 - 18:30; Sa 07:00 - 13:00
+F|49.20132|10.17222||
+F|49.20633|10.06265|Friedhof Wallhausen|
+F|49.21075|10.06501||
+F|49.21555|10.09515|Friedhof Hengstfeld|
+F|49.21602|10.00626|Friedhof Gaggstatt|
+F|49.23137|10.06229||
+F|49.23156|10.06228||
+F|49.23235|10.12803||
+F|49.23254|10.11671|Friedhof Michelbach an der Lücke|
+F|49.24373|10.10604|Jüdischer Friedhof Michelbach an der Lücke|
+F|49.25201|10.02742|Friedhof Rot am See|
+F|49.25319|10.04144||
+F|49.25789|10.15747||
+F|49.25858|10.10308|Friedhof Reubach|
+F|49.26722|10.06759|Friedhof Hilgartshausen|
+F|49.26785|10.18870||
+F|49.27606|10.03084||
+F|49.27663|10.14269|Friedhof Kleinansbach|
+F|49.27828|10.09031|Friedhof Brettheim|
+F|49.29599|10.11790|Friedhof Hausen am Bach|
+F|49.29700|10.03819||
+F|49.29730|10.04022|Friedhof Wiesenbach|
+M|49.20011|10.17362|diska|Mo-Sa 07:00-20:00
+M|49.21506|10.07334|Edeka|
+M|49.23492|10.11782|s'Michelbacher Lädle|Mo 06:30-13:00; Tu,We 06:30-18:00; Th,Fr 06:30-20:00; Sa 07:00-13:00; PH off
+M|49.24695|10.03013|Lidl|Mo-Sa 07:00-21:00
+M|49.24781|10.02831|Edeka|Mo-Sa 07:00-20:00
+M|49.25854|10.15609|Dorfladen|Mo-Fr 06:30-18:00, Sa 06:30-12:00
+M|49.28013|10.08440|Edeka|
+T|49.20423|10.19831||
+T|49.21096|10.17754||

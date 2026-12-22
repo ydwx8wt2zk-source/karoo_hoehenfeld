@@ -1,0 +1,64 @@
+B|51.04067|9.39868|Bäckerei Meyer|
+B|51.04712|9.28073|Viehmeier|
+B|51.04855|9.27573||
+B|51.06378|9.21912|backSTOP Kerstenhausen|Mo-Sa 05:00-18:00, Su 07:30-18:00
+B|51.06781|9.37928|Frischkorns Wecke & Worscht|Mo-Tu,Th-Sa 06:30-13:00
+C|51.00835|9.20028|Bäcker Müller|Mo-Sa 07:00-19:00
+C|51.02512|9.26231|Gartencafé|Su 14:00-18:00
+C|51.04395|9.29485|Café Pause|Su 14:00-17:00
+C|51.04716|9.27989|Gelateria Bella Vista|
+C|51.04746|9.27948|Eis Michele Ital. Feinkost|
+C|51.07075|9.39660|Gänsemarkt|Th,Fr 09:00-18:00; Sa 07:30-17:00; Su 14:00-17:00
+F|51.00489|9.36789|Friedhof Lützelwig|
+F|51.00622|9.22493|Friedhof Zimmersrode|
+F|51.01062|9.26027||
+F|51.01208|9.25944|Friedhof Haarhausen|
+F|51.01219|9.20148|Friedhof Bischhausen|
+F|51.01596|9.29749|Friedhof Stolzenbach|
+F|51.02378|9.36334|Friedhof Caßdorf|
+F|51.02453|9.25558|Friedhof Nassenerfurth|
+F|51.02501|9.31877|Friedhof Pfaffenhausen|
+F|51.02643|9.32561|Friedhof Freudenthal|
+F|51.02919|9.22067|Friedhof Römersberg|
+F|51.03359|9.35366|Friedhof Roppershain|
+F|51.03612|9.25072|Friedhof Trockenerfurth|
+F|51.04115|9.35022||
+F|51.04275|9.29303|Neuer Friedhof|
+F|51.04417|9.37092|Friedhof Mühlhausen|
+F|51.04534|9.28725|Alter Friedhof|
+F|51.04807|9.28485||
+F|51.05084|9.39757|Friedhof Mardorf|
+F|51.05544|9.32082|Friedhof Singlis|
+F|51.05804|9.37438|Friedhof Berge|
+F|51.05812|9.24568|Friedhof Arnsbach|
+F|51.06432|9.34548|Friedhof Lendorf|
+F|51.06662|9.21475|Friedhof Kerstenhausen|
+F|51.06684|9.28973||
+F|51.06688|9.38078||
+F|51.06898|9.28605|Friedhof Gombeth|
+F|51.07311|9.39875|Friedhof|
+F|51.07399|9.24610|Friedhof Kleinenglis|
+F|51.07542|9.39965|Jüdische Friedhof Falkenberg|
+F|51.07617|9.27643|Friedhof Großenenglis|
+F|51.07743|9.27601|Friedhof Großenenglis|
+F|51.08027|9.37669||
+F|51.08264|9.33212||
+F|51.09239|9.30233||
+F|51.09289|9.34770||
+F|51.09698|9.38293||
+M|51.00588|9.22980|Nahkauf Theis|
+M|51.00814|9.20020|Rewe|Mo-Sa 07:00-21:00
+M|51.03317|9.39996|REWE|Mo-Sa 07:00-22:00
+M|51.03344|9.39937|ALDI Nord|
+M|51.04332|9.37454|Biohof Groß|Fr 09:00-18:30; Sa 09:00-13:00; Mo-Th 10:00-13:00,15:00-18:30
+M|51.04562|9.27905|Aldi|Mo-Sa 07:00-20:00
+M|51.04694|9.27968|EDEKA|Mo-Sa 08:00-20:00
+M|51.04866|9.27555|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH,Su off
+M|51.05033|9.27578|Lidl|Mo-Sa 08:00-21:00; Su off
+M|51.07077|9.39653|Der Gänsemarkt|Th,Fr 09:00-18:30; Sa 07:30-17:00; Su 14:00-17:00
+M|51.07200|9.25506|Bedo's Markt|
+T|51.02484|9.26251||
+T|51.04687|9.27992|öffentliche Toilette|
+T|51.06616|9.24529||
+T|51.09315|9.38841||
+W|51.03584|9.25078|Friedhof Borken|

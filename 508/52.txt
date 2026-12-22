@@ -1,0 +1,71 @@
+B|50.82412|10.44268|Bäckerei Kaiser|
+B|50.82413|10.44027|Wolfram's Backstube|Mo 06:00-13:00; Tu-Fr 06:00-18:00; Sa 06:00-11:00
+B|50.83456|10.58622|Bäckerei & Konditorei Protzmann|Tu-Fr 06:30-18:00; Sa 06:30-12:00; Su 14:00-18:00
+B|50.85727|10.57477|Reinke|Tu-Fr 07:00-16:00; Sa 07:00-11:00
+B|50.85759|10.56654|Bäckerei Reinke|Tu-Fr 05:30-18:00; Sa 05:30-12:00; Mo,Su,PH off
+B|50.85772|10.57059|Bäckerei & Konditorei Miehlke|Mo-Fr 07:00-18:30; Sa 07:00-13:00
+B|50.85981|10.57616|Backhaus Nahrstedt|Mo-Sa 07:00-20:00; Su,PH off
+B|50.87595|10.51573|Die Teigmacher - Ditter's|Mo-Su 07:00-18:00
+B|50.87871|10.49892|Backhaus Nahrstedt|
+B|50.87948|10.58491|Eberhardt|
+B|50.89775|10.55490|Matthias Miehlke|
+B|50.89829|10.55976|Bäckerei Triebel|Mo-Fr 06:00-19:00; Sa 06:00-18:00
+C|50.80689|10.40761|Café "Ober der Eller"|Sa-Su 14:00-17:00; PH 14:00-17:00
+C|50.82487|10.44226||
+C|50.83136|10.58780|Tannhäuser Bistro|
+C|50.83456|10.58628|Kaffee Protzmann|
+C|50.85477|10.55903|Cafe kleine Welt|
+C|50.85677|10.56626|Kur- und Lesecafé|Mo-Sa 11:00+; Su,PH 12:00+
+C|50.85737|10.56567|Stadtcafé Friedrichroda|We-Su 12:30-17:00; Mo,Tu off
+C|50.85793|10.56010|Café Hess|We-Su,PH 12:00-18:00
+C|50.85806|10.56471|Erfurter Softeis|
+C|50.87436|10.51512|Café Lesehalle|Mo off; Tu-Su 13:00-18:00
+C|50.87582|10.51642|Café Eiszeit|Mo 12:00-18:00; Tu off; We-Su 12:00-18:00
+C|50.87630|10.51626|Caféhaus Spiegler|Mo-Sa 07:00-18:00; Su, PH 07:30-10:00, 13:00-18:00
+C|50.87837|10.51527|Eistüte am Brühl|Jul-Sep Tu,We,Fr,Sa,Su 14:00-18:00
+C|50.89738|10.55569|Café Sisters|
+F|50.80424|10.41277|Friedhof Laudenbach|
+F|50.82656|10.44624||
+F|50.83663|10.59139|Friedhof Finsterbergen|
+F|50.86445|10.57399|Friedhof Friedrichroda|
+F|50.87791|10.51077|Friedhof Bad Tabarz|
+F|50.87999|10.49514|Friedhof Cabarz|
+F|50.88246|10.58139||
+F|50.88296|10.58070|Waldfriedhof|
+F|50.88347|10.48010|Gemeindefriedhof|
+F|50.88441|10.45554|Familienfriedhof v. Wangenheim|
+F|50.89086|10.46259|Gemeindefriedhof|
+F|50.89967|10.55164|Friedhof Waltershausen|
+M|50.82437|10.45093|EDEKA Ansorg|Mo-Sa 08:00-20:00
+M|50.83483|10.58994|Dorfladen Finsterbergen|Mo-Fr 08:00-18:00; Sa 08:00-12:00
+M|50.85680|10.56757|Fräulein Frisch|Mo-Fr 08:00-17:00; Sa 09:00-12:00
+M|50.85773|10.57073|Nahkauf Gwosdz|Mo-Sa 07:00-20:00; Su,PH off
+M|50.85960|10.57622|Edeka|Mo-Sa 07:00-20:00; Su,PH off
+M|50.86066|10.57682|Lidl|Mo-Sa 07:00-20:00
+M|50.86127|10.57350|NORMA|Mo-Sa 07:00-20:00; Su,PH off
+M|50.87524|10.51700|Nahkauf|Mo-Fr 06:00-22:00; Sa 06:00-20:00
+M|50.87880|10.49929|NORMA|Mo-Sa 07:00-20:00
+M|50.88195|10.51335|Netto Marken-Discount|Mo-Fr 07:00-21:00; Sa 07:00-20:00
+M|50.88217|10.50003||
+M|50.88891|10.57041|Nahkauf|Mo-Sa 07:00-20:00
+M|50.89271|10.56792|tegut|Mo-Fr 07:00-21:00; Sa 07:00-20:00
+M|50.89440|10.56868|REWE|Mo-Fr 06:00-22:00, Sa 06:00-20:00; PH off
+M|50.89840|10.55978|Netto Marken-Discount|Mo-Fr 07:00-21:00; Sa 07:00-20:00
+M|50.89999|10.56372|Aldi|Mo-Fr 07:00-21:00; Sa 07:00-20:00; PH off
+T|50.83788|10.59254||
+T|50.84432|10.48043||
+T|50.85803|10.56578||Mo-Su,PH 08:00-18:00
+T|50.85806|10.55993||Mo-Su,PH 08:00-18:00
+T|50.87558|10.51729||
+T|50.87918|10.50195||
+T|50.88319|10.49680||
+T|50.88882|10.57846||
+T|50.89485|10.40394||
+T|50.89787|10.55693||
+T|50.89855|10.55204||
+W|50.85747|10.56588|Trinkpavillon Markt|
+W|50.85863|10.55951|Ludowingerquelle|
+W|50.85990|10.56333|Trinkpavillon Klosterberg|
+W|50.86435|10.50775||
+W|50.86773|10.51039||
+W|50.87487|10.51396||

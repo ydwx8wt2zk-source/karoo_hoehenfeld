@@ -1,0 +1,57 @@
+B|52.11513|9.69431|Bäckerei Freimann|Tu-Fr 05:30-13:00; Sa 05:30-12:00
+B|52.12014|9.73617|Bäckerei Grube|Mo-Fr 06:00-12:30; Sa 06:00-12:00; Su 07:00-11:00
+B|52.12114|9.72576|Landbäckerei Grube|Mo-Sa 07:00-20:00
+B|52.15178|9.79388|Biels Backhaus|Mo-Fr 08:00-18:00, Sa 06:00-17:00, Su 07:30-17:00
+B|52.15539|9.78886|Landbäckerei Grube|Mo-Sa 07:00-19:00
+B|52.16075|9.78284|Bäckerei Engelke|Mo-Fr 05:30-17:00; Sa 06:00-13:00; Su 08:00-11:00
+B|52.17111|9.65709|Calenberger Backstube|
+B|52.17142|9.66026|Bernhardt|Mo-Fr 06:00-18:00; Sa 06:00-13:00, Su 08:00-11:00
+B|52.17240|9.67295|Biel's Backhaus|Mo-Sa 07:00-19:00; Su off
+B|52.19646|9.78037|Calenberger Backstube|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 08:00-11:00
+C|52.10984|9.62398|Antikcafé Zauberquell|
+C|52.11994|9.73645|Café & Bistro Lieblingsplatz|09:00-18:00; Mo off
+C|52.12119|9.73616|Eiscafe Dante|Mo-Su 10:00-20:00
+C|52.14299|9.65665|Café am Waldkater|Mo off; Tu-Fr 14:00-20:00; Sa-Su 11:00-21:00
+C|52.16146|9.78285|Eiscafé Mauro|Mo-Su 10:30-21:00
+C|52.19562|9.78014|Café Eis Blume|Mo-Su 14:00-18:00
+F|52.10970|9.79113||
+F|52.11152|9.62617||
+F|52.11288|9.69419||
+F|52.11528|9.73427|Friedhof Elze|
+F|52.11531|9.73291||
+F|52.14049|9.72351|Friedhof Sorsum|
+F|52.14054|9.66242||
+F|52.14223|9.77728||
+F|52.14787|9.77080|Katholischer Friedhof Burgstemmen|
+F|52.15058|9.79673||
+F|52.15198|9.74450||
+F|52.15750|9.77579|Friedhof Nordstemmen|
+F|52.16090|9.67419||
+F|52.16155|9.77924||
+F|52.16447|9.71181||
+F|52.16845|9.66216|Friedhof Eldagsen|
+F|52.17202|9.65522|Jüdischer Friedhof|
+F|52.18048|9.72936||
+F|52.19127|9.78037|Neuer Friedhof|
+F|52.19615|9.78340||
+M|52.11002|9.62421|Neujahr's Lädchen|We 06:30-12:00,15:00-18:00; Th 06:30-12:00; Fr 06:30-12:00,15:00-18:00; Sa 07:00-12:00; Su-Tu off
+M|52.11524|9.72735|Aldi|Mo-Sa 07:00-20:00
+M|52.11525|9.72863|Wiglo Wunderland|Mo-Fr 09:00-19:00, Sa 09:00-18:00
+M|52.11625|9.72690|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|52.11947|9.73505|Edeka Durasin|Mo-Sa 07:00-20:00; PH off
+M|52.12128|9.72560|REWE|Mo-Sa 07:00-22:00
+M|52.13033|9.74324|Dorfladenbox Elze|24/7
+M|52.15527|9.78875|REWE|Mo-Sa 07:00-21:00
+M|52.15548|9.79002|Aldi|Mo-Sa 07:00-21:00
+M|52.16108|9.78255|Lidl|Mo-Sa 07:00-20:00
+M|52.16376|9.78700|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.17087|9.65677|nah & gut|Mo-Sa 07:00-20:00
+M|52.17181|9.66288|Raiffeisen Markt|
+M|52.17217|9.67286|REWE|Mo-Sa 07:00-21:00
+M|52.19655|9.78065|nah & gut Ossowski|Mo-Sa 07:00-20:00
+T|52.10804|9.78670|Toiletten i. d. Wanderschutzhütte|
+T|52.11922|9.73637||Mo-Sa 08:00-19:00; PH off
+T|52.18392|9.60475||
+T|52.18886|9.60461||
+W|52.11928|9.73601||
+W|52.16005|9.78336||

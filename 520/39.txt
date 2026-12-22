@@ -1,0 +1,24 @@
+B|52.03488|7.83960|Hosselmann|Mo-Sa 07:00-19:00; Su 08:00-11:00
+B|52.03620|7.84043|Bäckerei Kiepenkerl|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su 07:30-17:00
+B|52.03760|7.85225|Middelberg|
+B|52.03881|7.84216|Bäckerei Wolke|Mo-Sa 06:30-19:00; Su off
+B|52.07514|7.93181|Bäckerei Wolke|Mo-Sa 05:30-12:00, Tu-Fr 14:00-18:00, Su 08:30-10:30
+C|52.01529|7.91945|Cafè Bever Tenne|Su 11:00-18:00
+C|52.03607|7.83666|Kunst Café OR|Tu-Fr 13:00-18:00; Sa,Su 10:00-18:00
+C|52.03673|7.83934|Dario's Eiscafé|
+C|52.04029|7.90145|Habichtshof|Fr-Su 12:00-20:00
+F|52.02794|7.96712|Friedhof Kloster Vinnenberg|
+F|52.03478|7.82942||
+F|52.07379|7.93293|Friedhof Schwege|
+F|52.08413|7.99865|Friedhof an der Windmühle|
+F|52.08638|7.99505|Neuer Friedhof|
+M|52.03489|7.83968|K+K|Mo-Sa 08:00-22:00; Su off
+M|52.03602|7.83629|Ostro Lebensmittel|Mo-Fr 09:00-19:00; Sa 09:00-16:00; Su off
+M|52.03722|7.85244|Aldi|Mo-Sa 07:00-20:00
+M|52.03875|7.84169|Edeka Haveresch|Mo-Sa 08:00-20:00; Su off
+M|52.04072|7.84155|Netto Marken-Discount|
+M|52.04331|7.84867|Penny Markt|Mo-Sa 07:00-22:00
+M|52.07967|7.99981|Combi|Mo-Sa 07:00-21:00
+T|52.03415|7.82895||
+W|52.03593|7.83909||
+W|52.07499|7.93735||

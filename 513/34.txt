@@ -1,0 +1,137 @@
+B|51.31097|6.83214|Harry Brot GmbH|
+B|51.32500|6.94422|Bäckerei Schneider|Mo-Sa 07:00-20:00; PH off
+B|51.32552|6.96849|Backbord|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su off
+B|51.32609|6.97003|Bäckerei Bolten|Mo-Fr 06:00-17:00; Sa 06:00-14:00; Su 07:00-14:00
+B|51.32624|6.96990|Döbbe|Mo-Fr 06:30-18:00; Sa 06:00-15:00; Su 07:00-14:00
+B|51.32639|6.97065|Backtrend|Mo-Fr 06:00-18:30; Sa 06:00-14:00; Su,PH 07:00-14:00
+B|51.32893|6.99367|Hosselmann|
+B|51.33356|6.83135|Behmer|Mo-Fr 06:00-18:30; Sa 06:00-14:00; Su 08:00-17:00
+B|51.33544|6.83352|Ihr Bäcker Schüren|
+B|51.33579|6.84710|Bäckerei Benter|
+B|51.35805|6.93261|Büsch|Mo-Fr 06:00-18:00; Sa 06:00-15:00; Su 07:00-12:00
+B|51.35944|6.86449|Kamps|
+B|51.36121|6.94652|Malzers|Mo-Sa 07:00-21:00; Su 07:30-12:00
+B|51.36220|6.94770|Familien Bäckerei Woop|Mo-Sa 05:00-18:00, Su 07:00-16:00
+B|51.36245|6.94046|Bäcker Peter|Mo-Sa 07:00-20:00
+B|51.36317|6.93778|Bäcker Peter|Mo-Fr 07:00-18:00; Sa 07:00-15:00; Su 08:00-11:00
+B|51.36493|6.86276|Hemmerle|Mo-Fr 05:30-18:00; Sa 05:30-13:00; Su 07:30-13:00; PH off
+B|51.36520|6.94314|Naschtisch|
+B|51.36977|6.93569|Horsthemke|Mo-Sa 06:00-18:00; Su 07:00-17:00
+B|51.37502|6.95077|Kamps|Mo-Fr 07:00-18:00; Sa 07:00-13:00; Su 08:00-11:00
+B|51.38164|6.98292|Bäcker Peter|Mo-Fr 07:00-18:30; Sa 07:00-13:00; PH off
+B|51.39197|6.81190|Alte Dorfbäckerei|Mo-Fr 06:00-18:00; Sa 06:00-13:00; PH,Su 07:00-17:00
+B|51.39636|6.86787|Horsthemke|
+B|51.39723|6.80162|Büsch|
+B|51.39874|6.87608|Döbbe|Mo-Fr 05:30-18:00; Sa 05:30-14:00; PH Su 07:00-13:00
+C|51.30098|6.86182|Sofra&Co|
+C|51.30538|6.81493|Sackerhof-Café|
+C|51.30949|6.82493|Eiscafé Messapico|Mo-Su 11:00-22:00
+C|51.31290|6.82101|Bäckerei Cafe Droste|
+C|51.32470|6.81474|Pony Ranch|
+C|51.32577|6.96762|Café am Kirchplatz|
+C|51.32580|6.89155|Segafredo|
+C|51.32583|6.96718|EisCafé Vavian|Mo-Su,PH 10:00-21:00
+C|51.32709|6.97126||
+C|51.32760|6.90309|Café Droste|Mo-Fr 06:30-18:00; Sa 07:00-18:00; Su,PH 08:00-18:00; We off
+C|51.33042|6.90957|Eiscafé Claudio|
+C|51.33330|6.82955|Luttinchen|
+C|51.33426|6.83242|Horsthemke|Mo-Fr 07:00-19:00; Sa,Su 07:00-17:00
+C|51.33494|6.83334|EIscafe Lido|We-Mo 13:00-19:00
+C|51.33624|6.97854|Café Herberge|Mo-We 14:00-17:00, Sa 14:00-17:00, Su 11:00-17:00
+C|51.33682|6.98954|Hofcafe Abtsküche|We-Su 14:00-18:00
+C|51.33702|6.98890|Hofcafé Abtsküche|Th-Su,PH 14:00-18:00
+C|51.33976|6.89590|Höseler Cafehaus|
+C|51.35338|6.93156|Mika's Eisbox|Tu-Su 12:00-19:00; Mo off
+C|51.35479|6.94093|Medi-Café|
+C|51.35876|6.93342|L'Angolo Del Gelato|10:00-20:30
+C|51.36180|6.93780|Lavendel im Brückencafe|Tu-Su 10:00-18:00; Mo off
+C|51.36181|6.93797|Al Ponte|
+C|51.36210|6.93991|Karl.s Event und Mietgastronomie|
+C|51.36257|6.94253|Offsite|Th 18:00-22:00; Fr 11:00-14:30, 18:00-22:00
+C|51.36259|6.93968|Kuhbar|12:00-18:30
+C|51.36265|6.94058|Döbbe|Mo-Fr 06:00-18:00; Sa 06:00-16:00; Su 06:00-16:00
+C|51.36268|6.93690|WeinCafé Cuvée|Th-Sa 17:00-22:00; Su 12:00-18:00
+C|51.36328|6.93749|Madita|
+C|51.36336|6.93714|Al Ponte|
+C|51.36378|6.93721|La Pergola|
+C|51.36383|6.94089|Pavillon|
+C|51.36394|6.93716|Kaffee Bistro 114|Tu-Sa 12:00-21:30; Su 10:00-20:00; Mo off
+C|51.38161|6.98292|Bäckerei Peter|
+C|51.39189|6.94177|Bauerncafe|
+F|51.30102|6.84940|Friedhof|
+F|51.30756|6.84886||
+F|51.31276|6.88204|Städtischer Friedhof Ratingen Eggerscheidt|
+F|51.31648|6.94423|Städtischer Friedhof|
+F|51.31654|6.82568||
+F|51.32647|6.96559|Evangelischer Friedhof|
+F|51.33081|6.96762|Evangelischer Friedhof|
+F|51.33342|6.84927|Ruhewald Lintorfer Mark|
+F|51.33400|6.82818|Alter Friedhof|
+F|51.33576|6.91156|Friedhof Hösel|
+F|51.33727|6.85448|Friedhof Lintorf|
+F|51.34584|6.92460|Jüdischer Friedhof|
+F|51.35154|6.87961|Evangelischer Waldfriedhof Linnep|
+F|51.35189|6.90757|Jüdischer Friedhof Kettwig vor der Brücke|
+F|51.35427|6.92247|Katholischer Friedhof Höseler Weg|
+F|51.36391|6.85459||
+F|51.36427|6.96716|Familie Oefte|
+F|51.36639|6.93879|Friedhof der Evangelischen Kirchengemeinde Kettwig|
+F|51.36697|6.93900|Friedhof der Katholischen Kirchengemeinde St. Peter und Laurentius|
+F|51.36988|6.93474|Katholischer Friedhof an der Corneliusstraße|
+F|51.37182|6.95552|Friedhof Kettwig|
+F|51.37331|6.90386|Kath. Gemeindefriedhof Kettwig Mintard - Sankt Laurentius|
+F|51.39303|6.88459|Friedhof auf dem Auberg|
+F|51.39407|6.83699||
+F|51.39951|6.88172||
+M|51.30893|6.81735|Mix Markt|
+M|51.31195|6.82026|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.32182|6.95448|Lidl|Mo-Sa 08:00-21:00; PH off
+M|51.32479|6.94363|Aldi Nord|Mo-Sa 07:00-21:00; PH off
+M|51.32486|6.94426|Rewe|Mo-Sa 07:00-22:00; PH off
+M|51.32583|6.95829|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.32608|6.96910|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.32623|6.97044|Reformhaus Vita Nova Kaubisch|Mo-Tu 09:00-13:00,14:00-18:00; We 09:00-13:00; Th-Fr 09:00-13:00,14:00-18:00; Sa 09:00-14:00
+M|51.32768|6.97073|Lidl|Mo-Sa 07:00-22:00
+M|51.32778|6.97038|Akzenta|Mo-Sa 07:00-21:00
+M|51.32899|6.99312|Kaufland|Mo-Sa 07:00-22:00
+M|51.33020|6.91050|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|51.33068|6.90976|EDEKA Kels|Mo-Sa 07:00-21:00; PH off
+M|51.33342|6.83057|PENNY|
+M|51.33447|6.83289|Rewe|Mo-Sa 07:00-22:00; PH off
+M|51.33709|6.86138|Helm Naturprodukte|Tu-Fr 09:00-19:00; Sa 09:00-14:00; PH off
+M|51.34145|6.83776|Edeka|Mo-Fr 07:00-21:00; PH off
+M|51.34247|6.83718|Aldi Süd|Mo-Sa 08:00-21:00; PH off
+M|51.34263|6.83731||
+M|51.34412|6.82453|Netto Marken-Discount|Mo-Sa 07:00-22:00; PH off
+M|51.35719|6.93378|Lidl|Mo-Sa 07:00-21:00; PH,Su off
+M|51.35757|6.93494|Aldi|Mo-Sa 07:00-21:00; PH off
+M|51.35812|6.93274|Edeka Buchmühlen|Mo-Fr 08:00-18:30; Sa 08:00-15:00; Su,PH off
+M|51.35876|6.86429|Kaufland|Mo-Fr 07:00-22:00; Sa 07:00-14:00; PH off
+M|51.35914|6.86468||
+M|51.36117|6.94306|Rewe To Go|24/7
+M|51.36137|6.94666|Edeka|Mo-Sa 07:00-21:00
+M|51.36247|6.94049|REWE|Mo-Sa 07:00-21:00
+M|51.38142|6.98268|Aldi|Mo-Sa 07:00-20:00
+M|51.39378|6.87322|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|51.39634|6.86805|EDEKA Paschmann|Mo-Sa 07:00-21:00
+M|51.39765|6.80142|EDEKA|Mo-Sa 08:00-21:00; Su,PH off
+M|51.39775|6.80178|Lidl|Mo-Sa 07:00-21:00;Su, PH off
+T|51.30127|6.84848||
+T|51.30945|6.81611||
+T|51.32581|6.89147||
+T|51.32708|6.97114||
+T|51.32977|6.97776||
+T|51.33107|6.93560||
+T|51.33603|6.91118||
+T|51.34792|6.87469||
+T|51.35185|6.88107||
+T|51.36613|6.82688||
+T|51.37105|6.95687||
+T|51.37304|6.89142||
+T|51.37494|6.81869||
+T|51.37918|6.80073||
+T|51.38445|6.80033||
+T|51.38788|6.99992||
+T|51.39162|6.97222||
+W|51.32664|6.97077||
+W|51.36300|6.93875||

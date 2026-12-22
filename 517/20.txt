@@ -1,0 +1,37 @@
+B|51.71063|4.08615|Jan v.d. Ham|
+B|51.74796|4.10228|Bakker de Visser|
+B|51.75969|4.15354|Koese|
+B|51.75987|4.16475|Van Helden|
+B|51.76041|4.15785|Bienefelt|
+B|51.77170|4.06942|Bakkerij Van Harberden|
+C|51.71061|4.08626|Mars!|
+C|51.74714|4.10199|De Ouwe Bieb|
+C|51.74897|4.10403|De Snoeperij|
+C|51.75955|4.16284|De Vergulde IJshoorn|
+C|51.75976|4.16230|Entrez|
+C|51.75987|4.16183|Croissy|Tu-Th 09:30-17:30; Fr 09:30-21:00; Sa 09:30-17:00
+C|51.75990|4.16374|IJs van Kruik|
+F|51.71170|4.09308|Algemene Begraafplaats|
+F|51.71171|4.16600|Algemene Begraafplaats|
+F|51.74648|4.10145|Begraafplaats Kapoenstraat|
+F|51.75101|4.10482|Joodse Begraafplaats|
+F|51.75223|4.16933||
+F|51.75341|4.09389|Begraafplaats Staakweg|
+F|51.75788|4.16088|Oude Begraafplaats|
+F|51.75822|4.16183|Joodse Begraafplaats|
+F|51.75835|4.15722||
+F|51.75859|4.14311|Protestantse Begraafplaats|
+F|51.75894|4.15185||
+F|51.76809|4.06634|Begraafplaats Melissant|
+F|51.76941|4.06850|Algemene Begraafplaats|
+M|51.71546|4.16301|SPAR|Mo-Sa 08:00-20:00
+M|51.74744|4.10581|PLUS Van Luijk|
+M|51.74980|4.12075|Esso Shop|Mo-Fr 06:00-20:00; Sa-Su 09:00-17:00
+M|51.75136|4.16490|Jumbo|Mo-Sa 07:30-21:00
+M|51.75303|4.17461|Lidl|Mo-Sa 07:30-21:00
+M|51.75585|4.15080|Albert Heijn|Mo-Sa 08:00-20:00; Fr 08:00-21:00
+M|51.75941|4.16391|PLUS Slingerland|
+M|51.75981|4.16444|Hamoedi Supermarkt|Mo-Tu 09:00-20:00; Fr 09:00-21:00; Sa 09:00-20:00
+M|51.76100|4.15602|Albert Heijn|Mo-Sa 08:00-21:00
+M|51.77012|4.06633|Coop|Mo,We-Fr 08:30-18:00; Tu 08:30-12:30; Sa 08:00-17:30; Su off
+W|51.76944|4.06708||

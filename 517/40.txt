@@ -1,0 +1,72 @@
+B|51.73666|8.17241|Freie Tankstelle Schröder|Mo-Fr 06:30-19:00; Sa 07:00-18:00; Su 07:00-13:00
+B|51.73961|8.17287|Hölkemann'S Landbäckerei|
+B|51.74947|8.03052|Bäckerei Dördelmann|Mo-Fr 05:30-12:30, 14:15-18:00, Sa 05:30-12:30, Su 07:30-10:30
+B|51.74953|8.02132|Essmanns Backstube|
+B|51.75181|8.02728|Hosselmann|
+B|51.75483|8.04601|Hosselmann|Mo-Sa 07:00-20:00; Su 07:00-12:00
+B|51.75650|8.04114|Middelberg|Mo-Fr 07:30-17:00; Sa 07:30-12:00; Su off
+B|51.75999|8.03848|Hosselmann|
+B|51.76131|8.12541|Hof Plümpe|
+B|51.76781|8.14847|Nienaber|
+B|51.77004|8.04055|Essmanns Backstube|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:00-17:00
+B|51.77333|8.03887|Hosselmann|
+B|51.79235|8.06945|Schwichtenhövel|
+B|51.79665|8.02696|Bäckerei Westarp|Mo-Fr 05:00-18:00, Sa 05:30-12:30, Su 07:30-10:30
+B|51.79893|8.02443|Hosselmann|
+B|51.79977|8.02572|Schwichtenhövel|Mo-Fr 07:00-13:00,14:30-18:00; Sa 06:30-13:00; Su 14:00-16:00
+C|51.73441|8.17258|Schwichtenhövel|
+C|51.74950|8.02124||
+C|51.75111|8.03972|Eis San Marco|Mo-Su 12:30-18:00; "Im Sommer bis 20:00 Uhr"
+C|51.75254|8.03955|Cafeteria am Krankenhaus|
+C|51.75479|8.04116|Coffee Time|Tu,Th,Fr 12:00-18:00; We 09:00-18:00; Sa 09:00-16:00
+C|51.75480|8.03936|Bistro & Café lytt|
+C|51.75494|8.04139|Cafe Extrablatt|
+C|51.75505|8.04071|Roll n Cone|
+C|51.75519|8.04053|Eiscafe Vittoria|
+C|51.75679|8.04097|Eiscafe La Luna|09:00 - 19:00
+C|51.76061|8.04092|Café KuBa|
+C|51.76728|8.14515|Café Reinkenhoff|
+C|51.77429|8.03967||
+C|51.79893|8.02724|Bistro-Cafe Daylight|
+F|51.73931|8.17062|Kirchlicher Friedhof|
+F|51.74914|8.04056|Elisabeth Friedhof|
+F|51.74983|8.04187||
+F|51.75091|8.02271|Evangel. Friedhof|
+F|51.75603|8.04502|Alter jüdischer Friedhof|
+F|51.76627|8.14912|Friedhof Sünninghausen|
+F|51.78806|8.07241||
+M|51.74863|8.02888|Kiosk|
+M|51.74917|8.01950|ALDI Nord|Mo-Sa 07:00-21:00
+M|51.74943|8.02171|REWE|24/7; PH off
+M|51.75073|8.03547|Kiosk am Freibad|
+M|51.75294|8.04848|Aldi|Mo-Sa 08:00-20:00
+M|51.75407|8.04563|Terra Markt|Mo-Fr 09:00-19:00, Sa 09:00-16:00
+M|51.75464|8.04626|Edeka|Mo-Sa 06:57-20:02
+M|51.75491|8.04408|Reformhaus Zurhorst|Mo-Fr 09:00-18:00; Sa 08:30-14:00
+M|51.75572|8.04051|Kirschkern Naturkost|
+M|51.75727|8.04601|Lidl|Mo-Sa 07:00-21:00
+M|51.75821|8.04175|Carol - Rumänische Spezialitäten|
+M|51.76016|8.03852|K+K|Mo-Sa 07:00-22:00
+M|51.76258|8.04256|Netto Marken-Discount|Mo-Fr 07:00-21:00; Sa 07:00-21:00
+M|51.76583|8.04262|REWE To Go|
+M|51.77282|8.03931|Kaufland|Mo-Sa 07:00-22:00; PH off
+M|51.78707|8.07234|Frischemarkt|
+M|51.79892|8.01754|Lidl|
+M|51.79896|8.03342|Aldi|Mo-Sa 07:00-21:00; PH off
+M|51.79912|8.02465|Edeka|
+M|51.79916|8.02569|Kiosk|
+T|51.74859|8.03793||
+T|51.75044|8.02267||
+T|51.75361|8.04028||06:00-20:00
+T|51.75475|8.04108||
+T|51.75660|8.05348||
+T|51.75998|8.04199||
+T|51.76227|8.06709||
+T|51.77425|8.02897||
+T|51.78735|8.06946||
+T|51.78751|8.07135||
+T|51.79193|8.07325||
+T|51.79869|8.02482||
+W|51.75284|8.02915||
+W|51.75484|8.04030||
+W|51.79863|8.02552||

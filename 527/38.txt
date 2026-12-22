@@ -1,0 +1,33 @@
+B|52.73646|7.76133|Bäckerei u. Konditorei Musswessels|
+B|52.73659|7.62075|Bäckerei Pleus|
+B|52.73666|7.76297|Behrens-Meyer Bäckerei|
+B|52.73779|7.75892|Behrens-Meyer Bäckerei|
+C|52.70275|7.74969|Cafe Schutenmühle|"nach Vereinbarung"
+C|52.73310|7.75985|Café am Kirchplatz|
+C|52.73313|7.75764|Norbert Pleus Bäckerei GmbH|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:30-11:00
+C|52.73330|7.75882|Antik-Café|
+C|52.73360|7.75746|Ostendorf|Mo-Th 06:00-18:00; We,Fr 06:00-13:00; Sa 06:00-12:00
+C|52.73362|7.75888|Colosseo|
+C|52.75366|7.64884|Hofcafé Vesperdeele|May-Oct: Sa,Su 14:00-18:00; Nov-Apr: Su 13:00-17:00
+C|52.75636|7.77886|McCafé|
+F|52.71721|7.69367||
+F|52.72971|7.74342|Kriegsgräberstätte Brockhöhe|
+F|52.73008|7.68662|Russischer Soldentenfriedhof|
+F|52.73406|7.75164|n Friedhof der Ev.-luth. Kirchengemeinde Löningen|
+F|52.73762|7.76112|Friedhof der Katholischen Kirchengemeinde St. Vitus|
+F|52.73962|7.61990||
+F|52.77254|7.68599||
+F|52.77753|7.79409|St. Bonifatius|
+F|52.78930|7.71537||
+M|52.73222|7.75712|Fortuna|Mo-Fr 09:00-19:00; Sa 09:00-16:00
+M|52.73250|7.75755|ALDI Nord|Mo-Sa 07:00-20:00; Su,PH off
+M|52.73255|7.75656|K+K|Mo-Sa 08:00-21:00; Su,PH off
+M|52.73324|7.79521|Lüken Backshop Böen|Tu,We,Th,Fr 06:00-11:00, 14:30-18:00; Sa 06:00-11:30; Su 08:00-10:30; Mo off
+M|52.73408|7.61878|nah & gut Meyer|Mo-Sa 07:00-20:00; Su, PH off
+M|52.73640|7.76089|REWE|Mo-We 07:00-22:00; Th-Sa 07:00-23:30; Su,PH off
+M|52.73671|7.76330|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|52.73789|7.75870|famila|Mo-Fr 08:00-21:00; Sa 08:00-20:00; Su,PH off
+M|52.77551|7.68483|Sudholt|Mo,Tu,We 06:00-13:00; Th,Fr 06:00-13:00,14:30-18:00; Sa 06:00-13:00; Su,PH off
+T|52.72774|7.79205||
+T|52.73169|7.75679||
+T|52.73316|7.75928||

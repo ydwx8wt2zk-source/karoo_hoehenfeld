@@ -1,0 +1,103 @@
+B|50.70225|7.87422|Backhaus Hehl|
+B|50.70331|7.93527|Feibäckerei Weinbrenner|
+B|50.72244|7.93399|Bäckerei & Konditorei Nagel|
+B|50.72880|7.88335|Schneiders Bäckerei|
+B|50.73799|7.96909|Mühlenbäckerei|
+B|50.74618|7.82040|Schneiders Bäckerei|Mo-Fr 06:30-18:00; Sa 07:00-14:00; Su 08:00-17:00
+B|50.77858|7.95180|Bäckerei Europa|
+B|50.78092|7.89166|Mühlenbäckerei|Mo-Sa 05:30-20:00,Su 07:00-17:00
+B|50.78139|7.95712|Backhaus Hehl|Mo-Fr 06:00-18:30; Sa 06:00-17:30; Su 08:00-17:30
+B|50.78176|7.95650|Hafer-Back|
+B|50.78413|7.96782|Backhaus Pieroth|Mo-Sa 05:00-18:30; Su,PH 07:00-18:00
+B|50.78768|7.99714|Bäckerei Keßler|
+B|50.78947|7.85076|Bäckerei Schneider|
+B|50.79141|7.86793|Backhaus Pieroth|
+B|50.79271|7.87793|Schneider's Bäckerei|
+C|50.70420|7.83327|Dorfcafe|
+C|50.73764|7.96630|Eiscafe Dolomiti|PH,Mo-Su 09:29-20:00
+C|50.73791|7.96747|Stehcafe Nagler|
+C|50.74575|7.85347|Dickendorfer Mühle|
+C|50.76164|7.85276|Stehcafe Nies|Mo-Fr 05:00-12:00; Sa 05:30-12:00; Su,PH closed
+C|50.76934|7.84781|Der Berghof|
+C|50.77825|7.94886|Eiscafe Center|
+C|50.78085|7.95459||
+C|50.78113|7.95688|Dao's Eiscafe|
+C|50.78411|7.96798|Pieroth's Café|Mo-Sa 05:00-18:30; Su,PH 07:00-18:00
+C|50.78918|7.99824|Genusswerk|
+C|50.78951|7.99796|Eiscafé Venezia|
+C|50.78955|7.99964|Ecki's Cafe|
+C|50.79028|7.87220|Bäckerei Hehl|Mo-Fr 06:00-18:30; Sa 06:00-17:30; PH,Su 08:00-17:30
+F|50.70012|7.88683|Friedhof Mörlen|
+F|50.70016|7.83068|Friedhof Luckenbach /Atzelgift|
+F|50.70056|7.87805|Friedhof Nauroth|
+F|50.70366|7.90206|Friedhof Neunkhausen|
+F|50.71062|7.85177|Friedhof Rosenheim|
+F|50.71229|7.95684|Friedhof Friedewald|
+F|50.71259|7.81308|Friedhof Malberg|
+F|50.71610|7.99836|Friedhof Mauden|
+F|50.71703|7.98365|Friedhof Derschen|
+F|50.72303|7.94446|Friedhof Oberdreisbach|
+F|50.72949|7.92982|Friedhof Weitefeld|
+F|50.73117|7.88266|Friedhof Elkenroth|
+F|50.73601|7.97076|Friedhof Daaden|
+F|50.73685|7.83119|Friedhof Steinebach/Sieg|
+F|50.73879|7.85380|Friedhof Dickendorf|
+F|50.74255|7.85995|Friedhof Kausen|
+F|50.74393|7.82069|Friedhof Gebhardshain Steinebacher Straße|
+F|50.74483|7.92727|Friedhof Niederdreisbach|
+F|50.74638|7.82296|Friedhof Gebhardshain|
+F|50.74644|7.95349||
+F|50.75617|7.90113||
+F|50.76035|7.89936|Friedhof Schutzbach|
+F|50.76482|7.85679|Friedhof Steineroth|
+F|50.76703|7.83965|Friedhof Dauersberg|
+F|50.77083|7.92397||
+F|50.77152|7.93994|Friedhof Herdorf|
+F|50.77644|7.80665|Friedhof Mittelhof|
+F|50.77751|7.99483||
+F|50.77931|7.89803|Friedhof Grünebach|
+F|50.77982|7.88472|Friedhof Alsdorf|
+F|50.78034|7.97607|Friedhof Struthütten|
+F|50.78272|7.86602|Friedhof Betzdorf|
+F|50.78285|7.86455|Jüdischer Friedhof Betzdorf|
+F|50.78439|7.98029|Alter Friedhof Struthütten|
+F|50.78510|7.84146|Friedhof Scheuerfeld|
+F|50.78831|7.85784|Friedhof Bruche|
+F|50.79204|7.84867|Friedhof der Mission Heilige Familie|
+F|50.79678|7.95115||
+F|50.79788|7.83388|Friedhof Wallmenroth|
+M|50.70207|7.87435|Dorflädchen|
+M|50.70382|7.93897|Ihre Kette|
+M|50.72331|7.92288|Norma|Mo-Sa 07:00-20:00
+M|50.72813|7.89311|REWE|
+M|50.73790|7.96899|EDEKA|Mo-Sa 07:00-20:00
+M|50.73807|7.97022|NORMA|Mo-Sa 08:00-20:00; PH closed
+M|50.74688|7.95571|REWE|Mo-Sa 07:00-20:00
+M|50.74796|7.82232|Rewe|Mo-Sa 07:00-20:00
+M|50.74980|7.82164|NORMA|
+M|50.75079|7.82292|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su off
+M|50.77931|7.95178|Lidl|
+M|50.78117|7.89178|Norma|
+M|50.78132|7.95965|REWE|Mo-Sa 07:00-21:00
+M|50.78164|7.95805|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.78476|7.98761|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.78958|7.85094|Rewe|
+M|50.79128|7.86800|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.79186|7.86704|ALDI Süd|Mo-Sa 08:00-20:00
+M|50.79250|7.87784|REWE Petz|Mo-Sa 07:00-21:00
+M|50.79646|7.86309|Lidl|Mo-Sa 08:00-21:00
+T|50.73834|7.96827|Toilette|
+T|50.73918|7.96540||
+T|50.74398|7.82157||
+T|50.78802|7.87418||
+T|50.78921|7.99946||
+W|50.71190|7.84916||
+W|50.77109|7.94067||
+W|50.77186|7.93939||
+W|50.77228|7.94044||
+W|50.77619|7.80595|Gießwasser|
+W|50.77669|7.80703|Gießwasser|
+W|50.78765|7.85747||
+W|50.78768|7.85798||
+W|50.78853|7.85768||
+W|50.78879|7.85727||

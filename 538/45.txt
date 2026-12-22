@@ -1,0 +1,25 @@
+B|53.89413|9.10505|Heuer-der Elbbäcker|
+B|53.89653|9.14126|Heuer-der Elbbäcker|Mo-Fr 05:00-19:00; Sa 05:00-16:00; Su 06:00-17:00
+B|53.89666|9.13779|Bäckerei Balzer|Mo-Fr 05:00-17:00; Sa 05:00-12:00; Su 06:00-12:00
+B|53.89706|9.12594|Heuer-der Elbbäcker|
+B|53.89815|9.12740|Kalle-Bäcker|Mo-Fr 05:30-18:00; Sa 06:00-13:00
+C|53.80173|9.03669|Wiebkes Klönstuv|
+C|53.82313|9.08291|Hofcafe Gut Hörne|Apr-Jun,Sep,Oct: Fr-Su 13:00-18:00; Jul-Aug Mo-Su 13:00-18:00
+C|53.89592|9.07002|Denker`s Landcafé|
+C|53.89601|9.14367|Dolomiti Eiscafe|
+C|53.89639|9.14031|Eiscafé Italia da Salvatore|Th-Tu 10:00-20:00
+F|53.80010|9.02476||
+F|53.82887|9.12922||
+F|53.89288|9.10250|Jakobusfriedhof|
+M|53.89636|9.15786|Kiosk Zur Kajüte|
+M|53.89668|9.14125|Frischemarkt Frauen|Mo-Fr 08:00-19:00; Sa 08:00-18:00;PH off
+M|53.89962|9.12729|E Center Frauen|Mo-Sa 07:00-20:00;PH off
+M|53.89984|9.12481|Aldi|Mo-Sa 07:00-20:00; PH off
+T|53.80111|9.03878||
+T|53.80426|9.04011||
+T|53.82304|9.03394||
+T|53.89575|9.14498||24/7
+T|53.89633|9.10411||
+T|53.89744|9.13324|Öffentl. Toiletten|24/7
+W|53.89370|9.10387||
+W|53.89663|9.13899||

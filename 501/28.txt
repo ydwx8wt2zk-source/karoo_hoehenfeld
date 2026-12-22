@@ -1,0 +1,37 @@
+B|50.13015|5.79033|Boulangerie Philippart|
+B|50.13298|5.78872|Valentine|
+B|50.16171|5.68050|Boulangerie Bultot|
+C|50.11960|5.70620|Café Taverne Au Bout Du Monde|Mo-Su,PH 09:00-21:00
+C|50.12957|5.78075||
+C|50.13373|5.76201|Camping C&P Buitensport Restaurant/Café|
+C|50.13585|5.64688|Le Rustique|
+C|50.14299|5.67020|Taverne du barrage|
+C|50.14606|5.60263|Ferme Wasse|Jul 01-Aug 31 Su,Mo-Th 10:00-20:00, Fr-Sa 10:00-23:00; SH,PH 10:00-20:00; Sep 01-Jun 30 Fr-Su 10:00-23:00, Mo 10:00-20:00
+C|50.15461|5.71715|L'Ecurie|
+C|50.16463|5.70583|Charme de Wibrin|
+C|50.16594|5.71756|Le Bastognard|
+C|50.18510|5.62859|Créperie-Brasserie Le Clos René|
+F|50.11482|5.71952||
+F|50.11869|5.63820||
+F|50.12016|5.69711|Cimetière d'Engreux|
+F|50.12246|5.70119||
+F|50.12903|5.61822|Cimetière d'Ortho|
+F|50.13262|5.63893||
+F|50.13827|5.78798||
+F|50.14545|5.60213||
+F|50.14561|5.79518||
+F|50.15412|5.76845|Cimetière de Mont|
+F|50.15582|5.67734||
+F|50.15819|5.68603||
+F|50.15857|5.78859||
+F|50.16421|5.72856||
+F|50.16625|5.71905||
+F|50.16845|5.76899|Cimetière de Dinez|
+F|50.16878|5.62723||
+F|50.17943|5.66496|Cimetière de Bérismenil|
+M|50.12978|5.79015|Proxy Delhaize|
+M|50.13304|5.79042|Spar|
+T|50.13212|5.78820||24/7
+T|50.15912|5.68194||
+T|50.16984|5.63106|WC publique|
+T|50.17404|5.79045||

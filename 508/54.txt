@@ -1,0 +1,96 @@
+B|50.82945|10.94865|Brotwerk|Mo-Fr 07:00-18:00; Sa 07:00-12:00; Su,PH off
+B|50.82945|10.96887|Helbing mein Lieblingsbäcker|Mo-Sa 08:00-20:00; Su,PH off
+B|50.82972|10.96808|Scherf|
+B|50.83378|10.94097|Feinbäckerei Bernsdorf|Mo-Fr 06:00-18:00; Sa 06:00-12:00; Su,PH off
+B|50.83417|10.94734|Bäckerei und Konditorei Nagel|Tu-Fr 07:30-18:00; Sa 07:00-12:00; Mo off
+B|50.83537|10.95891|Backhaus Nahrstedt|Mo-Sa 07:00-19:30; Su,PH off
+B|50.83951|10.94398|Creme & Crumble|"Kreideaufschriften: Diese Woche Donnerstags ab 11 Uhr geöffnet! Donnerstags von 11 - 18 Uhr geöffnet!"
+B|50.84369|10.95174|Bio Bäckerei Mann|Mo-Fr 05:00-18:00; Sa 05:00-12:00; Su,PH off
+B|50.84528|10.95235|Feinbäckerei Bernsdorf|Mo-Fr 08:00-18:00; Sa 08:00-15:00; Su,PH off
+B|50.84812|10.95524|Helbing mein Lieblingsbäcker|Mo-Fr 06:00-21:00; Sa 06:00-20:00; Su,PH off
+B|50.85539|10.95653|Backhaus Nahrstedt|Mo-Sa 07:00-19:00; Su,PH off
+B|50.87222|10.82860|Scherf´s Caféhaus|Mo-Sa 07:00-19:00; Su,PH off
+B|50.87657|10.97124|Bäckerei und Konditorei Meyer|Mo-Fr 06:00-18:00; Sa 06:00-11:30
+B|50.89895|10.88984|Bäckerei Triebel|Mo-Fr 06:00-19:00; Sa 06:00-18:00
+B|50.89988|10.84676|Bonsack|Mo-Fr 08:00-18:00; Sa 08:00-14:00
+C|50.83167|10.95601|roses Café & Bistro|
+C|50.83278|10.94505|Bohnenstolz - Rösterei an der Oberkirche|We-Su 10:00-18:00; Mo,We off
+C|50.83343|10.94602|Cafe Marlitt|Tu 09:00-17:00; We-Fr 10:00-17:00; Sa 12:00-17:00; Su 12:00-17:00
+C|50.83360|10.94496|La Gondola|Tu-Su 10:00-18:00; Mo off
+C|50.83408|10.94732|Bach Café|Mo-Fr 10:00-16:00; Sa,Su off
+C|50.83409|10.94714|Eiscafe San Marco|Mo-Fr 11:00-18:00; Sa 13:00-18:00; Su,PH 13:00-18:00
+C|50.83429|10.94764|Bugenhagen Classic Lounge|Mo-Fr 09:00+; Sa,Su 14:00+
+C|50.83448|10.94713|Lebensart|
+C|50.83486|10.94739|Eiscafé Venezia|Tu-Su 09:00-18:00
+C|50.83522|10.94774|Südtiroler Stubn Café|Mo-Fr 09:00-17:00; Sa-Su 12:00-17:00; PH 12:00-17:00
+C|50.83631|10.95264|Theatercafe|Mo,Th 12:00-21:00; Fr,Sa 12:00-22:00; Su 12:00-15:00
+C|50.83906|10.94925|Eiscafé Twistings|Mo-Su 12:00-18:00; PH 12:00-18:00
+C|50.83908|10.94930|Eiscafé Dolce & Salato|Mo-Su,PH 12:00-18:00
+C|50.86064|10.97119|Eiscafé Hartleb|Th-Sa 12:00-20:00; Su 11:30-18:00
+C|50.86303|10.96185|Scherf, Dein Meisterbäcker|
+C|50.86608|10.82050|Eiscafé Am Spring|Tu-Su 14:00-18:00
+C|50.86900|10.83208||
+F|50.80069|10.85326||
+F|50.80222|10.93596||
+F|50.80883|10.91260||
+F|50.81079|10.89289||
+F|50.81920|10.97648|Friedhof Oberndorf|
+F|50.82594|10.96748|Friedhof Angelhausen|
+F|50.83404|10.88937|Friedhof Bittstädt|
+F|50.83419|10.94648|Bachkirche|
+F|50.83519|10.99079|Friedhof Dornheim|
+F|50.83868|10.96297|Hauptfriedhof|
+F|50.85266|10.88290|Friedhof Holzhausen|
+F|50.85395|10.88724|Friedhof Holzhausen|
+F|50.85413|10.85178||
+F|50.85652|10.96948|Friedhof Rudisleben|
+F|50.86360|10.89871|Friedhof Haarhausen|
+F|50.86729|10.82343|Friedhof Mühlberg|
+F|50.86818|10.92346|Friedhof Rehestädt|
+F|50.88001|10.97638|Friedhof Ichtershauaen|
+F|50.88743|10.89209|Friedhof Sülzenbrücken|
+F|50.88805|10.94693|Friedhof Thörey|
+F|50.88988|10.99017|Friedhof Eischleben|
+F|50.89710|10.85441|Friedhof Wandersleben|
+M|50.82400|10.96071|Norma|Mo-Sa 08:00-20:00; Su,PH off
+M|50.82899|10.96870|Edeka-Center Herkules|Mo-Fr 08:00-21:00; Sa 08:00-20:00; Su,PH off
+M|50.82959|10.96915|Aldi|Mo-Sa 08:00-20:00; Su,PH off
+M|50.83087|10.96338|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.83261|10.94674|Lecker - Osteuropäische Spezialitäten|Mo-Fr 09:00-17:30; Sa 09:00-12:30
+M|50.83273|10.95069|Bioladen Wildrose|Mo-Fr 09:00-13:00, Mo-Fr 14:00-18:00; Sa off
+M|50.83515|10.93418|REWE|Mo-Fr 06:00-24:00; Sa 06:00-20:00; Su,PH off
+M|50.83545|10.95910|EDEKA|Mo-Sa 07:00-20:00; Su,PH off
+M|50.83562|10.94543|REWE|Mo-Fr 06:00-22:00; Sa 06:00-20:00; Su,PH off
+M|50.83596|10.94768|Bizim Market|Mo-Fr 09:00-18:00; Sa 10:00-18:00
+M|50.84172|10.94953|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.84654|10.95279|Lidl|Mo-Sa 07:00-20:00; Su,PH off
+M|50.84809|10.95710|Aldi|Mo-Sa 07:00-20:00; Su,PH off
+M|50.84821|10.95510|REWE|Mo-Fr 06:00-22:00; Sa 06:00-20:00; Su,PH off
+M|50.85552|10.95681|Kaufland|Mo-Fr 07:00-22:00; Sa 07:00-20:00; Su,PH off
+M|50.85722|10.95853|Aral Shop|24/7
+M|50.87223|10.82878|Norma|Mo-Sa 07:00-20:00; Su,PH off
+M|50.87859|10.96710|tegut|Mo-Su 08:00-20:00
+M|50.88850|10.93434|Autohof Am Erfurter Kreuz|24/7
+M|50.89778|10.92179|Aldi|Mo-Sa 07:00-20:00
+M|50.89901|10.88965|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|50.89973|10.84659|Netto Marken-Discount|Mo-Sa 07:00-20:00
+T|50.81946|10.94841||
+T|50.82975|10.96807||
+T|50.83350|10.94692||24/7
+T|50.83395|10.94553||
+T|50.83398|10.95447||
+T|50.83412|10.94526||
+T|50.83474|10.95470||
+T|50.83681|10.94952||
+T|50.83707|10.94166||24/7
+T|50.83937|10.94196||
+T|50.84232|10.94754||
+T|50.84807|10.95484||
+T|50.85638|10.95053||
+T|50.86630|10.82070||
+T|50.86911|10.83204||
+T|50.87344|10.83039||24/7
+T|50.87482|10.80948||
+T|50.87779|10.80970||
+W|50.83637|10.95019||
+W|50.83657|10.95281||

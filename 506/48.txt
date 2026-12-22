@@ -1,0 +1,71 @@
+B|50.66750|9.76202|Bäckerei Happ|Mo-Fr 05:00-18:00; Sa 05:00-17:00; Su 07:00-17:00
+B|50.67069|9.76527|Vortagsladen Bäckerei Happ|Tu-Fr 07:00-15:00; Sa 07:00-13:00; Mo 07:00-12:00
+B|50.67091|9.76800|Bäckerei Happ|Mo-Sa 07:00-19:00; Su 07:00-17:00
+B|50.67186|9.76439|Pappert|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su,PH 07:00-17:00
+B|50.67186|9.76850|Guter Gerlach|Mo-Sa 07:00-21:00
+B|50.67333|9.76790|Bäckerei Happ|Mo-Sa 07:00-21:00
+C|50.61788|9.73409|Zellmühle am Haunestausee|Th 12:00-20:00; Fr 12:00-22:00; Sa 11:00-22:00; Su 11:00-20:00
+C|50.62313|9.72915|Bäckerei Happ|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:00-17:00
+C|50.67293|9.76567|Eiscafe Venezia|Mo-Sa 10:00-19:30; Su 10:30-19:30
+C|50.67310|9.76662|CAVA Café & Bar|Mo-Su 07:30-18:00
+C|50.67349|9.76565|Amela's Familiencafe|
+C|50.67353|9.76617|Eiscafé San Marco|Mo-Su 08:30-19:30
+C|50.67385|9.76501|Deine Auszeit|Mo-Fr 06:00-17:00
+C|50.67552|9.76471|Am Goldrain|Tu-Fr 10:00-17:00; Sa 06:00-17:00; Su 12:00-17:00
+C|50.67611|9.76455|Bäckerei Storch|Mo-Sa 07:00-20:00
+C|50.68057|9.77866|Café am Haselsee|Tu-Fr 14:00-19:00; Sa,Su 09:00-19:00; Nov 01-Dec 23 Tu-Fr off; Dec 24-Mar 31 off "Winterpause, Wiedereröffnung wird bekanntgegeben"
+C|50.69705|9.72758|Bäckerei Happ|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-17:00
+F|50.60225|9.69720|Friedhof Dietershan|
+F|50.60591|9.72697|Friedhof Bernhards|
+F|50.60662|9.63950|Friedhof Kämmerzell|
+F|50.60984|9.61706|Friedhof Lüdermünd|
+F|50.61874|9.60839|Friedhof Hemmen|
+F|50.61901|9.72545|Friedhof Marbach|
+F|50.62845|9.77353|Friedhof Dammersbach|
+F|50.64703|9.74719|Friedhof Rückers|
+F|50.65658|9.76061|Friedhof Nüst|
+F|50.66129|9.69964|Friedhof Rudolphshan|
+F|50.66215|9.76131|Friedpark Hofberg|
+F|50.66273|9.65905|Friedhof Michelsrombach|
+F|50.66880|9.73634||
+F|50.66945|9.79691|Friedhof Molzbach|
+F|50.67032|9.77387|Neuer Friedhof|
+F|50.67404|9.76818|Alter Friedhof|
+F|50.67530|9.61031|Friedhof Fraurombach|
+F|50.68812|9.73624|Friedhof Hünhan|
+F|50.69125|9.64468|Friedhof Schlotzau|
+F|50.69316|9.72424|Jüdischer Friedhof|
+F|50.69544|9.72846|Katholischer Friedhof Burghaun|
+F|50.69883|9.72509|Evangelischer Friedhof Burghaun|
+M|50.62294|9.72889|tegut|Mo-Fr 07:00-21:00; Su, PH off
+M|50.65921|9.78839|Tante Enso|Mo,Tu,Fr 08:00-18:00; We,Th 08:00-16:00; Sa 08:00-14:00
+M|50.65959|9.67383|Yobsti|24/7
+M|50.66815|9.76222|USA STORE|
+M|50.67101|9.76778|Norma|Mo-Sa 07:00-21:00
+M|50.67177|9.76831|Edeka|Mo-Sa 07:00-21:00
+M|50.67206|9.76874|Aldi|Mo-Sa 08:00-20:00; Su off
+M|50.67231|9.76631|USA OUTLET STORE|Mo-Fr 11:00-17:00; Sa 10:00-16:00
+M|50.67345|9.76765|Rewe|Mo-Sa 07:00-21:00
+M|50.67398|9.76524|B!Othek|Mo-Th 10:00-18:00, Fr 09:00-18:00, Sa 10:00-13:00; PH off
+M|50.67615|9.76447|tegut|Mo-Sa 07:00-20:00
+M|50.69288|9.73180|Netto Marken-Discount|Mo-Sa 07:00-22:00
+T|50.60676|9.68039||
+T|50.61877|9.72649||
+T|50.61948|9.73704||
+T|50.62466|9.67781||
+T|50.63186|9.70017||
+T|50.65494|9.72330||
+T|50.65784|9.73597||
+T|50.65927|9.68182||
+T|50.67174|9.76549||
+T|50.67285|9.76482||Mo-Su 07:00-22:00
+T|50.67331|9.76330||Mo-Su 05:00-19:00
+T|50.67364|9.76724||Mo-Th, Sa, Su 08:00-18:30; Fr 07:00-18:30
+T|50.67480|9.61256||
+T|50.67508|9.77211||10:00-18:30 "im Winter geschlossen"
+T|50.67766|9.77535||
+T|50.67866|9.77784||
+T|50.67921|9.77555||
+T|50.69203|9.73085||
+W|50.67370|9.76843||
+W|50.67402|9.76561||

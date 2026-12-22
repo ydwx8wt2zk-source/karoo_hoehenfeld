@@ -1,0 +1,32 @@
+B|49.61195|5.65623|Boulangerie Bitaine|
+B|49.62945|5.70973||
+B|49.66902|5.67455|Bitaine|Mo-Sa 06:00-18:30; Su 06:00-17:00
+B|49.68562|5.77015|Wiltgen|Mo-Fr 08:30-18:30;Sa 08:00-18:00
+B|49.68612|5.79837|Boulangerie-Patisserie Evrard|
+C|49.60560|5.65156|Bar du lac de Conchibois|
+F|49.60874|5.78287||
+F|49.60896|5.75625|Cimetière de Habergy|
+F|49.61040|5.78727|Cimetière de Bébange|
+F|49.61785|5.72266|Cimetière de Meix-le-Tige|
+F|49.61873|5.65998|Cimetière de Saint-Léger|
+F|49.62698|5.69816|Cimetière de Châtillon|
+F|49.63770|5.76966|Cimetière de Udange|
+F|49.65077|5.78266|Cimetière de Toernich|
+F|49.65418|5.65715|Cimetière de Chantemelle|
+F|49.66965|5.67515|Cimetière de Vance|
+F|49.67689|5.60302|Cimetière d'Étalle|
+F|49.68101|5.76981|Cimetière de Stockem|
+F|49.68380|5.70149|Cimetière de Sampont|
+F|49.69306|5.70850|Cimetière de Fouches|
+F|49.69866|5.74422|Cimetière de Heinsch|
+F|49.69967|5.77138|Cimetière de Freylange|
+M|49.61065|5.65340|Spar|
+M|49.64911|5.77981|Le Comptoir de la Cigogne|
+M|49.66859|5.66296|Bio-Vallée|Mo-Fr 09:00-19:00; Sa 09:00-18:00
+M|49.68055|5.60465|AD Delhaize|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|49.68331|5.78861|La Vie Claire|Mo-Sa 09:00-19:00; Su 09:00-12:00
+M|49.68412|5.78911|Carrefour Market|Mo-Sa 08:00-20:00; Su 08:00-13:00
+M|49.68445|5.79488|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00
+M|49.68485|5.79813|Delhaize|Mo-Sa 08:00-20:00; Su 08:00-13:00
+T|49.61124|5.65760||
+W|49.68272|5.70007||

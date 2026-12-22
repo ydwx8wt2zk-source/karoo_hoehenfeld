@@ -1,0 +1,86 @@
+B|51.70679|9.17815|Goeken backen|Mo-Sa 07:00-20:00
+B|51.70794|9.11937|Bäckerei Giefers|Tu-Fr 06:00-12:30, 14:30-18:00; Sa 06:00-12:00;Mo,Su,PH off
+B|51.71273|9.17927|Kromes Backstube|Mo-Fr 06:00-17:00; Sa 06:00-13:00; Su 07:00-11:00
+B|51.71502|9.19012|Bäckerei Engel im Combi-Markt|Mo-Fr 05:30-19:00; Sa 06:00-19:00; Su 07:30-11:00
+B|51.71504|9.18014|Engel|Mo-Sa 07:00-19:00; PH,Su 07:30-11:00
+B|51.71518|9.19673|Bäckerei Rothe|
+B|51.71537|9.18116|Bäckerei Rothe|
+B|51.71857|9.18779|Lindenbäckerei|Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-12:00
+B|51.72084|9.01466|Goeken backen|Mo-Sa 07:00-20:00; PH off
+B|51.72140|9.01473|Kromes Backstube|Mo-Fr 06:00-18:00; Sa 06:00-15:00; Su 07:00-11:00
+B|51.72557|9.01855|Bäckerei Engel|Mo-Sa 06:00-19:00; Su 07:30-11:00
+B|51.73365|9.02457|Wester's Backfuchs|Mo-Fr 06:00-17:00; Sa 06:00-12:00; Su 08:00-11:00
+B|51.73732|9.00988|Engel|Mo-Sa 06:00-19:00; Su 07:30-11:00
+C|51.71368|9.17271|Kolping-Café|
+C|51.71595|9.18201|Eiscafe Venezia|
+C|51.71609|9.18535|Elmas Cafe|
+C|51.71662|9.18437|Café Tante Erna|Fr 08:00-17:00; Sa 10:00-17:00; Su 13:00-17:00
+C|51.71683|9.18460|Repair Café|Fr[1],Fr[3] 08:30-12:00
+C|51.71721|9.17931|Goeken backen|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su,PH 07:30-18:00
+C|51.72021|9.01378|Goeken backen|Mo-Fr 08:00-13:00; Sa, Su 08:00-11:00
+C|51.72474|9.19549||
+C|51.72946|9.01693|Café Besche|Tu-Fr 06:30-17:30; Sa 06:30-17:00; Su 07:00-17:00
+C|51.73082|9.03089|Am Gleis|Th-Su 11:00-21:00
+C|51.73340|9.02829|Café Altes Stellwerk|Mo-Tu 14:00-17:00; We-Su 12:00-18:00
+C|51.73350|9.02697|Villa LieblingsStück|We-Th 14:00-18:00; Fr 14:00-20:00; Sa 11:00-18:00; Su 14:00-18:00
+C|51.73393|9.18446|Brunnencafé am Kaiserbrunnen|Sa-Su 12:00-18:00
+C|51.73396|9.02124|Eiscafe Artusa|We-Mo 09:45-19:00
+C|51.73422|9.02225|Goeken backen|Mo-Fr 07:15-18:30; Sa 07:15-18:00; Su,PH 08:00-18:00
+C|51.73469|9.02278|Piccola Toscana|Fr-Tu 09:00-17:30
+C|51.73491|9.02106|EisIn Natur|Tu-Su 11:00-19:00
+C|51.73595|9.02360|Café Vier Jahreszeiten im Seniorenpark Carpe Diem|
+F|51.70200|9.16396|Friedhof Riesel|
+F|51.70425|9.11939|Friedhof Istrup|
+F|51.70914|9.03344|Friedhof|
+F|51.70995|9.09927|Friedhof Herste|
+F|51.71558|9.19623|Jüdischer Friedhof|
+F|51.72001|9.18184||
+F|51.72076|9.19109|Friedhof Brakel|
+F|51.72856|9.01421|Klosterfriedhof|
+F|51.73026|9.03398||
+F|51.73210|9.01111|Friedhof der Steyler Missionare|
+F|51.73514|9.01311|Jüdischer Friedhof|
+F|51.73627|9.00915|Friedhof Bad Driburg|
+F|51.73692|9.19380|Ehrenfriedhof [Kriegsgräberstätte]|
+F|51.74364|9.04120||
+F|51.74755|9.01542||
+F|51.74757|9.05572|Friedhof Alhausen|
+F|51.76074|9.02310||
+F|51.77075|9.11656||
+F|51.77420|9.06801||
+F|51.77870|9.19534|Friedhof Bellersen|
+F|51.78904|9.12115|Ave Natura Friedhof am Holsterberg|24/7
+F|51.79105|9.12630|Friedhof der Familie von der Borch|
+F|51.79116|9.00272||
+F|51.79369|9.13364|Friedhof Holzhausen|
+F|51.79461|9.02930|Friedhof Merlsheim|
+M|51.70691|9.17806|Rewe|Mo-Sa 07:00-22:00
+M|51.70930|9.18187|Rekon|Mo-Th 07:30-16:15; Fr 07:30-14:00
+M|51.71327|9.18077|Aldi|Mo-Sa 07:00-21:00
+M|51.71371|9.18018|Lidl|Mo-Sa 07:00-21:00
+M|51.71506|9.18039|nahkauf|Mo-Sa 07:00-22:00
+M|51.71515|9.18982|Combi|Mo-Sa 07:00-21:00
+M|51.71575|9.18371|Spezialitäten von Sevda (Yasar Lebensmittel)|Mo-Fr 08:00-18:00, Sa 08:00-13:00
+M|51.71611|9.18303|CJ's Afroshop|
+M|51.71614|9.18266|AVENTO Verpflegungsautomaten|
+M|51.71655|9.18383|Kiosk|
+M|51.72054|9.01753|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.72069|9.01469|REWE Lars Markus oHG|Mo-Sa 07:00-22:00
+M|51.72132|9.01425|Aldi|Mo-Sa 07:00-20:00
+M|51.72570|9.01858|Combi|Mo-Sa 08:00-21:00
+M|51.73281|9.02353|Lidl|Mo-Fr 07:00-21:00; Sa 07:00-16:00
+M|51.73427|9.02191|REWE|Mo-Sa 07:00-20:00; Su 14:00-17:00
+M|51.73598|9.01794|Natürlich Der Bioladen|Mo-Fr 09:00-18:00; Sa 09:00-13:00
+M|51.73724|9.00984|Combi|Mo-Sa 07:00-20:00
+M|51.74374|9.01973|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.77605|9.19025|Frischmarkt Schäfer|
+T|51.71694|9.18528||
+T|51.72026|9.18896||
+T|51.72347|9.19546||
+T|51.73290|9.18553||
+T|51.73326|9.02754||Mo-Fr 08:00-17:30; Sa 10:00-18:30; Su 09:00-18:30
+T|51.73441|9.01939||
+T|51.73688|9.03227||
+T|51.73692|9.03136||
+W|51.73397|9.18440||
+W|51.79136|9.05682||

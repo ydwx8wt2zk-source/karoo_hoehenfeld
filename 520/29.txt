@@ -1,0 +1,50 @@
+B|52.00126|5.94086|Bakker Hilvers|Mo-Fr 08:00-14:00; Sa 08:00-16:00
+B|52.00401|5.91042|Bakker Hilvers|Mo-Fr 08:00-17:30; Sa 08:00-16:00
+B|52.00781|5.81154|Go Fresh Bakery|
+B|52.01122|5.90986|Bakkerij|
+B|52.01208|5.87696|Bakkerij Reijnen en Zn|
+C|52.00344|5.93448|Café Cadans|We-Su 10:00-17:00
+C|52.00424|5.88471|Mountainbike museum|Fr-Su 09:00-17:00
+C|52.00793|5.89841|Coffee Corner|
+C|52.00945|5.91445|Brabants café|
+C|52.00983|5.90674|Canon Café|
+C|52.01007|5.96508|Oranje-Rie|Tu-Su 10:30-17:00
+C|52.01127|5.90962|Venezia|
+C|52.01556|5.82824|Rustpunt HLLBIO|
+C|52.01564|5.98629|Woodz|
+C|52.02439|5.87956|Starbucks|Mo-Fr 06:00-20:00; Sa-Su 06:00-18:00
+C|52.02442|5.87984|Shell Café|24/7
+C|52.06106|5.89948|Rustpunt De Writsaert|
+C|52.09526|5.81823|Monsieur Jacques binnenrestaurant|Mo off; Tu-Su 10:00-16:30; SH Mo 12:00-16:30
+C|52.09641|5.82013|Monsieur Jacques buitenrestaurant|
+F|52.00169|5.82564|Natuurbegraafplaats Koningsakker|
+F|52.00490|5.91972|Begraafplaats & Crematorium Moscowa|
+F|52.01314|5.96954|Begraafplaats Rosendael|
+F|52.01373|5.93723|Maqbara Rawdah Al Moslimin|
+F|52.02994|5.87486|Vredenoord|
+F|52.03230|5.93332|Nationaal verstrooiterrein Delhuyzen|sunrise-sunset
+F|52.03276|5.82563|Natuurbegraafplaats Heidepol|
+M|52.00000|5.88133|Tony's Coffee & More|Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 09:00-21:00
+M|52.00378|5.92271||Mo-Fr 06:00-23:00; Sa 07:00-23:00; Su 08:00-23:00
+M|52.00418|5.91076|PLUS|Mo-Sa 08:00-22:00; Su 12:00-18:00
+M|52.00671|5.84478||Mo-Su 06:00-22:00
+M|52.00783|5.81166|SPAR express|24/7
+M|52.02435|5.87979|Shell Select|24/7
+T|52.00791|5.81162||
+T|52.00812|5.91244||
+T|52.00831|5.89983||
+T|52.00908|5.90049||
+T|52.00947|5.90524||
+T|52.00977|5.90652||
+T|52.00988|5.91492||
+T|52.01012|5.89927||
+T|52.01121|5.91149||
+T|52.01195|5.90677||
+T|52.02443|5.87969|2theloo|
+T|52.03197|5.82480||
+T|52.09802|5.82906||
+T|52.09851|5.82765||
+W|52.00572|5.93022|Join The Pipe|
+W|52.00684|5.84459||
+W|52.03390|5.86751||
+W|52.06108|5.89952||

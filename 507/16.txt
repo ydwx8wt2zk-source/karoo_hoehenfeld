@@ -1,0 +1,93 @@
+B|50.70090|3.21450|Boulangerie Copaline|Tu-Sa 06:00-19:00; Su off
+B|50.70322|3.23464|L'artisan|
+B|50.70425|3.26442|Boulangerie du moulin|
+B|50.72145|3.34863||
+B|50.72243|3.23293|Morel|
+B|50.72310|3.23232|Pierre Alain|
+B|50.72692|3.33035|Le grain de plaisir|
+B|50.73059|3.38280|Pâtisserie Kenji|
+B|50.73159|3.29987|Caby|
+B|50.73882|3.23438|Debuf / Yves|Tu-Sa 06:30-18:30; Su 06:30-18:00
+B|50.73887|3.23328|Meerschman|
+B|50.74101|3.23107|Boulangerie Mortagne|
+B|50.74124|3.22779|Vincent|Mo 06:00-12:30,14:00-18:30; We-Fr 06:00-12:30,14:00-18:30; Sa 07:00-12:30
+B|50.74129|3.20863|Boulangerie Les délices de Gillis|
+B|50.74406|3.21427|L'inattendu Mouscron|
+B|50.76786|3.39879|Bakkerij Ottevaere|
+B|50.76933|3.26010|Bakker Wim|
+B|50.76992|3.39712|Bakkerij Christophe|
+B|50.77792|3.27976|Hoornaert|
+C|50.70060|3.21418|Ice coffee|
+C|50.71251|3.28749|Café Saint-Vaast|
+C|50.71282|3.37431|Ferme de Cavrinnes|
+C|50.72089|3.34972|Spier It|
+C|50.72887|3.32997|Le Mam's|
+C|50.73710|3.20322|Happy Times|
+C|50.73874|3.23333|Ancienne Maison Communale|
+C|50.74027|3.22712||
+C|50.74067|3.22754|L'Endroit|
+C|50.74100|3.22808|Le Zénith|
+C|50.74114|3.23442|Café de la Liesse|
+C|50.74403|3.21201|La Fraternelle|
+C|50.74451|3.21563||
+C|50.76599|3.25685|De Weimeersen|
+C|50.77744|3.23238|De Smesse|
+C|50.77751|3.27887|Café De Sportwereld|
+F|50.70469|3.36717|Cimetière d'Herrines-Lez-Pecq|
+F|50.70563|3.31418||
+F|50.70839|3.26501||
+F|50.70887|3.35114||
+F|50.71361|3.28726||
+F|50.71787|3.35550||
+F|50.71812|3.35532|Spiere (Espierres) Churchyard|
+F|50.71812|3.35559||
+F|50.72083|3.35860||
+F|50.72571|3.22745|Cimetière d'Herseaux - Begraafplaats van Herzeeuw|
+F|50.72976|3.38350||
+F|50.73115|3.30626||
+F|50.73246|3.20207|Cimetière du Mont-à-Leux - Kerkhof van Mont-à-Leux|
+F|50.74001|3.33182|Kooigem Churchyard|
+F|50.74010|3.33182||
+F|50.74051|3.23764||
+F|50.74495|3.37545|Begraafplaats Sint-Denijs|
+F|50.74955|3.20590|Cimetière Nouveau Monde - Begraafplaats Nieuwe Wereld|
+F|50.76501|3.26486|Begraafplaats Rollegem|
+F|50.77134|3.39853|Begraafplaats Moen|
+F|50.77214|3.28044||
+F|50.77223|3.28094|Bellegem Communal Cemetery|
+F|50.78105|3.22807||
+F|50.78116|3.22826|Aalbeke Communal Cemetery|
+F|50.79148|3.24719||
+M|50.70240|3.34204|Mazette épicerie|
+M|50.70376|3.21967|Match|
+M|50.70616|3.26537|Chez Vivi|
+M|50.70710|3.20118|KSM|Mo-Fr 08:00-00:00; Sa 09:00-01:00; Su 10:00-23:00
+M|50.71493|3.24399|Spar|
+M|50.71753|3.27459|Intermarché|Mo-Sa 09:30-18:30; Su 10:00-18:30; PH off
+M|50.72309|3.23612|Chez Louis|Tu-Sa 08:00-12:30,15:00-19:00
+M|50.72617|3.30316|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.72794|3.31045|ALDI|
+M|50.72968|3.32942|Chez Momo|
+M|50.72982|3.20740|Intermarché Super|
+M|50.72999|3.31662|Lidl|
+M|50.73101|3.20547|AD Delhaize|
+M|50.73746|3.20293|Carrefour Market|Mo-Sa 08:00-20:00; Su 08:30-12:30
+M|50.74223|3.23482||
+M|50.74426|3.23396|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00; Su,PH off
+M|50.74451|3.21186|En Vrac|
+M|50.74608|3.23570|Delhaize|
+M|50.74786|3.22893|Aldi|
+M|50.74800|3.22846|O'Cool|
+M|50.74956|3.21247|Colruyt|Mo-Sa 08:00-20:00; Fr 08:00-21:00
+M|50.75239|3.20272|Lidl|
+M|50.75553|3.20112|Aldi|
+M|50.75845|3.22244|Spar|
+M|50.76684|3.25763|Mouton|
+M|50.77385|3.27399|AD Delhaize|Mo 13:30-18:45; Tu-Sa 08:30-18:45; Su 08:30-12:00
+M|50.77757|3.23222|Voeding bergske bvba|
+M|50.78786|3.34703|Hoeve de Drie Linden|Mo,Tu 08:30-12:00,16:00-18:00; Th,Fr 08:30-18:00; Sa 08:30-17:00
+T|50.70712|3.21205||
+T|50.71118|3.21031||
+W|50.70705|3.21308||
+W|50.70852|3.21149||
+W|50.73984|3.33135||

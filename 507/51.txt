@@ -1,0 +1,45 @@
+B|50.70085|10.36106||
+B|50.72115|10.35895|Bäcker Jäger|
+B|50.72538|10.35365|Bäckerei Frank|
+B|50.75029|10.34809|Backhaus Narhstedt|
+B|50.75592|10.32381|Backhaus Jäger|
+B|50.75761|10.33010|Bäckerei & Konditorei Weyh|
+B|50.77819|10.39775|Bäckerei & Konditorei Weyh|
+B|50.79488|10.30749|Bäckerei Konditorei Hill|
+B|50.79647|10.27425|Bäckerei Eckardt GmbH|
+B|50.79824|10.29910|Backhaus Nahrstedt|Mo-Fr 06:00-17:30; Sa 06:00-11:30
+C|50.70498|10.29275|Café an der Cottaplantage|
+C|50.79050|10.21650|Sonjas Eisdiele|Sa, Su 14:00-18:00
+C|50.79749|10.30422|Eiskaffee Schellenberg|Fr-We 13:00-18:00
+F|50.70019|10.29289||
+F|50.70098|10.21533||
+F|50.70429|10.39594||
+F|50.71217|10.25270||
+F|50.71289|10.37364||
+F|50.72587|10.29472||
+F|50.72645|10.34987||
+F|50.73999|10.37178|alter Friedhof|
+F|50.74096|10.37072||
+F|50.75691|10.34411||
+F|50.75846|10.30637||
+F|50.76637|10.38749||
+F|50.78043|10.39906||
+F|50.78609|10.34199|Gemeindefriedhof|
+F|50.78638|10.26969||
+F|50.78716|10.21085|Gemeindefriedhof Langenfeld|
+F|50.78827|10.22922||
+F|50.78967|10.27653|Gemeindefriedhof|
+F|50.79645|10.33675|Erbbegräbnisstätte der Familie von Stein-Liebenstein|
+F|50.79838|10.36569|Friedhod Bairoda|
+M|50.70091|10.36067|Norma|
+M|50.70418|10.21710|Kaufmarkt|
+M|50.71703|10.37860|Nahkauf|
+M|50.72129|10.35918|Penny|Mo-Sa 07:00-20:00; Su, PH off
+M|50.75032|10.34785|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.75865|10.33255|Norma|Mo-Sa 08:00-20:00
+M|50.75900|10.32882|Edeka|Mo-Fr 08:00-20:00; Sa 07:00-20:00; 00:00-24:00
+M|50.79360|10.30155|Netto Marken-Discount|Mo-Sa 07:00-20:00
+T|50.72314|10.29809||
+T|50.74314|10.20350||24/7
+W|50.72500|10.35139||
+W|50.76167|10.31548|Trinkwasserentnahmestelle|

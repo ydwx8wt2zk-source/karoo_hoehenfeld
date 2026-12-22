@@ -1,0 +1,78 @@
+B|49.80177|8.34445|Backhaus Lüning|Mo-Sa 07:00-22:00,Su 07:30-11:00
+B|49.83721|8.35046|Fräulein Fine|
+B|49.84483|8.35323|Schäfer Dein Bäcker|Mo-Sa 06:00-19:00; Su 08:00-18:00
+B|49.84545|8.36183|Werner's Backstube|Mo-Fr 06:00-18:30; Sa 06:00-18:00; Su 07:00-17:00
+B|49.84553|8.35590|Bäckerei Theurer|Mo-Sa 08:00-19:00; Su,PH off
+B|49.85616|8.36238|Reuther|Mo-Fr 06:50-18:00; Sa 06:50-12:00
+B|49.85769|8.35881|Schäfer Dein Bäcker|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:00-17:00
+B|49.86071|8.32972|Bäcker Görtz|Mo-Fr 06:00-20:00; Sa 06:30-20:00; Su 07:30-12:00
+B|49.86078|8.23750|Bäckerei Sieben|Mo-Sa 06:30-12:00
+B|49.86223|8.24797|Holzofenbäckerei Förster|
+B|49.86315|8.33202|Werners Backstube|
+B|49.87193|8.33923|Bäckerei Strub|Mo,We-Fr 07:00-13:00; Sa 07:00-12:00; Tu,Su off
+B|49.87374|8.33739|Dietz Wilhelm|
+B|49.87475|8.33667|Reuther|Mo-Fr 06:30-18:00; Sa 06:30-12:30; Su 08:00-10:30
+B|49.88989|8.22049|Werner's Backstube|Mo-Sa 06:00-20:00; Su 07:00-11:00
+B|49.89949|8.29701|Bäckerei Mayer|
+C|49.84007|8.23889|Undenheimer Eis Häuschen|Tu-Su 14:00-20:00
+C|49.85256|8.35475|Cafe Klatsch am Markt|
+C|49.85280|8.35637|Havana|
+C|49.85288|8.35644|Altstadtcafe Oppenheim|We-Su 07:30-18:00; Mo,Tu off, PH 07:30-18:00
+C|49.87284|8.34230|Eis Morano|Mo-Su 10:00-21:00
+C|49.87371|8.34230|Eiscafé Riviera|
+C|49.87461|8.33615|Cafe Genussheldin|
+C|49.88464|8.22463|cAPEccino|"Ab und zu Sonntags/Feiertags bei gutem Wetter. Für Nähere Infos siehe Social Media!"
+C|49.88603|8.26647|Eisbar Maxim2|Mo-Su 10:00-00:00
+F|49.80072|8.33972||
+F|49.80157|8.34272|Friedhof Guntersblum|
+F|49.81303|8.28567|Friedhof Uelversheim|
+F|49.81869|8.34192|Friedhof Ludwigshöhe|
+F|49.81929|8.27088|Friedhof Weinolsheim|
+F|49.82858|8.29616|Friedhof Dalheim|
+F|49.83664|8.25828|Friedhof Friesenheim|
+F|49.83759|8.35550|Friedhof Dienheim|
+F|49.84117|8.21409|Friedhof Undenheim|
+F|49.84357|8.31714|Friedhof Dexheim|
+F|49.85087|8.25036|Friedhof Köngernheim|
+F|49.85166|8.35877|Jüdischer Friedhof Oppenheim|
+F|49.85226|8.35066|Friedhof Oppenheim|
+F|49.85595|8.23883|Jüdischer Friedhof|
+F|49.85746|8.23468|Friedhof Hahnheim|
+F|49.85854|8.25784|Neuer Friedhof|
+F|49.86099|8.31239|Friedhof Schwabsburg|
+F|49.86171|8.25640|Altere Friedhof|
+F|49.87487|8.33397|Evangelischer Friedhof Nierstein|
+F|49.87707|8.25997|Jüdischer Friedhof Mommenheim|
+F|49.87865|8.33750|Katholischer Friedhof Nierstein|
+F|49.88443|8.26435|Friedhof Mommenheim|
+F|49.88505|8.39432|Friedhof Geinsheim|
+F|49.88526|8.20138|Friedhof Sörgenloch|
+F|49.88559|8.20537|Jüdischer Friedhof|
+F|49.88923|8.22510|Friedhof Zornheim|
+F|49.89663|8.38317|Friedhof Hessenaue|
+M|49.80075|8.34541|Aldi Süd|Mo-Sa 08:00-20:00;PH off
+M|49.80185|8.34479|Rewe|
+M|49.84098|8.23875|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.84117|8.24034|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.84137|8.24233|REWE|Mo-Sa 07:00-22:00
+M|49.84481|8.35251|Lidl|Mo-Sa 07:00-21:00; PH off
+M|49.84545|8.35609|Edeka|Mo-Sa 08:00-21:00
+M|49.84641|8.36159|Kaufland|Mo-Sa 07:00-22:00
+M|49.84664|8.35381|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.86058|8.32965|REWE|Mo-Sa 07:00-22:00; PH off
+M|49.86303|8.33017|ALDI Süd|Mo-Sa 08:00-20:00
+M|49.86320|8.33181|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.87184|8.33854|Weltladen|Mo-Sa 10:00-13:00, Mo,Tu,Th,Fr 15:00-18:00
+M|49.88503|8.26272|PENNY|Mo-Sa 07:30-20:00
+M|49.88646|8.26386|Wasgau|Mo-Sa 08:00-21:00
+M|49.88982|8.22021|Netto Marken-Discount|Mo-Sa 07:00-21:00
+T|49.80369|8.33902||
+T|49.82667|8.34420||
+T|49.83949|8.21839||
+T|49.83952|8.21838||
+T|49.85302|8.35468||
+T|49.85372|8.35416||
+T|49.85565|8.38021||
+T|49.87504|8.33670||
+T|49.88969|8.33544||
+W|49.85622|8.35775||

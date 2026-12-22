@@ -1,0 +1,105 @@
+B|48.80454|8.86249|Haus des Bäckers|Tu-Fr 05:00-13:00,14:30-18:00; Sa 05:00-12:00; Su 07:30-10:30
+B|48.80812|8.94621|Bäckerei Diefenbach|Mo-Fr 06:00-12:30,14:30-18:00; Sa 06:00-12:30
+B|48.80914|8.94502|Bäckerei Zachert|
+B|48.80915|8.94503|Zachert|
+B|48.81051|8.95477|Bäckerei Diefenbach|Mo-Sa 06:00-19:00
+B|48.81248|8.97844|Diefenbach|
+B|48.81548|8.90930|Sehne|
+B|48.82376|8.80780|Sehne|Mo-Sa 06:00-20:00; Su 08:00-11:00
+B|48.82433|8.80199|Böss|Tu-Fr 14:30-17:00, Sa 06:30-12:00, Su 08:00-11:00, Tu-Fr 06:00-13:00
+B|48.83540|8.83502|Bäckerei Jäkle|Sa 06:30-12:00; Tu-Fr 06:30-12:30, 15:00-17:30; Su 08:00-11:00, 14:00-16:00
+B|48.83681|8.91353|Markt-Bäckerei|Mo-Sa 08:00-21:00; Su,PH off
+B|48.83701|8.84370|Bäckerei / Café Raisch|Mo-Fr 06:00-18:00; Su 08:00-17:00; Sa 06:00-18:00
+B|48.84659|8.92600|Diefenbach|
+B|48.84693|8.92826|Backhaus Weissach|
+B|48.84715|8.92500|Clement|
+B|48.84757|8.97973|Sehne|Mo-Sa 06:30-20:00
+B|48.85341|8.98255|Diefenbach Bäckerei & Konditorei|Mo-Fr 06:00-12:30, 14:30-18:00; Sa 06:00-12:30; Su 07:30-11:00
+B|48.86398|8.86361|Backhaus|
+B|48.87053|8.81708|Hailer|Mo-Fr 05:30-18:30; Sa 05:30-13:00
+B|48.87198|8.81922|Dihlmann|
+B|48.87232|8.82527|Katz|Mo-Sa 07:00-22:00; Su 08:00-11:00
+B|48.88739|8.90058|Bäckerei Dihlmann|
+B|48.89134|8.85072|Bäckerei Meeh|
+B|48.89461|8.93963|Clement|Tu-Fr 06:30-12:30,15:00-18:00; Sa 06:30-12:00; Mo 06:30-12:30; Su 07:30-10:30
+C|48.80764|8.94749|Die Eiserei|Mo-Fr 14:00-20:00; Sa, Su 13:00-20:00
+C|48.80810|8.94504|Bäckerei Diefenbach|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:30-17:00
+C|48.81213|8.90145|Anna Rosa|Th-Sa 10:00-17:30
+C|48.81231|8.97950|Di Geronimo Gelato & Cafe|off
+C|48.82437|8.80211|Böss|Sa 06:30-12:00; Tu-Fr 06:30-13:00,15:00-18:00; Su,PH 13:30-18:00
+C|48.82987|8.92085|CVJM-Cafe|Su
+C|48.83363|8.91335|Bäckerei Clement|
+C|48.83548|8.83492|Jäkle|
+C|48.83609|8.83315|Gelateria Gioia|Mar-Oct: Mo-Su 12:00-20:00
+C|48.83699|8.84374|Raisch Bäckerei Konditorei Café|
+C|48.85312|8.98138|Kat's Eislädle|
+C|48.85315|8.89915|Casino|
+C|48.85498|8.82548|Herzens Cafe|
+C|48.86277|8.86291|Winter's Roll|
+C|48.86346|8.86335|MAHLWERK-Café, Bäckerei & Mühlenladen|
+C|48.86451|8.85964|CVJM - Tobelcafé|Su 14:00-18:00
+C|48.87042|8.82582|Hofcafé auf dem Münzi|
+C|48.89134|8.85080|Ettli Kaffee|
+C|48.89149|8.85155|Café im Museum|Tu-Su 14:00-18:00; We off; Fr off; Sa off
+F|48.80290|8.82043|Friedhof Mühlhausen/Lehningen|
+F|48.80433|8.82516|Friedhof bei der kath. Kirche|
+F|48.80499|8.85737|Friedhof Heimsheim|
+F|48.80596|8.82284|Evangelischer Friedhof Mühlhausen|
+F|48.81211|8.95082||
+F|48.81307|8.97412||
+F|48.81434|8.90460|Friedhof Perouse|
+F|48.83162|8.91400||
+F|48.83207|8.80085|Friedwald Friolzheim|
+F|48.83669|8.83627|Friedhof Friolzheim|
+F|48.84850|8.92941|Friedhof Weissach|
+F|48.85111|8.83214|Friedhof Wimsheim|
+F|48.85384|8.98002|Friedhof Heimerdingen|
+F|48.85455|8.85309|Familienfriedhof auf Obermönsheim|
+F|48.85971|8.86914|Friedhof Mönsheim|
+F|48.87362|8.81856|Friedhof Wurmberg|
+F|48.87905|8.96331|Friedhof Eberdingen|
+F|48.87998|8.80118|Friedhof Neubärental|
+F|48.88647|8.89687|Friedhof Iptingen|
+F|48.88849|8.85257|Friedhof Wiernsheim|
+F|48.89187|8.93878|Friedhof Nussdorf|
+F|48.89521|8.87476|Friedhof Serres|
+F|48.89682|8.97236|Friedhof Riet|
+F|48.89735|8.80533|Bestattungswald Niefern-Öschelbronn|
+F|48.89810|8.80670|Neuer Friedhof Öschelbronn|
+M|48.80378|8.85970|Gommels Biohofladen|
+M|48.80702|8.95489|EDEKA|Mo-Sa 08:00-21:00; PH off
+M|48.80836|8.94583|Edeka|Mo-Fr 08:00-20:00; Sa 07:00-20:00
+M|48.80899|8.94557|Bio Bader|
+M|48.80978|8.86013|Edeka|Mo-Sa 08:00-21:00
+M|48.81033|8.85991|Lidl|Mo-Sa 07:00-21:00
+M|48.81156|8.95471|Aldi Süd|Mo-Sa 07:00-21:00; PH off, Mo-Sa 07:00-21:00
+M|48.81261|8.97915|Gebers Landmarkt|Mo-Fr 08:00-19:00; Sa 07:30-13:00
+M|48.81523|8.90943|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|48.82391|8.80798|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|48.83664|8.84417|Aldi Süd|Mo-Sa 08:00-20:00
+M|48.83672|8.91385|EDEKA Baisch|Mo-Sa 08:00-21:00;Su,PH off
+M|48.83770|8.84545|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|48.84656|8.92612|Rewe|Mo-Sa 07:00-22:00
+M|48.84730|8.82482|EDEKA|Mo-Sa 08:00-20:00
+M|48.84744|8.97992|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|48.86395|8.86300|Mühlenladen Decker + Mönch|Mo-Fr 06:00-18:00; Sa 06:00-13:00
+M|48.86911|8.85380|Lidl|Mo-Sa 07:00-21:00
+M|48.87207|8.82507|Rewe|Mo-Sa 07:00-22:00
+M|48.87209|8.82593|Aldi Süd|Mo-Sa 08:00-20:00
+M|48.87904|8.96487|Eitelbeck|Mo-Tu,Th,Fr 06:30-13:00,15:00-18:00; We 06:30-13:00; Sa 06:30-12:30; PH,Su off
+M|48.88103|8.96373|Beck's Hof-Markt|Mo-Th 09:00-13:00,15:00-18:00; Fr 09:00-18:00; Sa 08:30-13:00; Su,PH off
+M|48.88487|8.99558|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|48.89151|8.86074|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|48.89183|8.86104|Edeka Schröter|Mo-Sa 08:00-20:00
+M|48.89526|8.93956|Ba-Bü Markt|Mo-Th 09:00-19:00; Fr,Sa 09:00-19:00; Su 09:00-13:00
+M|48.89675|8.86075|Getränkemarkt|
+T|48.80818|8.94760||
+T|48.80831|8.94748||Mo-We, Fr 09:30-12:30; Th 07:30-12:30, 16:00-18:00
+T|48.81782|8.97239||
+T|48.82294|8.88788||24/7
+T|48.82434|8.88909||
+T|48.83055|8.80064||24/7
+T|48.84832|8.92944||
+T|48.89120|8.85294||
+W|48.88613|8.89725||
+W|48.88654|8.89704||

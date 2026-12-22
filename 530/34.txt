@@ -1,0 +1,24 @@
+B|53.09575|6.85916|Wim Zijlema|
+B|53.09661|6.87130|Bakkerij Riedstra|
+C|53.08831|6.97118|Rustpunt Martha's tuin|
+C|53.08916|6.90126|Rustpunt Omange Terra Art|
+F|53.00661|6.91681||
+F|53.00663|6.92427||
+F|53.02647|6.83520||
+F|53.02804|6.85068||
+F|53.03486|6.93407|Algemene Begraafplaats Zuiderkolonie|
+F|53.03554|6.88574|Familiebegraafplaats Uniken|
+F|53.06432|6.94466||
+F|53.06745|6.86772||
+F|53.07487|6.95885|Hervormde Begraafplaats|
+F|53.07564|6.85993||
+F|53.07980|6.96830|Kerkhof Gereformeerde Kerk|
+F|53.08220|6.90136|Joodse begraafplaats|
+F|53.08824|6.97823|Lutherse begraafplaats|
+F|53.09177|6.90718|Kerkhof Hervormde Gemeente Ommelanderwijk - Zuidwending|
+F|53.09836|6.87672|R.K. Kerkhof|
+M|53.00103|6.93176|SPAR Pomp|Mo-Sa 06:15-18:00; Su off
+M|53.07927|6.96892|Poiesz|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00; Su 12:00-17:00
+M|53.08543|6.86633|PLUS|Mo-Sa 08:00-20:00; Su 11:00-18:00
+M|53.09580|6.85974|Jumbo|Mo,Tu,We,Th,Fr,Sa 07:00-21:00; Su 10:00-19:00
+M|53.09815|6.98577|ALDI|Mo-Sa 08:00-20:00; Su 12:00-17:00

@@ -1,0 +1,24 @@
+B|49.10726|11.97759|Josef Seidl, Bäckerei — Lebensmittel|Mo-Fr 06:30-12:30,14:00-18:00; Sa 06:30-13:00
+B|49.10732|11.97698|Lebensmittel und Bäckerei Seidl|Mo-Fr 06:30-12:30; Tu-Fr 14:00-18:00; Sa 06:30-13:00
+B|49.16181|11.95385|Zenger|Mo-Fr 06:15-12:15, Mo,Tu,Th,Fr 14:00-18:00, Sa 06:15-12:00
+B|49.16201|11.94656|Bäckerei & Café Moser in Kallmünz|Mo-Sa 07:00-20:00; Su 07:00-11:00
+C|49.15708|11.80965|Kuhstallcafe Illkofen|
+C|49.15991|11.95729|Schmalzkuchel|Fr-Su 11:00-18:00
+C|49.16033|11.95616|Café Servus zur Mühle|09:00-19:00; Tu off
+C|49.16174|11.95388|Grande|"Bei schönem Wetter täglich ab 13 Uhr"
+F|49.10614|11.97422||
+F|49.10970|11.93127||
+F|49.11011|11.93167||
+F|49.12974|11.90728|Friedhof Hochdorf|
+F|49.13723|11.86574|Fhf. Rechberg|
+F|49.14326|11.84639||
+F|49.14483|11.99822||
+F|49.16091|11.95933||
+F|49.18411|11.93328||
+M|49.10730|11.97701|Lebensmittel und Bäckerei Seidl|Mo-Fr 06:30-12:30; Tu-Fr 14:00-18:00; Sa 06:30-13:00
+M|49.15936|11.95950|EDEKA|Mo-Fr 08:00-19:00; Sa 07:30-18:00; PH off
+M|49.16203|11.94619|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+T|49.16036|11.95275||
+T|49.16214|11.95650||
+W|49.16100|11.95894||
+W|49.16152|11.95551||

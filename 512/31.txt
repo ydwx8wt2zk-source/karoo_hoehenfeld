@@ -1,0 +1,156 @@
+B|51.20162|6.21502||Sa-Su 08:00-15:00
+B|51.20260|6.34210|Büsch|
+B|51.20279|6.34512|Weschmann|Mo,Tu,We 07:00-13:00; Fr 07:00-13:00, 14:30-17:00; Sa 06:30-13:00; Su 13:30-16:00; Th, PH off
+B|51.20361|6.38842|Stinges|Mo-Fr 07:00-19:00; Sa 07:00-16:00; Su 08:00-11:30; PH 08:00-11:30 // "nur erster Feiertag"
+B|51.20478|6.34365|Stinges|
+B|51.20673|6.39124|Weyers|Mo-Fr 05:30-18:00; Sa 05:30-13:00; Su 08:00-12:00
+B|51.21417|6.27435|Kamps|
+B|51.21445|6.27170|Büsch|Mo-Sa 07:00-21:00; Sa 07:00-12:00
+B|51.21606|6.27199|Stinges Waldniel 2|
+B|51.21921|6.27577|Kamps|
+B|51.23309|6.24854|Boots|
+B|51.23356|6.24215|Stinges Amern|
+B|51.24354|6.33710|Stinges|Mo-Fr 07:00-18:00; Sa 07:00-14:00
+B|51.24358|6.20940|Erich Lehnen|Mo 06:30-12:30; Tu-Fr 06:30-12:30,14:30-18:00; Sa 06:30-13:00; Su 08:30-11:00
+B|51.24492|6.38323|Pesch Filiale 1|Mo-Fr 05:00-18:00; Sa 05:00-13:00; Su 08:00-11:30
+B|51.24650|6.39415|Horsthemke|Mo-Sa 07:00-21:00
+B|51.25102|6.33290|Stinges|Mo-Fr 07:00-18:00; Sa 07:00-14:00
+B|51.25148|6.32768|Kamps|Mo-Fr 08:00-20:00; Sa 08:00-16:00
+B|51.25462|6.34482|Stinges|Mo-Fr 06:00-18:00; Sa 06:00-15:00
+B|51.25494|6.39859|Stinges Viersen 3|Mo-Fr 06:00-18:00; Sa 06:00-15:00; Su 07:00-11:30
+B|51.25512|6.39101|Kamps|Mo-Fr 07:00-19:00; Sa 07:00-16:00; Su 08:00-17:00
+B|51.25544|6.39128|Stinges Viersen 2|Mo-Fr 07:00-19:00; Sa 07:00-16:00; Su 08:00-11:00
+B|51.25579|6.39037|Backwerk|Mo-Fr 06:30-19:00; Sa 08:00-17:00; Su 08:00-14:00
+B|51.25758|6.38553|Kamps|Mo-Fr 07:00-20:00; Sa 07:00-18:00
+B|51.26285|6.33845|Bäckerei Hendker|Mo,Sa 06:30-13:00; Tu-Fr 06:30-18:00; Su 08:00-12:00
+B|51.26637|6.34287|Stinges|Mo-Fr 06:30-18:30; Sa 06:30-16:00; Su 07:30-11:00
+B|51.26764|6.39508|Pesch|Mo-Fr 06:00-17:30; Sa 07:00-13:00; Su 08:00-11:00
+B|51.27170|6.27203|Achten|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-11:00
+B|51.28099|6.24244|Oomen|
+B|51.28127|6.24477|Bäckerei Achten|
+B|51.28536|6.37183|Stinges Süchteln|Mo-Fr 07:00-18:00; Sa 07:00-14:00
+B|51.28629|6.36380|Stinges Süchteln 3|Mo-Sa 07:00-20:00
+B|51.28666|6.36909|Hoehnen Mühlencafé Viersen|Mo-Fr 06:00-18:00; Sa 06:00-16:00; Su 07:30-16:00
+B|51.29458|6.36419|Stinges|Mo-Fr 06:30-18:30; Sa 06:30-15:30; Su 08:00-11:00
+B|51.29680|6.24446|Stinges|
+C|51.20030|6.21810|Eiscafe Euro|
+C|51.20197|6.34722|Luce|
+C|51.20351|6.38872|Eiscafe De Bona|
+C|51.20470|6.34384|Eiscafe De Bona|Feb-Nov 08:30-20:00
+C|51.20755|6.38233|Café Q|Sa,Su,PH 10:00-18:00
+C|51.21298|6.27340|Eiscafe Picolino|Mo-Su 11:00-23:00
+C|51.21375|6.27236|Markt-Café|We-Sa 09:00-18:00
+C|51.21384|6.27232|Ferne Welten|Tu-Su 09:00-17:30; Mo off
+C|51.21429|6.22318|Café Landei|Mo-Su 10:00-16:00
+C|51.21749|6.22332|Tino's Eiscafé|
+C|51.21778|6.22341|Mariandl|We-Su 09:00-17:00
+C|51.23243|6.23915|Eiscafe Longo|
+C|51.23591|6.37373|Kalte Freude Eismanufaktur|Mo-Su 12:00-20:00; Tu off
+C|51.24943|6.33460|Café Kantinchen|We,Th 10:00-15:00; Fr,Sa 10:00-22:00; Su 10:00-17:00
+C|51.25156|6.33382|Café Thekengold|Tu-Th 09:00-18:00; Fr-Su 09:00-23:00
+C|51.25159|6.33443|Robin Hood|Mo-Fr 09:00-16:00, Sa 09:00-15:00
+C|51.25175|6.33473|Marktcafé "Die Roders"|We-Su 08:00-18:00
+C|51.25185|6.33532|Eiscafe Valenzia|
+C|51.25205|6.33494|Eiscafé Sicilia|09:00-22:00
+C|51.25232|6.39734|Cafe Sero|
+C|51.25287|6.39520|Becker|Mo-Fr 08:00-18:00; Sa 08:00-17:00; Su 10:00-18:00
+C|51.25337|6.33890|Eiscafe Felice|10:00-23:00
+C|51.25377|6.39216|Das Kaffeehaus|Mo-Sa 08:30-18:30; Su 09:00-18:00
+C|51.25591|6.39016|Da Beti|
+C|51.25670|6.38922|Tchibo|Mo-Fr 09:00-19:00; Sa 09:00-16:00
+C|51.25683|6.38963|Cafe Extrablatt|Mo-Sa 08:30-24:00; Su,PH 09:30-24:00
+C|51.25711|6.38867|Delikat|Mo-Sa 10:00-20:00; Su 12:00-20:00
+C|51.25714|6.38984|Cellitino|
+C|51.25816|6.38972|Benzer‘s|
+C|51.25840|6.38630|Eiscafe Cortina|
+C|51.25862|6.39006|Cafe MOKKA|Tu-Fr 09:00-21:00; Sa-Mo 09:00-15:00
+C|51.25870|6.38721|Stinges Viersen|Mo-Fr 08:00-13:00, Mo,Tu,Th 14:00-18:00
+C|51.25934|6.38953|Zur alten Rösterei|Mo-Su 07:00-20:00
+C|51.25956|6.38686|Cafe Kerskens|Mo-Fr 07:00-19:00; Sa 07:00-13:30, PH,Su 13:00-17:00
+C|51.26020|6.38732|Bubble Tea|
+C|51.26805|6.39639|Eisdiele Pompea|Mo-Su 12:00-20:00
+C|51.27101|6.27410|BoDo|Mo 15:00-17:30; Th 09:30-11:30; Fr 15:00-18:00; Sa 14:00-16:30; Su 11:30-16:00
+C|51.28071|6.35733|ASV Waldbistro|Tu-Fr 17:00-22:00; Sa-Su 12:00-22:00
+C|51.28532|6.37214|Eiscafé Daniele Zanco|Mo-Su 10:00-22:00; Tu,Fr 09:30-22:00
+C|51.28570|6.37191|Eiscafé Daniele|Mo-Su 10:00-22:00; Tu,Fr 09:30-22:00
+C|51.29733|6.36133|Eisdiele Linda|Mo-Su 11:00-22:00
+F|51.20219|6.38323|Städtischer Friedhof Venn|
+F|51.20912|6.34399|Städtischer Friedhof Hardt|
+F|51.21016|6.30559|Gedenkstätte für die Opfer der NS-Psychiatrie in Waldniel-Hostert|
+F|51.21432|6.26730|Jüdischer Friedhof Häsenberg|
+F|51.21458|6.27730|Katholischer Friedhof Waldniel|
+F|51.21496|6.27010|Evangelischer Friedhof Häsenberg|
+F|51.22952|6.23851|Friedhof Amern - Sankt Anton|
+F|51.23119|6.25606|Friedhof Amern St. Georg|
+F|51.24035|6.38337|Friedhof Bockert|
+F|51.24335|6.21373|Friedhof Born|
+F|51.24889|6.37929|Friedhof Auf der Löh|
+F|51.25183|6.38031|Friedhof Auf der Löh|
+F|51.25401|6.26374|Friedhof Dilkrath|
+F|51.25430|6.39368|Alter evangelischer Friedhof Viersen|
+F|51.25888|6.34356|Jüdischer Friedhof Kampweg|
+F|51.26344|6.32908|Friedhof Dülken|
+F|51.27175|6.26853|Friedhof Boisheim|
+F|51.27724|6.24335|Friedhof Schaag|
+F|51.27962|6.36440|Friedhof Süchteln|
+F|51.28645|6.20594|Friedhof Bracht|
+F|51.28710|6.35661|Jüdischer Friedhof Süchteln|
+F|51.28827|6.36952|Alter evangelischer Friedhof Süchteln|
+F|51.29089|6.31633|Friedhof Dornbusch (St. Maria Helferin der Christen)|
+F|51.29364|6.34647|LVR Friedhofanlage|
+M|51.20232|6.21824|Rewe|Mo-Sa 07:00-21:00
+M|51.20249|6.22093|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.20279|6.34228|Edeka Endt|Mo-Sa 07:00-21:00; PH off
+M|51.20364|6.38828|Penny|Mo-Sa 07:00-22:00
+M|51.20898|6.33730|ALDI Süd|Mo-Sa 08:00-20:00
+M|51.21117|6.26720|Lidl Waldniel|Mo-Sa 07:00-21:00
+M|51.21406|6.27477|Netto Marken-Discount|Mo-Sa 07:00-22:00; PH off
+M|51.21462|6.27177|EDEKA Dahmen|Mo-Sa 07:00-21:00
+M|51.21614|6.27160|Penny Waldniel|
+M|51.21786|6.27378|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|51.22099|6.27157|Landmarkt Lentzen|Mo-Fr 09:00-18:30; Sa 09:00-15:00
+M|51.22917|6.34432|Geli's Dorflädchen|
+M|51.23381|6.24215|Rewe Amern|Mo-Sa 07:00-22:00
+M|51.23386|6.24329|Norma|Mo-Sa 07:00-20:00
+M|51.23925|6.25047|HIT|
+M|51.24343|6.33729|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.24643|6.39450|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|51.25051|6.26580|Dilkrather Bauernlädchen|
+M|51.25124|6.32756|Kaufland|Mo-Sa 07:00-22:00
+M|51.25262|6.33204|EDEKA|Mo-Sa 08:00-21:00
+M|51.25295|6.32492|Norma Dülken|Mo-Sa 08:00-21:00
+M|51.25340|6.39316|Al-Sultan|
+M|51.25349|6.39303|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.25478|6.39727|Indian Asia Store|
+M|51.25486|6.34576|Aldi Süd|Mo-Sa 07:00-21:00; PH off
+M|51.25528|6.39824|Vienhues Biomarkt|Mo-Fr 08:30-19:00; Sa 08:30-15:00
+M|51.25641|6.38959|Reformhaus Goll|Mo-Fr 09:00-18:30; Sa 08:30-14:00
+M|51.25656|6.38879|Sahin Market|Mo-Fr 09:00-19:00; Sa 09:00-18:00
+M|51.25740|6.38485|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.25823|6.38836|Monsun|
+M|51.25833|6.38662|arabische Lebensmittel|
+M|51.25840|6.38933|nahkauf Trott|Mo-Sa 07:00-20:00
+M|51.26013|6.33548|Lidl Dülken|Mo-Sa 07:00-21:00
+M|51.26104|6.38625|Ikizler Market|Mo-Sa 08:00-17:00
+M|51.26657|6.34402|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|51.26834|6.38168|Aldi Süd|Mo-Sa 08:00-20:00
+M|51.27100|6.27417|DORV-Laden BoDo|Mo-Fr 08:00-13:00,15:00-18:00; Sa 08:00-13:00
+M|51.28040|6.37316|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|51.28130|6.24480|Netto Marken-Discount|Mo-Sa 07:00-22:00; PH off
+M|51.28528|6.37240|Kiosk|Mo-Fr 06:00-22:30; Sa,Su 07:00-22:30
+M|51.28584|6.36916|Eine Welt Laden|Tu,Fr 09:30-12:00; Th 16:00-18:00
+M|51.28653|6.36399|Rewe|Mo-Sa 07:00-22:00
+M|51.28715|6.37859|Lidl|Mo-Sa 07:00-21:00
+M|51.29519|6.36360|ALDI Süchteln|Mo-Sa 08:00-20:00
+M|51.29628|6.25301|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.29665|6.24434|Penny Breyell|Mo-Sa 07:00-21:00
+T|51.21919|6.22602||
+T|51.24269|6.21146||
+T|51.24329|6.21391||
+T|51.24970|6.38016||08:00-18:00
+T|51.25368|6.39277|Utopia|
+T|51.25753|6.38476||
+T|51.25805|6.38969||
+T|51.28660|6.37112||24/7
+W|51.25207|6.33371|Trinkwasserbrunnen Dülkener Innenstadt|
+W|51.25658|6.38971|Trinkwasserbrunnen Viersen Fußgängerzone|

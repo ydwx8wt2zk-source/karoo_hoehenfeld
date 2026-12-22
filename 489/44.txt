@@ -1,0 +1,127 @@
+B|48.90156|8.80605|Jürgen's Backstüble|Mo-Fr 05:30-13:00,15:00-18:00; We off; Sa 05:30-12:00
+B|48.90568|8.81588|Bäckerei und Konditorei Meeh|Tu-Fr 06:30-13:00,15:00-18:00; Sa 06:30-12:00; Su 08:00-11:00
+B|48.91477|8.89778|Landbäckerei Dihlmann|Tu-Fr 06:00-13:00,15:00-18:00; Sa 06:00-12:30
+B|48.91738|8.98455|Bäckerei Konditorei Skonieczny|Mo-Fr 06:30-12:30,14:30-18:00; Sa 06:30-12:30; PH off
+B|48.91745|8.98423|Das Backhaus Fessler|Mo-Fr 06:00-18:30; Sa 06:00-13:00; PH off
+B|48.92400|8.97153|Katz|Mo-Fr 06:00-18:30; Sa 06:00-17:00; Su 08:00-13:00
+B|48.94020|8.83973|Sauber|
+B|48.94737|8.85023|Katz|Mo-Fr 06:00-18:30; Sa 06:30-17:00; Su 08:00-17:00
+B|48.94877|8.83980|Heidinger|Tu-Fr 06:30-18:00; Sa 06:30-13:00; Su,Mo off
+B|48.94937|8.84187|Hiltwein|Mo-Fr 06:30-12:30; Sa 06:30-11:30
+B|48.95044|8.96630|Bäckerei Katz|Mo-Sa 07:00-20:00; Su 08:00-11:00
+B|48.95281|8.93143|Bäckerei Schmid Ulrich|Mo-Fr 06:15-12:30, Th-Fr 14:30-18:00; Sa 06:30-12:00
+B|48.95287|8.84577|Wiener Feinbäcker|Mo-Fr 06:00-18:00; Sa,Su,PH 07:00-14:00
+B|48.95401|8.95697|Backhaus Fessler|Mo-Fr 04:00-19:00; Sa 04:00-16:00; Su 08:00-18:00
+B|48.95498|8.91850|Schaefer|Mo-Fr 06:00-18:30; Sa 06:00-13:00; Su 07:00-11:00
+B|48.95594|8.92212|Backhaus Fessler|Mo-Fr 06:30-19:30; Sa 06:30-18:00
+B|48.95599|8.85141|Katz der bäcker|
+B|48.96316|8.80497|Bäckerei Burckert|
+B|48.96380|8.81230|Bäckerei Schmid|
+B|48.97733|8.98345|Clement|Mo-Fr 07:00-20:00; Sa 07:00-18:00; Su 08:00-11:00
+B|48.97734|8.86214|Edeka Schmid|
+B|48.97923|8.98800||
+B|48.99759|8.80405|Sehzade Bäckerei|
+B|48.99940|8.80951|Bäckerei Thollembeek|Mo-Fr 05:30-18:00; Sa 06:00-13:00; Su 07:30-18:00
+C|48.92406|8.97164|Katz|
+C|48.92830|8.96235|Eiscafe Vivaldi|Tu-Su,PH 09:00-20:00
+C|48.93071|8.95923|Café VAI|Tu-Th 09:00-14:00,17:00-20:00; Fr 09:00-14:00,17:00-24:00; Sa 09:00-24:00; Su 09:00-18:00; Mo off
+C|48.93228|8.95711|Peppino|Mo,We-Fr 10:00-17:00; Tu off; Sa-Su 10:00-17:00
+C|48.93257|8.96024|Bäckerei Kull|Mo 05:30-13:00; Tu-Th 05:30-18:00; Fr 05:30-17:00; Sa 05:30-12:30; PH,Su 07:15-10:30
+C|48.93495|8.96528|Café Schlossblick|We,Su 14:30-16:30
+C|48.93735|8.96017|Cafe Bistro-Shop Kleinau|Mo-Fr 08:30-17:00
+C|48.93816|8.91907|Mit Charme|Th-Fr 09:00-13:00, 14:30-18:00; Sa-Su 09:00-17:00
+C|48.94638|8.84128|Cafe Central|
+C|48.94815|8.83978|Eis Bibione|
+C|48.95015|8.85955|CENA Café & Pâtisserie|
+C|48.95125|8.84178|Eiscafé Stefanello|
+C|48.95160|8.97800|Backhaus Fessler|Mo-Fr 06:00-18:00, Sa 06:00-13:00
+C|48.95288|8.84614|Bahnhofscafe|Mo-Fr 06:00-15:00; Sa 07:00-15:00; PH,Su 08:00-15:00
+C|48.95347|8.98344|Bookafé Vaihingen-Enz|
+C|48.95388|8.91853|Bäckerei Kull Cafe Adler|Mo 05:00-12:00;Tu-Th 05:00-18:00;Fr,Sa 05:00-17:00;Su,PH 07:00-17:00
+C|48.95388|8.95670|Fessler's Backhaus live|Mo-Fr 04:00-19:00; Sa 05:00-13:00; Su 08:00-18:00
+C|48.95725|8.92017|Kommod|Sa,Su 13:00-18:00; Mo,We-Fr 09:30-18:00
+C|48.97067|8.94942|ti piace (Bistro & Café)|Th,Fr 14:00-21:00; Sa 17:00-21:00
+C|48.97700|8.86060|Café zur Kirchenburg|Su 11:00-18:00
+C|48.99965|8.81025|Klostercafe|Tu-Sa 05:30-17:30; Su 07:00-17:30; Mo off
+F|48.90563|8.81174|Alter Friedhof|
+F|48.91183|8.84577|Friedhof Pinache|
+F|48.91212|8.94776||
+F|48.91292|8.89402||
+F|48.91669|8.98852|Friedhof Enzweihingen|
+F|48.92693|8.86615||
+F|48.93194|8.86609||
+F|48.93481|8.91640|Friedhof Roßwag|
+F|48.93693|8.95729||
+F|48.93700|8.84635|Friedhof St. Peter|
+F|48.93733|8.95683|Stadtfriedhof|
+F|48.93775|8.89474|Friedhof Mühlhausen|
+F|48.93783|8.95717||
+F|48.93981|8.83896|Historischer Friedhof St. Andreas|
+F|48.94621|8.81061|Friedhof Sengach|
+F|48.94773|8.95448|KZ Friedhof|
+F|48.95185|8.97272||
+F|48.95322|8.91510|Alter Friedhof Illingen|
+F|48.96091|8.81411|Friedhof Ötisheim|
+F|48.96318|8.82562|Friedhof Schönenberg|
+F|48.96460|8.91998|Waldfriedhof Illingen|
+F|48.96822|8.94999|Alter Friedhof|
+F|48.97255|8.86000|Friedhof Lienzingen|
+F|48.97468|8.94845|Friedhof Ensingen|
+F|48.97733|8.99031|Friedhof Horrheim|
+F|48.98545|8.82520||
+F|48.99272|8.93489|Friedhof Gündelbach|
+F|48.99437|8.89574|Friedhof Schützingen|
+M|48.90288|8.80309|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|48.91603|8.98433|Mühleladen|
+M|48.91747|8.98454|Enzweihinger Dorfladen|Mo-Fr 08:00-13:00,15:00-18:30; Sa 08:00-13:00; PH off
+M|48.92510|8.97319|Lidl|
+M|48.92749|8.96678|REWE|Mo-Sa 07:00-24:00
+M|48.92827|8.95704|Vaihinger Mühle - Naturprodukte|Mo-Fr 08:00-12:15,14:00-18:00; Sa 08:30-12:30
+M|48.92931|8.96986|Aldi Süd|Mo-Sa 08:00-20:00
+M|48.93013|8.95932|Naturata bio-markt|Mo-Fr 08:00-19:00; Sa 08:00-16:00; PH off
+M|48.93076|8.96723|REWE|Mo-Sa 07:00-22:00
+M|48.93257|8.95793|GÜN-AR market|Mo-Fr 08:00-20:00; Sa 08:00-18:00; PH,Su off
+M|48.93288|8.95738|Weltladen|Mo-Fr 09:30-13:00;14:30-18:00; Sa 09:00-13:00; Su,PH off
+M|48.93331|8.86801|Nah und gut Schelske|Mo-Fr 06:30-18:30; Sa 06:30-16:00
+M|48.93693|8.80618|HIT|
+M|48.93730|8.91687|Birgits Sparlädle|Mo-Fr 07:00-12:30,15:30-18:15; Tu 07:00-12:30; Sa 07:00-12:15
+M|48.93878|8.95661|Casa Ta 2 Vaihingen / Dein Haus 2|Mo,Th 14:00-18:00; We,Fr,Sa 10:00-18:00; PH off
+M|48.94029|8.84160|Früchteparadies Hemmler|
+M|48.94099|8.84072|Grünes Blatt|Tu,Th 09:00-12:30,14:30-18:30; Fr 09:00-19:00; Sa 08:00-12:30
+M|48.94764|8.83856|Denns BioMarkt|Mo-Sa 08:00-20:00
+M|48.94963|8.84083|Babylon|
+M|48.95040|8.96601|Edeka Arlt|Mo-Sa 08:00-20:00
+M|48.95142|8.84111|REWE|Mo-Sa 08:00-22:00
+M|48.95205|8.84532|AkKaya|
+M|48.95317|8.85076|Lidl|Mo-Sa 07:00-21:00
+M|48.95374|8.90926|PENNY|
+M|48.95413|8.91189|Lidl|
+M|48.95580|8.92232|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|48.95595|8.85170|EDEKA|Mo-Sa 07:00-20:00
+M|48.95635|8.92328|EDEKA|Mo-Sa 08:00-20:00
+M|48.95770|8.84933|Aldi Süd|Mo-Sa 08:00-20:00
+M|48.96434|8.81527|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|48.96673|8.94624|Obstbau Mauch|Mo-Fr 08:30-12:00, 13:30-18:30; Sa 08:30-17:00
+M|48.96693|8.95403|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|48.97216|8.86525|Kromer|
+M|48.97740|8.98376|Penny|Mo-Sa 07:30-20:30
+M|48.99857|8.80046|Aldi Süd|Mo-Sa 08:00-20:00
+T|48.93209|8.95759||24/7
+T|48.93656|8.84690||
+T|48.93730|8.95754||
+T|48.94043|8.89460||
+T|48.94470|8.84242||
+T|48.94655|8.84031||Mo-Fr 07:00-19:00; Sa 06:00-15:00
+T|48.94717|8.95803||24/7
+T|48.95283|8.84645|Bahnhofstoilette Mühlacker|06:00-22:00
+T|48.95562|8.92017|Gemeindeverwaltung Illingen|
+T|48.95564|8.91478|Schule am Stromberg|
+T|48.95689|8.95611||
+T|48.96417|8.91929||
+T|48.97264|8.90697||
+T|48.97471|8.95958||
+T|48.99890|8.80567||
+W|48.93283|8.96346||
+W|48.93621|8.91829|Flößerbrunnen|
+W|48.96557|8.80177||
+W|48.99227|8.93906||

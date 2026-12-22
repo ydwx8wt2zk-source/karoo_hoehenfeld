@@ -1,0 +1,52 @@
+B|51.72477|10.61151|Bäckerei Anders|Mo-Sa 06:30-17:30; Su,PH 07:30-17:30
+B|51.72796|10.61044|Back-Manufaktur Wagner|
+B|51.76793|10.78742|Steinecke|Mo-Sa 06:30 - 19:00; Su,PH off
+C|51.70773|10.60209|Waldcafé Forellenteich|We-Su 11:00-17:00; PH closed "Ausgenommen Feiertage am Montag und Dienstag"
+C|51.72036|10.61459|Café am Buchholzplatz|Mo-Sa 07:00-20:00; PH off
+C|51.72474|10.61154|Café Anders|Mo-Sa 07:30-17:30; Su,PH 08:00-17:30
+C|51.72505|10.61160|Anders - Eiscafé|We-Su 12:00-18:00
+C|51.72559|10.61043|Café Zapprun|Tu-Su 08:00-18:00
+C|51.72578|10.61063|Eiscafé Venezia|
+C|51.72602|10.61027|Karthi´s Café|
+C|51.72688|10.60984|Ristorante & Pizzaria Rialto|
+C|51.72820|10.61168|Oma's Kaffeestübchen|
+C|51.72868|10.61089|a Don Eis - Café und Frozen Yoghurt|
+C|51.72952|10.60288|Hotel & Café Panorama|Mo-Su 14:00-18:00
+C|51.76462|10.66000|Café am Kurpark|Mo-We,Fr-Su 12:00-19:00; Th off
+C|51.77386|10.79118|Cafe miteinander im Diakonissen-Mutterhaus|Tu-Sa 13:00-17:00, Su 11:00-17:00
+C|51.77393|10.79585|Christinenteich-Baude|Sa-Tu 10:00+
+C|51.77522|10.71950|Natur-Erlebniszentrum HohneHof|Apr-Oct 10:00-17:00; Nov-Mar 10:00-16:00; Dec 24,Dec 25,Dec 31 off
+C|51.77542|10.71903|Nationalpark Café Hohne Hof|Mo-Su,PH 10:00-17:00
+F|51.70239|10.71502|Friedhof Tanne|
+F|51.71702|10.60480|Stadtfriedhof Braunlage|
+F|51.74466|10.75500||
+F|51.76456|10.66476|Friedhof Schierke|
+F|51.77132|10.79731||
+M|51.71952|10.61597|Penny|Mo-Sa 07:00-21:00; Su off; PH off
+M|51.72039|10.61555|Aldi|Mo-Sa 07:00-20:00
+M|51.72055|10.61454|EDEKA|Mo-Sa 07:00-20:00; PH off
+M|51.74479|10.68646|3 Harzer Hexen|Tu-Sa 07:30-16:30; Mo,Su 07:30-12:00
+M|51.76486|10.65757|PUG-Kauf Schierke|Mo-Sa 08:00-18:00; Su,PH off
+M|51.76785|10.78773|Netto Marken-Discount|Mo-Fr 07:00-21:00; Sa 07:00-20:00; Su,PH off
+M|51.77022|10.79747|EDEKA|Mo-Sa 08:00-20:00
+T|51.71094|10.77138|Plumsklo|
+T|51.71678|10.61547||
+T|51.71703|10.60283||
+T|51.72528|10.61354||
+T|51.72743|10.61238||
+T|51.72749|10.60830||
+T|51.73178|10.61268||
+T|51.74421|10.73049||Apr-Oct 08:00-20:00
+T|51.74527|10.61583||24/7
+T|51.75100|10.62890||
+T|51.75630|10.61893||
+T|51.75661|10.61725||
+T|51.76484|10.65887||Mo-Su,PH 00:00+
+T|51.76499|10.67730||
+T|51.76550|10.65156||
+T|51.76735|10.65349||Mo-Su,PH 00:00+
+T|51.77138|10.72804||
+T|51.77171|10.73031||
+T|51.79964|10.61505||
+W|51.76690|10.67431||
+W|51.79988|10.61740||

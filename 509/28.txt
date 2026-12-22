@@ -1,0 +1,157 @@
+B|50.92024|5.68470||
+B|50.92216|5.69641|De Korenaar bakkerij|
+B|50.92227|5.75064|Bakery De Broodhoek|Mo off; Tu 10:30-16:00; We-Su 11:00-16:00
+B|50.92340|5.69061|Bakkerij Jeurissen|
+B|50.92718|5.68721|Bakkerij Nulens|
+B|50.93939|5.79755|Martens Beek|
+B|50.94103|5.79483|Voncken|Mo-Fr 08:00-17:30; Sa 07:30-16:30
+B|50.94314|5.67984||
+B|50.94637|5.77061|Bettina's Bakery|
+B|50.94765|5.76605|Bakkerij Cornelissen|
+B|50.94774|5.77390|Bakkerij Jos Puts|
+B|50.94891|5.79475|Bakker Bart|
+B|50.95012|5.79461|Hagedoren De Echte Bakker|
+B|50.96292|5.69581|De Korenaar|
+B|50.96550|5.69586|Panerex|
+B|50.96661|5.69630|Bakkerij Vangrootloon|
+B|50.96731|5.68847|Bakkerij Bemong|
+B|50.96829|5.76620|Dukers|Mo-Fr 09:00-18:00; Sa 08:00-16:00
+B|50.96859|5.76639|Paulissen|Mo-Fr 08:00-18:00; Sa 08:00-17:00; Su 08:00-14:00
+B|50.96925|5.69726|De Lekkerbek|
+B|50.97488|5.67426|Panerex|Mo-Sa 07:30-18:30; PH,Su 07:30-18:00
+B|50.97613|5.68932||
+B|50.98472|5.71275|Fernand de Renet|
+B|50.98834|5.69408|Bemong Patisserie|
+B|50.98834|5.69793|Bakkerij Bereket|
+B|50.98868|5.69385|De Korenaar|
+B|50.98868|5.69428|Bakkerij Marrakech Menara|
+B|50.98868|5.69529|Bakkerij De Zon|
+B|50.99085|5.77770|Bakkerij Jos Puts|Mo-Sa 08:00-13:30
+B|50.99926|5.70841|The Bakery|Mo-Su 07:00-19:00
+C|50.90343|5.67830|Mombasa Coffeemakers|
+C|50.90604|5.74626|De Peerdstael|
+C|50.90617|5.78366||
+C|50.90987|5.62510|Brasserie de Besmer|Mo-Su 14:00-17:00; We off
+C|50.92214|5.74935|Cafe De Gäöllenaer|
+C|50.92325|5.70515|Het Posthuis|
+C|50.92337|5.71674|Brasserie Keo's|Mo,Tu,Fr,Sa,Su 09:30-22:00
+C|50.92371|5.72615|De Twie Keuninge|Mo 14:00-22:00; Th 12:00-22:00; Fr 12:00-22:00; Sa 12:00-23:59; Su 11:00-22:00
+C|50.92409|5.68670|Mario's Ice|
+C|50.92933|5.74883|'t Hemelke|
+C|50.93862|5.79638|Brood Store|
+C|50.93916|5.79740|Chocolaterie Choman|
+C|50.93974|5.76698|IJsboerderij Catsop|Mo-Su 12:00-21:00; Tu off
+C|50.93977|5.79319|Cafe Benelux|
+C|50.93990|5.79405|Gelateria Il Trattamento|
+C|50.93997|5.79582|Brasserie 't Schip|
+C|50.94748|5.77398|La Piazza|
+C|50.94835|5.76610|Grand Café La Famille|
+C|50.94869|5.76056|IJssalon Marion|
+C|50.94909|5.79526|De Platschj|
+C|50.94924|5.79660|Dorenzo|
+C|50.95023|5.79464|Het Cabrys|
+C|50.95888|5.73818|De Witte Börstel|May-Sep Mo-Fr 10:30+,May-Sep Sa,Su 10:00+
+C|50.96583|5.69599|Mario's ice|
+C|50.96664|5.69622|Tearoom Vangrootloon|
+C|50.96861|5.76640|Paulissen Bakkerscafé|Mo-Fr 08:00-18:00; Sa 08:00-17:00; Su 08:00-14:00
+C|50.96909|5.76573|IJscafé Gelamio|Mo-Su, PH 10:30-22:00 "in de winter tot 21:00"
+C|50.97678|5.73960|Ut Bakkes Maasbendj|Fr-Su 10:30-17:30
+C|50.97969|5.70242|Dubai Lounge|
+C|50.98767|5.69444|Café Saray|
+C|50.98869|5.69444|Midpoint|
+C|50.98873|5.68870|DEM Ontbijt- en Koffiehuis|
+C|50.99009|5.73493||
+C|50.99207|5.76502|Bie de Kale|
+C|50.99213|5.68374|Bolsterkaffee|
+F|50.90762|5.68798|Begraafplaats Neerharen|
+F|50.90778|5.78404|Algemene begraafplaats Ulestraten|
+F|50.91087|5.78795|Riyad al Khuld|
+F|50.91110|5.78656|Landschapsbegraafplaats Ulestraten|
+F|50.92177|5.76397||
+F|50.92504|5.66530|Natuurbegraafplek Rekem|
+F|50.92540|5.66571|Historische Begraafplaats Psychiatrisch Ziekenhuis Rekem|
+F|50.92728|5.69739|Begraafplaats Rekem|
+F|50.92734|5.72173|Begraafplaats Uikhoven|
+F|50.92784|5.73978||
+F|50.93707|5.79942|Nederlands Oorlogsgraf Beek|
+F|50.94129|5.71986||
+F|50.94487|5.72108|Nieuwe begraafplaats Boorsem|
+F|50.94504|5.77210||
+F|50.94777|5.74200|Begraafplaats Kotem|
+F|50.94793|5.75922||
+F|50.94800|5.75961||
+F|50.94854|5.68169|Begraafplaats Opgrimbie|
+F|50.95895|5.70580|Historisch kerkhof Mechelen-aan-de-Maas|
+F|50.96068|5.68881|Begraafplaats Maasmechelen|
+F|50.96098|5.78051||
+F|50.96121|5.75629|Kloosterkerkhof Stein|
+F|50.96282|5.74045||
+F|50.97390|5.71100|Begraafplaats Vucht|
+F|50.97666|5.76934||
+F|50.98896|5.70800|Begraafplaats Eisden|
+F|50.99096|5.76487||
+F|50.99107|5.74354|Begraafplaats Leut|
+F|50.99157|5.73694|Oud kerkhof Leut|
+F|50.99175|5.77295||
+F|50.99220|5.76472||
+F|50.99442|5.67483|Begraafplaats Eisden Tuinwijk|
+M|50.91344|5.68333|Albert Heijn|Mo 12:00-20:00; Tu-Sa 08:00-20:00; Su 08:00-12:00
+M|50.91619|5.68476|Jumbo|Mo 13:00-20:00; Tu-Sa 08:00-20:00; Su 08:30-12:00
+M|50.92483|5.68755|ALDI|Mo-Sa 08:30-19:00
+M|50.92707|5.68716|Grewals nightshop|
+M|50.93662|5.78407|Moments & More|Mo-Su 06:00-19:00
+M|50.93811|5.79220|Jumbo|Mo-Sa 08:00-21:00; Su 08:00-20:00
+M|50.93995|5.79397|Nachtwinkel Beek|17:00-01:00
+M|50.94073|5.79636|PLUS|Mo-Sa 08:00-20:30; Su 09:00-19:00
+M|50.94134|5.69299|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.94165|5.69297|Mini Markt Felicetti|
+M|50.94254|5.72084|Spar Express|
+M|50.94655|5.77435|Albert Heijn|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00
+M|50.94996|5.79412|Albert Heijn|Mo-We 08:00-20:00; Th,Fr 08:00-21:00; Sa 08:00-20:00
+M|50.95029|5.79522|Lidl|Mo-We 08:00-20:00; Th 08:00-21:00; Fr,Sa 08:00-20:00; Su 09:00-18:00
+M|50.95473|5.78507||Mo-Fr 06:00-21:00; Sa-Su 08:00-21:00
+M|50.95644|5.69508|ALDI|Mo-Sa 08:30-19:00
+M|50.95666|5.69390|Wel'come|
+M|50.96160|5.69549|Het Zonnetje|
+M|50.96445|5.69683|Carrefour Market|
+M|50.96530|5.69666|AD Delhaize|
+M|50.96588|5.69654|Grewal's foodshop|
+M|50.96801|5.76598|Jumbo|Mo-Sa 08:00-21:00; Su 09:00-20:00
+M|50.96842|5.76798|ALDI|
+M|50.97775|5.76550|Lidl|Mo-Sa 08:00-21:00; Su 09:00-18:00
+M|50.97813|5.76652|Albert Heijn Jan Linders|Mo-Sa 08:00-21:00; Su 09:00-21:00
+M|50.98021|5.68141|Felicetti Markt|Mo-We, Fr-Sa 09:00-12:00, 13:30-18:00; Su, Th 09:00-12:00
+M|50.98290|5.70176|Jumbo|
+M|50.98385|5.70150|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00; Su,PH off
+M|50.98530|5.70237|Aldi|Mo-Sa 08:30-19:00
+M|50.98557|5.69992|Atlas markt|
+M|50.98573|5.69262|AD Delhaize|
+M|50.98670|5.69329|Icen Markt|
+M|50.98713|5.71027||
+M|50.98715|5.69863|Er Pa Food|
+M|50.98721|5.70266|Albert Heijn|
+M|50.98779|5.69392|Supermarkt Depoza|
+M|50.98928|5.76857|Jumbo|Mo-Sa 08:00-20:00; Su 09:00-18:00
+T|50.90278|5.65745||
+T|50.90510|5.63218||
+T|50.94726|5.70450||
+T|50.94890|5.79504||
+T|50.95034|5.79463||
+T|50.95362|5.65617||
+T|50.95522|5.65385||
+T|50.95538|5.65764||
+T|50.96131|5.69781||
+T|50.96175|5.69920||
+T|50.96316|5.69648|Gemeentehuis Maasmechelen|
+T|50.97118|5.78113||
+T|50.98726|5.70220||
+T|50.99770|5.70699||
+W|50.90197|5.65765||
+W|50.90274|5.65746||
+W|50.90673|5.78497||
+W|50.94692|5.78618||
+W|50.94934|5.79662||
+W|50.96144|5.69779||24/7
+W|50.97618|5.73640||
+W|50.99187|5.73597|Beschermde pomp en lindebomen|24/7
+W|50.99487|5.67474||

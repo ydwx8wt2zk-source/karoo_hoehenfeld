@@ -1,0 +1,82 @@
+B|52.62286|9.23404|Deicke|
+B|52.62354|9.21137|Bäcker Tippbach|
+B|52.62361|9.23193|Schäfer's|
+B|52.63216|9.21187|Kattner|Tu,Fr 06:00-13:00,15:00-18:00; We,Th 06:00-13:00; Sa 06:00-13:00; Su,Mo off
+B|52.63709|9.22368|Vatter|Mo-Fr 07:00-17:00; Sa,Su 07:00-16:00
+B|52.63924|9.20531|Café Deicke|Sa 07:00-14:00; Mo-Tu, Th-Fr 08:00-17:00; We 07:00-17:00
+B|52.64073|9.20640|Vatter|Mo-Fr 07:00-17:00; Sa 07:00-16:00
+B|52.64255|9.22569|Steinecke|Mo-Sa 07:00-19:00
+B|52.64504|9.21631|Steinecke|Mo-Fr 06:00-18:00; Sa 07:00-18:00; Su 07:00-16:00
+B|52.65214|9.21835|Nord-Back|Mo-Th 12:00-23:00, Fr,Sa 12:00-24:00, Su 15:00-18:00
+B|52.65306|9.21710|Vatter|Mo-Fr 06:30-20:00; Sa 06:30-20:00; Su 07:00-10:00
+B|52.65478|9.38900|Postbäcker Steimbke|Mo-Su 06:30-11:00, Mo-Fr 16:00-17:30
+B|52.65536|9.21969|Bäckerei Grabisch|
+B|52.65666|9.22901|Deicke|Mo-Fr 05:30-18:00; Sa 05:30-12:00; Su 07:30-10:30
+B|52.65906|9.23546|Deicke|Mo-Sa 06:00-19:30; PH off
+B|52.66593|9.24310|Bäckerei Kindermann|
+B|52.66729|9.22411|Bäcker Deicke|Mo-Fr 05:30-18:00; Sa 05:30-13:00; Su 07:30-17:00
+C|52.62955|9.21968|Eis Café|
+C|52.63383|9.22043|Cunow food factory|
+C|52.63507|9.20785|Bistro Fluter|
+C|52.63637|9.25966|Café Selbstgemacht|
+C|52.63858|9.20723|Café Am Posthof|We-Sa 10:00-17:30
+C|52.63881|9.20537|Cup&Cino Coffee House|Su-Th 09:00-23:00; Fr,Sa 09:00-24:00
+C|52.63890|9.20716|Das Esszimmer|Mo 12:00-17:00; Tu-Fr 09:30-17:00; Sa[1] 09:30-14:00
+C|52.63895|9.20836|Eiscafe Cortina|Mo-Fr 09:00-18:00; Sa 10:00-16:00; Su 11:00-16:00
+C|52.63923|9.20787|Eiscafe Italia|Nov-Mar off
+C|52.63928|9.20581|BARzzano|Mo,Tu 16:00-23:00; We,Sa 10:00-23:00; Th,Fr 11:30-23:00; Su 16:00-22:00
+C|52.63937|9.20546|Kanzlers Genusswirtschaft|Tu-Sa 09:00-16:00; Su,Mo off
+C|52.64116|9.27212|Waldhotel Krähe|Fr-Su 14:30-18:00 // "und nach Vereinbarung"
+C|52.64120|9.20703|Berry & Bean|Mo-Fr 10:00-20:00; Sa 11:00-20:00
+C|52.64126|9.21012|emmas Bistro und Café|Mo-Fr 07:00-17:00; Sa,Su,PH off
+C|52.64205|9.20807|Fundus|Mo-Fr 09:30-18:00; Sa 09:30-14:00; PH,Su off
+C|52.64305|9.21444|Ragazzi|Mo-Fr 09:00-15:00; Sa,Su,PH off
+C|52.64538|9.21379|Nähcafé|
+C|52.65142|9.21729|Eiscafé Ferrari|
+C|52.68718|9.21812|Auszeit Café-Bar|
+F|52.60335|9.39026|Friedhof Nöpke|
+F|52.61886|9.24811|Friedhof Langendamm|
+F|52.62574|9.20946|Leintorfriedhof|
+F|52.62624|9.21205|Jüdischer Friedhof|
+F|52.62769|9.38835||
+F|52.63743|9.32972||
+F|52.64302|9.24752|Friedhof Kräher Weg|
+F|52.64762|9.21117|Nordertor-Friedhof|
+F|52.65619|9.22262|Nordfriedhof|
+F|52.65741|9.39014||
+F|52.66900|9.23989|Friedhof Erichshagen|
+F|52.67780|9.32937||
+F|52.67991|9.22722|Friedhof Holtorf|
+F|52.68604|9.21397||
+F|52.68833|9.23061|Friedhof Drakenburg|
+M|52.61748|9.24931|nah und gut|Mo-Sa 07:00-21:00
+M|52.62035|9.20282|Hoyer Tank-Treff|24/7
+M|52.62357|9.23168|REWE|Mo-Sa 07:00-21:00
+M|52.62588|9.22574|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|52.62725|9.22264|PENNY|
+M|52.62830|9.21933|NEO|Mo-Fr 09:00-19:00; Sa 09:00-16:00
+M|52.63068|9.21518|Brittas REWE|Mo-Sa 07:00-21:00
+M|52.63148|9.21548|Rosh Market|
+M|52.63383|9.22155|Lidl|Mo-Sa 07:00-21:00
+M|52.63392|9.22522|Aldi|Mo-Sa 07:00-20:00
+M|52.63467|9.21486|Jendo Markt|
+M|52.63785|9.33109|Tante Enso|00:00-24:00 open "mit Tante-Enso-Karte" // Mo,Tu,Th,Fr,Sa 08:00-12:00 open "Personalbesetzte Öffnungszeiten"
+M|52.63873|9.20564|Der Bioladen|Mo-Fr 09:00-13:30,15:00-18:00; Sa 09:00-13:30; Su,PH off
+M|52.63877|9.20870|Aleppo Supermarkt|Mo-Fr 08:00-19:00; Sa 09:00-18:00
+M|52.63927|9.20767|Reformhaus Ebken|Mo-Fr 09:00-18:00; Sa 09:00-14:00; Su,PH off
+M|52.64068|9.20623||
+M|52.64109|9.20695|Bambus Asia Markt|Mo-Fr 09:00-18:30; Sa 09:00-16:00; Su,PH off
+M|52.64213|9.22544|Kaufland|Mo-Sa 07:00-22:00; PH,Su off
+M|52.65194|9.21688|Aldi|Mo-Sa 07:00-20:00; PH off
+M|52.65342|9.21698|E-Center|Mo-Sa 07:00-21:00; Su,PH off
+M|52.65369|9.21973|Lidl|Mo-Sa 07:00-21:00
+M|52.65514|9.21901|Euro Bazar|
+M|52.65901|9.23578|Netto Marken-Discount|Mo-Sa 07:00-22:00; PH off
+M|52.66923|9.22330|PENNY|Mo-Sa 07:00-21:00; Su,PH off
+T|52.63757|9.20537||24/7
+T|52.64131|9.20792||24/7
+T|52.64309|9.20745||
+T|52.64519|9.21649||Sa 07:00-18:00; Mo-Fr 06:00-19:00
+T|52.64802|9.20982||
+T|52.68317|9.22365||09:00-19:00
+W|52.68364|9.22395||

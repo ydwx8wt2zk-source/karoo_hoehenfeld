@@ -1,0 +1,87 @@
+B|50.10190|8.26475|Abt|
+B|50.10315|8.39648|Bäckerei Preis|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:30-10:30
+B|50.10490|8.39774|Bäckerei Schwenk|Mo-Fr 06:30-13:00,13:00-18:00; Sa 06:30-12:00
+B|50.11471|8.36093|Bäckerei Schiesser GmbH|
+B|50.11672|8.33281|Bäckerei Schröer|Mo-Sa 06:00-18:00
+B|50.13564|8.30021|Petite Violette|Mo-Fr 06:00-17:00; Sa 06:00-13:00
+B|50.13894|8.30427|Die Mühlenbäcker|Mo-Sa 07:00-20:00; Su 07:00-11:00
+B|50.14015|8.35618|Bäckerei Heck|
+B|50.14079|8.39930|Markt-Bäckerei|Mo-Sa 08:00-21:00; Su 08:00-12:00
+B|50.15030|8.37549|Heck|
+B|50.15356|8.32446|Schäfer Dein Bäcker|
+B|50.16141|8.31372|Café-Konditorei MARMALAD|Tu-Su 07:30-18:00
+B|50.16197|8.31808|die Mühlenbäcker|Mo-Sa 07:00-20:00; Su 07:00-11:00
+B|50.16344|8.30611|Die Lohner's|Mo-Sa 07:00-20:00
+B|50.17060|8.22018|Schäfer|
+B|50.17060|8.33652|Bäckerei Bohrmann|Mo-We 06:30-12:30; Th,Fr 06:30-12:30; Sa 07:00-12:00; Su 08:00-11:00
+B|50.18914|8.23680|Gibietz|Mo-Sa 06:00-12:00
+C|50.10165|8.26549|Capri|
+C|50.10686|8.24332|Antonius Café|We 12:00-18:00, Su 12:00-18:00
+C|50.11643|8.32757||
+C|50.14545|8.38470|Schäfer Dein Bäcker|Mo-Fr 06:00-18:00, Sa 06:00-15:00, Su 08:00-17:00
+C|50.14859|8.37723|Cafe Del Corso|Tu-Su 11:00-21:00
+C|50.14865|8.37667|Little Kids Town|
+C|50.16200|8.31605|Bosko Cafe|Tu-Sa 10:00-17:00; Su 12:00-18:00
+C|50.16239|8.31714|Coccinella|
+C|50.16260|8.31712|Bäckerei und Café am Rathaus - Huth|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-13:00
+C|50.19925|8.25745|Auftragskonditorei und Café Emmys Cake|
+F|50.10126|8.21859|Nordfriedhof|
+F|50.10309|8.39503||
+F|50.10514|8.21573|Neuer Jüdischer Friedhof|
+F|50.10602|8.39166|Friedhof Langenhain|
+F|50.10830|8.33500|Friedhof Medenbach|
+F|50.11350|8.36046|Friedhof Wildsachsen|
+F|50.11353|8.29569|Friedhof Hessloch|
+F|50.11777|8.27834|Friedhof Rambach|
+F|50.12686|8.31957|Auringer Friedhof|
+F|50.13384|8.29784|Friedhof Naurod|
+F|50.13423|8.29885|Friedhof Naurod|
+F|50.14029|8.38992|Alter Friedhof|
+F|50.14327|8.35654|Friedhof Bremthal|
+F|50.14940|8.37162|Friedhof Vockenhausen|
+F|50.14981|8.32833|Friedhof Niedernhausen|
+F|50.15655|8.34628|Friedhof Niederjosbach|
+F|50.16772|8.30126|Friedhof Königshofen|
+F|50.16855|8.20771|Friedhof Neuhof|
+F|50.17104|8.39200|Friedhof Eppenhain|
+F|50.17158|8.34047|Friedhof Oberjosbach|
+F|50.17342|8.36521|Friedhof Ehlhalten|
+F|50.17502|8.25445|Friedhof Engenhahn|
+F|50.17537|8.28843|Friedhof Niederseelbach|
+F|50.18545|8.29622|Friedhof Oberseelbach|
+F|50.19105|8.24151|Friedhof Eschenhahn|
+F|50.19682|8.31409|Friedhof Lenzhahn|
+F|50.19822|8.38675|Friedhof Schloßborn|
+F|50.19939|8.22393|Friedhof Ehrenbach|
+M|50.10084|8.26459|EDEKA Nolte|Mo-Sa 07:00-20:00
+M|50.11622|8.36177|Paolos nahkauf Box|24/7
+M|50.11686|8.33286|EDEKA nolte|
+M|50.13889|8.30406|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.13949|8.34702|tegut|Mo-Sa 07:00-21:00
+M|50.14114|8.39937|EDEKA Baßler|Mo-Sa 08:00-21:00
+M|50.15095|8.32962|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.15122|8.37586|Lidl|Mo-Sa 07:00-21:00
+M|50.15223|8.32746|PENNY|Mo-Sa 07:30-20:00
+M|50.15833|8.31404|Lidl|Mo-Sa 07:00-21:00
+M|50.16359|8.30617|REWE|Mo-Sa 07:00-21:30
+M|50.17006|8.22106|Aldi Süd|Mo-Fr 08:00-20:00
+M|50.17030|8.22077|Lidl|Mo-Fr 08:00-21:00
+M|50.17043|8.21162|Aral|Mo-Fr 06:00-21:00; Sa 07:30-21:00; Su 09:00-21:00
+M|50.17572|8.21727|Penny Neuhof|Mo-Sa 07:30-20:00
+T|50.10840|8.33517|Toilette Friedhof Medenbach|24/7
+T|50.11030|8.33598|Mobile Toilette Kinderspielplatz Münzenbergstraße|Apr-Oct: 24/7
+T|50.11348|8.29548|Toilette Friedhof Heßloch|24/7
+T|50.11771|8.27704|Toilette Friedhof Rambach|Mar-Nov: 24/7
+T|50.12685|8.32013|Toilette Friedhof Auringen|24/7
+T|50.13409|8.29861|Toilette Friedhof Naurod|24/7
+T|50.13971|8.38818||
+T|50.14011|8.39378||
+T|50.16240|8.31690||
+T|50.16363|8.29707||
+T|50.16959|8.29297||
+T|50.17361|8.36546||
+T|50.19557|8.31564||
+W|50.15836|8.29192||
+W|50.17021|8.33629||
+W|50.19851|8.29277||
+W|50.19980|8.22188||

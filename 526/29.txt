@@ -1,0 +1,19 @@
+B|52.68166|5.95335|Houtsma Brood Koek Banket|Tu-Th 08:30-17:30; Fr 08:00-17:30; Sa 08:00-14:00
+C|52.60083|5.99596|Rustpunt Melkveehouderij De Oostermaat|
+C|52.60772|5.88664|Rustpunt Noorderrand|
+C|52.67033|5.98095|Koffie en theeschenkerij De Oldenhof|
+C|52.67597|5.93944|Rustpunt Vakantiepark 't Akkertien op de Voorst|
+C|52.68159|5.95389|De Doppe|
+C|52.68869|5.97056|Thee- en Koffieschenkerij 't Leeuwterveld|
+F|52.63522|5.83128|Algemene Begraafplaats|
+F|52.66080|5.90533|Algemene Begraafplaats|
+F|52.67823|5.95459|Begraafplaats Toutenburg|
+F|52.68070|5.94547|Algemene Begraafplaats De Voorst|
+F|52.68077|5.96081|RK Begraafplaats|
+M|52.63651|5.82727|SPAR Hoefnagel|Mo-Sa 07:00-20:00
+M|52.68126|5.95593|ALDI|
+M|52.68176|5.95571|PLUS|We 09:00-20:00; Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00
+M|52.68265|5.95836|Shell Select|
+T|52.67520|5.91484||
+T|52.67782|5.98751||
+T|52.68320|5.88214||

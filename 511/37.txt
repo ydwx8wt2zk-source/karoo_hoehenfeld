@@ -1,0 +1,39 @@
+B|51.11096|7.50871|Bäckerei & Konditorei Kelm|Mo,Tu,Th,Fr 06:00-13:00,14:30-18:00; We,Sa 06:00-13:00; Su 08:00-11:00; PH off
+B|51.11235|7.40744|Schmidt's Backstübchen|
+B|51.11772|7.40029|Evertzberg|Mo-Fr 07:00-20:00; Su off; PH off
+B|51.13616|7.58616|Gießelmann|
+B|51.18451|7.50346|Landbäckerei Sommer|Mo-Sa 07:00-20:00; PH off
+B|51.18908|7.50272|Landbäckerei Sommer|Mo-Fr 05:00-18:30; Sa 07:30-11:30; PH off
+C|51.11200|7.50269|KLÖN CAFÉ|Mo-Th 10:00-17:00; Sa-Su 14:00-17:00
+C|51.15343|7.44810|Café 19zwölf|Tu,Th,Sa 09:30-18:00; We,Fr,Su 14:00-18:00
+C|51.18266|7.47998|Gartenlust|
+C|51.18638|7.50081|Eiscafe Riviera|11:00-20:00; PH off
+C|51.18677|7.50111|Eiscafé Sole|Mo-Fr 10:00-18:00; Su 10:30-18:00; PH off
+F|51.10481|7.58555||
+F|51.11227|7.51162||
+F|51.11563|7.46272|Friedhof Ibach|
+F|51.11820|7.40183|Alter evangelischer Friedhof|
+F|51.11977|7.40377|Alter katholischer Friedhof|
+F|51.12088|7.43635||
+F|51.13708|7.59063|Soldatenfriedhof|
+F|51.13737|7.59320||
+F|51.15325|7.44671|Kreuzberg|
+F|51.16786|7.40413||
+F|51.18860|7.48960|Evangelischer Friedhof|
+F|51.19019|7.56482|Evangelischer Friedhof Oberbrügge|
+F|51.19067|7.49187|Katholischer Friedhof|
+M|51.11133|7.50071|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.11236|7.40759|Norma|Mo-Sa 07:00-21:00
+M|51.11758|7.40049|EDEKA Offermann|Mo-Sa 07:00-20:00; PH off
+M|51.13156|7.59186|Aldi Nord|Mo-Sa 07:00-20:00; Su off
+M|51.13605|7.58565|Netto Marken-Discount|Mo-Sa 07:00-21:00, PH off
+M|51.15408|7.44777|Frischemarkt Offermann|Mo-Fr 07:00-19:00, Sa 07:00-16:00
+M|51.17678|7.44091|Gemüsegärtnerei Stöcken|
+M|51.18370|7.50356|Aldi|Mo-Sa 07:00-21:00; Su,PH off
+M|51.18448|7.50332|Kaufland|Mo-Sa 07:00-21:30; Su,PH off
+M|51.18805|7.50894|Lidl|Mo-Sa 07:00-21:00; PH off
+M|51.18877|7.50580|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su off
+M|51.18964|7.50293|REWE|Mo-Sa 07:00-22:00; PH off
+T|51.12164|7.40290||Mo-Fr 08:00-18:00; Sa,Su 10:00-17:00
+W|51.16919|7.40810||
+W|51.18870|7.50356||24/7

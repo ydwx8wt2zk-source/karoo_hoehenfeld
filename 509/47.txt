@@ -1,0 +1,45 @@
+B|50.90419|9.59857|Feinbäckerei Nolte|Mo-Fr 05:30-18:00, Sa 06:00-17:00, Su 07:30-17:00
+B|50.91070|9.44637|Feinbäckerei Nolte|
+B|50.91287|9.52649||
+B|50.91372|9.44937|Feinbäckerei Nolte|
+C|50.91303|9.57687|Bistro|
+C|50.91408|9.52744|Café Hubertus|
+C|50.91697|9.44723|Panorama Cafe - Am Sonnenhang|
+F|50.90438|9.50456|Friedhof Salzberg|
+F|50.90565|9.59330|Obergeiser Friedhof|
+F|50.91240|9.45005|Friedhof Schwarzenborn|
+F|50.91394|9.52482|Friedhof Raboldshausen|
+F|50.91481|9.57222|Friedhof Aua|
+F|50.91629|9.55584|Friedhof Saasen|
+F|50.91884|9.47963|Friedhof Grebenhagen|
+F|50.92807|9.40971|Friedhof Kämmershagen|
+F|50.93182|9.55446|Friedhof Mühlbach|
+F|50.94160|9.45920|Friedhof Hergetsfeld|
+F|50.94268|9.47588|Friedhof Appenfeld|
+F|50.94890|9.45509|Friedhof Hülsa|
+F|50.94977|9.46889|Friedhof Hülsa|
+F|50.95288|9.48193|Friedhof Wallenstein|
+F|50.95669|9.52344|Friedhof Ellingshausen|
+F|50.96084|9.43853|Friedhof Steindorf|
+F|50.96718|9.44882|Friedhof Rückersfeld|
+F|50.96755|9.40606|Friedhof Leuderode|
+F|50.96780|9.57777|Friedhof Hainrode|
+F|50.97333|9.47201|Friedhof Völkershain|
+F|50.97627|9.51990|Friedhof Nausis|
+F|50.97760|9.58309|Friedhof Ersrode|
+F|50.97920|9.43550|Friedhof Allmuthshausen|
+F|50.98262|9.56710|FriedWald Waldhessen|
+F|50.99191|9.45184|Friedhof Schellbach|
+F|50.99239|9.41733|Friedhof Rodemann|
+F|50.99367|9.53236|Friedhof Nenterode|
+F|50.99504|9.40972|Friedhof Waßmuthshausen|
+F|50.99516|9.56113|Friedhof Hausen|
+M|50.90643|9.59489|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.91355|9.44944|Nahkauf|Mo-Fr 07:30-19:00; Sa 07:00-14:00
+T|50.91870|9.45329||
+T|50.93950|9.54049||
+T|50.94510|9.53092||
+T|50.95132|9.49468||
+T|50.98732|9.42885||
+T|50.98827|9.43332||
+W|50.93112|9.55690||

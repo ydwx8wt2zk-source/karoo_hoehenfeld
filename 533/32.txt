@@ -1,0 +1,69 @@
+B|53.33377|6.51508|Haafs|Mo-Fr 08:00-17:00; Sa 08:00-16:00; PH closed
+B|53.36405|6.46166|Brood en Kado|
+B|53.39291|6.56263|Bouwman|Mo 08:00-12:00,13:00-18:00; Tu 08:00-12:00; We 08:00-12:00,13:00-18:00; Th 08:00-12:00,13:00-18:00; Fr 08:00-12:00,13:00-18:00; Sa 08:00-15:00
+C|53.30022|6.59691|Grandcafé Koning|We-Su 16:00-24:00+
+C|53.30644|6.46517|Rustpunt Jacobuskerk Feerwerd|
+C|53.30892|6.44135|Cafe De Brug|
+C|53.31679|6.46952|Rustpunt Aduarderzijl|
+C|53.33159|6.53588|Rustpunt de oude Manege|
+C|53.33419|6.51506|Deelcafé De Buurvrouw|Mo-Sa 09:30-16:30; 2026 Jul: Mo closed; 2026 Aug: Mo,Tu closed
+C|53.35686|6.53481|Rustpunt Gatorverhuur|
+C|53.35799|6.42874|Hoornstertil|
+C|53.38271|6.50285|Rustpunt De Bloemenboerderij/maisdoolhof|
+C|53.39173|6.56286|Het Spijslokaal|
+C|53.39991|6.45317|Bij de Buren van Pieter|
+F|53.30239|6.49321||
+F|53.30385|6.52951||
+F|53.30469|6.49079||
+F|53.30853|6.57556||
+F|53.30890|6.46380||
+F|53.31041|6.44764||
+F|53.31129|6.43947|Wierde van Ezinge|
+F|53.31384|6.42026||
+F|53.32532|6.51822|Begraafplaats Bellingeweer|
+F|53.32687|6.51187|Algemene Begraafplaats|
+F|53.32737|6.58056|Oude Kerkhof Onderwierum|
+F|53.32998|6.58991|Begraafplaats Onderdendam|
+F|53.33146|6.53506|Joodse Begraafplaats|
+F|53.33299|6.45009||
+F|53.33554|6.51284|Algemene Begraafplaats Obergum|
+F|53.34065|6.58400|Historische Begraafplaats Menkeweer|
+F|53.34188|6.49196|Kerkhof Maarhuizen|
+F|53.34294|6.42633|Begraafplaats|
+F|53.34439|6.50997|Kerkhof Ranum|
+F|53.35221|6.46598||
+F|53.35645|6.42648|R.K. Begraafplaats|
+F|53.35654|6.53443||
+F|53.35848|6.41464|Begraafplaats|
+F|53.36107|6.59858||
+F|53.36270|6.52472|Begraafplaats Baflo|
+F|53.36322|6.46222|Begraafplaats|
+F|53.38162|6.48480||
+F|53.38401|6.48300||
+F|53.38507|6.53774|Breede|
+F|53.38523|6.51029|Kerkhof|
+F|53.38567|6.50824||
+F|53.39416|6.55829||
+F|53.39507|6.55712||
+F|53.39915|6.45039||
+M|53.30244|6.59454|ALDI|Mo-Sa 08:00-20:00; Su 09:00-18:00
+M|53.30936|6.44118|De Buurtsuper|Mo-Th 08:30-19:00; Fr 08:30-20:00; Sa 08:00-17:00; PH closed
+M|53.32339|6.51677|OK Shop|Mo-Fr 07:00-20:00; Sa 08:00-20:00; Su 09:00-18:00
+M|53.33010|6.51519|SPAR Gijzen|
+M|53.33215|6.51439|Odin|Mo 11:00-18:00; Tu-Th 08:30-18:00; Fr 08:30-20:00; Sa 08:30-17:00
+M|53.33408|6.51501|Kaas- Notenhuysch Winsum|
+M|53.33409|6.51995|ALDI|Mo,Tu,We,Th,Fr,Sa 08:00-20:00; Su 10:00-18:00
+M|53.33484|6.51565|Albert Heijn|Mo,Tu,We,Th,Fr,Sa 08:00-21:00; Su 09:00-18:00
+M|53.36352|6.45823|SPAR|Mo-Fr 08:00-20:00; Sa 08:00-17:00; Su 09:00-17:00
+M|53.36370|6.51426|PLUS|Mo-Sa 08:00-20:00; Su 12:00-17:00
+M|53.39347|6.55933|SPAR Dekkers|Mo-Fr 08:00-20:00; Sa 08:00-18:00; Su 12:00-17:00
+T|53.30381|6.49545||
+T|53.30577|6.49290||
+T|53.31235|6.41743||
+T|53.33474|6.51581||Mo-Sa 08:00-21:00; Su 09:00-21:00
+T|53.33709|6.58594||
+T|53.36874|6.46237||
+W|53.30652|6.59365|Watertappunt OV Hub Bedum|
+W|53.32972|6.51988|Watertappunt OV Hub Winsum|
+W|53.33454|6.51554|Watertappunt Onderdendamsterweg|
+W|53.36104|6.51855|Watertappunt OV Hub Baflo|

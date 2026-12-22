@@ -1,0 +1,67 @@
+B|51.02971|2.96282|Bakkerij Vandepoele|
+B|51.03336|2.86141|Van Oost|
+B|51.03379|2.86599|Bert|
+B|51.03457|2.86412|Desender Rudi|
+B|51.05461|2.96310||
+B|51.08624|2.94327|Bakkerij Arickx|
+B|51.08970|2.97559|Bakkerij Desmet|
+B|51.09016|2.97857|De Torre|
+B|51.09132|2.97314|Coudeville|
+B|51.09271|2.96887|Vanco Vienno|
+C|51.02585|2.85224||
+C|51.02956|2.96368|Krumbl'|
+C|51.03009|2.88422|Kapelhuis|
+C|51.03288|2.86861|Botanique|
+C|51.03351|2.86420|'t Gouden Mandeke|
+C|51.04021|2.86704|De Keizershoek|Fr 16:00-24:00; Sa 00:00-01:00,16:00-24:00; Su 00:00-01:00,15:00-24:00
+C|51.05977|2.89363|Taverne Hoograad|
+C|51.08031|2.88228||
+C|51.08032|2.88229|St Hubert|
+C|51.08994|2.97842|Ma Maison|
+C|51.09063|2.97817|Huys Délice|
+C|51.09110|2.97772|Bar Bidon|
+C|51.09981|2.82876|Schoorbakkehoeve|
+F|51.00115|2.87074||
+F|51.00149|2.87266||
+F|51.00152|2.87058||
+F|51.01310|2.80860||
+F|51.01579|2.83390||
+F|51.01639|2.95079||
+F|51.02625|2.86538|Diksmuide Communal Cemetery CWGC|
+F|51.02635|2.86514|Begraafplaats Diksmuide|
+F|51.02830|2.96266|Werken Churchyard|
+F|51.02858|2.96298||
+F|51.02960|2.90340||
+F|51.03841|2.83824||
+F|51.03852|2.83851|Kaaskerke Communal Cemetery|
+F|51.04610|2.91540|Vladslo Churchyard|
+F|51.04637|2.91431||
+F|51.04643|2.91553||
+F|51.05429|2.96339|Bovekerke Churchyard|
+F|51.05432|2.96330||
+F|51.05806|2.88657||
+F|51.05855|2.88651||
+F|51.07064|2.92947|Deutscher Soldatenfriedhof Vladslo|
+F|51.07092|2.96671||
+F|51.07468|2.88054|Begraafplaats Keiem|
+F|51.07707|2.82525||
+F|51.08523|2.94273||
+F|51.08641|2.88540|Belgische militaire begraafplaats van Keiem|
+F|51.09290|2.98435|Begraafplaats Koekelare Warande|
+M|51.01807|2.95849|AD Delhaize|
+M|51.03145|2.87070|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|51.03222|2.86634|Nachtwinkel / Nightshop|
+M|51.03311|2.86688|Carrefour Market|
+M|51.03325|2.87142|ALDI|Mo-Sa 08:30-19:00
+M|51.03332|2.86647|Carrefour Market|
+M|51.03345|2.87347|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00
+M|51.03469|2.84056|Delhaize|
+M|51.07033|2.96024|The Shop|
+M|51.08196|2.88228|De Sparre|
+M|51.08994|2.96909|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00; Su,PH off
+M|51.09027|2.98956|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|51.09048|2.96726|AD Delhaize|
+M|51.09096|2.96890|ALDI|Mo-Sa 08:30-19:00
+T|51.02968|2.85355||
+T|51.03380|2.86471||
+T|51.04549|2.84348||

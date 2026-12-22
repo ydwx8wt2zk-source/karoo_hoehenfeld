@@ -1,0 +1,63 @@
+B|49.40053|9.91919|Bäckerei Korder|
+B|49.40198|9.91928|Bäckerei Herbst|
+B|49.40262|9.92018|Webers|
+B|49.42361|9.91923||
+B|49.45580|9.92785|Bäckerei Mühleck|
+B|49.46913|9.87228|Bäckerei Ehrenfried|
+B|49.47342|9.83256|Bäckerei Freitag|
+B|49.47444|9.83272|Bäckerei Bamberger|
+B|49.48214|9.90146|Café Rösner|
+B|49.48355|9.89831|LBV Filiale|
+B|49.48607|9.82023|Müller Bäck|
+B|49.49297|9.81690|Weber|Mo-Fr 06:30-15:00; Sa 06:30-12:30; Su 07:30-10:30
+B|49.49383|9.93632|Schmitt|
+B|49.49778|9.90083|Rajo Bio Backstube|Tu-Fr 06:00-18:00; Sa 06:00-13:00
+C|49.46852|9.87695|Abendschein|
+C|49.48042|9.89792|Frida|We,Th 10:00-14:00; Fr-Su 10:00-16:00
+C|49.48086|9.89775|Eiscafé Sicilia|
+C|49.48115|9.89839|Francesca's|Mo 13:00-18:00; Tu-We off; Th 13:00-18:00; Fr 12:00-19:00; Sa-Su 13:00-19:00
+C|49.48180|9.90053|Café Schmitt|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su 07:30-17:00
+C|49.48359|9.89832|Cafe der LBV|
+C|49.48445|9.89741|BrotHaus Café|Mo-Sa 06:00-19:00; Su 07:00-18:00
+C|49.48863|9.90184|Eistankstelle|24/7
+C|49.49176|9.80755|Tanzcafe Riegler|
+C|49.49262|9.81572|Cafe & Bäckerei Bamberger|Mo-Fr 06:00-18:00; Sa 06:00-14:00; Su 07:30-11:00,13:30-18:00
+F|49.40317|9.91972|Friedhof Niederstetten|
+F|49.40378|9.87525||
+F|49.40599|9.82837|Friedhof Herbsthausen|
+F|49.41601|9.95122||
+F|49.41926|9.98955||
+F|49.42503|9.89133||
+F|49.42610|9.91847||
+F|49.42947|9.86548||
+F|49.43599|9.94490||
+F|49.44282|9.85583|Friedhof Rüsselhausen|
+F|49.44745|9.82317|Friedhof Apfelbach|
+F|49.45304|9.92840||
+F|49.46387|9.90175|Jüdischer Friedhof Weikersheim|
+F|49.46425|9.97023||
+F|49.46817|9.87316||
+F|49.47016|9.83004|Neuer Friedhof Markelsheim|
+F|49.47051|9.83079|Alter Friedhof Markelsheim|
+F|49.48440|9.89990|Friedhof Weikersheim|
+F|49.49351|9.93730||
+F|49.49593|9.81545|Friedhof Igersheim|
+F|49.49814|9.90203|Friedhof Schäftersheim|
+M|49.40268|9.92037|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.44404|9.99880|Honig aus eigener Imkerei|
+M|49.47662|9.89951|Dollmann's Bioladen|24/7
+M|49.48035|9.89913|Weltladen|Th-Fr 14:00-18:00; Sa 09:00-13:00
+M|49.48059|9.90825|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.48221|9.90176|Rewe|Mo-Sa 07:00-22:00; PH,Su off
+M|49.48488|9.89727|Lidl|Mo-Sa 07:00-21:00
+M|49.48655|9.81985|Kaufland|Mo-Sa 07:00-22:00; PH off
+M|49.49309|9.81643|Bürgerlädle & Postfiliale|
+T|49.42328|9.97897||
+T|49.45618|9.92603||
+T|49.47868|9.90383||24/7
+T|49.48037|9.89731||
+T|49.48083|9.89643||
+T|49.48236|9.89902||
+T|49.49583|9.97012||
+W|49.46410|9.87483||
+W|49.46422|9.87651||

@@ -1,0 +1,73 @@
+B|51.50108|7.87215|Bäckerei Konditorei Niehaves|
+B|51.50148|7.96190|Klapp|
+B|51.50433|7.95878|Klapp|
+B|51.50455|7.96021|Sommer|Mo-Fr 08:00-20:00; Sa 07:00-20:00
+B|51.54629|7.87677|Niehaves|Mo-Fr 06:00-17:30; Sa 06:00-13:00; Su 07:00-12:00
+B|51.54757|7.99586|Hosselmann|
+B|51.54886|7.81189|Bäckerei Stricker|Mo-Fr 07:30-12:30,14:30-18:30; Sa 06:30-13:00; Su 08:00-11:00
+B|51.54901|7.91880|Bäckerei Konditorei Klapp|
+B|51.54937|7.91767|Hosselmann|
+B|51.55128|7.90471|Hosselmann|Mo-Sa 07:00-20:00; Su 08:00-11:00
+B|51.55278|7.91488|Niehaves|
+B|51.55319|7.91180|Backshop|Mo-Fr 06:00-17:00; Sa 06:00-13:00
+B|51.55321|7.90881|Bäckerei Wolf|
+B|51.55358|7.91424|Kamps|Mo-Sa 07:00-18:00; Su 07:00-16:00
+B|51.55542|7.91255|Hoberg|Mo-Fr 07:00-18:00; Sa 07:00-13:00; Su off
+B|51.55947|7.90671|Vielhaber|
+B|51.58348|7.86072|Bäckerei Dördelmann|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-17:00
+C|51.53244|7.86122|Segafredo|
+C|51.53349|7.86301|Segafredo|
+C|51.54296|7.86103|Landcafé Scheer|We-Su 10:00-18:00; Mo-Tu off
+C|51.54968|7.86002|Café Hof Mawick|
+C|51.54981|7.92019|Café Luise|
+C|51.55032|7.91499|Koch's Eismanufaktur|Mo,We-Fr 12:00-19:00; Sa,Su 11:00-19:00; Tu off
+C|51.55091|7.91467|No. 30|
+C|51.55192|7.91491|Waffelstübchen|
+C|51.55199|7.91469|Altstadt-Bistro Bäckerei Hünnies|
+C|51.55345|7.91392|Hemmer|
+C|51.55349|7.91415|Café Hemmer|Tu-Sa 10:00-18:00; Su 09:00-18:00; Mo off
+C|51.55433|7.91348|Eiscafe La Rosa|
+C|51.55525|7.91339|Cafe Dreiklang|
+C|51.55528|7.91353|Cafe Dreiklang|
+C|51.57356|7.80637|Hofcafe Erdbeerhof Louven|Sa, Su, PH 11:00-18:00 // 08:00-18:00 "in der Erdbeersaison"
+C|51.59775|7.85423|Caféstübchen|
+F|51.50047|7.86029|Kommunalfriedhof|
+F|51.50302|7.80554||
+F|51.50353|7.95399||
+F|51.50760|7.80561|Evangelischer Friedhof Bausenhagen|
+F|51.54330|7.86212|Jüdischer Friedhof|
+F|51.54471|7.80948|Katholischer Friedhof|
+F|51.54505|7.81272|Evangelischer Friedhof|
+F|51.54519|7.87147|Friedhof Büderich|
+F|51.54770|7.92192|Parkfriedhof Werl|
+F|51.55018|7.96276||
+F|51.55556|7.91583|Jüdischer Friedhof|
+F|51.57538|7.86292|Evangelischer Friedhof Hilbeck|
+F|51.58181|7.89922||
+F|51.58830|7.80105|Friedhof Flierich|
+M|51.50063|7.96214|PENNY|
+M|51.50091|7.96019|Aldi|Mo-Sa 08:00-20:00
+M|51.50105|7.87248|Netto Marken-Discount|Mo-Sa 07:00-22:00; PH off
+M|51.50156|7.96185|Netto Marken-Discount|08:00-22:00
+M|51.50471|7.96028|REWE Ihr kaufpark|Mo-Sa 07:00-22:00
+M|51.54311|7.87700|Edeka Heder|Mo-Sa 07:00-21:00
+M|51.54737|7.91786|Aldi|Mo-Sa 08:00-20:00
+M|51.54749|7.90246|Bizim Bakkal|
+M|51.54782|7.81210|Tante Enso|
+M|51.54786|7.91717|Lienhart|Mo-Fr 08:00-18:00
+M|51.54907|7.91878|PENNY|Mo-Fr 07:00-22:00
+M|51.54908|7.91728|Kaufland|Mo-Sa 07:00-22:00
+M|51.55017|7.91893|Teka Tiefkühlmarkt|
+M|51.55038|7.90100|Lidl|Mo-Sa 07:00-21:00
+M|51.55130|7.90453|EDEKA Sauer|Mo-Sa 08:00-20:00
+M|51.55459|7.91103|Lemmi Markt|Mo-Fr 10:00-18:30; Sa 10:00-17:00
+M|51.55866|7.91550|Rewe|
+M|51.55880|7.91443|Aldi|Mo-Sa 07:00-20:00
+M|51.55938|7.90664|Theo Tütenlos|
+T|51.53242|7.86143||
+T|51.53336|7.86339||
+T|51.54852|7.91890||
+T|51.54930|7.91730||
+T|51.55388|7.91336|WC Markplatz|
+T|51.55533|7.90972||
+T|51.55773|7.91396||

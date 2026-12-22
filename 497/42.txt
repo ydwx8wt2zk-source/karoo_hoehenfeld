@@ -1,0 +1,59 @@
+B|49.71624|8.47378|Bäckerei Krauss|
+B|49.71722|8.47481|Traditionsbäckerei Öhlenschläger|
+B|49.73464|8.57439|Bäckerei Hofmann|Mo-Fr 06:00-18:00; Sa 06:00-12:30; PH,Su 07:30-11:00
+B|49.74854|8.40251|Münk|
+B|49.74969|8.40305|Reuther|
+B|49.75085|8.48727|Schäfer's|Mo-Sa 06:00+; Su,PH 07:00+
+B|49.75293|8.49283|Bäcker Görtz|Mo-Sa 06:00-20:00; Su 07:30-12:00
+B|49.75442|8.48202|Moser|Mo-Su 07:00-17:00
+B|49.77170|8.46804|Bäckerei Hofmeister|Mo-Sa 07:00-19:00; Su 08:00-11:00
+B|49.79507|8.55251|Backhaus Starck|
+B|49.79720|8.47014|Bäcker Görtz|Mo-Fr 06:00-20:00; Sa 06:30-20:00; Su 07:30-12:00
+C|49.71466|8.47322|Café Klinger|
+C|49.73601|8.52329|Vogel- und Naturschutzverein e.V. Gernsheim|Su 12:00-18:00; Th 13:00-19:00
+C|49.74601|8.59067|Coffee Fellows|
+C|49.75009|8.40206|Eiscafé La Fontana|
+C|49.75079|8.48635|Eis-Café Rimini|
+C|49.75189|8.48282|Omalisbeth|Mo-Su 09:00-18:00
+C|49.75437|8.47641||
+C|49.75439|8.48207|Moser|Mo-Tu 13:00-17:00; We-Su 09:00-17:00
+C|49.76821|8.57414|Hartenauer Hof|
+C|49.78110|8.46481|Eiscafe La Voglia|
+F|49.70723|8.56948|Friedhof Fehlheim|
+F|49.71728|8.46932|Friedhof Groß-Rohrheim|
+F|49.71748|8.55247|Friedhof Langwaden|
+F|49.71977|8.58108|Friedhof Rodau|
+F|49.73376|8.43190||
+F|49.73801|8.58243|Friedhof Hähnlein|
+F|49.74811|8.40845||
+F|49.75238|8.48881|Friedhof Gernsheim|
+F|49.76061|8.52142|Waldfriedhof Allmendfeld|
+F|49.78212|8.45925|Friedhof Biebesheim|
+F|49.79586|8.55590|Alter Friedhof|
+F|49.79622|8.55609|Neuer Friedhof Hahn|
+M|49.71073|8.47565|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.73067|8.43342|Mein Markt Stäblein|Mo-Fr 08:00-12:00,15:00-18:00; Sa 07:30-12:00
+M|49.73571|8.57357|Yobsti|Mo-Su 06:00-22:00
+M|49.74919|8.40208||
+M|49.75271|8.49149|Lidl|Mo-Sa 07:00-21:00
+M|49.75319|8.49304|Rewe|Mo-Sa 07:00-22:00
+M|49.75482|8.49107|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|49.75865|8.48488|EDEKA|Mo-Sa 08:00-20:00
+M|49.77162|8.46764|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|49.78623|8.46991|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su, PH off
+M|49.79626|8.56117|Waurig-Italienische Feinkost|Mo-Fr 08:30-18:00
+M|49.79689|8.47040|EDEKA Nikolaus|Mo-Sa 07:00-21:00; PH off
+M|49.79734|8.56138|Netto Marken-Discount|Mo-Sa 07:00-21:00
+T|49.70463|8.57273||
+T|49.70953|8.52386||
+T|49.73247|8.59261||
+T|49.73344|8.48802||
+T|49.73606|8.52327||Su 12:00-18:00; Th 13:00-19:00
+T|49.73669|8.50166||
+T|49.74606|8.59066||
+T|49.75261|8.47445||
+T|49.75304|8.48994||
+T|49.76428|8.43184|Öffentliche Toilettenanlage|
+T|49.76904|8.58658||
+T|49.79722|8.47029|Kunden WC|
+W|49.75189|8.48126||

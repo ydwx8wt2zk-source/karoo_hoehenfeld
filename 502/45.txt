@@ -1,0 +1,119 @@
+B|50.20118|9.17710|Schäfer Dein Bäcker|
+B|50.20171|9.19229|Altstadtbäckerei Pfeifer|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su off
+B|50.20222|9.14017|Eifler|Mo-Sa 07:00-20:00
+B|50.20260|9.17591|Naumann|Mo-Sa 06:00-20:00
+B|50.20359|9.13507|Naumann|Mo-Fr 05:00-18:00; Su 06:00-18:00
+B|50.20437|9.13762|Naumann|
+B|50.20510|9.13444|Pappert|Mo-Sa 07:00-21:00; Su 07:00-12:00
+B|50.20557|9.16144|Pappert|Mo-Sa 07:00-20:00; Su off
+B|50.20652|9.17898|Biebrich|Mo-Fr 05:30-18:00; Sa 06:00-13:00; Su off
+B|50.22935|9.10841|Bäckerei Naumann|
+B|50.25853|9.09961|Bäckerei - Lebensmittel|
+B|50.28468|9.10902|Pappert|
+B|50.28913|9.10764|Hecke Bäcker|
+B|50.28957|9.10704|Ayse|
+B|50.28991|9.10183|Pappert|
+B|50.28993|9.03063|Bäckerei Kremser|06:00-12:00; Su off
+B|50.29047|9.10794|Pappert|Mo-Fr 05:30-18:00; Sa 05:30-18:00; PH,Su 07:00-12:00
+B|50.29155|9.10996|Mulinbeck|Tu-Fr 07:00-18:00; Sa 07:00-15:00
+B|50.29332|9.02885|Vollkornbäckerei Mulinbeck GmbH & Co.KG|
+B|50.29338|9.02747|Hecke-Bäcker|
+B|50.29354|9.02914|Mulinbeck Vollkornbäckerei|Mo,Su,PH off; Tu-Sa 07:00-13:00
+B|50.29372|9.02953|Bäckerei Kremser|
+C|50.20123|9.19391|Cafe zum Hexenturm|
+C|50.20188|9.19274|Altstadt-Café|Th-Su 09:30-17:00; Tu,We 09:00-13:00
+C|50.20203|9.19154|Eis-Café Riviera|
+C|50.20241|9.18980|Café Nanea|We-Sa 10:00-18:00; Su 13:30-17:30
+C|50.20251|9.17765|Eis Cafe San Marco|Mo-Sa 09:00-22:00
+C|50.20260|9.19096|Café Art|
+C|50.20359|9.13509|Naumann|Mo-Th 05:00-17:30; Sa 05:00-17:00; Su 06:00-17:00
+C|50.20465|9.18429|frida & otto|
+C|50.20683|9.13596|Café Hofzeit|Tu-Fr 09:00-18:00; Sa,Su 09:00-16:00
+C|50.20883|9.17139|Café Lili Marleen|Mo-Th 08:00-16:00; Fr 08:00-14:00
+C|50.21006|9.17045|KIC Treff|
+C|50.28685|9.10921|Naumanns CafeZeit|06:00-18:00
+C|50.28962|9.10540|Naumann|Mo-Sa 06:00-20:00
+C|50.29047|9.10794|Pappert|
+C|50.29093|9.10837|Eis Cafe Venezia|
+C|50.29157|9.10992|Mulinbeck|Tu-Fr 07:00-18:00; Sa 07:00-15:00
+C|50.29159|9.11070|Eiscafé Cortina|
+C|50.29159|9.11693|Café Hexenstübchen|
+C|50.29193|9.11662|CAFÉ LOVA|Mo 10:00-18:00, Di-Mi geschlossen, Do-So 09:30-18:00, Frühstück bis 13:00
+C|50.29216|9.11672|Eiscafé Cocktailbar Coco|
+C|50.29225|9.11321|Eiscafe Venezia|
+C|50.29246|9.11337|La Porta|We-Fr 12:00-15:00
+C|50.29247|9.11892|Schlosscafé|Sa,Su 13:00-17:00
+C|50.29257|9.11487|Fanny's Café & Frühstück|
+F|50.20535|9.10885|Friedhof Rothenbergen|
+F|50.20741|9.14894|Friedhof Roth|
+F|50.21070|9.12806|Friedhof Lieblos|
+F|50.21261|9.10995|Friedhof Niedergründau|
+F|50.22005|9.04176|Friedhof Hüttengesäß|
+F|50.22844|9.11409|Friedhof Mittel-Gründau|
+F|50.23003|9.05554|Friedhof Neuwiedermuß|
+F|50.23566|9.05020|Friedhof Altwiedermus|
+F|50.23573|9.16566||
+F|50.23605|9.15862|Friedhof Gettenbach|
+F|50.23793|9.05173|Jüdischer Friedhof|
+F|50.23847|9.12949|Friedhof Hain-Gründau|
+F|50.23960|9.06197||
+F|50.25014|9.01971||
+F|50.25595|9.02437|Friedhof Eckartshausen|
+F|50.25916|9.00493|Friedhof Himbach|
+F|50.26444|9.08974|Friedhof Herrnhaag|
+F|50.26455|9.18170||
+F|50.26522|9.17992|Neuer Friedhof|
+F|50.26575|9.08245|Gottesacker|
+F|50.27490|9.05388|Friedhof Calbach|
+F|50.28445|9.06757|Friedhof Orleshausen|
+F|50.29139|9.10363|Friedhof Büdingen|
+F|50.29364|9.02283||
+F|50.29460|9.02804|Friedhof Düdelsheim|
+F|50.29532|9.02253|Jüdischer Friedhof|
+F|50.29748|9.10874|Jüdischer Friedhof|
+F|50.29806|9.07353|Friedhof Büches|
+F|50.29854|9.14783|Bestattungshain Büdingen|
+M|50.20038|9.17719||
+M|50.20094|9.19766|MKK-Lädchen|Mo-Th 10:00-15:00; Fr 10:00-13:00
+M|50.20169|9.19215|Foraci's Feinkost|Mo-Fr 09:00-19:00; Sa 09:00-17:00; Su off
+M|50.20185|9.12001|PENNY|Mo-Sa 07:00-21:00
+M|50.20228|9.18995|Weltladen|Mo-Fr 10:00-18:00; Sa 10:00-14:00
+M|50.20257|9.17499|Aldi Süd|
+M|50.20257|9.17626|REWE Rainer Lapp|Mo-Sa 07:00-22:00; PH off
+M|50.20420|9.13725|Aldi|Mo-Sa 07:00-20:00
+M|50.20455|9.17338|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|50.20504|9.13436|REWE Martina Henkel|Mo-Sa 07:00-21:00
+M|50.20534|9.16148|E center Habig|Mo-Sa 07:00-21:00; Su off
+M|50.20558|9.16221|Royal Market|Mo-Sa 08:00-20:00
+M|50.20585|9.16223|NORMA|Mo-Sa 08:00-20:00
+M|50.20664|9.14211|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.20901|9.12832||
+M|50.21622|9.04396|nah und gut Köhler|Mo-Fr 07:00-18:30; Sa 07:00-14:00; Su,PH off
+M|50.24323|9.14025|EDEKA|Mo-Tu, Th-Fr 07:00-13:00, 14:30-18:00; We, Sa 07:00-13:00
+M|50.25388|9.02226|Müller's Hofladen|
+M|50.25964|9.00097|Dorfladen Hof Paul|Mo-Fr 07:00-13:00; Sa 07:00-12:00
+M|50.27226|9.09343|Edeka Weinel|Mo-Fr 06:30-12:30,14:00-18:00; We,Sa 06:30-13:00
+M|50.27379|9.11027|Aldi Süd|
+M|50.28183|9.10881|HIT|
+M|50.28406|9.10145|Aldi Süd|
+M|50.28406|9.10361|EDEKA Habig|
+M|50.28416|9.10892||
+M|50.28478|9.10965|NORMA|Mo-Sa 07:00-20:00
+M|50.28869|9.10480|PENNY Büdingen|Mo-Sa 08:00-20:00
+M|50.28946|9.10109|Lidl|Mo-Fr 08:00-21:00
+M|50.28956|9.10539|REWE Thomas Scholl|Mo-Sa 07:00-22:00
+M|50.28973|9.10197|REWE|
+M|50.29122|9.10893|Reformhaus Büdingen|Mo-Fr 09:00-13:00,14:00-18:30; Sa 09:00-14:00
+M|50.29285|9.11600|Nick|Mo-Fr 08:00-17:00; Sa 08:00-13:00
+T|50.20228|9.19273||
+T|50.20433|9.19061||
+T|50.20961|9.13709||
+T|50.23829|9.06156||
+T|50.23847|9.06058||
+T|50.25363|9.09994||
+T|50.29001|9.02625||
+T|50.29065|9.11993||
+T|50.29256|9.11593||
+W|50.20000|9.19277||
+W|50.20286|9.19016||
+W|50.29263|9.11622||

@@ -1,0 +1,265 @@
+B|51.50138|6.88261|Bäckerei|
+B|51.50211|6.88507|Brotwerk|
+B|51.50388|6.81858|Sieveneck|
+B|51.50429|6.88546|Taskin Bäckerei|
+B|51.50954|6.93629|Baguette am Bahnhof|
+B|51.51045|6.88393|Elli's Lädchen|
+B|51.51426|6.84528|Troll|Mo-Fr 08:00-18:00; Sa 08:00-14:00; PH off
+B|51.51469|6.84691|Backwerk|Mo-Fr 06:30-18:00; Sa 07:30-14:00
+B|51.51500|6.86370|Bäcker Peter|
+B|51.51504|6.84746|KORNBÄCKER|
+B|51.51538|6.85370|Horsthemke|
+B|51.51539|6.84853|Schlüter's Backstube|
+B|51.51612|6.85344|Middelberg|
+B|51.51905|6.93840|Backstube|
+B|51.52025|6.94492|Bäckerei Nisa|
+B|51.52139|6.95018||
+B|51.52153|6.92750|Brinker|Mo-Fr 07:00-18:00; Sa 07:00-17:00; Su 07:30-17:00
+B|51.52181|6.92387|Bäcker Peter|
+B|51.52246|6.93860|Sporkmann|
+B|51.52275|6.92854|Hosselmann|
+B|51.52326|6.92751|Back König|
+B|51.52507|6.86673|Kamps|
+B|51.53186|6.89165|Schollin|
+B|51.53222|6.84013|Horst Hemke|
+B|51.53231|6.95307|Mälzers Backstube|Mo-Sa 07:00-18:00; Su 07:30-12:00
+B|51.53237|6.89133|Sporkmann|
+B|51.53368|6.95965|Schollin|
+B|51.53464|6.86238|Rüdel|
+B|51.53510|6.88001|Horsthemke|
+B|51.53511|6.97290|Bäckerei Sporkmann|Mo-Fr 05:00-18:00; Sa 05:00-13:00; Su 07:00-12:00
+B|51.53590|6.81438|Agethen|
+B|51.53676|6.97116|Sporkmann|Mo-Fr 06:00-14:00; Sa 06:00-13:00
+B|51.53689|6.88386|Bäckerei Alisa|
+B|51.53854|6.93270|Kiefer|
+B|51.54050|6.95638|Zipper|Mo-Fr 06:00-15:00; Sa 06:00-12:00; Su,PH 08:00-11:30
+B|51.54220|6.81956|Kamps|Mo-Fr 07:00-18:00; Sa 07:00-13:00; Su 08:00-11:00
+B|51.54252|6.81811|Kornbäcker|Mo-Sa 08:00-20:00
+B|51.54263|6.81900|Kornbäcker|Mo-Sa 06:00-18:00;Sa 06:00-13:00;Su 08:00-11:00,14:00-16:00
+B|51.54274|6.93359|Konditorei & Bäckerei Quast|
+B|51.54354|6.91664|Malzers|
+B|51.54476|6.86416|Bäckerei Frohne|Tu-Fr 06:00-13:00,15:00-18:00; We,Sa 06:00-13:00; Su 08:00-11:00
+B|51.54583|6.93691|Sevgi|
+B|51.54751|6.93752|Brinker|Mo-Fr 06:00-18:00; Sa 06:00-14:00; Su 07:00-11:00
+B|51.54876|6.82056|Agethen|
+B|51.54888|6.85161|Bäckerei Schollin|Mo-Fr 05:00-18:30; Sa 05:00-16:00; Su 07:00-16:00
+B|51.56186|6.99943|Bäckerei Horsthemke|Mo-Sa 07:00-19:30, Su 07:00-16:00
+B|51.56289|6.99826|Bäckerei Gebrüder Zimmermann|Mo-Fr 05:45-18:00, Sa 05:45-13:00, Su 07:30-11:00
+B|51.57045|6.99527|Malzers|Mo-Sa 07:00-21:00; Su 07:30-17:00
+B|51.57148|6.99405|Schollin|Mo-Fr 09:00-19:00; Sa-Su 09:00-17:00
+B|51.57353|6.99141|Backwerk|Mo-Fr 07:00-18:30; Sa 08:00-17:00
+B|51.57366|6.90438|Bäcker Peter|Mo-Fr 07:00-19:00, Sa 07:00-16:00
+B|51.57409|6.98907|Stadtbäckerei Gatenbröcker|Mo-Fr 06:30-19:00; Sa 06:30-18:00; Su 08:00-17:00
+B|51.57444|6.99374|Bäckerei Brinker|Mo-Fr 07:00-19:00, Sa 07:00-17:00
+B|51.57803|6.96050|Bäckerei Sporkmann|Mo-Fr 06:00-18:00; Sa 06:00-13:00, Su 07:00-12:00
+B|51.58137|6.96266|Malzers|Mo-Sa 07:00-21:00; PH Su 07:30-12:00
+B|51.58342|6.97799|Stadtbäckerei Friedrich Gatenbröcker|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-17:00
+B|51.59073|6.97893|Bäckerei Kläsener|
+B|51.59122|6.98584|Hudde|
+B|51.59585|6.98650|Büsch|Mo-Sa 07:00-21:00; Su 07:00-11:30
+C|51.50130|6.88596|Cafe Nova|
+C|51.50169|6.88498|Valentino|
+C|51.50172|6.88536|Simit Palast|
+C|51.50208|6.88468|Bistro Jederman - Caritas Oberhausen e.V.|Mo,We-Th 08:00-18:00; Tu,Fr 07:00-18:00; Sa 09:00-15:00; Su 15:00-18:00
+C|51.50208|6.88468|Bistro Jederman|Mo,We-Th 08:00-18:00; Tu,Fr 07:00-18:00; Sa 09:00-15:00; Su 15:00-18:00
+C|51.50836|6.93455|Bäcker Peter|
+C|51.51273|6.90905|Déja-vu bar • bistro • lounge|Mo-Sa 09:00-21:00; Su,PH 10:00-21:00
+C|51.51330|6.84459|Edelweiß|Mo-Fr 14:00-18:00, Sa 10:00-14:00, Su 12:00-18:00
+C|51.51398|6.90724|Cafeteria Krankenhaus|
+C|51.51496|6.84708|Press bar|
+C|51.51505|6.91470|Art-Café Florian|Mo-Su 09:00-18:00
+C|51.51520|6.84693|Sterkrader Klosterladen|Mo, Tu, Th, Fr 08:15-17:00; We 08:15-14:00; Sa 08:15-13:30
+C|51.51555|6.84795|Stadt-Cafe Cordes|
+C|51.51585|6.84745|Cafe San Diego|
+C|51.51615|6.84747|Caffe Shakespeare|
+C|51.51624|6.84892|La Piazza|
+C|51.51668|6.84688|Eiscafe Milano|
+C|51.51820|6.91039|Bäckerei Sporkmann|Mo-Fr 05:30-18:00; Sa 06:00-18:00; Su 07:00-18:00
+C|51.52044|6.92523|Café Sporkmann|Mo-Fr 07:00-18:00; Sa 07:00-15:00
+C|51.52082|6.92470|Sporkmann|Mo-Fr 06:30-18:00; Sa 06:00-16:30
+C|51.52087|6.92652|Café Kram|Mo off; Tu-Sa 09:00-17:00; Su 11:00-17:00
+C|51.52114|6.92608|Eiscafe Nicola|
+C|51.52185|6.92342|Cafe Extrablatt|Mo-Sa 08:30-24:00; Su,PH 09:30-24:00
+C|51.52228|6.92740|Eiscafé Da Rino|Mo-Sa 09:00-21:00; Su,PH 13:00-21:00
+C|51.52279|6.89027||
+C|51.52316|6.92628|Eiscafé San Remo|
+C|51.52332|6.92546|Sporkmann|Mo-Fr 06:30-18:00; Sa 06:30-14:00
+C|51.52342|6.92630|Simone's Schlemmer Cafe|
+C|51.52781|6.94182|Bäcker Peter|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-11:00
+C|51.53218|6.84022|Horsthemke|
+C|51.53774|6.96487|Cafe Bernsmann|
+C|51.53832|6.86443|Horsthemke Drive IN|Mo-Fr 06:00-18:30
+C|51.53906|6.93283|Sporkmann|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-12:00
+C|51.53979|6.88638|Coffee Fellows|
+C|51.54260|6.81915|Friends Bistro And More|Mo-Th 08:00-18:00; Fr 08:00-13:00; Sa,Su,PH off
+C|51.54268|6.81878|Lyouis Eiscafe|
+C|51.54388|6.91594|Eis Oase|Sa-Th,PH 12:00-20:00
+C|51.54419|6.91594|Sporkmann|Mo-Fr 05:30-18:00; Sa 05:30-13:00; Su 07:00-12:00
+C|51.54556|6.81425|Wunschcafe|Mo-We 15:00-18:00; Fr-Su 09:00-18:00
+C|51.54726|6.85448|Civetta|"In der Sommersaison haben wir für Sie täglich von 11 bis 21 Uhr geöffnet."
+C|51.55486|6.98721|Simpel Das Ruhrpottbistro|Mo-Fr 06:30-18:00; Sa 06:30-14:30
+C|51.56731|6.87532|Purple Turtle|Mo-Th 13:00-20:00; Fr-Sa 12:00-21:00; PH,Su 12:00-20:00
+C|51.57161|6.97901|Horsthemke|Mo-Sa 07:00-21:00; Su 08:00-11:00
+C|51.57193|6.98094|Luis|
+C|51.57238|6.99256|Eis Cafe Creme|
+C|51.57267|6.99253|Mein Cafe|
+C|51.57271|6.99362|Eis Cafe Dolomiti|
+C|51.57324|6.99294|Döbbe|Mo-Fr 07:30-18:00; Sa 07:30-14:00
+C|51.57325|6.99325|Cafeteria Diana|
+C|51.57328|6.99069|Cortina Eis Cafe|
+C|51.57353|6.99127|Bäckerei Sporkmann|Mo-Fr 06:30-18:00; Sa 06:30-13:00
+C|51.57430|6.99376|San Remo|Mo-Sa 08:30-20:00, Su 11:00-20:00
+C|51.57437|6.95370|Vereinsheim BV-Rentfort e.V.|
+C|51.57485|6.99675|Zeitlos|
+C|51.57494|6.89632|Kleines Engelseck Cafe|
+C|51.59128|6.93225|Beckmanns Spargelbistro|
+C|51.59436|6.91385|Landcafe Beckedahl|
+C|51.59592|6.90774|Softeis-Schmaus am Fachwerkhaus|
+F|51.50343|6.81226|Fiskusfriedhof|
+F|51.50519|6.89569|Kath. Friedhof an der Bottroper Straße|
+F|51.50607|6.82452|Evangelischer Friedhof Lanterstraße|
+F|51.51274|6.85245||
+F|51.51317|6.91272|Jüdischer Friedhof|
+F|51.51381|6.88707|Ostfriedhof|
+F|51.51385|6.91367|Westfriedhof|
+F|51.52011|6.85584|Wittefriedhof|
+F|51.52383|6.87650|Kath. Friedhof Elpenbachstraße|
+F|51.52388|6.93431|Alter Friedhof|
+F|51.52402|6.88282|Evangelischer Friedhof an der Harkortstraße|
+F|51.52696|6.98282|Alter Boyer Friedhof|
+F|51.52768|6.90584|Parkfriedhof|
+F|51.53234|6.84527|Alsfeldfriedhof|
+F|51.53608|6.82214|Kath. Friedhof Neustraße|
+F|51.53998|6.96131|Ostfriedhof|
+F|51.54021|6.92497|Nordfriedhof|
+F|51.54108|6.80927|ev. Friedhof Forststraße|
+F|51.54154|6.84796|Städtischer Nordfriedhof|
+F|51.54386|6.85420|Friedhof St. Barbara|
+F|51.55342|6.84276|Evangelischer Friedhof Königshardt|
+F|51.57490|6.94927|Friedhof Rentfort|
+F|51.57806|6.89282|Friedhof Grafenwald|
+F|51.58003|6.99496|Zentralfriedhof|
+M|51.50063|6.88483|REWE|
+M|51.50132|6.88271|Rafiki|
+M|51.50164|6.88540|Mini Market|
+M|51.50203|6.88511||
+M|51.50220|6.88392|Erenel|Mo-Sa 08:00-19:00
+M|51.50222|6.88503|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|51.50442|6.91164|Kiosk|
+M|51.50490|6.91171|Minifunktionsladen|Mo-Fr 08:00-19:00; Sa 09:00-19:00; Su,PH 13:00-18:00
+M|51.50491|6.87144|Rewe|Mo-Sa 07:00-22:00
+M|51.50958|6.83616|PENNY|Mo-Sa 07:00-21:30
+M|51.51026|6.93586|Edeka Zurheide|Mo-Sa 08:00-22:00
+M|51.51042|6.88393|Elli's Lädchen|
+M|51.51091|6.93520|Aldi Süd|Mo-Sa 08:00-21:00, PH off
+M|51.51097|6.83910|Ümitis Market|
+M|51.51153|6.84532|Netto Marken-Discount|Mo-Sa 07:00-22:00; PH Su off
+M|51.51247|6.86066|NORMA|
+M|51.51494|6.84592|Yasmin Markt|
+M|51.51524|6.85447|Aldi Süd|Mo-Sa 08:00-21:00
+M|51.51525|6.85377|Kaufland|Mo-Sa 07:00-22:00; PH off
+M|51.51540|6.86825|Markant|Mo -Fr 08:00 - 20:00, Sa 08:00 - 16:00
+M|51.51581|6.87255||
+M|51.51649|6.93072|Meliss Markt|Mo-Fr 08:00-19:00; Sa 09:00-16:00
+M|51.51675|6.84679|Lukullus|Mo-Fr 09:00-18:00; Sa 09:00-15:00; Su,PH off
+M|51.51682|6.85697|REWE To Go|24/7
+M|51.51782|6.88660|Netto Marken-Discount|Mo-Sa 07:00-21:00, PH off
+M|51.51816|6.92467|Kiosk|
+M|51.51887|6.91062|REWE Ihr Kaufpark|Mo-Sa 07:00-22:00
+M|51.51896|6.82941|Aldi Süd|Mo-Sa 08:00-20:00
+M|51.51897|6.93260|Lidl|
+M|51.51925|6.93847|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.51929|6.92225|Lidl|Mo-Sa 09:00-21:00
+M|51.51977|6.82870|Lidl|Mo-Sa 07:00-21:00
+M|51.52021|6.93243|Gercek Supermarkt|Mo-Sa 08:00-20:00
+M|51.52035|6.94536|Tatli Supermarket|
+M|51.52090|6.92457|Reformhaus Bacher|Mo,Tu,Th,Fr 09:30-18:30; We 08:30-18:30; Sa 08:30-15:00
+M|51.52109|6.92684|Schlesische Spezialitäten|Tu-Fr 09:30-17:00; Sa 08:00-14:00; Mo off
+M|51.52153|6.95033|EKZ Triebe (Rewe)|Mo-Sa 07:00-21:00
+M|51.52215|6.83149|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|51.52258|6.92875|Kaufland|Mo-Sa 07:00-22:00; PH off
+M|51.52262|6.92496|Happy Markt|
+M|51.52268|6.86464|Lidl|
+M|51.52352|6.92898|Schlesier am ZOB|
+M|51.52378|6.92697|City Markt|
+M|51.52490|6.86476|Netto Marken-Discount|Mo-Sa 07:00-22:00; PH off
+M|51.52515|6.93167|Aldi Süd|Mo-Sa 08:00-20:00
+M|51.52814|6.83309|Kiosk|
+M|51.52861|6.83226|Dampf-Lounge E-Zigaretten|
+M|51.53159|6.89058|Edeka|Mo-Sa 07:00-21:00
+M|51.53195|6.97515|Aldi Süd|Mo-Sa 08:00-20:00
+M|51.53216|6.95289|REWE|Mo-Sa 07:00-22:00
+M|51.53236|6.84011|E-Center|Mo-Sa 07:00-21:00
+M|51.53244|6.84076|Aldi Süd|Mo-Sa 07:00-20:00
+M|51.53314|6.97272|Netto Marken-Discount|Mo-Sa 17:00-22:00
+M|51.53374|6.88883|Netto Marken-Discount|Mo-Sa 07:00-21:00, PH off
+M|51.53375|6.94323|Yesil Market|
+M|51.53380|6.95423|Lidl|Mo-Sa 07:00-22:00
+M|51.53529|6.88021|Edeka Gerdes|Mo-Sa 08:00-21:00
+M|51.53583|6.96643|REWE|
+M|51.53628|6.93283|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.53639|6.93064|Lidl|Mo-Fr 08:30-20:00
+M|51.53644|6.88170|Aldi Süd|Mo-Sa 08:00-20:00, PH off
+M|51.53749|6.86495|Aldi Süd|Mo-Sa 07:00-21:00, PH off
+M|51.54165|6.81689|Aldi Süd|Mo-Sa 08:00-20:00
+M|51.54253|6.81805|Rewe|Mo-Sa 08:00-21:00
+M|51.54353|6.91697|REWE|Mo-Sa 07:00-22:00
+M|51.54376|6.94453|Kiosk|
+M|51.54391|6.91649|Tankport Bottrop|
+M|51.54442|6.97778|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|51.54512|6.93732|ALDI Süd|Mo-Sa 08:00-20:00
+M|51.54539|6.85621|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.54713|6.93686|Tedi|
+M|51.54741|6.85276|Rewe|Mo-Sa 07:00-21:00; PH off
+M|51.54890|6.82019|Penny|
+M|51.55826|6.94251|REWE|Mo-Sa 07:00-22:00
+M|51.55829|6.94563|Lidl|Mo-Sa 07:00-21:00
+M|51.56177|6.99954|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.56682|6.96567|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|51.56931|6.99423|Dilek Market|
+M|51.56956|6.99596|Aldi Nord|Mo-Sa 07:00-21:00
+M|51.57038|6.99528|Rewe|Mo-Sa 07:00-22:00
+M|51.57187|6.97892|Edeka|Mo-Sa 08:00-21:00
+M|51.57242|6.99017|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|51.57362|6.90436|CAP-Markt|Mo-Fr 08:00-19:00; Sa 08:00-16:00
+M|51.57397|6.98294|Lidl|Mo-Sa 07:00-21:00
+M|51.57433|6.99334|Norma|Mo-Sa 07:00-20:00
+M|51.57820|6.96178|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|51.57839|6.97625|Aldi Nord|Mo-Sa 07:00-21:00
+M|51.58137|6.96255|Rewe|Mo-Sa 07:00-22:00
+M|51.59236|6.98459|Penny|Mo-Sa 07:00-21:30
+M|51.59299|6.98569|Rewe|Mo-Sa 07:00-22:00
+M|51.59392|6.99734|Lidl|Mo-Sa 08:00-21:00
+M|51.59594|6.98638|Edeka|Mo-Sa 07:30-21:00
+T|51.50203|6.88468||
+T|51.50243|6.81196||
+T|51.50501|6.94405|Catch as catch can|Mo-Th off; Fr, Sa 15:00-20:00; Su, PH 11:00-18:00
+T|51.50510|6.94393||
+T|51.50621|6.90427||
+T|51.50947|6.93620|Bahnhof Toilette|
+T|51.51687|6.84759||
+T|51.52015|6.92473||
+T|51.52271|6.92832||
+T|51.52684|6.90852||
+T|51.52769|6.92063||
+T|51.52866|6.90763||
+T|51.53109|6.91814||
+T|51.53150|6.91783||
+T|51.53189|6.84372||
+T|51.53213|6.89098||
+T|51.53469|6.80855||
+T|51.53811|6.96473||
+T|51.53974|6.88626||
+T|51.54050|6.85033||
+T|51.54101|6.88453||
+T|51.54344|6.92912||
+T|51.55837|6.97920||
+T|51.56034|6.98073||
+T|51.56404|6.87575||
+T|51.56422|6.87480||
+T|51.56722|6.87330||
+T|51.57278|6.98975||
+T|51.57530|6.97709||
+T|51.57996|6.99294||
+W|51.51675|6.84745||
+W|51.52167|6.92321||

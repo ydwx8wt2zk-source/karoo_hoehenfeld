@@ -1,0 +1,53 @@
+B|51.40496|10.33863|Jörg Wagner|We-Fr 08:00-13:00,14:00-16:30; Sa 07:00-11:00
+B|51.41666|10.36666|Thume|
+B|51.41827|10.36282|Café "Alte Polizei"|Mo-Su 07:30-17:00; PH 07:30-17:00
+B|51.41842|10.36384|Helbing mein Lieblingsbäcker (im EDEKA)|
+B|51.42032|10.36221|Bäcker Müller|
+B|51.42243|10.35681|Helbing|
+B|51.42648|10.35747||
+B|51.46085|10.24707|Bäckerei Winter|Tu-Fr 07:30-18:00; Sa 07:00-11:00
+B|51.46922|10.25632|Bäckerei Filiale Hermann|Mo-Fr 07:00-20:00; Sa 06:00-20:00; PH off
+B|51.46940|10.26413|Bäckerei Filiale Thume|Mo-Sa 06:30-20:00
+B|51.49188|10.39396|Artmann|
+B|51.49303|10.35863|Bäckerei Keilholz|
+B|51.49770|10.26110|Bäckerei Cafeteria Mannamia|Mo-Fr 06:00-18:00; Sa,Su 07:00-17:00
+C|51.41189|10.39575|Eiscafe Weber|
+C|51.42146|10.36129|Eiscafé San Remo|Mo-Fr 10:00-22:00; Sa-Su 14:00-18:00
+C|51.42756|10.34521||
+C|51.45325|10.34313|Café am Türmchen|
+C|51.48557|10.36349|Andrea's Waldcafe|Su 14:30-19:30
+F|51.40501|10.34196|Friedhof Breitenbach|
+F|51.40770|10.39922|Friedhof Kirchworbis|
+F|51.41785|10.36938|Friedhof Worbis|
+F|51.42233|10.22001|Friedhof Steinbach|
+F|51.43138|10.27954||
+F|51.44392|10.33644|Friedhof Wintzingerode|
+F|51.44522|10.35610||
+F|51.44548|10.34754|Grabstätte Adelsborn|
+F|51.44960|10.34273|Gruft der Grafen von Wintzingerode|
+F|51.45542|10.31165|Friedhof Ferna|
+F|51.46029|10.23671|Friedhof Berlingerode|
+F|51.46661|10.21690|Friedhof|
+F|51.47033|10.30718|Friedhof Tastungen|
+F|51.47120|10.25884|Friedhof Teistungen|
+F|51.48347|10.31287|Friedhof Wehnde|
+F|51.48967|10.22976||
+F|51.49178|10.26285|Friedhof Gerblingerode|
+F|51.49439|10.39218|Friedhof|
+F|51.49475|10.34496|Friedhof Brehme|
+M|51.41298|10.35840|REWE To Go|
+M|51.41394|10.36824|Eichsfelder Landladen|
+M|51.41403|10.36825|Norma|
+M|51.41648|10.36670|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|51.41860|10.36400|EDEKA|Mo-Fr 07:00-21:00; Sa 07:00-20:00
+M|51.42266|10.35690|REWE|Mo-Fr 06:00-22:00; Sa 06:00-20:00; PH off
+M|51.44050|10.27926|Gutkauf Dorfladen|
+M|51.46917|10.26422|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|51.46938|10.25610|Rewe|Mo-Fr 06:00-22:00; Sa 06:00-20:00
+T|51.41801|10.37083||
+T|51.42682|10.34634||
+T|51.42748|10.34839||
+T|51.45350|10.34278||
+T|51.45425|10.34855||
+T|51.47337|10.26467||
+W|51.48188|10.30918||

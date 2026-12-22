@@ -1,0 +1,21 @@
+B|53.24731|6.86784|Bakker Prins|Tu-Fr 08:00-17:30; Sa 08:00-16:00
+C|53.21299|6.92622|Rustpunt De Fruitgaard boerderijcamping/streekproducten|
+C|53.25009|6.81012|Rustpunt Wildemansheerd|
+F|53.20247|6.87256||
+F|53.20289|6.87689||
+F|53.20615|6.80331|Algemene Begraafplaats Slochteren|
+F|53.21004|6.94277||
+F|53.23208|6.81833|Hervormde begraafplaats de Uilenhof|
+F|53.23246|6.81877|Algemene Begraafplaats|
+F|53.24003|6.83758||
+F|53.24342|6.97352||
+F|53.24421|6.86399|Begraafplaats Siddeburen|
+F|53.24762|6.86455||
+F|53.25149|6.87023||
+F|53.25358|6.92579||
+F|53.25652|6.94214|Groot Bronswijk|
+F|53.28734|6.91402||
+M|53.22870|6.81375|PLUS|Mo-Th,Sa 07:00-20:00; Fr 07:00-21:00
+M|53.24403|6.97125|Supermarkt Bennink|
+M|53.24805|6.86840|Poiesz|Mo,Tu,We,Th,Fr,Sa 08:00-21:00; Su 10:00-18:00
+W|53.24958|6.86752||

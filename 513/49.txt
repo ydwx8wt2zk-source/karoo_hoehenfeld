@@ -1,0 +1,74 @@
+B|51.31226|9.84012|Bäckerei Gut Fahrenbach GmbH|Th 11:00-14:00; Fr 08:00-13:00 "Wochenmarkt Witzhausen"; Tu "Lieferservice"
+B|51.31659|9.80857|Bäckerei Bretthauer|Mo-Sa 07:00-09:30
+B|51.33984|9.86204|mannamia|Mo-Sa 08:00-19:00; PH off
+B|51.34329|9.85759|Bretthauer|Mo-Fr 06:30-18:00; Sa 06:30-12:00
+B|51.34628|9.85432|Helbing|Mo-Fr 06:30-18:00; Sa 06:30-16:00; Su 07:00-10:30; PH off
+B|51.34987|9.85056|Apel|Mo-Sa 08:00-20:00; PH off
+B|51.37990|9.96953|Thume - Die Feinbäcker|Mo-Fr 07:00-20:00, Sa 07:00-18:00
+B|51.38868|9.91014|Bäckerei Bode e.K.|
+C|51.34124|9.86049|Mannamia Café Erner|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-17:00
+C|51.34224|9.85905|Haases Garten-Café|Mo-Th 09:00-18:00; Fr 08:30-18:00; Sa 09:00-14:00
+C|51.34241|9.85863|Venezia|Mo-Su,PH 10:30-19:00; Nov 1-Mar 1 off
+C|51.34261|9.85755|BLACKBIRD|"Etwa 10-18 Uhr, im Sommer länger"
+C|51.34270|9.85606|Runde Ecke|Mo 10:30-17:30; Tu off; We 14:00-18:30; Th 10:30-23:00; Fr 10:00-21:00; Sa 11:00-18:00,20:30+; Su,PH 11:00-18:00
+C|51.34292|9.85830|RÖSTwerk|Mo-We 09:00-15:00; Fr 09:00-14:00; Sa 09:00-13:00
+C|51.34312|9.85928|Ringelnatz|We-Sa 12:00-17:00; PH off; Aug 16-22 off
+C|51.34337|9.85733|Da Stefano Gelateria & Cafeteria|Mo-Su,PH 10:00-19:00
+C|51.34380|9.85416|Schinkels Werragarten|May-Sep: Mo-Sa 12:00-21:00; May-Sep: Su 10:00-21:00; "closed on bad weather conditions, check website"
+C|51.35663|9.82072|Hofcafe Ermschwerd|We-Su 13:00-18:00
+C|51.37147|9.95158|Cafe Baumgarten|
+C|51.38928|9.95066|Luca|We-Sa 13:00-18:00; Su,PH 12:00-18:00
+C|51.39234|9.82441|Gut Hübenthal|
+F|51.31013|9.83020|Friedhof Dohrenbach|
+F|51.31028|9.94465||
+F|51.31054|9.92468|Friedhof Oberrieden|
+F|51.31297|9.94733||
+F|51.31637|9.81254|Friedhof Roßbach|
+F|51.31699|9.91404|Kriegsgräberstätte|
+F|51.31888|9.88316|Friedhof Wendershausen|
+F|51.32477|9.91739|Friedhof Werleshausen|
+F|51.33164|9.82025|Friedhof Ellingerode|
+F|51.33648|9.98792|Friedhof|
+F|51.33861|9.85356|Friedhof Witzenhausen|
+F|51.33863|9.94037||
+F|51.33873|9.91913|Friedhof Neuseesen|
+F|51.34252|9.88495|Friedhof Unterrieden|
+F|51.34584|9.86156|Jüdischer Friedhof Witzenhausen|
+F|51.34629|9.94340|Friedhof Bornhagen|
+F|51.35525|9.85074|Friedhof Bischhausen|
+F|51.35620|9.81406|Friedhof Ermschwerd|
+F|51.35662|9.98453|Hanstein Friedhof|
+F|51.37070|9.94508|Friedhof Hohengandern|
+F|51.37231|9.90572|Friedhof Eichenberg|
+F|51.37361|9.97057|Friedhof Arenshausen|
+F|51.37533|9.83725|Friedhof Albshausen|
+F|51.37626|9.80257|Friedhof Gertenbach|
+F|51.38220|9.88360|Erbbegräbnis von Bischoffshausen|
+F|51.38263|9.94305||
+F|51.38516|9.89781|Friedhof Berge|
+F|51.38682|9.95803|Friedhof Kirchgandern|
+F|51.38703|9.87239|Erbbegräbnis der Familie von Bischoffshausen|
+F|51.39077|9.91491|Friedhof Hebenshausen|
+F|51.39650|9.83156|Erbbegräbnis v. Berlepsch|
+M|51.33537|9.86092|Q1|Mo-Fr 06:00-20:30, Sa 08:00-20:30, Su 09:00-20:30
+M|51.33633|9.86245|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.33805|9.85963|Aral|
+M|51.33954|9.86185|E-Center|Mo-Sa 08:00-20:00
+M|51.34134|9.85913|Schachtelhalm|Mo-We 09:00-13:00,14:30-18:00; Th,Fr 09:00-18:00; Sa 09:00-13:00
+M|51.34342|9.85752|Weltladen|Mo-Fr 10:00-13:00,15:00-18:00; Tu,Th 10:00-13:00,15:00-19:00; Sa 10:00-13:00; PH off
+M|51.34457|9.85615|Naturwarenhaus|
+M|51.34507|9.85582|REWE|Mo-Sa 07:00-22:00
+M|51.34633|9.85394|Lidl|Mo-Sa 07:00-21:00
+M|51.34680|9.85744|Aldi|Mo-Sa 07:00-20:00; PH off
+M|51.34898|9.85586|Mitgliederladen "Fette Beute"|Mo-Tu, Th 12:00-19:00; Fr 10:00-13:00
+M|51.34980|9.85096|Herkules|Mo-Sa 08:00-21:00
+M|51.37657|9.80407|Frischmarkt|Mo-Fr 07:00-19:00; Sa 07:00-13:00; Su,PH off
+M|51.38004|9.96965|Netto Marken-Discount|Mo-Sa 07:00-20:00
+T|51.31231|9.94636||
+T|51.31345|9.88963||
+T|51.32069|9.84989||
+T|51.32238|9.90969||
+T|51.32243|9.96234||Apr-Oct 11:00-18:00; Jan-Mar,Nov-Dec 11:00-17:00
+T|51.33902|9.85608||
+T|51.34244|9.85819||
+W|51.34273|9.85815||

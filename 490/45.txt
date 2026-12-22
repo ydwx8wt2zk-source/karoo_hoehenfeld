@@ -1,0 +1,167 @@
+B|49.00112|9.10751|Bäckerei Clement|Mo-Fr 06:30-12:30,14:30-18:15; Sa 06:30-12:30; Su 08:00-11:00
+B|49.00305|9.10626|Bäckerei Keller|
+B|49.00966|9.05979|Bäckerei Wörner|Mo-Sa 06:00-12:30, Mo-Fr 14:30-18:00, Su 08:00-11:00
+B|49.01194|9.15357|Die Brotschmiede|
+B|49.01875|9.09828|Kutterer|Mo-Fr 06:00-18:00; Sa 06:00-12:30; Su 13:00-17:00
+B|49.02378|9.09585|Sehne|Mo-Sa 06:30-20:00; Su,PH 08:00-11:00
+B|49.02604|9.15494|Bäckerei Hofmann|Mo-Fr 06:00-13:00,14:00-18:00; Sa 06:00-12:30
+B|49.02636|9.15716|Bäckerei Nestel|
+B|49.02766|9.15375|Mitterer|Mo-Sa 07:00-22:00
+B|49.03458|9.14744|Sehne|
+B|49.03919|9.10425|Tabler|
+B|49.03954|9.09430|Stolzenberger|Mo-Fr 06:00-18:15; Sa 06:00-13:00
+B|49.04059|9.14737|Übele|Mo-Fr 05:30-18:00; Sa 06:00-12:30; PH,Su 07:30-11:00
+B|49.04173|9.09428|Tabler|Mo-Fr 06:00-18:00; Sa 06:00-12:30; PH closed
+B|49.04211|9.14620|Die Brotschmiede|Mo-Fr 05:30-18:00; Sa 05:30-13:00; Su 07:00-12:00
+B|49.04405|9.03739|Keppler|Mo-Fr 06:00-18:00; Sa 06:00-12:30; Su 08:00-11:00
+B|49.04626|9.18943|Bäckerei Übele|Mo-Fr 06:00-18:00; Sa 06:30-17:30; Su 07:45-17:30
+B|49.06311|9.00510|Bäckerei Kutterer|
+B|49.06357|9.00726|Markt-Bäckerei|
+B|49.06544|9.08818|Heilmayr|
+B|49.06633|9.00264|Bürk|Tu-Fr 05:00-18:30; Sa 05:00-12:30; PH,Su 08:00-11:00
+B|49.06649|9.06627|Kern|Mo-Sa 06:30-13:00; PH off
+B|49.06670|9.00138|Bäckerei Oehler|Mo-Fr 05:00-13:00; Sa 05:00-12:30; PH closed
+B|49.06690|9.00040|Backstube Hermann Härdtner|
+B|49.07470|9.14219|Härdtner|Mo-Sa 07:00-22:00; Su 08:00-11:00
+B|49.07524|9.06170|Mitterer|Mo-Sa 07:00-24:00
+B|49.07775|9.10620|Bäckerei Heilmayr|Mo-We 05:45-12:30,14:30-18:00; Th 05:45-12:30; Fr 05:45-12:30,14:30-18:00; Sa 06:30-12:00
+B|49.07883|9.06484|Kern|Mo-Tu,Th-Fr 06:30-18:30; Sa 06:30-12:00; PH,Su 06:30-11:00
+B|49.07899|9.06529|Keppler|Mo-Fr 06:30-18:00; Sa 06:30-12:30
+B|49.08285|9.06642||
+B|49.08470|9.19567|Die Brotschmiede|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su 07:00-12:00
+B|49.08837|9.07816|Die Brotschmiede|Mo-Fr 05:30-18:00; Sa 05:30-13:00; PH,Su 07:00-12:00
+C|49.00011|9.14059|Übele - Café und Bäckerei|Mo-Fr 06:45-12:30; Sa 06:30-13:00; Su 07:45-11:00
+C|49.00055|9.13988|Café Misch-Masch|Mo, Tu, Fr-Su, PH 09:00-17:00
+C|49.00076|9.14006|Eiscafé Bataja|
+C|49.00094|9.10768|Steffi's Lieblingsplätzle|
+C|49.00127|9.10798|da Mimmo|
+C|49.00555|9.06471|Fessler's Backhaus|Mo-Fr 06:00-19:00; Sa 06:00-15:00
+C|49.00788|9.05754|Bäckerei Kutterer|
+C|49.01337|9.19917|Übele - Cafe & Bäckerei|Mo-Fr 05:30-20:00; Sa 06:00-20:00; Su 07:45-17:30
+C|49.03520|9.05111|Eis am Gleis|
+C|49.03560|9.05213|Dorfschenke|
+C|49.03582|9.05139||
+C|49.03639|9.05532|Zum Seeblick|Mo-Su,PH 09:00-18:00
+C|49.03651|9.05307|Schneiders süße Stube|
+C|49.03987|9.09385|hüftgold - Café & Schönes|Tu 09:00-14:30; We-Fr 09:00-17:00; Sa,Su 09:00-18:00
+C|49.04167|9.09390|Eiscafé Dolomiti|
+C|49.04172|9.09391|Eis-Cafe Dolomiti|Mo-Sa 10:00-22:30; Su 11:00-22:00
+C|49.04307|9.14374|My Life Shisha Cafe Bar|
+C|49.04358|9.14609|Eisdiele Marinetta|
+C|49.04469|9.03842|Gelateria D´Alisha|
+C|49.06608|9.19822|Café & Restaurant Sagenhaft - Pflanzen Mauk|
+C|49.07258|9.14862|Pasler Bäckerei und Café|Tu-Fr 06:30-13:00; Sa 06:30-12:30; PH off
+C|49.07352|9.06953|Marc's Café|Mo-Fr 07:00-18:30; Sa 07:00-13:00; PH off
+C|49.07466|9.06465|Bäckerei Café Bistro Heilmayr|
+C|49.07504|9.15445|Lichtburg Kaffeestube|Tu-Fr 08:00-14:00; Sa,Su 08:00-17:00
+C|49.07528|9.15377|Café & Konditorei Schillerlocke|Tu 11:00-18:00; We-Su 09:00-18:00;Mo off
+C|49.07581|9.14849|Bäckerei, Konditorei und Café Schuler|Mo-Fr 06:00-18:30; Sa 06:00-13:00; Su 08:00-17:00
+C|49.07604|9.06622|Bürk|
+C|49.07619|9.15104|Eiscafé Vanilla|
+C|49.07639|9.14650|Eckert. - Presse und Convenience|Mo-Fr 06:00-19:00; Sa 07:00-17:00; Su 08:00-13:00; PH closed
+C|49.07817|9.06516|Vanilla|
+C|49.07969|9.15288|Hölderlin Cafe|
+C|49.07997|9.10019|Die Brotschmiede|
+F|49.00098|9.02269||
+F|49.01328|9.06161|Friedhof Freudental|
+F|49.01820|9.14833|Grabfeld|
+F|49.01830|9.14887|Urnengräber|
+F|49.01830|9.14934|Grabfeld|
+F|49.01840|9.14889|Neuer Friedhof Walheim|
+F|49.01859|9.14863|Grabfeld|
+F|49.01863|9.14887|Urnengräber|
+F|49.01876|9.14911||
+F|49.01881|9.14844||
+F|49.01998|9.10412|Friedhof Erligheim|
+F|49.02291|9.12547|Friedhof Hofen|
+F|49.02327|9.15736|Friedhof Gemmrigheim|
+F|49.03868|9.04674|Friedhof auf dem Michaelsberg|
+F|49.04118|9.12215|Friedhof Hohenstein|
+F|49.04157|9.12235|Friedhof Hohenstein|
+F|49.04354|9.09653|Friedhof Bönnigheim|
+F|49.04420|9.14369|Friedhof Kirchheim am Neckar|
+F|49.04508|9.19581|Neuer Friedhof|
+F|49.04560|9.19640|Alter Friedhof|
+F|49.04691|9.03972|Friedhof Cleebronn|
+F|49.06475|9.06289|Friedhof Botenheim|
+F|49.06777|9.13601|Parkfriedhof|
+F|49.06915|9.08731|Friedhof Meimsheim|
+F|49.06959|9.02522|Friedhof Frauenzimmern|
+F|49.07221|9.06474|Friedhof Brackenheim|
+F|49.07395|9.15380|Alter Friedhof|
+F|49.07688|9.10864|Friedhof Hausen|
+F|49.07881|9.19771|Gemeindefriedhof Talheim|
+F|49.08277|9.19439|Ehemaliger evangelischer Friedhof|
+F|49.08533|9.01928|Friedhof Stockheim|
+F|49.08674|9.07861|Friedhof Dürrenzimmern|
+F|49.09826|9.02168|Friedhof Haberschlacht|
+M|49.00001|9.14069|AnNa unverpackt Kaufladen|Mo-Tu, Fr 09:00-18:30; Sa 09:00-14:00; Th 09:00-22:00
+M|49.00052|9.14757|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.00090|9.10851|Wolle Stoff|
+M|49.00132|9.10513|NORMA|
+M|49.00566|9.06445|Penny|Mo-Sa 07:30-20:30
+M|49.01363|9.19906|Norma|Mo-Sa 07:00-20:00
+M|49.02377|9.09570|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|49.02755|9.15384|REWE|Mo-Sa 07:00-22:00; PH closed
+M|49.03040|9.15361|Aldi Süd|Mo-Sa 08:00-20:00; PH closed
+M|49.03316|9.09475|Lidl|Mo-Sa 07:00-21:00
+M|49.03461|9.14799|Marktkauf|Mo-Sa 08:00-22:00
+M|49.03672|9.14451|Lidl|Mo-Sa 07:00-21:00
+M|49.03916|9.14988|Özaltun Supermarkt|
+M|49.03933|9.10446|REWE|Mo-Sa 08:00-22:00
+M|49.04508|9.03736|Spar-Markt Kuch|Mo-Tu,Th-Fr 08:30-12:30,14:45-18:00; We,Sa 08:30-12:30; PH closed
+M|49.04604|9.09395|Edeka|Mo-Sa 08:00-21:00
+M|49.05129|9.19305|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.06351|9.00736|Edeka Auracher|Mo-Sa 08:00-20:00
+M|49.06354|9.00576|Lidl|Mo-Sa 07:00-21:00
+M|49.06663|9.00245|Casa Ta|Mo-Tu,Th-Fr 10:00-20:00; Sa 10:00-18:00; PH closed
+M|49.06874|9.02727|Gutkauf|
+M|49.07037|9.15826|REWE To Go|24/7
+M|49.07043|9.15808|Aral|24/7
+M|49.07455|9.14171|REWE|Mo-Sa 07:00-22:00
+M|49.07479|9.05995|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.07494|9.06477|Denns BioMarkt|Mo-Sa 08:00-20:00; Su, PH off
+M|49.07511|9.06697|Lidl|Mo-Sa 07:00-21:00
+M|49.07540|9.15184|ECHT! BIO-MARKT Lauffen|Mo-We, Fr-Sa 09:00-19:00; Th 09:00-14:00
+M|49.07543|9.15147|Eine-Welt-Laden|Mo-Tu,Th-Fr 09:00-12:30,14:30-18:00; Sa 09:30-13:00; PH closed
+M|49.07544|9.06197|Rewe|Mo-Sa 07:00-24:00; PH closed
+M|49.07818|9.06624||24/7
+M|49.07841|9.14826|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.07862|9.14913|Lidl|Mo-Sa 07:00-21:00
+M|49.08199|9.04927|WINO-Biolandbau GmbH & Co.KG|Mo-Th 09:00-12:00
+M|49.08319|9.06613|Edeka Markt Auracher|Mo-Sa 08:00-21:00
+M|49.08728|9.19159|EDEKA|
+T|49.00048|9.14282|Auf dem Kies|00:00-24:00
+T|49.00087|9.13971|Kelterplatz|
+T|49.00089|9.02217||
+T|49.01301|9.15856|Jugendhaus Dschunke|
+T|49.01334|9.06185||
+T|49.02776|9.04328||
+T|49.03430|9.14759||
+T|49.03516|9.05090||
+T|49.03544|9.05589||
+T|49.03550|9.05258||
+T|49.03575|9.05430||
+T|49.03601|9.05105|Gasthaus zur Altweibermühle|
+T|49.03641|9.05280||
+T|49.03668|9.19380|Schloß Liebenstein|
+T|49.03687|9.05176|Tripsdrill Weinbau-Museum|
+T|49.03717|9.05686||
+T|49.03796|9.05439||
+T|49.04223|9.09248||
+T|49.04316|9.09657|Friedhof Bönnigheim|
+T|49.04399|9.14652||
+T|49.04472|9.14294|Friedhof Kirchheim am Neckar|
+T|49.04561|9.19582||
+T|49.06613|9.19850|Planzen Mauk|
+T|49.06663|9.16856||
+T|49.06765|9.13532||
+T|49.06934|9.02544||
+T|49.07215|9.06466||
+T|49.07601|9.14525||24/7
+T|49.07658|9.15451||
+T|49.07808|9.06805||
+W|49.01764|9.00096|Sulzbrunnen|
+W|49.03922|9.08321||
+W|49.04545|9.19622||
+W|49.07468|9.15601||

@@ -1,0 +1,26 @@
+B|50.00787|5.16155|Boulangerie Le Mille-Feuilles|
+B|50.08119|5.11866|Boulangerie-pâtisserie De Barros|
+B|50.08233|5.11414|Boulangerie Patisserie Grosfils|
+B|50.09941|5.00539||
+C|50.01068|5.10610||
+F|50.00152|5.01310|Cimetière de Haut-Fays|
+F|50.00665|5.15648||
+F|50.02429|5.11631|Cimetière de Daverdisse|
+F|50.04284|5.07351|Cimetière de Fays-Famenne|
+F|50.06631|5.07291||
+F|50.07360|5.13551|Cimetière de Halma|
+F|50.07897|5.15592|Cimetière de Chanly|
+F|50.07947|5.04315||
+F|50.07948|5.09101|Cimetière Lomprez|
+F|50.08022|5.10865|Cimetière de Wellin|
+F|50.08376|5.17897|Cimetière de Resteigne|
+F|50.08734|5.06881||
+F|50.09439|5.04506||
+M|50.00737|5.15745|La Framboiseraie|
+M|50.07823|5.13274|Shop & Go|24/7
+M|50.08042|5.12337|Carrefour Market|Mo-Sa 08:30-19:00; Su 08:30-12:30
+M|50.08091|5.12028|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+T|50.00138|5.01724||
+T|50.00762|5.16019||
+W|50.02018|5.11814||24/7
+W|50.09507|5.03615|Source de Mossiat|

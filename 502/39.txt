@@ -1,0 +1,74 @@
+B|50.20011|7.85447|Bäckerei Scholl|Mo-Fr 07:00-18:00; Sa 07:00-17:00; Su,PH 07:30-11:30
+B|50.20135|7.85101|Schäfer|Mo-Sa 06:00-18:00, Su 07:00-17:00
+B|50.21201|7.99428|Bäckerei Herche|
+B|50.21414|7.99735|Zorn|
+B|50.21934|7.91219|Pauls Bäckerei|We-Fr 06:00-12:00,15:00-18:00; Sa 07:00-12:00; Su 07:00-10:00
+B|50.21957|7.90534|Scholl Ohg|Mo-Fr 06:00-12:30,14:30-18:00; Sa 06:00-12:00
+B|50.22756|7.83175|Schieck's Backschmiede|Mo,Tu,Th,Fr 06:00-12:30,14:00-18:00; We,Sa 06:00-12:30; Su off
+B|50.22860|7.82876|Scholl|
+B|50.26338|7.97181|Die Mühlenbäcker|Mo-Sa 07:00-21:00; Su 07:00-11:00
+B|50.26729|7.97651|Bäckerei Zorn|Mo-Fr 06:00-17:30; Sa 05:30-12:30; Su,PH 07:30-10:30
+B|50.27408|7.83686|Bäckerei Bernhard Bauer|
+B|50.28092|7.83225|Schäfer|
+C|50.20001|7.85662|Eiscafe Venezia|
+C|50.20067|7.85527|Café/Konditorei/Wirtschaft Schöne Aussicht|Fr-Su 07:00-18:00
+C|50.26692|7.97585|Tachsche|
+C|50.26750|7.97866||
+C|50.26775|7.98049|Café Italia|
+C|50.26866|7.97403|Cafe Faust|Tu-Fr 09:30-12:00,14:00-18:00; Su,PH 14:00-18:00
+C|50.27729|7.93157|Herolder Café Fruchtgenuss & Hofladen|Su 14:00-17:00
+F|50.20106|7.82370|Friedhof Endlichhofen|
+F|50.20136|7.83834|Friedhof Oelsberg|
+F|50.20276|7.85371|Friedhof Nastätten|
+F|50.20638|7.87115|Friedhof Buch|
+F|50.21365|7.99999|Alter Jüdischer Friedhof Laufenselden|
+F|50.21471|7.99349|Friedhof Laufenselden|
+F|50.22258|7.90232|Friedhof Holzhausen|
+F|50.22628|7.82605|Friedhof Miehlen|
+F|50.22792|7.93613|Friedhof Rettert|
+F|50.23017|7.83501|Jüdischer Friedhof|
+F|50.23190|7.87480|Friedhof Bettendorf|
+F|50.23574|7.97675|Friedhof Berndroth|
+F|50.24095|7.88577|Friedhof Obertiefenbach|
+F|50.24331|7.81465|Friedhof Marienfels|
+F|50.24477|7.94907|Friedhof Oberfischbach|
+F|50.24729|7.85974|Friedhof Pohl|
+F|50.24802|7.83401|Friedhof Hunzel|
+F|50.25088|7.80949|Friedhof Berg|
+F|50.25216|7.86803|Alter Friedhof|
+F|50.25296|7.89996|Friedhof Niedertiefenbach|
+F|50.25661|7.96527|Friedhof Mittelfischbach|
+F|50.25854|7.86476|Friedhof Lollschied|
+F|50.25880|7.88902|Jüdischer Friedhof|
+F|50.26669|7.99141|Friedhof Allendorf|
+F|50.26996|7.89594|Friedhof Roth|
+F|50.27036|7.97008||
+F|50.27134|7.84328|Friedhof Singhofen|
+F|50.27342|7.93420|Friedhof Herold|
+F|50.27358|7.93474||
+F|50.27387|7.97698|Friedhof Katzenelnbogen|
+F|50.27440|7.96659|Friedhof Klingelbach|
+F|50.27493|7.84105|Jüdischer Friedhof|
+F|50.27987|7.97732|Friedhof Ebertshausen|
+F|50.28199|7.91008|KD Alter Jüdischer Friedhof Kördorf|
+F|50.28530|7.87377|FriedWald Nassauer Land|
+F|50.28756|7.91617|Friedhof Kördorf|
+F|50.28768|7.87978|Friedhof Attenhausen|
+M|50.20020|7.85597|Eine-Welt-Laden|Mo-Fr 09:30-12:00,15:00-18:00; Sa 10:00-13:00
+M|50.20092|7.85181|Aldi Süd|Mo-Sa 07:00-20:00
+M|50.20103|7.84848|Lidl|Mo-Sa 07:00-21:00
+M|50.21153|7.99515|Das Lädchen|
+M|50.22719|7.83022|Unser Miehlener Dorfladen|Mo-Fr 08:00-12:00,15:00-17:00; Sa 08:00-12:00
+M|50.26325|7.97198|REWE Marina Schuster|Mo-Sa 07:00-21:00
+M|50.26376|7.96965|Lidl|Mo-Sa 07:00-20:00
+M|50.26820|7.97458|Eine-Welt-Laden|Tu-Sa 10:00-12:00, Tu,Th,Fr 15:00-18:00
+M|50.27238|7.97103|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.28070|7.83246|NORMA|Mo-Sa 08:00-20:00
+T|50.24514|7.85724||
+T|50.24739|7.95771||
+T|50.24844|7.83843|Limesherberge|
+T|50.25793|7.81876||
+T|50.27003|7.97989||
+T|50.27015|7.97933||
+W|50.20258|7.92146||
+W|50.24277|7.80915|Sauerbrunnen|

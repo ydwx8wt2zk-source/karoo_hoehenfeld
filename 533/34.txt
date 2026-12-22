@@ -1,0 +1,66 @@
+B|53.31907|6.85985|Bakkerij Marinus|
+B|53.32071|6.86040|Bakker Prins|
+B|53.33068|6.92756|Jullens Banketbakkerij|
+B|53.33203|6.92572|Limburgia|Tu-Sa 08:30-17:00
+B|53.33226|6.92570|Bakker Bart Delfzijl|Mo 10:00-16:00; Tu-Fr 08:30-16:00; Sa 08:00-16:00; Su closed
+B|53.33268|6.92748|Bakker Prins|Mo 09:30-18:00, Th-Fr 08:30-18:00, Sa 08:00-17:00
+B|53.38212|6.86281|bakkerij Olinga|
+C|53.32031|6.85815|De Daame|
+C|53.32077|6.85717|aan tafel bij De DAAMe|
+C|53.32089|6.85869|in de Zevende Hemel|We-Su 10:00-17:00
+C|53.32114|6.85623|'t Gouden Appeltje|Fr-Sa 10:00-17:00; Su-Th off
+C|53.32123|6.85625|Leescafé Doemkes|Fr-Sa 11:00-17:00
+C|53.32409|6.88341|Rustpunt Ecologische Zorg- & Theetuin Sarasvati|
+C|53.32961|6.91941|Rustpunt Museumhuisje t'Hoeske van opoe Iet|
+C|53.33220|6.92724|Koffiehuys De Smederij|
+C|53.35487|6.84924|Het Pronkje|
+C|53.36115|6.88574|Rustpunt b&b Oldenbosch|
+C|53.37053|6.81503|kantine|
+C|53.38114|6.86238|De Luingahof|Tu-Th 13:00-18:00; Fr 09:00-18:00; Sa 09:00-17:00
+C|53.39161|6.88011|Rustpunt Wiksterstee|
+F|53.30903|6.96534||
+F|53.30923|6.85698|Stilleweer|
+F|53.30923|6.86255||
+F|53.31050|6.85885|Begraafplaats Stilleweer|
+F|53.31104|6.99739||
+F|53.31133|6.94787|Begraafplaats Weiwerd|
+F|53.31332|6.87344||
+F|53.31728|6.93006|Joodse Begraafplaats|
+F|53.31873|6.92837||
+F|53.32293|6.85484|Monnikenpark|
+F|53.32321|6.83400|Kerkhof Tjamsweer|
+F|53.32326|6.92831||
+F|53.32366|6.84914|Rusthof|
+F|53.32393|6.86922||
+F|53.32396|6.85575|Joodse Begraafplaats|
+F|53.32469|6.85322|Algemene Begraafplaats|
+F|53.32690|6.88531|Algemene Begraafplaats De Maarhof|
+F|53.33215|6.91985|Algemene Begraafplaats Delfzijl "Centrum"|
+F|53.33512|6.84633||
+F|53.33758|6.81617||
+F|53.33959|6.87497||
+F|53.33976|6.81201|Mariakerk|
+F|53.34169|6.89564||
+F|53.35495|6.84669||
+F|53.35847|6.87458||
+F|53.37116|6.81921||
+F|53.37252|6.81482|Oude Kerkhof|
+F|53.37902|6.83035|Algemene Begraafplaats van Losdorp|
+F|53.38041|6.85679|Begraafplaats|
+F|53.38085|6.85965||
+F|53.38746|6.83755|Begraafplaats Spijk|
+M|53.31573|6.86494|Jumbo Appingedam|Mo,Tu,We,Th,Fr,Sa 08:00-21:00; Su 10:00-18:00
+M|53.31823|6.85906|Albert Heijn|Mo,Tu,We,Th,Fr,Sa 08:00-21:00; Su 09:00-18:00
+M|53.31925|6.86030|ALDI|Mo,Tu,We,Th,Sa 08:00-20:00; Fr 08:00-21:00; Su 10:00-18:00
+M|53.31994|6.87060|SPAR express|Mo-Sa 07:00-21:00,09:00-21:00
+M|53.32073|6.86149|PLUS|
+M|53.32675|6.90072||Mo-Sa 06:00-21:00; Su 08:00-21:00
+M|53.32688|6.91405|Jumbo|Mo,Tu,We,Th,Fr,Sa 08:00-21:00; Su 09:00-18:00
+M|53.33225|6.92829|Lidl|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00; Su 09:00-18:00
+M|53.33262|6.92863|Albert Heijn|Mo,Tu,We,Th,Fr,Sa 08:00-21:00; Su 09:00-18:00
+M|53.33562|6.91109|Jumbo|Mo-Sa 08:00-21:00; Su 09:00-18:00
+M|53.33607|6.91106|ALDI|Mo-Sa 08:00-20:00; Su 09:00-18:00
+M|53.33622|6.91083|Budget Food|Mo-We, Fr-Sa 09:00-18:00; Th 09:00-20:00; Su 10:00-18:00
+M|53.39006|6.83992|PLUS|Mo-Sa 08:00-20:00; Su off
+T|53.33542|6.92843||
+W|53.33358|6.92417|Watertappunt OV Hub Delfzijl|

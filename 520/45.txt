@@ -1,0 +1,61 @@
+B|52.00842|9.05670|Knusperstübchen 2 – Stadtbäckerei Strate|Mo-Fr 06:00-13:00; Sa 07:00 - 12:00
+B|52.02647|9.05522|Fröbrich|
+B|52.03292|9.00468|Knusperhäuschen|Mo-Sa 05:30-17:00; Su,PH 08:00-17:00
+B|52.06849|9.12370|Dreimann|
+B|52.07054|9.11833|Karlchens Backstube|Mo-Sa 07:00-18:00; Su 08:00-11:00
+B|52.07150|9.11683|Bäckerei Dreimann|
+C|52.00624|9.01541|Hofcafe|
+C|52.02992|9.02741|Sanderhof|Sa,Su 14:00-18:00
+C|52.03221|9.12230|SZimmer|Fr 09:00-17:00, Sa-Su 14:00-17:00
+C|52.04747|9.11869|Pension Döhmerberg|
+C|52.05336|9.04882|Burgküche Sternberg|closed
+C|52.06828|9.12548|Das kleine Café|
+C|52.06850|9.12228|Eiscafe Piccoli|
+C|52.08845|9.03642|Landhaus Wittensiek|Sa-Su 14:00-18:00
+F|52.00468|9.01413||
+F|52.00518|9.16207||
+F|52.00596|9.17012||
+F|52.00759|9.07138|Jüdischer Friedhof|
+F|52.00878|9.06361||
+F|52.01140|9.01474||
+F|52.01335|9.01105||
+F|52.02286|9.00113||
+F|52.03094|9.12213|Jüdischer Friedhof|
+F|52.03158|9.11646|Friedhof Alverdissen|
+F|52.03947|9.19453|Friedhof Reinerbeck|
+F|52.05625|9.17448|Friedhof Reine|
+F|52.05714|9.06137|Friedhof Linderhofe|
+F|52.05804|9.01878||
+F|52.06417|9.12527|Friedhof Bösingfeld|
+F|52.06843|9.11448|jüdischer Friedhof Bösingfeld|
+F|52.07437|9.10629|Friedhof Asmissen|
+F|52.08119|9.00987|Friedhof Lüdenhausen|
+F|52.08642|9.01323|Jüdischer Friedhof|
+F|52.08697|9.18784||
+F|52.09277|9.18238|RuhWald Flakenholz|
+M|52.03219|9.12369|Nahkauf|Mo-Sa 08:00-19:00
+M|52.03278|9.00373|REWE|Mo-Sa 07:00-21:00; PH off
+M|52.03333|9.00528|Penny|Mo-Sa 07:00-21:00
+M|52.03359|9.00380|Aldi|Mo-Sa 07:00-20:00
+M|52.05098|9.10228|Campingplatzgeschäft|
+M|52.06778|9.12659|Nahkauf|Mo-Fr 07:00-18:00; Sa 07:00-13:00
+M|52.06800|9.12673|Gardinen|
+M|52.06802|9.12583|Zeitungen|
+M|52.06828|9.12865|Sanitätshaus|
+M|52.06843|9.11603|Naturstein Falke|
+M|52.06845|9.10962|Penny|Mo-Sa 08:00-21:00; PH off
+M|52.06851|9.12148|second hand|
+M|52.06861|9.10779|Lidl|Mo-Sa 07:00-20:00; PH off
+M|52.06906|9.11084|Stoff & Wolle|
+M|52.06906|9.12213|Maler|
+M|52.07032|9.11837|REWE|Mo-Sa 07:00-22:00; PH off
+M|52.07085|9.11667|Aldi|Mo-Sa 08:00-20:00; PH off
+M|52.08194|9.17890|Bio Lebensmittel incl. Eis|24/7
+T|52.00599|9.02630||
+T|52.02896|9.12361||
+T|52.04881|9.10579||
+T|52.05007|9.10536||
+T|52.05073|9.10247||
+T|52.05551|9.14793||
+W|52.03446|9.13605|EL DIMOR - Vollblutaraber zum Reiten|
+W|52.08806|9.13644||

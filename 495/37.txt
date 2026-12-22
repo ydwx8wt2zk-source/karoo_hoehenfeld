@@ -1,0 +1,77 @@
+B|49.50487|7.52701|Bäckerei Kissel, Brot und mehr GbR|
+B|49.53723|7.40665|Bäckerei Gillen|Mo-Fr 06:00-19:00; Su 08:00-11:00; Sa 06:00-17:00
+B|49.53744|7.40875|Kohl Brot|Mo-Fr 07:00-15:30; Sa 07:00-11:30; Su off
+B|49.53910|7.52968|Backshop|
+B|49.53953|7.46385|Bäckerei Felix Schäfer|
+B|49.54067|7.41818|Bäckerei Jung|
+B|49.54221|7.42734|Wasgau Bäckerei|Mo-Sa 07:00-19:00
+B|49.54287|7.44484||
+B|49.54633|7.59047|Bäckerei Scheidt|
+B|49.55054|7.46395||
+B|49.56678|7.45749|Bäckerei Klahr|
+B|49.59105|7.54697|Braun|
+C|49.53783|7.40459|Bistro|
+C|49.53817|7.40417|Torten von Elise & Weit mehr|
+C|49.53819|7.40401|Eiscafé Campo|
+C|49.53878|7.40104||
+C|49.55059|7.46369|Café am Markt|Mo 14:00-20:00; Tu-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00; Su 13:00-17:00
+C|49.57615|7.44181|Café Veldenzer Mühle|
+F|49.50406|7.53737||
+F|49.50823|7.59753|Friedhof Pörrbach|
+F|49.50876|7.49228|Friedhof Neunkirchen|
+F|49.50990|7.44159||
+F|49.51424|7.42214|Friedhof|
+F|49.51449|7.50566||
+F|49.51474|7.44840||
+F|49.51614|7.58700|Friedhof Kollweiler|
+F|49.52113|7.49132||
+F|49.52771|7.43288||
+F|49.52873|7.52008|Friedhof|
+F|49.53167|7.45796|Friedhof Rutsweiler am Glan|
+F|49.53901|7.55013|Friedhof Jettenbach|
+F|49.54162|7.41704|Friedhof Kusel|
+F|49.54166|7.51641|Friedhof Bosenbach|
+F|49.54167|7.50100|Friedhof Friedelhausen|
+F|49.54272|7.59113||
+F|49.54419|7.47109|Friedhof Mühlbach/Glan|
+F|49.54495|7.44651|Friedhof Rammelsbach|
+F|49.55413|7.45947|Friedhof Altenglan|
+F|49.55444|7.46040||
+F|49.55957|7.56760|Friedhof|
+F|49.56703|7.45207|Friedhof|
+F|49.56885|7.46194|Friedhof|
+F|49.57177|7.41152||
+F|49.57777|7.40374|Friedhof Oberalben|
+F|49.57832|7.51097||
+F|49.57935|7.44405|Friedhof Erdesbach|
+F|49.57998|7.50356||
+F|49.58400|7.54850|Friedhof Oberweiler im Tal|
+F|49.58876|7.54610|Friedhof Hinzweiler|
+F|49.58912|7.45207||
+F|49.59111|7.45255||
+F|49.59271|7.55126|Jüdischer Friedhof Hinzweiler|
+F|49.59425|7.52829||
+M|49.53712|7.40633|Norma|Mo-Sa 08:00-20:00
+M|49.53766|7.40499|Netto Marken-Discount|Mo-Sa 07:00-21:00;PH off
+M|49.53778|7.41130|Asia-Shop|
+M|49.53789|7.40454|Ursprung Bioladen|Mo-Fr 08:00-18:00; Sa 08:00-13:00
+M|49.53804|7.40373|Rinori Market|
+M|49.53819|7.40065|Yaman Markt|
+M|49.53885|7.40273|DEINFO Internet Services|
+M|49.54078|7.41757|Lidl|Mo-Sa 07:00-21:00
+M|49.54221|7.42751|Wasgau|Mo-Sa 08:00-21:00
+M|49.54262|7.42659|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.54283|7.44069|Netto Marken-Discount|Mo-Fr 07:00-20:00, Sa 07:00-21:00; PH off
+M|49.54967|7.45992|Penny|
+M|49.54987|7.46008|Edeka Eckstein|
+M|49.55056|7.46391|Wasgau|
+T|49.52106|7.43834||
+T|49.52156|7.48526||
+T|49.53797|7.40329||
+T|49.54148|7.42077||Mo-Sa 08:00-20:00
+T|49.54321|7.44376||
+T|49.54482|7.52872||
+T|49.56144|7.59366||
+T|49.57578|7.59881||
+T|49.58432|7.56384||
+W|49.52248|7.40421||

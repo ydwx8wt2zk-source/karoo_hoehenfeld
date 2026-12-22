@@ -1,0 +1,155 @@
+B|50.80012|6.48516|Kaminiarz|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su,PH off
+B|50.80139|6.48295|My Sweet Waffle Düren|
+B|50.80230|6.48257|Mamas handmade - Bakery, Soup, Lunch|
+B|50.80246|6.48249|Taqsim Patisserie|
+B|50.80261|6.48286|Kamps|Mo-Fr 06:30-18:00; Sa 06:30-14:00
+B|50.80273|6.48320|Drouven|Mo-Fr 06:30-16:00; Sa 06:30-14:00; Su,PH off
+B|50.80341|6.48473|Merzenich|Mo-Fr 06:30-18:00; Sa 06:30-17:00; Su off; PH off
+B|50.80411|6.48920|Bäckerei Wirtz|
+B|50.80541|6.48266|Gimbel´s Backwelt|Mo-Fr 06:15-19:00; Sa 06:30-18:00; Su, PH off
+B|50.80557|6.48103|Kamps|
+B|50.80602|6.48214|Leka Union|
+B|50.80896|6.49722|Kaminiarz|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-11:00
+B|50.81005|6.47929|Yavuz|
+B|50.81085|6.47872|Anadolu|
+B|50.81239|6.49261|Bäckerei Karduck|Mo-Sa 06:00-12:00, Mo-Fr 14:00-18:00, Su 07:00-11:00
+B|50.82021|6.46452|Bäckerei Karduck|Mo-Fr 06:00-12:00,14:00-18:30; Sa 06:00-12:00; Su 07:00-11:00
+B|50.82131|6.48611|Büsch|
+B|50.82374|6.45993|Bäckerei Claßen|Mo-Fr 06:00-17:00; Sa 06:30-14:15; Su 07:30-14:15
+B|50.82630|6.45998|Karduck|
+B|50.82682|6.41498|Bäckerei Kuckertz|
+B|50.82724|6.52592|Bäckerei Wirtz|Mo-Fr 06:30-12:30,14:00-18:00; Sa 06:30-13:00; Su 08:00-11:00
+B|50.82811|6.52402|Kaminiarz|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su off
+B|50.82905|6.47653|Leo|Mo-Sa 07:00-20:00; Su,PH off
+B|50.83180|6.44119|Bäckerei & Konditorei Stolz|We-Fr 07:00-13:00; Sa 07:30-11:00; Su,Mo,Tu off
+B|50.83755|6.58340|Bäckerei Neulen|07:00-18:00
+B|50.83812|6.49160|Bäckerei Schneider|Mo-Fr 05:30-18:00; Sa 05:30-13:00; Su 07:00-13:00
+B|50.84281|6.48593|Leo|
+B|50.85786|6.58633|Bäckerei Schneider|Mo-Fr 05:30-18:00; Sa 06:00-14:00; Su 07:30-16:00
+B|50.87403|6.47256|Nobis|Mo-Sa 07:00-20:00; Su 07:30-11:30
+B|50.88465|6.46424|Wirtz|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:30-17:00
+C|50.80053|6.48461|Niki Cakes|Tu-Fr 09:00-18:00
+C|50.80073|6.48490|Café an St. Anna Traditionscafé|
+C|50.80120|6.48474|Eiscafe Garda|Mo-Sa 09:00-18:00; Su 10:00-18:00
+C|50.80199|6.48440|Dolce Vita|
+C|50.80210|6.48435|Angies Mocca / Markt19|
+C|50.80214|6.48355|Jugendcafé Liebertée|
+C|50.80237|6.48429|Extrablatt|Mo-Sa 08:00-24:00; Su,PH 09:00-24:00
+C|50.80263|6.48420|Nobis|
+C|50.80320|6.48588|Eiscafe Dolomiti|Mo-Sa 09:00-21:00; Su 11:00-21:00
+C|50.80466|6.48336|Eiscafé Ambiente|
+C|50.80484|6.50334||
+C|50.80523|6.48404|Café Kern - Pfannkuchenhaus|Mo-Sa 09:00-18:30; Su off
+C|50.80606|6.48210|Ital. Eiscafé Bellenzier|
+C|50.80618|6.48064|Gelati|
+C|50.80619|6.48059|Bubble Deluxe|
+C|50.80719|6.48370|Simit Café|
+C|50.80812|6.48551|Bella Italia|Mo-Fr 06:00-15:00; Sa,Su off
+C|50.80984|6.48244|ServiceStore DB|Mo-Fr 05:30-20:00; Sa 07:00-20:00; Su 09:00-19:00; PH 09:00-19:00
+C|50.81068|6.47879|Café Deluxe|
+C|50.81116|6.47831|Cafe Elliniko|
+C|50.81426|6.44484|M&B Eis Bistro|
+C|50.81839|6.48339|Cafeteria|
+C|50.82006|6.46475|Eissalon Candreo|
+C|50.82173|6.46619|Eiscafé d'Amici|Mo-Su,PH 12:30-20:30
+C|50.82815|6.52432|d' Amici|Mo-Su,PH 12:30-20:30
+C|50.83795|6.48951|Eiscafé Uno Momento|Mo-Su 12:00-21:00
+C|50.84491|6.41975|Eiscafé Cappuccino|Mo-Su,PH 12:00-21:00
+C|50.84826|6.44750|Moss|
+C|50.85001|6.44804|Mosaïque Café|
+C|50.87262|6.47346|Karduck|Mo-Fr 06:00-19:00; Sa 06:00-16:00; Su 07:00-11:00
+C|50.88459|6.46431|Eiscafe Roma|Th-Tu 12:00-21:00
+F|50.80219|6.49922|Jüdischer Friedhof|
+F|50.80532|6.50790|Neuer Friedhof|
+F|50.80547|6.49166|Evangelischer Friedhof Düren|
+F|50.80559|6.49086|Friedhof der Ursulinen|
+F|50.80620|6.47114|Alter Reformierter und Lutherischer Friedhof|
+F|50.80729|6.40258|Friedhof D'horn|
+F|50.80794|6.40066|Alter Friedhof D'horn|
+F|50.80834|6.58481|Friedhof|
+F|50.81171|6.58286|Alter Friedhof|
+F|50.81212|6.51592||
+F|50.81327|6.55498|Friedhof|
+F|50.81367|6.43857|Friedhof Mariaweiler|
+F|50.82283|6.41230||
+F|50.82574|6.41801||
+F|50.82632|6.52061|Alter Friedhof Merzenich|
+F|50.82752|6.46688|Friedhof Birkesdorf|
+F|50.82875|6.43764||
+F|50.83441|6.51971|Friedhof Merzenich|
+F|50.83487|6.53867|Friedhof|
+F|50.83637|6.49225|Friedhof|
+F|50.83821|6.58354||
+F|50.84783|6.41496|Friedhof Merken|
+F|50.85403|6.58603|Friedhof Buir|
+F|50.85576|6.45964|Friedhof Huchem-Stammeln|
+F|50.85748|6.49458|Alter Friedhof Ellen|
+F|50.85804|6.49460|Alter Friedhof Ellen|
+F|50.86287|6.49389|Neuer Friedhof Ellen|
+F|50.86551|6.47342|Alter Friedhof Niederzier|
+F|50.86610|6.47997|Neuer Friedhof Niederzier|
+F|50.86612|6.54250||
+F|50.86646|6.41796|Jüdischer Friedhof|
+F|50.87736|6.41734|Friedhof|
+F|50.88523|6.40728|Friedhof|
+F|50.88533|6.46257|Friedhof Niederzier Kirche|
+F|50.88906|6.46212|Friedhof Niederzier|
+F|50.89902|6.45170|Friedhof Hambach|
+M|50.80032|6.48506|Aksiyon Markt Düren|
+M|50.80097|6.47270|Hilal Supermarkt|
+M|50.80265|6.48645|REWE|Mo-Sa 07:00-21:30
+M|50.80411|6.48313|Netto City|Mo-Sa 07:00-22:00; PH off
+M|50.80444|6.48244|Grab & Go|24/7
+M|50.80524|6.48089|k kiosk|
+M|50.80651|6.49967|Netto Marken-Discount|Mo-Sa 07:00-22:00; Su,PH off
+M|50.80736|6.48399|Almer Feinkost|
+M|50.80843|6.47792|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|50.80877|6.50623|EDEKA|Mo-Sa 07:00-22:00; Su,PH off
+M|50.80946|6.47772|Netto Marken-Discount|Mo-Sa 07:00-22:00; Su,PH off
+M|50.80960|6.47928|Diyar Market|
+M|50.81020|6.51118|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|50.81035|6.47900||
+M|50.81045|6.47238|Lidl|
+M|50.81045|6.48628|Mix Markt|Mo-Sa 09:00-19:00
+M|50.81407|6.44849|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|50.82006|6.48720|Lidl|
+M|50.82056|6.46562|EDEKA|Mo-Sa 07:00-22:00; Su,PH off
+M|50.82114|6.53186|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|50.82198|6.48535|Edeka Rosenzweig|Mo-Sa 07:00-22:00; PH off
+M|50.82219|6.46147|Total|
+M|50.82523|6.45789|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|50.82573|6.45763|Aldi Süd|Mo-Sa 08:00-21:00; Su,PH off
+M|50.82886|6.52362|Rewe|Mo-Sa 09:00-20:00
+M|50.83060|6.44513|NORMA|Mo-Sa 08:00-20:00; Su,PH off
+M|50.83118|6.44348|AVIA Peter Breuer|
+M|50.83163|6.53249|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH Off
+M|50.84288|6.48565|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.84693|6.45443|Lidl|
+M|50.84831|6.44808|Rewe|Mo-Sa 07:00-22:00; PH,Su off
+M|50.84908|6.44753|Aldi Süd|Mo-Sa 08:00-21:00; Su,PH off
+M|50.85400|6.44157|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|50.85641|6.59694|ALDI Süd|Mo-Sa 08:00-20:00
+M|50.85699|6.59640|EDEKA|Mo-Sa 08:00-21:00
+M|50.87410|6.47298|EDEKA|
+M|50.87441|6.47316|PENNY|Mo-Sa 07:00-22:00; Su, PH off
+M|50.87449|6.47143|Netto Marken-Discount|Mo-Sa 07:00-21:00
+T|50.80163|6.46322||
+T|50.80261|6.44591||
+T|50.80342|6.48267|Öffentliche Toilette am Rathaus|
+T|50.80500|6.50522||
+T|50.80576|6.48019||
+T|50.80741|6.51032||
+T|50.80984|6.48228||24/7
+T|50.83423|6.42545||
+T|50.83473|6.42304||
+T|50.83604|6.42303||
+T|50.83673|6.42331||24/7
+T|50.84031|6.45628||
+T|50.84815|6.44762||
+T|50.84907|6.44772||
+T|50.85690|6.59616||
+T|50.86225|6.57775||
+T|50.87042|6.51564||
+W|50.80218|6.48422||
+W|50.80543|6.48278||
+W|50.86653|6.48019||

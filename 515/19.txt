@@ -1,0 +1,55 @@
+B|51.50253|3.88862|Maison Weber|We-Sa 08:00-14:30
+B|51.50376|3.88886|Bakker Bart|
+B|51.50485|3.89342|Den Soeten Inval|Mo-Sa 07:30-17:00
+B|51.50487|3.89192|MultiVlaai|Mo-Sa 07:30-17:00
+B|51.50515|3.88981|Den Soeten Inval|Mo-Sa 07:00-17:30; PH,Su off
+B|51.51465|3.87959|Bakker Boer|Mo-Fr 07:03-18:00, Sa 07:30-17:00; PH,Su off
+B|51.55532|3.80330|Bakkerij Desmedt|
+C|51.50185|3.88773|De IJswinckel|PH,Mo-Su 12:00-22:00
+C|51.50244|3.89150|Maestro Gelato|
+C|51.50263|3.89039|'t Geveltje|
+C|51.50404|3.86104|De Oranjeboom|
+C|51.50455|3.89180|Nummer 9|
+C|51.50491|3.89019|Marktzicht|Mo-Sa 09:00-18:00; 2026 Nov 02-2027 Mar 01:Mo closed
+C|51.50496|3.88997|De Snorbet|Tu-Su 12:00-18:00
+C|51.50517|3.88972|Jardin|Mo-Tu,Fr-Sa 08:00-16:00; Su 09:00-14:00
+C|51.50564|3.89037|feestcafé de kelder|
+C|51.52040|3.99839|Casco|
+C|51.52902|3.82242|Cafetaria 't Trefpunt|
+C|51.56981|3.86964|Zeeuwse Rozentuin|Tu-Sa 10:00-17:00
+F|51.50122|3.84684||
+F|51.50193|3.88271|Rooms Katholieke begraafplaats|
+F|51.50987|3.88941|Joodse begraafplaats|
+F|51.51080|3.88714|Algemene Begraafplaats|
+F|51.51162|3.98936|Algemene begraafplaats Wemeldinge|
+F|51.52331|3.94746|Algemene begraafplaats|
+F|51.52651|3.81749||
+F|51.52685|3.81763||
+F|51.53284|3.89170|Algemene begraafplaats|
+F|51.56051|3.80043||
+F|51.56998|3.88272||
+M|51.50308|3.88731|Albert Heijn|Mo-Sa 08:00-20:00, Su 10:00-18:00
+M|51.50321|3.88878|Maal Alshaam Bazar|
+M|51.50361|3.88885|Asian Supermarket Toko Ta|
+M|51.50800|3.88970|Krówka Polski Sklep|
+M|51.50867|3.88995|ALDI|
+M|51.51037|3.89050|Albert Heijn|Mo-Su 08:00-21:00
+M|51.51341|3.87773|Shell De Goese Polder|Mo-Fr 07:00-21:00, Sa 08:00-21:00, PH,Su 09:00-21:00
+M|51.51485|3.87915|Lidl|Mo-Fr 08:00-21:00; Sa 08:00-20:00; Su 09:00-18:00
+M|51.51727|3.99455|SPAR|
+M|51.53011|3.82283|Boon's Dagmarkt|Mo-Th 08:00-18:30; Fr 08:00-20:00; Sa 08:00-17:00; Su off
+M|51.55096|3.80820|Attend|
+M|51.55721|3.80222|SPAR|Mo-Sa 08:00-19:00; Sa 08:00-18:00; Su 08:00-13:00
+M|51.56384|3.85551|Shell Select|Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 09:00-21:00
+M|51.56894|3.88639|Albert Kleijntje|Tu, Th 16:00-18:30; Sa 10:00-12:30
+M|51.56958|3.85117|Shell Select|Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 09:00-21:00
+M|51.59928|3.84432|SPAR Sturm|Mo-Fr 08:00-19:00; Sa 08:00-17:00; Su 08:00-13:00
+T|51.50374|3.88972||
+T|51.50507|3.89276||
+T|51.52802|3.96610||
+T|51.54132|3.80875|Toiletgebouw|
+T|51.54152|3.80128||
+T|51.54274|3.80326||
+T|51.54771|3.81564||
+W|51.50336|3.88802||
+W|51.50422|3.88790||

@@ -1,0 +1,96 @@
+B|49.30162|9.14986|Bäckerei Konditorei Fürll|
+B|49.31864|9.13039|mayer|
+B|49.31868|9.13043|Thomas Mayer|
+B|49.34608|9.10990|Café Bäckerei Mayer|Mo-Fr 05:00-18:00; Sa 05:00-12:00; Su 07:00-11:00
+B|49.34867|9.11252|Johmann Landbäckerei|
+B|49.34955|9.13163|Dreschflegel|Mo-We,Fr 07:30-16:00,Sa 08:00-13:00, Su 08:00-11:00; Th off
+B|49.35386|9.14486|Hermann Härdtner|
+B|49.37917|9.18700|S'Lädle|
+B|49.39836|9.10104|Jean-Maries Artisan Naturbäckerei|Tu-Fr 06:00-13:00, Sa 06:00-11:00;PH off
+C|49.30410|9.14114|Karin's Kaffee Bar|Sa 12:00-18:30; Su 11:00-18:30
+C|49.31578|9.13738|Bäckerei Englert|
+C|49.34518|9.12957|TimeOut Mosbach|
+C|49.34849|9.10431|Medison Cran Caffé|
+C|49.35056|9.14809|Salz & Zucker|
+C|49.35164|9.14506|Eiscafé Rialto|
+C|49.35200|9.14412|Thalia Käferbar|Mo-Fr 10:00-17:00; Sa 10:00-15:00
+C|49.35214|9.09617|Cafe Nazar|
+C|49.35258|9.14576|Ohana|
+C|49.35282|9.14576|Café Rebstöckle|We 07:30-13:00; Th-Tu 07:30-17:00; Sa 07:00-13:00
+C|49.35299|9.14489|Café Elite|
+C|49.35348|9.14730|Eis Cafe Venezia|
+C|49.35444|9.08306|Bäckerei-Cafe Härdtner|Mo-Sa 07:00-20:00; Su 08:00-11:00
+C|49.38483|9.19102|Back Drive in Englert|Mo-Fr 05:00-18:00; Sa 05:00-17:00; Su 07:00-17:00
+C|49.39610|9.07265|Bistro Rotes Emu|We-Su 09:00-18:00
+C|49.39637|9.06971||10:00-18:00
+F|49.30744|9.00089|Friedhof Flinsbach|
+F|49.30749|9.02390|Friedhof Bargen|
+F|49.32045|9.13297|Friedhof Neckarzimmern|
+F|49.32129|9.06655|Friedhof Kälbertshausen|
+F|49.32130|9.09973|Kath. Friedhof Hochhausen|
+F|49.32245|9.10778|Komm. Friedhof Hochhausen|
+F|49.32445|9.10516|Evang. Friedhof Notburgakirche Hochhausen|
+F|49.34181|9.02794|Friedhof Asbach|
+F|49.34673|9.11165|Friedhof Neckarelz / Diedesheim|
+F|49.34826|9.00249|Friedhof Daudenzell|
+F|49.35425|9.09588|Friedhof Obrigheim|
+F|49.36023|9.15118||
+F|49.36056|9.15253|Friedhof Mosbach|
+F|49.36117|9.04767|Friedhof Mörtelstein|
+F|49.36760|9.06282|Friedhof Binau|
+F|49.36785|9.06471|Jüdischer Friedhof und KZ-Gedenkstätte|
+F|49.36961|9.02197|Friedhof Breitenbronn|
+F|49.37231|9.12822|Friedhof Nüstenbach|
+F|49.37685|9.17383|Friedhof Neckarburken|
+F|49.38303|9.19286|Friedhof Dallau|
+F|49.38512|9.03372|Friedhof Neckarkatzenbach|
+F|49.38728|9.01251||
+F|49.39219|9.07067|Friedhof Guttenbach|
+F|49.39258|9.09590|Friedhof Reichenbuch|
+F|49.39869|9.07189|Friedhof Neckargerach|
+M|49.30247|9.14009|REWE|Mo-Sa 07:00-22:00;Su,PH off
+M|49.31865|9.13030||
+M|49.33907|9.12069|Denns BioMarkt|Mo-Sa 08:00-20:00
+M|49.34151|9.12605|Kaufland|Mo-Sa 07:00-22:00
+M|49.34167|9.13037|Penny|
+M|49.34322|9.13120|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.34510|9.10628|Most|Mo-Sa 08:00-20:00
+M|49.34623|9.13551|Norma|Mo-Sa 08:00-20:00
+M|49.34993|9.13944|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.35162|9.14051|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.35181|9.09851|PENNY|Mo-Sa 07:30-21:00
+M|49.35215|9.14425|Golden Markt|
+M|49.35251|9.14576|Aljamal Markt|
+M|49.35278|9.14478|Pamir Supermarkt|
+M|49.35294|9.14673|annas|Th,Fr 10:00-13:00,16:00-18:00; Sa 09:00-13:00
+M|49.35295|9.10612|Lidl|
+M|49.35324|9.14541|Kahl|
+M|49.35380|9.14490|REWE|Mo-Sa 07:00-22:00
+M|49.35427|9.08328|REWE Familie Oder|Mo-Sa 07:00-21:30; Su,PH off
+M|49.35794|9.14882|Lidl|Mo-Sa 07:00-21:00
+M|49.35979|9.14972||
+M|49.36487|9.05781|Rezeption/Campingshop|
+M|49.37115|9.13551||
+M|49.37163|9.08426|Binau's Dorflädle|24/7
+M|49.38140|9.18633|EDEKA Hölzer|Mo-Sa 07:00-21:00
+M|49.38840|9.00802|Hofladen|Mo,Tu 09:00-12:30,17:00-18:00; Th,Fr 07:30-12:30,16:00-18:00; Su 07:30-12:30
+M|49.38909|9.00866|Bürgermarkt Neunkirchen|Mo-Fr 07:30-12:30,15:00-18:00; We,Sa 07:30-12:30
+T|49.31462|9.18887||
+T|49.31886|9.12530|Waschhaus|
+T|49.34836|9.11244||24/7
+T|49.34966|9.14027||
+T|49.35232|9.14411||
+T|49.35269|9.14705||24/7
+T|49.35525|9.14527||
+T|49.35969|9.14742||"Ostern-Herbst"
+T|49.36062|9.15327||
+T|49.36401|9.05084||
+T|49.36484|9.05595||
+T|49.38431|9.03348||
+W|49.30024|9.14308||
+W|49.30529|9.02258||
+W|49.30546|9.02406||
+W|49.35783|9.04532||
+W|49.35937|9.04793||
+W|49.36482|9.05594||
+W|49.39868|9.05272|Burg-Brunnen|

@@ -1,0 +1,47 @@
+B|53.46692|9.19816||
+B|53.48092|9.05597|Famielenbäckerei Peters|
+B|53.48209|9.15911||
+B|53.48444|9.14520|Barnstorff|Mo-Fr 06:30-21:00; Sa 07:00-20:00; Su 07:30-17:00
+B|53.48492|9.14399|Bäckerei Peters|Mo-Fr 07:00-17:00; Sa 07:00-15:00; Su 07:30-10:00
+B|53.49375|9.11811|Feinbäckerei & Konditorei Barnstorff im REWE-Markt|Mo-Sa 07:00-19:00
+C|53.44416|9.17473|Bauernhaus-Café|
+C|53.47967|9.14047|Heins Backjournal|Tu-Fr,Su 05:00-17:00, Th,Sa 05:00-12:00
+C|53.48499|9.14730|Cafe Plus|
+C|53.48556|9.14450|Café Kritz - Steffens Backkunst|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:00-17:00
+C|53.48567|9.14551|Eiscafe Pinoccio|Tu-Su 11:00-21:00
+C|53.48582|9.14591|Germelmann Café|Mo,Tu,Th,Fr 10:00-17:00; Sa,Su 09:00-18:00
+C|53.48627|9.14626|Mio Mondo|Mo-Fr 09:00-16:00; Sa 09:00-17:00; Su 14:00-17:00
+C|53.48645|9.14468|Eiscafe Venezia|Mo-Sa 09:30-22:00; Su 10:30-22:00
+C|53.48780|9.14581|PeterS|Mo-Sa 08:00-20:00; Su 07:30-10:00
+F|53.41123|9.13842|Kriegsgräberstätte Sandbostel|
+F|53.41226|9.13232||
+F|53.41619|9.11750||
+F|53.42461|9.19610|Friedhof Plönjeshausen|
+F|53.42494|9.02638|Friedhof Osterwede|
+F|53.42970|9.09818||
+F|53.43736|9.17170||
+F|53.44544|9.02176||
+F|53.44703|9.09014||
+F|53.45655|9.11777||
+F|53.47448|9.13602|Friedhof Engeo|
+F|53.47899|9.03111||
+F|53.48391|9.16183|Hohe Worth|
+F|53.48441|9.05032||
+F|53.49333|9.13855|Neuenfelder Friedhof|
+F|53.49503|9.08465|Friedhof Glinde|
+M|53.44164|9.17507|SB Markt Nordloh|
+M|53.47933|9.05578|nah und gut|
+M|53.48010|9.14079|Al Jawabreh|Mo-Fr 10:00-20:00
+M|53.48114|9.13999|Aldi|Mo-Sa 07:00-20:00
+M|53.48211|9.15945|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|53.48327|9.14574|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|53.48448|9.14467|famila|Mo-Sa 08:00-20:00; PH off
+M|53.48705|9.14123|Lidl|Mo-Sa 07:00-21:00
+M|53.48794|9.14550|EDEKA|Mo-Sa 08:00-20:00
+M|53.49228|9.12956|Aldi|Mo-Sa 07:00-21:00
+M|53.49345|9.11779|REWE|Mo-Sa 06:00-22:00; PH off
+M|53.49840|9.11617|Geti Wilba Werksverkauf|
+T|53.48581|9.14742||
+T|53.49120|9.14809||
+T|53.49261|9.14580||
+T|53.49510|9.15071||

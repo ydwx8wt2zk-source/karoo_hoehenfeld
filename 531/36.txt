@@ -1,0 +1,57 @@
+B|53.16232|7.29616|Bäcker Th. Bruns|
+B|53.16264|7.33494|Bäckerei Lübbers|Mo 06:00-12:00; Tu-Fr 06:00-18:00; Sa 06:00-12:00; Su 08:00-11:00
+B|53.16341|7.35314|Bäckerei Lübbers|Mo 06:00-12:30;Tu-Th 06:00-12:30,14:30-18:00;Fr 06:00-18:00;Sa 06:00-12:00
+B|53.16444|7.34891|Ganseforth|Mo-Sa 06:00-19:00; Su 08:00-11:00
+B|53.16454|7.35009|Familienbäckerei Musswessels|Mo-Fr 06:00-18:00; Sa,Su,PH 06:00-17:00
+B|53.16602|7.34141|Andreas Kaufmann Bäckerei|
+B|53.16849|7.34957|Familienbäckerei Musswessels|Mo-Sa 08:00-19:00, Su,PH off
+B|53.17106|7.29450|Ganseforth|Mo 06:00-13:00; Tu-Th 06:00-18:00; Fr 06:00-16:00; Sa 06:00-12:00; Su 08:00-11:00
+B|53.17226|7.31875|Lübbers|
+B|53.18383|7.26379|Ganseforth|Mo-Fr 07:00-18:00; Sa 07:00-16:00; Su 08:00-11:00
+B|53.18446|7.26829|Bäckerei Warsing|
+C|53.13780|7.31951|Teescheune Mühle Wichers|
+C|53.14517|7.37637|FährPadHof|
+C|53.16521|7.35477|ARCO - Café Bar Tapas|
+C|53.16525|7.35161|Eis Café Venezia|Mo-Sa 10:00-21:00; Su 14:00 - 21:00
+C|53.16830|7.35340|Café Rheiderland|
+C|53.18359|7.26651|Mola Eiscafe|
+C|53.18740|7.27436|Mölenland Café|
+F|53.10893|7.38500|Friedhof Völlen|
+F|53.11572|7.33996|Vellage|
+F|53.13241|7.37855||
+F|53.13482|7.32224|Alter Friedhof|
+F|53.13487|7.32360|Neuer Friedhof|
+F|53.13488|7.23988||
+F|53.13662|7.32243||
+F|53.15015|7.31763||
+F|53.15667|7.32135|Kleiner jüdischer Friedhof Smarlingen|
+F|53.15904|7.34602|Alter Jüdischer Friedhof|
+F|53.16090|7.34270|Jüdischer Friedhof Graf-Edzard-Straße|
+F|53.16346|7.34760||
+F|53.16557|7.35629||
+F|53.16916|7.30272||
+F|53.17307|7.39902|Evangelisch Reformierte Gemeinde Grotegaste|
+F|53.17612|7.30403||
+F|53.17806|7.20950|Begraafplaats Kerkhofstraat|
+F|53.17919|7.21225|Joodse Begraafplaats|
+F|53.17951|7.21382|Begraafplaats Bad Nieuweschans|
+F|53.18140|7.27395|Jüdischer Friedhof Bunde|
+F|53.18487|7.26913||
+F|53.18591|7.26509||
+F|53.19515|7.32296||
+M|53.12293|7.31662||
+M|53.13855|7.25179|cBox Wymeer|05:00-23:00
+M|53.16300|7.35029|Lidl|Mo-Sa 07:00-21:00
+M|53.16422|7.34866|Combi|Mo-Sa 08:00-21:00; Su off; PH off
+M|53.16873|7.34945|EDEKA|Mo-Sa 08:00-21:00
+M|53.16885|7.35005|Aldi|Mo-Sa 08:00-20:00
+M|53.17644|7.30188|nah und gut Geuken|Mo-Sa 07:00-21:00
+M|53.17880|7.21852|SPAR express|Mo-Fr 06:00-18:00; Sa-Su 09:00-17:00
+M|53.18231|7.26644|Aldi|Mo-Sa 07:00-21:00
+M|53.18254|7.26661|Combi|Mo-Sa 08:00-20:00
+M|53.18258|7.20640|Poiesz|Mo-Sa 08:00-20:00; Su 10:00-20:00
+M|53.18393|7.26330|Lidl|Mo-Sa 08:00-21:00
+T|53.16560|7.35242||Mo-Su 06:00-20:00
+T|53.16904|7.36100||
+W|53.16900|7.36292||
+W|53.18489|7.26883||

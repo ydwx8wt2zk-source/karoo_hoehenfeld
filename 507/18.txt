@@ -1,0 +1,50 @@
+B|50.71912|3.72515|Backx|
+B|50.72690|3.64884|Boulangerie Derobertmasure|
+B|50.73171|3.68328|Boulangerie des Collines|
+B|50.73321|3.74624|Guy Dumont|Th-Mo 07:30-18:30
+B|50.73389|3.67868|Boulangerie Pâtisserie Bernard Platiau|
+B|50.73451|3.68156|Boulangerie Wilkin|
+B|50.74357|3.60116|Le Carré Sucré|Tu-Su 07:00-18:00
+B|50.75046|3.60729|Dujacquier Philippe|
+B|50.79828|3.75962|Cremèllo|
+C|50.70197|3.62499|Mon Petit Photo Café|We-Fr 13:00-19:00; Sa-Su 10:00-19:00
+C|50.71795|3.74737|Le Pretexte|Tu-Su 10:30-21:00
+C|50.73346|3.68044|Taverne L'Elixir|
+C|50.73368|3.68048|La Mairie|
+C|50.73473|3.68150|De la Tartine à la Théière|
+C|50.73494|3.68169|Taverne au martyre|
+C|50.73562|3.60381|T'Pleintje|
+C|50.76210|3.63475|Soupassage|Mo-Su 10:30-16:00 "Sluiting volgens weersomstandigheden"
+C|50.76490|3.69968|Chalet Radar|
+C|50.77946|3.74915|De Wandelbar|
+C|50.78835|3.68769|'t Boschgat|
+C|50.79731|3.61974|Hofke ter Musse|Fr 14:00-19:00; Sa, Su 14:00-20:00
+F|50.70500|3.60196|Cimetière de Saint-Sauveur|
+F|50.70642|3.67765|Cimetière de Grand-Monchaut|
+F|50.72000|3.74054|Cimetière de Wodecq|
+F|50.72029|3.74050|Aire de dispersion|
+F|50.72071|3.78062||
+F|50.72285|3.77830|Cimetière d’Ogy|
+F|50.73627|3.67984|Cimetières d'Ellezelles|
+F|50.74163|3.73904|cimetière|
+F|50.75893|3.77785||
+F|50.76489|3.60738||
+F|50.77072|3.64423||
+F|50.77283|3.63538||
+F|50.77491|3.77693|Begraafplaats Everbeek Boven|
+F|50.78482|3.79830|Begraafplaats Parike|
+F|50.78485|3.79795||
+F|50.79240|3.75109|Begraafplaats Opbrakel|
+F|50.79704|3.64901|Begraafplaats Kerkem|
+M|50.72182|3.65003|Boucherie Dominique|
+M|50.73233|3.68075|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.73318|3.74752|Proxy Delhaize|Mo 13:00-19:00; Tu-Sa 08:00-19:00; Su 08:00-18:00
+M|50.73445|3.68118|L'Or et Terre|
+M|50.74910|3.64137|MCRonse|
+M|50.75132|3.61337|Carrefour Express|
+M|50.79653|3.75933|ALDI|Mo-Sa 08:30-19:00
+M|50.79692|3.75888|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.79876|3.67519|Carrefour Express|
+T|50.74923|3.60206||Mo-Su 10:00-17:00
+W|50.77101|3.64397||
+W|50.77490|3.77716||

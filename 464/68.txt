@@ -1,0 +1,4 @@
+B|46.48704|13.78519|Kala|
+M|46.48740|13.79010|Mercator|Mo-Sa 07:00-20:00
+T|46.48527|13.78525|Turizem Kranjska Gora free toilets|
+W|46.48641|13.78524||

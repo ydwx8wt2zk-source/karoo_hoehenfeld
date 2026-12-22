@@ -1,0 +1,30 @@
+B|52.98470|9.57895|Tamke|
+B|52.98517|9.57984|Schlumbohm|
+C|52.93721|9.51846|Treffpunkt Lehrde-<tal e.V. Café|Su 14:00-17:00
+C|52.98471|9.57827|Da Salvatore|
+C|52.98620|9.58303|my time|
+F|52.90506|9.48045|Idsinger Friedhof|
+F|52.91030|9.57163||
+F|52.91490|9.50498|Sieverdinger Friedhof|
+F|52.92608|9.43378|Friedhof Groß Heins|
+F|52.93641|9.51416||
+F|52.94613|9.42428|Friedhof Klein Heins|
+F|52.95417|9.55781||
+F|52.95485|9.41584|Friedhof Bendingbostel|
+F|52.95706|9.53132|Friedhof Wehnsen|
+F|52.95839|9.56125|Marine-Friedhof|
+F|52.95966|9.57596|Friedhof|
+F|52.96611|9.52045|Friedhof|
+F|52.96691|9.43818|Friedhof Schafwinkel|
+F|52.98673|9.53947||
+F|52.99143|9.58705||
+M|52.95650|9.41518|Lintler Laden|Mo-Fr 06:30-13:00,15:00-18:00; Sa 07:00-13:00
+M|52.96816|9.51719|Heiner's|Mo-Fr 07:00-12:00,14:00-18:00; Sa 07:00-12:00; Su 08:00-11:00
+M|52.98138|9.59271|Tank- und Backshop|
+M|52.98296|9.58247|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|52.98354|9.58018|Aldi|Mo-Sa 07:00-20:00
+M|52.98459|9.57939|Combi|
+M|52.98971|9.58937|Lidl|
+T|52.94028|9.53272||
+T|52.98575|9.57782||Oct-Apr: 08:00-17:00; May-Sep: 07:00-17:00
+T|52.99018|9.57482||

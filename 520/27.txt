@@ -1,0 +1,131 @@
+B|52.01004|5.43240|van Voorthuizen|
+B|52.01407|5.55198|Imminkhuizen|
+B|52.01850|5.54884|Puur Tamminga|Oct-Mar: Mo-Th,Sa 08:00-18:00; Oct-Mar: Fr 08:00-21:00; Oct-Mar: Su 09:00-17:00; Apr,May,Sep: Mo-Sa 08:00-21:00; Apr,May,Sep: Su 09:00-21:00; Jun-Aug: Mo-Sa 08:00-22:00; Jun-Aug: Su 09:00-22:00
+B|52.02435|5.55700|Limburgia|
+B|52.02451|5.55418|Mekking banketbakkerij|Mo-We 08:00-13:00; Th-Fr 08:00-17:30; Sa 08:00-17:00
+B|52.02883|5.58039|Bakkerij De Jong|
+B|52.02892|5.55505|Ak Kardesler Firini Uw Warme Bakker|Mo-Sa 07:30-23:30; Su off
+B|52.02916|5.53240|Bakkerij De Jong|Mo-Th 07:30-16:00; Fr,Sa 07:30-17:00
+B|52.02936|5.55041|'t Haverland|Mo-Fr 08:30-12:30; Sa 07:00-16:00; Su off
+B|52.03012|5.56051|Achterberg brood & banket|Mo 08:30-12:30; Tu-Fr 08:30-17:30; Sa 08:00-16:00
+B|52.03257|5.56916|Bakkerij De Jong|
+B|52.04783|5.57431|Saucijzenbakker de Klomp|
+B|52.06492|5.57773|Van Voorthuizen|
+B|52.07363|5.54011|Van Voorthuizen|Mo-Fr 08:00-16:30; Sa 07:30-16:00; PH off
+B|52.07935|5.44131|Bakkershoeve|Tu-Fr 08:30-17:00, Sa 08:00-15:00
+B|52.07937|5.49075|Banketbakkerij Ritmeester|
+B|52.07952|5.48452|Bakker-Mulder|
+B|52.07974|5.49046|Bakkerij van Voorthuizen|Mo-Th 08:00-17:30; We 08:00-13:00; Fr 08:00-20:00; Sa 08:00-16:00
+B|52.08197|5.41696|Ritmeester|
+B|52.08229|5.41512|Bakkerij Wim Aalbertsen|Mo-Fr 08:00-18:00; Sa 07:30-16:00
+C|52.00381|5.46147|De Proloog|
+C|52.00712|5.42551|Rustpunt Klein Groenbergen|
+C|52.01022|5.43425|Johnnies Concept|
+C|52.01143|5.58575|Rustpunt 't Boerenwinkeltje|
+C|52.01898|5.52794|Theehuis Bij Kees en Sien|Tu-Sa 09:00-17:00
+C|52.02438|5.55404|Valentino|Mo,Su 12:00-22:00; Tu-Sa 10:00-22:00
+C|52.02459|5.55719|Espressobar De Fazant|Mo-Th 08:00-17:00; Fr 08:00-21:00; Sa 08:00-17:00
+C|52.02532|5.55779|Bagels & Beans|Mo-Th 08:29-17:31; Fr 08:29-18:01; Sa 09:02-17:02; Su 10:02-17:02
+C|52.02749|5.55777|Grandcafé Karakter|Tu 10:00-18:00; We-Su 10:00-00:00
+C|52.02772|5.55821|Barista Cafe|Mo-Sa 09:00-17:00; Su 10:00-17:00
+C|52.02777|5.55808|IJssalon ZAZU|
+C|52.02839|5.53291|Mike's Poolcafé|Mo-We 19:00-01:00; Th 19:00-02:00; Fr-Sa 13:00-02:00; Su 13:00-23:00
+C|52.02855|5.53234|Sportcafé de Buurman-West|
+C|52.02883|5.55677|De Heeren van 17|Mo 13:00-17:30; Tu-Fr 10:00-17:30; Sa 10:00-17:00
+C|52.02934|5.53254|Koffiebar de Zwaluw|Mo-Fr 07:00-16:30, Sa 09:00-16:30, Su 09:30-16:30
+C|52.03859|5.47237|Rustpunt Op de Heuvelrug|
+C|52.04939|5.57055|Rustpunt Momo theaterwerkplaats|
+C|52.04992|5.45357|Rustpunt de Boerder EI automaat|
+C|52.06119|5.57713|Café Marktzicht|Tu-Th 16:00-01:00; Fr-Sa 12:00-02:00
+C|52.06163|5.47673|De Uitrusting|
+C|52.07469|5.53835|Het Zwaantje|Su 16:00-20:00; Tu-Th 16:00-20:00; Fr, Sa 12:00-21:00
+C|52.07653|5.48801|Rustpunt Boerderijwinkel de Deel|
+C|52.07750|5.46734|Rustpunt Kanoverhuur Scherpenzeel|
+C|52.07791|5.46173|Rustpunt Hoeve de Beek|
+C|52.08171|5.41476|De IJswinckel|Mo-Su 12:00-21:00
+C|52.08210|5.41721|Dik voor Mekaar|
+C|52.08799|5.40107|Theeschenkerij Eldorado|
+C|52.08931|5.56649|Rustpunt Klein Sprakelaar|
+F|52.00252|5.46763||
+F|52.00559|5.52782|Grafkelder|
+F|52.01142|5.43420||
+F|52.01320|5.52480|Natuurbegraafplaats Prattenburg|
+F|52.01352|5.55435|Joodse Begraafplaats|
+F|52.01633|5.41960||
+F|52.01788|5.42132||
+F|52.02700|5.54987||
+F|52.03614|5.54887|Algemene begraafplaats De Munnikenhof|
+F|52.04050|5.41472||
+F|52.04100|5.40371|Begraafplaats De Beaufort|
+F|52.04104|5.40379||
+F|52.04680|5.55751||
+F|52.04896|5.58297||
+F|52.05261|5.52202||
+F|52.07242|5.52969|Algemene Begraafplaats|
+F|52.07340|5.47887|Begraafplaats Lambalgen|
+F|52.07342|5.53031|Aula Begraafplaats|
+F|52.08090|5.48033||
+F|52.08100|5.40712||
+F|52.08172|5.40714||
+M|52.00167|5.45150||Mo- Fr 07:00-20:00; Sa 08:00-20:00; Su 10:00-18:00
+M|52.00244|5.46112|Jumbo|Mo-Sa 08:00-20:00; Su 12:00-18:00
+M|52.00595|5.55340|Jumbo Huibers|Mo-Sa 07:00-21:00; Su 12:00-18:00
+M|52.00998|5.43227|PLUS|
+M|52.01052|5.55796|Frais du jour|Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 08:00-21:00
+M|52.01776|5.54102|Onze Winkel Zuid|
+M|52.01803|5.54275|ALDI|Mo-We,Sa 08:00-20:00; Th-Fr 08:00-21:00; Su 10:00-18:00
+M|52.01821|5.54199|Jumbo Huibers|Mo-Sa 08:00-21:00; Su off
+M|52.02511|5.55539|Happy|Mo-Sa 08:00-22:00; Su 10:00-20:00
+M|52.02512|5.56933|Birlik|
+M|52.02529|5.58044|Lidl|Mo-We 08:00-21:00; Th,Fr 08:00-22:00; Sa 08:00-21:00; Su 10:00-20:00
+M|52.02557|5.55731|Albert Heijn;Geldmaat|Mo-Sa 08:00-22:00; Su 10:00-20:00
+M|52.02600|5.58068|Albert Heijn|
+M|52.02651|5.55799|Hoogvliet|Mo-Sa 08:00-21:00; Su 09:00-20:00
+M|52.02851|5.56042|Odin|Mo-Fr 08:30-18:00; Sa 08:30-17:00
+M|52.02868|5.53247|Albert Heijn|Mo-Sa 08:00-22:00; Su 09:00-21:00
+M|52.02949|5.54204||Mo-Fr 06:00-22:00; Sa 08:00-22:00; Su 09:00-22:00
+M|52.02963|5.55561|ALDI|Mo-Fr 08:30-20:00; Sa 08:30-18:00
+M|52.02977|5.54378|Jumbo Huibers|Mo-Sa 07:00-21:00; Su off
+M|52.02996|5.45791||
+M|52.03016|5.55641|DekaMarkt|Mo-Sa 08:00-20:00; Su 09:00-19:00
+M|52.03032|5.57983|SPAR express|Mo-Su 06:00-21:00
+M|52.03069|5.55020|Hoogvliet|Mo-We,Sa 08:00-20:00; Th-Fr 08:00-21:00
+M|52.03216|5.56915|Onze Winkel|
+M|52.03242|5.56943|Jumbo|Mo-Th,Sa 07:00-20:00; Fr 07:00-21:00
+M|52.03801|5.54142|Gulf Store|Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 08:00-21:00
+M|52.05030|5.46187|Shell Select|Mo-Su 06:00-22:00
+M|52.05096|5.46540|Café Bonjour|24/7
+M|52.06131|5.57614|PLUS Van Rinsum|
+M|52.07402|5.53749|PLUS|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00; PH off
+M|52.07951|5.48498|Jumbo Mudde|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|52.08065|5.48979|ALDI|
+M|52.08123|5.44991|Hoogvliet|Mo-We,Sa 07:00-20:00; Th-Fr 07:00-21:00
+M|52.08188|5.41311|Jumbo Mike Niens|
+M|52.08253|5.41624|ALDI|Mo-Sa 08:00-20:00
+M|52.08253|5.41646|Albert Heijn|Mo-Sa 08:00-21:00
+M|52.08605|5.47645|SPAR express|Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 10:00-20:00
+T|52.01995|5.42079||24/7
+T|52.02821|5.49747||
+T|52.03732|5.56963||
+T|52.05038|5.46188|2theloo|
+T|52.05090|5.46537|One Hundred Restrooms|24/7
+T|52.08442|5.55566||
+T|52.08486|5.55258||
+W|52.00443|5.46215|Join The Pipe|
+W|52.00707|5.53685||
+W|52.01237|5.40741||
+W|52.01300|5.47124||
+W|52.01459|5.42604||
+W|52.01986|5.54934||
+W|52.02123|5.56755||
+W|52.02449|5.55723||
+W|52.02593|5.55451||
+W|52.02748|5.55828||
+W|52.02903|5.55772||
+W|52.03274|5.41763||
+W|52.03436|5.52756||
+W|52.04033|5.49246||
+W|52.04600|5.57377||
+W|52.07640|5.54319||
+W|52.08091|5.50150||
+W|52.08235|5.41470||

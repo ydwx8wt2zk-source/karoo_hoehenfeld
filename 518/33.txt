@@ -1,0 +1,131 @@
+B|51.81390|6.60348|Heidebäckerei Essing|
+B|51.81481|6.61667|Büsch|Mo-Sa 06:00-20:00; Su,PH 07:00-12:00
+B|51.81502|6.62459|Bäckerei Gildhuis|Mar-Oct: Mo-Fr 06:00-18:00, Sa-Su 07:00-18:00; Nov-Feb: Mo 06:00-14:00, Tu-Fr 06:00-18:00, Sa-Su 07:00-15:00
+B|51.82014|6.62673|Emil Ullrich Konditorei Inh. Martin Ullrich|Mo,Sa 06:30-13:00, Tu-Fr 06:30-13:00,14:30-18:30
+B|51.82379|6.60434|Bors mein Bäcker|05:00- 12:30, 14:30- 18:30
+B|51.82469|6.61527|Bäckerei Lensing|Mo-Sa 03:45-11:00
+B|51.82751|6.61817|Bäckerei Görkes|Mo-Fr 07:00-19:00; Sa 07:00-18:00
+B|51.82779|6.69890|Bors mein Bäcker|
+B|51.83253|6.69892|Bäckerei Wissing|Mo-Fr 05:30-18:00, Sa 06:00-13:00, Su 07:00-13:00
+B|51.83540|6.61524|Bäckerei Ebbing|Mo-Fr 08:00-19:00; Sa 08:00-17:00; Su,PH off
+B|51.83554|6.61285|Bäckerei Ebbing|Mo-Sa 09:00-20:00
+B|51.83657|6.69636|Bäckerei Mensing|Mo-Fr 07:00-19:00; Sa 07:00-17:00
+B|51.83673|6.63261|Bäckerei Gildhuis "Brothuis"|Mo-Fr 05:30-18:00; Sa-Su 07:00-18:00
+B|51.83826|6.63572|Büsch|Mo-Sa 06:00-20:00; Su,PH 07:00-12:00
+B|51.83844|6.61549|Backwerk|Mo-Fr 07:30-18:30; Sa 07:30-17:00
+B|51.83848|6.61871|Balkan Bäckerei, Konditorei und Grill|
+B|51.83873|6.63018|Bäckerei Ullrich|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:30-12:00
+B|51.83904|6.60784|Royal Donuts|Tu-Su 13:00-19:00; Mo off
+B|51.83934|6.60029|Schollin|Mo-Fr 06:00-18:00; Sa 06:00-15:00; Su 07:00-13:00
+B|51.83943|6.61713|Winkelmann|Mo-Fr 06:30-18:30; Sa 06:30-14:00; Su 08:00-11:00
+B|51.84015|6.62144|Hosselmann|
+B|51.84022|6.69499||
+B|51.84035|6.64469|Bäckerei Gildhuis|Mo-Fr 05:30-18:00; Sa 07:00-13:00; Su 07:00-12:00
+B|51.84241|6.63377|Blücher|
+B|51.84350|6.60993|Bäckerei Schmitz|
+B|51.84382|6.62425|Bors mein Bäcker|
+B|51.84421|6.60379|Bors mein Bäcker|Mo-Fr 05:00-17:00; Sa 06:00-13:00; Su 07:00-12:00
+B|51.84721|6.62375|Gildhuis BackDrive|Mo-Fr 05:30-18:00; Sa-Su 07:00-18:00
+B|51.84731|6.69299|Bäckereifiliale Wissing|
+B|51.85025|6.69639|Büsch|Mo-Sa 08:00-20:00; Su,PH 08:00-17:00
+B|51.85326|6.62326|Büsch|Sa 07:00-20:00; Mo-Fr 07:00-20:00; Su,PH 07:00-11:00
+B|51.85334|6.62218|Handwerksbäckerei Gerads|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:30-12:00
+B|51.88247|6.67278|Bäckerei & Konditorei Gottschling|Mo-Fr 06:30 - 18:00, Sa 06:30-14:00, Su 08:00- 11:00
+C|51.81499|6.62452|Dellnitz Eiscafe|
+C|51.81535|6.61688|Tre Limoni|Mo-Su 10:00-20:00
+C|51.82839|6.64351|Bocholter Strandcafé|Mo off; Tu-Sa 11:00-21:00; Su,PH 11:00-20:00
+C|51.83046|6.62255|Bäckerei Görkes|Mo-Fr 05:00-14:00; Sa 05:00-13:00
+C|51.83181|6.61523|Bio-Bistro|Mo-Fr 09:00-19:00; Sa 08:00-16:00
+C|51.83416|6.63016|R-Café Bocholt|
+C|51.83556|6.61270|Kaffee Klatsch|Mo-Sa 09:00-20:00
+C|51.83574|6.61430|Eiscafé Cortina 2000|Mo-Sa 09:30-20:00; Su 12:00-19:00
+C|51.83620|6.61609|Café ONE|Su-Th 09:00-20:00; Fr-Sa 09:00-22:00
+C|51.83649|6.61444|Cafe Sahne|Mo-Th 09:00-23:00; Fr,Sa 09:00-24:00; Su 09:00-19:00
+C|51.83652|6.61529|Cafe Extrablatt|Mo-Sa 08:30-24:00; Su 09:00-24:00
+C|51.83653|6.68483|Bors mein Bäcker|Mo-Fr 06:00-18:30; Sa,Su 07:00-18:00
+C|51.83668|6.61552|Eiscafe Lisa|
+C|51.83713|6.69670|Eiscafé ADRIA|
+C|51.83788|6.61521|Eiscafe Leone|Tu-Sa 11:00-19:00; PH,Su 13:00-19:00
+C|51.83805|6.61718|Bijzonder Gewoon|Mo 12:00-17:00; Tu-Sa 09:00-17:00
+C|51.83819|6.61457|Eiscafé Leone|
+C|51.83845|6.61477|Eiscafe Cavone|
+C|51.83849|6.61883|Olea&Vino|
+C|51.83899|6.61425|Cafè Lisch|Mo, We-Sa 09:00-18:00; Su 10:00-18:00
+C|51.83910|6.61577|Huckleberry's|Mo-Fr 08:30-19:00; Sa 09:00-17:00
+C|51.83922|6.61322|BOH's|
+C|51.83934|6.69548|Eiscafé Rinola|
+C|51.83949|6.61459|Imping Kaffee|Mo-Fr 09:00-18:00; Sa 09:00-14:00
+C|51.84031|6.69773|coffee arts.|
+C|51.84032|6.69832|Eiscafe Veneto|
+C|51.84046|6.61550|Five Seasons|Tu-Fr 11:00-19:00; Sa 11:00-16:00
+C|51.84066|6.69811|Rheder Marktcafé|
+C|51.84321|6.62208|Coffee Jungle|
+C|51.84466|6.62584|Dragone|
+C|51.85025|6.66326|"Badehaus" (öffentliche(s) Bistro, Café, Bar)|We-Su 09:00-11:30, 15:00-17:30
+C|51.85646|6.60386|Backhaus|Mo-Th 11:30-14:00; Tu 07:00-14:00; Fr 07:00-18:00; May-Sep: Sa,Su 10:00-18:00
+C|51.87651|6.65568|Schloss Diepenbrock|We-Sa 13:00-18:00; Su 09:30-18:00; SH Mo-Sa 13:00-18:00; SH Su 09:30-18:00
+F|51.80775|6.75237||
+F|51.83095|6.60639||
+F|51.83925|6.68237|Rheder Friedhof|
+F|51.83958|6.68880|Alter Friedhof|
+F|51.84266|6.63964|Ehrenanlage Gefallene 1. und 2. Weltkrieg|
+F|51.84269|6.64318|Muslimisches Grabfeld|
+F|51.84280|6.63620|Grabfeld "Sternenkinder"|
+F|51.84284|6.63975|Friedhof Bocholt|
+F|51.84435|6.79315||
+F|51.85305|6.63574|Jüdischer Friedhof|
+F|51.85335|6.63624|Russischer Friedhof|
+F|51.86436|6.73814||
+F|51.88609|6.66050|Katholischer Friedhof Barlo|
+M|51.81471|6.61684|EDEKA Elskamp|Mo-Sa 08:00-20:00
+M|51.81497|6.61754|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|51.82747|6.61819|Edeka Görkes|Mo-Fr 07:00-19:00; Sa 07:00-18:00
+M|51.82769|6.69911|Penny|Mo-Sa 07:00-21:45; Su, PH off
+M|51.82914|6.62495|Lebensmittel Langenbrink|Mo-Fr 07:30-12:30,14:30-17:45; Sa 07:30-12:30
+M|51.83037|6.61456|Lidl|Mo-Sa 07:00-21:00
+M|51.83089|6.61086|Kaufland|Mo-Sa 07:00-22:00
+M|51.83117|6.61456|Aldi Süd|Mo-Sa 07:00-21:00
+M|51.83177|6.61515|Biomarkt Bocholt|Mo-Fr 09:00-19:00; Sa 08:00-16:00
+M|51.83297|6.61587|Aleppo Markt|Mo-Sa 08:00-20:00
+M|51.83299|6.71053|NORMA|Mo-Sa 08:00-20:00
+M|51.83347|6.62158|Frischmarkt|
+M|51.83369|6.70573|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.83435|6.63880|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.83654|6.69640|K+K|Mo-Sa 07:00-21:00
+M|51.83668|6.69612|Lidl|
+M|51.83736|6.69269|Aldi Süd|Mo-Sa 08:00-20:00
+M|51.83787|6.63450|Penny|Mo-Sa 07:00-22:00
+M|51.83810|6.61548|Vita Nova Reformhaus Kaubisch|Mo-Fr 09:00-18:00; Sa 09:00-14:00
+M|51.83830|6.63561|Edeka Frericks|Mo-Sa 08:00-20:00
+M|51.83845|6.62722|Münster Markt|
+M|51.83878|6.60391|NORMA|Mo-Sa 08:00-20:00
+M|51.83885|6.61425|GlamNMore|Tu-We 09:00-18:30; Th-Fr 09:00-20:00; Sa 09:00-14:00
+M|51.83916|6.61371|lose & gut frei von Verpackung|Tu,Th,Fr 08:00-18:00, Mo,We 09:00-18:00; Sa 08:00-16:00
+M|51.83920|6.69498|REWE|Mo-Sa 07:30-21:00
+M|51.83948|6.62230|Aldi Süd|Mo-Sa 08:00-20:00
+M|51.83989|6.60812|PENNY|Mo-Sa 07:00-22:00
+M|51.84016|6.62156|REWE|Mo-Sa 07:00-21:00
+M|51.84028|6.61607|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|51.84667|6.79128|Bioland Finkes Hof Hofladen|Tu 13:00-18:30; We-Fr 09:00-18:30; Sa 09:30-18:00
+M|51.85028|6.69618|EDEKA Center Harmeling|Mo-Sa 08:00-20:00
+M|51.85071|6.69685|Lidl|Mo-Sa 07:00-21:00
+M|51.85326|6.62317|Edeka Elskamp|Mo-Fr 08:00-20:00; Sa 08:00-18:00
+T|51.82850|6.64357||
+T|51.82870|6.61523||
+T|51.82874|6.64341||
+T|51.83325|6.78756|Behindertengerechte Toiletten|
+T|51.83332|6.61938||
+T|51.83478|6.62075||
+T|51.83547|6.61390||
+T|51.83568|6.61213||
+T|51.83864|6.61716||Mo-Sa 07:00-20:00; Su 10:00-20:00
+T|51.83915|6.61319||Mo-Fr 05:30-19; Sa 6:00-20:00; Su 7:00-17:00
+T|51.83955|6.69482||
+T|51.84006|6.64982||
+T|51.84271|6.63547||
+T|51.87668|6.65598||
+W|51.83527|6.63199||
+W|51.83898|6.61709||
+W|51.83926|6.69579||
+W|51.84024|6.69649||
+W|51.84237|6.61523||

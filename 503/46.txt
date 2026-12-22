@@ -1,0 +1,50 @@
+B|50.30314|9.29788|Bäckerei Naumann|Mo-Fr 05:00-13:00; Sa 05:30-13:00; Su 06:00-11:00
+B|50.30315|9.29796||
+B|50.31973|9.37345|Bäckerei Brosch|Mo-Fr 07:00-16:00
+B|50.35188|9.31120|Pappert|Mo-Sa 07:00-22:00; Su 07:00-12:00
+B|50.35193|9.30810|Walz|Sa 07:00-12:00
+B|50.35374|9.31077|Naumann GmbH & Co. KG|
+C|50.31387|9.36039|Café Forellenhof|
+C|50.35067|9.31258|Bäckerei Naumann|Mo-Fr 05:00-18:00; Sa-Su 06:00-17:00
+F|50.30354|9.22788|Friedhof Waldensberg|
+F|50.30889|9.26278|Friedhof Spielberg|
+F|50.31358|9.37472|Friedhof Romsthal|
+F|50.31562|9.23494|Friedhof Leisenwald.|
+F|50.31603|9.30363|Friedhof Hellstein|
+F|50.31622|9.32860|Friedhof Udenhain|
+F|50.31766|9.29210|Friedhof Neuenschmidten|
+F|50.32179|9.26131|Friedhof Streitberg|
+F|50.32259|9.35408|Friedhof Katholisch-Willenroth|
+F|50.32770|9.23573|Friedwald Herzberger-Hain|
+F|50.33166|9.20506|Friedhof Wolferborn|
+F|50.33776|9.25763|Friedhof Helfersdorf|
+F|50.34119|9.32182|Friedhof Untersotzbach|
+F|50.34186|9.25113|Friedhof Hitzkirchen|
+F|50.34355|9.32427|Friedhof Obersotzbach|
+F|50.34642|9.20304|Friedhof Kefenrod|
+F|50.34778|9.27712|Friedhof Hettersroth|
+F|50.35354|9.31532||
+F|50.35701|9.30723|Friedhof Birstein|
+F|50.36825|9.25912|Friedhof Burgbracht|
+F|50.37187|9.32626|Friedhof Unterreichenbach|
+F|50.37664|9.27435|Friedhof Bösgesäß|
+F|50.37963|9.32719|Friedhof Oberreichenbach|
+F|50.38572|9.29666|Friedhof Fischborn|
+F|50.38765|9.24106|Friedhof Nieder-Seemen|
+F|50.38851|9.20123|Jüdischer Friedhof Wenings|
+F|50.39862|9.26946|Friedhof Illnhausen|
+F|50.39943|9.28137|Friedhof Kirchbracht|
+M|50.30393|9.30035|Netto Marken-Discount|Mo-Sa 07:00-20:00, PH off
+M|50.30484|9.22472||
+M|50.34122|9.20795|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|50.35007|9.31129|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|50.35201|9.31168|Rewe Herzing|Mo-Sa 07:00-22:00
+M|50.35368|9.31092|EDEKA Reifschneider|Mo-Fr 07:00-19:00; Sa 07:00-18:00
+M|50.35803|9.30677|Penny Markt|
+T|50.31492|9.28819||
+T|50.31511|9.23108||
+T|50.32113|9.37418||
+T|50.34543|9.24891||
+T|50.34695|9.30837||
+T|50.34809|9.20676||
+T|50.35164|9.30860||

@@ -1,0 +1,152 @@
+B|48.30921|7.94092|Bäckerei Dilger|Tu,Th,Fr 05:30-12:30,14:30-18:00; We 05:30-12:30; Sa 04:30-12:00
+B|48.31089|7.86170|Bäckerei Dorfmühle|
+B|48.31603|7.93836|Hug's Backstub|
+B|48.32741|7.82036|Dreher|
+B|48.32915|7.92705|Bäckerei Krämer|
+B|48.33781|7.86354|Dreher Bäckerei|
+B|48.33895|7.90791|Bäckerei Krämer|Mo-Fr 05:00-14:00; Sa 05:00-12:30; PH,Su 07:30-10:30
+B|48.33917|7.90531|Heizmann|Mo-Fr 06:00-13:00; Sa 07:00-13:00; Su 08:00-16:30
+B|48.33934|7.87274|Mr. Baker|Mo-Fr 07:00-17:00; Sa 07:30-15:00
+B|48.34043|7.83572|Eddi's Café|
+B|48.34072|7.87283|Dreher|
+B|48.34162|7.85028|Bäckerei Kappus|Mo-Fr 05:45-13:30; Sa 05:45-12:30; Su,PH 08:00-11:00
+B|48.34240|7.87746|Baumert|
+B|48.34337|7.84132|Heitzmann Backerei Café|
+B|48.37334|7.87941|Heitzmann|Mo-Fr 06:00-18:30; Sa 07:00-18:00; Su 07:30-18:00
+B|48.38141|7.85033|Bäckerei Baumert|Mo-Sa 06:00-12:30; Su 07:30-11:00
+B|48.39670|7.90182|Bäckerei Kiefer|Mo-Sa 06:00-12:00; Su,PH 07:30-10:30
+C|48.30039|7.94555|Café & Kunst|
+C|48.30124|7.81443|Der alte Stil|
+C|48.30962|7.94041|Bäckerei Krämer|Mo-Fr 06:00-12:30,14:00-18:00; Sa 06:00-12:30; Su,PH 07:00-17:00
+C|48.31069|7.94072|Bäckerei Heitzmann|
+C|48.31114|7.94058|Eiscafe Il Capriccio|
+C|48.33346|7.84833|Reiß-Beck|Mo-Sa 08:00-20:00; Su 08:00-12:00; PH 07:00-18:00
+C|48.33360|7.86265|Smyle Art Lounge|
+C|48.33387|7.85924|Cafè im Park|
+C|48.33426|7.84765|Armbruster Backshop|
+C|48.33427|7.84802|Eiscafe da Claudio|
+C|48.33618|7.83754|Café Schmetterling|Mo-Fr 11:45-19:00; Sa,Su 09:00-19:00
+C|48.33640|7.87448|Meinwärts|Mo-Fr 09:00-16:30; PH off
+C|48.33775|7.86358|Dreher - Segafredo|
+C|48.33886|7.87208|EisCafé da Claudio|Mo-Su 09:30-21:45
+C|48.33919|7.84476|Bäckerei Heitzmann|
+C|48.33932|7.87337|Zeitlos|Mo-Su 09:00-23:00
+C|48.33966|7.87240|Bäckerei Heitzmann|
+C|48.33981|7.87543|Café Ben|09:00-24:00
+C|48.34004|7.88135|Café am Rosenweg|
+C|48.34012|7.87133|Café Burger|
+C|48.34013|7.89898|Salzbrise GmbH|Mo-Fr 08:45-19:00; Sa,Su 09:45-18:00
+C|48.34024|7.87258|Wolkenkratzer|Mo-Sa 07:00-01:00, Su 10:00-24:00; PH off
+C|48.34025|7.87384|Café 1a|
+C|48.34051|7.87282|Ital Eis Paradies|
+C|48.34087|7.87195|Cappucinobar|
+C|48.34099|7.87894|Bäckerei Heitzmann|
+C|48.34116|7.87226|Waffeltraum|
+C|48.34118|7.87271|Marktcafe|
+C|48.34137|7.86736|Palais Wunderlich|"unregelmäßig"
+C|48.34160|7.87412|Süßes Löchle|We-Su 09:30-18:00
+C|48.34175|7.87670|Bäckerei Gaziantep|Mo-Sa 06:00-19:00; Su,PH 08:00-19:00
+C|48.34189|7.87334|Eiscafé La Piazza|
+C|48.34426|7.88590|Cafe am Altvater|
+C|48.37321|7.88299|Reiß-Beck Bäckerei & Café|Mo-Fr 06:00-18:30; Sa 07:00-18:00; Su 07:30-18:00; PH 07:00-18:00
+C|48.37502|7.87536|Eiscafe Dolce Vita|
+C|48.39135|7.81372|Bäckerei Sope|
+C|48.39678|7.90142|Café Olympia - Musikkneipe|
+F|48.31052|7.80959||
+F|48.31162|7.94449|Friedhof Seelbach|
+F|48.31204|7.86410|Friedhof Sulz|
+F|48.32926|7.84564|Friedhof Mietersheim|
+F|48.33023|7.93299|Friedhof Reichenbach|
+F|48.33495|7.81730|Friedhof Langenwinkel|
+F|48.33795|7.91280|Friedhof Kuhbach|
+F|48.33896|7.87623|Alter Friedhof|
+F|48.33957|7.87625|Denkmalhof|
+F|48.34268|7.85235|Friedhof Dinglingen|
+F|48.34691|7.86802|Bergfriedhof Lahr|
+F|48.35173|7.80923|Gedenkstätte Friedhof Alt-Langenwinkel|
+F|48.35753|7.84489||
+F|48.36762|7.89722||
+F|48.37484|7.90565||
+F|48.37516|7.88181||
+F|48.38352|7.84559|Friedhof Schuttern|
+F|48.38594|7.81923||
+F|48.39531|7.90546||
+F|48.39965|7.93577||
+M|48.31185|7.93980|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|48.31229|7.86113|Edeka Kohler|Mo-Sa 08:00-19:00
+M|48.31957|7.93586|Edeka Kohler Seelbach|Mo-Sa 07:00-21:00
+M|48.31993|7.80555||
+M|48.32731|7.82049|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|48.33241|7.82325|Morgel|Th,Fr 10:00-18:00; Sa 09:00-15:00
+M|48.33245|7.84575|PENNY Mietersheim|Mo-Sa 07:30-21:00; Su,PH off
+M|48.33293|7.84538|Denns BioMarkt|Mo-Sa 08:00-20:00; PH Su off
+M|48.33347|7.92241|PENNY Reichenbach|Mo-Sa 07:30-21:00; Su,PH off
+M|48.33395|7.84866|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|48.33444|7.84765|Rewe|Mo-Sa 07:00-22:00
+M|48.33611|7.87162|City Center|
+M|48.33733|7.86926|Rewe|Mo-Sa 07:00-24:00
+M|48.33740|7.86263|Kohlers E-Center|Mo-Sa 08:00-22:00
+M|48.33753|7.86336|Ambiente|
+M|48.33874|7.83898|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|48.33907|7.83664|Minimarkt|Mo-Sa 08:30-19:30
+M|48.33933|7.84168|Sereda Markt|
+M|48.33977|7.85752|Istanbul Market|
+M|48.34041|7.84244|Aral|
+M|48.34041|7.87205|Weltladen Esperanza|Mo,Tu,Th,Fr 09:00-13:00,14:30-18:30; We,Sa 09:00-13:00; Su,PH off
+M|48.34046|7.83553|Beckers Bahnhof|
+M|48.34073|7.88531|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|48.34076|7.88126|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|48.34078|7.85936|Firat Market|
+M|48.34095|7.87380|Asia Markt Kim Hoa|Mo-Fr 09:00-13:30,14:30-18:30; Sa 09:00-17:00
+M|48.34113|7.86928|LahrBio Frischemarkt|Mo-Fr 09:00-18:30; Sa 09:00-14:00; Su off; PH off
+M|48.34221|7.87640|Aral|
+M|48.34233|7.86705|PENNY Lahr City|Mo-Sa 07:30-21:00; Su,PH off
+M|48.34246|7.87755|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|48.34497|7.84118|Kaufland|Mo-Sa 07:00-22:00; Su,PH off
+M|48.34554|7.84289|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|48.34730|7.82139|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|48.35358|7.80756|Tankstellenshop|
+M|48.36194|7.83579||
+M|48.36719|7.89370|Norma|Mo-Sa 08:00-21:00
+M|48.37150|7.87280|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|48.37151|7.87446|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|48.37303|7.88292|Regionalwert Biomarkt Naturalia|Mo-Fr 08:00-18:00; Sa 08:00-14:00; Su,PH off
+M|48.37431|7.89242|Edeka Kohler|Mo-Sa 07:00-21:00; PH off
+M|48.39129|7.81387|Penny|Mo-Sa 07:30-21:00; Su,PH off
+M|48.39905|7.93703|EDEKA Kohler|
+T|48.30079|7.94268||
+T|48.31077|7.80948||
+T|48.33277|7.97966||
+T|48.33290|7.83946||
+T|48.33393|7.85927||
+T|48.33597|7.84610||
+T|48.33792|7.87259||
+T|48.34053|7.87184||
+T|48.34081|7.83594||24/7
+T|48.34184|7.85837||
+T|48.34210|7.86096||
+T|48.34251|7.85195||
+T|48.34443|7.85288||
+T|48.34637|7.86845||
+T|48.37357|7.88148||24/7
+T|48.38628|7.81814||
+W|48.30128|7.94787||
+W|48.30866|7.85942|Kirchbrunnen|
+W|48.30970|7.94058||
+W|48.31103|7.94059|Katharinenbrunnen|
+W|48.31502|7.80835||
+W|48.31855|7.97844|Vogtsbrunnen|
+W|48.32840|7.84090|Röhrbrunnen|
+W|48.33072|7.93912||
+W|48.33271|7.83828||
+W|48.33294|7.83883||
+W|48.33558|7.90542|Schänkenbrünnle|
+W|48.33607|7.92119||
+W|48.33797|7.91118|Kuhbrunnen|
+W|48.33829|7.87040||
+W|48.33842|7.87162||
+W|48.34121|7.87107|Lammbrunnen|
+W|48.35764|7.84507||
+W|48.37159|7.90810|Vollmerbrunnen|
+W|48.37489|7.88143||
+W|48.38186|7.84965||

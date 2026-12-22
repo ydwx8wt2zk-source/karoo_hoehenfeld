@@ -1,0 +1,24 @@
+B|48.60874|11.27688|Hans Mayer - Feinkost und Bäckerei|
+B|48.68666|11.28147|Bäckerei Lederer|
+B|48.69262|11.22014||
+C|48.67548|11.26032|Eistüte Grasheim|Su,PH 12:00-18:00
+F|48.60809|11.27616||
+F|48.60911|11.20490||
+F|48.61964|11.39734||
+F|48.63052|11.30923||
+F|48.63283|11.35822||
+F|48.63289|11.35829|Friedhof Hohenried|
+F|48.63620|11.24739||
+F|48.66995|11.30504|Friedhof Karlshuld|
+F|48.67189|11.21932|Katholischer Friedhof Untermaxfeld|
+F|48.67754|11.28320|Evangelischer Friedhof|
+F|48.67926|11.22906|Evangelischer Friedhof Untermaxfeld|
+F|48.69012|11.21510||
+F|48.69712|11.31481||
+M|48.66488|11.21812|Edeka Stelzer|Mo-Sa 07:00-20:00
+M|48.67905|11.29280|Edeka Stelzer|Mo-Sa 07:00-20:00
+M|48.68077|11.28437|Norma|
+M|48.68126|11.28543|Sonderpreis Baumarkt|Mo-Sa 07:00-20:00; PH off
+M|48.68661|11.28141|EDEKA Lederer|Mo-Fr 06:30-19:00; Sa 06:30-15:00; Su,PH 07:30-10:30
+M|48.69103|11.27301|Netto Marken-Discount|Mo-Sa 07:00-20:00
+W|48.62934|11.30393||

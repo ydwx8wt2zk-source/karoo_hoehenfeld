@@ -1,0 +1,35 @@
+B|52.44004|9.18534|Landbäckerei Niemeyer|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su 08:00-17:00
+C|52.41517|9.01270|Haus Windheim No.2|
+C|52.44263|9.19979|Kaffeeterrasse|
+C|52.45078|9.15019||
+C|52.45354|9.14797|Marktcafé|
+C|52.45452|9.01364|Cafe Weserscheune|Sa,Su 09:30-18:00
+C|52.45513|9.15372|café novecento|Mo-Sa 07:00-20:00
+C|52.45591|9.15093|Landbäckerei Niemeyer|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su 08:00-12:00
+C|52.46664|9.05838|Heimser Hof|Mo-Fr 12:00-19:00; Sa 09:00-21:00; PH,Su 10:00-21:00
+F|52.40373|9.04456|Friedhof Ilse|
+F|52.41057|9.11032|Friedhof Rosenhagen|
+F|52.41299|9.01110|Friedhof Windheim|
+F|52.41738|9.06608|Friedhof Neuenknick|
+F|52.43502|9.03193|Friedhof Döhren|
+F|52.43635|9.08302|Friedhof Seelenfeld|
+F|52.43825|9.08909|Ahnenstätte Seelenfeld|
+F|52.44008|9.18059|Friedhof Münchehagen|
+F|52.45123|9.02790|Friedhof Ilvese|
+F|52.45240|9.14808||
+F|52.45250|9.15083||
+F|52.45278|9.15008||
+F|52.45460|9.00762|Friedhof Buchholz|
+F|52.46481|9.04734|Friedhof Heimsen|
+F|52.47203|9.09011|Friedhof/Gedenkstätte|
+F|52.48193|9.05956|Friedhof Schlüsselburg|
+F|52.48408|9.11017|Friedhof Wasserstraße|
+M|52.41261|9.06838||
+M|52.42880|9.03696|Tankstellenshop|Mo-Fr 07:00-18:00; Sa 07:30-12:00; Su 08:00-11:00
+M|52.45428|9.15239|Magro Warenhandelsgesellschaft mbH & Co|Sa 09:00-16:00; Mo-Fr 09:00-18:00
+M|52.45506|9.15344|WEZ|Mo-Sa 07:00-21:00
+M|52.46157|9.14474|Aldi|Mo-Sa 07:00-20:00
+M|52.47483|9.09717|Edeka-Laden|
+T|52.44213|9.19983||
+T|52.45315|9.14916||
+W|52.48692|9.02335||

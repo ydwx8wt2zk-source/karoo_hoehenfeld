@@ -1,0 +1,228 @@
+B|53.10075|8.23084|Die Stadtbäckerei|
+B|53.10781|8.20836|Burrichter Backparadies|Mo-Fr 05:30-19:00; Sa 05:30-18:00; Su 06:00-17:00
+B|53.10896|8.26136|Bruno|
+B|53.10923|8.21052|Behrens Meyer|Mo-Fr 07:00-19:00; Sa 07:00-18:00
+B|53.11297|8.21196|Müller & Egerer|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-13:00
+B|53.12007|8.25640|Müller & Egerer|Mo-Fr 06:30-17:00; Sa 06:00-13:00; Su 07:00-17:00
+B|53.12055|8.33310|Müller Egerer|Mo-Fr 06:00-18:00; Sa 06:00-13:00; PH,Su 07:30-11:00
+B|53.12603|8.20055|Janssen|Mo-Fr 06:00-18:00; Sa 07:00-12:30; Su 07:00-18:00+
+B|53.12772|8.23545|Burrichter's Backparadies|Mo-Fr 06:00-18:00; Sa 06:00-16:00; Su 08:00-11:00
+B|53.13015|8.22554|Müller & Egerer|Mo-Fr 07:00-18:00; Sa 07:00-14:00; Su 07:00-16:00
+B|53.13374|8.20280|Behrens-Meyer|Mo-Fr 07:00-18:00; Sa 07:00-13:00; Su 07:00-17:00
+B|53.13524|8.21843|Bruno|
+B|53.13649|8.22953|Müller & Egerer|Mo-Sa 06:00-18:00; Su 07:00-11:00
+B|53.13842|8.21392|Bäckerei Janssen Kekserei|Mo-Fr 07:00-19:00; Sa 07:00-18:00; Su 07:30-11:00+
+B|53.13847|8.21603|Ditsch|
+B|53.13856|8.21541|Schloßbäckerei Janssen|Mo-Sa 08:00-19:00
+B|53.13949|8.21192|Janssen|Mo-Fr 07:00-18:00; Sa 07:00-17:00
+B|53.14091|8.22094|der bäckerladen|
+B|53.14095|8.21188|Behrens-Meyer|Mo-Sa 07:00-21:00
+B|53.14121|8.21205|Schröder|
+B|53.14141|8.20819|MussWessels|Mo-Fr 07:00-18:00; Su 08:00-17:00; Sa 07:30-17:00
+B|53.14182|8.21185|Janssen|
+B|53.14226|8.20650|Orto Bistro Bakery|We-Fr 11:00-17:00; Sa 10:00-16:00
+B|53.14239|8.21445|Müller & Egerer|Mo-Fr 06:00-18:00; Sa 07:00-16:00; PH off
+B|53.14258|8.21319|Backwerk|Mo-Fr 06:30-19:30; Sa 08:00-19:00; Su 08:00-18:00
+B|53.14289|8.20356|Müller & Egerer|Mo-Fr 07:00-18:00; Sa 07:00-15:00; PH off
+B|53.14357|8.22263|Müller & Egerer|Mo-Fr 05:00-20:00; Sa 06:00-20:00; Su 07:00-20:00
+B|53.14430|8.21093|Janssen|Mo-Fr 06:30-18:00; Sa 06:30-12:30; Su 07:30-12:30
+B|53.14476|8.22267|Müller & Egerer|Mo-Sa 05:00-20:00; Su 07:30-18:00
+B|53.14955|8.20201|Müller & Egerer|Mo-Fr 06:30-19:30; Sa 06:30-18:00; Su 07:30-12:00
+B|53.15075|8.23717|Müller & Egerer|Mo-Sa 06:00-19:00; PH off
+B|53.15408|8.24361|Le Café Donnerschwee|Mo-Fr 05:30-18:00; Sa,Su 07:00-17:00
+B|53.15421|8.21905|Konditorei-Bäckerei-Café Brockshus|Mo-Fr 06:30-17:00; Sa 06:30-12:00; Su 08:00-16:00
+B|53.15616|8.20934|Café Klinge - Konditorei & Bäckerei|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-11:00
+B|53.15619|8.20148|Bruno|Mo-Fr 06:30-17:00; Sa 06:30-16:00; Su 08:00-11:00
+B|53.15935|8.20908|Behrens-Meyer|Mo-Fr 07:00-19:00; Sa 07:00-20:00
+B|53.16233|8.22440|Müller & Egerer|Mo-Fr 05:30-18:00; Sa, Su 07:00-17:00
+B|53.16722|8.24111|Behrens-Meyer|Mo-Sa 08:00-19:00; Su,PH off
+B|53.16831|8.21494|Bäckerei Behrens-Meyer|Mo-Sa 07:00-19:00; Su off
+B|53.17115|8.21013|Bäckerei Bittner|
+B|53.17346|8.22949|Bäcker Burrichter|Mo-Fr 06:00-19:00; Sa 06:00-17:30; Su 07:30-17:00
+B|53.18329|8.22834|Musswessels|
+B|53.18338|8.23165|Prey-Berliner|Su 13:00-17:00
+B|53.18556|8.20184|Müller & Egerer|Mo-Fr 05:30-18:00; Sa 06:00-17:00; Su 06:30-17:00
+C|53.10219|8.21134|Müller & Egerer|Mo-Fr 07:00-19:00; Sa 07:00-17:30
+C|53.11194|8.21802|Klinik Café|
+C|53.11572|8.21312|San Marco|Tu-Su 11:00-22:00
+C|53.11616|8.29297|Melkhus|
+C|53.11853|8.21856|Café Merkez|Mo-Th 15:00-01:00, Fr,Sa 12:00-02:00, Su 13:00-01:00
+C|53.12479|8.24630|BRUNO Café und Bäckerei|Mo-Sa 07:00-21:00; Su 08:00-12:00; PH off
+C|53.13070|8.22399|Oldenburger Eismanufaktur|Mo-Su 11:00-19:00
+C|53.13092|8.22463|Cafe Schnuppe|
+C|53.13339|8.22968|Oldenburger Eismanufaktur - Verwaltung / Produktion|
+C|53.13373|8.20287|Le Café|Mo-Fr 07:00-18:00; Sa 07:00-13:00; Su 07:00-17:00
+C|53.13463|8.21861|Veggiemaid|Mo-Fr 09:30-19:00; Sa 09:30-15:00
+C|53.13514|8.23551|Cafe 22|Fr 15:00-21:00; Su 15:00-19:00
+C|53.13665|8.20481|Cantuccini|We-Sa 09:30-14:30; Su 09:30-17:30; Mo,Tu off
+C|53.13762|8.21505|Café Leutbecher|
+C|53.13777|8.21637|Café im Schloss|
+C|53.13784|8.21408|Leutbecher|We-Su 11:00-17:00
+C|53.13827|8.21712||
+C|53.13846|8.21540|Woyton|Mo-Sa 09:30-20:00
+C|53.13852|8.21399|Woyton|Mo-Fr 08:00-19:00; Sa,Su 09:00-19:00
+C|53.13854|8.21597|Krauss|Mo-Sa 09:30-20:00
+C|53.13888|8.21676||Mo-Sa 09:30-20:00
+C|53.13891|8.21386|Frieseneis|Mo-Sa 11:00-20:00
+C|53.13904|8.21378|Kaffee Hamburg|Mo-Sa 09:00-18:00; Su 10:00-18:00
+C|53.13919|8.21507|Gelateria Centrale San Marco|Mo-Th,Sa 09:00-21:00; Fr 09:00-22:00; Su 11:00-21:00
+C|53.13932|8.21455|Cafe Bar Celona|Su-Th 09:00-24:00, Fr,Sa 09:00-03:00
+C|53.13951|8.21272|Koffie Kliek|Tu-Su 10:00-17:00; Mo 12:00-17:00
+C|53.13961|8.21431|Vitamina|Tu-Sa 10:00-18:00
+C|53.13971|8.21067|Saltkrokan|Mo,We-Sa 12:00-18:00; Tu off; Su 10:00-18:00
+C|53.13977|8.21435|Café 7|Tu-Sa 10:00-18:00; Su 14:00-18:00; Mo off
+C|53.14002|8.21099|Schuhcafé|
+C|53.14002|8.21393|Cafe Innenleben|
+C|53.14018|8.21323||
+C|53.14039|8.21414|MU|We-Sa 12:00-18:00
+C|53.14047|8.21502|Deine Backstube|Mo-Fr 07:00-18:00; Sa 08:00-18:00
+C|53.14050|8.21495|Müller & Egerer|Mo-Fr 07:00-18:00; Sa 08:00-18:00; PH off
+C|53.14062|8.21331|Les deux Garçons|
+C|53.14068|8.22374|Oldenburger Eismanufaktur|
+C|53.14075|8.20999|tea chang|Mo-Fr 10:00-18:00; Sa 10:30-18:30
+C|53.14093|8.21215|Swutsch|
+C|53.14119|8.21086|Café Magdalena|Tu-Sa 10:00-17:00
+C|53.14125|8.21150|Kaffee und Kleid|Mo-Fr 10:00-18:30; Sa 10:00-18:00
+C|53.14135|8.20922|Eiscafè Italia|Mo-Fr 10:00-18:00; Su 11:00-18:00
+C|53.14150|8.20802|Buddel Jungs Bar|Tu-Th 17:00-00:00; Fr,Sa 17:00-02:00
+C|53.14166|8.21376|Cafe Berger|
+C|53.14187|8.21371|Cupido|
+C|53.14188|8.21370|Cupido coffee & fresh food|Mo-Sa 09:00-19:00; Su 12:00-19:00
+C|53.14233|8.21166|Jack Frost|
+C|53.14236|8.21575|Staublau Café|Sa,Su 13:00-19:00
+C|53.14263|8.22223|Käthe Kaffee|Mo-Fr 09:00-18:00; Sa 10:00-18:00; Su off
+C|53.14275|8.20570|Cafe im Steinweg|Mo-Fr 06:45-19:00; Sa,Su,PH 07:45-19:00
+C|53.14291|8.21305|Cafe Extrablatt|Mo-Sa 08:00-24:00; Su,PH 09:00-24:00
+C|53.14339|8.21322|Woyton|Mo-Sa 08:00-19:00
+C|53.14431|8.21478|Café Atrium|
+C|53.14447|8.21292|Müller & Egerer|Mo-Fr 07:00-18:00; Sa 08:00-18:00; Su 09:00-17:00; PH off
+C|53.14562|8.22397|Kurswechsel|Mo-Th 08:00-20:30; Fr 08:00-18:00; Sa 09:00-14:00
+C|53.14614|8.21642|RE:join Kunstcafe und Beratung|Mo-Fr 09:00-16:00
+C|53.14745|8.21202|Casablanca Bistro|Su-Th 17:00-22:00; Fr-Sa 17:00-24:00
+C|53.14792|8.21441|Café CaRo|
+C|53.14943|8.30811|Cafe Huntewasser (Radlercafe)|Apr-Sep Sa 14:00-18:00; Su 11:00-18:00
+C|53.15146|8.21204|Bruno|Mo-Fr 07:00-18:00; Sa 07:00-16:00; Su 07:30-16:30
+C|53.15341|8.22930|Besünners|Th 18:00-22:00; Fr 14:00-22:00; Sa-Su 10:00-18:00
+C|53.15772|8.24662|Müller & Egerer|Mo-Fr 07:00-18:30; Sa 07:00-16:30; Su 07:30-16:30
+C|53.15808|8.24675|Krauss Eis|
+C|53.16138|8.20771|PetitBistro|
+C|53.16832|8.24705|Orgel-Café|
+C|53.16949|8.25686||
+C|53.16996|8.21508|TortenKaFee Hausgemachte Torten|Tu-Su 10:00-17:30
+C|53.18106|8.20543|Eis von Stuckenberg|
+C|53.18441|8.22370||
+C|53.18699|8.24370|Backshop Bruno|Mo-Fr 06:30-18:00; Sa 06:30-17:00; Su 07:30-17:00
+F|53.11832|8.21689|Neuer Osternburger Friedhof|
+F|53.13022|8.22267|Alter Osternburger Friedhof|
+F|53.13388|8.22968|Alter jüdischer Friedhof|
+F|53.14043|8.26754||
+F|53.14962|8.21471|Gertrudenfriedhof|Mo-Su 06:00-20:00
+F|53.15933|8.37094|Holler Friedhof|
+F|53.15933|8.37094||
+F|53.15945|8.37112|Hude - Wüsting, Ev.- luth. Friedhof Holle|
+F|53.15974|8.23067|Friedhof Donnerschwee|
+F|53.16802|8.24530|Friedhof Ohmstede|
+F|53.18975|8.38395||
+F|53.19275|8.21687|Waldfriedhof Ofenerdiek|
+F|53.19287|8.21825|Waldfriedhof|
+F|53.19759|8.25815|Familiengrabstätte Hullmann|
+M|53.10064|8.23076|Edeka|Mo-Sa 07:00-21:00
+M|53.10205|8.21187|Polnische Köstlichkeiten|Tu-Fr 10:00-19:00; Sa 10:00-17:00
+M|53.10223|8.21060|Aldi|Mo-Sa 07:00-20:00; PH off
+M|53.10247|8.20807|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|53.10284|8.21053|REWE|Mo-Sa 07:00-22:00; PH off
+M|53.10740|8.20817|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|53.10929|8.21007|aktiv & irma|Mo-Sa 08:00-22:00 "Verbrauchermarkt", Mo-Sa 08:00-20:00 "Fleischerei"; PH off
+M|53.11248|8.21172|11 Länder|Mo-Sa 08:00-20:00
+M|53.11326|8.21248|Aldi|Mo-Sa 07:00-21:00; PH off
+M|53.11503|8.21591|ESCA - Der Frischemarkt|Mo-Th 07:30-20:00; Fr 07:30-22:00; Sa 07:30-12:00; Su off
+M|53.11772|8.21374|Mix Markt|Mo-Sa 09:00-19:00
+M|53.11854|8.21817|Öz-Tex|Mo-Sa 08:00-19:00
+M|53.11884|8.33550||
+M|53.12066|8.33298|NP Discount|Mo-Sa 07:30-20:00; Su,PH off
+M|53.12455|8.24595|Combi|Mo-Sa 07:00-22:00; Su,PH off
+M|53.12459|8.25040|PENNY|Mo-Sa 07:00-21:00; Su,PH off
+M|53.12807|8.23561|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|53.13005|8.22443|aktiv & irma|Mo-Sa 08:00-22:00 "Verbrauchermarkt", Mo-Sa 08:00-20:00 "Fleischerei"; PH off
+M|53.13069|8.22541|Aldi|Mo-Sa 07:00-20:00; PH off
+M|53.13224|8.22347|Denns BioMarkt|Mo-Sa 08:00-20:00; Su,PH off
+M|53.13400|8.23019|Brot & So|Mo-Fr 08:30-18:30; Sa 08:30-14:00
+M|53.13524|8.21783||
+M|53.13532|8.21781|Al-Rabye|
+M|53.13562|8.22847|Happy Tank Shop|Mo-Fr 05:30-22:00; Sa 08:00-22:00; Su 09:00-21:00
+M|53.13644|8.22935|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|53.13758|8.20643|Gamma Tav|Mo-Fr 10:00-18:00
+M|53.13858|8.21764|REWE|Mo-Sa 08:00-20:00
+M|53.13901|8.21334|Weltladen Oldenburg|Mo-Fr 10:00-18:00; Sa 10:00-16:00
+M|53.13972|8.25558|IKEA Swedish Food Market|Mo-Th 10:00-19:00; Fr-Sa 10:00-20:00
+M|53.14024|8.21580|Lecker Lecker|Mo-Sa 10:00-20:00
+M|53.14046|8.21377|Akbari Supermarkt|
+M|53.14099|8.21184|Combi|Mo-Sa 06:00-22:00
+M|53.14151|8.23738|Calimera|
+M|53.14201|8.21477|Thai & Asia Markt by Roong|Mo-Sa 09:00-19:00; PH off
+M|53.14207|8.21181|Netto City|Mo-Sa 07:00-21:00; Su,PH off
+M|53.14276|8.22226|Abo Rozir|
+M|53.14316|8.22121|Asia Supermarkt|Mo-Sa 09:00-18:00; PH off
+M|53.14392|8.20494|Samenkorn|Mo-Fr 09:00-18:30; Sa 09:00-14:00
+M|53.14860|8.22540|Vogels Kiosk|
+M|53.14961|8.20184|EDEKA Ziegelhof|Mo 07:00-22:00; Tu 08:00-22:00; We-Th 07:00-22:00; Fr-Sa 07:00-00:00
+M|53.14973|8.23894|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|53.15001|8.23780|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|53.15005|8.23475|PENNY|Mo-Sa 07:00-21:00; Su,PH off
+M|53.15060|8.21703|Stefans Bauernladen|Mo-Fr 09:00-18:00; Sa 09:00-13:00
+M|53.15067|8.23689|REWE|Mo-Fr 06:00-24:00, Sa 06:00-23:30; Su,PH off
+M|53.15094|8.21764|Denns BioMarkt|Mo-Sa 08:00-20:00; PH,Su off
+M|53.15258|8.21795|Star Markt|Mo-Sa 08:00-19:00
+M|53.15447|8.21074|SuperBioMarkt|Mo-Th 08:30-19:30; Fr 08:00-20:00; Sa 08:00-18:00; Su,PH off
+M|53.15593|8.20941|Shyoukhi Markt|Mo-Sa 08:00-20:00; Su,PH off
+M|53.15652|8.20156|Lidl|Mo-Sa 08:00-21:00; Su,PH off
+M|53.15703|8.22130|Aldi|Mo-Sa 08:00-20:00
+M|53.15734|8.22237|REWE|Mo-Sa 07:00-22:00
+M|53.15905|8.24347|Kiosk Orient|Mo-Fr 06:00-21:30; Sa 07:00-21:30; Su 09:30-21:30
+M|53.15945|8.20942|aktiv & irma|Mo-Sa 08:00-22:00 "Verbrauchermarkt", Mo-Sa 08:00-20:00 "Fleischerei"; PH off
+M|53.16050|8.22295|Pausenbrot Lieferservice|Mo-Th 08:00-12:00; Fr 08:00-13:00; Sa, Su 08:00-14:00
+M|53.16136|8.20760|REWE To Go|
+M|53.16283|8.22416|PENNY|Mo-Sa 07:00-21:00; Su,PH off
+M|53.16287|8.24503|ALDI Nord|Mo-Sa 07:00-20:00; PH off
+M|53.16334|8.24549|Roj Markt|Mo-Sa 08:00-18:00; PH off
+M|53.16387|8.21841|Aldi|Mo-Sa 07:00-20:00; Su,PH off
+M|53.16526|8.22575|LK Lebensmittel GmbH|Mo-Fr 09:30-19:00; Sa 19:00-16:00
+M|53.16641|8.22634|Westfalen Compact-Markt|24/7
+M|53.16682|8.22768|Aral|
+M|53.16735|8.24111|aktiv & irma|Mo-Sa 08:00-22:00 "Verbrauchermarkt", Mo-Sa 08:00-20:00 "Fleischerei"; PH off
+M|53.16845|8.21600|famila|Mo-Fr 08:00-21:00; Sa 08:00-20:00; Su,PH off
+M|53.16926|8.20009|Aldi|Mo-Sa 07:00-21:00
+M|53.17355|8.22832|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|53.18252|8.22988|ALDI Nord|Mo-Sa 07:00-21:00; PH off
+M|53.18276|8.22802|Kaufland|Mo-Sa 08:00-22:00; Su,PH off
+M|53.18455|8.20329|Star Markt Ofenerdiek|
+M|53.18720|8.20005|Edeka Husmann|Mo-Sa 08:00-21:00; Su,PH off
+M|53.18971|8.20187|Atellier|
+T|53.10311|8.21050||
+T|53.11638|8.29287||
+T|53.11790|8.21808||
+T|53.12861|8.20803||
+T|53.13415|8.21038|Toilette im Stadtgarten|
+T|53.13765|8.21481||
+T|53.13797|8.21324||
+T|53.13876|8.21742||Mo-Sa 09:30-20:00
+T|53.13881|8.20893|Öffentliche Toilette|
+T|53.13889|8.21329|Lambertihof|
+T|53.14015|8.25411||
+T|53.14184|8.20325||
+T|53.14192|8.21031||
+T|53.14246|8.20249||
+T|53.14271|8.21444|Lappan|
+T|53.14302|8.20035||
+T|53.14347|8.21361||24/7
+T|53.14382|8.22247||Mo-Su,PH 07:00-22:00 // "Behindertengerechtes WC mit Euro-Schlüssel zugänglich"
+T|53.14405|8.21374||
+T|53.15951|8.37087||
+T|53.16831|8.24697||
+T|53.16835|8.21520||
+T|53.18242|8.26343||24/7
+T|53.18362|8.26030||
+T|53.19398|8.21779||
+W|53.11789|8.21798||
+W|53.11813|8.21699||
+W|53.11849|8.21550||

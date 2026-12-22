@@ -1,0 +1,60 @@
+B|52.70483|5.09586|Bakkerij van Diepen|
+B|52.72709|5.15152|Swart|Mo-Fr 08:00-17:00; Sa 08:00-17:00
+B|52.77110|5.10698|Bakkerij Raat|Mo 08:00-18:00; Tu 08:00-18:00; We 08:00-18:00; Th 08:00-18:00; Fr 08:00-18:00; Sa 08:00-17:00
+C|52.70075|5.05623|Rustpunt Altoid Eerebaitoid|
+C|52.70362|5.01664|Rustpunt Feld-Fruit|
+C|52.70567|5.19710|Boerderijwinkel en IJssalon|Tu-Su 13:00-18:00
+C|52.70908|5.14827|Rustpunt In de Familietuin|
+C|52.71648|5.11210|Rustpunt Age's Groenten en Fruit Stalletje|
+C|52.74416|5.06163|Rustpunt Doe het zelf centrum Rempt/Toko Twisk|
+C|52.75221|5.11331|Ontspannerij de Vlietlanden|
+C|52.75868|5.10876|Rustpunt Lodge 61|
+C|52.75950|5.11748|Rustpunt Stoommachinemuseum|
+C|52.77264|5.10666|IJssalon Don Gelato|"daily during the season"
+F|52.70001|5.18228|Begraafplaats de Ven|
+F|52.70132|5.03718|Algemene Begraafplaats|
+F|52.70792|5.09946||
+F|52.71234|5.07130|Algemene Begraafplaats|
+F|52.72181|5.09208|Algemene Begraafplaats|
+F|52.72575|5.09165||
+F|52.73064|5.15827|RK Begraafplaats Wervershoof|
+F|52.73226|5.01900||
+F|52.73235|5.01957|Oude Kerkhof|
+F|52.74133|5.18220|Westerbegraafplaats|
+F|52.74348|5.06006||
+F|52.74449|5.05997||
+F|52.74457|5.13907|Begraafplaats Onderdijk|
+F|52.74578|5.01742||
+F|52.75870|5.10441||
+F|52.76107|5.07957|Kerkhof|
+F|52.76377|5.07424|Algemene Begraafplaats|
+F|52.76643|5.10558||
+F|52.77153|5.09980||
+F|52.77356|5.10765|Joodse Begraafplaats|
+M|52.71191|5.02819|SPAR express|Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 08:00-21:00
+M|52.71970|5.07510|SPAR|Mo-Su 08:00-20:00
+M|52.72734|5.15216|Albert Heijn|Mo-Sa 07:00-20:00; Su 09:00-20:00
+M|52.72809|5.15025|DekaMarkt|Mo-Sa 08:00-21:00; Su 09:00-20:00
+M|52.73147|5.02063|SPAR van Santen|
+M|52.74321|5.13832|Lin en Wang|
+M|52.75090|5.01275|OK Shop|Mo-Fr 06:00-21:00; Sa-Su 08:00-21:00
+M|52.75247|5.19517||
+M|52.76611|5.10083|Albert Heijn|Mo-Sa 07:00-22:00; Su,PH 08:00-21:00
+M|52.76640|5.10192|OK Shop|Mo-Fr 06:00-21:00; Sa 08:00-20:30; Su 09:00-20:30
+M|52.76672|5.10238|ALDI|Mo-Fr 08:00-20:00, Sa 08:00-19:00, Su 09:00-18:00
+M|52.77127|5.10731|Supermarkt Mleczko|
+M|52.77213|5.10691|SPAR van Zeijl|Mo 08:00-19:00; Tu 08:00-19:00; We 08:00-19:00; Th 08:00-19:00; Fr 08:00-21:00; Sa 08:00-18:00; Su 11:00-17:00
+M|52.77226|5.10683|Odin|Mo-Fr 08:30-18:00; Sa 08:30-17:00; Su 10:00-16:00
+T|52.70216|5.06286||
+T|52.70360|5.06269||
+T|52.72861|5.09741||
+T|52.72923|5.09870||
+T|52.73940|5.17685||
+T|52.76646|5.11771||
+T|52.76988|5.11682||
+T|52.77156|5.11313||
+T|52.77401|5.10557||
+W|52.73754|5.16764||
+W|52.74597|5.18612||
+W|52.76662|5.11772||
+W|52.77024|5.10843||

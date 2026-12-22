@@ -1,0 +1,53 @@
+B|50.60658|6.30737|Moss|Mo-Fr 06:00-18:30; Sa 06:00-16:30; Su 07:30-14:00
+B|50.60690|6.30137|Nobis|Mo-Fr 06:00-18:00; Sa 06:00-14:30; Su 07:30-12:00
+B|50.60690|6.32638|Bäckerei Neuß|
+B|50.62377|6.33258|Breuer|Mo-Fr 05:30-13:00, Sa 05:30-13:00, Mo-Fr 15:00-18:00
+B|50.63144|6.27989|LEO Der Bäcker & Konditor|Mo-Fr 05:30-18:00; Sa 05:30-17:00; Su 07:00-17:00
+B|50.63814|6.20114|Moss|Mo-Fr 06:00-18:30; Sa 06:00-16:00; Su,PH 08:00-16:30
+B|50.68452|6.36680|Bäckerei Wirth|
+C|50.60432|6.39330|Café Haus am Obersee ( klein Paris )|Mo,Fr 12:00-17:30 "Nur bei Terassenwetter!"; Sa,Su,PH 11:00-17:30; Tu-Th off
+C|50.60487|6.30583|Café Eissplitter|Mo-Su 10:00-19:00
+C|50.60647|6.30094|Bierbaum|
+C|50.60650|6.30036|Eis-Café Dolce Vita|
+C|50.60725|6.38293|Bistro Café Rurseetreff|
+C|50.60837|6.38504|Ufercafé|
+C|50.60877|6.38570|Café Henn|
+C|50.62554|6.38404|Café Schröder|Fr-We 14:00-18:00
+C|50.62691|6.38753|Ferienhof Schmickerath|
+C|50.66785|6.35397|Café Kern|
+C|50.67277|6.38619|Waldcafé Mestrenger Mühle|Fr-Su 11:00-17:00; PH 11:00-17:00
+C|50.68752|6.36595|Bosselbacher Hof|We-Sa 10:00-20:00, Su 09:30-20:00
+F|50.60751|6.32881||
+F|50.60970|6.36523|Sowjetische Kriegsgräberstätte Simmerath - Rurberg|
+F|50.60979|6.32800||
+F|50.61163|6.29976|Friedhof Simmerath|
+F|50.61567|6.38553||
+F|50.62638|6.33484|Friedhof Strauch|
+F|50.62658|6.35264||
+F|50.62944|6.31537|Friedhof Rollesbroich|
+F|50.63128|6.27651|Friedhof Lammersdorf|
+F|50.67475|6.34884|Ehrenfriedhof Vossenack|
+F|50.67524|6.36797|Ruhehain Hürtgenwald|
+F|50.67746|6.20342|Waldfriedhof Rott|
+F|50.68258|6.21068|Alter Friedhof Rott|
+F|50.68423|6.37556|Friedhof Vossenack|
+M|50.60621|6.30640|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|50.60807|6.30631|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|50.60984|6.30609|REWE Center|Mo-Sa 08:00-20:00; Su,PH off
+M|50.60990|6.30933|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|50.62584|6.38306|Woffelsbacher Imbiss|
+M|50.62629|6.31116|Eifelmix.de, Vorwerk Thermomix|
+M|50.63015|6.31401|Dorfladen Rollesbroich|
+M|50.64491|6.20939|Spar|
+M|50.68277|6.20984|Unser Lädchen Rott|Mo-Fr 06:00-13:00,15:00-18:00; Sa 06:00-13:00; Su 07:30-10:30
+M|50.68534|6.37167|Frischmarkt Luysberg|
+T|50.60528|6.38116||
+T|50.60616|6.38692||
+T|50.60638|6.30370||
+T|50.60693|6.38319||
+T|50.60897|6.30241||
+T|50.60922|6.36543||
+T|50.62729|6.38507||24/7
+T|50.67510|6.35012||
+T|50.68752|6.36465||
+W|50.63676|6.29958||

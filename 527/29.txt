@@ -1,0 +1,22 @@
+B|52.70940|5.86255|Bakkerij Schaap|
+C|52.72945|5.96945||
+C|52.76750|5.98852|An't Waeter|
+F|52.71027|5.85734|Algemene Begraafplaats|
+F|52.71027|5.85734||
+F|52.72441|5.97010|Nieuwe Algemene Begraafplaats|
+F|52.72526|5.96236|Joodse Begraafplaats|
+F|52.72553|5.96264|Algemene Begraafplaats|
+F|52.73751|5.94952|Begraafplaats van Baarlo|
+F|52.74794|5.85457|Algemene Begraafplaats|
+F|52.76573|5.89772||
+F|52.79529|5.84014|Nieuwe Algemene Begraafplaats|
+F|52.79565|5.83984|Oude Algemene Begraafplaats|
+F|52.79593|5.83931|RK Begraafplaats|
+M|52.70869|5.86224|Jumbo|Mo-Sa 08:00-21:00; Su 10:00-17:00
+M|52.72556|5.96159|Coop|Mo-Sa 08:00-18:30; Su 09:00-13:00
+T|52.72935|5.96908||
+T|52.74174|5.99286||
+T|52.77794|5.82684||
+W|52.73735|5.94947||
+W|52.75573|5.83637||
+W|52.78371|5.94113|Join The Pipe|

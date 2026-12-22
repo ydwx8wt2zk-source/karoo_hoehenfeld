@@ -1,0 +1,99 @@
+B|50.62824|7.89107|Mühlenbäckerei Jung|
+B|50.63234|7.86846|Alpenroder Backes|
+B|50.64823|7.90798||
+B|50.64880|7.94960||
+B|50.65042|7.95161|Hehl Backhaus Filiale Bad Marienberg|
+B|50.65120|7.95217|Kur-Café Konditorei Rosenthal|
+B|50.65976|7.81072|Scheffel|
+B|50.66132|7.82257|Weinbrenner|Mo-Fr 06:00-18:00; Sa 06:00-13:00
+B|50.66416|7.81472|Die Lohner's|Mo-Sa 07:00-20:15; PH 08:00-11:00
+B|50.66424|7.80844|Schäfer Dein Bäcker|Mo-Fr 06:00-19:00; Sa 06:00-19:00; Su 08:00-17:00
+B|50.66550|7.81253|Bäckerei Hampe|Mo-Fr 07:00-18:00; Sa 07:00-17:00
+B|50.67100|7.89735|Back-Stübchen|
+B|50.67702|7.92563|Bäckerei Grund|
+C|50.61898|7.88768|Cafè Kohleschuppen|Su, PH
+C|50.61898|7.88768||Su,PH 13:00-18:00; Mo-Sa off
+C|50.62103|7.97583||
+C|50.64882|7.94958|Die Mühlenbäcker|Mo-Fr 05:00-18:00; Sa 05:00-13:00; Su 07:00-18:00
+C|50.64898|7.94923|Eiscafè De Bona Dolomiti 2000|
+C|50.64979|7.95026|Café Wäller|
+C|50.64988|7.95049|Cafe & Bar Boxenstopp|
+C|50.64992|7.95059|Le Boutigue del Gela|
+C|50.65026|7.95135|Backhaus Hehl|
+C|50.65071|7.93177|Wildpark Café|
+C|50.65116|7.95209||
+C|50.66077|7.82408|Eiscafé Brustolon|
+C|50.66078|7.82431|Die3|
+C|50.66110|7.82276|Gelateria Brustolon|Mo-Th 10:00-20:30; Fr-Sa 10:00-21:00; Su 11:00-20:30
+C|50.66123|7.82276|Café Auszeit|Tu-Sa 11:00-17:00; Su,PH 12:30-17:00; Mo off
+C|50.66198|7.82076|Löwencafé - Backhaus Hehl|Mo-Fr 06:00-18:30; Sa 06:00-17:30; Su 08:00-17:30
+C|50.66440|7.81306|Mühlenbecker|Mo-Fr 06:00-19:00; Sa,Su 07:00-18:00
+C|50.66706|7.80967|Kaffee Hehl|
+C|50.68060|7.98483|Skihütte Nisterberg|
+F|50.61195|7.86106|Friedhof Lochum|
+F|50.61373|7.88121|Friedhof Enspel|
+F|50.61848|7.92709|Friedhof Dreisbach|
+F|50.61908|7.98337|Friedhof Höhn|
+F|50.62153|7.96643||
+F|50.62588|7.88749|Friedhof Büdingen|
+F|50.63123|7.93654|Friedhof Hahn bei Bad Marienberg|
+F|50.63126|7.90661|Waldfriedhof|
+F|50.63188|7.88720|Friedhof Hirtscheid|
+F|50.63564|7.91428|Friedhof Hardt|
+F|50.63795|7.86945|Friedhof Alpenrod|
+F|50.63808|7.96619|Friedhof Großseifen|
+F|50.64055|7.95063||
+F|50.64171|7.95125|Friedhof Langenbach|
+F|50.64219|7.95148|Neuer Friedhof|
+F|50.64255|7.95172|Neuer Friedhof|
+F|50.64294|7.82543|Friedhof Gehlert|
+F|50.64337|7.92132|Friedhof Zinhain|
+F|50.64367|7.98128|Friedhof Stockhausen-Illfurth|
+F|50.64719|7.91240|Friedhof Unnau|
+F|50.64824|7.97851||
+F|50.65200|7.94711|Friedhof Bad Marienberg|
+F|50.65674|7.80117|Friedhof|
+F|50.65729|7.98377|Friedhof Nisterau|
+F|50.65858|7.81908|Friedhof Hachenburg|
+F|50.66027|7.88488||
+F|50.66270|7.90647||
+F|50.66404|7.84331|Jüdischer Friedhof Hachenburg|
+F|50.66506|7.91522|Friedhof Bölsberg|
+F|50.67115|7.90125|Friedhof Norken|
+F|50.67198|7.95981|Friedhof Lautzenbrücken|
+F|50.67548|7.92297|Friedhof Kirburg|
+F|50.67687|7.82797|Friedhof Nister|
+F|50.68429|7.97791|Friedhof Nisterberg|
+F|50.68534|7.80226|Klosterfriedhof|
+F|50.68837|7.81547|Friedhof Streithausen|
+F|50.69632|7.80177|Friedhof Limbach|
+F|50.69919|7.92980||
+M|50.60938|7.85925|Lichtenthäler|
+M|50.61816|7.98276|Norma|Mo-Sa 07:00-20:00
+M|50.62830|7.89093|REWE|Mo-Sa 07:00-22:00
+M|50.64309|7.94265|EDEKA|Mo-Sa 07:00-21:00
+M|50.64468|7.96556|Dorfladen Eichenstruth|
+M|50.64600|7.94430|Mini Mix|
+M|50.65112|7.95217|Reformhaus Lars Steinebach|
+M|50.65736|7.98750|L&W-fishhunter-Shop|
+M|50.65771|7.96076|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.65783|7.96760|Lidl|
+M|50.65794|7.96675|REWE:XL Hundertmark|
+M|50.65958|7.96645|ALDI Süd|Mo-Sa 08:00-20:00
+M|50.65985|7.81065|REWE|Mo-Sa 07:00-21:00; PH off
+M|50.66207|7.81900|Penny|Mo-Sa 07:00-22:00
+M|50.66262|7.81767|Lidl|Mo-Sa 07:00-21:00
+M|50.66363|7.80757|ALDI Süd|Mo-Sa 07:30-20:00
+M|50.66434|7.81514|HIT Gross|Mo-Sa 08:00-21:00
+M|50.66522|7.82935|Biohof Hachenburg|Mo-Fr 08:00-21:00
+M|50.66562|7.81256|Norma|Mo-Sa 08:00-20:00
+M|50.66810|7.80779|Netto Marken-Discount|Mo-Sa 07:00-20:00
+T|50.61701|7.88848||
+T|50.61756|7.88832||
+T|50.65018|7.95300||
+T|50.65132|7.93181||
+T|50.66171|7.82148||
+T|50.66171|7.82151||
+T|50.66197|7.82665||
+T|50.68494|7.80117||
+W|50.65659|7.81198||

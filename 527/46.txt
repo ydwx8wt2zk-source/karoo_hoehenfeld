@@ -1,0 +1,30 @@
+B|52.70329|9.24145|Bäckerei Vatter|Mo-Sa 07:00-20:00; Su 07:00-11:00
+B|52.77761|9.21348|Deicke|Mo-Sa 06:00-19:30; Su 07:30-10:30
+B|52.78523|9.37902|Pohlmann|Mo-Fr 06:00-18:00; Sa 06:00-12:30; Su 07:00-11:00
+B|52.78568|9.38305|Ledig|Mo-Fr 06:00-17:00; Sa 06:00-12:00; Su 07:30-10:30; Su 14:00-17:00
+C|52.71675|9.39140|Kleines Moor Café|
+C|52.72928|9.22983|Eiscafé Pizzeria Ferrrara|12:30-21:30
+C|52.78496|9.37918|Eis-Café Dal Cin|
+F|52.70070|9.26715|Friedhof Heemsen|
+F|52.70880|9.25343|Gedenkstätte Heemsen|
+F|52.70963|9.26513|Friedhof Heemsen|
+F|52.71052|9.39829|Friedhof Lichtenhorst|
+F|52.71083|9.23366|Friedhof Rohrsen|
+F|52.73911|9.22961|Friedhof Haßbergen|
+F|52.73962|9.32361||
+F|52.77585|9.20856||
+F|52.77588|9.20721|Friedhof Eystrup|
+F|52.78043|9.37641||
+F|52.78284|9.28338|Friedhof Hämelhausen|
+F|52.78545|9.37421|Friedhof Rethem|
+F|52.78999|9.33803||
+F|52.79896|9.28274||
+F|52.79933|9.20485|Alter Friedhof|
+M|52.70336|9.24136|Combi|Mo-Sa 08:00-20:00
+M|52.77776|9.21355|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|52.78023|9.22160|PENNY|
+M|52.78102|9.37629|Raiffeisen Centralheide e.G.|Mo-Fr 06:30-20:00; Sa 07:00-20:00; Su,PH 09:00-20:00
+M|52.78103|9.22238|Leman Feinkost|Mo-Su 06:00-22:00
+M|52.78140|9.37217|ALDI Nord|Mo-Sa 08:00-20:00
+M|52.78406|9.38080|REWE|Mo-Sa 07:00-22:00; Su off
+W|52.78142|9.22467||

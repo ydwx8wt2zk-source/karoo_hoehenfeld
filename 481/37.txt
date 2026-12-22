@@ -1,0 +1,3 @@
+C|48.10045|7.59796|heartcafé|Apr-Oct We-Su 10:00-18:00; Apr-Oct PH 09:00-18:00; Nov-Mar We-Fr 10:00-17:00; Nov-Mar Sa-Su 09:00-17:00; Nov-Mar PH 09:00-17:00
+F|48.10199|7.59717|Friedhof|
+T|48.10088|7.59807|Öffentliche Toilette|Mo-Su 09:30-22:00

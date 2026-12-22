@@ -1,0 +1,56 @@
+B|52.31226|7.66869|Remke|Mo-Fr 07:00-18:00; Sa 07:00-14:00
+B|52.31375|7.67174|Ibbenbüren's Schlemmerback|
+B|52.31456|7.78374|Bäckerei Josef Remke|Mo-Fr 06:30-19:00; Sa 06:30-16:00
+B|52.31482|7.78057|Sültemeyer-Lampe Bäckerei & Konditorei|
+B|52.31605|7.78970|Kuchenmeister|
+B|52.31673|7.78038|Justus|
+B|52.31800|7.78073||
+B|52.34873|7.69438|Bäckerei Gebr. Drees|
+B|52.34988|7.69420|Bäckerei Heukamp|
+B|52.37117|7.71896|Bäckerei Triffterer|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:00-17:00
+C|52.31231|7.66865|Remke|Mo-Fr 07:00-18:00; Sa 07:00-14:00
+C|52.31371|7.67181|Ibbenbüren's Schlemmerback|
+C|52.31438|7.77968|Eiscafe San Marco|
+C|52.31551|7.77863|Coors|Mo-Fr 06:00-18:30, Sa 06:00-13:00, Su 07:00-17:30
+C|52.31646|7.78079|Eiscafe Cristallo|
+C|52.31676|7.78017|Justus|
+C|52.35318|7.71147|Panorama Café|
+C|52.36278|7.70904|Bäckerei Remke|Mo-Fr 05:00-18:00, Sa 06:00-17:30; Su 07:00-17:30; PH off
+C|52.36712|7.71748|Justus|Mo-Fr 08:00-20:00; Sa 07:00-20:00; Su,PH off
+C|52.36956|7.71631|Bäckerei Remke|Mo-Fr 06:30-19:00; Sa 06:30-14:00; Su,PH off
+C|52.36957|7.71838|Eiscafe Venezia|
+C|52.38285|7.60250|Bäckerei Herbers|
+F|52.30814|7.65815||
+F|52.30861|7.76869|Neuer Friedhof Mettingen|
+F|52.31198|7.68288|Waldfriedhof|
+F|52.31591|7.78442||
+F|52.32314|7.63571||
+F|52.33659|7.74714|Friedhof Espel/Schlickelde|
+F|52.34747|7.69432|Steinbecker Friedhof|
+F|52.36899|7.72314||
+F|52.36912|7.71423|Kath. Friedhof Recke|
+F|52.37725|7.72273|Neuer Friedhof "Am Wall"|
+F|52.38310|7.60650|Friedhof Hopsten|
+M|52.31208|7.66860|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|52.31275|7.78284|K+K|
+M|52.31405|7.78549|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.31447|7.78413|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|52.31640|7.77874|Kuchenlädchen|
+M|52.31817|7.78078||
+M|52.31839|7.77720|Aldi|Mo-Sa 07:00-21:00; Su,PH off
+M|52.31841|7.78033|EDEKA|
+M|52.32252|7.73220|Obst Morris|
+M|52.34544|7.64922|Nah & Frisch|Mo-Fr 06:30-18:30; Sa 06:30-15:00; Su 08:00-11:00
+M|52.34725|7.76414|Niehüser|
+M|52.35005|7.69407|Edeka Göcke|
+M|52.35869|7.71298|C + C Markt|
+M|52.36602|7.71806|Aldi|Mo-Sa 07:00-20:00; Su,PH off
+M|52.36694|7.71775|EDEKA|Mo-Sa 08:00-21:00; Su,PH off
+M|52.36934|7.71605|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.36936|7.71994|Der Unverpackt Laden|Mo-Fr 09:00-18:00; Sa 09:00-13:00; Su,PH off
+M|52.37618|7.60709|Combi|Mo-Sa 08:00-20:00; Su, PH off
+M|52.37719|7.71634|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|52.37953|7.60256|Aldi|Mo-Sa 08:00-20:00; PH off
+M|52.38117|7.60162|Edeka Dohle|Mo-Sa 07:00-20:00
+T|52.34945|7.63260||
+W|52.31473|7.77956||

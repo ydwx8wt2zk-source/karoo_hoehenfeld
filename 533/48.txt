@@ -1,0 +1,48 @@
+B|53.31473|9.65118|Ratsbäckerei Latzel|Mo-Sa 06:00-12:00; Su 07:00-11:00
+B|53.31477|9.64935|Bäckerei Grimm|Mo-Fr 05:30-18:00; Sa 05:30-12:30; Su 07:00-11:00
+B|53.36614|9.71321|Bäckerei Weiss|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su,PH 07:00-11:00
+B|53.36644|9.71388|Bäckerei Dietz|Mo-Fr 06:00-18:00; Sa 06:00-17:00
+B|53.36724|9.71403|Bäckerei Cafe Johannsen|Mo-Fr 06:00-18:00; Sa 06:00-12:30; Su 08:00-18:00
+B|53.37082|9.72600|Bäckerei Schrader|Mo-Fr 05:30-17:00; Sa 07:00-12:00; Su 07:00-11:00
+C|53.31104|9.76517|Cafe Frühstücks Eck|Mo-Fr 05:30-10:00
+C|53.31470|9.64930|Cafe Bäckerei Grimm|Mo-Fr 05:30-18:00; Sa 05:30-12:30; Su 07:00-11:00
+C|53.34331|9.69098|Hofcafe Wilkenshoff|Mo-Sa off; Su 13:00-17:30
+C|53.35928|9.72464|Big Point Bar & Bistro|
+C|53.36126|9.77702|Elieses Kaffeegarten|May-Oct: Sa-Su 13:00-18:00
+C|53.36567|9.73793|Coffee Fellows|24/7
+C|53.36647|9.71402|Cafe Dietz|Mo-Fr 06:00-18:00; Sa 06:00-17:00
+C|53.36660|9.73678|Coffee Fellows|Mo-Su 06:00-00:00
+C|53.38811|9.79627|Hof Bartels Cafe|Mo-Su 09:00-18:00
+F|53.31675|9.78620||
+F|53.32074|9.73580|Bestattungswald Bötersheim|
+F|53.32224|9.75207|alter Friedhof derer von Weihe-Bötersheim|
+F|53.32356|9.64296|Friedhof Heidenau|
+F|53.35281|9.60101||
+F|53.36471|9.71443|Friedhof Hollenstedt|
+F|53.38330|9.65482|Friedhof Regesbostel|
+F|53.38358|9.60729||
+M|53.30328|9.70316|Hof Wentzien Hofladen|
+M|53.30701|9.76392|Im Einklang Naturwaren|
+M|53.30812|9.70157|Dohrener Ölmühle|Mo-Fr 09:00-17:00
+M|53.34755|9.79680|Hof Oelkers|Mo-Su 09:00-18:00
+M|53.35944|9.77558|Hof Bartels|Mo-Su 09:00-18:00
+M|53.36123|9.77718|Hökerladen|May-Oct: Sa-Su 13:00-18:00
+M|53.36234|9.70276|Multi-Food Fabrikverkauf|Th 16:00-19:00
+M|53.36561|9.73791||24/7
+M|53.36603|9.71321|Penny|Mo-Sa 07:00-22:00; Su,PH off
+M|53.36610|9.70878|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|53.36617|9.71065|EDEKA|Mo-Sa 07:00-20:00, Su,PH off
+M|53.36629|9.71492|Aldi|Mo-Sa 07:00-20:00; Su,PH off
+T|53.30815|9.61437||
+T|53.30940|9.61528||
+T|53.30945|9.61213||
+T|53.30953|9.61830||
+T|53.30967|9.61995||
+T|53.31025|9.61483||
+T|53.31141|9.61606||
+T|53.31638|9.78631||
+T|53.34291|9.65623||24/7
+T|53.34861|9.67203||24/7
+T|53.36080|9.77737||
+T|53.36572|9.73781||
+T|53.36673|9.73704||24/7

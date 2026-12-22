@@ -1,0 +1,10 @@
+B|52.93602|5.03216|Bakkerij idema|
+C|52.93091|5.02361|Theesalonnetje 't Theeater|
+C|52.96894|5.10895|Lunchroom 't Monument|
+F|52.93141|5.01079||
+M|52.90735|5.03041|SPAR express|Mo-Fr 05:00-20:00; Sa-Su 08:00-20:00
+M|52.92414|5.01779||
+M|52.92905|5.02879|AVIA Den Oever|
+M|52.93039|5.03248|DekaMarkt|Mo-Sa 08:00-20:00; Su 10:00-18:00
+T|52.92457|5.04570|Havenkantoor|
+T|52.92973|5.03288||24/7

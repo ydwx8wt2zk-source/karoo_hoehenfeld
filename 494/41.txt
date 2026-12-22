@@ -1,0 +1,141 @@
+B|49.40724|8.23963|Görtz|Mo-Fr 05:30-17:00; Sa 06:00-13:00; Su 07:30-12:00
+B|49.40822|8.24641|Schall Maudacher Bäckerei|
+B|49.42122|8.39453|Bäckerei Biewer|Tu-Fr 05:30-13:00,14:30-18:30; Sa 05:30-13:00; Su 14:00-16:00; Mo off
+B|49.42174|8.39370|Bäckerei Görtz|Mo-Fr 05:30-18:00; Sa 06:00-15:00; Su 07:30-17:00
+B|49.42274|8.39422|Bäckerei Wilhelmi|Mo-Fr 06:30-18:30; Sa 06:30-13:00; Su 08:00-11:00
+B|49.42485|8.31462|Bäckerei und Konditorei Roman Burdan|Mo-Fr 06:00-12:30,14:00-18:30; Sa 06:00-12:30
+B|49.42518|8.39540|Bäckerei Görtz|Mo-Sa 06:00-20:00
+B|49.43019|8.26347|Backhaus Richards|
+B|49.43172|8.30545||Mo-Sa 07:00-20:00
+B|49.43664|8.36695|Biewer Bäckerei|Tu, Th-Fr 06:30-12:30, 14:30-18:30; We, Sa 06:30-12:30
+B|49.43821|8.36043|Bäckerei Schall|Mo-Sa 06:00-11:30
+B|49.43846|8.35041|Bäcker Görtz|Mo-Fr 06:00-17:00; Sa 06:30-13:00; Su 07:00-12:00
+B|49.43971|8.30671|Bäckerei Schneider|
+B|49.44102|8.34483|Theurer|Mo-Sa 06:45-20:00; Su 07:00-11:00
+B|49.44378|8.35638|Bäckerei Biewer|Tu-Fr 06:00-12:30, Sa 06:00-12:30, Tu-Fr 14:30-18:30; Mo off
+B|49.44582|8.35886|Bäcker Görtz|Mo-Fr 05:30-18:00, Sa 06:30-17:00; Su 07:30-17:00
+B|49.44930|8.23757|Bäckerei - Konditorei Stefan Jülly|Mo-Fr 06:00-12:30, Sa 06:00-12:00, Su,PH 07:00-11:00
+B|49.45421|8.37958|Dorfcafe und Bäckerei Otto Schall|Mo-Sa 05:30-18:00; PH,Su 07:00-17:00
+B|49.45454|8.38102|Bäckerei Theurer|
+B|49.45592|8.37655|Richard's Backhaus|
+B|49.46193|8.25878|Bäckerei Sippel|
+B|49.46963|8.20090|Bäckerei Schall|
+B|49.47331|8.32842|Bäckerei Theurer|
+B|49.47554|8.32736|Otto Schall|Mo-Sa 05:30-19:00; Su,PH 07:00-17:00
+B|49.47592|8.32729|Bäcker Görtz|Mo-Fr 05:30-18:00; Sa 05:30-15:00; Su 07:30-13:00
+B|49.48153|8.36612||
+B|49.48209|8.26644|Bäcker Görtz|
+B|49.48210|8.29193|Schall|
+B|49.48210|8.29379|Bäcker Görtz|Mo-Fr 05:30-18:00; Sa 06:00-17:00; Su 07:30-17:00
+B|49.48285|8.30565|Theurer|
+B|49.48671|8.34949|Otto Schall|
+B|49.48905|8.36466||
+B|49.48912|8.22115|Bäcker Sippel|Mo-Sa 06:00-12:00; Fr 06:00-16:00; Su 07:30-10:30
+B|49.49083|8.37491|Richard's Backhaus|Mo-Fr 06:30-18:00; Sa 06:30-12:30; Su 08:00-11:00
+B|49.49209|8.36776||
+B|49.49308|8.37503|Bäckerei Görtz|Mo-Fr 05:00-18:00; Sa 05:30-17:00; Su 07:30-17:00
+B|49.49379|8.36018|Pfälzer Dampfnudel Manufaktur|
+B|49.49416|8.35943|Werner's Backparadies|
+C|49.40682|8.23983|Boticelli|
+C|49.41717|8.39007|Eismanufaktur zeitgEISt|Tu-Su 12:00-20:00
+C|49.41977|8.39607|Vertigo|
+C|49.42014|8.39544|Rick’s|
+C|49.42035|8.39529|Dolomiti|
+C|49.42172|8.39410|Semi's Café|Mo off; Tu-Su 12:00-23:00
+C|49.42225|8.39314|Daily’s|Mo-Sa 15:00-23:00
+C|49.42649|8.39400|C'est la vie|Mo off; Tu-Th,Su 10:00-24:00; Fr,Sa 10:00-01:00
+C|49.42927|8.31359|Bäcker Görtz|Mo-Fr 05:30-18:00; Sa 05:30-13:00; Su 07:30-12:00
+C|49.43027|8.26409||
+C|49.43061|8.26659|Lemon|
+C|49.44174|8.35290|Bistro Alte Zunft|Mo-Th 09:00-22:00; Fr,Sa 08:00-00:00; Su 08:00-22:00
+C|49.44217|8.35534|Cafebar Elisabeth|Mo-Fr 06:00-18:30; Sa 06:00-17:00; Su 08:00-17:00
+C|49.44254|8.35543|Eislover|
+C|49.44346|8.35658|Eiscafe Dolomiti|10:30-23:00
+C|49.45485|8.38127|Eiscafe Lisa|
+C|49.45745|8.29445|Museumsstübchen|Th 18:00-21:00 // "bei Veranstaltungen"
+C|49.47170|8.32647|Eiscafé Fontana Di Trevi|
+C|49.48211|8.26620|Café Eden|
+C|49.48232|8.29442|Eiscafe Da Memo|
+C|49.48260|8.29605|Il Gelato|
+C|49.48540|8.38873|Bäcker Görtz|Mo-Fr 06:30-18:00; Sa,Su,PH 08:00-17:30
+C|49.48678|8.34945||
+C|49.48774|8.37046|Bäckerei Konditorei Scheubeck|Mo-Sa 05:30-18:00; Su 06:00-18:00
+C|49.48904|8.36459|Bäckerei Café Goertz|
+C|49.48945|8.38848|Bäcker Görtz|
+C|49.49040|8.37440|Eiscafé Soligon|
+C|49.49269|8.37576|Eiscafe Venezia|
+C|49.49285|8.37625|Café Bistro Central|
+F|49.40728|8.39738|Mennoniten Friedhof|
+F|49.40893|8.24529|Friedhof|
+F|49.41184|8.39110|Friedhof Limburgerhof|
+F|49.41442|8.21670||
+F|49.41516|8.27648||
+F|49.42262|8.28741||
+F|49.42858|8.31493|Alter Friedhof|
+F|49.43206|8.30647|Neuer Friedhof Dannstadt|
+F|49.43250|8.25572||
+F|49.43268|8.27400||
+F|49.44223|8.30430|Friedhof Schauernheim|
+F|49.44457|8.36366|Neuer Friedhof|
+F|49.44504|8.36153|Jüdischer Friedhof Mutterstadt|
+F|49.45205|8.23753|Friedhof|
+F|49.45225|8.22291||
+F|49.45338|8.38398|Friedhof Maudach|
+F|49.46306|8.29142|Friedhof Fußgönheim|
+F|49.46372|8.28944|Jüdischer Friedhof Fußgönheim|
+F|49.46546|8.25729||
+F|49.47420|8.32506|Friedhof Ruchheim|
+F|49.48078|8.28553||
+F|49.48387|8.26139||
+F|49.49068|8.22201|Friedhof Erpolzheim|
+F|49.49668|8.36432|Friedhof Oggersheim|
+F|49.49884|8.21389|Friedhof Freinsheim|
+M|49.40536|8.39739|Stützel Hofladen|Tu 16:00-18:00
+M|49.40820|8.24658|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|49.40939|8.34153||Mo-Su,PH 00:00-24:00
+M|49.42207|8.39403||
+M|49.42260|8.39409|Früchte-Richter|
+M|49.42375|8.36494|E-Center Stiegler|Mo-Sa 07:00-22:00
+M|49.42388|8.36084|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|49.42510|8.39550|REWE|Mo-Sa 07:00-22:00; Su,PH off
+M|49.42629|8.39376|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|49.42983|8.26506|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|49.43201|8.30525|EDEKA Schneider|Mo-Sa 08:00-21:00; Su,PH off
+M|49.43392|8.31757|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|49.43414|8.31852|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|49.43458|8.36167||
+M|49.43991|8.30686|Metzgerei Keck|
+M|49.44122|8.34499|REWE|Mo-Sa 07:00-22:00; Su,PH off
+M|49.44388|8.35640|Weltladen|
+M|49.44688|8.36070|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|49.45122|8.37885|EDEKA|Mo-Sa 07:00-22:00; Su,PH off
+M|49.46227|8.25837|Jotis Dorflädchen|
+M|49.46767|8.28586|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|49.46876|8.20121|Lidl|Mo-Sa 08:00-21:00; Su,PH off
+M|49.46965|8.20044|HIT|Mo-Sa 08:00-21:00; Su,PH off
+M|49.47560|8.32727|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|49.48139|8.36617|EDEKA Scholz|Mo-Sa 08:00-21:00; PH off
+M|49.48223|8.26716|Postfiliale Becker|
+M|49.48273|8.30602|REWE|Mo-Sa 07:00-22:00; Su,PH off
+M|49.48469|8.28117|PENNY|Mo-Sa 07:30-20:00
+M|49.48660|8.34916|Globus|Mo-Sa 07:00-22:00; Su,PH off
+M|49.48715|8.29537|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|49.48925|8.36502|Norma|
+M|49.48983|8.38806|Kaufland|Mo-Sa 07:00-22:00
+M|49.49012|8.36284||
+M|49.49045|8.39515|ÖZ-Bereket Megamarkt|
+M|49.49072|8.35372|Lidl|Mo-Sa 07:00-21:00
+M|49.49202|8.37797|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.49234|8.38293|REWE To Go|
+M|49.49378|8.35975|Nahkauf|Mo-Fr 08:00-20:00; Sa 08:00-16:00
+T|49.40954|8.34149||
+T|49.41144|8.33990||
+T|49.41338|8.21194||
+T|49.42308|8.32849||
+T|49.43174|8.30531||
+T|49.44274|8.35589||24/7
+T|49.45839|8.37978||
+T|49.46335|8.29219||
+T|49.48062|8.28532||
+T|49.48618|8.37907||
+T|49.49285|8.37539||24/7

@@ -1,0 +1,42 @@
+B|53.21338|6.27558|Bakkerij Hamersma|Mo-Fr 08:00-18:00; Sa 08:00-16:00
+B|53.21950|6.33997|Brood bij de buren|
+B|53.26409|6.30507|Bakkerij Jager|
+B|53.28648|6.32329|Bakkerij Smit|
+C|53.21661|6.28785|Grand Eetcafé de Klap|
+C|53.21961|6.30923|Rustpunt de Groene Oase|
+C|53.22125|6.31643|Het Haventje|
+C|53.23742|6.28605|Rustpunt Westerzand|
+C|53.23839|6.21034|Café De Alde Smidse|
+C|53.24568|6.31279|Koffie en Theetuin De Woldhoeve|Apr-Sep: Mo-We 13:00-17:00; Th-Su 10:00-17:00
+C|53.25428|6.39846|Kade Z|
+C|53.25949|6.29357|Rustpunt Elisa Hoeve|
+C|53.29144|6.31254|Rustpunt Kommerzijl|
+C|53.29603|6.23283|Rustpunt Túnwille|
+F|53.20965|6.27365||
+F|53.20975|6.27976||
+F|53.20981|6.27872||
+F|53.22034|6.30885||
+F|53.22118|6.35133|Begraafplaats Niekerk|
+F|53.22589|6.35298|Kerkhof Luidgerkerk|
+F|53.23666|6.26099||
+F|53.24122|6.20046||
+F|53.26257|6.31239|Joodse Begraafplaats|
+F|53.26259|6.31246|Algemene Begraafplaats|
+F|53.26260|6.31385||
+F|53.26471|6.39379||
+F|53.26503|6.33359||
+F|53.26761|6.25710||
+F|53.27356|6.22972||
+F|53.27509|6.22518||
+F|53.28348|6.32520||
+F|53.28565|6.32453||
+F|53.29016|6.36662||
+F|53.29189|6.37375||
+F|53.29764|6.39101||
+M|53.21305|6.27414|Poiesz|Mo,Tu,We,Th,Fr,Sa 08:00-21:00; Su 12:00-18:00
+M|53.21378|6.27668|ALDI|Mo-Sa 08:00-20:00; Su 12:00-18:00
+M|53.21391|6.28390||Mo-Th 07:00-19:00; Fr 07:00-20:00; Sa 08:00-19:00; Su 09:00-19:00
+M|53.22621|6.35413|PLUS Vandaag Bellinga|Mo-Sa 08:00-20:00
+M|53.26324|6.30775|Jumbo|Mo,Tu,We,Th,Sa 08:00-20:00; Fr 08:00-21:00; Su 12:00-18:00
+T|53.20976|6.26410||
+W|53.21341|6.27672|Watertappunt OV Hub Grootegast|24/7

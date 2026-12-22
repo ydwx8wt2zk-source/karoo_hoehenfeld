@@ -1,0 +1,66 @@
+B|51.80511|4.02933|Bleumink|
+B|51.83122|4.14590|Klok Brood en banket|
+B|51.83157|4.14659|Délifrance|
+B|51.83177|4.14640|MultiVlaai|
+B|51.83334|4.14521|Meesterbakker Voskamp|
+B|51.83346|4.13100|Meesterbakker Voskamp|
+B|51.84215|4.15249|Bakker Breggen|
+B|51.87458|4.07352|Manintveld|
+B|51.87473|4.06959|Meesterbakker Voskamp|
+B|51.89328|4.16286|Meesterbakker Voskamp|Mo-Fr 08:30-17:30; Sa 08:00-16:00
+B|51.89962|4.15415|Van Der Bregge|
+B|51.89995|4.15379|Bakker Breggen|
+C|51.80319|4.01135|Theetuin Keizershof|Mo-Fr 13:00-17:00; Tu off; Sa 10:00-17:00
+C|51.82972|4.19328|Ververs|
+C|51.83200|4.14679|Freddy's IJssalon|
+C|51.83271|4.16556|Cafe Sirius|
+C|51.83863|4.13425|De IJswinckel|Mo-Su 12:00-22:00
+C|51.83910|4.09677|Rustpunt Zicht op Nieuw-Hellevoet|
+C|51.87285|4.10181|Rustpunt De IJsboerin|
+C|51.87391|4.06192|Tjallinks Snackcorner|
+C|51.87401|4.06231|Heeren van Rockanje|
+C|51.87456|4.06975|De IJssalon|Mo-Fr 14:00-20:00; Sa-Su 12:00-20:00
+C|51.87459|4.06279|Cafetaria Rockanje "Guilty Pleasures"|
+F|51.80121|4.01953|Nieuwe Begraafplaats|
+F|51.80303|4.02444|Oude Begraafplaats|
+F|51.82642|4.19220||
+F|51.83682|4.13289||
+F|51.83985|4.12539||
+F|51.84937|4.14196|begraafplaats Stoofweg|
+F|51.87051|4.05849||
+F|51.87428|4.06719|Maria Rust|
+F|51.87950|4.18024||
+F|51.88650|4.16368|Nieuwe Algemene Begraafplaats Brielle|
+F|51.89644|4.15309||
+F|51.89828|4.15896|Oude Algemene Begraafplaats Brielle|
+M|51.80342|4.01143|Landwinkel Keizer|Mo 13:00-17:30; Tu 09:00-16:30; We-Fr 08:30-17:30; Sa 08:00-16:30
+M|51.80606|4.02553|PLUS|Mo-Sa 08:00-20:00
+M|51.82250|4.12384|Mini Market Cape Helius|Mo-Su 08:00-21:00
+M|51.82585|4.15219|ALDI|Mo-Fr 08:00-20:00; Sa 08:00-18:00; Sa 12:00-17:00
+M|51.82926|4.19027|Albert Heijn Heenvliet|Mo-Fr 09:00-16:00; PH off
+M|51.83036|4.14460|Albert Heijn|Mo-Sa 08:00-22:00; Su 09:00-21:00
+M|51.83098|4.14503|Unique supermarkt|Mo-Th 08:00-20:00; Fr 08:00-21:00, Sa-Su 09:00-20:00
+M|51.83156|4.14736|Lidl|Mo-Th 08:00-21:00; Fr,Sa 07:00-21:00; Su 08:00-21:00
+M|51.83298|4.16554|Boon's Markt|Mo-Sa 08:00-20:00; Su off
+M|51.83327|4.13104|Rizik Supermarkt|
+M|51.83340|4.13083|Albert Heijn|Mo-Su 08:00-21:00
+M|51.83445|4.14462|Jumbo|Mo-Sa 08:00-22:00; Su 08:00-21:00
+M|51.83573|4.13224|Chata Polska|
+M|51.83663|4.13219|Lidl|Mo-Sa 07:00-21:00; Su 08:00-21:00
+M|51.83825|4.13252|PLUS|
+M|51.84141|4.17027|OK Shop|Mo-Fr 05:00-24:00; Sa-Su 07:00-24:00
+M|51.84247|4.15254|Jumbo|Mo-Sa 08:00-21:00; Su 09:00-20:00
+M|51.86981|4.18118|Argos Shop|
+M|51.87108|4.18168|OK Shop|Mo-Sa 06:00-21:00; Su 07:00-21:00
+M|51.87426|4.06931|PLUS|
+M|51.88309|4.05355||
+M|51.89309|4.16269|PLUS John Bos|Mo-Sa 08:00-20:00; Su 10:00-18:00
+M|51.89399|4.18349|Landwinkel Klok|Tu-Fr 09:00-17:30; Sa 09:00-16:00
+M|51.89659|4.15894||Mo-Fr 06:00-22:30; Sa 08:00-22:30; Su 09:00-22:30
+M|51.89970|4.15403|Lidl|Mo-Fr 07:00-21:00; Sa 07:00-20:00; Su 10:00-18:00
+T|51.82224|4.13232||
+T|51.84264|4.07545||
+T|51.88257|4.05339||
+T|51.88287|4.05498||
+T|51.89917|4.16856||
+W|51.82982|4.14528||

@@ -1,0 +1,50 @@
+B|52.00467|6.23594|Leo Ebbers|
+B|52.00616|6.34906|Bakkerij Heyerman|
+B|52.00690|6.34790|Bakkerij Scholten|Mo-Th 08:30-18:00; Fr 07:30-20:00; Sa 08:00-16:00
+B|52.02654|6.29611|Bakkerij Sloot|Mo 09:00-18:00; Tu,Th,Fr 08:30-18:00; We 08:30-13:00; Sa 08:30-16:00
+B|52.05062|6.31053|Bakkerij Hengelo|Mo-Fr 08:00-16:00; Sa 08:00-15:00; Su off
+B|52.05091|6.31033|Bakkerij Heyerman|Mo,Tu 08:00-14:00; We 08:00-18:00; Th,Fr 08:00-14:00; Sa 08:00-16:00
+B|52.09077|6.25523|Bakkerij Besselink|
+C|52.00357|6.26565|Wapen van Heeckeren|
+C|52.00363|6.28516|Eetcafé De Tol|
+C|52.00810|6.35059|De Smulhoek|
+C|52.01332|6.24155|Rustpunt Uitspanning de Klevenhorst|
+C|52.02196|6.29698|Rustpunt Eco boerderij De Foundation|
+C|52.02199|6.29368|Thee- en Koffietuin Um d'n Olden Smid|May-Sep
+C|52.02683|6.21829|IJsboerderij de Steenoven|Mo-Fr 09:00-17:00
+C|52.02684|6.21831|Rustpunt IJsboerderij De Steenoven|
+C|52.03114|6.29412|Coens Tapperij|Mo-Fr 15:30-18:00+; Su 16:00-18:00+
+C|52.03655|6.24734|Rustpunt Recreatie- en zorgboerderij De Bult|
+C|52.04576|6.20112|BloemenBarista|
+C|52.05179|6.30895|Rustpunt Shop Melange|
+C|52.05451|6.21499|Rustpunt de Kruisbrink|
+C|52.06108|6.38091|Uutbloashuuske Varssel|
+C|52.07058|6.29597|Bij de Oude Deel|Sa,Su 10:00-17:00
+C|52.07305|6.27140|Rustpunt Warnstee|
+C|52.07702|6.35462|Helderboom's Theehuis|
+C|52.08154|6.35697|Rustpunt 't Luiwerk|
+C|52.08189|6.33753|Rustpunt biologische boerderij Nijenhuis|
+C|52.09238|6.25556|Grand Café Bij Ludger|
+C|52.09557|6.27178|De Rietberg|
+F|52.00214|6.24331||
+F|52.01009|6.34909|Dennelust|
+F|52.02964|6.29221||
+F|52.04332|6.31077||
+F|52.04908|6.31509||
+F|52.07911|6.22562||
+F|52.08750|6.26494||
+F|52.09358|6.25467|Begraafplaats Willibrorduskerk|
+M|52.00567|6.23423|SPAR|Mo-Sa 08:00-20:00; Su 09:00-18:00
+M|52.00618|6.35335|PLUS|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00; Su 09:00-18:00
+M|52.00678|6.34953|ALDI|
+M|52.00721|6.34708|Jumbo|
+M|52.04062|6.30567||Mo-Fr 06:00-22:00; Sa 07:00-22:00; Su 08:00-22:00
+M|52.04805|6.30938|ALDI|Mo-Fr 08:00-20:00; Sa 08:00-18:00
+M|52.05343|6.30843|Albert Heijn|Mo-Fr 08:00-21:00; Sa 08:00-20:00; Su 10:00-17:00
+M|52.05384|6.30623|PLUS|Mo-We,Sa 08:00-20:00; Th,Fr 08:00-21:00; Su 10:00-17:00
+M|52.05441|6.31951|Troefmarkt van de Mondt|
+T|52.06145|6.37786||
+T|52.06185|6.37685||
+T|52.09984|6.20012||
+W|52.00655|6.34960||
+W|52.05257|6.30873||

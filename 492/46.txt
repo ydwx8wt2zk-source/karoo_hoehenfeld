@@ -1,0 +1,93 @@
+B|49.20616|9.20256|Frick|Mo-Sa 07:00-19:00; Su 08:00-11:00
+B|49.20964|9.20193|Eibauer|
+B|49.20988|9.20327|Bäckerei Kolb|Mo,Tu,Th,Fr 07:00-12:30,14:30-18:00; Sa 07:00-12:00
+B|49.21003|9.30078|reise´beck|
+B|49.21058|9.25002|Skala|
+B|49.21113|9.25399|Härdtner|
+B|49.21142|9.24989|Denzer|
+B|49.21185|9.23665|Bäckerei Härdtner|
+B|49.22620|9.38147|Bäckerei Discher|
+B|49.22846|9.21080|La Ville - Bäcker Café Bistro Hirth|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su 08:00-12:00
+B|49.23597|9.32611|Backstube Hermann Härdtner|Mo-Fr 06:00-18:30; Sa 06:00-17:00; Su 08:00-17:00
+B|49.23705|9.32969|Reisebeck|
+B|49.23711|9.33856|Bäckerei Denzer|
+B|49.23797|9.33763|Bäckerei Förch|
+B|49.23847|9.33218||
+B|49.23883|9.24968|backstUEble|
+B|49.23910|9.36151|Bäckerkischde|Mo-Fr 06:30-18:00; Su 07:30-11:00; Sa 06:30-12:30
+B|49.23989|9.25709|Bäckerei Denzer|
+B|49.24704|9.30803|Reisebeck|Mo-Fr 05:30-18:00; Sa 05:19-12:00
+B|49.26183|9.30058|Reisebeck|
+B|49.26416|9.20410|Hirth|
+B|49.26617|9.22414|Bäckerei Hirth|Mo-Fr 06:00-12:30; Sa 06:00-12:00; Su 08:00-10:00
+B|49.26617|9.22556||
+B|49.28079|9.25632|Hopfhauer|Mo 06:00-12:00; Tu-Fr 06:00-12:30,14:30-18:00; Sa 06:00-12:00
+B|49.29147|9.28035||
+B|49.29174|9.27086|Denzer|Mo,We 06:00-12:30; Tu, Th, Fr 06:00-18:00; Sa 06:00-12:00; Su 08:00-11:00
+C|49.21042|9.25005|Baklavaci Mehmet Usta|
+C|49.21303|9.24465|Cafe Charisma|
+C|49.21354|9.24434|Bistro Plattenwald|
+C|49.21670|9.22164|tildas.cafe|Mo 07:00-18:00, We-Fr 07:00-18:00, Sa 07:00-14:00, Su 08:00-17:00
+C|49.21985|9.22935|Milch und Eis Automat|24/7
+C|49.22181|9.21544|Frühstückseckle|Tu-Sa 08:00-12:00; Su 09:00-13:00
+C|49.22516|9.21730|Marijas Schlosspark Café|Su-Tu 08:30-18:00;We-Fr 08:30-13:00;Sa off
+C|49.23611|9.32948|Café Helmbundhöhe|
+C|49.23683|9.33047|Eiscafé Italia EISMANUFAKTUR Neuenstadt|Mo-Su 10:00-21:00
+C|49.23994|9.25731|Bistro Eiscafe Miami|
+F|49.20015|9.24695|Friedhof am Wald|
+F|49.20853|9.30357|Friedhof Dahenfeld|
+F|49.20882|9.20591||
+F|49.21549|9.24724|KZ-Friedhof Kochendorf|
+F|49.21573|9.35375|Friedhof Cleversulzbach|
+F|49.22039|9.21182|Jüdischer Friedhof Kochendorf|
+F|49.22138|9.21428|Alter Friedhof|
+F|49.22537|9.37913||
+F|49.22721|9.22797|Bergfriedhof Bad Friedrichshall|
+F|49.23550|9.33137|Friedhof Neuenstadt am Kocher|
+F|49.24058|9.25972|Alter Friedhof|
+F|49.24298|9.27297|Friedhof Oedheim|
+F|49.24316|9.22577|Friedhof Bad Friedrichshall-Hagenbach|
+F|49.24390|9.36827|Friedhof Gochsen|
+F|49.24466|9.33570||
+F|49.24503|9.31319|Friedhof Kochertürn|
+F|49.24538|9.24155|Jüdischer Friedhof Oedheim|
+F|49.24778|9.28891|Friedhof Degmarn|
+F|49.26109|9.29807|Friedhof Stein am Kocher|
+F|49.26261|9.20348|Friedhof Obergriesheim|
+F|49.26985|9.22322|Friedhof Untergriesheim|
+F|49.28130|9.21773|Friedhof Höchstberg|
+F|49.28423|9.25669|Friedhof Herbolzheim|
+F|49.28930|9.27278|Friedhof Neudenau|
+F|49.29382|9.27706|Jüdischer Friedhof Neudenau|
+F|49.29640|9.20089|Friedhof Tiefenbach|
+F|49.29739|9.33002|Friedhof Züttlingen|
+M|49.20380|9.23136|Lidl|Mo-Sa 07:00-22:00
+M|49.20607|9.20244|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.21016|9.30074|Tante-M|05:00-23:00
+M|49.21108|9.25365|Dessa Supermarkt|Mo-Sa 09:00-20:00
+M|49.21158|9.25013|Mix Markt|Mo-Sa 08:00-20:00
+M|49.21281|9.24423|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|49.21441|9.21460|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.21854|9.22955|Hofladen Seidel|
+M|49.21982|9.24097|Heklers Gemüselädle|
+M|49.22462|9.38133|Um's Eck Kauftreff|
+M|49.22696|9.38206|Getränke Wörbach|
+M|49.22962|9.21559|Demirtürk|
+M|49.23043|9.21130|Kaufland|Mo-Sa 07:00-22:00
+M|49.23095|9.21188|Lidl|Mo-Sa 07:00-22:00
+M|49.23166|9.20048|Cafe + Shop "Am Bahnhof"|Mo-Fr 05:00-19:00; Sa-Su,PH 08:00-19:00
+M|49.23527|9.32707|Lidl|Mo-Sa 07:00-21:00
+M|49.23813|9.33752|PENNY|Mo-Sa 07:30-21:00
+M|49.23819|9.32980|Aldi Süd|Mo-Sa 07:30-20:00
+M|49.23862|9.24943|EDEKA Ueltzhöfer|Mo-Sa 07:00-21:00
+M|49.23870|9.33239|Edeka|Mo-Sa 07:00-21:00
+M|49.24109|9.36431|Tante-M|Mo-Su 05:00-23:00
+M|49.24547|9.24503|Penny|
+M|49.25614|9.29965|Norma|Mo-Sa 07:00-20:00
+M|49.26418|9.20394|Tante-M|05:00-23:00
+M|49.29127|9.28045|Netto Marken-Discount|Mo-Sa 07:00-21:00
+T|49.20004|9.24813||
+T|49.23673|9.33043||
+T|49.28160|9.21881||
+T|49.29200|9.27099||
+W|49.22717|9.22665||

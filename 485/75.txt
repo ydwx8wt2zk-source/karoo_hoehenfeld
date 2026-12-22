@@ -1,0 +1,27 @@
+B|48.50093|15.16795|Richter glutenfreie Produktions-GmbH|
+B|48.53868|15.18919|Bäckerei Heindl|
+B|48.54760|15.08675|Bäckerei Manfred Faltin|Mo-Fr 05:30-18:30; Sa 05:30-18:00
+C|48.52148|15.07904|Bäckerei, Cafe Faltin Manfred|Mo-Th 06:30-13:30; Fr 06:30-18:00; Sa 06:30-12:00
+F|48.50018|15.16581||
+F|48.52147|15.08537|Friedhof Rappottenstein|
+F|48.53840|15.05075||
+F|48.54263|15.18443|Friedhof Großgöttfritz|
+F|48.54811|15.08677||
+F|48.55821|15.03649||
+F|48.58826|15.09775||
+F|48.59733|15.06728||
+F|48.59975|15.16606|Propsteifriedhof|
+M|48.50066|15.16560|Spar Markt Heiderer|
+M|48.52056|15.07103|Lagerhaus Markt|
+M|48.52116|15.08502|Dorfladen|Mo-Su 08:00-20:00
+M|48.52174|15.07932|Nah & Frisch|
+M|48.52797|15.09722|Biohof Holzinger|
+M|48.53827|15.18958|Nah & Frisch Wagner|Mo-Fr 06:00-12:00, Mo-Fr 15:00-18:00, Sa 06:00-12:00
+M|48.53855|15.05143|Kaufhaus Getrude Schenk|
+M|48.53921|15.05241|Kaufhaus Prichenfried|
+M|48.59991|15.18871|Hofer|Mo-Fr 08:00-19:00; Sa 08:00-18:00
+T|48.52128|15.08004|WC im Gemeindehaus|
+T|48.53089|15.12596||
+T|48.59764|15.16833||
+W|48.52167|15.07878||
+W|48.53854|15.18976||

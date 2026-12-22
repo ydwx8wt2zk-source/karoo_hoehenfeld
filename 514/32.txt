@@ -1,0 +1,94 @@
+B|51.41381|6.59335|Büsch|Mo-Sa 07:00-20:00; PH,Su 07:00-12:00
+B|51.41469|6.49944|Hoenen, Bäckerei und Mühlencafé|Mo-Sa 07:00-20:00
+B|51.41632|6.59398|Bäckerei Hoenen|Mo-Fr 06:00-18:30; Sa 06:00-17:00; Su 08:00-17:00
+B|51.41900|6.59524|Von Nöthen|Mo-Fr 06:00-13:00,15:00-18:00;Sa 06:00-13:00;Su 08:00-11:00
+B|51.43386|6.42834|Bauerncafe Beyen|Tu-Fr 09:00-18:00; Sa,Su 08:30-17:00; Mo off
+B|51.43851|6.53135|Bäckerei Hoenen|Mo-Fr 05:30-18:30; Sa 05:30-14:00; Su 08:00-16:00
+B|51.43857|6.53225|Landbäckerei Nöthen|Su 08:00-11:00
+B|51.44160|6.55485|Benter|Mo-Fr 06:00-18:30; Sa 07:00-14:00; PH,Su 07:00-16:00
+B|51.44708|6.57198|Bäckerei Hoenen|Mo-Fr 05:30-18:30; Sa 05:30-14:00; Su 08:00-16:00
+B|51.44984|6.57836|Büsch|Mo-Sa 06:00-21:00, Su 07:30 -11:00
+B|51.45156|6.57842|Sonderkamp|
+B|51.45390|6.58101|Feinbäckerei Nacke|
+B|51.46111|6.57494|Schomaker|Mo-Sa 07:00-18:00; Su 08:00-18:00
+B|51.46492|6.47245||
+B|51.46661|6.52221|Nöthen Landbäckerei|
+B|51.46664|6.47021|Bio-Bäckerei Schomaker|Mo-Fr 07:00-18:30; Sa 07:00-18:00; Su 08:00-18:00
+B|51.46709|6.47416|Bäckerei Hoenen|Mo-Fr 06:00-19:00, Sa 06:00-17:00, Su 08:00-12:00
+B|51.48380|6.54774|Landbäckerei Berns|Mo-Sa 06:00-17:00; Su 07:30-17:00
+B|51.49246|6.52049|Bäckerei Hoenen|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 08:00-17:00
+B|51.49346|6.42943|Bäckerei & Konditorei Tebart|
+B|51.49414|6.55588|Hosselmann|
+B|51.49996|6.54996|Schollin|
+C|51.41393|6.59450|La Casa del Gelato|Mo 12:00-20:00; Tu-Su 11:00-20:00
+C|51.43383|6.42835|Bauerncafe Beyen|Tu-Fr 09:00-18:00; Sa,Su 08:30-17:00; Mo off
+C|51.43675|6.53196|Jugendliche Cafe Vluyn|
+C|51.43714|6.53122|Eiscafe Leonardo|
+C|51.43764|6.53083|Nöthen|Mo-Fr 08:00-18:00; Sa 08:00-13:00
+C|51.43829|6.41650|Kleine Eiszeit|Mo-Sa 13:00-19:00; Su 12:00-19:00
+C|51.43829|6.53187|Kulturhalle Neukirchen-Vluyn - KuKa|
+C|51.43920|6.41607|Mühlen Cafe - Bäckerei Hoenen|Su 08:00-17:00; Mo-Fr 06:00-18:00; Sa 06:00-16:00
+C|51.44182|6.41588|Büsch|Mo-Sa 06:00-21:00; Su,PH 07:30-11:00
+C|51.45008|6.58003|San Marco|
+C|51.45019|6.57686|Coffee by Marie|Tu-Sa 15:00-22:00
+C|51.49029|6.55032|KALISTO Café|
+C|51.49356|6.42948|Eiscafé Lido to go|
+F|51.41030|6.49927|Friedhof Tönisberg|
+F|51.42062|6.59717|Friedhof Kapellen|
+F|51.42157|6.44240||
+F|51.43796|6.41308||
+F|51.43814|6.41387||
+F|51.43837|6.41478||
+F|51.43928|6.52555|Friedhof Vluyn|
+F|51.43995|6.57799||
+F|51.44291|6.48172|Friedhof Schaephuysen|
+F|51.44366|6.51245||
+F|51.45427|6.57756|Dorffriedhof Neukirchen|
+F|51.45714|6.47580|Zentralfriedhof|
+F|51.46696|6.53361|Friedhof Rayen|
+F|51.46824|6.46642|Friedhof Burgweg|
+F|51.48493|6.51558|Friedhof Mariä Himmelfahrt Eyll|
+F|51.49000|6.41925|Friedhof Sevelen (Nieukerker Straße)|
+F|51.49325|6.43302|Friedhof Sevelen (Rheurdter Straße)|
+F|51.49604|6.50268|Waldfriedhof Dachsberg|
+M|51.41311|6.59439|Netto Marken-Discount|Mo-Sa 07:00-22:00; PH off
+M|51.41358|6.59317|Edeka|Mo-Sa 07:00-20:00
+M|51.41459|6.49967|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.41634|6.59379|Aldi Süd|Mo-Sa 08:00-20:00
+M|51.43503|6.42472|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su off
+M|51.43793|6.53581|Aldi Süd|Mo-Sa 08:00-20:00
+M|51.43824|6.52782|Edeka|Mo-Sa 07:00-20:00
+M|51.43832|6.53671|Lidl|Mo-Sa 08:00-22:00
+M|51.43834|6.53343|Kodi|Mo-Fr 09:00-18:00; Sa 09:00-15:00
+M|51.43919|6.56916|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.44148|6.41592|Edeka Kox|Mo-Fr 08:00-20:00; Sa 07:00-20:00
+M|51.44714|6.57182|PENNY|Mo-Sa 07:00-22:00
+M|51.44958|6.57816|Edeka|Mo-Sa 08:00-20:00
+M|51.45319|6.58124|Aldi Süd|Mo-Sa 08:00-20:00
+M|51.46736|6.47421|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.48949|6.58931|Bioladen XXL|Mo-Fr 09:00-18:30; Sa 08:30-13:00
+M|51.49046|6.44138|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|51.49056|6.44023|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|51.49275|6.52026|ALDI Süd|Mo-Sa 08:00-20:00
+M|51.49426|6.55611|REWE Dortmund|Mo-Sa 07:00-21:30
+M|51.49732|6.42101||
+M|51.49936|6.55999|Netto Marken-Discount|Mo-Sa 07:00-21:30; Su off
+M|51.49951|6.52463|Edeka|Mo-Sa 07:00-22:00; PH,Su off
+M|51.49982|6.54908|Kaufland|Mo-Sa 07:00-22:00
+T|51.42315|6.50111||
+T|51.42430|6.49868||
+T|51.44223|6.56501||
+T|51.46003|6.57094||
+T|51.46665|6.53333||
+T|51.47029|6.58734||
+T|51.47525|6.58688||
+T|51.48498|6.46250||
+T|51.49189|6.51554||
+T|51.49620|6.53776|Toilette am Pappelseepark|Apr-Sep: 08:00-18:00; Oct-Mar: 09:00-16:00
+T|51.49837|6.50181||
+T|51.49893|6.43894|Toiletten|
+T|51.49944|6.55000||Mo-Sa 07:00-22:00
+W|51.43784|6.53108||
+W|51.44221|6.56503||
+W|51.44989|6.57592||
+W|51.46492|6.53433||

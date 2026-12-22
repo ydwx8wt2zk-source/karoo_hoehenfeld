@@ -1,0 +1,131 @@
+B|52.11583|5.40547|Vive la Vie|Tu-Fr 09:00-17:00
+B|52.12855|5.42751|MultiVlaai|Mo-Fr 08:30-17:30; Sa 08:30-17:00
+B|52.12899|5.42789|Bakkerij Niessen|Mo-Fr 07:00-18:00, Sa 07:00-17:00
+B|52.13018|5.42770|Versbakkerij Leusden|Mo-Th 07:00-18:00; Fr 07:00-21:00; Sa 07:00-17:00
+B|52.13784|5.58870|Koot|
+B|52.13821|5.58641|Echte Bakker van der Veer|Tu-Fr 08:00-17:30, Sa 07:00-16:30
+B|52.13874|5.58648|Bakkerij E. de Vries|
+B|52.13904|5.58421|Turkse bakkerij|
+B|52.14022|5.58480|Bakker Bart|
+B|52.14097|5.58810|Van Voorthuizen|
+B|52.15222|5.40596|Tunc Bakkerij|
+B|52.15223|5.40614|De Bakkende Bakkers Groenendijk|
+B|52.15293|5.43265|Van de Kletersteeg|
+B|52.16672|5.40863|Bakhuus Amersfoort|
+B|52.16762|5.40404|Bakkerij Kismet|
+B|52.17568|5.45621|Bakkerij Toebast|Mo-Fr 08:30-18:00; Sa 08:30-17:00
+B|52.19374|5.43132|Proof Bakery|Tu-Sa 08:00-16:00; Su 08:00-14:00
+B|52.19441|5.43064|Huzur Turkse bakkerij|Mo-Sa 11:00-21:00; Su 13:00-21:00
+B|52.19583|5.43067|Schreuder|Mo-Fr 08:00-18:00; Sa 08:00-17:00; Su off
+C|52.10496|5.50104|Rustpunt Boerderij Veldhoef|
+C|52.10601|5.43555|Theehuis Mon-Chouette|Mar-Oct Mo-Su 10:00-18:00; Nov-Feb Mo, We-Su 11:00-17:00
+C|52.11666|5.59546|Rustpunt Jowis zolder|
+C|52.12189|5.52647|RustPunt Nieuwerwets en Ouderwets Hooiberg|sunrise-sunset
+C|52.12210|5.57528|Theehuis|
+C|52.12477|5.47942|Theehuis Hoeve Groot Zandbrink|
+C|52.13029|5.42819|Delizia Dolce|"gesloten"
+C|52.13044|5.40338|Hoeve Ruitenbeek|Mo-Sa 09:00-17:00
+C|52.13051|5.42853|'t Erf|Tu-Sa 10:00-17:00
+C|52.13469|5.49601|Dame Bl'ans|Apr-Sep Th-Su 14:00-20:00
+C|52.13666|5.40884|Theetuin Heyligenberg|We-Su 12:00-18:00
+C|52.13725|5.42785|Jobs Koffiekamer|Mo-Th 08:30-17:00; Fr 08:30-21:00; Sa 08:30-17:00
+C|52.13733|5.42837|Fyn Ys|Mo-Su 12:00-20:00
+C|52.14057|5.58970|Mc Levi's|
+C|52.14174|5.52799|Rustpunt 't Oud Erf|
+C|52.14449|5.40618|RustPunt De Spindelaar|Mo-Fr 10:00-18:00; Sa 10:00-17:00
+C|52.14612|5.40509|De IJsmakerij|Mar-Oct
+C|52.14736|5.53177|Rustpunt het Paradijs|
+C|52.15029|5.47250|Schenkerij Eemelaar|
+C|52.15405|5.45248|Pluktuin en theehuis|May-Sep Th-Sa 10:30-17:00
+C|52.15889|5.50249|Rustpunt de witte boerderij achter de molen|
+C|52.15959|5.41232|Amarena|
+C|52.16162|5.40060|Café Poseidon|Mo-Sa 13:00-01:00, Su 15:00-23:59
+C|52.16291|5.42430|Starbucks|Mo-Su 09:00-20:00
+C|52.16537|5.50395|Rustpunt d'ouwe Schuur|
+C|52.17915|5.57105|IJsboerderij De Oude Deel|
+C|52.19228|5.43251|Het Koffie KV|We-Sa 08:00-16:00; Su 09:00-16:00; Mo-Tu off
+C|52.19424|5.43076|FYN YS|
+C|52.19543|5.43076|Bagels & Beans|Mo-Fr 08:00-17:00,Sa-Su 10:00-17:00
+C|52.19636|5.42907|Uit 't Hart|Mo-Fr 09:00-16:00
+F|52.11372|5.51157||
+F|52.13275|5.42887|Rooms-katholiek Kerkhof Sint Jozef Parochie|
+F|52.13558|5.57093|De Plantage|
+F|52.13586|5.56749|De Plantage|
+F|52.13786|5.49602|RK Begraafplaats Sint-Jozefkerk|
+F|52.14089|5.57888|Algemene Begraafplaats|
+F|52.14094|5.57809|Joodse Begraafplaats|
+F|52.14765|5.45241|Vilders Kerkhof|
+F|52.16872|5.52945|Begraafplaats Westerveld|
+F|52.17790|5.45193|Algemene Begraafplaats Hoevelaken|
+F|52.18741|5.43388||
+F|52.18800|5.45572|Dierenbegraafplaats Klaverweiden|
+F|52.19818|5.47119|Begraafplaats Nijkerkerveen|
+M|52.11842|5.40911|Dirk|Mo-We,Sa 08:00-20:00; Th-Fr 08:00-21:00; Su 10:00-19:00
+M|52.12748|5.58722|Jumbo Barneveld Buru|
+M|52.12841|5.42788|Jumbo Pickup Point|
+M|52.12875|5.42773|Jumbo|Mo-Sa 08:00-21:00; Su 12:00-18:00
+M|52.12911|5.42658|PLUS|Mo-Sa 08:00-21:00;Su 10:00-19:00
+M|52.12987|5.42663|Happy Supermarkt|Mo-Th 08:00-18:00; Fr 08:00-19:00; Sa 08:00-18:00
+M|52.13070|5.42845|Lekkerman|Mo 12:00-18:00; Tu-Sa 09:00-18:00
+M|52.13075|5.42834|Albert Heijn|Mo-Sa 08:00-22:00; Su 09:00-21:00
+M|52.13537|5.49368|SPAR|Mo-Fr 07:30-19:00; Sa 07:30-18:00; Su 11:00-16:00
+M|52.13571|5.58683|ALDI|Mo-Fr 08:00-20:00; Sa 08:00-18:00
+M|52.13660|5.58036|Jumbo|
+M|52.13706|5.42906|Lidl|Mo-Sa 08:00-21:00; Su 10:00-19:00
+M|52.13748|5.42787|Jumbo|Mo-Th 08:00-21:00; Fr-Sa 07:00-21:00; Su 09:00-20:00
+M|52.13755|5.56929|Lidl|Mo,Tu 07:30-21:00; We 09:00-21:00; Th-Sa 07:30-21:00
+M|52.13765|5.58695|PLUS|
+M|52.13767|5.58989|Albert Heijn|Mo-We 08:00-20:00; Th,Fr 08:00-21:00; Sa 08:00-20:00
+M|52.13853|5.57288|Serhad & van der Zee supermarkt|
+M|52.14010|5.59346|Shell Shop|Mo-Fr 07:00-20:00; Sa 08:00-20:00; Su 10:00-18:00
+M|52.14161|5.58252|Ekoplaza|
+M|52.14190|5.58303|Jumbo|
+M|52.14201|5.58356|Kip & Zo poelier|
+M|52.14345|5.57707|Route 106|Mo-Fr 07:00-19:00; Sa 08:00-17:00
+M|52.15044|5.56809|Effe Lekker|
+M|52.15163|5.40555|Albert Heijn|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00
+M|52.15223|5.40632|Deniz Supermarkt|
+M|52.15224|5.40537|Nettorama|
+M|52.15226|5.40709|Defne|
+M|52.15691|5.41343|Hoogvliet|Mo-Sa 08:00-20:00; Su 10:00-19:00
+M|52.16139|5.40019|Malinka Amersfoort|
+M|52.16245|5.40085|ALDI|Mo-Sa 08:00-20:00; Su 10:00-18:00
+M|52.16261|5.40004|Omur Markt|
+M|52.16318|5.53392|Café Bonjour|24/7
+M|52.16572|5.47693|Moments & More|Mo-Su 06:00-19:00
+M|52.16648|5.40872|Jumbo|
+M|52.16661|5.40867|Orient Market|
+M|52.16828|5.40539|Lidl|Mo-Sa 08:00-21:00; Su 10:00-20:00
+M|52.17514|5.45521|Jumbo|Mo-Fr 07:30-20:00; Sa 07:30-21:00; Su 10:00-18:00
+M|52.17604|5.45478|Lidl|Mo-Sa 08:00-21:00; Su 10:00-18:00
+M|52.17625|5.45639|Albert Heijn|Mo-Sa 08:00-21:00; Su 10:00-20:00
+M|52.17678|5.40389|Albert Heijn|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-19:00
+M|52.17718|5.50823|Boon's Markt|Mo-Th 08:00-19:00; Fr 08:00-20:00; Sa 08:00-18:00; Su off
+M|52.17955|5.59818||Mo-Fr 06:00-23:00; Sa 07:00-23:00; Su 09:00-23:00
+M|52.18626|5.41291|Café Bonjour|Mo-Fr 06:00-23:00; Sa 07:00-23:00; Su 08:00-23:00
+M|52.18835|5.43130|Nettorama|Mo-Th, Sa 08:00-20:00; Fr 08:00-21:00; Su 10:00-19:00
+M|52.18884|5.43896|SPAR express|24/7
+M|52.18884|5.54031|Landwinkel|
+M|52.18899|5.41295|DekaMarkt World of Food|Mo-Sa 07:30-22:00; Su 09:00-20:00
+M|52.19292|5.43107|Lidl|Mo-We 08:00-21:00; Th,Fr 08:00-22:00; Sa 08:00-21:00; Su 09:00-20:00
+M|52.19393|5.43055|Jumbo|
+M|52.19556|5.46711|SPAR|
+M|52.19598|5.43072|Albert Heijn|Mo-Sa 08:00-22:00; Su 09:00-22:00
+T|52.13839|5.58550||
+T|52.14045|5.58985||
+T|52.14316|5.41795||
+T|52.16320|5.53408|One Hundred Restrooms|24/7
+T|52.16609|5.45812||
+T|52.16913|5.56473||
+T|52.17389|5.45900||Mo-We,Fr 09:00-17:30; Sa 10:00-13:00
+T|52.17498|5.40337||Mo-Su,PH 00:00-00:00
+T|52.18726|5.41550||
+W|52.10348|5.53851||
+W|52.10361|5.53938||
+W|52.10371|5.53843||
+W|52.11862|5.40902||
+W|52.11976|5.50809||
+W|52.13641|5.42986||
+W|52.13997|5.58745||
+W|52.14040|5.58973||
+W|52.17498|5.40339||

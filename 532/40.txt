@@ -1,0 +1,59 @@
+B|53.23872|8.19957|Berliner|Su 13:00-17:00
+B|53.24160|8.17229|Müller Egerer|
+B|53.24488|8.19856|Schultze-Mühlenfeld|Mo-Fr 06:00-18:00; Sa 07:00-17:00; Su 08:00-17:00
+B|53.24591|8.18316|Janßen|Su 13:00-18:00; Sa 08:30-18:00; We-Fr 09:00-12:30, 14:30-18:30; Tu 09:00-12:00, 14:30-18:00
+B|53.24611|8.19892|Müller & Egerer|07:00-18:00
+B|53.24830|8.19787|Melea Cake Design|Mo, We-Fr 14:00-18:00; Sa 10:00-16:00; Su 11:00-16:00
+B|53.24983|8.19670|Landbäckerei zur Horst|Mo-Fr 06:15-17:00; Sa 06:30-12:30
+B|53.25123|8.19477||Fr 07:30-13:00
+B|53.25137|8.19304|Bruno|
+B|53.25144|8.19440|Ripken|Fr 07:30-13:00
+B|53.25158|8.19448|Butterfly|Fr 07:30-13:00
+B|53.25513|8.11688|Butterfly die Biobäckerei|Tu-Fr 08:00-13:00; Sa 07:30-12:30
+B|53.25652|8.11534|Gutes von gestern|
+B|53.26022|8.11674|Bäckerei - Konditorei Schultze-Mühlenfeld|
+B|53.28650|8.16452|Stührenberg Bäckerei|
+C|53.20112|8.13218|Landbäckerei Bremer|
+C|53.21444|8.02117|Café Ewen|Tu-Su 07:30-17:00; Mo off
+C|53.21540|8.11389|Mansholter Wege|
+C|53.23742|8.19930|Müller & Egerer|Mo-Sa 07:00-19:00; PH off
+C|53.24487|8.19858|Schultze-Mühlenfeld|Mo-Fr 06:00-18:00; Sa 07:00-17:00; Su 08:00-17:00
+C|53.24568|8.18288|Bauernhof Cafe Janßen|Su, Th-Fr 13:00-18:00; Sa 12:30-18:00
+C|53.24611|8.19884|Müller & Egerer|07:00-18:00
+C|53.24631|8.19894|Eiscafé Sasso|Mar-Nov Mo-Su 11:00-21:00; PH 11:00-21:00
+C|53.24756|8.18732|Müller & Egerer|Mo-Sa 06:00-19:00; PH off
+C|53.24929|8.19766|Eistreff Rastede|Mar Su[1]-Oct Su[1]: 11:00-20:00; PH 11:00-20:00
+C|53.25520|8.11610|Müller & Egerer|Mo-Fr 06:00-18:00; Sa 06:30-17:00; Su 07:00-17:00
+C|53.25728|8.11525|Eiben-Eis|
+C|53.28129|8.14273|Ammerländer Bauernhof Eis|06:00-22:00
+C|53.28707|8.00735|Parkcafé|
+F|53.21633|8.02146|Friedhof Dreibergen|
+F|53.24496|8.19949|Gedenkstätte WK II|
+F|53.25722|8.11407|Friedhof Wiefelstede|
+F|53.28474|8.16398|Friedhof in Hahn-Lehmden|
+M|53.23644|8.19994|Lidl|Mo-Sa 08:00-21:00
+M|53.23762|8.19931|Rewe|Mo-Sa 07:00-22:00; PH off
+M|53.24513|8.19650|Bioladen Seidenspinner|Mo,Tu,Th,Fr 09:00-18:00; We,Sa 09:00-14:00
+M|53.24723|8.19789|Mini Markt|Mo-Sa 06:00-23:00; Su 07:00-23:00
+M|53.24724|8.18655|Aldi|Mo-Sa 07:00-21:00
+M|53.24744|8.19814|Weinhandlung/Reformhaus Duddeck|Mo-Fr 09:30-12:30,14:30-18:30; Sa 09:30-13:30
+M|53.24748|8.18706|Rewe|Mo-Sa 07:00-22:00; PH off
+M|53.24950|8.12479|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|53.25135|8.19269|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|53.25506|8.11807|Lidl|Mo-Sa 07:00-20:00
+M|53.25679|8.11815|Edeka|Mo-Sa 08:00-20:00
+M|53.26064|8.11355|Aldi|Mo-Sa 08:00-20:00; PH off
+M|53.28967|8.16485|HappyShop|Mo-Sa 06:00-21:00, Su 08:00-21:00
+M|53.29092|8.16390|Edeka|Mo-Fr 08:00-19:00; Sa 08:00-18:00; PH off
+T|53.21477|8.02101||Mo-Su 07:00-18:00
+T|53.22738|8.07971||
+T|53.24532|8.19904||
+T|53.24842|8.19842||
+T|53.25130|8.19522||24/7
+T|53.25654|8.11482||
+T|53.28678|8.00672||
+T|53.29520|8.13759||
+T|53.29549|8.14604||
+T|53.29694|8.14735||
+W|53.24874|8.19398||
+W|53.27174|8.13493||

@@ -1,0 +1,39 @@
+B|50.81193|8.33780|Schäfers Backstuben|Mo-Fr 05:30-18:00; Sa 05:30-13:00; Su 07:30-10:30
+B|50.81300|8.27139|Bäckerei Nickel|Mo-Fr 06:00-11:30,14:30-17:00; Sa 06:00-12:00; Su,PH off
+B|50.81409|8.33853|Bäckerei Künkel|Mo-Sa 06:00-18:00; Su 07:00-18:00
+B|50.81736|8.33708|Schäfers Backstube|Mo-Fr 07:00-20:00, Sa 07:00-18:00; PH off
+B|50.83241|8.31665|Bäckerei Pitzer Inh. Mario Huainig|
+C|50.83242|8.31608|Eiscafe Venezia|Mo-Su,PH 12:00-21:00
+F|50.80289|8.36648|Friedhof Eiershausen|
+F|50.80538|8.39077|Friedhof Hirzenhain|
+F|50.80934|8.34966|Friedhof Eibelshausen|
+F|50.81407|8.27290|Friedhof Weidelbach|
+F|50.82391|8.38441|Friedhof Simmersbach|
+F|50.82420|8.22615|Friedhof Offdilln|
+F|50.82942|8.33266|Friedhof Steinbrücken|
+F|50.82977|8.31801|Friedhof Sasenberg|
+F|50.83164|8.30713|Bergfriedhof|
+F|50.83744|8.28637|Friedhof Rittershausen|
+F|50.84277|8.36425|Friedhof Roth|
+F|50.85481|8.33913|Friedhof Mandeln|
+F|50.85508|8.20658|Friedhof Hainchen|
+F|50.86330|8.39609|Friedhof Achenbach|
+F|50.86675|8.20781||
+F|50.86897|8.34852||
+F|50.86978|8.29884|Friedhof Sohl|
+F|50.87290|8.35933||
+F|50.88198|8.37201|Friedhof Hesselbach|
+F|50.88803|8.27783|Friedhof Heiligenborn|
+F|50.89796|8.32376||
+M|50.80062|8.38519|Gutkauf|Mo-Fr 07:00-12:30, Tu-Fr 15:00-18:00, Sa 07:00-11:00; PH off
+M|50.80769|8.34917|Norma|Mo-Sa 07:00-20:00; PH off
+M|50.81301|8.27129|Gutkauf|Mo-Fr 06:00-11:30,14:30-17:00; Sa 06:00-12:00; Su,PH off
+M|50.81324|8.33768|NaturPur Bioladen|
+M|50.81575|8.33808|Güven|
+M|50.81755|8.33705|Edeka|Mo-Fr 07:00-20:00, Sa 07:00-18:00; PH off
+M|50.83469|8.32596|REWE|
+M|50.83656|8.33269|Aldi|Mo-Sa 07:00-20:00
+M|50.86250|8.20110|Getränkemarkt H&S|07:00-18:00
+T|50.81274|8.33950||
+T|50.83866|8.33758||
+W|50.88663|8.28589|Heilige Ilsequelle|

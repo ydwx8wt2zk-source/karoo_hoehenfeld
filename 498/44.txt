@@ -1,0 +1,131 @@
+B|49.80118|8.99631|Die "neue" Bäckerei Göttmann|Mo-Fr 05:00-18:00; Sa 05:00-13:00; Su 08:00-11:00
+B|49.80776|8.82478|Die Backstubb|
+B|49.80935|8.89070|Brot- und Feinbäckerei Riedel|Tu 12:00-16:00, Fr 11:00-15:00
+B|49.82317|8.84275|Bäckerei Friedrich|Tu-Fr 05:30-12:30,14:30-17:30; Sa 05:30-12:30
+B|49.82644|8.83035|Schäfer Dein Bäcker|
+B|49.82734|8.83164|Backhaus Bickert|
+B|49.82969|8.83583|Genuss am Gleis|Mo-Sa 06:00-21:00; Su 08:00-20:00
+B|49.82986|8.83374|Bäckerei Friedrich|Tu-Fr 06:00-17:30; Sa 06:00-12:30
+B|49.83142|8.83401|Bäckerei Bormuth|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su 08:00-11:00
+B|49.83351|8.83313|Bäckerei Schellhaas|
+B|49.83429|8.90156|Bäckerei Friedrich|Mo-Sa 06:30-12:30, Mo-Fr 15:00-18:00; Su 08:00-10:30
+B|49.83800|8.90197|Schellhaas|Mo-Fr 06:30-18:30, Sa 06:30-13:00, Su 08:00-10:30
+B|49.84273|8.82779|Bäckerei Hofmann|Mo,Tu,Th,Fr 06:00-12:00; We 06:00-17:00; Sa 07:00-12:00
+B|49.86752|8.92682|Backhaus Bickert|Mo-Fr 06:00-18:00, Sa 06:00-13:00, Su 07:30-17:00
+B|49.86788|8.92855|Bäckerei Seliger|Th-Fr 06:00-13:00; Sa 06:30-12:00
+B|49.87372|8.83101|Cafe Ernst|Mo-Fr 06:30-13:00, Sa 06:30-12:00, Su 08:00-11:00, Fr 08:00-11:30
+B|49.87418|8.88709|Bäckerei Friedrich|Tu-Fr 06:00-12:00, Fr 15:00-17:30, Sa 06:00-12:00
+B|49.87528|8.83212|Dölcher|
+B|49.88599|8.92441|Heberer Traditionsbäckerei|
+B|49.88803|8.84641|Bickert|
+B|49.89426|8.83899|Bäckerei Eisele|Mo-Fr 07:00-13:30
+B|49.89743|8.83767|Dirk's Kuchen & Tortentheke|
+B|49.89760|8.84912|Kampmann's Marktbäckerei|Mo-Sa 08:00-21:00; Su 08:00-11:00
+B|49.89764|8.84232|Schellhaas|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su 07:30-12:00
+B|49.89794|8.83886|Bormuth|
+B|49.89841|8.84292|Bäckerei Mai|Tu-Fr 06:00-17:00; Sa 06:00-12:30; Su,Mo,PH off
+B|49.89905|8.83974|die Vollkornbäckerei|Mo-Fr 07:30-12:30,15:00-18:00, Sa 07:00-12:30, Su 08:00-10:30
+C|49.80024|8.99553|Eiscafé Cappuccino|
+C|49.80166|8.82666|Wennel-Eis|Mo-Fr 11:00-19:30
+C|49.80404|8.86077|Hundertmorgen-Stübchen|Fr 18:00+; Sa 14:00+; Su 12:00+
+C|49.80952|8.89011|Bauernhofcafe Grünewalds|
+C|49.82316|8.84302|Eisboutique Girasole|Tu-Su 12:00-20:30
+C|49.82700|8.83761|Fachwerk|Mo,We-Sa 09:00-22:00; Tu off; Su 09:00-18:00
+C|49.82729|8.83155|Café Bickert|
+C|49.82943|8.83410|Crobet Cafe Bar|
+C|49.86593|8.92576|Eiscafé Tivoli|Mo-Tu,Th-Su 11:00-22:00; We off
+C|49.86825|8.92857|LuCrem|
+C|49.86830|8.92938|Cafe Central|
+C|49.86986|8.92142|Café Ernst|Mo-Sa 07:00-18:30; Su 08:00-18:00
+C|49.87048|8.91584|Backhaus Bickert|Mo-Sa 08:00-20:00
+C|49.87225|8.82833|Eisdiele Gelatiamo|
+C|49.87370|8.83049||
+C|49.87371|8.83180|Eisdiele Domino|Mo-Su 11:30-21:30
+C|49.87497|8.83056|Bäckerei Bauder|Mo-Fr 06:30-18:00; Sa 06:30-15:00; Su 08:00-17:00
+C|49.88013|8.82026|Café Ernst|Mo-Fr 06:30-18:30; Sa 07:00-18:30; Su 08:00-18:00
+C|49.89399|8.84013|Goethetreff|
+C|49.89793|8.83880|Marktcafé|
+C|49.89812|8.83909|Venezia|Su-Fr,PH 12:00-21:00
+C|49.89813|8.83820|Mini-Café|
+C|49.89813|8.83995|Kaffee-Äffchen|
+C|49.89814|8.83922|Caffè Amore Mio|Mo-Sa 09:00-18:00
+C|49.89842|8.83891|Café Momo|Mo off; Tu-Fr 09:30-18:30; Sa 09:30-17:00; Su off
+C|49.89904|8.83957|Rialto Eiscafe|Mo-Sa 09:00-21:00, Su,PH 13:00-21:00
+C|49.89968|8.83854|Cafe Schloss Fechenbach|Tu-Sa 10:00-18:00; Su 11:00-18:00
+C|49.89993|8.83936|Don Camillo|
+F|49.80662|8.82392|Jüdischer Friedhof Groß-Bieberau|
+F|49.81038|8.89147|Friedhof Ober-Klingen|
+F|49.82074|8.91511|Friedhof Hering|
+F|49.82163|8.89205|Friedhof Nieder-Klingen|
+F|49.82266|8.94519|Friedhof Wiebelsbach|
+F|49.82303|8.94452||
+F|49.82363|8.84878|Friedhof Ueberau|
+F|49.82380|8.82968||
+F|49.82404|8.83076|Friedhof Reinheim|
+F|49.83581|8.90269|Friedhof Lengfeld|
+F|49.84282|8.96303|Friedhof Heubach|
+F|49.84340|8.96272||
+F|49.84386|8.82493|Friedhof Spachbrücken|
+F|49.84511|8.80463||
+F|49.85012|8.88501|Friedhof Habitzheim|
+F|49.86154|8.85007|Russischer Soldatenfriedhof|
+F|49.86530|8.84812|Friedhof Klein-Zimmern|
+F|49.86894|8.93353|Stadtfriedhof Umstadt|
+F|49.86926|8.83324|Friedhof Groß-Zimmern|
+F|49.87223|8.96305|Friedhof Raibach|
+F|49.87325|8.89114|Friedhof Semd|
+F|49.87920|8.93772|Waldfriedhof|
+F|49.88484|8.92609|Friedhof Richen|
+F|49.88723|8.94841|Friedhof Klein-Umstadt|
+F|49.89595|8.84972|Friedhof Dieburg|
+M|49.80765|8.82467|Lidl|Mo-Sa 08:00-21:00
+M|49.80844|8.82484|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|49.80941|8.82508|REWE|
+M|49.82568|8.94491|Wiebelsbacher Backshop|
+M|49.83026|8.83610|Edeka Lajos|Mo-Sa 08:00-21:00
+M|49.83110|8.83399|Pinar Supermarkt|Mo-Sa 08:00-21:00
+M|49.83639|8.82887|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.83647|8.83536|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.83746|8.90201|Netto Marken-Discount|Mo-Sa 08:00-20:00
+M|49.84054|8.96244||
+M|49.84256|8.82764|salaedchen|Tu-Fr 07:00-12:30, 14:30-18:00; Sa 07:00-12:30
+M|49.86468|8.92470|Yobsti|Mo-Su 06:00-22:00
+M|49.86586|8.92288|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|49.86643|8.92283|Edeka|
+M|49.86705|8.91905|GrünMeier|Mo-Sa 08:00-20:00
+M|49.86898|8.83103|Penny|
+M|49.86927|8.91838|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|49.86956|8.91880|Lidl|Mo-Sa 07:00-21:00
+M|49.87115|8.91576|REWE|Mo-Sa 07:00-22:00
+M|49.87163|8.91495|PENNY|Mo-Sa 07:30-20:00
+M|49.87235|8.82955|Ova|
+M|49.87239|8.82745|Kio|
+M|49.87274|8.92770|Rewe|Mo-Sa 08:00-22:00
+M|49.87476|8.83009|Firat Market|
+M|49.87973|8.91938|Atlantico|
+M|49.88019|8.82151|Lidl|
+M|49.88090|8.81980|Aldi Süd|Mo-Sa 08:00-20:00; Su off
+M|49.88137|8.81190|EDEKA Center|
+M|49.88153|8.82115|tegut|
+M|49.88161|8.83199|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su off
+M|49.88777|8.84678|Kaufland|Mo-Fr 07:00-22:00; Sa 07:00-22:00
+M|49.89735|8.84904|EDEKA Kampmann|Mo-Sa 08:00-21:00
+M|49.89764|8.84273|Penny|Mo-Sa 07:30-21:00
+M|49.89881|8.83959|Weltladen Dieburg|Mo-Fr 09:30-18:30; Sa 09:30-13:00
+T|49.81956|8.91122||
+T|49.83259|8.83311||
+T|49.83335|8.83404|Caritas|
+T|49.86468|8.92453||06:00-22:00
+T|49.86771|8.92710||
+T|49.87418|8.83000||
+T|49.89380|8.83950||
+T|49.89390|8.83782||
+T|49.89393|8.84093||
+T|49.89601|8.80467||
+T|49.89667|8.85004||
+T|49.89903|8.83897||
+W|49.81965|8.89155||
+W|49.84331|8.82589||
+W|49.85116|8.92798||
+W|49.85391|8.99313|Sausteige|
+W|49.89815|8.83807||

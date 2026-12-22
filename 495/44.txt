@@ -1,0 +1,62 @@
+B|49.51940|8.96587|Bäckerei Riesinger|
+B|49.52450|8.86320|Bäckerei Beutel|
+B|49.53387|8.91771|Isa's Backshop|Mo-Fr 05:30-10:00; Sa 06:00-10:00
+B|49.56665|8.97301|Riesinger|Th,Fr,Sa,Su
+B|49.56760|8.83546||
+B|49.56860|8.82918|Lipp´s Bäcker|Mo-Fr 06:00-18:00; Sa 06:00-12:30; Su 08:00-11:00
+B|49.58821|8.98732|Bäckerei Knabberding|
+C|49.54387|8.80151|Teehaus in Buddhas Weg|Fr-Su 13:00-18:00
+C|49.54986|8.80983|Bäckerei Jäger; Pension Jäger|
+C|49.55257|8.80878|Hofcafé Höhenhof|Th-Su 09:30-15:00,17:00-22:00
+C|49.57078|8.82524|Lipp|Mo-Fr 06:00-18:00; Sa-Su 06:00-12:30
+C|49.57203|8.82344|Café in der Gass|
+C|49.57271|8.82392|Eis-Cafe Cortina|Mo-Tu,Th-Fr 10:00-21:00; We 16:00-18:00; Sa 10:00-21:30; Su 10:00-20:00
+C|49.57290|8.82379|Le Bistro|
+C|49.57736|8.81798|Musicbox Bistro + Café im Elchpark|
+C|49.59325|8.98953|Mein Elfengrund|
+F|49.52413|8.86412|Friedhof Unter-Schönmattenwag|
+F|49.53345|8.86515|Friedhof Ober-Schönmattenwag|
+F|49.53441|8.96568|Friedhof Gammelsbach|
+F|49.53632|8.91777|Friedhof Finkenbach|
+F|49.54863|8.99220|Friedhof Sensbach|
+F|49.54976|8.81628|Friedhof Siedelsbrunn|
+F|49.55219|8.89324|Friedhof Raubach|
+F|49.55724|8.93175|Friedhof Falken-Gesäß|
+F|49.55772|8.98674|Jüdischer Friedhof Beerfelden|
+F|49.56243|8.96243|Friedhof Beerfelden|
+F|49.56599|8.80200|Friedhof Kreidach|
+F|49.57132|8.83111|Friedhof Wald-Michelbach|
+F|49.57234|8.82785|Alter Friedhof Wald-Michelbach|
+F|49.57789|8.85193|Friedhof Aschbach|
+F|49.58502|8.81264|Friedhof Gadern|
+F|49.58631|8.83699|Friedhof Hartenrod|
+F|49.58799|8.97240|Friedhof Etzean|
+F|49.58849|8.99369|Friedhof Hetzbach|
+F|49.59046|8.92572|Friedhof Airlenbach|
+F|49.59365|8.89001|Friedhof Olfen|
+M|49.56893|8.83148|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.56928|8.82980|EDEKA|Mo-Sa 08:00-21:00
+M|49.57078|8.82925|Lving-Art by Odenwald Elektro|Mo-Sa 09:30-12:30; Mo,Tu,Th,Fr 14:30-18:00
+M|49.57146|8.97776|REWE|Mo-Sa 07:00-21:30
+M|49.57159|8.97744|REWE|Mo-Sa 07:00-21:30
+M|49.57169|8.97547|Tedi|
+M|49.57192|8.82335|Gassenlädchen|
+M|49.57568|8.98214|Penny|
+M|49.59719|8.85575|Nahkauf|Mo-Sa 08:00-20:00
+T|49.52917|8.80793||
+T|49.56312|8.96283||
+T|49.56516|8.80974||
+T|49.56657|8.80904||
+T|49.56867|8.97556||
+T|49.56883|8.82545||
+T|49.57225|8.82349||
+T|49.58524|8.81223||
+T|49.59449|8.89264||
+W|49.52143|8.81555||
+W|49.54417|8.80446||
+W|49.54969|8.81553|Gießwasser|
+W|49.54991|8.81655|Gießwasser|
+W|49.55667|8.89268||
+W|49.56597|8.80172||
+W|49.57118|8.80965||
+W|49.57306|8.84199||

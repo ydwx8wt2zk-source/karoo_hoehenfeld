@@ -1,0 +1,55 @@
+B|51.01785|8.64353|Bienhaus|
+B|51.02029|8.66630|Eckhardt|
+B|51.02617|8.69208|Bäckerei Bienhaus|
+B|51.04681|8.75376|Bäckerei Schatz|
+B|51.05567|8.78166|Schwälmer Brotladen|Mo-Sa 06:00-19:00; PH closed
+B|51.05632|8.78950|Bäcker Müller|Mo-Fr 05:00-12:00; Sa 06:00-11:00; Su,PH off
+B|51.05704|8.79425|Müller|Mo-Fr 06:30-18:00; Sa-Su 07:00-17:00
+B|51.05798|8.79474|Schwälmer Brotladen|Mo-Fr 06:00-18:00; Sa 06:00-16:30; Su 06:30-17:00
+B|51.08263|8.79967|Bäckerei Dirk Weber|
+C|51.01680|8.64360|Café Bärenblick|
+C|51.05232|8.79835|Bäckerei Eckhardt|
+C|51.05507|8.78903|Plücker|
+C|51.05576|8.79024|Eiscafé & Bistro Monti|Mo-Sa 09:00-20:00; Su,PH off
+C|51.05761|8.79486|Eis Café Martini|Feb-Nov: Mo-Sa 09:00-20:00; Feb-Nov: Su 10:00-20:00
+C|51.05866|8.79561|Eis Café Martini|
+C|51.05970|8.79698|Eiscafé Miguel by Arlete|Mo-Sa 09:00-20:00; Su 10:00-20:00
+C|51.06011|8.79830|Cafe Nostalgie|
+C|51.09510|8.62433|Bäckerei Müller|Mo-Fr 06:30-18:00; Sa 07:00-13:00; Su 07:00-10:30
+F|51.00471|8.74787|Friedhof Wiesenfeld|
+F|51.00604|8.67436|Friedhof Berghofen|
+F|51.01477|8.64197|Friedhof Battenberg|
+F|51.01690|8.66141|Friedhof Battenfeld|
+F|51.02293|8.73581|Friedhof Birkenbringhausen|
+F|51.02337|8.72908|Friedhof Birkenbringhausen|
+F|51.02395|8.75516|Friedhof Burgwald|
+F|51.02679|8.64216|Jüdischer Friedhof|
+F|51.02782|8.66463|Friedhof Allendorf|
+F|51.02932|8.69442|Friedhof Rennertehausen|
+F|51.03741|8.71930|Friedhof Haine|
+F|51.04992|8.76185|Friedhof Röddenau|
+F|51.07496|8.75612||
+F|51.09083|8.73133|Friedhof Wangershausen|
+F|51.09377|8.62883|Friedhof Bromskirchen|
+F|51.09862|8.75416|Friedhof Hommershausen|
+F|51.09869|8.66995|Friedhof Somplar|
+M|51.00709|8.64060|PENNY|Mo-Sa 08:00-20:00
+M|51.01262|8.64862|EDEKA Welker|Mo-Sa 07:00-20:00
+M|51.02020|8.66727|Aldi|Mo-Sa 08:00-20:00
+M|51.02130|8.66529|Lidl|Mo-Sa 07:00-21:00
+M|51.02223|8.66452|REWE|Mo-Sa 07:00-22:00
+M|51.05154|8.79866|PENNY|Mo-Sa 07:30-21:00; PH off
+M|51.05501|8.78876|Herkules Ecenter|Mo-Sa 08:00-21:00;PH off
+M|51.05534|8.78718|Lidl|Mo-Sa 07:00-21:00
+M|51.05637|8.79027|Kara Markt|
+M|51.05760|8.78295|Aldi|Mo-Sa 08:00-20:00
+M|51.05890|8.79557|Opoma|24/7
+M|51.05911|8.79585|Edeka Feinkost Lydia Ochse|We-Fr 07:30-13:00,15:00-18:00; Sa 07:30-14:00
+M|51.06041|8.77684|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.06090|8.78164|REWE|Mo-Sa 07:00-22:00
+M|51.09541|8.62383|Gutkauf|Mo, Th 08:00-12:30; Tu, We, Fr 08:00-12:30, 15:00-18:00; Sa 07:00-12:30; Su, PH off
+T|51.01856|8.64477||
+T|51.05560|8.78148||
+T|51.05563|8.79000||
+W|51.04988|8.76166||
+W|51.04989|8.76278||

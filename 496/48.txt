@@ -1,0 +1,61 @@
+B|49.60803|9.74468|Hemm|
+B|49.61998|9.66852|Genusswolke 7|Mo-Fr 06:00-18:00; Sa 06:00-16:00; Su 07:30-17:00
+B|49.62180|9.65932|Der Müller Bäck|
+B|49.62254|9.66292|Webers|Mo-Fr 07:00-18:00; Sa 07:00-17:00; Su 07:30-17:00
+B|49.62325|9.66275|Bischemer Brotkörble|Tu-Fr 08:30-17:30; Sa 07:30-12:30; Su,Mo off
+B|49.62542|9.66198|MÜLLERBÄCK|Mo-Sa 07:00-22:00
+B|49.62557|9.67015|Weber|
+B|49.62998|9.66883|Kiliansbäck|
+B|49.69653|9.69646|Kachel|Mo-Sa 07:00-20:00
+C|49.62140|9.65930|Eis-Cafe Dolomiti|
+C|49.62181|9.65932|Stehcafe Der Müller Bäck|Mo-Fr 06:00-17:00; Sa 06:30-12:00; Su,PH off
+C|49.62182|9.66214|Café Konrad|Th,Su 10:00-18:00; Fr,Sa 09:00-18:00
+C|49.62184|9.66100|Schlosscafé|Tu 17:00-22:00; We-Sa 09:30-22:00; Su 09:30-18:00
+C|49.62225|9.66343|Kloster-Café|Mo,Tu,Th 10:30-20:00; Sa 10:30-18:00; Su 11:00-20:00
+C|49.62295|9.66422|Eiscafé Sommariva|
+C|49.62311|9.66452|Eiscafe Italia|
+C|49.62327|9.66282|Berberich|
+C|49.62826|9.72879|Coffee Fellows|
+F|49.60625|9.67677|Friedhof Dittigheim|
+F|49.60889|9.74521||
+F|49.61787|9.60239|Judenfriedhof Königheim|
+F|49.62074|9.78489||
+F|49.62519|9.65705|Friedhof Tauberbischofsheim|
+F|49.62752|9.74068|Kirchhof|
+F|49.63362|9.60984|Friedhof Dienstadt|
+F|49.63774|9.78478||
+F|49.64076|9.75031||
+F|49.64828|9.66268|Friedhof Impfingen|
+F|49.66013|9.63493|Friedhof Hochhausen|
+F|49.66379|9.63131|Jüdischer Friedhof Hochhausen|
+F|49.66472|9.78969||
+F|49.66745|9.73288||
+F|49.67171|9.75947|FriedWald Main-Tauber|
+F|49.67191|9.64163||
+F|49.67733|9.68095||
+F|49.68348|9.69603||
+F|49.68370|9.72858||
+F|49.69772|9.60098|Ehrenhain für die Gefallenen beider Weltkriege|
+F|49.69815|9.60189||
+F|49.69858|9.70461||
+M|49.60593|9.74122|Edeka|Mo-Fr 08:00-19:00; Sa 08:00-16:00
+M|49.62015|9.61326|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|49.62111|9.66822|Lidl|Mo-Sa 07:00-21:00
+M|49.62221|9.66238|Mainkauf Asia Supermarkt|
+M|49.62222|9.66270|Weltladen Tauberbischofsheim|Mo-Fr 09:30-18:00; Sa 10:00-13:00; PH off
+M|49.62323|9.66509|Snackofatz 24/7|
+M|49.62532|9.66177|Rewe|Mo-Sa 07:00-22:00
+M|49.62717|9.65672|Norma|Mo-Sa 07:00-21:00
+M|49.62977|9.66812|tegut|Mo-Sa 07:00-21:00
+M|49.63176|9.65659|Lidl|Mo-Sa 07:00-21:00
+M|49.63252|9.65535|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.63321|9.65498|E-Center|Mo-Sa 07:00-20:00
+M|49.66515|9.73400|Dürr Bäckerei und Lebensmittel|
+M|49.66821|9.64001||
+M|49.69409|9.60029|Bio-Hofladen|
+M|49.69637|9.69648|Frischemarkt Müller|Mo-Sa 07:00-20:00
+T|49.62144|9.66075||24/7
+T|49.62204|9.66331||
+T|49.62229|9.72948||
+T|49.62594|9.66472||
+T|49.62815|9.72876||

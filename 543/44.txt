@@ -1,0 +1,41 @@
+B|54.31644|8.94035|Bäckerei Balzer|Mo-Fr 07:00-17:00; Sa, Su 07:00-12:00
+B|54.32349|8.95047|Mühlen Bäcker|Mo-Fr 06:00-12:30; Sa 06:00-12:00
+B|54.32356|8.95325|von Allwörden|
+B|54.37287|8.94201|De Ole Backstuv|Mo-Sa 06:00-12:00; Th,Fr 14:00-17:00; Su 07:00-10:00
+C|54.30980|8.95910|Eiderblick Bistro|
+C|54.31393|8.94416|Ele’s alte Werft Bistro-Cafe-Biergarten|Mo-Su 11:30-19:30
+C|54.31622|8.94034|Streuselhaus Tönning|Mo-Su 11:00-18:00
+C|54.31628|8.94035|Balzers Bistro|Mo-Fr 07:00-16:00; Sa 07:00-12:00; Su 06:00-12:00
+C|54.31637|8.94823|Café Hafenblick|Mo-Su 11:30-21:00
+C|54.31669|8.94098|Eiscafe Venezia|
+C|54.35305|8.83114|Café im Theatrium Tetenbüll|Mo-Tu off; We-Su 14:00-18:00
+C|54.35881|8.94543|Café Hoyerswort|Feb 21-Jan 06 We-Mo, PH 11:00-18:00; Jan 07-Feb 20 Sa-Su, PH 11:00-18:00; Tu off
+C|54.37248|8.94086|Cafe Treffpunkt|Mo,Tu,Th-Sa 11:00-18:00; Su,PH 14:00+
+F|54.31850|8.94705||
+F|54.31985|8.93790||
+F|54.35337|8.83229|Friedhof Tetenbüll|
+F|54.35342|8.83230||
+F|54.37137|8.94125||
+F|54.37292|8.94060||
+F|54.39686|8.98531||
+F|54.39951|8.98516||
+M|54.31433|8.94540|Alte Fischerei-Genossenschaft|Mo-Fr 08:00-18:00; Sa 08:00-13:00
+M|54.31864|8.93898|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su 11:00-17:00
+M|54.32263|8.95396|Lidl|Mo-Sa 08:00-20:00; PH closed; Mar 15-Oct 31: Su,PH 11:00-17:00
+M|54.32374|8.95313|REWE|Mo-Sa 07:00-22:00; Su 11:00-17:00; PH off
+M|54.32414|8.95156|Aldi|Mo-Sa 07:00-21:00; Su 11:00-17:00; Oct 03 11:00-17:00; Oct 31 11:00-17:00; Dec 25-26 off; Jan 01 off
+M|54.36101|8.82547|Friesische Schafskäserei Hofladen|Mo-Fr 11:00-17:00
+M|54.37303|8.94313|Unse Koopmann|Mo-Tu,Th-Fr 07:00-12:00,14:00-18:00; We,Sa 07:00-12:00
+M|54.39923|8.98459|Markttreff Witzwort|Mo-Fr 07:00-12:30,14:00-18:00; Sa 07:00-12:30
+T|54.30742|8.93518||
+T|54.30899|8.93776||
+T|54.30979|8.95896||
+T|54.31114|8.93818||
+T|54.31154|8.94119||
+T|54.31242|8.93860||
+T|54.31397|8.94495||
+T|54.31573|8.94080||
+T|54.31590|8.95063||
+T|54.31703|8.94118||Mo-Fr 09:00-17:30; Sa 09:00+ "Samstag Nachmittag geschlossen"
+T|54.31984|8.95474||
+W|54.30910|8.93743||

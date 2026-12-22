@@ -1,0 +1,49 @@
+B|50.22000|8.19914|Bäckerei Schäfer|
+B|50.23225|8.05849|Siefers Backhaus|Mo-Fr 06:30-13:00,14:30-18:00; Sa 06:30-12:00; Su 08:00-11:00
+B|50.24499|8.06647|Mühlenbäcker|
+B|50.24918|8.19542|Bäckerei Heck|
+B|50.26380|8.15440|Bäckerei Gibitz|
+C|50.24377|8.06611|Eiscafé Cido|
+C|50.28953|8.06332|Café im Kreml-Kulturhaus|Tu 18:30-23:30; We 12:00-23:30; Th 15:00-23:30; Fr-Sa 15:00-24:00; Su 10:00-22:30
+F|50.20344|8.17194|Friedhof Niederlibbach|
+F|50.20833|8.18727|Friedhof Oberlibbach|
+F|50.20846|8.13213|Friedhof Strinz-Margarethä|
+F|50.21210|8.09038|Friedhof Holzhausen|
+F|50.22935|8.12199|Friedhof Hennethal|
+F|50.23020|8.05520||
+F|50.23080|8.05657|Friedhof|
+F|50.23118|8.02096|Friedhof Reckenroth|
+F|50.23774|8.15683|Friedhof Strinz-Trinitatis|
+F|50.24435|8.17724|Friedhof Limbach|
+F|50.24554|8.07791|Friedhof Kettenbach|
+F|50.24716|8.10015|Friedhof Daisbach|
+F|50.24900|8.01432|Friedhof Dörsdorf|
+F|50.25098|8.06386|Friedhof Hausen über Aar|
+F|50.25157|8.19972|Friedhof Wallbach|
+F|50.25650|8.13338|Friedhof Panrod|
+F|50.25666|8.00392|Friedhof Berghausen|
+F|50.26688|8.05832|Friedhof Rückershausen|
+F|50.26740|8.14869|Friedhof Ketternschwalbach|
+F|50.27627|8.18251|Friedhof Bechtheim|
+F|50.27816|8.05735|Friedhof Schiesheim|
+F|50.27851|8.03218|Friedhof Mudershausen|
+F|50.28530|8.07539|Friedhof Burgschwalbach|
+F|50.28920|8.07824|Jüdische Friedhof Burgschwalbach|
+F|50.29937|8.18505|Friedhof Ohren|
+M|50.21020|8.08816|Spielwaren|
+M|50.21983|8.19902|Norma|
+M|50.22145|8.19970|EDEKA Georg|Mo-Sa 07:00-20:00
+M|50.24098|8.06014|Lidl|
+M|50.24347|8.06610|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su, PH off
+M|50.24501|8.06580|REWE|Mo-Sa 07:00-22:00
+M|50.24913|8.19576|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.29958|8.06251|REWE Eric Buhlmann|Mo-Sa 07:00-21:30
+M|50.29961|8.06297|Aldi Süd|Mo-Sa 08:00-20:00
+T|50.22489|8.12398||
+T|50.23301|8.15647||
+T|50.24626|8.18770||
+T|50.24705|8.17725||
+W|50.24716|8.07637||
+W|50.24762|8.07658||
+W|50.26482|8.05614|Sauerwasserbrunnen|
+W|50.28399|8.06489|Römerquelle|

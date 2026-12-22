@@ -1,0 +1,170 @@
+B|51.20187|6.42271|Landen|Mo-Fr 06:00-13:00, Tu-Fr 14:30-18:30, Sa 06:00-13:00, Su 13:00-15:30
+B|51.20272|6.42666|Stinges|
+B|51.20278|6.42614|Büsch|
+B|51.20296|6.44553|Bertrand|
+B|51.20435|6.41212|Horsthemke|Mo-Sa 07:00-20:00
+B|51.20463|6.44597|Stinges|Mo-Fr 07:00-19:00; Sa 07:00-15:00; Su 08:00-11:30
+B|51.20622|6.44646|Bäckerei Büsch|Mo-Sa 07:00-21:00; Su 07:00-12:00
+B|51.20674|6.42483|Schollin|
+B|51.20794|6.45976|Kamps|Mo-Th 08:00-20:00; Fr-Sa 08:00-20:30
+B|51.20821|6.48253|Boos|Mo-Fr 05:30-18:30; Sa 05:30-14:00; Su 07:00-13:00
+B|51.20928|6.46287|Horst Hemke|
+B|51.21138|6.44850|Boos|Mo-Fr 05:30-18:30; Sa 05:30-14:00; Su 07:00-13:00
+B|51.21439|6.58066|Bäckerei Oehme|Mo-Sa 07:00-20:00; Su 07:30-11:30
+B|51.22388|6.45149|Konditorei Jacobs|
+B|51.22454|6.46792|Jacobs|
+B|51.22508|6.47065|Stinges|
+B|51.22668|6.59953|Büsch|
+B|51.23681|6.42535|Pesch|Mo-Fr 06:00-17:00; Sa 06:00-13:00; Su 07:00-12:00
+B|51.24262|6.53382|Stinges|
+B|51.24398|6.40903|Kamps|Mo-Sa 08:00-20:00
+B|51.25092|6.47825|Wieler|
+B|51.25111|6.47665|Stinges Neersen|Mo-Fr 06:00-18:30; Sa 06:00-14:00; Su 07:30-11:00
+B|51.25461|6.40357|Bäckerei am Gleis|Mo-Fr 05:00-18:00; Sa 06:00-13:00; Su 07:00-12:00
+B|51.25615|6.40284|Büsch|Mo-Sa 06:00-21:00; Su,PH 07:00-16:00
+B|51.25936|6.53599|Bäckerei Schneider|Mo-Fr 06:00-18:00; Sa 06:00-14:00; Su 06:30-15:00
+B|51.26154|6.40454|Kamps|Mo-Fr 08:00-20:00; Sa 07:00-18:00
+B|51.26271|6.55208|Stinges|Mo-Fr 06:30-18:00; Sa 06:30-14:00; Su 07:00-11:30
+B|51.26278|6.55103|Wieler|Mo-Fr 06:30-18:00; Sa 06:30-14:00; Su 08:00-11:00
+B|51.26301|6.54996|Bäckerei Konditorei Greis|Mo-Fr 06:00-18:30; Sa 06:00-13:00
+B|51.26309|6.55284|Kamps|
+B|51.26769|6.53387|Stinges Willich 4|
+B|51.27598|6.55347||
+B|51.27783|6.46186|Stinges Anrath 2|
+B|51.27870|6.46233|Oomen|
+B|51.27960|6.45978|Ulrich|Mo,We,Sa 07:00-13:00; Tu,Th,Fr 07:00-13:00,15:00-18:30
+B|51.29888|6.43327|Schollin (Netto Vorst)|Mo-Fr 06:00-17:00; Su 07:00-12:00; Sa 06:00-16:00
+B|51.29954|6.56617|Bäckerei Ulrich|
+C|51.20115|6.44779|Eiscafé Toni|
+C|51.20292|6.44498|traumfabrik|Tu-Fr 10:00-20:00; Sa, Su 10:00-18:00
+C|51.20302|6.44552|Bertrand|
+C|51.20310|6.44512|Eiscafe De Marco|Mo-Su 10:00-22:00
+C|51.20396|6.47532|Eiskonditorei Houben|Tu-Th 12:00-20:00; Fr-Su 09:00-18:00
+C|51.20410|6.41239||
+C|51.20428|6.43400|Coffee-Bike|
+C|51.20528|6.44601|Eiscafé Italia|Mo-Th, Sa 11:00-21:00; Fr 09:30-21:00; Su 12:00-21:00
+C|51.20608|6.56089|Cafe & Bäckerei Mattheisen|Mo-Fr 06:00-18:30, Sa 06:00-18:00, Su,PH 08:00-18:00
+C|51.20627|6.56067||
+C|51.20638|6.57426|Hofcafé Goetschkes|
+C|51.20773|6.45182|KGV Alsbroich e.V.|Mo-Fr 12:00-20:00;Sa-Su 10:00-21:00
+C|51.21437|6.57934|Bistro + Eiscafé Conti|
+C|51.22160|6.47051|bunkercafe|
+C|51.22499|6.46987|Casa del gelato|
+C|51.22647|6.59836|Caféhaus Bäckerei Puppe|
+C|51.22928|6.57892|Eisbude|
+C|51.24210|6.53713|Julian's|Tu-Sa 09:30-21:30; Su 09:30-18:00
+C|51.24258|6.53737|Eiscafé Marta|Mo,We-Sa 10:00-20:00; Su 11:00-20:00
+C|51.24778|6.52951|Cafe Diepeshof|Tu-Sa 14:00-22:00; Su 11:00-22:00
+C|51.24960|6.47996|Eiscafe Orangerie|Tu-Sa 14:00-21:00; Su 11:00-21:00
+C|51.25235|6.47736|Cafe Bar Istini Besir|
+C|51.25263|6.47753|Steffi|Tu-Sa 09:00-12:00,15:00-18:00; PH,Su 09:00-18:00
+C|51.25662|6.40455|das käffchen am steinkreis|Mo 14:00-17:30; Tu-Su 09:00-17:30
+C|51.25938|6.53537|Café wert.voll|
+C|51.26147|6.54043|Friedhofscafé Willich|Tu,Fr 14:30-17:00; We,Sa 10:00-12:30
+C|51.26235|6.55015|Da Adriano Café|Mo-Fr 09:00-18:00, Sa 10:00-16:00
+C|51.26285|6.55062|Café Zeitlos|
+C|51.26313|6.54990|Willicher Eishimmel|
+C|51.26328|6.54950|Kleeberg|Mo-Tu, Fr 10:00-20:00; We-Th 10:00-21:00; Sa 10:00-17:00; Su 10:00-18:00
+C|51.26439|6.55129|Eiscafé Marta|Mo,We-Sa 10:00-20:00; Su 11:00-20:00
+C|51.27889|6.46115|Stinges|
+C|51.27892|6.46092|Eiscafé Marta|
+C|51.28092|6.45835|Bäckerei Büsch|Mo-Fr 07:00-18:30; Sa 07:00-15:00; PH,Su 07:00-16:00
+C|51.28248|6.47244|Stautenhof Bistro|Tu-Fr 09:00-18:30; Sa 08:00-14:00
+C|51.28585|6.45157|Jugendcafe Rampenlicht|
+F|51.20018|6.42515|Evangelischer Friedhof Am Wasserturm|
+F|51.20067|6.50342|Waldfriedhof Korschenbroich|
+F|51.21027|6.42533|Grabfeld der Bombenopfer|
+F|51.21118|6.42708|Städtischer Hauptfriedhof Mönchengladbach|
+F|51.21121|6.42776|Soldatengrabfeld|
+F|51.21131|6.42934|Muslimisches Grabfeld|
+F|51.21151|6.48321|Städtischer Friedhof Uedding|
+F|51.21280|6.47986|Städtischer Friedhof Uedding|
+F|51.21397|6.58608|Friedhof Vorst|
+F|51.21572|6.42835|Grabfeld der Zwangsarbeiter|
+F|51.21581|6.43198|Memoriam-Garten|
+F|51.21595|6.42890|Städtischer Hauptfriedhof Mönchengladbach|
+F|51.21601|6.42351|Muslimisches Grabfeld|
+F|51.21605|6.42407||
+F|51.22087|6.41961||
+F|51.22119|6.42078|Friedhof des ehemaligen Krankenhauses St. Franziskus|
+F|51.22252|6.47264|Katholischer Friedhof Neuwerk|
+F|51.22639|6.45191|Katholischer Friedhof Bettrath|
+F|51.22794|6.41827|Friedhof Helenabrunn|
+F|51.23854|6.54021|Friedhof Schiefbahn|
+F|51.24140|6.50558|Jüdischer Friedhof Knickelsdorf|
+F|51.24468|6.54948|Jüdischer Friedhof Bertzweg|
+F|51.24597|6.51967|Klosterfriedhof|
+F|51.25628|6.47778|Friedhof Neersen|
+F|51.26145|6.53816|Friedhof Willich|
+F|51.26195|6.53929|Bestattungsfeld|
+F|51.26223|6.53523|Bestattungsfeld|
+F|51.26288|6.49089|Jüdischer Friedhof Anrath|
+F|51.27147|6.46895|Friedhof Anrath|
+F|51.29164|6.59845|Tierfriedhof|
+F|51.29167|6.56719|Friedhof Fichtenhain|
+F|51.29777|6.59823|Fischelner Friedhof|
+F|51.29815|6.59981|Bestattungsfeld für Baumgrabstätten|
+F|51.29904|6.59941|Jüdischer Friedhof Fischeln|
+M|51.20269|6.42616|Edeka Endt|Mo-Sa 07:00-21:00; PH off
+M|51.20376|6.46901|DruckerBuffet|
+M|51.20432|6.45947|Lidl|
+M|51.20445|6.41215|REWE|Mo-Sa 07:00-21:30
+M|51.20451|6.47710|PENNY|
+M|51.20461|6.45888|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|51.20520|6.44647|Polonia Market|
+M|51.20618|6.44645|EDEKA|Mo-Sa 07:00-21:00; Su 07:00-12:00
+M|51.20645|6.46111|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.20763|6.44492|Aldi Süd|Mo-Sa 08:00-20:00
+M|51.20801|6.46057|Kaufland|Mo-Sa 07:00-22:00
+M|51.20856|6.40533|Windberger Markt|
+M|51.21225|6.46450|Aldi Süd|Mo-Sa 07:00-20:00; PH off
+M|51.21236|6.44844|REWE To Go|Mo-Su 00:00-23:59
+M|51.21419|6.46345|Lidl|Mo-Sa 07:00-21:00
+M|51.21437|6.58091|REWE|Mo-Sa 07:00-21:00
+M|51.21713|6.46891|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.22455|6.45192|EDEKA Endt Bettrath|Mo-Sa 07:00-20:00; Su, PH off
+M|51.22702|6.59981|Edeka|Mo-Sa 07:00-22:00
+M|51.22744|6.59834|ALDI Süd|Mo-Sa 07:00-21:00
+M|51.23430|6.53144|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|51.24149|6.53352|Edeka Schiefbahn|Mo-Sa 07:00-21:00
+M|51.24247|6.53573|Q-linaria|Tu-Fr 10:00-13:00,15:00-18:30; Sa 09:00-13:00; PH,Su,Mo off
+M|51.24249|6.53636|BOTEX Sonderpostenvertrieb|Mo-Fr 09:00-18:30; Sa 09:00-14:00; PH,Su off
+M|51.24503|6.52287|Aldi Süd|Mo-Sa 08:00-20:00; PH,Su off
+M|51.24906|6.40598|ALDI Viersen Süd|Mo-Sa 08:00-21:00
+M|51.25109|6.47810|EDEKA Neersen|Mo-Sa 07:00-21:00; Su,PH off
+M|51.25628|6.40246|EDEKA|Mo-Sa 07:00-21:00
+M|51.25912|6.53643|Netto Marken-Discount|Mo-Sa 07:00-21:30
+M|51.26130|6.40495|Kaufland|Mo-Sa 07:00-22:00
+M|51.26179|6.51964|Vienhues Biomarkt|Mo-Fr 08:00-18:00; Sa 08:00-15:00
+M|51.26329|6.55249|Rewe Center|Mo-Sa 07:00-22:00
+M|51.26681|6.53931|Edeka Willich|Mo-Sa 07:00-21:00
+M|51.26698|6.54138|Norma|
+M|51.26769|6.53373|Lidl Willich|Mo-Sa 07:00-21:00
+M|51.26780|6.53828|İzmir Market Willich|
+M|51.26801|6.52900|ALDI Willich|Mo-Sa 08:00-21:00
+M|51.27615|6.55338|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|51.27836|6.46208|Stevens|Mo,Su off; Tu-Fr 09:00-18:00; Sa 09:00-14:00
+M|51.28011|6.45991|Netto Marken-Discount|Mo-Sa 07:00-22:00; PH off
+M|51.28239|6.47234|Stautenhof|Tu-Fr 09:00-18:30; Sa 08:00-14:00
+M|51.28443|6.45257|Aldi Anrath|Mo-Sa 08:00-20:00
+M|51.29900|6.43345|Netto Marken-Discount|Mo-Sa 07:00-21:00
+T|51.20052|6.42690||
+T|51.20927|6.57926||
+T|51.21446|6.58581||
+T|51.21476|6.42639||
+T|51.21887|6.40319||
+T|51.22029|6.40426||
+T|51.22114|6.59773||
+T|51.22220|6.59123||
+T|51.22282|6.59131||
+T|51.22948|6.57888|Toiletten|
+T|51.23676|6.51120||
+T|51.23756|6.51330||
+T|51.25041|6.47736||
+T|51.25469|6.40331||
+T|51.25606|6.47882||
+T|51.26047|6.54544||
+T|51.27055|6.46955||
+T|51.27094|6.46756||
+T|51.28505|6.58302||
+T|51.28632|6.58320||

@@ -1,0 +1,74 @@
+B|50.51992|6.46604|Klein's Backstube|
+B|50.52640|6.47343|Bäckerei Gebrüder Jenniches GbR|
+B|50.52868|6.47535|Friedrichs - der Eifelbäcker|Mo-Fr 05:30-18:00; Sa 05:30-13:00; Su 06:00-16:00
+B|50.53739|6.55567|Café Milz|Mo-Sa 06:00-18:30; Su 07:00-18:00
+B|50.53863|6.55674|Kamps|Mo-Fr 05:00-17:00; Sa 05:00-14:00; Su 07:00-12:00
+B|50.53909|6.55608|Wolter|
+B|50.54293|6.40902|Bäckerei Möhrer|
+B|50.54371|6.57632|Bäckerei Jenniches - Café „Aha”|Mo-Fr 07:00-19:00; Sa 07:00-16:00
+B|50.54747|6.59787|Tilly's Backstübchen|
+B|50.57148|6.50450|Klein’s Backstube|Mo-Sa 07:00-22:00
+B|50.57272|6.49909|Eifeler Brotkörbchen|Tu-Fr 07:00-18:00; Sa 07:00-13:00; Su 07:00-11:00
+C|50.50239|6.56357|Klostercafe|Mo-Fr 12:00-18:00; Sa,Su,PH 11:00-18:00
+C|50.52638|6.47339|Jenniches|
+C|50.52799|6.53231|Golbacher Oase|Th-Su 12:00-20:00
+C|50.52885|6.47491|Eiscafé Serafin|
+C|50.53318|6.48681||
+C|50.53853|6.55603|Solo Qui|
+C|50.53916|6.55618||
+C|50.54099|6.55690|Eiscafe Cortina|Mo-Su,PH 14:00-20:00
+C|50.54395|6.40862|Café Kupp 19|PH,Mo-Su 09:00-18:00; Fr[1] 09:00-21:30; Tu off
+C|50.54659|6.55024|aktivpark|
+C|50.54977|6.57564|McCafé|
+C|50.55532|6.45762|Cafe Chalet|Tu-Fr 06:00-18:00, Sa-Su 08:00-18:00
+C|50.56519|6.44827|Bauerncafé Morsbacher Hof|Apr-Oct: Th-Mo 09:00-18:00; Nov-Mar: Fr-Mo 09:00-18:00
+C|50.57133|6.50117|Etappenziel|Sa-We 08:30-12:30; Th,Fr off
+C|50.57218|6.49979|Dorfgeflüster|
+C|50.57248|6.49945|Eiscafe Calchera|Mo-Tu,Th-Su 12:00-20:00
+C|50.57360|6.49807|Cafe Lou|Th,Su 11:00-18:00; Fr,Sa 11:00-22:00
+F|50.50301|6.56405||
+F|50.50344|6.56481||
+F|50.50619|6.56438||
+F|50.51350|6.54211||
+F|50.51407|6.46242||
+F|50.51923|6.41142|Katholischer Friedhof|
+F|50.51953|6.41372|Evangelischer Friedhof|
+F|50.52528|6.47630|Jüdischer Friedhof|
+F|50.52528|6.47630||
+F|50.52553|6.55967|Friedhof Sötenich|
+F|50.52701|6.47782||
+F|50.52730|6.53405||
+F|50.52893|6.46880||
+F|50.52894|6.47777||
+F|50.53589|6.58051||
+F|50.53981|6.55120|Alter Friedhof|
+F|50.54205|6.41130||
+F|50.54681|6.59595||
+F|50.54724|6.48894||
+F|50.54742|6.56440|Friedhof Kall|
+F|50.55729|6.45089||
+F|50.55911|6.58953||
+F|50.56564|6.49741||
+F|50.57021|6.50597|Jüdischer Friedhof|
+F|50.57221|6.50263||
+F|50.57565|6.50215|Kriegsgräberstätte Gemünd|
+F|50.58371|6.56641|Jüdischer Friedhof Bleibuir|
+F|50.59341|6.57128||
+M|50.51520|6.46539|Lidl|Mo-Sa 08:00-21:00;Su,PH off
+M|50.51551|6.46550|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|50.52008|6.46578|REWE|Mo-Sa 08:00-22:00
+M|50.52803|6.53222|Golbacher Oase|Th-Su 12:00-20:00
+M|50.52896|6.47532|Naturale - Bioladen Schleiden|Tu-Fr 10:00-18:00; Sa 09:30-13:00
+M|50.53689|6.55547|REWE Center|Mo-Sa 07:00-22:00
+M|50.54169|6.55722|Mix Markt|Mo-Fr 09:00-19:00; Sa 09:00-16:00; Su,PH off
+M|50.54330|6.57527|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|50.54524|6.57351|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|50.54610|6.57642|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|50.57143|6.50495|Rewe|Mo-Sa 07:00-22:00
+M|50.57419|6.49618|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+T|50.50234|6.56346||
+T|50.50236|6.56351||
+T|50.50263|6.42979||
+T|50.57822|6.49399||
+T|50.58360|6.44704||
+T|50.58603|6.44807||Mo-Su 10:00-17:00

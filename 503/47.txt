@@ -1,0 +1,61 @@
+B|50.31167|9.45812|Bäckerei Fink|Mo-Fr 06:00-18:00; Sa 06:00-12:30; Su 07:00-10:30
+B|50.31219|9.45645|Fink|Mo-Fr 07:00-18:30; Sa 07:00-15:00
+B|50.31932|9.47304|Der Meisterbäcker|
+B|50.32867|9.59160|Mühlenbäckerei Siemon|Tu-Fr 07:00-18:00; Sa 07:00-12:30; Su 07:30-10:30
+B|50.34504|9.52464|Bäckerei Happ|
+B|50.34753|9.52310|Bäckerei Happ|
+B|50.34761|9.53056|Bäckerei Zirkand|
+B|50.34767|9.52470|Fink|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 06:45-10:30
+B|50.34903|9.52424|Pappert|Mo-Fr 07:00-18:00; Sa 07:00-17:00; Su,PH 07:00-17:00
+B|50.35284|9.53004|Der Meister Bäcker|
+B|50.35319|9.52273|Der Meister Bäcker|
+C|50.31212|9.45875|Von Herzen Café|Mo,Fr,Su 09:00-16:30; We-Th off; Tu 09:00-12:00; Tu 18:00-21:00; Sa 09:00-13:00
+C|50.31277|9.46116|Eiscafé Dolce & Freddo|Mo-Su 10:00-20:00
+C|50.34550|9.52463|Eiscafé Ciao Ciao|
+C|50.34762|9.52740|Wohnzimmer|Tu-Sa 09:00-18:00; Su,PH 09:30-18:00; Mo off
+C|50.35037|9.52385|Fabrice Café|Mo-Sa 05:30-18:00; Su 10:00-18:00
+C|50.38871|9.53123|Segafredo|
+F|50.30506|9.49767|Friedhof Bellings|
+F|50.30711|9.58846|Friedhof Weiperz|
+F|50.31044|9.45017|Friedhof Steinau|
+F|50.31649|9.41771|Friedhof Marborn|
+F|50.31911|9.53374|Friedhof Hohenzell|
+F|50.32447|9.58568|Friedhof Sannerz|
+F|50.32567|9.55484|Friedhof Ahlersbach|
+F|50.32758|9.50395|Friedhof Niederzell|
+F|50.33885|9.59457|Jüdischer Friedhof Vollmerz|
+F|50.34727|9.52883||
+F|50.34816|9.55318|Friedhof Herolz|
+F|50.35117|9.52291|Alter Jüdischer Friedhof|
+F|50.35573|9.52708|Friedhof Schlüchtern|
+F|50.35653|9.52640|Neuer Jüdischer Friedhof Schlüchtern|
+F|50.36090|9.55415||
+F|50.36142|9.55411|Friedhof Elm|
+F|50.37130|9.49045|Friedhof Breitenbach|
+F|50.37156|9.46680|Friedhof Kressenbach|
+F|50.37437|9.41884|Friedhof Ulmbach|
+F|50.39196|9.50114|Friedhof Wallroth|
+F|50.39327|9.42974|Friedhof Uerzell|
+M|50.31237|9.45643|Tante Enso|Mo-Sa 07:00-20:00
+M|50.31275|9.46685|Penny|Mo-Sa 07:00-21:00
+M|50.31887|9.47187|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|50.31951|9.47294|Edeka|
+M|50.34658|9.52404|Naturglück - Dein Biomarkt|Mo-Fr 10:00-18:00; Sa 10:00-14:00
+M|50.34680|9.52451|City Market|Mo-Fr 09:00-19:00; Sa 09:00-18:00
+M|50.35293|9.53015|Herkules E center|Mo-Sa 08:00-21:00; Su,PH off
+M|50.35402|9.53559|PENNY|
+M|50.35543|9.53563|Lidl|Mo-Sa 07:00-21:00
+M|50.35579|9.53532|ALDI Süd|Mo-Sa 08:00-20:00
+M|50.36766|9.42274|nah & frisch|
+M|50.37042|9.42194|Yobsti|24/7
+T|50.31242|9.46181||
+T|50.32525|9.45311||
+T|50.32761|9.45558||
+T|50.33974|9.53802||
+T|50.34069|9.50953||
+T|50.34499|9.52453||
+T|50.34703|9.52529||
+T|50.36065|9.55499||
+T|50.38880|9.53130||
+W|50.31241|9.46114||
+W|50.34716|9.52530||

@@ -1,0 +1,158 @@
+B|51.90280|8.43755|Liening|Mo-Fr 06:00-18:30, Sa 06:00-13:00, Su 07:00-11:00
+B|51.90359|8.41668|Liening|Mo-Fr 06:00-18:30; Sa 06:00-13:00; Su 08:00-11:00
+B|51.91142|8.42518|Reker mein Vitalbäcker|Mo-Sa 07:00-21:00
+B|51.92763|8.59813|Olsson|
+B|51.93408|8.44322||Mo-Fr 05:30-18:00; Sa 05:30-12:30; Su 07:00-11:30
+B|51.93468|8.47598|Glasenapp|Mo-Fr 05:30-18:00; Sa 06:30-12:00; Su 07:30-11:30
+B|51.93583|8.48689|Birkholz|Mo-Fr 05:45-18:00; Sa 05:45-14:00; Su 08:00-16:00
+B|51.93854|8.48607|Bürenkemper|Mo-Sa 07:00-20:00; Su 08:00-11:30
+B|51.93936|8.48205|Feiertag|Mo-Fr 06:00-12:30,14:30-18:00; Sa 06:00-13:00; Su 08:00-10:00
+B|51.94035|8.43552|Jürgens|Mo-Th 05:00-17:00; Fr 05:00-16:00; Sa 05:30-12:00
+B|51.94210|8.49562|Windflöte Backshop|Mo-Sa 06:00-18:00; Su,PH 08:00-16:00
+B|51.94540|8.41231|Glasenapp|Mo-Sa 07:00-19:00
+B|51.94570|8.58168|Pollmeier|
+B|51.94583|8.58646|Hosselmann|
+B|51.94647|8.40945|Glasenapp|Mo-Fr 05:30-18:30; Sa 05:30-12:30; Su 07:00-11:30
+B|51.94674|8.58657|Bäckerei|Mo-Sa 06:00-13:00
+B|51.94718|8.40839|Bürenkemper|Mo-Fr 06:30-18:30, Sa 06:30-18:00, Su 08:00-18:00
+B|51.94832|8.58156|Back World|Mo - Fr 06:00 - 18:00;Sa 06:00 - 14:00;Su 07:00 - 12:00
+B|51.95222|8.57013|Hensel|Mo-Sa 08:00-18:00
+B|51.95419|8.58547|Café Wölke|
+B|51.95550|8.53184|Bäckerei Olsson|
+B|51.95720|8.57927|Backstube Austerschmidt|
+B|51.96232|8.51986|Bäckerei Hensel|Mo-Sa 06:00-18:00; Su 07:30-18:00
+B|51.96545|8.55933|Lechtermann-Pollmeier|
+B|51.97016|8.46346|Bäckerei Bürenkemper|
+B|51.97208|8.54354||
+B|51.97432|8.54100|Bürenkemper|Mo 06:30-18:30; Sa 06:30-17:30; Su 08:00-17:00
+B|51.97835|8.50600|Pollmeier|
+B|51.98345|8.48188|Olsson|
+B|51.98358|8.50576|Bürenkemper|Mo-Sa 07:00-21:00
+B|51.98742|8.48636|Bürenkemper|
+B|51.98832|8.51331|Olsson|Mo-Fr 06:00-18:30; Sa 06:00-18:00; Su 07:00-18:00
+B|51.98921|8.50734|Yildiz|Mo-Sa 07:00-19:00; Su,PH 08:00-15:00
+B|51.99069|8.51068|Bürenkemper|Mo-Fr 06:30-18:30; Sa 06:30-18:00; Su 08:00-17:00
+B|51.99104|8.51020|Bäckerei Pollmeier|Mo-Fr 06:30-18:00, Sa 06:30-16:30, Su 08:00-16:30
+B|51.99211|8.50882|Middelberg|Mo-Fr 05:30-17:00; Sa 07:00-13:00; Su 07:30-12:00
+B|51.99667|8.49907|Yildiz|
+B|51.99729|8.48627|Lamm|
+B|51.99769|8.48790|Olsson|Mo-Fr 05:30-19:00; Sa 05:30-18:00; PH,Su 07:00-18:00
+B|51.99772|8.48419|Lechtermann|
+C|51.90562|8.40187|Mythos|
+C|51.91703|8.58728|Röstwerk|Mo-Tu, Th 13:00-18:00; We, Fr 09:00-18:00; Sa 09:00-14:00
+C|51.91834|8.59488|Leckerbissen|Mo-Fr 05:30-14:00; Sa 07:00-12:00
+C|51.92590|8.55218|Bio-Garten-Café|
+C|51.92748|8.52923|Coffee Fellows|
+C|51.92767|8.59809|Olsson|
+C|51.92958|8.53220|Coffee Fellows|Mo-Su 06:30-21:00
+C|51.93566|8.48850|CAFE Elke Zimmermann|
+C|51.93893|8.44275|Eiscafé Pino|Tu-Su 11:00-21:00
+C|51.94572|8.40969|Eiscafé Dolce Vita|
+C|51.94610|8.55351|Café im Tierheim|Sa 15:00-17:00
+C|51.94610|8.58576|CHEERS|
+C|51.94625|8.58531|Picolo Eis|
+C|51.94658|8.58613|Eis de Pelegrin|PH,Mo-Su 10:00-19:00
+C|51.94690|8.58708|Café Lounge|Mo-Th 09:00-01:00, Fr-Sa 09:00-04:00, Su 10:30-01:00
+C|51.94705|8.58263|Bengi|
+C|51.94709|8.40829|Bürenkemper Café|
+C|51.94806|8.58083|Linda's Café Stübchen|
+C|51.94862|8.40537|EIS-Haus|
+C|51.94912|8.50013|Eiscafé Gelati|Mo-Su 12:00-19:00
+C|51.95228|8.57050|Felia Ice Paradies|
+C|51.95378|8.52917|Cerdo Gelato Club|
+C|51.95418|8.58562|Café Wölke|Mo-Fr 06:30-18:30;Sa 06:30-18:00;Su 07:00-18:00
+C|51.95420|8.57540|Cafe Bistro Katharina|
+C|51.96106|8.52053|Wölke|
+C|51.96826|8.45778|Betulla Eremo Eiscafé u d Pizzeria|Mo-Su 12:00-21:00
+C|51.96898|8.45054|Eiscafé Venezia|
+C|51.97295|8.51813|Cafe Büttner|Mo-Fr 09:00-18:00; Sa 10:00-17:00; Su 10:00-17:00
+C|51.98733|8.51163|Milch mit Honig|
+C|51.98739|8.51171|Eis Cafe Valentino|
+C|51.98842|8.51474|Cafe am Kirchplatz|
+C|51.98883|8.51279|La Tulipe|11:00-20:00
+C|51.99010|8.52996|Naturfreundehaus Brackwede|Su "Nachmittag"; SH off
+C|51.99179|8.50925|Pasam sinit|
+C|51.99790|8.48369|EisCafe "San Remo"|
+C|51.99905|8.53059|Veganes Dorf-Café|
+F|51.90850|8.41572|Horstfriedhof|
+F|51.91561|8.43764|Friedhof der Herz-Jesu-Gemeinde|
+F|51.91944|8.58071|St. Heinrich|
+F|51.92713|8.55892|Friedhof Eckardtsheim|
+F|51.93312|8.45025|Kommunalfriedhof Avenwedde|
+F|51.94040|8.48332|Evangelischer Friedhof Friedrichsdorf|
+F|51.94123|8.48552||
+F|51.94338|8.58591|Alter Friedhof Sennestadt|
+F|51.94374|8.41006|Evangelischer Friedhof Isselhorst|
+F|51.96318|8.55833|Kriegsgräberstätte Buschkamp|
+F|51.97332|8.46272|Friedhof der Ev. Kirchengemeinde Ummeln|
+F|51.97352|8.52619|Sennefriedhof|
+F|51.98243|8.52481|Kath. Friedhof Brackwede|
+F|51.98348|8.52103|Ev. Friedhof Brackwede|
+M|51.90491|8.40505|Lidl|
+M|51.90568|8.40089|Schenke Feinkost|Mo-Sa 08:00-21:00
+M|51.91120|8.42221|Ünlü Market|Mo-Sa 08:00-20:00
+M|51.91121|8.42486|Aldi|Mo-Sa 08:00-20:00
+M|51.91126|8.42516|REWE|Mo-Sa 07:00-22:00
+M|51.91180|8.42640|Frostland|
+M|51.91734|8.58834|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.91903|8.57837|Westhoff|Mo-Sa 07:30-13:00, Mo,Tu,Th,Fr 15:00-18:30, Su 07:30-11:00
+M|51.92752|8.59882|Aldi|Mo-Sa 07:00-21:00
+M|51.93040|8.55584|CAP-Markt|Mo-Fr 07:00-18:00; We 07:00-14:00; Sa 08:00-13:00
+M|51.93678|8.44903|Elli|
+M|51.93789|8.48704|Tippes Weltladen|Th 14:00-18:00
+M|51.93824|8.44532|Elli Markt|Mo-Sa 07:00-21:00
+M|51.93858|8.48596|Combi|Mo-Sa 07:00-21:00
+M|51.93975|8.58054|Paradise Spätkauf|Mo-Sa 10:00-22:00
+M|51.94486|8.41566|Aldi|
+M|51.94549|8.41235|Edeka Dreesbeimdieke|Mo-Sa 07:00-19:00
+M|51.94558|8.49915|IRHA Markt|Mo-Sa 08:00-19:00
+M|51.94567|8.58183|Combi|Mo-Sa 07:00-20:30
+M|51.94575|8.58638|Rewe|Mo-Sa 07:00-21:30
+M|51.94662|8.58623|Bajraktari Markt|
+M|51.94691|8.40860|Naturkost Isselhorst|
+M|51.94756|8.58196|Miran Market|Mo-Sa 08:00-20:00
+M|51.94930|8.59295|Sipan Market|
+M|51.95086|8.49932|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|51.95139|8.56893|Aldi|Mo-Sa 07:00-21:00
+M|51.95243|8.57109|famila|Mo-Sa 09:00-20:00
+M|51.95350|8.57664|Lidl|Mo-Sa 07:00-21:00
+M|51.95746|8.58018|Marktkauf|Mo-Sa 08:00-21:00
+M|51.95939|8.52163|Aldi|Mo-Sa 07:00-20:00; Su,PH off
+M|51.95996|8.52101|Edeka Brinkmann|Mo-Sa 07:00-20:00
+M|51.96240|8.51873|Rewe|Mo-Sa 07:00-22:00
+M|51.96445|8.51895|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|51.96821|8.55328|Feinkost Buschmann|
+M|51.96904|8.55194|Shell Tankstelle|24/7
+M|51.96955|8.55211|Shell Tankstelle|24/7
+M|51.96992|8.46312|Markant|Mo-Sa 08:00-21:00
+M|51.97113|8.46590|Lidl|
+M|51.97509|8.54134|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.98136|8.51657|Aldi|Mo-Sa 07:00-21:00
+M|51.98191|8.49199|IKEA Schwedenshop|Mo-Th 10:00-20:00; Fr 10:00-22:00; Sa 10:00-20:00
+M|51.98251|8.48248|Aldi|Mo-Sa 07:00-21:00
+M|51.98349|8.50573|Combi|Mo-Sa 07:00-21:00
+M|51.98682|8.48730|Halk Market|
+M|51.98723|8.48609|Kaufland|Mo-Sa 07:00-22:00
+M|51.98835|8.51301|ALDI Nord|Mo-Sa 07:00-20:00
+M|51.98925|8.51057|Granellino|Mo,Tu,Th,Fr 09:00-18:30; We 09:00-13:00; Sa 09:00-14:00
+M|51.98952|8.50924|Rumänischer Laden|Mo-Sa 10:00-19:00
+M|51.98988|8.50671|Lidl|Mo-Sa 07:00-21:00
+M|51.99116|8.51005|Reformhaus Bacher|Mo-Fr 09:00-18:30; Sa 09:00-14:00; Su,PH off
+M|51.99539|8.50471|Divine Favour Africa Store|
+M|51.99641|8.49914|Ünlü Market|Mo-Sa 08:00-20:00
+M|51.99722|8.48607|EDEKA Böers|Mo-Sa 08:00-20:00
+M|51.99743|8.48713|Aldi|Mo-Sa 08:00-20:00
+M|51.99780|8.48445|Combi|Mo-Sa 08:00-21:00
+M|51.99935|8.49185|Lidl|
+T|51.90409|8.55603||24/7
+T|51.92751|8.52917||
+T|51.92970|8.53224||
+T|51.92987|8.53224|Nacht-WC|Mo-Su 22:00-06:00
+T|51.93998|8.48394||
+T|51.94570|8.41195||
+T|51.95709|8.57941||
+T|51.97279|8.51892||
+T|51.97975|8.53090||
+T|51.98350|8.52174||
+T|51.98764|8.48591|Kundentoilette Kaufland|
+W|51.99158|8.50993||

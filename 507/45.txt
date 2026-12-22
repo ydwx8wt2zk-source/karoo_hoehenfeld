@@ -1,0 +1,27 @@
+B|50.73109|9.00059|Wolf|Mo-Tu,Th-Fr 05:30-18:00; We,Su off; Sa 05:30-12:00
+B|50.79308|9.18288|Selzer|
+C|50.72807|9.00013|Schlosscafé|Apr-Sep Su 14:00-18:00; Oct-Mar Su 14:00-17:00
+C|50.72812|9.00005|Schlosscafe|Su 13:30-17:30
+C|50.76904|9.10696|Stadtbäckerei Stanzel|
+F|50.70615|9.08734|Friedhof Rülfenrod|
+F|50.70660|9.11626|Friedhof Ehringshausen|
+F|50.72768|9.05923|Friedhof Maulbach|
+F|50.73009|9.00244|Friedhof Homberg (Ohm)|
+F|50.73257|9.19138|Friedhof Zell|
+F|50.74003|9.16055|Friedhof Heimertshausen|
+F|50.74629|9.04143|Friedhof Appenrod|
+F|50.75651|9.06905|Friedhof Erbenhausen|
+F|50.75942|9.02785|Friedhof Dannenrod|
+F|50.75942|9.12990|Friedhof Ober-Gleen|
+F|50.77165|9.10443|Friedhof Kirtorf|
+F|50.77197|9.17347||
+F|50.77670|9.05831|Friedhof Lehrbach|
+F|50.78284|9.19725||
+F|50.79302|9.18567||
+M|50.73013|9.00791|REWE|Mo-Sa 07:00-22:00, Su closed
+M|50.76833|9.10867|Tante Enso|
+T|50.71392|9.10665||24/7
+T|50.71578|9.11198||
+T|50.74768|9.03240||
+T|50.74899|9.03289||
+W|50.72992|9.00225||
