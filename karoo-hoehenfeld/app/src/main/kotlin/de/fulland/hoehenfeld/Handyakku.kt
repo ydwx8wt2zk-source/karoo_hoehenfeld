@@ -1,7 +1,7 @@
 /*
  * Datei: Handyakku.kt
- * Version: 1.0.0
- * Geändert: 21.12.2026 23:28
+ * Version: 1.1.0
+ * Geändert: 22.12.2026 06:18
  */
 package de.fulland.hoehenfeld
 
@@ -49,11 +49,14 @@ object Handyakku {
 		} catch (e: Exception) {
 			emptyList()
 		}
-		val verbunden = try {
-			manager?.getConnectedDevices(BluetoothProfile.GATT).orEmpty()
-		} catch (e: Exception) {
-			emptyList()
-		}
+		// Verbindungen in beide Richtungen: der Karoo fragt an oder das Handy hat sich mit dem Karoo verbunden
+		val verbunden = listOf(BluetoothProfile.GATT, BluetoothProfile.GATT_SERVER).flatMap { profil ->
+			try {
+				manager?.getConnectedDevices(profil).orEmpty()
+			} catch (e: Exception) {
+				emptyList()
+			}
+		}.distinctBy { it.address }
 		val alle = (verbunden + gekoppelt).distinctBy { it.address }
 		val zeilen = mutableListOf("Gekoppelt ${gekoppelt.size}, verbunden ${verbunden.size}")
 		alle.forEach { zeilen += "· ${it.name ?: "ohne Namen"} (${art(it)}${if (it in verbunden) ", verbunden" else ""})" }

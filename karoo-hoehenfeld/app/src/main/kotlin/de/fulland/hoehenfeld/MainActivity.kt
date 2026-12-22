@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.33.0
- * Geändert: 21.12.2026 23:28
+ * Version: 1.34.0
+ * Geändert: 22.12.2026 06:18
  */
 package de.fulland.hoehenfeld
 
@@ -514,6 +514,11 @@ class MainActivity : Activity() {
 				stand.akku?.let { teile += Triple(getString(R.string.varia_akku, listOf("neu", "gut", "ok", "schwach", "leer")[it - 1]), -1, null) }
 			}
 			Variazustand.AUS -> Unit
+		}
+		// Direkt schalten, ohne Lichtautomatik, zum Prüfen der Lichtsteuerung
+		if (stand.zustand == Variazustand.VERBUNDEN) {
+			teile += Triple(getString(R.string.varia_licht_an), -1) { VariaDirekt.licht(true) }
+			teile += Triple(getString(R.string.varia_licht_aus), -1) { VariaDirekt.licht(false) }
 		}
 		if (stand.zustand != Variazustand.SUCHT) teile += Triple(getString(R.string.varia_suchen), R.color.hinweis_trinken, VariaDirekt::suchen)
 		if (stand.nummer != null && stand.zustand != Variazustand.SUCHT) teile += Triple(getString(R.string.varia_vergessen), -1, VariaDirekt::vergessen)
