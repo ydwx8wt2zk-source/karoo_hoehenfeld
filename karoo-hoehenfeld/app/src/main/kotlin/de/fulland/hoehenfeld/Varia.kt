@@ -1,7 +1,7 @@
 /*
  * Datei: Varia.kt
- * Version: 1.8.0
- * Geändert: 22.12.2026 08:33
+ * Version: 1.9.0
+ * Geändert: 22.12.2026 14:34
  */
 package de.fulland.hoehenfeld
 
@@ -283,7 +283,26 @@ object VariaDirekt {
 	}
 
 	// Was gerade zu tun ist: suchen oder mit dem gespeicherten Varia verbinden
+	// Das ANT+-Labor braucht die Kanäle für sich: solange gesperrt, öffnet die normale Verbindung nichts
+	@Volatile
+	private var gesperrt = false
+
+	fun sperren() {
+		gesperrt = true
+		haupt.post {
+			sucheBeenden()
+			radarSchliessen()
+			lichtSchliessen()
+		}
+	}
+
+	fun freigeben() {
+		gesperrt = false
+		haupt.postDelayed({ weiter() }, 1_000)
+	}
+
 	private fun weiter() {
+		if (gesperrt) return
 		val app = context ?: return
 		val quelle = anbieter ?: return
 		if (zustand == Variazustand.SUCHT) {
@@ -720,7 +739,7 @@ object VariaDirekt {
 	private val waechter = object : Runnable {
 		override fun run() {
 			val app = context
-			if (app != null && gebunden && zustand != Variazustand.SUCHT && Einstellungen.varia(app) != null && radarkanal != null && System.currentTimeMillis() - letzte > STILLE_MS) {
+			if (!gesperrt && app != null && gebunden && zustand != Variazustand.SUCHT && Einstellungen.varia(app) != null && radarkanal != null && System.currentTimeMillis() - letzte > STILLE_MS) {
 				radarSchliessen()
 				weiter()
 			}

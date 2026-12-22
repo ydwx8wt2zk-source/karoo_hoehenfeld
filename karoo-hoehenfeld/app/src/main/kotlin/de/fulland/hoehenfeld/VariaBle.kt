@@ -1,7 +1,7 @@
 /*
  * Datei: VariaBle.kt
- * Version: 1.1.0
- * Geändert: 22.12.2026 08:49
+ * Version: 1.2.0
+ * Geändert: 22.12.2026 14:34
  */
 package de.fulland.hoehenfeld
 
@@ -76,6 +76,10 @@ object VariaBle {
 	@Volatile
 	var verbunden = false
 		private set
+
+	// Das ANT+-Labor schreibt mit, was per Bluetooth ankommt
+	@Volatile
+	var beobachter: ((String) -> Unit)? = null
 
 	private val funde = linkedMapOf<String, ScanResult>()
 	private var gatt: BluetoothGatt? = null
@@ -229,6 +233,7 @@ object VariaBle {
 				if (!g.requestMtu(247)) g.discoverServices()
 			} else if (neu == BluetoothProfile.STATE_DISCONNECTED) {
 				verbunden = false
+				beobachter?.invoke("getrennt (GATT-Status $status)")
 				laeuft = false
 				lage = "Getrennt (GATT-Status $status)"
 			}
@@ -289,6 +294,7 @@ object VariaBle {
 			val name = kurz(m.uuid)
 			zaehler[name] = (zaehler[name] ?: 0) + 1
 			roh[name] = hex(daten)
+			beobachter?.invoke("RX $name ${hex(daten)}${BleRadar.ziele(daten)?.let { z -> " | Ziele " + z.joinToString(", ") { "${it.meter} m" } } ?: ""}")
 			if (m.uuid == RADAR) {
 				BleRadar.ziele(daten)?.let {
 					ziele = it

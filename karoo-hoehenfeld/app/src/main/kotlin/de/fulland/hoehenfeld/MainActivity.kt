@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.37.0
- * Geändert: 22.12.2026 08:49
+ * Version: 1.38.0
+ * Geändert: 22.12.2026 14:34
  */
 package de.fulland.hoehenfeld
 
@@ -526,6 +526,8 @@ class MainActivity : Activity() {
 			teile += Triple(getString(R.string.varia_licht_aus), -1) { VariaDirekt.licht(false) }
 			for (nr in 1..4) teile += Triple(getString(R.string.varia_versuch, nr), -1) { VariaDirekt.lichtVersuch(nr) }
 		}
+		// Diagnoselabor für ANT+ und Bluetooth, eigene Seite
+		teile += Triple(getString(R.string.labor_oeffnen), -1) { startActivity(android.content.Intent(this, LaborActivity::class.java)) }
 		// Bluetooth-Test: funkt das Varia bei ausgeschaltetem Licht noch per Bluetooth?
 		teile += Triple(getString(R.string.varia_ble), -1) {
 			// Ohne Standortfreigabe liefert Android keine Suchergebnisse
