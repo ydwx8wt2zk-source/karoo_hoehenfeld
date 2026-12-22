@@ -39,4 +39,15 @@ class VariaTest {
 		val verbinden = Lichtbefehle.verbinden(2, 3253, 5, 0x4B)
 		assertEquals(listOf(33, 1, 0xFF, 0x4B, 0x40, 0xB5, 0x0C, 5), verbinden.map { it.toInt() and 0xFF })
 	}
+
+	@Test
+	fun bluetoothRadar() {
+		fun b(vararg w: Int) = ByteArray(w.size) { w[it].toByte() }
+		assertEquals(true, BleRadar.istLebenszeichen(b(0x12)))
+		// Kopfzeile 0xFD/0, ein Auto bei 40 m, ein ungültiger Eintrag ohne Anwesenheitsbit, ein Auto bei 12 m
+		val ziele = BleRadar.ziele(b(0x22, 0xFD, 0, 0, 0x85, 40, 0, 0x10, 30, 0, 0x86, 12, 1))
+		assertEquals(listOf(BleZiel(6, 12), BleZiel(5, 40)), ziele)
+		assertNull(BleRadar.ziele(b(0x06, 0x30, 5, 0, 0, 9)))
+		assertEquals(listOf(6, 9, 1, 0x1F), BleRadar.lichtBefehl(BleRadar.AUS).map { it.toInt() and 0xFF })
+	}
 }

@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.36.0
- * Geändert: 22.12.2026 07:16
+ * Version: 1.37.0
+ * Geändert: 22.12.2026 08:49
  */
 package de.fulland.hoehenfeld
 
@@ -534,6 +534,10 @@ class MainActivity : Activity() {
 			} else {
 				VariaBle.starten(this)
 			}
+		}
+		if (VariaBle.verbunden) {
+			teile += Triple(getString(R.string.varia_ble_licht_aus), -1) { VariaBle.licht(false) }
+			teile += Triple(getString(R.string.varia_ble_licht_an), -1) { VariaBle.licht(true) }
 		}
 		if (VariaBle.bericht.isNotEmpty()) teile += Triple(VariaBle.bericht, 0, null)
 		if (stand.zustand != Variazustand.SUCHT) teile += Triple(getString(R.string.varia_suchen), R.color.hinweis_trinken, VariaDirekt::suchen)
