@@ -1,7 +1,7 @@
 /*
  * Datei: Varia.kt
- * Version: 1.5.0
- * Geändert: 22.12.2026 06:29
+ * Version: 1.6.0
+ * Geändert: 22.12.2026 06:37
  */
 package de.fulland.hoehenfeld
 
@@ -275,7 +275,7 @@ object VariaDirekt {
 		val nummer = context?.let { Einstellungen.varia(it) }
 		val jetzt = System.currentTimeMillis()
 		val aktuell = if (zustand == Variazustand.VERBUNDEN && jetzt - letzte > 3_000) Variazustand.VERBINDET else zustand
-		val diagnose = "Suchkanäle ${suchkanaele.keys.sorted()} · Radarkanal ${if (radarkanal != null) "offen" else "zu"} · Licht ${if (lichtBereit()) (if (lichtAn) "an" else "aus") else if (lichtkanal != null) "sucht" else "zu"} · Lichtnummer $lichtIndex · Modus $lichtModus · Befehl $befehl · zuletzt gesteuert von ${if (bestaetigt == 0xFF) "niemand" else "$bestaetigt"} (App ${CONTROLLER.toInt() and 0xFF}) · Verbinden $verbindenGesendet× · Funk zugestellt $zugestellt, nicht $nichtZugestellt · Sendeart $sendeart_ · Nachrichten $nachrichten (" +
+		val diagnose = "Suchkanäle ${suchkanaele.keys.sorted()} · Radarkanal ${if (radarkanal != null) "offen" else "zu"} · Licht ${if (lichtBereit()) (if (lichtAn) "an" else "aus") else if (lichtkanal != null) "sucht" else "zu"} · Lichtnummer $lichtIndex · Lichttyp $lichtTyp · Lichtseiten ${lichtSeiten.toSortedMap().values.joinToString(" | ")} · Modus $lichtModus · Befehl $befehl · zuletzt gesteuert von ${if (bestaetigt == 0xFF) "niemand" else "$bestaetigt"} (App ${CONTROLLER.toInt() and 0xFF}) · Verbinden $verbindenGesendet× · Funk zugestellt $zugestellt, nicht $nichtZugestellt · Sendeart $sendeart_ · Nachrichten $nachrichten (" +
 			arten.entries.sortedBy { it.key }.joinToString(", ") { "${it.key} ${it.value}" } + ") · mit Kennung $mitZusatz" +
 			(if (zuletztId.isNotEmpty()) " · Kennung $zuletztId" else "") + (if (zuletztSeite.isNotEmpty()) " · Seite $zuletztSeite" else "") +
 			(if (ereignis.isNotEmpty()) " · $ereignis" else "") + (if (fehler.isNotEmpty()) " · Fehler: $fehler" else "")
@@ -385,6 +385,8 @@ object VariaDirekt {
 	private val lichtArbeiter = Executors.newSingleThreadExecutor()
 	private val quittungen = LinkedBlockingQueue<Boolean>()
 
+	private val lichtSeiten = ConcurrentHashMap<Int, String>()
+
 	@Volatile
 	private var letzterBefehl = 0L
 
@@ -427,7 +429,10 @@ object VariaDirekt {
 					}
 					if (art != MessageFromAntType.BROADCAST_DATA) return
 					val seite = BroadcastDataMessage(nachricht).payload ?: return
-					if (seite.size < 8 || seite[0].toInt() != 1) return
+					if (seite.size < 8) return
+					// Rohdaten aller Seiten des Lichts für die Diagnose
+					lichtSeiten[seite[0].toInt() and 0xFF] = seite.joinToString(" ") { "%02X".format(it.toInt() and 0xFF) }
+					if (seite[0].toInt() != 1) return
 					lichtZuletzt = System.currentTimeMillis()
 					lichtIndex = seite[1].toInt() and 0x3F
 					lichtTyp = (seite[2].toInt() shr 2) and 7
