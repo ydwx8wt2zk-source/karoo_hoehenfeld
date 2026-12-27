@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.38.0
- * Geändert: 22.12.2026 14:34
+ * Version: 1.39.0
+ * Geändert: 27.12.2026 09:19
  */
 package de.fulland.hoehenfeld
 
@@ -192,7 +192,7 @@ class MainActivity : Activity() {
 		super.onResume()
 		Radarleiste.menueOffen = true
 		Helligkeit.anfordern(this, "menu")
-		VariaDirekt.starten(this, VariaDirekt.MENU)
+		Radarverkehr.anzeigen = Einstellungen.eigenesRadar(this)
 		sensoren.run()
 		zuhauseAnzeigen()
 		val erlaubt = Regensperre.erlaubt(this)
@@ -204,7 +204,6 @@ class MainActivity : Activity() {
 	override fun onPause() {
 		uhr.removeCallbacks(sensoren)
 		Helligkeit.freigeben("menu")
-		VariaDirekt.anhalten(VariaDirekt.MENU)
 		Radarleiste.menueOffen = false
 		super.onPause()
 	}
@@ -477,75 +476,16 @@ class MainActivity : Activity() {
 	// Testbereich „Varia direkt“: neu gebaut nur, wenn sich etwas geändert hat, damit Tipps nicht verloren gehen
 	private var variaZuletzt = ""
 
-	override fun onRequestPermissionsResult(nummer: Int, rechte: Array<out String>, ergebnis: IntArray) {
-		super.onRequestPermissionsResult(nummer, rechte, ergebnis)
-		if (nummer == 7 && ergebnis.firstOrNull() == android.content.pm.PackageManager.PERMISSION_GRANTED) VariaBle.starten(this)
-	}
-
 	private fun variaAnzeigen() {
 		val bereich = findViewById<LinearLayout>(R.id.varia_bereich) ?: return
-		val stand = VariaDirekt.stand()
-		val jetzt = System.currentTimeMillis()
 		val teile = mutableListOf<Triple<String, Int, (() -> Unit)?>>()
-		teile += Triple(getString(R.string.varia_test), 0, null)
-		when (stand.zustand) {
-			Variazustand.KEIN_ANT -> teile += Triple(getString(R.string.varia_kein_ant), R.color.hinweis_rot, null)
-			Variazustand.SUCHT -> {
-				val rest = (((stand.suchtBis ?: jetzt) - jetzt) / 1000).toInt().coerceAtLeast(0)
-				teile += Triple(getString(R.string.varia_sucht, rest), -1, null)
-				teile += Triple(getString(R.string.varia_suche_hinweis), 0, null)
-				if (stand.seiten > 0) {
-					val autos = stand.ziele.firstOrNull()?.let { getString(R.string.varia_autos, stand.ziele.size, it.meter.roundToInt(), it.kmh.roundToInt()) } ?: getString(R.string.varia_keine_autos)
-					teile += Triple(getString(R.string.varia_werte, autos, stand.seiten), R.color.menu_an, null)
-				}
-				if (stand.funde.isEmpty()) teile += Triple(getString(R.string.varia_keine), 0, null)
-				for (fund in stand.funde) {
-					val art = getString(if (fund.radar && fund.licht) R.string.varia_radar_licht else if (fund.radar) R.string.varia_nur_radar else R.string.varia_nur_licht)
-					val signal = getString(when {
-						fund.rssi == null -> R.string.varia_mittel
-						fund.rssi > -60 -> R.string.varia_stark
-						fund.rssi > -80 -> R.string.varia_mittel
-						else -> R.string.varia_schwach
-					})
-					teile += Triple(getString(R.string.varia_fund, fund.nummer, art, signal), -1) { VariaDirekt.verbinden(fund.nummer) }
-				}
-			}
-			Variazustand.VERBINDET -> stand.nummer?.let { teile += Triple(getString(R.string.varia_verbindet, it), -1, null) }
-			Variazustand.VERBUNDEN -> {
-				val dauer = ((jetzt - (stand.seit ?: jetzt)) / 1000).toInt()
-				teile += Triple(getString(R.string.varia_verbunden, stand.nummer ?: 0, Tourbild.dauer(dauer)), R.color.menu_an, null)
-				val autos = stand.ziele.firstOrNull()?.let { getString(R.string.varia_autos, stand.ziele.size, it.meter.roundToInt(), it.kmh.roundToInt()) } ?: getString(R.string.varia_keine_autos)
-				teile += Triple(getString(R.string.varia_werte, autos, stand.seiten), -1, null)
-				stand.akku?.let { teile += Triple(getString(R.string.varia_akku, listOf("neu", "gut", "ok", "schwach", "leer")[it - 1]), -1, null) }
-			}
-			Variazustand.AUS -> Unit
+		// Das Varia ist im Karoo gekoppelt und der Karoo zeigt das Radar selbst. Die App blendet ihr Radar deshalb aus, bis man es hier einschaltet.
+		val an = Einstellungen.eigenesRadar(this)
+		teile += Triple(getString(if (an) R.string.radar_eigen_an else R.string.radar_eigen_aus), if (an) R.color.menu_an else -1) {
+			Einstellungen.eigenesRadarSetzen(this, !an)
+			variaAnzeigen()
 		}
-		// Direkt schalten, ohne Lichtautomatik, zum Prüfen der Lichtsteuerung
-		if (stand.zustand == Variazustand.VERBUNDEN) {
-			teile += Triple(getString(R.string.varia_licht_an), -1) { VariaDirekt.licht(true) }
-			teile += Triple(getString(R.string.varia_licht_aus), -1) { VariaDirekt.licht(false) }
-			for (nr in 1..4) teile += Triple(getString(R.string.varia_versuch, nr), -1) { VariaDirekt.lichtVersuch(nr) }
-		}
-		// Diagnoselabor für ANT+ und Bluetooth, eigene Seite
-		teile += Triple(getString(R.string.labor_oeffnen), -1) { startActivity(android.content.Intent(this, LaborActivity::class.java)) }
-		// Bluetooth-Test: funkt das Varia bei ausgeschaltetem Licht noch per Bluetooth?
-		teile += Triple(getString(R.string.varia_ble), -1) {
-			// Ohne Standortfreigabe liefert Android keine Suchergebnisse
-			if (checkSelfPermission(android.Manifest.permission.ACCESS_FINE_LOCATION) != android.content.pm.PackageManager.PERMISSION_GRANTED) {
-				requestPermissions(arrayOf(android.Manifest.permission.ACCESS_FINE_LOCATION), 7)
-			} else {
-				VariaBle.starten(this)
-			}
-		}
-		if (VariaBle.verbunden) {
-			teile += Triple(getString(R.string.varia_ble_licht_aus), -1) { VariaBle.licht(false) }
-			teile += Triple(getString(R.string.varia_ble_licht_an), -1) { VariaBle.licht(true) }
-		}
-		if (VariaBle.bericht.isNotEmpty()) teile += Triple(VariaBle.bericht, 0, null)
-		if (stand.zustand != Variazustand.SUCHT) teile += Triple(getString(R.string.varia_suchen), R.color.hinweis_trinken, VariaDirekt::suchen)
-		if (stand.nummer != null && stand.zustand != Variazustand.SUCHT) teile += Triple(getString(R.string.varia_vergessen), -1, VariaDirekt::vergessen)
-		if (stand.zustand != Variazustand.AUS) teile += Triple(stand.diagnose, 0, null)
-		if (jetzt - Radarverkehr.vomKaroo < 10_000) teile += Triple(getString(R.string.varia_karoo), R.color.hinweis_rot, null)
+		teile += Triple(getString(R.string.radar_eigen_hinweis), 0, null)
 		val zeichen = teile.joinToString("|") { "${it.first}${it.second}${it.third != null}" }
 		if (zeichen == variaZuletzt) return
 		variaZuletzt = zeichen

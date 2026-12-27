@@ -1,7 +1,7 @@
 /*
  * Datei: HoehenfeldExtension.kt
- * Version: 1.61.0
- * Geändert: 22.12.2026 14:34
+ * Version: 1.62.0
+ * Geändert: 27.12.2026 09:19
  */
 package de.fulland.hoehenfeld
 
@@ -17,7 +17,7 @@ import io.hammerhead.karooext.models.PlayBeepPattern
 import io.hammerhead.karooext.models.RideState
 import io.hammerhead.karooext.models.StreamState
 
-class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.64.0") {
+class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.65.0") {
 	private val karooSystem by lazy { KarooSystemService(this) }
 
 	private val akkuwarnung by lazy { Akkuwarnung(karooSystem) }
@@ -50,7 +50,9 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.64.0") {
 		Geist.starten(this, karooSystem)
 		Kraftreserve.starten(this, karooSystem)
 		Radarverkehr.starten(karooSystem)
-		VariaDirekt.starten(this, VariaDirekt.DIENST)
+		// Das Varia läuft wieder über den Karoo, die direkte Verbindung bleibt aus
+		Radarverkehr.anzeigen = Einstellungen.eigenesRadar(this)
+		Einstellungen.variaSetzen(this, null)
 		Radarton.starten(karooSystem)
 		Fahrtverlauf.starten(this, karooSystem)
 		Abbiegen.starten(karooSystem) {
@@ -119,7 +121,6 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.64.0") {
 		Abbiegeleiste.beenden()
 		Radarton.beenden()
 		Radarverkehr.beenden()
-		VariaDirekt.anhalten(VariaDirekt.DIENST)
 		Fahrtverlauf.beenden()
 		wetter.beenden()
 		Halte.beenden()

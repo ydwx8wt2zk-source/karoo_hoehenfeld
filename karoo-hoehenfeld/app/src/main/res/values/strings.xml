@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: strings.xml
-	Version: 1.48.0
-	Geändert: 22.12.2026 14:34
+	Version: 1.49.0
+	Geändert: 27.12.2026 09:19
 -->
 <resources>
 	<string name="app_name">KarooApp</string>
@@ -264,4 +264,7 @@
 	<string name="varia_ble_licht_aus">Bluetooth: Rücklicht aus (Test)</string>
 	<string name="varia_ble_licht_an">Bluetooth: Rücklicht an (Test)</string>
 	<string name="labor_oeffnen">ANT+-Labor (Diagnose) öffnen</string>
+	<string name="radar_eigen_an">Radaranzeige und Töne der App: An</string>
+	<string name="radar_eigen_aus">Radaranzeige und Töne der App: Aus</string>
+	<string name="radar_eigen_hinweis">Das Varia ist im Karoo gekoppelt, der Karoo zeigt das Radar und warnt selbst. Damit nichts doppelt kommt, bleiben Radarleiste, Radarfeld und Radartöne der App aus. Das Rücklicht schaltet die App weiter über den Karoo.</string>
 </resources>

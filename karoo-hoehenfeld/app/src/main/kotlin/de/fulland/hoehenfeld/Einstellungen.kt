@@ -1,7 +1,7 @@
 /*
  * Datei: Einstellungen.kt
- * Version: 1.22.0
- * Geändert: 21.12.2026 09:14
+ * Version: 1.23.0
+ * Geändert: 27.12.2026 09:19
  */
 package de.fulland.hoehenfeld
 
@@ -53,6 +53,7 @@ object Einstellungen {
 	private val ERINNERUNGEN = listOf(2, 3, 5, 10, 15, 0)
 	private const val ERINNERUNGSTON = "erinnerung_ton"
 	private const val RADAR_UEBERALL = "radar_ueberall"
+	private const val EIGENES_RADAR = "eigenes_radar"
 	private const val MAX_PULS = "max_puls"
 	private val PULSBEREICH = 100..230
 	private const val FTP = "ftp"
@@ -242,6 +243,14 @@ object Einstellungen {
 
 	fun erinnerungstonSetzen(context: Context, an: Boolean) {
 		speicher(context).edit().putBoolean(ERINNERUNGSTON, an).apply()
+	}
+
+	// Radaranzeigen und Radartöne der App. Aus, solange der Karoo das Varia selbst anzeigt, sonst kommt alles doppelt.
+	fun eigenesRadar(context: Context): Boolean = speicher(context).getBoolean(EIGENES_RADAR, false)
+
+	fun eigenesRadarSetzen(context: Context, an: Boolean) {
+		speicher(context).edit().putBoolean(EIGENES_RADAR, an).apply()
+		Radarverkehr.anzeigen = an
 	}
 
 	fun radarUeberall(context: Context): Boolean = speicher(context).getBoolean(RADAR_UEBERALL, true)
