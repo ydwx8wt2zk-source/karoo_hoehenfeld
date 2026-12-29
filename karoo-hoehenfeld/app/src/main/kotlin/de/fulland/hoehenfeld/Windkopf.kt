@@ -1,7 +1,7 @@
 /*
  * Datei: Windkopf.kt
- * Version: 1.4.0
- * Geändert: 19.12.2026 18:05
+ * Version: 1.5.0
+ * Geändert: 29.12.2026 20:59
  */
 package de.fulland.hoehenfeld
 
@@ -33,6 +33,7 @@ object Windkopf {
 		val tempo = Format.dezimal(werte.geschwindigkeit?.times(3.6))
 		fett.textSize = 140f * s
 		einpassen(fett, tempo, breite - 190f * s)
+		Zahlenschrift.fuer(fett, tempo)
 		canvas.drawText(tempo, rand, 122f * s, fett)
 
 		// Windpfeil, oben bedeutet Rückenwind
@@ -45,7 +46,7 @@ object Windkopf {
 		fett.textSize = 26f * s
 		val temperatur = werte.temperatur?.let { "${Format.ganz(it)}°" } ?: Format.LEER
 		val temperaturStart = breite - rand - fett.measureText(temperatur)
-		canvas.drawText(temperatur, temperaturStart, 137f * s, fett)
+		canvas.drawText(temperatur, temperaturStart, 137f * s, Paint(fett).also { Zahlenschrift.fuer(it, temperatur) })
 		symbol(context, canvas, R.drawable.ic_temperature, farbe, temperaturStart - 14f * s, 127f * s, 26f * s)
 
 		// Vergleich mit dem Schnitt

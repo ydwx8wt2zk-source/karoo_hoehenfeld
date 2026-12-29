@@ -1,7 +1,7 @@
 /*
  * Datei: ProfilAnsicht.kt
- * Version: 1.6.0
- * Geändert: 20.12.2026 17:39
+ * Version: 1.7.0
+ * Geändert: 29.12.2026 20:59
  */
 package de.fulland.hoehenfeld
 
@@ -139,6 +139,7 @@ object ProfilAnsicht {
 		val schrift = Windkopf.schrift(farbe, Typeface.BOLD).apply { textSize = 24f * s }
 		val text = "${werte.hoehen[gipfel].roundToInt()} m"
 		val halb = schrift.measureText(text) / 2f
+		Zahlenschrift.fuer(schrift, text)
 		canvas.drawText(text, x(gipfel).coerceIn(halb + 4f * s, breite - halb - 4f * s) - halb, y(werte.hoehen[gipfel]) - 9f * s, schrift)
 
 		// Kilometer unter dem Graphen
@@ -175,6 +176,7 @@ object ProfilAnsicht {
 		val mitte = x.coerceIn(halb + 4f * s, breite - halb - 4f * s)
 		val oben = ((kurve + boden) / 2 - hoch / 2).coerceIn(kurve + 8f * s, boden - hoch - 4f * s)
 		canvas.drawRoundRect(mitte - halb, oben, mitte + halb, oben + hoch, 8f * s, 8f * s, Paint(Paint.ANTI_ALIAS_FLAG).apply { color = farbe.hintergrund })
+		Zahlenschrift.fuer(schrift, text)
 		canvas.drawText(text, mitte - halb + 8f * s, oben + 23f * s, schrift)
 	}
 

@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.44.0
- * Geändert: 29.12.2026 18:38
+ * Version: 1.45.0
+ * Geändert: 29.12.2026 20:59
  */
 package de.fulland.hoehenfeld
 
@@ -57,6 +57,7 @@ class MainActivity : Activity() {
 		super.onCreate(savedInstanceState)
 		setContentView(R.layout.activity_main)
 		Windgrenzen.laden(this)
+		Zahlenschrift.holen(this)
 		for (eintrag in Menuseite.entries) findViewById<View>(eintrag.kachel).setOnClickListener { oeffnen(eintrag) }
 		findViewById<View>(R.id.menu_kopf).setOnClickListener { if (seite != null) oeffnen(null) }
 		findViewById<TextView>(R.id.info_version).text = getString(R.string.info_version, packageManager.getPackageInfo(packageName, 0).versionName)

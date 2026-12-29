@@ -1,7 +1,7 @@
 /*
  * Datei: HoehenfeldExtension.kt
- * Version: 1.75.0
- * Geändert: 29.12.2026 20:42
+ * Version: 1.76.0
+ * Geändert: 29.12.2026 20:59
  */
 package de.fulland.hoehenfeld
 
@@ -19,7 +19,7 @@ import io.hammerhead.karooext.models.PlayBeepPattern
 import io.hammerhead.karooext.models.RideState
 import io.hammerhead.karooext.models.StreamState
 
-class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.79.0") {
+class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.80.0") {
 	private val karooSystem by lazy { KarooSystemService(this) }
 
 	private val akkuwarnung by lazy { Akkuwarnung(karooSystem) }
@@ -46,6 +46,7 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.79.0") {
 	override fun onCreate() {
 		super.onCreate()
 		Windgrenzen.laden(this)
+		Zahlenschrift.holen(this)
 		// Das Varia bleibt im Karoo gekoppelt, das Radar ist dort im Profil aus. Die App liest es direkt und bittet den Karoo dafür um den ANT-Funk.
 		karooSystem.connect { verbunden ->
 			if (verbunden && Einstellungen.varia(this) != null) karooSystem.dispatch(RequestAnt(ANT_KENNUNG))

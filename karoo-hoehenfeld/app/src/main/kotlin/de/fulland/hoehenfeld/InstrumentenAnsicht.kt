@@ -1,7 +1,7 @@
 /*
  * Datei: InstrumentenAnsicht.kt
- * Version: 1.5.0
- * Geändert: 29.12.2026 20:28
+ * Version: 1.6.0
+ * Geändert: 29.12.2026 20:59
  */
 package de.fulland.hoehenfeld
 
@@ -77,7 +77,7 @@ object InstrumentenAnsicht {
 				textAlign = lage
 			}
 			Windkopf.einpassen(schrift, text, maxBreite)
-			drawText(text, x, y, schrift)
+			drawText(text, x, y, schrift.also { Zahlenschrift.fuer(it, text) })
 		}
 
 		fun Canvas.balken(x: Float, y: Float, breite: Float, hoehe: Float, anteil: Float, farbe: Int) {

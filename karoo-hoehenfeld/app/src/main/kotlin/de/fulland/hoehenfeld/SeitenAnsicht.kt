@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsicht.kt
- * Version: 1.18.0
- * Geändert: 21.12.2026 09:02
+ * Version: 1.19.0
+ * Geändert: 29.12.2026 20:59
  */
 package de.fulland.hoehenfeld
 
@@ -218,6 +218,7 @@ object SeitenAnsicht {
 	fun passendeGroesse(text: String, groesse: Float, maxBreite: Float, stil: Int): Float {
 		val paint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
 			typeface = Typeface.create(Typeface.DEFAULT, stil)
+			Zahlenschrift.fuer(this, text)
 			textSize = groesse
 		}
 		val gemessen = paint.measureText(text)

@@ -1,7 +1,7 @@
 /*
  * Datei: Maler.kt
- * Version: 1.6.0
- * Geändert: 29.12.2026 20:28
+ * Version: 1.7.0
+ * Geändert: 29.12.2026 20:59
  */
 package de.fulland.hoehenfeld
 
@@ -103,16 +103,27 @@ object Farbstil {
 	}
 }
 
-// Schmale, fette Schrift für große Zahlen (Roboto Condensed, OFL), einmal geladen
+// Schmale, fette Schrift für alle Zahlen der App (Roboto Condensed, OFL, Lizenz in assets), einmal geladen
 object Zahlenschrift {
 	@Volatile
 	private var schrift: Typeface? = null
 
 	fun holen(context: Context): Typeface = schrift ?: (try {
-		Typeface.createFromAsset(context.assets, "zahlen_schmal.ttf")
+		if (Build.VERSION.SDK_INT >= 26) context.resources.getFont(R.font.zahlen_schmal) else Typeface.create("sans-serif-condensed", Typeface.BOLD)
 	} catch (e: Exception) {
 		Typeface.create("sans-serif-condensed", Typeface.BOLD)
 	}).also { schrift = it }
+
+	// Zahlen wie 11:01, 104 m oder NP 195 bekommen die schmale Schrift, Wörter nicht
+	fun istZahl(text: String): Boolean {
+		val ziffern = text.count { it.isDigit() }
+		return ziffern > 0 && ziffern >= text.count { it.isLetter() }
+	}
+
+	// Setzt die schmale Schrift, wenn der Text eine Zahl ist und die Schrift schon geladen wurde
+	fun fuer(stift: Paint, text: String) {
+		if (istZahl(text)) schrift?.let { stift.typeface = it }
+	}
 }
 
 // Zeichenhilfen mit den Maßen der 480 Punkte breiten Vorlage
@@ -173,6 +184,7 @@ class Maler(val context: Context, val nacht: Boolean, private val faktor: Float)
 
 	fun wort(canvas: Canvas, text: String, x: Float, y: Float, groesse: Float, farbe: Int, fett: Boolean = true, maxBreite: Float = 999f, lage: Paint.Align = Paint.Align.CENTER) {
 		val stift = stift(farbe, groesse, fett)
+		if (Zahlenschrift.istZahl(text)) stift.typeface = Zahlenschrift.holen(context)
 		stift.textAlign = lage
 		Windkopf.einpassen(stift, text, maxBreite)
 		canvas.drawText(text, x, y, stift)
