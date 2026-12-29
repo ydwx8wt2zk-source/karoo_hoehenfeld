@@ -1,0 +1,57 @@
+B|52.45018|5.03669|Bakker Koning|
+B|52.45606|5.03680|Van den Berg's bakery - Karin's oliebollenkraam|Tu-Sa 11:00-17:30
+B|52.46047|5.03547|Mastenbroek|Mo-Su 08:00-17:00
+B|52.46159|5.03639|Bakkerij de haring|We-Sa 08:00-14:00; Su 08:00-12:00
+B|52.49300|5.07472|Madeleine|
+B|52.49364|5.07542|Woltje's Backerij|
+B|52.49391|5.07384|2-in-1 Bakkerij|
+B|52.49423|5.06983|Bakkerij van Pooij|
+B|52.49425|5.07541|Banketbakkerij Zwarthoed|
+B|52.49438|5.07655|Old Bakery Volendam|
+B|52.49521|5.07721|Sweet Little Things|
+B|52.49772|5.05255|Bakkerij van Pooij|
+C|52.41828|5.06926||
+C|52.42069|5.06573|Rustpunt Schapenhouderij Lammes|
+C|52.42831|5.04233|Theetuin 't Einde|
+C|52.44991|5.03633|Pim in|
+C|52.45687|5.10454||
+C|52.45907|5.03677|Coffee & Cacao|Tu-Fr 09:30-17:30; Sa 09:30-17:00; Su 10:30-17:00
+C|52.45941|5.11446|Rustpunt Boerderij Terlouw|
+C|52.46027|5.03693|IJssalon Dolci & Gelati|
+C|52.46861|5.04779||
+C|52.48803|5.05869|IJssalon Willem Honingh|
+C|52.49428|5.07636|Eetcafé’t HavenGat|
+C|52.49443|5.07660|Café de Boer|
+C|52.49477|5.07676|IJs & Wafelhuis Volendam|
+F|52.41296|5.02470||
+F|52.41806|5.06913|Gemeentelijke Begraafplaats Uitdam|
+F|52.43259|5.03275||
+F|52.45492|5.02945|Begraafplaats Rooms Katholieke kerk Monnickendam|
+F|52.45651|5.03396||
+F|52.45727|5.03880|Joodse begraafplaats Monnickendam|
+F|52.45831|5.10355||
+F|52.46312|5.02729|Algemene Begraafplaats Monnickendam|
+F|52.49645|5.07705|RK Begraafplaats|
+M|52.42837|5.07420|EuroParcs Minimarkt|Mo,Th-Sa 12:00-20:00
+M|52.45014|5.03649|Albert Heijn|Mo-Sa 08:00-21:00; Su 09:00-19:00
+M|52.45482|5.04042|DekaMarkt|Mo-Sa 07:30-21:00; Su 08:00-20:00
+M|52.45611|5.10526|Albert Heijn|Mo-Th 08:00-18:30; Sa 08:00-18:00; PH,Su closed; Fr 08:00-20:00
+M|52.45879|5.03111|SPAR express|Mo-Fr 06:00-21:00; Sa-Su 08:00-21:00
+M|52.49233|5.06241||Mo-Fr 05:30-20:00; Sa 07:30-19:30; Su 08:00-19:00
+M|52.49386|5.07218|Albert Heijn|Mo-Sa 08:00-20:00; Su 09:00-19:00
+M|52.49776|5.05305|Albert Heijn|
+M|52.49933|5.07004|Vomar|Mo-Sa 07:30-21:00; Su 08:00-21:00
+T|52.41821|5.06884||
+T|52.45649|5.10516||
+T|52.45686|5.10418||
+T|52.45850|5.10133||
+T|52.45855|5.04479||
+T|52.46029|5.03696||
+T|52.46068|5.13666||
+T|52.49283|5.07392||
+T|52.49380|5.07579||
+T|52.49386|5.07202||
+T|52.49534|5.07735||
+W|52.43237|5.03290||
+W|52.45664|5.10487||
+W|52.45905|5.03637||

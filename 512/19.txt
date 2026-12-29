@@ -1,0 +1,33 @@
+B|51.22469|3.97768|Otto's ambachtelijke bakkerij|We-Fr 06:30-16:00; Sa,Su 06:30-13:00
+B|51.22612|3.80017|Bakkerij de Putter|Tu-Fr 08:00-18:00; Sa 08:00-16:00
+B|51.26563|3.91026|Dees De Echte Bakker|
+B|51.28055|3.83435||
+C|51.20139|3.81053|Tearoom Cortado|
+C|51.21698|3.89257|Theetuin De Mol|Apr-Oct Th-Su 11:00-17:00; Apr-Oct Mo-We "Na reservering"; Nov-Mar "Na reservering"
+C|51.22509|3.97737|Benelux|We,Th 13:00-24:00, Fr 13:00-01:00, Sa 11:00-01:00, Su 10:00-24:00; Mo,Tu off
+C|51.22689|3.80047|'t Stremijn|
+C|51.23524|3.90407|'t Gemeentehuis|
+F|51.20072|3.88914||
+F|51.20150|3.93885|Begraafplaats Kruisstraat|
+F|51.20472|3.81184|Begraafplaats Zelzate|
+F|51.22056|3.97983|Begraafplaats Koewacht|
+F|51.22769|3.97669|Begraafplaats Koewacht|
+F|51.23474|3.82919||
+F|51.23533|3.90512||
+F|51.26390|3.90318|Begraafplaats Burchtlaan|
+F|51.26633|3.91101|Kerkhof Heilige Gregorius de Grote|
+F|51.26974|3.89487|Begraafplaats Westerzicht|
+F|51.27883|3.83192||
+F|51.28141|3.83173||
+M|51.20048|3.80779|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|51.20088|3.81015|Carrefour Express|
+M|51.22391|3.80137|Lidl|Mo-Sa 08:00-21:00; Su 08:00-20:00
+M|51.22480|3.80125|Albert Heijn|Mo-Su 08:00-21:00
+M|51.22717|3.97408|PLUS|Mo-Fr 08:00-20:00; Sa,Su 08:00-19:00
+M|51.26654|3.90871|Albert Heijn|PH,Mo-Su 08:00-21:00
+M|51.26714|3.90875|ALDI|
+M|51.26716|3.89327||Mo-Fr 06:00-22:00; Sa 07:00-22:00; Su off
+M|51.28066|3.83508|SPAR Martens|
+T|51.20995|3.82525||
+T|51.22755|3.81748||
+W|51.28097|3.83567||24/7

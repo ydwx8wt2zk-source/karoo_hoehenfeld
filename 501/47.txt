@@ -1,0 +1,24 @@
+B|50.15217|9.59049|Witti's Backtreff|Tu-Th, Sa 06:30-12:30; Fr 06:30-12:30, 15:30-18:30
+B|50.17845|9.57507|Hermann Trüb|
+B|50.19369|9.47444|Bäckerei Trüb|
+C|50.19251|9.47307|Eiscafé Jossagalerie|
+F|50.10646|9.40266|Friedhof Mosborn|
+F|50.11054|9.51384|Wald-der-Stille Flörsbachtal|
+F|50.11124|9.43751|Friedhof Kempfenbrunn|
+F|50.11909|9.54894||
+F|50.12629|9.47687||
+F|50.12668|9.47682|Friedhof Lohrhaupten|
+F|50.13112|9.41583|Friedhof Flörsbach|
+F|50.14078|9.55109|Friedhof Wohnrod|
+F|50.15160|9.58857||
+F|50.16981|9.47744|Friedhof Pfaffenhausen|
+F|50.17073|9.41653|Friedhof Lettgenbrunn|
+F|50.17888|9.57624||
+F|50.19086|9.47062|Friedhof Oberndorf|
+M|50.11083|9.44039|Der Dorfladen|Mo-Fr 05:00-13:00; Sa 09:00-12:00
+M|50.16923|9.47429|Mein Markt Hohmann|Mo-Sa 07:00-12:00; Th,Fr 07:00-12:00,14:30-18:00
+T|50.12190|9.47218||
+T|50.12721|9.47777||
+T|50.13270|9.55039||
+T|50.16277|9.49332||
+W|50.13293|9.55176||

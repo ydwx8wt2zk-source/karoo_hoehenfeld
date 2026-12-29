@@ -1,0 +1,57 @@
+B|52.24754|6.21719|MultiVlaai|Mo-Fr 08:00-18:00; Sa 08:00-17:00; Su 10:30-16:00
+B|52.24762|6.21566|Bakker Bart|
+B|52.24779|6.21611|Nollen|
+B|52.24871|6.21689|Petit Four|Tu-Sa 08:30-17:00
+B|52.25016|6.28498|Nollen|
+B|52.26043|6.22470|Nollen|
+C|52.20072|6.20164|De Hoek|
+C|52.20832|6.36655|Theeschenkerij Lekkers! van de Broer|Jul,Aug: Tu-Su 11:00-17:00; May,Jun,Sep: Fr-Su 11:00-17:00
+C|52.20849|6.30891|Rustpunt Educatieboerderij Velthorst|
+C|52.21786|6.34366|Rustpunt Natuurkampeerterrein De Vrolijk|24/7
+C|52.22086|6.39337|Rustpunt Verwoldsehof|
+C|52.23184|6.23475|Rustpunt Tegenover de Oxerhof|
+C|52.23865|6.35712|Rustpunt Kooifarm|
+C|52.24161|6.38822|De Wippert|
+C|52.24862|6.22169|'t Hof van Colmschate|Mo 15:00-22:30; Tu 15:00-24:00; We off; Th 15:00-01:00; Fr 12:00-01:00; Sa 13:00-01:00; Su 13:00-22:30
+C|52.25595|6.29173|Rustpunt De Flierweide|
+C|52.25841|6.30080|Rustpunt Stichting Rustpunt|
+C|52.26013|6.35375|Rustpunt Mini camping Coolewee|
+C|52.26668|6.24818|Rustpunt de Brandkoele|
+C|52.26787|6.34970|Rustpunt Pixie|
+C|52.27349|6.22959|Heerlijkheid Linde|Fr 10:00-17:00; Sa 10:00-16:00; Su 11:00-16:00
+C|52.27514|6.29741|Rustpunt Zorgboerderij Erve Oostermaet|
+C|52.27970|6.35100|Rustpunt Diekerhookse Mölle De Hegeman|
+C|52.28083|6.31178|Rustpunt mini boerencamping Campeerd|
+C|52.28571|6.27331|Rustpunt Wormenkwekerij de Lange Pier|Mo-Su 10:00-17:00
+C|52.29049|6.20201|Rustpunt Museum AFS|Mo-Su 09:00-21:00
+C|52.29101|6.37800|Rustpunt SVR minicamping Ter Stal|
+C|52.29803|6.31973|Rustpunt Stichting Okkenbroek's Dorpshuis Ons Centrum|
+C|52.29815|6.31968||
+C|52.29908|6.24853|Rustpunt De Zussen van Salland|
+F|52.20103|6.36687|Algemene Begraafplaats|
+F|52.20866|6.22949|Rooms-katholieke Begraafplaats|
+F|52.22874|6.38651||
+F|52.24591|6.22280||
+F|52.24777|6.22211||
+F|52.25092|6.29750||
+F|52.25092|6.29907||
+F|52.25122|6.28310|Oude Algemene Begraafplaats|
+F|52.27792|6.27144||
+F|52.29238|6.32053|Begraafplaats|
+F|52.29238|6.32053||
+F|52.29248|6.29632||
+M|52.20217|6.20267|Jumbo|Mo-Sa 08:00-20:00; Fr 08:00-21:00; Su 12:00-18:00
+M|52.20728|6.29678|SPAR|Mo-Fr 08:00-19:00; Sa 08:00-18:00; Su 09:00-13:00
+M|52.24783|6.21730|Jumbo|Mo-Sa 07:00-21:00; Su 08:00-21:00
+M|52.24810|6.21547|Albert Heijn|Mo-Su 08:00-22:00
+M|52.24850|6.29005|Jumbo|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-18:00; Su 10:00-16:00
+M|52.25453|6.20685|PLUS|Mo-Sa 08:00-21:00; Su 09:00-20:00
+M|52.26058|6.22436|Albert Heijn|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00
+M|52.26073|6.22431|ALDI|Mo-Sa 08:00-20:00; Su 12:00-18:00
+M|52.27735|6.27215|SUPER Lettele|Mo-Fr 08:30-12:30, 14:30-18:00; Sa 08:30-16:00
+M|52.29819|6.32111|Ons dagelijks eten|Th-Sa 09:00-12:00,15:00-19:00
+T|52.25668|6.29253||
+T|52.25709|6.29426||
+W|52.20721|6.29794||24/7
+W|52.24220|6.21836||
+W|52.24757|6.21692|Join The Pipe|

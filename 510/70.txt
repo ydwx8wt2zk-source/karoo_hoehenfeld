@@ -1,0 +1,36 @@
+B|51.00826|14.08950|Bäckerei Tschulik|
+B|51.01309|14.06163|Bäckerei Willkommen|
+B|51.02570|14.01305||Mo-Fr 07:00-17:00
+B|51.04150|14.11928|Bäckerei Gäbel|Tu-Fr 06:30-17:30; Sa 06:30-11:00; Mo,Su,PH off
+B|51.04212|14.06675|Bäckerei Willkommen|
+B|51.04658|14.07638|Bäckerei & Konditorei Mehnert|Mo-Fr 07:00-19:00; Sa 07:00-15:00; PH off
+B|51.04968|14.08404|Göhler´s Feinbäckerei & Café|Fr 07:00-17:00; Mo-Th,Sa,Su,PH off
+B|51.05075|14.08925|Landbäckerei Schmidt|Mo-Sa 07:00-18:00
+B|51.08868|14.10355|Hantsch|
+C|51.02703|14.00759|Eiscafé Reinholz|May-Sep: Mo-Su 13:00-18:00; Oct-Apr: Mo-Su 14:00-17:00
+C|51.04893|14.08437|Eisgarten Stolpen|
+C|51.04902|14.08125|Café am Tor|Mo-Fr 06:30-18:00; Sa 06:00-12:00
+C|51.04930|14.08221|Eiscafé Goldener Löwe|Sa-Su 10:00-17:00 // "nach Vereinbarung"
+C|51.04960|14.08268|Eisstübchen|May-Oct: Th 12:00-19:00; Sa,Su 12:00-17:00; PH off
+C|51.05036|14.08699|Landgut Lietze|We-Su 12:00-17:00
+C|51.06339|14.01697|Cafe Seeblick|
+F|51.01118|14.06584||
+F|51.03934|14.05292||
+F|51.04236|14.11688|Sammelgrab der Opfer des Luftangriffs vom 19.04.1945|
+F|51.04257|14.11676||
+F|51.04527|14.06916||
+F|51.04857|14.07792||
+F|51.05258|14.17279||
+F|51.05580|14.00103||
+F|51.06724|14.11830||
+F|51.08617|14.01756||
+F|51.08679|14.06967||
+M|51.04650|14.07623|PENNY. Stolpen|Mo-Sa 08:00-20:00; PH off
+M|51.05017|14.13940||
+M|51.05095|14.08920|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+T|51.02730|14.00753||
+T|51.04780|14.08366||
+T|51.04850|14.08530||
+T|51.04878|14.08293||
+T|51.05053|14.08707||
+W|51.02314|14.18155||

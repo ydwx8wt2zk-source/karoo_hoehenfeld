@@ -1,0 +1,20 @@
+B|52.31505|11.76881|Steinecke|Mo-Fr 06:00-18:00; Sa 06:00-11:00; Su,PH off
+B|52.31580|11.60322|Bäckerei Düsedau|Tu-Fr 05:30-18:00; Sa 05:30-11:00
+B|52.31628|11.60874|Ihr Landbäcker|
+C|52.31623|11.61030|Colbitzer Eismann|Mo-Su 11:00-17:00
+C|52.31860|11.76839|Eiscafe Ilse Blaschke|
+F|52.30811|11.66384|Friedhof Schricke|
+F|52.31193|11.75699|Friedhof Rogätz|
+F|52.31975|11.61264|Friedhof der evangelischen Kirchengemeinden Colbitz|
+F|52.32123|11.68132||
+F|52.36183|11.73344||
+F|52.37360|11.77115||
+F|52.37832|11.73774|Friedhof Wenddorf|
+F|52.38118|11.68058||
+F|52.38717|11.65418||
+F|52.39179|11.78955||
+F|52.39641|11.71826||
+M|52.31577|11.60961|NP|Mo-Fr 08:00-20:00; Sa 07:00-20:00
+M|52.31615|11.60865|Netto|Mo-Sa 07:00-20:00
+M|52.32213|11.76154|Edeka|Mo-Sa 08:00-20:00; Su,PH off
+M|52.35899|11.73284|Dorfladen Schröter|Tu-Fr 07:30-13:00,15:00-18:00; Sa 07:00-12:00

@@ -1,0 +1,35 @@
+B|53.21374|7.65605|Bäckerei Ripken|Mo-Fr 06:30-12:30, Tu,Fr 14:30-18:00, Sa 06:30-13:00, Su 07:30-11:00
+B|53.21847|7.76165|Bäckerei Ripken - Backcafé im Edekamarkt|Mo-Fr 07:00-20:00, Sa 08:00-20:00
+B|53.22063|7.75676|Hoppmann|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su 08:00-16:00
+B|53.24734|7.77076|Bäckerei Ripken|
+B|53.25434|7.71080||
+C|53.21492|7.79817|Bistro-Café bei Möbel Eilers|
+C|53.21654|7.76018|Eiscafé Venezia|PH,Sa,Su 12:00-20:00; Tu-Fr 14:00-20:00
+C|53.21689|7.76931|Landhaus Friesenrose - Hotel-Teestube-Café|Th-Su 14:00-17:00
+C|53.24728|7.77074|Holzofencafé Ripken|
+F|53.20927|7.67242|Friedhof Detern|
+F|53.21215|7.66778|Friedhof Detern|
+F|53.21549|7.74354|Friedhof Vreschen-Bokel|
+F|53.21682|7.76531|Friedhof Augustfehn|
+F|53.23019|7.70397||
+F|53.23165|7.76779|Friedhof Augustfehn II|
+F|53.24445|7.73270||
+F|53.24491|7.62495||
+F|53.24738|7.62632|Friedhof Filsum|
+F|53.25292|7.70958||
+F|53.25452|7.70838|Alter Friedhof|
+F|53.26761|7.67518|Friedhof Lammertsfehn|
+F|53.26761|7.68763|Friedhof Nordgeogsfehn|
+F|53.26898|7.66926|Alter Friedhof|
+M|53.21123|7.66437|EDEKA Schwarze|Mo-Sa 08:00-20:00
+M|53.21616|7.76141|Lidl|Mo-Sa 07:00-21:00
+M|53.21832|7.76151|EDEKA|Mo-Sa 08:00-20:00
+M|53.21907|7.76169|ALDI Nord|Mo-Sa 07:00-20:00
+M|53.23802|7.63482|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su off
+M|53.23893|7.62765|nah & frisch|
+M|53.25267|7.70464|nah und gut Wissmann|Mo-Sa 07:00-20:00
+M|53.26305|7.75597|REWE To Go|24/7
+T|53.21517|7.74326||
+T|53.21581|7.64695||
+T|53.22077|7.75829||
+W|53.22107|7.75981||

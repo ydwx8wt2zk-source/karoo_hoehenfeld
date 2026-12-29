@@ -1,0 +1,75 @@
+B|50.31011|4.87839|Patisserie Boulangerie Pierret Philippe|Tu-Sa 07:00-18:00; Su 07:00-16:30
+B|50.31740|4.84509|Biscuiterie Destrée|We-Su 10:00-18:00
+B|50.32630|4.87880|Boulangerie Aux Mille Délices|Mo-Fr 08:00-12:30,14:00-19:00; Sa-Su 07:30-12:30,13:30-18:30; Th off
+B|50.32736|4.87864|Boulangerie Saint-Honoré|Tu-Sa 07:15-18:45; Su 07:15-17:00
+B|50.36482|4.99252|La chouette enfarinée|
+B|50.37718|4.87242|Le Fournée Gourmande|
+B|50.37742|4.87067|Le Four a Pain|
+B|50.37744|4.87059|La Fraterie|
+B|50.38505|4.81165|Boulangerie Ancion|
+B|50.38621|4.99413|Pâtisserie Pierson|Mo-Su 07:45-21:00
+B|50.38730|4.80404|Boulangerie Dos Prazeres|
+B|50.38991|4.82287|Boulangerie Pâtisserie Lefranc|
+C|50.33551|4.99607|Cafétaria|
+C|50.35773|4.88097||
+C|50.39674|4.82632|Corner café|
+F|50.30356|4.84168|Cimetière de Haut-le-Wastia|
+F|50.30721|4.89263|Cimetière Yvoir III|
+F|50.31039|4.87954|Cimetière d'Anhée|
+F|50.31340|4.94272|Cimetière Purnode I|
+F|50.31532|4.91335|Nouveau cimetière d'Évrehailles|
+F|50.31642|4.94456|Cimetière Purnode II|
+F|50.31767|4.97318|Cimetière Dorinne I|
+F|50.32005|4.91315|Cimetière d'Évrehailles|
+F|50.32066|4.98173|Cimetière Dorinne II|
+F|50.32175|4.83364|Cimetière de Warnant|
+F|50.32983|4.87587|Cimetière Yvoir I et II|
+F|50.33606|4.98209|Cimetière Durnal II|
+F|50.33673|4.98516|Cimetière Durnal I et III|
+F|50.34468|4.83836||
+F|50.34811|4.86610|Cimetière Godinne I et II|
+F|50.34814|4.96103|Cimetière de Crupet|
+F|50.34883|4.86554|Cimetière Godinne III|
+F|50.35193|4.91147|Cimetière Mont II|
+F|50.35301|4.90273|Cimetière Mont I|
+F|50.35935|4.87073|Cimetière de Rivière|
+F|50.36122|4.85736||
+F|50.36354|4.94172||
+F|50.36555|4.82078||
+F|50.37367|4.96629|Cimetière de Maillen|
+F|50.37867|4.89482|Cimetière de Lustin|
+F|50.38084|4.86263|Cimetière de Profondeville|
+F|50.38839|4.82100|Cimetière de Bois-de-Villers|
+F|50.38861|4.82038||
+F|50.39347|4.98934||
+F|50.39948|4.94636||
+M|50.30822|4.88088|Sun7 Anhée|
+M|50.30968|4.87776|Proxy Delhaize|Mo-Su 07:00-20:00
+M|50.31916|4.91328|Au panier de Victor|Mo-Su 08:00-20:00
+M|50.32779|4.87763|Au panier de Victor|
+M|50.32802|4.87530|Carrefour Express|
+M|50.33396|4.80346|Delhaize|
+M|50.34737|4.87333|Spar (Colruyt)|Mo-Sa 08:00-20:00; Su 08:00-13:00
+M|50.35756|4.87262|Bonjour|
+M|50.37694|4.97034|La P'tit Boutique|
+M|50.37714|4.87280|Carrefour Express|Mo-Su,PH 08:00-20:00
+M|50.37721|4.90427|L'épicerie de Lustin|Mo-Su,PH 08:00-19:00
+M|50.38820|4.80457|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|50.39028|4.98620|Night & Day|
+M|50.39064|4.81148|Proxy Delhaize|
+M|50.39205|4.81462|Bi'OK|Mo 13:00-19:00; Tu-Sa 09:00-19:00; Su 09:00-13:00
+M|50.39594|4.82730|Intermarché|
+T|50.31246|4.87882||
+T|50.32185|4.94266||
+T|50.32596|4.87834||
+T|50.32617|4.97515||24/7
+T|50.33520|4.99423||
+T|50.33551|4.99597||
+T|50.33667|4.98492||24/7
+T|50.33816|4.87050||24/7
+T|50.34672|4.85839||
+T|50.34826|4.96162||
+T|50.36070|4.86304||
+T|50.38068|4.86718||
+W|50.34677|4.85834||
+W|50.34781|4.84093||

@@ -1,0 +1,44 @@
+B|48.20414|8.64893|'s Backkörble|
+B|48.21156|8.76102|Bäckerei Besenfelder|Mo-Fr 06:00-13:00,14:00-18:30; Sa 06:00-13:00; Su 08:00-11:00
+B|48.22712|8.78920|Bäckerei Milles|
+B|48.23645|8.77286|Bäckerei Milles - Dorfladen Dormettingen|Mo-Fr 06:30-13:00, Th 14:00-18:00, Sa 06:30-12:00, PH off
+B|48.26722|8.70603|Bäckerei Keck|
+B|48.29981|8.61370|Backkörble|
+C|48.20604|8.62212|Segafredo|24/7
+C|48.20606|8.62565|Segafredo|
+C|48.21153|8.75790|Café Baier|
+C|48.21174|8.76022|Zollhaus|Mo-We 17:00-23:00, Fr,Sa 17:00-02:00, Su 14:00-21:00
+C|48.25972|8.63073|Tante Liese|Th 14:00-19:00; Fr 09:30-22:00; Sa 09:30-19:00; Su 14:00-19:00
+C|48.28617|8.72286|City Eis|Mo-Su 12:00-21:30
+C|48.28697|8.72449|Backhaus Mahl|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su 07:30-16:00
+F|48.21010|8.76076|Friedhof Schömberg|
+F|48.21106|8.65393|Friedhof Dietingen|
+F|48.21538|8.76775|Palmbühl|
+F|48.22152|8.71613||
+F|48.22189|8.75053|KZ-Friedhof|
+F|48.22483|8.78464|Friedhof Dotternhausen|
+F|48.23066|8.64395||
+F|48.23288|8.69383|Friedhof Gößlingen|
+F|48.23459|8.77541|Friedhof Dormettingen|
+F|48.24108|8.72222||
+F|48.24273|8.74079|Friedhof Dautmergen|
+F|48.24696|8.65920||
+F|48.25225|8.68454||
+F|48.26129|8.63351|Friedhof Harthausen|
+F|48.26435|8.70099|Friedhof Leidringen|
+F|48.27519|8.64655|Friedhof Trichtingen|
+F|48.28403|8.74800|Friedhof Isingen|
+F|48.28433|8.72026|Friedhof Rosenfeld|
+F|48.29409|8.68536|Friedhof|
+F|48.29478|8.70074|Friedhof|
+M|48.20339|8.75942|EDEKA Koch|Mo-Sa 08:00-21:00
+M|48.20431|8.76164|Norma|
+M|48.23293|8.79415|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|48.23375|8.79467|Lidl|
+M|48.28707|8.71315|EDEKA aktiv markt|Mo-Sa 08:00-21:00
+M|48.28836|8.71212|PENNY|
+T|48.20599|8.62551||
+T|48.20609|8.62231||24/7
+T|48.21099|8.76900||
+T|48.23021|8.76925||
+T|48.28592|8.72673||

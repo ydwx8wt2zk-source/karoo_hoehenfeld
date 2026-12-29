@@ -1,0 +1,54 @@
+B|48.30880|10.70841|Bäckerei Schnell|
+B|48.31261|10.72775|Brotladen|Tu-Fr 09:30-17:00; Sa 09:30-13:00; Su,PH off
+B|48.31633|10.64181|Bäckerei Höck|
+B|48.33050|10.73136|Vollwertbäckerei Schneider|Mo-Fr 06:30-18:00; Sa 06:30-12:00; Su 08:00-11:00
+B|48.33169|10.73867|Bäckerei Wünsche|
+B|48.35491|10.77815|Bäckerei Niedermair|Mo-Sa 05:30-18:00; Su,PH 08:00-17:00
+B|48.35904|10.78446|Ihle|Mo-Sa 06:00-20:00; Su 08:00-11:00
+B|48.35958|10.78540|Bäckerei Niedermair|Mo-Fr 06:00-19:00; Sa 07:00-19:00
+B|48.39362|10.69480||
+B|48.39398|10.69402|Rieger|Mo-Fr 05:00-18:00; Sa 05:00-15:00; PH closed
+C|48.34018|10.69143|Kultur Café|
+C|48.35408|10.77549|Café Karibu|Fr 15:00-18:00
+C|48.35409|10.77558|Deutsch Café|Tu 16:00-18:00
+C|48.39439|10.69503|Sabs Cafe|Mo-We off; Th-Sa 10:00-15:00; Su 11:00-15:30
+F|48.30280|10.61419||
+F|48.30658|10.60435||
+F|48.30909|10.71085|Friedhof Margertshausen|
+F|48.31012|10.65629|Friedhof Aretsried|
+F|48.31499|10.64248|Friedhof Ustersbach|
+F|48.32194|10.71221|Friedhof Wollishausen|
+F|48.32511|10.65069|Friedhof Mödishofen|
+F|48.32943|10.72362|Friedhof Gessertshausen|
+F|48.33862|10.77179|Friedhof Anhausen|
+F|48.34117|10.69096|Friedhof Kutzenhausen|
+F|48.34775|10.73297|Friedhof Deubach|
+F|48.35233|10.77854|Friedhof Diedorf|
+F|48.35517|10.74760|Friedhof Willishausen|
+F|48.35639|10.63430|Friedhof Häder|
+F|48.36158|10.68657||
+F|48.36890|10.71422||
+F|48.37471|10.75169|Friedhof Biburg|
+F|48.38742|10.79523||
+F|48.39413|10.68524||
+F|48.39852|10.60402|Friedhof|
+M|48.31782|10.65194|Edeka|Mo-Sa 07:00-20:00
+M|48.32384|10.67865|REWE|Mo-Sa 07:00-20:00
+M|48.32862|10.72790|Mühlenladen Welzhofer|Tu-Fr 08:00-12:00; 13:00-17:00, Sa 08:00-12:00
+M|48.33150|10.73850|Edeka Kreuzer|Mo-Sa 06:00-20:00
+M|48.34211|10.73391|Edeka - Wagner Markt|Mo-Th 07:30-18:30; Fr 07:30-19:00; Sa 07:30-13:00
+M|48.35834|10.78088|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|48.35891|10.78416|REWE|Mo-Sa 07:00-20:00
+M|48.35965|10.78628|Lidl|Mo-Sa 07:00-20:00
+M|48.35994|10.78705|ALDI Süd|Mo-Sa 07:00-20:00; Su off
+M|48.36563|10.69837|Getränkemarkt Schluckspecht|
+M|48.39347|10.69511|Edeka Kreuzer|Mo-Sa 07:00-20:00
+M|48.39387|10.69391|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|48.39475|10.69180|Herzstück Horgau|Mo 09:00-12:30, Tu-Fr 09:00-18:00, Sa 08:00-14:00, PH off, We off
+M|48.39674|10.60700|Aldi Süd|Mo-Sa 08:00-20:00
+M|48.39924|10.60057|Hofladen|
+T|48.31249|10.72808||
+T|48.31297|10.72765||
+T|48.39691|10.61036||
+T|48.39862|10.61111||
+W|48.32956|10.72411||

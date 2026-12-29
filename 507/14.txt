@@ -1,0 +1,109 @@
+B|50.70428|2.84015|Boulangerie Decouvelaere|Mo,We-Sa 06:30-19:00; Su 06:30-12:30
+B|50.71263|2.93251|Boulangerie de la Grand Place|Mo-Tu 06:00-13:00,15:00-19:00; Th-Fr 06:00-13:00,15:00-19:00; Sa 06:00-12:30
+B|50.75423|2.94841|Lambin Pollet|
+B|50.75502|2.94775|Hillewaere|
+B|50.76680|2.89815|De Garde|
+B|50.78298|2.82528|Pauwlyn Kris|
+C|50.70349|2.88337|Au Bureau Café PMU|
+C|50.70617|2.86717|La Clef de Hollande|
+C|50.74320|2.82343|het hazekasteel|
+C|50.76509|2.89803|Café du centre|
+C|50.77927|2.80815|Au Chalet|
+C|50.78306|2.82686|Het Labyrinth|
+C|50.78315|2.82548|Dries 7 Foods and Drinks|We-Fr 10:00-21:00, Sa-Su 10:00-22:00
+F|50.70051|2.85425||
+F|50.70128|2.85324|Deutscher Soldatenfriedhof Pont-de-Nieppe|
+F|50.70463|2.80224|Trois Arbres Cemetery|
+F|50.70506|2.84277|Cimetière communal de Nieppe|
+F|50.70523|2.84245||
+F|50.70542|2.84254||
+F|50.70587|2.84138||
+F|50.70752|2.88838||
+F|50.70962|2.89294|Motor Car Corner Cemetery|
+F|50.70987|2.90209|Tancrez Farm Military Cemetery|
+F|50.71141|2.91189|Le Touquet Railway Crossing Cemetery|
+F|50.71294|2.93803||
+F|50.71523|2.81938|Pont-d'Achelles Military Cemetery|
+F|50.71850|2.89611|Gunners Farm Military Cemetery|
+F|50.71860|2.89875|Calvaire (Essex) Military Cemetery|
+F|50.72073|2.88197|London Rifle Brigade Cemetery|
+F|50.72094|2.83893|Maple Leaf Cemetery|
+F|50.72538|2.87958|Ploegsteert Churchyard|
+F|50.72546|2.87904|Cimetière de Ploegsteert|
+F|50.72903|2.89787|Lancashire Cottage Cemetery|
+F|50.73271|2.88089|Strand Military Cemetery|
+F|50.73566|2.90101|Rifle House Cemetery|
+F|50.73597|2.95268||
+F|50.73707|2.89997|Ploegsteert Wood Military Cemetery|
+F|50.73723|2.80549|Westhof Farm Cemetery|
+F|50.73772|2.88210|Berks Cemetery Extension|
+F|50.73772|2.88271|Hyde Park Corner (Royal Berks) Cemetery|
+F|50.74072|2.89998|Toronto Avenue Cemetery|
+F|50.74107|2.86990|Underhill Farm CWGC Cemetery|
+F|50.74216|2.89836|Mud Corner CWGC Cemetery|
+F|50.74393|2.89874|Prowse Point Military Cemetery|
+F|50.74509|2.82945||
+F|50.74606|2.82649||
+F|50.74618|2.82609|Nieuwkerke Churchyard, Commonwealth Plot|
+F|50.75290|2.86428|La Plus Douve Farm Cemetery|
+F|50.75316|2.96345|Bas-Warneton (Neerwaasten) Communal Cemetery|
+F|50.75320|2.96301|Cimetière de Bas-Warneton|
+F|50.75444|2.86356|Ration Farm (La Plus Douve) Annexe CWGC Cemetery|
+F|50.75489|2.84762|Kandahar Farm Cemetery|
+F|50.75635|2.94906||
+F|50.75676|2.85561|Saint-Quentin Cabaret Military Cemetery|
+F|50.75698|2.94845|Warneton (Waasten) Communal Cemetery|
+F|50.75875|2.90665|Bethleem Farm West Cemetery|
+F|50.75962|2.85483|Wulvergem Churchyard CWGC Cemetery|
+F|50.75983|2.85451||
+F|50.76089|2.91129|Bethleem Farm East Cemetery|
+F|50.76362|2.84392|Wulverghem-Lindenhoek Road Military Cemetery|
+F|50.76446|2.89100|Messines Ridge British Cemetery|
+F|50.76634|2.90216|Begraafplaats Mesen|
+F|50.76652|2.99470|Cimetière de Comines|
+F|50.76710|2.86032|R.E. Farm Cemetery|
+F|50.76727|2.99398|Comines (Komen) Communal Cemetery, Commonwealth Plot|
+F|50.76894|2.84497|Pond Farm CWGC Cemetery|
+F|50.77015|2.83322|Packhorse Farm Shrine CWGC Cemetery|
+F|50.77393|2.90493|Cabin Hill CWGC Cemetery|
+F|50.77451|2.86189|Lone Tree Cemetery|
+F|50.77659|2.82371|Lindenhoek Chalet Military Cemetery|
+F|50.77838|2.86710|Spanbroekmolen British Cemetery|
+F|50.77907|2.80771|Frans massagraf - Ossuaire Kemmelberg|
+F|50.77940|2.90047|Derry House CWGC Cemetery N°.2|
+F|50.78233|2.89221|Torreken Farm CWGC Cemetery N°.1|
+F|50.78389|2.82631||
+F|50.78408|2.82642|Kemmel Churchyard|
+F|50.78434|2.85388|Irish House CWGC Cemetery|
+F|50.78496|2.87685|Wytschaete Military Cemetery|
+F|50.78629|2.82933|Kemmel Chateau Military Cemetery|
+F|50.78646|2.96510||
+F|50.78666|2.82998||
+F|50.78782|2.88405||
+F|50.79045|2.88978|Somer Farm Cemetery|
+F|50.79150|2.84124|La Laiterie Military Cemetery|
+F|50.79373|2.90172|Oosttaverne Wood Cemetery|
+F|50.79992|2.87313|Croonaert Chapel Cemetery|
+M|50.70434|2.83825|Proxi|
+M|50.71287|2.88549|ALDI|
+M|50.71752|2.88558|Extra|
+M|50.72624|2.87588|ALDI|
+M|50.72669|2.88018|Chez Hélène|
+M|50.73785|2.95647|Match|
+M|50.75176|2.98516|Lidl|Mo-Sa 08:30-20:00; Su 08:30-12:15
+M|50.76353|2.96263|Bio|Fr 08:30-12:30,13:30-18:00; Sa 09:00-12:00; PH,Su-Th off
+M|50.76615|2.98766|Petrolys|Mo-Fr 07:30-19:00;Sa 08:00-19:00
+M|50.78227|2.83046|De Polka|Mo-Sa 07:00-18:30; We off; Su 07:00-12:30
+M|50.78596|2.88313|Apetijtje|
+T|50.73562|2.87946||
+T|50.74348|2.86622||
+T|50.74579|2.82691||
+T|50.74585|2.82623||
+T|50.74651|2.88705||
+T|50.76550|2.89780||
+T|50.77617|2.81685||
+W|50.70500|2.84338||
+W|50.71191|2.93686||
+W|50.74579|2.82694||
+W|50.75677|2.94800||
+W|50.78656|2.96494||

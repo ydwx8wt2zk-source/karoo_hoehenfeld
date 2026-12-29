@@ -1,0 +1,58 @@
+B|51.51304|13.39264|Raddatz|
+B|51.51529|13.39574|Konditorei & Café Beeg|Tu-Fr 09:00-18:00; We 13:00-18:00; Sa,Su 14:00-17:00
+B|51.51582|13.39497|Bubner|Mo-Sa 06:00-18:00; Su 06:30-18:00
+B|51.51615|13.39358|Sternenbäck|Mo-Fr 06:00-17:00; Sa 07:00-10:30
+B|51.54822|13.36160||
+B|51.54848|13.38341|Bäckerei Dorn|Tu-Fr 06:30-13:00
+B|51.58226|13.23400|Schmidt|Th-Fr 05:30-17:00; Sa 05:30-12:00
+B|51.58549|13.24868|Hoffmann|Mo-Fr 06:00-18:00
+B|51.58583|13.24440|Hoffmann|Mo-Fr 06:00-18:00
+B|51.58646|13.38425|Bäckerei Biernacki|Tu-Fr 07:00-12:00, 14:00-17:00; Sa 07:00-10:00
+B|51.58687|13.24218|Bäckerei Viko Getzschmann|Mo-Fr 06:00-18:00; Sa 06:00-11:00
+B|51.58760|13.23551|Bubner|Mo-Sa 06:00-20:00; Su 06:00-10:00
+B|51.58812|13.24830||
+B|51.58985|13.23609|Raddatz|Mo-Sa 07:00-20:00
+B|51.59756|13.30678|Feinbäckerei Sachse|
+C|51.50174|13.28503|Galerie Café|Sa-Su 10:00-17:00
+C|51.51635|13.39455|Stadtcafe Dörschel|
+C|51.51685|13.39299|Eiscafé Mani|Mo-Su,PH 09:00-17:00
+C|51.52501|13.26132|der Kräuterhof|
+C|51.54715|13.37027|"Zum Fährmann"|
+C|51.57104|13.34994|Cafe Elsterstübchen|Apr-Oct: Tu-Su 14:00+
+C|51.58283|13.24268|Eis Eck 1a|
+C|51.58589|13.24010|Eiscafe Winter|Mo-Su, PH 14:00-18:00
+C|51.58718|13.23366|Cafe Hoffmanns Eishof|
+C|51.59500|13.26089|Eis Cafe Bar Bönisch|
+C|51.59623|13.30397|Eiscafe Winter|Mo-Tu,Th-Su 14:00-18:00; We off
+F|51.50204|13.28454||
+F|51.51586|13.34754||
+F|51.51858|13.38583|Stadtfriedhof|
+F|51.52850|13.29677||
+F|51.53533|13.22939|Friedhof Lönnewitz|
+F|51.54259|13.27826|Friedhof Marxdorf|
+F|51.54643|13.34051|Friedhof Zinsdorf|
+F|51.55086|13.36391||
+F|51.55099|13.38347|Friedhof Winkel|
+F|51.55152|13.29595|Friedhof Beiersdorf|
+F|51.56895|13.24963|Dorfkirche Schmerkendorf|
+F|51.58218|13.20912||
+F|51.58466|13.35871|Friedhof Beutersitz|
+F|51.58684|13.39606|Friedhof Wildgrube|
+F|51.58717|13.31585|Jüdischer Friedhof Uebigau|
+F|51.58821|13.22622||
+F|51.59492|13.29336||
+M|51.51316|13.39246|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.51733|13.39367|Aldi|Mo-Sa 07:00-20:00; PH off
+M|51.51755|13.39369|Edeka|Mo-Sa 07:00-20:00; PH off
+M|51.54809|13.29394|Fischer Lebensmittel|
+M|51.56933|13.24703|Ökohof Gotsgarten Hofladen|Fr 10:00-18:00
+M|51.57767|13.24517|REWE|Mo-Sa 07:00-22:00; PH off
+M|51.58777|13.23543|Netto|Mo-Sa 08:00-20:00; PH off
+M|51.58825|13.24803|PENNY. Am Kiebitzsee|Mo-Sa 07:00-21:00; PH off
+M|51.58996|13.23639|Netto Marken-Discount|Mo-Sa 07:00-20:00
+T|51.51577|13.39212||
+T|51.51600|13.39549||06:00-20:00; Nov-Mar 07:00-17:00
+T|51.54741|13.37015||unknown
+T|51.57097|13.35005||
+T|51.58415|13.24671||
+T|51.59584|13.26314||

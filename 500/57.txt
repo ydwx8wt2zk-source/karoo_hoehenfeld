@@ -1,0 +1,37 @@
+B|50.01579|11.50264|Lanzendorfer Backparadies|
+B|50.02925|11.56641|Fränkische Dorfbäckerei (nur Lieferservice: Morgengold Frühstücksdienste)|
+B|50.05902|11.51273|Bäckerei Schwab|
+B|50.07022|11.55010|Sesselmann|
+B|50.09174|11.41690|Bäckerei Dippold|
+B|50.09214|11.58081|Dumler|Mo-Fr 05:30-18:00; Sa 06:00-12:00
+B|50.09324|11.45595|Kreuzer's Bäckeria|Mo-Sa 06:00-20:00, Su,PH 07:30-20:00; Jan 01,Jan 06: off; easter -2 days off; Dec 25,Dec 26: off
+B|50.09450|11.58374|Bäckerei Lerner|Tu,Fr 06:30-18:00; We,Th,Sa 06:30-12:00; Su 07:00-11:00,14:00-17:00; Mo off
+B|50.09765|11.44101|Kreuzer's Backhäusla|Mo 06:00-12:00, Tu-Fr 06:00-18:00, Sa 06:00-12:00; Su 07:30-10:30; PH "Feiertag: unbekannt"
+B|50.09786|11.58872|Lanzendorfer Backshop|
+B|50.09886|11.59084|Backhaus Kutzer|
+B|50.09971|11.45062|Grünwehrbeck|Mo-Fr 06:00-18:00, Sa 06:00-12:00; PH off
+C|50.09315|11.45597|Kreuzer|
+C|50.09326|11.45627||
+C|50.09330|11.58088|Glücksschiene|Th-Fr 08:00-11:30,14:00-17:00; Sa-Su 13:00-17:00
+F|50.00936|11.40720||
+F|50.01647|11.49972||
+F|50.02983|11.56850|Friedhof Harsdorf|
+F|50.03970|11.41893||
+F|50.06061|11.59690||
+F|50.06241|11.59744||
+F|50.07204|11.54844||
+F|50.08663|11.45193||
+F|50.09262|11.58780||
+F|50.09317|11.42054|Friedhof|
+M|50.02438|11.49767|Lidl|Mo-Sa 07:00-20:00; PH off
+M|50.03830|11.48850|ALDI Süd|Mo-Sa 08:00-20:00
+M|50.08712|11.49180|Hofladen Rangabauer|
+M|50.09797|11.58859|Edeka Föhn|
+M|50.09906|11.59121|Netto Marken-Discount|Mo-Sa 07:00-20:00
+T|50.01668|11.49950||24/7
+T|50.03236|11.47290||
+T|50.03319|11.47194||
+T|50.03811|11.48987||
+T|50.05812|11.54458||
+T|50.08799|11.45728||
+T|50.09877|11.40282||

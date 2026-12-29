@@ -1,0 +1,75 @@
+B|51.20209|4.03636|Van Laere Wim|
+B|51.20322|4.03864|Arto|We-Fr 06:30-17:00; Sa 06:30-16:00; Su 06:30-13:00; Mo,Tu off
+B|51.20585|4.04029|De Boey|
+B|51.21052|4.07280|Filip en Ilse|
+B|51.21755|4.12830|De Boey|Mo-Tu off; We-Fr 07:00-18:00; Sa 08:00-16:30; Su 08:00-13:00
+B|51.22192|4.12344|Stefan|
+B|51.23270|4.04408|Bakker Kris|
+B|51.23537|4.04333|Bakkerij Van Bunderen|
+B|51.25344|4.08621|Bakkerij Rombaut|
+B|51.26232|4.05197|Boussen Culinair|
+B|51.26721|4.08952|Van Mijel|
+B|51.27636|4.05029|Bakkerij Risseeuw|Mo-Th 08:00 - 17:30 ; Sa 07:30-17:00 ; Su 08:00-14:00
+B|51.27973|4.05259|Bakkerij de Bruijne|Mo,We-Fr 08:00-17:30; Tu 09:00-14:00; Sa 07:30-15:00
+B|51.29016|4.17511|Bakkerij Maes-Schoofs|
+B|51.29201|4.17371|Croissanterieke|
+B|51.29226|4.16630|Van De Perre|
+C|51.20667|4.07851|Den Bengel|
+C|51.20673|4.07825|Malpertus|
+C|51.20751|4.07911|'t Nief Veloken|We,Sa 09:30-17:30, Th 12:00-01:00, Fr 12:00-19:00, Su 09:30-19:00; Mo,Tu off
+C|51.21906|4.11298|De Route|
+C|51.24607|4.12529|IJshoeve De Boey|
+C|51.25368|4.14479|Den Ouden Hof|
+C|51.27727|4.04744|'t Perronneke|Mo-Fr 09:30-17:30; Sa 09:30-17:00; Su 12:00-18:00
+C|51.27931|4.05046|Koffiebar 'de Beleving'|
+C|51.27955|4.05206|My health mate|We-Mo 12:00-17:30
+C|51.28050|4.05496||
+C|51.28217|4.05845|The Schuur|
+F|51.21020|4.04007|Begraafplaats Stekene Centrum|
+F|51.21085|4.07610|Begraafplaats Kemzeke|
+F|51.21960|4.12819|Begraafplaats Sint-Gillis-Waas|
+F|51.22158|4.19644|Begraafplaats Vrasene|
+F|51.23434|4.04005|Begraafplaats Hellestraat|
+F|51.25179|4.02124||
+F|51.25655|4.09286|Begraafplaats De Klinge|
+F|51.25692|4.18474|Begraafplaats Verrebroek|
+F|51.26230|4.14833|Begraafplaats Meerdonk|
+F|51.26259|4.05483|RK Begraafplaats|
+F|51.26929|4.09195||
+F|51.27592|4.06020|Begraafplaats|
+F|51.28537|4.05674||
+F|51.28566|4.05668||
+F|51.29206|4.16070||
+F|51.29259|4.17501|Begraafplaats Kieldrecht|
+M|51.20453|4.03726|Jumbo|Mo 12:30-20:00; Tu-Sa 08:00-20:00; Su 08:00-12:30
+M|51.20477|4.04171|AD Delhaize|
+M|51.20503|4.03947|Den Artisjok|Tu-Fr 08:00-17:30; Sa 08:00-16:00
+M|51.20787|4.07556|Proxy Delhaize|Tu-Sa 08:00-18:30; Mo 13:00-18:30; Su,PH 08:00-13:00
+M|51.20948|4.04567|ALDI|Mo-Sa 08:30-19:00
+M|51.21087|4.07320|shop n go Delhaize|
+M|51.21233|4.03333|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|51.21824|4.13207|ALDI|Mo-Sa 08:30-19:00
+M|51.22019|4.06665|Al Dente|
+M|51.22123|4.12252|Carrefour|
+M|51.22353|4.12618|Collect & Go Colruyt|
+M|51.22444|4.12572|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|51.24901|4.06562|Batista-Koemans|
+M|51.25053|4.08463|Comarkt|Mo 12:30-19:30; Tu-Sa 08:00-19:30; Su 08:00-12:30
+M|51.25352|4.06624||Mo-Sa 07:00-20:00, PH,Su 08:00-20:00
+M|51.25789|4.06425|PLUS Mangnus|Mo-Sa 08:00-20:00; Su 08:00-19:00
+M|51.27494|4.04785|Lidl|Mo-Fr 08:00-21:00; Sa,Su 08:00-20:00
+M|51.27645|4.04666|ALDI|
+M|51.27660|4.04450|Albert Heijn XL|Mo-Sa 08:00-22:00; Su 08:00-20:00
+M|51.27702|4.04418|Jumbo|PH "unknown"; Mo-Sa 08:00-21:00, Su 08:00-20:00
+M|51.27750|4.04749|Jumbo|Mo-Sa 08:00-21:00, Su 08:00-19:00
+M|51.27876|4.05098|Schillemans & Zonen|
+M|51.27984|4.05287|Taiba supermarkt en slagerij|
+M|51.28527|4.05343|Texaco Hulst|Mo-Fr 07:00-21:00, Sa 08:00-21:00, PH,Su 09:00-21:00
+M|51.28984|4.17436|Carrefour Market|
+M|51.29012|4.17514||
+M|51.29133|4.17352|Alvo|
+T|51.21034|4.03939||
+T|51.21900|4.11288||Mo-Su 10:00-19:00
+T|51.27948|4.05366||
+W|51.21929|4.11250||24/7
+W|51.27768|4.04903||

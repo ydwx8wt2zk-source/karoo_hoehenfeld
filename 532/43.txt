@@ -1,0 +1,46 @@
+B|53.20103|8.75516|Bäckerei Behrens|
+B|53.20110|8.75649|Meyer Mönchhof|Mo-Fr 07:00-19:00; Sa 07:00-18:00; Su 07:00-11:00
+B|53.22443|8.79750|Bäckereimeister Haferkamp|Mo-Sa 06:00-20:00; PH off
+B|53.23231|8.75583|Bäckerei Rolf|Mo-Sa 08:00-21:00; Su,PH off
+B|53.25325|8.70932||
+C|53.22560|8.79489|Bäckerei Rolf|Mo-Fr 06:00-17:00; Sa 06:00-13:00; Su,PH 07:30-11:30
+C|53.22746|8.78813|Eiscafe Cortina|Mo-Sa 09:30-20:30; Su,PH 11:00-20:00
+C|53.22796|8.78569|Rolfs Cafe|Mo-Fr 07:30-18:00; Sa 07:00-17:00; Su,PH 12:00-17:00
+C|53.22807|8.78568|Eiscafé Dolomiti|
+C|53.22816|8.78739|Bäckerei Rolf|Mo-Fr 06:30-18:30; Sa 06:30-13:00; Su,PH off
+C|53.22970|8.79089|Mühlencafé|Mo-Fr 08:00-12:00
+C|53.23011|8.78465|Gelato Durigon|
+C|53.23194|8.77733|Café Findorff|
+C|53.23211|8.75602||
+C|53.23361|8.79109|Starke Bäcker|Mo-Sa 06:30-13:00; Su 08:00-11:00
+C|53.23369|8.79377|Cafe im Krankenhaus|Mo-Fr 08:00-17:00; PH,Sa,Su 12:00-17:00
+C|53.27197|8.60234|Alte Genossenschaft|Sa-Su 14:00-18:00
+C|53.27538|8.60471|Cafe am Mühlenteich|We-Su 14:00-18:00
+C|53.27799|8.76067|Hofcafe Hülseberg|Sa, Su 14:00-18:00
+C|53.29272|8.67772|Schwalben-Stübchen|
+F|53.20777|8.72515||
+F|53.22080|8.79409||
+F|53.22521|8.66452|Waldfriedhof|
+F|53.22540|8.79139||
+F|53.23327|8.62812|Eggestedter Friedhof|
+F|53.24736|8.68263|FriedWald Bremer Schweiz|
+F|53.28477|8.70559|Friedhof Garlstedt|
+F|53.28502|8.75066|Friedhof Hülseberg|
+F|53.28769|8.61009|Kriegsgräberstätte|
+M|53.20132|8.75677|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|53.21710|8.77920|Rewe|Mo-Sa 07:00-22:00
+M|53.22306|8.79860|Kiosk 72|
+M|53.22365|8.78258|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|53.22453|8.79768|Rewe|Mo-Sa 06:00-22:00
+M|53.22706|8.78887|Aldi|Mo-Sa 07:00-20:00
+M|53.22723|8.78697|Zana Orient-Markt|
+M|53.22743|8.78712|Aleco Bio-Supermarkt|Mo-Sa 08:00-20:00
+M|53.22984|8.78454|Reformhaus Ratjen|Mo,Tu,Th,Fr 09:00-17:00; We,Sa 09:00-13:00
+M|53.23177|8.77796|Marktkauf|Mo-Sa 08:00-21:00
+M|53.23197|8.75616|famila|Mo-Sa 08:00-20:00; PH off
+M|53.23270|8.77585|Lidl|Mo-Sa 09:00-21:00
+M|53.23291|8.75304|Aldi|Mo-Sa 07:00-20:00; PH off
+T|53.22304|8.79790||
+T|53.22344|8.78676||
+T|53.22570|8.79027||
+T|53.24978|8.68370||

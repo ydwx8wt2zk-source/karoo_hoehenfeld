@@ -1,0 +1,33 @@
+B|49.60240|9.42954|Gärtnersmühle|
+B|49.60515|9.47679|Gärtnersmühle|
+B|49.60853|9.47475|Bäckerei Dietz/Thorwart|Mo-Fr 05:45-18:00; Sa 05:45-12:30; Su off
+B|49.60867|9.47599|Gärtner's Mühle|Mo-Fr 06:00-18:00; Sa 06:00-13:00
+B|49.66968|9.51951|Kraft|
+C|49.60308|9.47106|Das kleine Wohnzimmer|We,Fr,Su,PH 14:00-18:00, Th 09:00-18:00
+C|49.60758|9.43902|Hans|Mo-Su 10:00-16:00
+C|49.60831|9.47543|Softy's Ice Cream & More|Mo-Tu 11:00-20:00, Fr-Su 11:00-21:00
+C|49.60864|9.47601|Gärtner's Mühle|
+F|49.60453|9.43317|Friedhof Höpfingen|
+F|49.60791|9.48112|Friedhof Hardheim|
+F|49.61697|9.59059|Friedhof Königheim|
+F|49.61784|9.48465|Jüdischer Friedhof Hardheim|
+F|49.61989|9.51656|Friedhof Schweinberg|
+F|49.62614|9.42741|Friedhof Dornberg|
+F|49.64702|9.48432|Friedhof Steinfurt|
+F|49.65675|9.58937|Friedhof Eiersheim|
+F|49.67051|9.52347|Friedhof Külsheim|
+F|49.67121|9.51503|Judenfriedhof Külsheim|
+F|49.67755|9.57402|Friedhof Uissigheim|
+F|49.67916|9.47433|Friedhof Steinbach|
+F|49.69124|9.47023|Friedhof Hundheim|
+M|49.60604|9.43621|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|49.60656|9.46643|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|49.60993|9.48220|NORMA|Mo-Sa 07:00-21:00
+M|49.61809|9.47522|REWE|Mo-Th 07:00-22:00
+M|49.61877|9.47468|Raiffeisen-Markt|
+M|49.66571|9.51324|Rewe|
+M|49.66769|9.50949|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+T|49.60940|9.47427||
+T|49.61812|9.59512||
+T|49.62640|9.42729||
+W|49.62632|9.42744||

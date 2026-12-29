@@ -1,0 +1,61 @@
+B|53.63133|7.61419|Bäckerei Lorenz + Wikingercafé|
+B|53.63338|7.61677|Bäckerei Rector|
+B|53.64335|7.60913|Grünhoff|Mo-Sa 06:30-20:00; Su 08:00-17:00
+B|53.64643|7.60942|Bäckerei Lorenz mit Wikingercafé|Mo-Fr 06:30-18:00; Sa 06:30-14:00; Su 07:30-12:30
+B|53.69411|7.69096|Victorbur|Mo-Sa 07:00-19:00; Su,PH 07:00-18:00
+B|53.69844|7.69403|Bäckerei Johann Hinrichs|Mo-Su 06:30-18:00
+B|53.69984|7.70416|Hinrichs|Mo-Sa 06:30-18:00; Su 06:30-17:30
+C|53.62574|7.60854||
+C|53.64551|7.61291|Schlickys Café und Konditorei|Mo-Fr 10:00-17:00; Sa 10:00-14:00; Su 13:00-17:00
+C|53.64581|7.61328|Café Regional Hirsch|Tu-Su 09:00-18:00
+C|53.64652|7.61294|Eiscafé Venezia|
+C|53.64653|7.61248|De Plaat|Tu-Fr 12:00-18:00; Sa 11:00-14:00
+C|53.64667|7.60999|Cafe und Teestube Ostfriesenherz|Mo-Fr 09:00-17:30
+C|53.64671|7.61132|KEEKEE Bricks|Mo-Sa 10:00-18:00; Su 12:30-18:00
+C|53.64680|7.61109|Schmackofatz|
+C|53.64712|7.65712|Gut Fiekensholt|Sa,Su 14:00-17:00, PH,Su 14:00-17:00
+C|53.64798|7.61114|Dessert & Me(e)hr|Mo-Fr 10:30-16:00
+C|53.65669|7.71794|Fahrradcafe / Bistro Hoge Warf|We-Mo 12:00-20:30
+C|53.66030|7.71862|Bäckerei Post|Mo-Fr 07:00-18:00; Sa 07:00-12:30; Su 07:00-18:00; PH 07:00-18:00
+C|53.68719|7.76045|Ostfriesische Teestube|Th-Su 14:00-18:00
+C|53.69041|7.68587|Seecafé|Mo-Su,PH 14:00-21:00 "In Ferien und Hochsaison längere Öffnungszeiten"
+C|53.69887|7.71130|Fischerei-Genossenschaft Neuharlingersiel eG|Mo-Su 09:00-19:00
+C|53.69992|7.70425|Schleckeria|PH,Mo-Su 11:00-19:00
+F|53.62139|7.72514||
+F|53.62258|7.72289||
+F|53.62574|7.66256||
+F|53.63057|7.78603||
+F|53.64429|7.74637|Privatfriedhof Endzetel|
+F|53.64639|7.61765|Friedhof Esens|
+F|53.64769|7.65782||
+F|53.65775|7.71302||
+F|53.65924|7.71481||
+F|53.69190|7.79999|Friedhof Carolinensiel|
+M|53.63112|7.61509|Combi|Mo-Sa 08:00-21:00; PH off
+M|53.63255|7.61721|ALDI Nord|Mo-Sa 07:00-21:00
+M|53.63553|7.61276|Score Esens|Mo-Sa 06:30-22:00; Su 07:00-22:00
+M|53.63630|7.61079|Lidl|Mo-Sa 07:00-21:00; PH off
+M|53.64314|7.60935|EDEKA Pfaff|Mo-Sa 07:00-20:00; Su 08:00-14:00
+M|53.64534|7.60762|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH 10:00-18:00
+M|53.64544|7.60826|Herdetor Kiosk|Mo-Su 08:00-23:00
+M|53.65193|7.62861|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|53.65275|7.60999|Montan|Mo-Sa 07:00-20:00; Su 08:00-20:00
+M|53.69407|7.69067|Edeka Scheidemann|Mo-Sa 08:00-21:00; Su 10:00-18:00
+T|53.62537|7.60924||
+T|53.63627|7.61618||
+T|53.64637|7.61188||
+T|53.64661|7.60870||
+T|53.65285|7.63089||
+T|53.65537|7.78551|Bootshaus WSV-Harle|
+T|53.65809|7.71573||
+T|53.65862|7.71773||
+T|53.65985|7.71630|Am Dorfplatz|
+T|53.69669|7.68934|Süd IV|
+T|53.69761|7.68853|Hafenhus|
+T|53.69842|7.68669|Süd II|
+T|53.69860|7.68465|Diekhus|
+T|53.69874|7.69004|Süd I|
+T|53.69901|7.68840|Nordseehus|
+T|53.69926|7.69167|Strandhus|
+T|53.69972|7.69608|Gulfhof|
+W|53.69915|7.69009||

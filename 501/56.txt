@@ -1,0 +1,61 @@
+B|50.10282|11.38554|Dumlers Backspezialitäten|Mo-Fr 06:00-18:00; Sa 06:00-12:00
+B|50.10496|11.36917|Bäckerei Sünkel|Mo-Sa 07:00-20:00
+B|50.11978|11.38887|Patersberg Bäckerei|
+B|50.12000|11.23255|Bäckerei Schäfer|Mo-Fr 05:30-18:00; Sa 05:30-17:00; Su 08:00-17:00; PH off
+B|50.13816|11.25094|Bäcker Schäfer|
+B|50.14051|11.24215|Bäckerei Fuchs|
+B|50.14092|11.24867|Willaschek|
+B|50.16941|11.20326|Bäckerei Stengel|
+B|50.17092|11.20556|Müllers Backhaus|
+B|50.18908|11.27618|Bäckerei Demel|Mo-Th 05:30-12:30,14:00-17:30; Sa 05:30-11:00; Su,PH off
+B|50.19192|11.26718|Bäckerei Fuchs|Mo-Sa 07:00-20:00; PH off
+B|50.19211|11.27588|Müller Backhaus|Mo-Fr 05:30-18:00; Sa 06:30-15:00; Su 07:30-11:00,13:00-17:00
+B|50.19400|11.27401|Traber Beck|
+B|50.19797|11.34925|Bäckerei B. Roth|Mo-Fr 06:45-12:30, Sa 06:45-12:00, Mo-Fr 14:30-18:00; Su off
+C|50.10018|11.37570|Marktcafé|
+C|50.11973|11.38897|Patersberg Cafe|Th-Fr 14:00-17:00; Sa 09:00-17:00; Su 14:00-17:00
+C|50.12631|11.24681|La Spezia Eiscafé|10:30-22:00
+C|50.13625|11.25461|Café Lafleur|We-Su 09:00-18:00
+C|50.14096|11.25177|Kunibert|Su-Tu, Th-Fr 10:00-17:00
+F|50.10959|11.35787||
+F|50.11488|11.30207||
+F|50.11732|11.38205|Friedhof|
+F|50.11837|11.38796||
+F|50.12368|11.32216||
+F|50.12432|11.25198||
+F|50.13190|11.25849||
+F|50.13720|11.22463||
+F|50.14326|11.33123||
+F|50.15247|11.24961|Jüdischer Friedhof Burgkunstadt|
+F|50.15936|11.25075||
+F|50.16020|11.22047||
+F|50.16889|11.30995||
+F|50.16952|11.38642||
+F|50.17229|11.21234|Friedhof|
+F|50.17477|11.27930||
+F|50.17819|11.23439|Friedhof Unterlangenstadt|
+F|50.18444|11.26130|Friedhof Oberlangenstadt|
+F|50.18861|11.27765|Friedhof Küps|
+F|50.19021|11.24016||
+F|50.19739|11.22122|Friedhof Mannsgereuth|
+M|50.10028|11.37582|BioLaden ~ Naturgold 4 7|We-Fr 10:00-18:00, Sa 10:00-13:00
+M|50.10043|11.39205|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|50.10505|11.36926|diska|Mo-Sa 07:00-20:00
+M|50.11963|11.38878|Naturkost Unger|Mo-Fr 08:00-18:00; Sa 08:00-12:30
+M|50.13045|11.24377|REWE Kolbe|Mo-Sa 07:00-20:00; PH off
+M|50.13089|11.24353|Lidl|Mo-Sa 07:00-20:00
+M|50.13725|11.24930|NORMA|Mo-Sa 07:00-20:00; Su,PH off
+M|50.13809|11.25013|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|50.14010|11.24271|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|50.14049|11.24192|E-Center Werner|Mo-Sa 07:00-20:00; Su,PH off
+M|50.16931|11.20323|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|50.19177|11.26698||
+M|50.19203|11.26709|Rewe|Mo-Sa 07:00-20:00; Su off
+M|50.19343|11.27347|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|50.19397|11.27270|Kalinka - Russische Spezialitäten|Mo-Sa 09:00-16:00; Su off
+M|50.19523|11.27408|Lidl|Mo-Sa 07:00-20:00; Su off
+T|50.10123|11.21131||24/7
+T|50.11910|11.22226|Euroschlüssel-WC Filialkirche St. Georg Pfaffendorf|
+T|50.12432|11.25085||
+T|50.14108|11.25150||
+T|50.17432|11.21205||

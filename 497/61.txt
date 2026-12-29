@@ -1,0 +1,42 @@
+B|49.72340|12.27784|Bäckerei Beer|
+B|49.73358|12.34915|Bäckerei Beer|
+B|49.73477|12.35092|Bäckerei Frauenreuther|
+B|49.78380|12.30954|Bäckerei Hopf|
+B|49.79979|12.38538||
+C|49.73655|12.20437|Blütenzaubergarten|
+C|49.73724|12.35516|Museumscafé im Bildungszentrum|Mo-Fr 10:00-17:00; Sa,Su 13:00-17:00
+C|49.77138|12.20935|Landgut Federkiel|
+F|49.70549|12.22012||
+F|49.70614|12.22002||
+F|49.72050|12.28065|Kath. Friedhof|
+F|49.72290|12.27465|Ev. Friedhof|
+F|49.72536|12.28522|Jüdischer Friedhof (Floß)|
+F|49.73161|12.34611|Ehrenfriedhof für die Opfer der Todesmärsche des KZ Flossenbürg|
+F|49.73275|12.20270|Friedhof|
+F|49.73436|12.35877|Platz der Nationen|
+F|49.73500|12.35781|Ehrenfriedhof|
+F|49.73564|12.34828|Evangelischer Friedhof|
+F|49.73631|12.34795|Katholischer Friedhof|
+F|49.75432|12.23393||
+F|49.75487|12.23438||
+F|49.75989|12.22997||
+F|49.77457|12.26018||
+F|49.77471|12.26195||
+F|49.78422|12.31345||
+M|49.72210|12.27034|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|49.72325|12.28073||
+M|49.72363|12.27734|Lindner|
+M|49.72539|12.27353|diska|Mo-Sa 07:00-20:00
+M|49.73461|12.35182|Quelle Shop Erndt|
+M|49.73647|12.35352|Lebensmittel & Getränke Regn|Mo-Fr 06:00-18:00; Sa 06:00-12:00; PH off
+M|49.78388|12.30964||
+T|49.71973|12.27853||
+T|49.73550|12.35695||
+T|49.73576|12.34899||"im Winter geschlossen"
+T|49.73611|12.35731||
+T|49.73689|12.35460||
+T|49.77828|12.31628||
+T|49.77831|12.31647|Toiletten/Duschen|
+W|49.71950|12.27819||
+W|49.76898|12.38855||
+W|49.77256|12.38897||

@@ -1,0 +1,35 @@
+B|50.42005|9.56730|Bäckerei Happ|Mo-Sa 07:00-21:00
+B|50.42333|9.56588|Bäckerei Happ|Mo-Fr 04:45-18:00; Sa 04:45-13:00; Su 07:00-17:00
+B|50.42413|9.40334|Bäcker Happ|
+B|50.42589|9.40152|Bäckerei Naumann|
+B|50.46286|9.47462|Backhaus Möller|Tu-Th 05:30-12:30; Fr 05:30-12:00,14:30-18:00; Sa 05:30-12:00
+B|50.49912|9.47536|Bäckerei Happ|Mo-Sa 07:00-20:00; Su 07:00-11:00
+C|50.42270|9.56466|Eiscafe Lenaro|
+C|50.42404|9.40320|Cafestube|
+C|50.48265|9.40024|Café Barista Isabella|We-Mo 09:00-12:30, 14:00-18:00
+F|50.40959|9.58015|Friedhof Rückers|
+F|50.41098|9.46068|Friedhof Hintersteinau|
+F|50.41639|9.41615|Friedhof Holzmühl|
+F|50.42204|9.40663|Friedhof Freiensteinau|
+F|50.42368|9.59384|Friedhof Schweben|
+F|50.42913|9.56701|Friedhof Flieden|
+F|50.42971|9.51182|Friedhof Magdlos|
+F|50.43281|9.58696|Jüdischer Friedhof Flieden/Neuhof|
+F|50.43840|9.44296|Friedhof Reinhards|
+F|50.44855|9.58721|Friedhof Rommerz|
+F|50.44977|9.51268|Friedhof Buchenrod|
+F|50.45180|9.44521|Friedhof Weidenau|
+F|50.46229|9.46842|Friedhof Hauswurz|
+F|50.46339|9.42691|Friedhof Reichlos|
+F|50.48020|9.48074|Friedhof Brandlos|
+F|50.48711|9.40503|Friedhof Metzlos|
+F|50.49238|9.40576|Friedhof Metzlos-Gehaag|
+F|50.49363|9.45409|Friedhof Jossa|
+M|50.41983|9.56691|Rewe|Mo-Sa 07:00-21:00
+M|50.42141|9.41205|Tante Enso|Mo-Sa 07:00-20:00
+M|50.42508|9.57530|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.45089|9.58181|Gutkauf Bürgerladen|
+M|50.49912|9.47515|Rewe|Mo-Sa 07:00-21:00
+M|50.49970|9.47659|Netto Marken-Discount|Mo-Sa 07:00-21:00
+T|50.42394|9.56432||
+W|50.44854|9.58724||

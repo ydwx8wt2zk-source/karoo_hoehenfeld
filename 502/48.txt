@@ -1,0 +1,29 @@
+B|50.24753|9.61034|Kirchebäcker|Mo-Fr 07:00-18:00; Sa 07:00-16:00; Su 14:00-16:00
+B|50.25102|9.61951|Kirchebäcker|Mo-Fr 07:00-18:00; Sa 07:00-12:00; Su 07:00-10:30
+B|50.25136|9.61829|Landbäckerei Wolf|Tu-Fr 06:30-13:00,14:30-18:00; Sa 06:00-13:00
+B|50.26182|9.67205|Schneider|
+C|50.20983|9.61518|Eisdiele Obersinn|
+C|50.27026|9.70963||
+F|50.20970|9.61866|Obersinn|
+F|50.23631|9.75969|Friedhof Detter|
+F|50.23838|9.68401|Friedhof Roßbach|
+F|50.24591|9.62505|Jüdischer Friedhof Altengronau|
+F|50.24652|9.72305|Friedhof Weißenbach|
+F|50.24669|9.72423|Friedhof Weißenbach|
+F|50.25006|9.61367|Friedhof Altengronau|
+F|50.25988|9.67542||
+F|50.26069|9.77115||
+F|50.26586|9.71343||
+F|50.27108|9.60267|Friedhof Neuengronau|
+F|50.27123|9.60333||
+F|50.28635|9.72376||
+F|50.28788|9.74019||
+F|50.29270|9.72410|RuheForst Rhön|
+F|50.29439|9.65324|Friedhof Mottgers|
+F|50.29987|9.68064|Friedhof Schwarzenfels|
+M|50.20882|9.61493|Unser Dorfladen|Mo-Sa 06:30-11:30
+M|50.24770|9.61046|Netto Marken-Discount|Mo-Sa 07:00-21:00
+T|50.20885|9.61513||Mo-Su 08:00-20:00
+T|50.24621|9.72254||
+T|50.27129|9.60247||
+W|50.28638|9.72395||

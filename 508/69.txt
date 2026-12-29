@@ -1,0 +1,33 @@
+B|50.85370|13.94454|Bäckerei Bärenhecke|Mo-Sa 07:00-20:00
+B|50.87498|13.94846|Bäckerei Bärenhecke|Mo-Fr 07:00-18:00; Sa 07:00-11:00
+B|50.88771|13.81209|Bäckerei Degenkolbe|Mo-Fr 05:00-18:00; Sa 05:00-11:00; Su,PH off
+B|50.88941|13.81161|Landbäckerei Schmidt|Mo-Fr 07:00-18:30; Sa 07:00-18:00; Su,PH off
+C|50.82867|13.97339||
+C|50.84938|13.94149|Konditorei Café Schönbach|Mo-Sa 06:00-18:00; PH,Su 07:00-10:00,13:00-18:00
+C|50.87356|13.94587|Eiscafé Müller|Th 14:00-19:00; Fr-Su 14:00-21:00
+C|50.87435|13.94688|Eisdiele Sächsischen Haus|"Nach Witterung"
+C|50.87437|13.94587|Café Kühn|
+C|50.89212|13.81072||
+F|50.80778|13.88994|Friedhof zu Breitenau|
+F|50.80904|13.93267||
+F|50.81545|13.93801|Friedhof Oelsen|
+F|50.82582|13.88093||
+F|50.82780|13.80677|Friedhof Dittersdorf|
+F|50.83787|13.98502||
+F|50.83834|13.83878||
+F|50.84477|13.94441|Friedhof Bad Gottleuba|
+F|50.84826|13.94420|Alter Friedhof (Heldenhain)|
+F|50.86347|13.85506||
+F|50.87290|13.94735|Friedhof Berggießhübel|
+F|50.88162|13.89096|Friedhof Borna|
+F|50.89488|13.92103|Friedhof Ottendorf|
+M|50.80803|13.98111|Free One Shop|Mo-Su 08:00-20:00
+M|50.81439|13.98228|VELTA Free Shop|Mo-Su 09:00-20:00
+M|50.85357|13.94467|Edeka|Mo-Sa 07:00-20:00
+M|50.85718|13.94702|PENNY. Bad Gottleuba|Mo-Sa 07:00-20:00; PH off
+M|50.88313|13.95600|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.88956|13.81166|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+T|50.82168|13.88650||
+T|50.82182|13.88870||
+T|50.86368|13.97552||
+T|50.87583|13.94894||

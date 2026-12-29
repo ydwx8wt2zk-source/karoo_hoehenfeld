@@ -1,0 +1,115 @@
+B|50.41005|7.81009|Schäfer Dein Bäcker|Mo-Sa 06:00-18:00; Su 07:00-18:00
+B|50.41148|7.95375|Die Lohner's|Su 08:00-11:00; Mo-Fr 06:00-18:00; Sa 06:00-16:00
+B|50.41297|7.83375|Bäckerei Weidenfeller|
+B|50.41925|7.93652|Die Lohner's|Mo-Sa 07:00-20:00; Sa 08:00-11:00
+B|50.42320|7.93272|Schäfer Dein Bäcker|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:00-17:00
+B|50.42795|7.82056|Die Lohner's|Mo-Sa 07:00-22:00; Su 08:00-11:00
+B|50.43749|7.83371|Bäckerei Conrad|Mo-Fr 05:30-18:00; Sa 05:30-12:30; Su 07:30-11:00
+B|50.44850|7.84856|Bäckerei Hoefer|Mo-Fr 07:00-16:00; Sa 06:30-15:30; Su,PH 07:00-13:00; Dec 24 07:00-12:00; Dec 25-26, Jan 01 off; Dec 31 07:00-11:00
+B|50.44953|7.86382|Ninks Backstube|Mo-Sa 06:00-11:00
+B|50.45023|7.85412|Bäckerei Weichert|
+B|50.45078|7.85549|Nink's Backstube|Mo-Sa 09:00-19:00
+B|50.45085|7.85272|Nink's Backstube|Mo-We 08:00-20:00; Th-Sa 08:00-21:00; Su off
+B|50.47168|7.83535|Burggraf|
+B|50.48014|7.95539|Scheffel|Mo-Sa 07:00-20:00; Su 08:00-11:00
+C|50.40853|7.81136|Eiscafé Abruzzo|
+C|50.41561|7.93372|TennisClub-Hütte|"nach Bedarf"
+C|50.42278|7.92825|Coffee Fellows|
+C|50.43230|7.83189|die Mühlenbäcker|Mo-Fr 07:00-19:00; Sa 08:00-18:00; Su off
+C|50.43410|7.83083|Bäckerei Café Grund|
+C|50.43595|7.83164|Konditorei Café Görg|
+C|50.43603|7.83019|La dolce vita|
+C|50.43626|7.83059|Nink's Backhaus|Mo-Fr 07:00-18:00; Sa 07:00-15:00
+C|50.43665|7.83081|Eiscafé La Galleria|
+C|50.43672|7.83083|Eiscafé Dolomiti|
+C|50.43687|7.83070|Café Tilda|
+C|50.43927|7.82464|Nink's Backstube|Mo-Fr 06:00-18:00; Sa 06:00-12:00; Su off
+C|50.44013|7.83099|Bäckerei Café Grund|Mo-Fr 05:30-18:00; Sa 06:00-17:00; Su 07:00-17:00
+C|50.44092|7.83273|die Mühlenbäcker|Mo-Su 06:00-18:00
+C|50.44336|7.82866|Starbucks|
+C|50.44386|7.82611|Pano|Mo-Sa 09:00-20:00
+C|50.44721|7.83282|Bäckerei Café Grund|
+C|50.44786|7.85063|Coffee Fellows|
+C|50.48096|7.95557|Bäckerei Paul Fuhr GmbH|Mo-Sa 07:00-20:00; Su 08:00-11:00
+F|50.40198|7.83919|Friedhof Untershausen|
+F|50.40559|7.92912|Friedhof Eppenrod|
+F|50.40794|7.86450|Friedhof Bladernheim|
+F|50.40983|7.89495|Friedhof Heilberscheid|
+F|50.41019|7.81300|Friedhof Niederelbert|
+F|50.41102|7.96070|Friedhof Görgeshausen|
+F|50.41505|7.83377|Friedhof Holler|
+F|50.41883|7.93048|Friedhof Nentershausen|
+F|50.42454|7.91297|Friedhof Nomborn|
+F|50.42793|7.86110||
+F|50.42813|7.97433|Friedhof Niedererbach|
+F|50.42999|7.83269|Brüderfriedhof Montabaur|
+F|50.43142|7.83656|Städtischer Friedhof Montabaur|
+F|50.43155|7.82045|Jüdischer Friedhof|
+F|50.44008|7.99633|Friedhof Malmeneich|
+F|50.44217|7.96217|Friedhof Obererbach|
+F|50.44491|7.89005|Friedhof Großholbach|
+F|50.44710|7.95927|Friedhof Dreikirchen|
+F|50.44909|7.81014|Friedhof Eschelbach|
+F|50.44998|7.86468|Friedhof Heiligenroth|
+F|50.45123|7.96598||
+F|50.45255|7.90592|Friedhof Girod|
+F|50.45377|7.99042|Friedhof Hundsangen|
+F|50.45946|7.88269|Friedhof Ruppach-Goldhausen|
+F|50.45954|7.93455|Friedhof Steinefrenz|
+F|50.45979|7.95515|Friedhof Weroth|
+F|50.46192|7.83598|Friedhof Staudt|
+F|50.46408|7.86998||
+F|50.46611|7.94010|Ruhewald "Neue Zeit"|
+F|50.46768|7.83994|Friedhof Bannberscheid|
+F|50.46774|7.85144|Friedhof Boden|
+F|50.47811|7.83749|Friedhof Moschheim|
+F|50.48273|7.90307|Friedhof Dahlen|
+F|50.48371|7.96872|Friedhof Molsberg|
+F|50.48406|7.94567|Friedhof Wallmerod|
+F|50.48442|7.93600|Friedhof Berod|
+F|50.49296|7.81584|Friedhof Leuterod|
+F|50.49547|7.89907|Friedhof Meudt|
+F|50.49857|7.86471|Friedhof Ober / Niederahr|
+F|50.49884|7.94314|Friedhof Bilkheim|
+F|50.49979|7.82680|Friedhof Ötzingen|
+M|50.41127|7.95210|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.41176|7.95342|Lidl|Mo-Sa 07:00-21:00
+M|50.41930|7.93660|Rewe|Mo-Sa 07:00-21:00
+M|50.42790|7.82044|EDEKA Fuhrmann|Mo-Sa 08:00-22:00
+M|50.43486|7.81630|REWE|
+M|50.43513|7.83009|Rewe|Mo-Sa 07:00-22:00
+M|50.43597|7.83036|Kiosk am Eck|
+M|50.43622|7.82843|Bioinsel Naturkost|Mo-Fr 08:30-18:30; Sa 08:30-13:30; Su off
+M|50.43655|7.83435|Maxi Plus|
+M|50.43684|7.83010|Reformhaus Kirchhöfer|
+M|50.43704|7.82939|Asia Donlie|Mo-Fr 09:30-18:00; Sa 09:30-16:00
+M|50.43949|7.83208|PENNY|Mo-Sa 07:00-22:00
+M|50.44031|7.83327|REWE Supermarkt|Mo-Sa 07:00-22:00
+M|50.44048|7.83338|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.44074|7.82647|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|50.44266|7.81992|Norma|Mo-Sa 07:00-21:00
+M|50.44768|7.84552|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.45038|7.85494|Lidl|Mo-Sa 07:00-21:00
+M|50.45080|7.85292|Kaufland|Mo-We 08:00-20:00; Th-Sa 08:00-22:00
+M|50.45103|7.91122||
+M|50.45414|7.98524|CAP-Markt|Mo-Fr 08:00-20:00; Sa 08:00-18:00
+M|50.47911|7.95564|ALDI Süd|Mo-Sa 08:00-20:00
+M|50.48008|7.95542|REWE|Mo-Sa 07:00-20:00
+M|50.48091|7.95504|Norma|Mo-Sa 07:00-20:00
+M|50.49370|7.89748|nahkauf|Mo-Sa 07:00-19:00; Su,PH off
+T|50.40734|7.84152||
+T|50.41230|7.95456||
+T|50.42280|7.92831||
+T|50.42765|7.86059||
+T|50.43205|7.82234||
+T|50.43403|7.82996||
+T|50.43530|7.83261||24/7
+T|50.43789|7.82636||24/7
+T|50.44792|7.85081||
+T|50.45418|7.86706|Aral Raststätte Heiligenroth BAB3|
+T|50.45444|7.87200||24/7
+T|50.46136|7.97548||
+T|50.46579|7.82559||
+T|50.48388|7.94521||
+W|50.43651|7.83058|Sauerbrunnen|
+W|50.49678|7.94377|Wasserschieber|

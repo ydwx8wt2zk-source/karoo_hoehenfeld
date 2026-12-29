@@ -1,0 +1,74 @@
+B|53.52736|7.94511|Bäckerei Ulfers|
+B|53.53760|7.93983|Schultze-Mühlenfeld|
+B|53.53995|7.94856|Stadtbäckerei Siemens|Sa 06:00-17:00; Su 08:00-17:00; Mo-Fr 06:00-17:00
+B|53.54169|7.94952|Bäckerei Ulfers-Eden|
+B|53.54237|7.94738|Müller & Egerer|
+B|53.54347|7.95023|Bäcker Lorenz|
+B|53.54490|7.93604|Bäckerei Ulfers|Mo-Fr 06:00-12:30, Mo-Fr 14:30-17:00, Sa 06:00-12:00
+B|53.55044|7.88554|Lorenz Bäcker Victorbur GmbH|
+B|53.55213|7.99101|Schuirmann|
+B|53.57006|7.89007|Bäckerei Konditorei Ulfers Eden|
+B|53.57124|7.89257|Bäckerei- & Konditorei Ulfers Eden|Mo-Fr 06:00-13:00; Sa 06:00-12:00; Su 07:30-12:00
+B|53.57346|7.90516|Müller & Egerer|Mo-Fr 06:00-18:00; Sa 06:30-17:00; Su 07:00-17:00
+B|53.57350|7.98572|Ulfers Eden|Mo-Fr 05:30-18:00; Sa 05:30-12:00,14:00-16:30; Su 07:30-16:30
+B|53.57391|7.89787|Klatt|Mo-Fr 06:00-17:00; Sa 06:00-12:30
+B|53.57633|7.88657|Ulfers Eden|Mo-Sa 06:30-18:00; Su,PH 07:30-12:00
+C|53.53835|7.94734|Eiscafe Italia|
+C|53.54017|7.94804|Eiscafe Dolce Vita|
+C|53.54448|7.98873|Cafe Suutje|Apr-Sep: Sa,Su,PH 14:00-17:00
+C|53.54695|7.92680|Heidmühler Möbel- und Trödelhalle|
+C|53.55264|7.97635|Fairhandelshaus Mercado Mundial|Mo-Fr 12:30-18:30
+C|53.56125|7.91353|Bäckerei Konditorei Ulfers Eden|Mo-Sa 08:00-19:00; PH off
+C|53.57190|7.90264|Cafe & Teepavillon in Schloß Jever|Tu-Su 13:00-17:00
+C|53.57295|7.90458|Am Schloß|Mo-Fr 08:30-19:00; Sa,Su 09:00-19:00
+C|53.57302|7.90222|Tagesstätte Schloßkäserei|Fr 10:00-14:00
+C|53.57323|7.90536|Eishaus Eismanufaktur|Mar,Apr,Oct: Mo-Su,PH 10:00-19:00; May-Sep: Mo-Su,PH 10:00-21:00
+C|53.57358|7.89839|Lorenz-Bäcker-Victorbur|Mo-Sa 07:00-19:00; Su 08:00-17:00
+C|53.57379|7.90401|Lorenz Bäcker Victorbur|Mo-Fr 06:30-18:00; Sa 06:30-17:00; Su 07:30-17:00
+C|53.57394|7.90030|Schlosspartie mit Strickcaffee|Th-Sa 11:00-17:00; Su 14:00-17:00
+C|53.57404|7.90074|Mamma Mia|Mo-Fr 10:00-18:30; Su 12:00-18:30; Sa off
+C|53.57412|7.90121|Altstadt Cafe|
+C|53.57456|7.90353|Cortina|
+C|53.57477|7.90298|Bistro Neue 17|Mo-Th 09:00-17:00; Fr,Sa 09:00-21:00; Su off
+C|53.57516|7.90290|Café & Bistro de Mood|Mo-Fr 09:00-18:00; Sa 09:00-17:00; Su 10:00-17:00
+C|53.57902|7.85154|Tee- und Kaffeestübchen|
+F|53.52434|7.85383||
+F|53.52465|7.85467|Megalith|
+F|53.52790|7.94687||
+F|53.52870|7.95307|Neuer Friedhof|
+F|53.53545|7.94736|Jüdischer Friedhof|
+F|53.54049|7.83795||
+F|53.54944|7.86094|Clevernser Friedhof|
+F|53.55904|7.88002|Jüdischer Friedhof Jever|
+F|53.57386|7.98759|Sillensteder Friedhof|
+F|53.57397|7.89357|Friedhof Wittmunder Straße|
+F|53.57613|7.82430||
+M|53.53721|7.93943|ALDI Nord|Mo-Sa 07:00-21:00; PH off
+M|53.53741|7.93995|EDEKA Janssen|Mo-Sa 07:00-21:00; PH off
+M|53.53815|7.94731|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|53.54017|7.95057|Lidl|Mo-Sa 08:00-21:00; PH off
+M|53.54027|7.94806|Matroschka|
+M|53.54187|7.94913|Bioladen Schortens|
+M|53.54300|7.94886|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|53.54326|7.95046|Combi|Mo-Sa 08:00-21:00
+M|53.55207|7.99131|EDEKA|Mo-Sa 06:30-20:00; PH off
+M|53.56034|7.91621|Aral|Mo-Fr 06:00-22:00, Sa 07:00-22:00; Su 08:00-22:00
+M|53.56178|7.91293|famila|Mo-Fr 08:00-21:00; Sa 08:00-20:00; PH off
+M|53.57007|7.88975|Edeka|Mo-Sa 07:00-22:00
+M|53.57335|7.90092|Weltladen im Glockenturm|Tu, Th, Fr 10:00-12:30; We-Th 16:00-18:00
+M|53.57363|7.89819|EDEKA Scheidemann|Mo-Sa 07:00-20:00; Su 10:00-18:00
+M|53.57379|7.98536|Ohmstede|
+M|53.57431|7.90157|ALLES OHNE unverpackt|Mo-Fr 09:00-18:00; Sa 09:00-14:00; Su,PH off
+M|53.57578|7.90744|Lidl|Mo-Sa 07:00-21:00; Su,PH 10:00-17:00
+M|53.57613|7.88673|ALDI Nord|Mo-Sa 07:00-20:00
+T|53.53681|7.94965||
+T|53.56175|7.91305||
+T|53.56890|7.89403||
+T|53.57289|7.90661||
+T|53.57306|7.90122||
+T|53.57343|7.90339||Mo-Fr 09:00-16:30; Sa 10:00-14:00; Su, PH off
+T|53.57472|7.90431||
+W|53.56406|7.90517||
+W|53.57217|7.90282||
+W|53.57313|7.90145||
+W|53.57336|7.90334||

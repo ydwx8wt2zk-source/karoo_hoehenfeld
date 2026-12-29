@@ -1,0 +1,89 @@
+B|53.15610|6.75649|Bakker Bart|Mo-Th 09:00-18:00; Fr 09:00-21:00; Sa 09:00-17:00; Su closed
+B|53.16302|6.74341|Croissanterie, catering LaFrance|
+B|53.16312|6.74894|Bakkerij Piet Meijer|
+B|53.16392|6.78672|Bakkerij Vegter|Mo-Fr 08:30-18:00; Sa 08:00-17:00
+B|53.17172|6.62427|Bakkerij Haafs|
+B|53.17186|6.60509|Banketbakkerij Rodenburg|Mo-Th 08:30-18:00; Fr 08:30-20:00; Sa 08:30-17:00
+C|53.11085|6.65538|Rustplek|24/7
+C|53.12902|6.64998|De Blankehoeve|
+C|53.13654|6.63957|Paviljoen Appelbergen|Oct-Feb Mo-Th 10:00-17:00; Mar-Sep Mo-Th 10:00-20:00; Fr-Su 10:00-20:00
+C|53.13978|6.60502||
+C|53.14987|6.64386|Bistro Landing|
+C|53.14995|6.69155||
+C|53.15095|6.64658|IJsboerderij de Onnerpolder|Th,Fr,Su 10:00-17:00; Sa 10:00-15:00
+C|53.15316|6.72353|Rustpunt Woonboerderij Casa|
+C|53.15374|6.75711|Kielzog Grand Café|
+C|53.15407|6.78533|Rustpunt de Klimroos|
+C|53.15446|6.75691|Eventjes|Mo 10:00-10:00; Tu-Th 09:00-18:00; Fr 09:00-21:00; Sa 09:00-17:00; Su closed
+C|53.15500|6.75689|Ronny's Lunchcafe|Mo 13:00-18:00; Tu-Th 09:30-18:00; Fr 09:30-21:00; Sa 09:30-17:00; Su closed
+C|53.15540|6.72786|Natuurhuis 't Gooregt|
+C|53.15552|6.75652|Cocoon|
+C|53.15797|6.60834|Paviljoen Sassenhein|Tu-Su 10:00-20:00
+C|53.16304|6.74765|De happy|
+C|53.16398|6.74111|Wigwam|
+C|53.16409|6.74110|Josje|
+C|53.17218|6.60485|Italini ijssalon|Mo-Su 13:00-20:00
+C|53.17232|6.61809||
+C|53.17339|6.60310|Intermezzo|
+C|53.17378|6.60315|Bakkerij Haafs|Mo-Fr 08:00-18:00; Sa 08:00-17:00
+C|53.17404|6.71756|Rustpunt De Veenborg|
+C|53.17972|6.60192|Grand Café De Plantage|Oct 01-Nov 01,Apr 01-May 01 11:00-15:30; May 01-Oct 01 10:30-16:30
+C|53.17989|6.62566|Zorgboerderij De Mikkelhorst|
+C|53.17993|6.60373|hortuscafe|Mo-Su 10:00-17:00
+C|53.18062|6.60253|Chinees theehuis|Jul-Aug Su 12:00-16:00
+C|53.18224|6.73477|JoMilly Vintage|
+F|53.11287|6.78147||
+F|53.11995|6.65843|Hervormde Begraafplaats|
+F|53.12118|6.66878|Bartholomeuskerk|
+F|53.12299|6.72283|Begraafplaats Wolfsbarge|
+F|53.14867|6.72490||
+F|53.16123|6.61895||
+F|53.16173|6.61954|De Harenerhof|
+F|53.16185|6.61955||
+F|53.16218|6.78282||
+F|53.16283|6.61429|De Eshof|
+F|53.16425|6.75399|Nederlands Hervormde Begraafplaats|
+F|53.16552|6.79268|Begraafplaats Koepelkerk|
+F|53.16616|6.75304|Begraafplaats De Stille Hof|
+F|53.16682|6.75497|Algemene begraafplaats Knijpslaan|
+F|53.16856|6.73741||
+F|53.17203|6.75345|Joodse Begraafplaats|
+F|53.17268|6.60693|Begraafplaats Protestantse Gemeente Haren-Onnen|
+F|53.18147|6.74726||
+F|53.18481|6.68687||
+F|53.18817|6.76698||
+M|53.12835|6.61515||Mo-Fr 06:30-21:00; Sa 08:00-20:00; Su 09:00-20:00
+M|53.14875|6.60441|Shell Select|24/7
+M|53.14914|6.74262|TEBA Markt|
+M|53.14921|6.74212|Jumbo Pleiaden|Mo,Tu,We,Th,Sa 08:00-20:00; Fr 08:00-21:00; Su 10:00-18:00
+M|53.14974|6.69302|Winkel|Mo-Su 08:00-12:00,12:45-16:00
+M|53.15206|6.75625|Punto Gusto|
+M|53.15421|6.75645|Lidl|Mo-Sa 07:00-21:00; Su 10:00-20:00
+M|53.15474|6.75813|Budget Food|
+M|53.15662|6.75628|Albert Heijn|Mo,Tu,We,Th,Fr,Sa 08:00-22:00; Su 10:00-20:00
+M|53.16265|6.74452|ALDI|Mo,Tu,We,Th,Fr,Sa 08:00-20:00; Su 10:00-18:00
+M|53.16269|6.74389|Jumbo|Mo-Sa 08:00-20:00; Su 10:00-18:00
+M|53.16382|6.78550|Lidl|Mo-Fr 08:00-20:00; Sa 08:00-20:00; Su 10:00-18:00
+M|53.16457|6.78614|ALDI|Mo-Sa 08:00-20:00; Su 10:00-18:00
+M|53.16470|6.78726|Jumbo|Mo,Tu,We,Th,Fr,Sa 08:00-20:00; Su 10:00-18:00
+M|53.16928|6.60703||Mo-Fr 06:30-22:00; Sa 07:30-22:00; Su 08:30-22:00
+M|53.17173|6.62443|Jumbo|Mo,Tu,We,Th,Fr,Sa 08:00-21:00; Su 12:00-20:00
+M|53.17196|6.60324|Jumbo Haren|Mo,Tu,We,Th,Fr,Sa 08:00-21:00; Su 12:00-20:00
+M|53.17254|6.60251|Ekoplaza|Mo,Tu,We,Th 08:00-18:00; Fr 08:00-19:00; Sa 08:00-17:00; Su off
+M|53.17302|6.60812|Albert Heijn|Mo,Tu,We,Th,Fr,Sa 08:00-22:00; Su 12:00-22:00
+M|53.17357|6.61046|ALDI|
+M|53.18712|6.71643|Café Bonjour|Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 08:00-21:00
+M|53.19446|6.70073|SPAR express|Mo-Fr 06:00-21:00; Sa-Su 07:00-21:00
+T|53.10002|6.68619||
+T|53.14670|6.69296||
+T|53.14868|6.60445|2theloo|
+T|53.14951|6.64219||
+T|53.15451|6.75711||
+T|53.17991|6.60358||
+T|53.18127|6.60302||
+T|53.19186|6.64559||
+W|53.12276|6.63947||
+W|53.15073|6.61485|Watertappunt Harendermolen|
+W|53.15990|6.77078|Watertappunt OV Hub Hoogezand-Sappemeer|
+W|53.16176|6.72241|Watertappunt OV Hub Kropswolde|
+W|53.17502|6.61801|Watertappunt Station Haren|

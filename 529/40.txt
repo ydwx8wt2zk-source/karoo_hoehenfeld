@@ -1,0 +1,22 @@
+B|52.94068|8.02108|Bäckerei Behrens-Meyer|
+B|52.94780|8.02853|Yesterday|Mo off; Tu-Fr 08:00-17:00; Sa 08:00-12:00; Su,PH off
+B|52.95031|8.02769|Behrens-Meyer|Mo-Fr 06:00-19:00; Sa 06:00-18:30; PH,Su off
+B|52.95763|8.02509|Bäckerei und Konditorei Behrens-Meyer GmbH|Mo-Fr 05:30-16:00; Sa 06:00-12:30; Su 07:00-17:00
+B|52.96117|8.02763|Stadtbäckerei Frerker|Mo-Fr 06:30-18:00; Sa 06:30-16:00; Su 08:00-11:00
+C|52.95456|8.02433|Burrichter|Mo-Fr 05:30-13:30; Sa 05:30-13:00; Su 06:30-16:30; PH 07:00-16:30
+C|52.95547|8.02370|Eiscafe Venezia|
+F|52.95008|8.10563||
+F|52.95759|8.01966|Friedhof Garrel|
+F|52.98606|8.08952|Friedhof Nikolausdorf|
+M|52.95032|8.02742|Rewe|Mo-Sa 07:00-22:00; Su,PH off
+M|52.95037|8.10267|Unser Dorfladen|Mo-Fr 05:30-11:00; Sa 06:30-11:00; Su 07:30-10:30
+M|52.95122|8.02718|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|52.96131|8.02752|Netto Marken-Discount|Mo-Sa 07:00-22:00; Su,PH off
+M|52.96170|8.02796|Aldi|Mo-Sa 07:00-21:00; Su, PH off
+M|52.96203|8.02856|Combi|Mo-Sa 08:00-22:00; Su, PH off
+T|52.91294|8.16682||
+T|52.91510|8.16576||
+T|52.93384|8.04120||Mo-Su,PH 00:00+
+T|52.95565|8.14016|Toiletten|
+T|52.95604|8.14005|Toilette|
+W|52.92261|8.15144||

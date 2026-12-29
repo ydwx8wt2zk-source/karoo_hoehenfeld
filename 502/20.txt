@@ -1,0 +1,22 @@
+B|50.24537|4.15298|Les Secrets du sucré|Mo-We 06:30-18:00; Th-Sa 06:30-18:00; Su 06:30-12:00
+B|50.29325|4.08018|Boulangerie du Moulin|
+B|50.29611|4.09657|Crousti'Pat|
+B|50.29715|4.10220||
+C|50.26245|4.15072|Café des sports|
+C|50.29684|4.10121|Le Derby|
+C|50.29735|4.10230|Café de Paris PMU|
+F|50.20101|4.15494|Cimetière d'Hestrud|
+F|50.20112|4.15463||
+F|50.20324|4.17482||
+F|50.22748|4.19466||
+F|50.24366|4.16462|Cimetière de Cousolre|
+F|50.26308|4.15795||
+F|50.26544|4.18356|Cimetière de Bousignies-sur-Roc|
+F|50.27917|4.19443||
+F|50.29734|4.10934|Ancien Cimetière de Jeumont|
+F|50.29762|4.11599|Cimetière de Jeumont|
+F|50.29995|4.06665|Cimetière de Marpent|
+M|50.24779|4.14907|Netto|Mo-Sa 08:30-19:00; Su 09:00-12:30
+M|50.29444|4.10053|Carrefour Market|Mo-Sa 08:30-20:00; Su 08:30-12:30
+M|50.29893|4.15801||
+T|50.29871|4.10161||

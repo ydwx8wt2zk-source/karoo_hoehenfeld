@@ -1,0 +1,52 @@
+B|50.91212|2.91922|Bakkerij Deraedt|
+B|50.91365|2.91619|Bakkerij Mahieu|
+B|50.91459|2.92258|Matthias en Jasmine|
+B|50.95341|2.85450|Bakkerij Devos|
+B|50.95392|2.85073||
+B|50.96931|2.91224|Jannick|
+B|50.97577|2.94118|Becue|
+B|50.99541|2.91166|Tim & Lies|Tu-Fr 06:30-18:30; Sa 06:30-18:00
+B|50.99581|2.91081|De Zaaier|
+B|50.99827|2.86999|Ons dorp|
+B|50.99895|2.86952|De Vreker|
+C|50.91519|2.91884|Bistro Alfa|
+C|50.91785|2.99152|'t Ganzengoed|Sa-Su 14:00-18:00
+C|50.91836|2.95691|'t Oud Gemeentehuis|
+C|50.91875|2.95855|Swingcafe de Kapelle|
+C|50.94828|2.83063|Poesele|
+C|50.96070|2.82201|De Boot|
+C|50.96678|2.91080|De Groene Hemel|
+C|50.96962|2.91418|Barry's Tea-Room|
+C|50.98080|2.88730|De Boterhoeve|Mo 14:00-17:30; Tu-Th 10:00-17:30; Fr-Su off
+C|50.98899|2.84168|Hoeve 't Madeliefje hoeve-ijs|
+F|50.90459|2.90700|Cement House Cemetery|
+F|50.91201|2.89932|Ruisseau Farm Cemetery|
+F|50.91332|2.82843||
+F|50.91354|2.82834|Zuidschote Churchyard|
+F|50.91527|2.92107|Begraafplaats Langemark|
+F|50.91753|2.96246|Begraafplaats Poelkapelle|
+F|50.92018|2.97139|Poelcapelle British Cemetery (CWGC)|
+F|50.92045|2.91693|Deutscher Soldatenfriedhof Langemark|
+F|50.92639|2.86470||
+F|50.93559|2.92969||
+F|50.95020|2.98200||
+F|50.95491|2.84892||
+F|50.95497|2.81065|Noordschote|
+F|50.95530|2.84947|Begraafplaats Merkem|
+F|50.95547|2.81049|Noordschote Churchyard|
+F|50.96644|2.94870|Belgische militaire begraafplaats van Houthulst|
+F|50.96880|2.91255||
+F|50.97069|2.92900|Begraafplaats Houthulst|
+F|50.97795|2.95176||
+F|50.97818|2.95118|Houthulst Churchyard|
+F|50.99699|2.90284||
+F|50.99922|2.80042||
+F|50.99940|2.80084||
+F|50.99956|2.80028||
+M|50.91252|2.91981|ALDI|Mo-Sa 08:30-19:00
+M|50.91453|2.91845|Proxy Delhaize|
+M|50.91851|2.95923|Spar|
+M|50.92054|2.95979|Interieur Seys|
+M|50.97314|2.93605|Carrefour Market|
+M|50.97555|2.94015|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+T|50.92181|2.91673||

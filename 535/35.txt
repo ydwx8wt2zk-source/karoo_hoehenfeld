@@ -1,0 +1,22 @@
+B|53.50121|7.09406|Bäcker Buchholz|Mo-Su 07:00-18:00
+B|53.50167|7.09071|Greetsieler Backshop|Mo-Sa 06:00-19:00; Su 07:30-11:00
+B|53.59212|7.19568|Bäckerei Grünhoff|Mo-Fr 06:00-17:00; Sa 06:00-16:00; Su,PH 07:30-17:00
+B|53.59528|7.19512|Bäckerei Schuirmann|Mo-Fr 06:30-13:00,14:30-18:30; Sa 06:30-18:30; Su 07:30-10:30
+C|53.50091|7.09470|Poppingas Alte Bäckerei (Geschlossen)|
+C|53.50102|7.09486|Eiscafe am Hafen|Mo-Su 10:00-18:00, "bei Bedarf bis 22:00"
+C|53.50128|7.09352|Cafe Seestern|
+C|53.50155|7.09528|Hafengalerie|
+C|53.50164|7.09357|Greetsieler Eiscreme|
+C|53.50173|7.09340|Grandcafé Greetsiel|
+C|53.50227|7.09597|Historische Rettungsstation Greetsiel|
+C|53.59171|7.19335|Teestube Westgaster Mühle|We-Mo 12:00-18:00; We 18:00-23:00; Tu off
+F|53.50052|7.09332||
+F|53.50057|7.09356||
+F|53.50070|7.08928|Friedhof der Ev.-ref. Kirchengemeinde|
+F|53.51742|7.13937||
+M|53.50174|7.09057|EDEKA Rah|Mo-Sa 07:30-19:00; Su 08:00-11:00
+M|53.53082|7.18564|Bio-Markt|10:00-12:30
+M|53.59531|7.19495|...nah und gut Kruse|Mo-Fr 07:30-13:00,14:30-19:00; Sa 08:00-19:00
+T|53.50082|7.05166||Mar-Oct Mo-Su 09:30-18:00; PH off
+T|53.50123|7.09105||10:00-18:00
+T|53.53555|7.03916||

@@ -1,0 +1,29 @@
+B|52.41374|11.96429|Bäckerei Kurth|
+B|52.43369|11.81144|Bäckerei & Konditorei Kerkow|Mo-Fr 07:00-19:00; Sa 07:00-18:00; PH off
+B|52.43380|11.80617|Stelnecke|
+B|52.43439|11.80765|Backshop Lohse|
+B|52.43474|11.81270|Bernick's Bäckerei-Konditorei|
+B|52.43559|11.80387|Kerkow|Mo-Fr 06:30-17:30; Sa 06:30-18:30; PH off
+C|52.40804|11.96082|Kathrins Eiscafe|Fr-Su 14:00-18:00
+F|52.41608|11.99380||
+F|52.41895|11.96316|Friedhof Bittkau|
+F|52.41931|11.84453|Friedhof Birkholz|
+F|52.43190|11.80034|Neuer Friedhof|
+F|52.43245|11.80333|Alter Friedhof|
+F|52.43695|11.84291|Begräbnisplatz|
+F|52.43764|11.84839||
+F|52.43935|11.95692|Friedhof Grieben|
+F|52.46137|11.94308||
+F|52.46436|11.87575|Friedhof Weißewarte|
+F|52.47210|11.97983||
+F|52.48607|11.95093||
+F|52.49790|11.90016||
+M|52.43337|11.81125|Norma|Mo-Sa 07:00-20:00
+M|52.43385|11.80590|Penny|Mo-Sa 07:00-20:00
+M|52.43418|11.81626|Lotto Tabak Am Tanger|
+M|52.43439|11.80014|Netto|Mo-Fr 08:00-20:00; Sa 08:00-18:00; Su,PH off
+M|52.43533|11.80394|Lidl|Mo-Sa 07:00-20:00; Su,PH off
+M|52.43666|11.95990|Blumen & Lebensmittel|
+T|52.42354|11.97104||
+T|52.43430|11.81037||
+W|52.43111|11.80017||

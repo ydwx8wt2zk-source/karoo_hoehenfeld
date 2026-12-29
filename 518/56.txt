@@ -1,0 +1,24 @@
+B|51.82459|11.28137|Stiftsgarten Bäckerei und Hofladen|
+B|51.85546|11.25362||
+C|51.81546|11.28744|Küchenhof Seeland Café|Jun-Sep: Sa,Su 14:00-17:00; Oct-May: off
+C|51.82464|11.28137|Stiftsgarten Bäckerei und Hofladen|
+F|51.80610|11.34786|Sowjetische Kriegsgräberstätte|
+F|51.81935|11.29346||
+F|51.83607|11.39987||
+F|51.83640|11.33389|Friedhof|
+F|51.83765|11.36500|Friedhof Schadeleben|
+F|51.83889|11.24137||
+F|51.83894|11.24255||
+F|51.84346|11.27015|Urnenfeld|
+F|51.84354|11.27061|Friedhof Hausneindorf|
+F|51.86103|11.25234||
+F|51.87703|11.22256||
+F|51.89229|11.29836|Friedhof Heteborn|
+M|51.80193|11.33407|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|51.82129|11.27906|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|51.82243|11.28536|nah und gut|Mo-Sa 07:00-20:00; Su,PH off
+M|51.83197|11.20025|Kleiner Laden - Waren des täglichen Bedarfs|Mo-Sa 08:00 - 12:00
+M|51.85535|11.25373|nah & gut Nikoleizig|Mo-Sa 07:00-20:00; Su, PH off
+T|51.82868|11.38097||
+T|51.82969|11.36367||
+T|51.83088|11.38451||

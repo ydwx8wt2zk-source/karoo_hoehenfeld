@@ -1,0 +1,40 @@
+B|52.31989|6.35161|Vree Egberts|
+B|52.32612|6.20658|J.G. van Rijssen|
+B|52.33281|6.28179|Bosgoed|
+B|52.38459|6.27574|Bakkerij Van der Most|
+B|52.38545|6.27492|Bakker Bart|
+B|52.38710|6.27590|Jorink|Mo-Th 08:00-17:30; Fr 08:00-18:00; Sa 08:00-17:00
+C|52.30253|6.38997|Boshuus|
+C|52.33281|6.28171|Bosgoed|
+C|52.33496|6.23561|Boerenroomĳs|
+C|52.34253|6.36344|Rustpunt Suydbroek|
+C|52.34338|6.25284|De Speld in de Hooiberg|
+C|52.35782|6.37582|De Drietip|Mo-Su 10:00-20:30
+C|52.35789|6.26443|Rustpunt Zichtstal Pleegste|
+C|52.38308|6.21707|'t Theehuus|May 10-Oct 10: We-Th 13:00-17:00; Fr-Sa "op afspraak"
+C|52.38435|6.27583|Talamini|
+C|52.38537|6.27528|Hoekman|
+C|52.39096|6.27861|Frietboetiek|
+F|52.32074|6.35270|Rooms-katholieke Begraafplaats|
+F|52.32579|6.20865|Begraafplaats - Protestantse Gemeente Wesepe|
+F|52.33357|6.27992|Rooms-katholieke Begraafplaats|
+F|52.35878|6.38215|Rooms-katholieke Begraafplaats|
+F|52.35879|6.26698|Begraafplaats Pleegste|
+F|52.36332|6.20024|Rooms-katholieke Begraafplaats|
+F|52.37658|6.26934|Begraafplaats Westdorp|
+F|52.38033|6.32267|Rooms-katholieke Begraafplaats|
+F|52.38285|6.26785|Joodse Begraafplaats|
+F|52.38595|6.29417|Heemkerkhof|
+F|52.38909|6.27333|Rooms-katholieke Begraafplaats|
+M|52.33058|6.28262|PLUS|Mo-Sa 08:00-20:00; Su 13:00-18:00
+M|52.35901|6.37905|De Buurtsuper|
+M|52.36629|6.26364||Mo-Fr 06:00-20:00; Sa 07:00-20:00; Su 08:00-20:00
+M|52.37875|6.27068||Mo-Fr 07:00-21:00; Sa 08:00-21:00; Su 10:00-21:00
+M|52.38466|6.27458|Jumbo|
+M|52.38607|6.27770|ALDI|
+M|52.38628|6.27698|Albert Heijn|
+M|52.38669|6.27677|Dirk|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00; Su 12:00-18:00
+M|52.39297|6.28677|Jumbo|
+T|52.39669|6.37322||
+W|52.39108|6.27859||
+W|52.39667|6.37322||

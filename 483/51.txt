@@ -1,0 +1,43 @@
+B|48.30331|10.36010|Weindl|
+B|48.36927|10.29998|Ihle|Mo-Sa 07:00-20:00
+B|48.37184|10.30566|Bäckerei Kieble|
+B|48.37254|10.30534||
+C|48.31378|10.37597|Bäckerei Simnacher|Mo-Fr 06:00-10:00; Sa 06:00-10:30
+C|48.37226|10.30534|Eiscafe Firenze|Tu-Fr 10:00-22:45; Sa 11:00-22:45; Su 11:00-22:00
+C|48.39567|10.35845|Kultur-Café Original|Th-Su 14:00-18:00
+F|48.30517|10.36043||
+F|48.30683|10.31237|Friedhof Unterwiesenbach|
+F|48.30777|10.20506|Friedhof Oberreichenbach|
+F|48.31325|10.37252|Friedhof Langenhaslach|
+F|48.31504|10.21342||
+F|48.31538|10.29470||
+F|48.31844|10.33358||
+F|48.32772|10.29577|Friedhof Haussen|
+F|48.33008|10.20895|Friedhof Oberhausen|
+F|48.33630|10.21779||
+F|48.34091|10.35920||
+F|48.34157|10.36583||
+F|48.34673|10.29692|Friedhof Waldstetten|
+F|48.34706|10.29635||
+F|48.34728|10.21394|Friedhof Biberberg|
+F|48.36042|10.31192|Jüdischer Friedhof Ichenhausen|
+F|48.36644|10.25406||
+F|48.37150|10.35936|Friedhof Ettenbeuren|
+F|48.37305|10.28157||
+F|48.37481|10.31372|Friedhof Ichenhausen|
+F|48.38298|10.21243||
+F|48.38372|10.25515||
+F|48.38427|10.26246||
+F|48.39111|10.31180||
+F|48.39489|10.35699|Friedhof Wettenhausen|
+F|48.39753|10.35905|Klosterfriedhof|
+M|48.30286|10.36590|Dorfladen Neuburg|Mo-Fr 07:00-12:30,15:00-18:00; Tu,We 07:00-12:30; Sa 07:00-12:00
+M|48.36905|10.30010|Rewe|Mo-Sa 07:00-20:00
+M|48.37291|10.31401|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|48.37316|10.31264|Norma|Mo-Sa 07:00-20:00; Su,PH off
+M|48.37476|10.31116|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|48.37607|10.31348|V-MARKT|Mo-Fr 08:00-20:00; Sa 07:30-20:00; Su,PH off
+M|48.38275|10.31298|Raiffeisen-Markt Ichenhausen|Mo-Fr 08:00-18:00; Sa 08:00-13:00
+M|48.39589|10.35875|Kircher|
+T|48.36562|10.33446||
+W|48.36375|10.33410|Trinkwasserspender der VGem Ichenhausen|

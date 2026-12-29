@@ -1,0 +1,69 @@
+B|51.80406|9.11105|Kromes Backstube|Mo-Fr 06:00-18:00, Sa 06:00-12:00, Su 07:00-11:00
+B|51.80587|9.11028|Bäckerei Rieks|Mo-Fr 06:00-12:30,14:30-18:00; Sa 06:00-12:30; Su 07:30-10:30
+B|51.80789|9.12921|Goeken backen|Mo-Sa 07:00-20:00
+B|51.81018|9.18546|Krome's Backstube|Mo-Fr 06:00-17:00; Sa 06:00-12:00; Su 07:00-11:00
+B|51.84718|9.03102|Bäckerei Seidensticker|
+B|51.86660|9.09291|Engel|
+B|51.86676|9.10282|Goeken backen|Mo-Sa 07:00-20:00; PH off
+B|51.87371|9.08709|Kromes Backstube|Mo-Fr 06:00-18:00; Sa 06:00-16:00,07:00-12:00
+B|51.87625|9.19725||
+B|51.87787|9.08835|Bäckerei Engel|Mo-Sa 06:00-20:00, Su 07:30-11:00
+B|51.89678|9.09796|Lange|Mo-Fr 06:00-14:00; Sa 07:00-13:00; PH,Su 08:00-12:00
+C|51.80414|9.11351|SOL - Eis • Café • Bistro|
+C|51.80418|9.11351|Café SOL|Mo-Fr 12:00-18:00; Sa-Su 11:00-18:00
+C|51.81018|9.18539|Krome's Backstube|
+C|51.86534|9.09435|Eiscafe SOL|10:00-21:00
+C|51.86548|9.08677|Goeken backen|Mo-Sa 08:00-20:00; Su,PH 08:00-17:00
+C|51.86600|9.08758|Eiszeit|10:00 - 21:00
+C|51.86989|9.08913|Café heiter bis lecker|
+C|51.87613|9.19923|Mal Anders|Fr 19:00-02:00; Sa 13:30-02:00; Su 11:00-20:00
+C|51.87770|9.19746|Café Kreativa|
+C|51.87792|9.19778|Die Märchenstube|
+C|51.87970|9.18802|Blaudruck Café|
+F|51.80251|9.11103|Jüdischer Friedhof|
+F|51.80274|9.10680|Friedhof Nieheim|
+F|51.81078|9.02266||
+F|51.81158|9.05311|Friedhof Oeynhausen|
+F|51.81291|9.18770|Friedhof Bredenborn|
+F|51.82939|9.14731|Friedhof Entrup|
+F|51.83426|9.04602||
+F|51.83755|9.17593|Friedhof Sommersell|
+F|51.83952|9.12961||
+F|51.84356|9.07623||
+F|51.84600|9.14725||
+F|51.85041|9.02632||
+F|51.85237|9.03093||
+F|51.86088|9.16826||
+F|51.86213|9.08808|Alter Jüdischer Friedhof|
+F|51.86729|9.09065|Ehrenfriedhof|
+F|51.87052|9.04249||
+F|51.87263|9.08909|Alter Friedhof|
+F|51.87374|9.00790|Friedhof Bellenberg|
+F|51.87408|9.09027|Friedhof|
+F|51.87544|9.19924|Friedhof Schwalenberg|
+F|51.87839|9.04440|Friedhof Billerbeck|
+F|51.87864|9.15490||
+F|51.88847|9.16666||
+F|51.89609|9.06699|Friedhof Pyrmonter Straße|
+F|51.89650|9.05727|Alter Friedhof Höxterstraße|
+F|51.89691|9.05662|Jüdischer Friedhof|
+M|51.80405|9.10925|Nahkauf|Mo-Fr 07:00-19:00; Sa 07:00-14:00
+M|51.80713|9.12940|Aldi|Mo-Sa 07:00-20:00
+M|51.80806|9.12941|Rewe|Mo-Sa 07:00-22:00
+M|51.86511|9.08664|Edeka|Mo-Sa 08:00-20:00
+M|51.86513|9.08693|Hörnig|
+M|51.86521|9.08701|Travelshop|
+M|51.86526|9.08669|Aldi Nord|Mo-Sa 08:00-20:00
+M|51.86553|9.09578|Weltladen|Th 16:00-18:00; Su 10:00-12:00
+M|51.86570|9.08701|Lifestyle|
+M|51.86677|9.10259|Rewe|Mo-Sa 07:00-22:00
+M|51.86791|9.09157|Öztürk Frischemarkt|Mo-Fr 09:00-19:00; Sa 09:00-15:00
+M|51.87121|9.08939|ESSO Station Hochhaus|Mo-Fr 06:30-21:00; Sa 07:00-21:00; Su 08:00-21:00
+M|51.87417|9.08696|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.87635|9.19719|Schwalenberger Markt|Mo-Fr 07:00-13:00, 14:30-18:30; Sa 06:30-13:00
+M|51.87728|9.08762|Lidl|Mo-Sa 07:00-21:00
+M|51.87799|9.08874|Rewe|Mo-Sa 07:00-22:00
+M|51.89685|9.09822|Dirk Lange|Mo-Fr 06:00-20:00, Sa 07:00-20:00, Su,PH 08:00-20:00
+T|51.86537|9.09486||
+T|51.86764|9.08865||
+T|51.87763|9.19770|Historisches Rathaus|

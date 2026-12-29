@@ -1,0 +1,60 @@
+B|51.10661|5.22722|Bakerij Azzo|
+B|51.11342|5.24177|Bakkerij Mariën|
+B|51.11876|5.25152|Patisserie Vermeer|
+B|51.12357|5.36614|Bakkerij Gestels|
+B|51.12394|5.36828|Bakkerij J. P. Kuipers|
+B|51.12875|5.36630|Delecta|closed
+B|51.15526|5.39337|Sint-Maarten|Tu-Fr 07:00-12:30,13:30-18:00; Sa 07:00-19:00; Su 07:00-12:00
+B|51.16478|5.26946|Bakkerij Van Roey|
+B|51.19485|5.21289||
+C|51.11120|5.23708|IJssalon Vleugels|
+C|51.11624|5.25880|De Tunnel|
+C|51.11765|5.26143|IJS-CO|Mo-Su 13:00-21:00
+C|51.11786|5.26097|NOON|
+C|51.12090|5.23429|Great Food Heppen|We-Su 11:30-19:00
+C|51.16918|5.38470|Winnerhof|
+C|51.17189|5.26138|Cremerie Hoevermaay|Apr-Oct Tu-Su 13:00-21:00
+C|51.17956|5.21382|Fly Coffee & Lunchbar|
+C|51.18989|5.23831|Noomi’s Smultruck|
+C|51.19060|5.30472|Hof ten vrede|We-Su 14:00-18:00
+C|51.19240|5.38861||Mo 13:00-16:00; Tu-Th 10:15-12:00; Sa,Su 09:30-12:00
+C|51.19480|5.30701||
+F|51.10338|5.24647||
+F|51.11138|5.26624|Belgische Militaire Begraafplaats|
+F|51.11231|5.26842|Militaire Begraafplaats Gemenebest|
+F|51.11452|5.32974|Geheim Kerkhof|
+F|51.11466|5.22316|Begraafplaats Heppen|
+F|51.11593|5.25275|Begraafplaats Leopoldsburg|
+F|51.12988|5.36737|Oude begraafplaats Hechtel|
+F|51.13937|5.37968|Begraafplaats Hechtel-Eksel|
+F|51.14458|5.21529||
+F|51.15273|5.39980|Oude begraafplaats Eksel|
+F|51.16715|5.26760||
+F|51.18870|5.30631|Duitse militaire begraafplaats|
+M|51.11115|5.23404|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|51.11308|5.24553|Carrefour Market|
+M|51.11637|5.26007|Spar Express|
+M|51.11869|5.26328|De Posthoorn (Leopoldsburg)|
+M|51.12017|5.36838|Albert Heijn|
+M|51.12457|5.37090|Aldi|
+M|51.12517|5.25732|Lidl|
+M|51.12521|5.36687||
+M|51.12597|5.37139|Colruyt|Mo-Th, Sa 08:00-20:00; Fr 08:00-21:00
+M|51.12601|5.25740|Aldi|
+M|51.12635|5.36245|TotalEnergies|Mo-Fr 05:30-18:30; Sa 07:00-18:00; Su 10:00-18:00
+M|51.12704|5.25448|Albert Heijn|
+M|51.15696|5.39340|Proxy Delhaize|
+M|51.16121|5.26563|Spar|
+M|51.18210|5.20960|Total|Mo-Fr 07:00-19:00; Sa 08:00-17:00
+M|51.18482|5.22181|Spar|Mo 13:00-18:30; Sa 05:30-18:00; Tu-Sa 05:30-18:30; Su 07:00-13:00
+M|51.19562|5.22491|Carrefour Market|Mo-Th 08:00-19:00; Fr 08:00-20:00; Sa 08:00-19:00; Su 08:00-13:00
+T|51.10642|5.36696||
+T|51.11662|5.21718||
+T|51.11744|5.24803||
+T|51.11948|5.26382||
+T|51.15931|5.31445||
+T|51.16251|5.31073||
+T|51.19060|5.30464||
+W|51.10820|5.36793|Kraanwater|
+W|51.11670|5.21753||
+W|51.15444|5.37694||

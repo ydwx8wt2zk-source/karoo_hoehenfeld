@@ -1,0 +1,71 @@
+B|51.81304|6.56172|Bäckerei Schmitz|
+B|51.82986|6.46369|Isselburger Backhaus|
+B|51.83506|6.57451|Bäckerei Gildhuis|Mo-Fr 05:30-18:00; Sa 07:00-13:00; Su 07:00-12:00
+B|51.83757|6.59956|Bäckerei Gildhuis|Mo-Fr 05:30-13:00; Sa 06:30-13:00; Su off
+B|51.83762|6.59558|Ferrum Bäckerei/Bistro/Café|Mo-Sa 07:00-18:00
+B|51.84515|6.42357|Hosselmann|
+B|51.84722|6.42951|Bors|Mo-Fr 05:30-14:00; Sa 06:00-12:30; Su 07:00-11:30
+B|51.84843|6.55311|Bäckerei Lensing|Mo-Fr 05:00-18:00; Sa 05:00-12:00; Su 07:00-11:00
+B|51.85398|6.59362|Büsch|Mo-Sa 07:00-20:00; Su,PH 07:00-14:00
+B|51.85972|6.49150|Gildhuis Brot|Mo-Fr 05:30-18:00; Sa 07:00-15:00; Su 07:00-13:00
+B|51.86042|6.49925|Bäckerei Büsch|
+B|51.86204|6.48772|Docus van der Zande|Mo 10:00-18:00; Tu 08:30-18:00; We-Fr 08:30-18:00; Sa 08:00-16:00
+B|51.86210|6.48719|Bakkerij V/D Dobbelsteen|
+B|51.86287|6.48765|Bakkerij Heyerman|
+B|51.88845|6.54305|Bakkerij Brunsveld|
+C|51.82123|6.51095|Bors mein Bäcker|Mo-Fr 07:00-18:00; Sa 07:00-14:00; Su 07:00-14:00
+C|51.83269|6.46342|Bors mein Bäcker|Mo-Fr 06:00-18:30; Sa,Su 07:00-18:00
+C|51.83673|6.59168|Mona Lisa|
+C|51.84663|6.42777|Eiscafé Il Caminetto|Mo,We-Sa 14:00-21:00; Su 11:00-21:00
+C|51.85123|6.46410|Hahnerfelder Bauernhofcafe & Lädchen|Tu-Su 09:00-18:00; Mo off
+C|51.85996|6.50255|Bors mein Bäcker|Mo-Fr 06:00-17:00; Sa,Su 07:00-14:00
+C|51.86050|6.49907|Eiscafé Da Claudio|
+C|51.86328|6.55981|Gut Heidefeld|Apr-Oct: Mo,We-Fr 08:30-18:00; Nov-Mar: Mo,We-Fr 08:30-12:30,14:30-18:00; Sa-Su,PH 09:00-18:00
+C|51.86393|6.49957|'t Sportcafe|
+C|51.86414|6.48459|Old Dutch|
+C|51.86965|6.41670|Recreatie t Lohr|
+C|51.87986|6.46970|Rustpunt Het Liessenhuus|
+C|51.88576|6.48587|Rustpunt Landwinkel Smits|
+C|51.89587|6.45030|Rustpunt De Langenbrinck Eerlijk Heerlijk|Mo-Su 08:30-20:30
+C|51.89672|6.53916|Rustpunt 't Kloosterhof|
+C|51.89939|6.59006|Rustpunt Wo'j Koffie|
+F|51.81075|6.40228|Friedhof Millingen|
+F|51.81350|6.58367|Katholischer Friedhof Mussum|
+F|51.81657|6.50803|Evangelischer Friedhof|
+F|51.81747|6.50842|Katholischer Friedhof|
+F|51.82654|6.51045||
+F|51.82993|6.49491|Friedhof Herzebocholt|
+F|51.83257|6.55433||
+F|51.83442|6.46585|Friedhof Isselburg|
+F|51.84750|6.42228|Friedhof Anholt|
+F|51.85126|6.40227||
+F|51.85552|6.41461|Jüdischer Friedhof Anholt|
+F|51.85636|6.43368||
+F|51.85871|6.47976|Joodse Begraafplaats|
+F|51.85877|6.49364|Katholischer Friedhof|
+F|51.86190|6.56412|Katholischer Friedhof Spork|
+F|51.86333|6.48988||
+F|51.86334|6.50680|ev. Friedhof Suderwick|
+F|51.86895|6.49701||
+F|51.87431|6.46966||
+M|51.81827|6.44339|ARAL Tankstelle Isselburg|24/7
+M|51.81964|6.44539|AVIA Tankstelle Heelden|24/7
+M|51.82834|6.46610|Aldi Süd|Mo-Sa 08:00-20:00
+M|51.83330|6.57693|Aldi Süd|Mo-Sa 08:00-20:00
+M|51.83394|6.58839|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.83536|6.46417|K+K|Mo-Sa 07:00-21:00
+M|51.83617|6.59093|International Food|Mo-Fr 09:00-19:00; Sa 08:00-18:00
+M|51.83745|6.45917|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.84241|6.59494|Edeka Reuling|Mo-Sa 07:00-19:00
+M|51.84528|6.42288|REWE Markt Onstein|Mo-Sa 08:00-21:00
+M|51.84626|6.43668|Lidl|
+M|51.85277|6.59213|Aldi Süd|Mo-Sa 08:00-20:00
+M|51.85399|6.59370|Edeka Harmeling|Mo-Sa 08:00-20:00
+M|51.85943|6.46872|ALDI|Mo-Sa 08:00-20:00 ; Su 10:00-18:00
+M|51.86082|6.49722|Penny|
+M|51.86085|6.49525|Jumbo Leussink|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-19:00; Su 10:00-18:00
+M|51.88841|6.54294|Troefmarkt Brunsveld|
+T|51.83268|6.42822||
+W|51.83438|6.46467||
+W|51.86161|6.48775||
+W|51.88266|6.50952||

@@ -1,0 +1,96 @@
+B|54.40593|9.97307|von Allwörden|Mo-Sa 07:00-19:00
+B|54.40751|9.97411|Gettorfer Marktcafé|Mo-Su 06:00-16:00; Sa 06:00-14:00
+B|54.40834|9.97435|Steiskal|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su 07:30-13:00
+B|54.41346|9.98229|Gettorfer Backhaus|Mo-Sa 07:00-20:00; Su,PH off
+B|54.41353|9.98694|Gettorfer Backhaus|Mo-Fr 05:30-18:00; Sa 05:30-17:00; Su 07:00-17:00; PH 07:00-17:00
+B|54.45099|9.83261|Dallmayers Backhus|Mo-Sa 07:00-20:00; Su,PH off
+B|54.45267|9.83555|Steiskal|Mo-Sa 07:00-20:00; Su 07:30-15:00
+B|54.45706|9.82969|Bäckerei Boysen|Mo-Fr 06:00-17:00; Sa 06:30-13:00; Su 08:00-11:00
+B|54.46236|9.83951|Bäckerei Günther|Mo-Fr 06:00-18:00; Sa,Su 07:00-17:00
+B|54.46898|9.83721|Frieda's Brotstube|Mo-Fr 10:00-18:00; Sa,Su,PH off
+B|54.47051|9.83705|Steiskal|Mo-Fr 07:00-18:00; Sa 07:00-16:00; Su 11:00-17:00
+B|54.47153|9.83677|Bäckerei Günther|Mo-Fr 07:00-18:00; Sa 07:00-16:00; Su 08:00-12:00
+B|54.47289|9.83407|Vollkornbäckerei KornKraft|Tu-Th 08:00-13:00,15:00-18:00; Fr 08:00-18:00; Sa 08:00-13:00; Su,Mo,PH off
+B|54.47334|9.83495||Mo-Fr 09:00-18:30; Sa 09:00-14:30
+B|54.47335|9.83521|Steiskal|
+B|54.48106|9.83507|Günther|Mo-Fr 06:30-17:00; Sa 06:30-13:00; Su 07:30-11:00
+B|54.48717|9.82241|Steiskal|Mo-Sa 07:00-19:00; Su 07:00-13:00
+C|54.40323|9.97626|Café Tierpark Gettorf|Mo-Su 10:30-18:00
+C|54.40758|9.97419|Marktcafé|Mo-Su 06:00-16:00; Sa 06:00-14:30
+C|54.40925|9.97446|Janny's Eis|
+C|54.40940|9.97540|Eishütte|Mo-Su 12:00-20:00; We off
+C|54.41372|9.98689|Gettorfer Backhaus|Mo-Sa 05:30-13:00; Su 07:00-17:00
+C|54.46218|9.84184|Janny's Eis|
+C|54.46264|9.84190|Softeis Profi|
+C|54.46808|9.83731|Steiskal|Mo-Fr 07:00-18:00; Sa 07:00-16:00; Su 08:00-15:00
+C|54.46917|9.83995|Diqurannté|
+C|54.47003|9.83764|Boulangerie Rustique|Mo-Th 07:30-18:00; Fr 09:00-18:00; Sa 07:30-17:00; Su,PH 08:00-17:00
+C|54.47011|9.83747|Oblomow|Mo-Su 11:00- 21:30
+C|54.47027|9.83639|La Gondola|off "geschlossen"
+C|54.47033|9.83351|Bistro Italiano Andronaco|Mo-Th 07:30-19:00; Fr,Sa 07:30-20:00; PH,Su off
+C|54.47102|9.83522|Eis Müller|Tu-Su 12:00-18:00; Mo off; "Im Winter geschlossen"
+C|54.47113|9.83687|La Gondola|We-Mo 09:30-19:30; Tu off
+C|54.47147|9.83571|Kaffeehaus und Konditorei Heldt|Tu-Sa 09:00-17:00; Su 13:00-17:00; Mo off
+C|54.47197|9.83692|Eis-Café Veneto|Mo-Su 09:30-22:00
+C|54.47305|9.84130|Café Ostsee Info-Center|Apr-Oct: Mo-Su 10:00-18:00; Nov-Mar: Tu-Su 11:00-17:00
+C|54.47323|9.83503|Markos Eis-Zauberei|
+C|54.47328|9.83487|Eckernförder Kaffeerösterei|Mo-Fr 09:00-18:00; Sa 09:00-14:00
+C|54.47329|9.83514|Steiskal|Mo-Fr 08:00-17:00; Sa 08:00-14:00; Su 08:00-17:00 (wenn Fischmarkt)
+C|54.47349|9.84068|Eiscafé Venezia|May-Sep PH,Mo-Su 12:00-15:00,17:30-22:30
+C|54.47399|9.84065|Café Adele|Tu-Su 09:00-18:00; Mo off
+C|54.47409|9.83652|Veneto|
+C|54.47412|9.83628|Café Hans|Mo, We-Fr 09:30-18:00; Sa 09:00-18:00; Su 10:00-17:00
+C|54.47432|9.83983|Süße Auszeit|Th-Tu 11:00-18:00; We off
+C|54.47656|9.84066|Natur-KostBar|Fr-Su 11:00-17:00
+C|54.48436|9.81034|Café Blickfang|We-Su 09:00-17:00; PH 09:00-17:00
+F|54.40600|9.97687||
+F|54.44738|9.87955|Begräbniswald Küstenfrieden Eckernförder Bucht|
+F|54.47619|9.83160|Friedhof am Mühlenberg|
+F|54.47818|9.83833|Kirchhof Borby|
+F|54.47918|9.82255|Friedhof Schleswiger Straße|
+F|54.48656|9.83749|Friedhof Saxtorfer Weg|
+M|54.40570|9.97265|Rewe|Mo-Sa 07:00-21:00; Su,PH off
+M|54.40707|9.97253|Penny Gettorf|Mo-Sa 07:00-21:00
+M|54.41343|9.98259|Edeka Johannsen|Mo-Sa 07:00-21:00; Su,PH off
+M|54.41429|9.98338|Aldi|Mo-Sa 08:00-20:00
+M|54.41486|9.98214|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|54.44947|9.83272|Lidl|Mo-Sa 07:00-21:00; Su 11:00-17:00
+M|54.45106|9.83286|EDEKA|Mo-Sa 07:00-20:00
+M|54.45225|9.83528|Aldi|Mo-Sa 08:00-21:00; Su 11:00-17:00; PH off
+M|54.45282|9.83571|famila|Mo-Sa 07:00-21:00; PH off // "Mitte März bis Ende Oktober zusätzlich sonntags 11 bis 17 Uhr"
+M|54.45502|9.83594|Penny|Mo-Sa 07:00-22:00; Su, PH 11:00-17:00
+M|54.46997|9.83583|REWE Stein|Mo-Sa 07:00-22:00; PH off
+M|54.47039|9.83379|Grande Mercato Andronaco|Mo-Th 09:00-19:00; Fr,Sa 09:00-20:00; PH,Su off
+M|54.47083|9.83660|freihandel|Mo-Fr 08:00-18:00; Sa 08:00-14:00; Su,PH off
+M|54.47106|9.83652|Reformhaus Hintz|Mo-Fr 08:00-18:30; Sa 08:00-14:00; PH off
+M|54.47114|9.83608|Das feine Eck|Mo-Fr 09:30-18:00; Sa 09:00-15:00; Su,PH 11:00-17:00
+M|54.47220|9.83549|Weltladen Eckernförde|Mo-Fr 10:00-18:00; Sa 10:00-13:00; PH,Su off
+M|54.47336|9.83446|Spieker|We-Sa 18:00-23:00
+M|54.47341|9.83500|Biomarkt Eckernförde|Mo-Fr 09:00-18:30; Sa 09:00-14:30
+M|54.47393|9.83244|Rimea|Mo-Sa 10:00-18:00; PH,Su off
+M|54.48354|9.83005|Tante Esma|
+M|54.48698|9.82319|Aldi|Mo-Sa 08:00-21:00; Su 11:00-17:00
+M|54.48726|9.82190|Markant|Mo-Sa 07:00-21:00; Su 11:00-17:00
+M|54.48752|9.82558|Lidl|Mo-Sa 07:00-21:00
+M|54.49564|9.93756|Camping-Shop|Mo-Su 07:00-18:00
+T|54.40041|9.85268||
+T|54.40345|9.97650||
+T|54.41008|9.97880||
+T|54.44968|9.85708||
+T|54.46266|9.84179||
+T|54.46307|9.94768||
+T|54.46513|9.84010||
+T|54.46569|9.84017||
+T|54.46729|9.83581||Mo-Su,PH 00:00-24:00
+T|54.46897|9.83755||
+T|54.46919|9.83973||
+T|54.47159|9.83655||
+T|54.47331|9.83481||Mo-Fr 09:00-18:30; Sa 09:00-14:00
+T|54.47439|9.83973||
+T|54.47659|9.84076||24/7
+T|54.47696|9.84737||
+T|54.47874|9.83709||
+T|54.47901|9.88103||
+W|54.44379|9.90622||
+W|54.46434|9.83319||
+W|54.46887|9.99988||

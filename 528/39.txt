@@ -1,0 +1,17 @@
+B|52.85696|7.92897|Stadtbäckerei Frerker|Mo-Sa 06:15-20:00; Su 07:30-11:00
+B|52.85794|7.92962|Burrichter|Mo-Fr 05:30-19:00; Sa 05:30-17:00; Su 07:30-17:00
+C|52.85892|7.92160|le café Molbergen|Mo-Fr 06:00-18:00; Sa,Su 07:00-17:00
+C|52.85928|7.92218|Venezia|Mo-Su,PH 11:00-21:00
+C|52.86890|7.94832|Caféhaus Gut Stedingsmühlen|"nach Vereinbarung"
+C|52.87223|7.89473|Dausen - Café|
+C|52.88259|7.91052|Debbeler's Hofcafé|Mo-Sa 11:00-21:00; Su 10:00-21:00
+C|52.88399|7.91389|Softeis Claus|
+F|52.80828|7.94754||
+F|52.86169|7.92140||
+F|52.88461|7.83329||
+M|52.85680|7.92910|Edeka|Mo-Sa 07:00-20:00; Su, PH off
+M|52.85714|7.92872|ALDI Nord|Mo-Sa 07:00 - 20:00
+M|52.85813|7.93005|Lidl|Mo-Sa 07:00-21:00; Su, PH off
+M|52.88214|7.83502|nah und gut Willenborg|Mo 06:00-12:00; Tu,We,Th,Fr 06:00-12:00, 15:00-18:00, Sa 06:00-12:00;Su,PH off
+M|52.88466|7.91838|Minishop Landal Dwergter Sand|
+T|52.88482|7.91711||

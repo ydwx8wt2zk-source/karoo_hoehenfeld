@@ -1,0 +1,56 @@
+B|51.20100|7.96721|Bäckerei Tröster|
+B|51.20890|7.86999|Bäckerei Schulte|Mo-Sa 05:30-12:30
+B|51.21349|7.87346|Niehaves Westfalenbäckerei|Mo-Fr 07:00-18:00; Sa 07:00-17:00; Su 08:00-17:00
+B|51.21812|7.95744|Back- und Cafehaus Rönkhausen|Mo-Fr 05:30-18:30; Sa 05:30-13:00; Su 07:30-16:00
+B|51.21848|7.95760|Freiburg|
+B|51.23052|7.87012|Sommer|
+B|51.26058|7.96211|Behme|
+B|51.28422|7.95232|Bäckerei Karl-Heinz Cramer|
+B|51.28517|7.80687|Bäckerei Kayser|
+B|51.28668|7.80838|Grote im Hagebau|
+B|51.29219|7.98745|Vielhaber|Mo-Sa 08:00-21:00
+B|51.29954|7.94756|Tillmann|
+C|51.20287|7.85300||
+C|51.21299|7.87402|Eiscafé Sagui|
+C|51.21428|7.87386|MÄRCHENEIS Erlebnis- und Lesecafé|Th-Su 14:00-18:00
+C|51.21437|7.87356|Kaffee Haus 2025|Su-We 09:00-21:00, Th 09:00-22:00, Fr-Sa 09:00-23:00
+C|51.23221|7.86884|Café Naschhaus|Mo-Fr 06:00-18:00; Sa 09:00-18:00; Su 10:00-18:00
+C|51.24213|7.94973|Das knallharte Landleben|
+C|51.24241|7.82061|Landcafe zum Erlental|
+C|51.29215|7.98753|BrotCafé|
+C|51.29509|7.98767|Coras Cafe|Tu-We, Fr-Su 09:00-18:30; Th 14:30-18:30
+F|51.20143|7.84017||
+F|51.20857|7.87756|Ev. Friedhof Hirtenböhl|
+F|51.22045|7.95677||
+F|51.22493|7.85548||
+F|51.22538|7.92124||
+F|51.22927|7.83257|Waldfriedhof|
+F|51.23565|7.87624|katholischer Friedhof Eiringhausen|
+F|51.23706|7.86643||
+F|51.25973|7.95897||
+F|51.27423|7.85368||
+F|51.28272|7.95460||
+F|51.28538|7.83008||
+F|51.29192|7.98325||
+F|51.29280|7.98373||
+F|51.29399|7.85683||
+M|51.20645|7.87177|Rewe Kaufpark|Mo-Sa 07:00-22:00
+M|51.20756|7.87364|LIDL|Mo-Sa 08:00-21:00; Su off
+M|51.20990|7.87030|Aldi|Mo-Sa 07:00-21:00
+M|51.21069|7.87350|Kardeş Market|
+M|51.21265|7.87398|Aile Market|Mo-Fr 08:00-19:00; Sa 08:00-15:00; Su,PH off
+M|51.21692|7.87276|HIT|
+M|51.22276|7.87164|Teka Tiefkühlmarkt|
+M|51.22742|7.87007|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su off
+M|51.23032|7.87091|Lidl|Mo-Sa 07:00-21:00; Su off
+M|51.23036|7.86979|REWE|Mo-Sa 07:00-22:00
+M|51.23102|7.88318|Ihre Kette|
+M|51.23535|7.83988|Aldi|Mo-Sa 07:00-20:00; Su off
+M|51.26080|7.95992|Mein Dorfladen|
+M|51.28331|7.95174|Ihre Kette - Hubertus Sauer|
+M|51.29639|7.98478|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+T|51.21489|7.87093||
+T|51.28001|7.95128||
+W|51.22688|7.81746||
+W|51.23179|7.85236|Campingstation HolidayClean|
+W|51.29838|7.94949||

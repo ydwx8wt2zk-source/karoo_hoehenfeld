@@ -1,0 +1,26 @@
+B|52.41779|14.52956|Bäcker Dreißig|Mo-Fr 06:00-17:00; Sa 06:30-12:00; Su 06:30-10:00
+B|52.42513|14.53185|Bäckermeister Norbert Falk|
+B|52.42595|14.53294|Feinbäckerei Kock|
+C|52.42606|14.53301|Wir für Lebus e.V.|We-Su 14:00-18:00
+F|52.40244|14.47323|Kriegsgräberstätte Wulkow|
+F|52.40292|14.46851||
+F|52.41379|14.45107||
+F|52.42114|14.47008||
+F|52.42637|14.43196||
+F|52.42677|14.53618|Russische Kriegsgräberstätte Lebus|
+F|52.42996|14.44803||
+F|52.43080|14.53907|Friedhof Lebus|
+F|52.44775|14.42901|Kriegsgräberstätte Niederjesar|
+F|52.45687|14.48857||
+F|52.46240|14.41870|Sowjetischer Ehrenfriedhof|
+F|52.46437|14.41736||
+F|52.47166|14.53162||
+F|52.47190|14.55980|Deutsche Kriegsgräberstätte Wuhden|
+F|52.47205|14.55985|Gemeindefriedhof Wuhden|
+F|52.47642|14.43794||
+F|52.48039|14.53339|Friedhof Unterdorf mit Kriegsgräberstätte|
+F|52.49313|14.40864||
+M|52.40252|14.46881|Speicherladen|Th 10:00-15:00; Fr 16:00-19:00; Sa 13:00-16:00
+M|52.41747|14.52958|Norma|Mo-Sa 07:00-20:00
+M|52.42801|14.53221|Edeka|Mo-Sa 07:30-20:00
+M|52.43195|14.59640||

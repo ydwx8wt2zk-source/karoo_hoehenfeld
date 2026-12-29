@@ -1,0 +1,35 @@
+B|50.33729|6.04350|Fonk's Backwaren|
+B|50.33747|6.04965||
+B|50.33865|6.05250|Rechter Backstube|
+B|50.34931|6.13638|Wiesemes|
+B|50.34973|6.17348|Bäckerei Halmes|Tu-Fr 06:00-18:30; Sa 06:00-14:00; Su 06:00-13:00
+B|50.38909|6.01095|Gabriel JP|
+C|50.32511|6.18730|An Terres|
+C|50.32737|6.18849|Cafe Feyen|
+C|50.34823|6.12019||
+C|50.34939|6.17120|Cafe Peters|
+C|50.38954|6.09352||
+F|50.30156|6.15857||
+F|50.30352|6.09892|Friedhof Emmels|
+F|50.32196|6.16633|Friedhof Medell|
+F|50.33076|6.18713|Friedhof Meyerode|
+F|50.33600|6.11324|Friedhof Born|
+F|50.33858|6.03989||
+F|50.35025|6.13285|Friedhof Deidenberg|
+F|50.35596|6.16623|Friedhof Amel|
+F|50.35972|6.13169|Friedhof Iveldingen-Montenau|
+F|50.36663|6.00911||
+F|50.37704|6.05827|Cimetière de Ligneuville|
+F|50.38657|6.18658|Friedhof Schoppen|
+F|50.38703|6.14304|Friedhof Stefanshof|
+F|50.38837|6.10734||
+F|50.39165|6.01247||
+M|50.32316|6.16985|Elektro + Lebensmittel Dupont|
+M|50.33723|6.04515|Kaufhaus Schommer|
+M|50.35232|6.17204|Proxy Delhaize|Mo-Sa 08:00-19:00; Su 08:00-13:00; PH 08:00-13:00
+M|50.35443|6.16976|Schommer Michael|Mo-Sa 08:00-19:00; Su 07:30-12:30
+M|50.37478|6.05467|épicerie Phy|
+T|50.32096|6.16534||
+T|50.32589|6.18797||
+T|50.34814|6.12027||
+T|50.35341|6.17056||

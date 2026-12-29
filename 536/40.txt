@@ -1,0 +1,49 @@
+B|53.63424|8.03344|Bäckerei und Konditorei Ulfers Eden Filiale Hooksiel|Mo-Su,PH 07:00-11:00
+B|53.63496|8.01777|Lorenz-Bäcker-Victorbur|Mo-Sa 07:00-20:00; Su 07:00-18:00
+B|53.64463|8.03499|Lorenz Bäcker Vicbur|Während der Campingsaison
+B|53.68530|8.01188|Bäckerei Konditorei Ulfers Eden|Mo-Sa 06:30-17:00; Su 07:00-17:00
+B|53.68571|8.01273|Lorenz Bäcker Victorbur|Mo-Sa 06:30-18:00; Su 07:00-18:00
+B|53.68633|8.00596|Bäckerei Ulfers Eden|Mo-Sa 08:00-20:00
+C|53.62773|8.02786|Alte Schneiderei|
+C|53.62819|8.02788|Lorenz Bäcker Vicbur|Mo-Su 07:00-17:00
+C|53.62889|8.02715|Bacio|Mo-Su,PH 12:00-22:00
+C|53.62966|8.02530|Eis Café Florenz|
+C|53.63065|8.02544|Mr. Food|Tu-Su 11:00-21:00
+C|53.63126|8.02174|Esmeralda´s Hexencafe|"by appointment"
+C|53.63423|8.01617|Bäckerei Konditorei Ulfers Eden|Mo-Sa 05:30-18:00; Su 07:00-18:00
+C|53.68482|8.00986|Meerchenhaft Café|Th-Su 13:00-18:00
+C|53.68541|8.01215|Eiscafe San Marco|Th-Tu 11:00-21:00
+C|53.68595|8.01365|Café Goldschein|
+C|53.68675|8.01534|Eiscafe San Venezia|
+F|53.62567|8.00615||
+M|53.63072|8.02550|Dekena|Mo-Sa 05:30-20:00; Su,PH 07:00-20:00
+M|53.63518|8.01770|Edeka|Mo-Sa 08:00-20:00; Su 10:00-18:00
+M|53.68539|8.01375|Kleiner Dorfladen EDEKA|Mo-Sa 08:00-19:00; Su,PH 09:00-18:00
+M|53.68629|8.00624|Edeka Scheidemann|Mo-Sa 09:00-19:00
+M|53.69758|8.01739|Deichkiosk Schillig|Mo-Sa 16:00-18:00+
+T|53.62708|8.02786||07:00-20:00
+T|53.63053|8.02589||
+T|53.63386|8.02710||
+T|53.63444|8.03632||
+T|53.63446|8.04457||
+T|53.64048|8.04027||
+T|53.64140|8.03636||
+T|53.64253|8.06524||24/7
+T|53.64280|8.08176||
+T|53.64289|8.03565|Sanitärgebäude B|
+T|53.64342|8.03894||
+T|53.64374|8.06942||
+T|53.64466|8.03486|Sanitärgebäude C|
+T|53.64486|8.07329||
+T|53.64547|8.07786||
+T|53.64720|8.03488|Sanitärgebäude D|
+T|53.68270|8.02135||
+T|53.68560|8.01764||
+T|53.68594|8.01713||
+T|53.68713|8.02205|WC und Duschen|
+T|53.68929|8.02286||
+T|53.69549|8.02253|Waschhaus 3|
+T|53.69787|8.02669|Waschhaus 4|
+T|53.69795|8.02349|Waschhaus 2|
+T|53.69860|8.02978|Waschhaus 5|
+T|53.69886|8.02459|Rezeption|

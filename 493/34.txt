@@ -1,0 +1,122 @@
+B|49.30048|6.89476|Gillen der Bäcker|
+B|49.30068|6.81030|Barbarossa Bäckerei|
+B|49.30080|6.94575|Brot und Sinne|
+B|49.30169|6.94303|Bäckerei Ziegler|
+B|49.30197|6.80060|Spindler|Mo-Sa 07:00-20:00
+B|49.30226|6.94313|Bäckerei Bost|
+B|49.30299|6.94434|Bäckerei Becker|
+B|49.30323|6.81394|Bost|
+B|49.31792|6.93983|Bäckerei Conditorei Balzert|
+B|49.31913|6.81305|Heckmann|
+B|49.32059|6.81818||
+B|49.32490|6.81410|Heckmann|
+B|49.32995|6.99174|Bäckerei Bauer|
+B|49.33164|6.98766|Bäckerei Lauterbach|
+B|49.33169|6.93160|Lava|
+B|49.33601|6.93030|Bost|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su off
+B|49.33931|6.92408|Bäckerei Diehl|
+B|49.34132|6.99909|Bäckerei Altpeter|
+B|49.34789|6.98281|Bäckerei Bauer|
+B|49.35311|6.80609|Bost|
+B|49.35458|6.80399|Welling|Mo-Fr 05:30-18:00; Sa 05:30-13:00; Su 07:00-17:00
+B|49.36034|6.87702|Bäckerei Barzen|
+B|49.36977|6.97969|Bäckerei Steimer|
+B|49.37155|6.97989|Bäckerei Even|
+B|49.38710|6.82915|Gillen|
+B|49.38860|6.92603|Bäckerei Bost|
+B|49.38928|6.80385|Kai Schmitt|
+B|49.39001|6.81229|Adelmann|
+B|49.39016|6.99831|Rullof|Mo-Sa 06:00-12:00; PH off
+B|49.39996|6.92106|Wasgau Bäckerei|
+C|49.30049|6.89786|Barbarossa|
+C|49.30129|6.94326|Riegelsberger Kaffeehaus|
+C|49.30150|6.94310|Eiscafe Tassemo|Mo-Th 08:00-20:30; Fr 08:00-21:30; Sa 09:00-21:30; Su,PH 09:00-20:30
+C|49.30189|6.94306|Berger's|
+C|49.30191|6.81179|Trento|
+C|49.30383|6.94439|Eisdiele Merano|Mo-Su 12:00-21:00
+C|49.30516|6.94429|Café Ottilie|Mo-Fr 09:00-19:00, Sa 09:00-13:00, Su 09:00-18:00
+C|49.30650|6.94412|Eiscafé Da Giusy|
+C|49.30712|6.85300|Plaisir Kaffeemanufaktur|Mo-Fr 09:00-17:00
+C|49.31847|6.94047|Eiscafe Raffaello|
+C|49.32407|6.91914|Cafe Benjamico|Tu-Su,PH 09:00-14:00; Mo off
+C|49.33500|6.93068|Christoffel|Mo-Fr 05:00-18:00; Sa 05:00-17:30; Su 06:00-18:00
+C|49.33734|6.92947|Eiscafe Trento|
+C|49.33767|6.93037|Eiscafe Da Ren|
+C|49.33883|6.92902|Martins|Mo,We-Fr,Su 09:00-18:00; Sa 09:00-13:00
+C|49.35369|6.80735|Trento|
+F|49.30216|6.81717||
+F|49.30241|6.89584||
+F|49.30324|6.81674||
+F|49.30413|6.89708|Friedhof Köllerbach|
+F|49.30493|6.84726||
+F|49.30720|6.86261|Ehrenfriedhof Elm|
+F|49.32129|6.81299|Friedhof Hülzweiler|
+F|49.32297|6.91018|Friedhof Walpershofen|
+F|49.32368|6.94751|Friedhof Hilschbach|
+F|49.32491|6.91576||
+F|49.32915|6.98015|Friedhof Holz|
+F|49.33023|6.98664||
+F|49.33224|6.85603||
+F|49.34083|6.92932|Friedhof Heusweiler|dawn-dusk
+F|49.34205|6.89113|Friedhof Obersalbach|
+F|49.34206|6.99110|Heidenfriedhof|
+F|49.34231|6.99284|Friedhof Wahlschied|
+F|49.34819|6.97925|Friedhof Kutzhof|
+F|49.35178|6.99809||
+F|49.35299|6.81602|Jüdischer Friedhof Saarwellingen|
+F|49.35527|6.81432|Ehrenfriedhof|
+F|49.35561|6.81323||
+F|49.35696|6.92939|alter Friedhof Eiweiler|
+F|49.35919|6.91993|Friedhof Eiweiler|
+F|49.36334|6.88269|Friedhof Reisbach|
+F|49.36767|6.98315||
+F|49.37817|6.89632|Friedhof Falscheid|
+F|49.38247|6.82321||
+F|49.38473|6.99361|Friedhof Humes|
+F|49.38854|6.90009||
+F|49.39060|6.80567|Piesbacher Friedhof|
+F|49.39070|6.84312||
+F|49.39127|6.92080||
+M|49.30034|6.89398|ALDI Süd|Mo-Sa 08:00-20:00
+M|49.30071|6.89473|Edeka|Mo-Sa 08:00-20:00
+M|49.30080|6.94485|BioFrischMarkt|Mo-Th 09:00-18:00; Fr 09:00-18:30; Sa 08:30-13:00
+M|49.30081|6.94558|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su, PH off
+M|49.30188|6.80080|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|49.30254|6.94388||
+M|49.30279|6.80247|Aldi Süd|Mo-Sa 07:00-20:00; Su off
+M|49.30340|6.80204|Lidl|
+M|49.30810|6.93837|Lidl|Mo-Sa 08:00-20:00
+M|49.30850|6.93931|Wasgau|Mo-Sa 08:00-20:00
+M|49.30858|6.90800|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|49.31970|6.80488|Wasgau|
+M|49.32272|6.93913|Kaufland|Mo-Sa 07:00-20:00; PH,Su closed
+M|49.33189|6.98652|Nah und gut Heckmann|Mo-Sa 07:00-20:00
+M|49.33431|6.92875|Lidl|Mo-Sa 07:00-20:00
+M|49.33503|6.92962|Rewe|Mo-Sa 07:00-20:00
+M|49.33621|6.93015|Der Bio-Treff|Mo-We 09:00-13:00; Th 09:00-18:00; Fr 08:00-18:00; Sa 08:00-13:00; Su off; PH off
+M|49.34584|6.93474|ALDI Süd|Mo-Sa 08:00-20:00; PH off
+M|49.35063|6.80635|Edeka|Mo-Sa 07:00-20:00
+M|49.35068|6.80585|Aldi Süd|Mo-Sa 07:00-20:00
+M|49.35092|6.80705|Lidl|Mo-Sa 07:00-20:00
+M|49.36176|6.88652|Friedas24|24/7
+M|49.37350|6.97622|Edeka Kessler|Mo-Th 07:00-12:30,14:30-18:30; Fr 07:00-18:30; Sa 07:00-16:00
+M|49.38434|6.99612|Oil Shop|Mo-Sa 06:00-22:00; Su 07:00-22:00
+M|49.38898|6.80431|Piesbacher Lädchen|
+M|49.39992|6.92126|Rewe|Mo-Sa 07:00-20:00
+T|49.30081|6.89647||
+T|49.30323|6.89510||
+T|49.30513|6.84754||
+T|49.34093|6.92714||
+T|49.35017|6.99506||
+T|49.35262|6.98899||
+T|49.36176|6.87871||
+T|49.36799|6.98321||
+T|49.39397|6.80178||
+W|49.30482|6.84675||
+W|49.30490|6.84620||
+W|49.31887|6.81229||
+W|49.32185|6.83972||
+W|49.37117|6.81194|Steinbergquelle|
+W|49.37900|6.99330|Wallenbornbrunnen|
+W|49.38160|6.81164|Euro-Trinkbrunnen|
+W|49.39894|6.86992||

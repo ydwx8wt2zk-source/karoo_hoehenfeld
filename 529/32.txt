@@ -1,0 +1,87 @@
+B|52.92054|6.54183|Bakkerij Fleddérus|Mo-Fr 08:00-18:00; Sa 08:00-16:00; May-Sep: Su 13:00-17:00; Oct-Apr: Su closed
+B|52.94798|6.44520|Bakkerij De Vent|
+B|52.95151|6.44830|Bakker Berghuis|
+B|52.98840|6.58067|Echte Bakker Pots|Tu-Fr 08:30-17:00; Sa 08:00-16:00
+B|52.99342|6.55845|d'Olderwetse Bakkerieje|
+B|52.99482|6.56094|MultiVlaai|Mo 10:00-18:00; Tu-Th 08:00-18:00; Fr 08:00-20:00; Sa 08:00-17:00
+B|52.99593|6.55943|Bakker Bart|Mo-Th 09:00-18:00; Fr 09:00-21:00; Sa 08:30-17:00
+B|52.99593|6.56520|Alsady|Mo-Th 08:00-18:00; Fr 08:00-21:00; Sa 08:00-17:00
+B|52.99601|6.56237|De Stoet'n Bakker|Tu-We, Fr-Sa 10:30-20:30; Th 10:30-02:00
+B|52.99984|6.51401|Limburgia|Mo-Sa 09:00-17:00
+C|52.90759|6.44624|Eetcafé Oranjestein|
+C|52.92112|6.52053|Rustpunt Drentsche Boerderijwinkel|
+C|52.93659|6.50877|Rustpunt Natuurkampeerterrein Laaghalerveld|
+C|52.94173|6.44469|sportcafe Olé|
+C|52.94977|6.44702|Het Kompas|
+C|52.95152|6.44832|Bakker Berghuis|
+C|52.95327|6.47689|Rustpunt Boerderijwinkel Smilande|
+C|52.97896|6.51902|Rustpunt bij de Gouberville|
+C|52.98397|6.54114||10:00-24:00
+C|52.98402|6.54173|De Bonte Brink|Mo-Th 09:00-19:00; Fr,Sa,Su,PH 09:00-21:30
+C|52.99245|6.57099|De Stationshuiskamer|Mo-Fr 06:00-20:00; Sa-Su 08:00-20:00; PH 08:00-20:00
+C|52.99347|6.56419|Pingo|Mo,PH off; Tu-Su 10:00-17:00 open "Only for visitors Drents Museum"
+C|52.99374|6.55185|Bar & Grill De Pelikaan|
+C|52.99400|6.56336|Toscana|Mar Tu-Sa 12:00-20:00; Mar Mo,Su 13:00-20:00; Apr Tu-Sa 12:00-21:00; Apr Mo,Su 13:00-21:00; May-Aug Mo-Tu,Th-Fr,Su 12:00-22:00; May-Aug We,Sa 11:00-22:00; Sep Tu-Sa 12:00-21:00; Sep Mo-Su 13:00-21:00; Oct Tu-Sa 12:00-20:00; Oct Mo-Su 13:00-20:00
+C|52.99414|6.56160|River|Mo 13:00-21:00; Tu-Sa 11:30-22:00; Su 13:00-22:00
+C|52.99428|6.56008|De Bonen Brander|Tu-Sa 10:00-17:00
+C|52.99475|6.56064|Societea|Tu 12:00-18:00; We-Th 09:30-18:00; Fr 09:30-20:00; Sa 09:30-17:00
+C|52.99514|6.56218|SIJL Coffee|Mo-Sa 10:00-17:00; Su 13:00-17:00
+C|52.99546|6.56079|Plein 10|Mo 11:00-18:00; Tu-Th 10:00-18:00; Fr 10:00-21:00; Sa 10:00-17:00; Su[-1] "koopzondag"
+C|52.99703|6.55942|Grand Café Goud|Mo 11:00-16:30; Tu-Th,Sa 09:30-17:00; Fr 09:30-21:00; Su 12:00-17:00 "koopzondag"
+F|52.90098|6.50304||
+F|52.91585|6.53611|Begraafplaats Hooghalen|
+F|52.91846|6.40604|Joodse begraafplaats|
+F|52.91990|6.40840|Begraafplaats|
+F|52.94153|6.45021||
+F|52.94164|6.44939||
+F|52.94337|6.44758||
+F|52.94365|6.44832|Kerkenveld|
+F|52.94367|6.44817||
+F|52.94376|6.44912||
+F|52.94871|6.44688||
+F|52.97491|6.54315||
+F|52.97532|6.48057||
+F|52.97576|6.54907|Joodse begraafplaats|
+F|52.97578|6.54466||
+F|52.97582|6.54181||
+F|52.97591|6.54271||
+F|52.97629|6.54335|De Boskamp|
+F|52.97631|6.54581||
+F|52.97695|6.54492||
+F|52.97718|6.54279||
+F|52.98144|6.55851|Zuiderbegraafplaats|
+F|52.98207|6.56027|Zuiderbegraafplaats|
+F|52.99247|6.55107|Noorderbegraafplaats|
+M|52.92079|6.54187|CoopCompact|Mo-Sa 08:00-19:00; Su 10:00-17:00
+M|52.92105|6.52055|Zachtfruitbedrijf H. en H. Sturing|
+M|52.94690|6.44370|ALDI|
+M|52.94832|6.44537|Jumbo Smilde Veenstate|
+M|52.94838|6.44607|Urban market|
+M|52.95541|6.45249||Mo-Fr 06:00-20:00; Sa 07:00-20:00; Su 09:00-20:00
+M|52.97916|6.47962|Poiesz|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00; Su 10:00-18:00
+M|52.98367|6.53498|Poiesz|Mo-We,Sa 08:00-20:00; Th-Fr 08:00-21:00; Su 12:00-18:00
+M|52.98852|6.58072|Albert Heijn|Mo,Tu,We,Th,Fr,Sa 08:00-22:00; Su 12:00-18:00
+M|52.98889|6.58051|ALDI|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00; Su 12:00-18:00
+M|52.99192|6.51756|Frais du jour|Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 09:00-21:00
+M|52.99268|6.56076|Ekoplaza|Mo 09:00-18:00; Tu-Th 08:30-18:00; Fr 08:30-20:00; Sa 08:30-17:00
+M|52.99463|6.53523||
+M|52.99511|6.56406|SPAR city|Mo-Fr 07:30-22:00; Sa 07:30-22:00; Su 10:00-22:00
+M|52.99564|6.56181|Baklava market|Mo-Fr 08:30-19:30; Sa 08:00-19:00; Su 12:00-18:00
+M|52.99608|6.56151|Nowy Market|Tu-Sa 11:00-18:00; Mo 12:00-18:00
+M|52.99743|6.56099|Dirk|Mo-Sa 08:00-21:00; Su 12:00-18:00
+M|52.99793|6.56088|Albert Heijn|Mo-Sa 08:00-22:00; Su 12:00-18:00
+M|52.99879|6.56997|Jumbo|Mo-Sa 08:00-21:00; Su 12:00-18:00
+M|52.99984|6.51300|Albert Heijn|Mo-Sa 08:00-21:00; Su 12:00-18:00
+T|52.91718|6.59463||
+T|52.96094|6.52053||
+T|52.97954|6.50996||
+T|52.99227|6.57088||24/7
+T|52.99457|6.55848||
+T|52.99482|6.56426|Openbaar toilet|
+T|52.99622|6.55874||
+W|52.92099|6.56994||
+W|52.99034|6.57966||
+W|52.99240|6.57014||24/7
+W|52.99341|6.56335||
+W|52.99493|6.56063||
+W|52.99750|6.56048|Join The Pipe|

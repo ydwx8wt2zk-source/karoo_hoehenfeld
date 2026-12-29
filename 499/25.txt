@@ -1,0 +1,32 @@
+B|49.90399|5.13588|Gilson|
+B|49.90404|5.13906|Noiret Frères|
+B|49.94136|5.01808|Boulangerie Martin Didier|
+B|49.96359|5.17694|Donche|
+C|49.90414|5.13723|Chez Eliza & Marie Glaces|
+C|49.90438|5.13848|Le Fût|
+C|49.99556|5.06241|Le Baudoin|
+F|49.90051|5.09650||
+F|49.90172|5.02311||
+F|49.90434|5.13219||
+F|49.91895|5.16399||
+F|49.92383|5.09474||
+F|49.93512|5.01848||
+F|49.93594|5.12400|Cimetière d'Opont|
+F|49.94001|5.19453|Cimetière militaire d'Anloy|
+F|49.94106|5.02000||
+F|49.94558|5.11560|Cimetière des Sœurs Visitandines du Château des Abbayes|
+F|49.95103|5.07294|Cimetière de Graide|
+F|49.95729|5.12502|Cimetière d'Our|
+F|49.96440|5.18611||
+F|49.96767|5.17250|cimetière militaire franco-allemand de Maissin|
+F|49.96809|5.18576||
+F|49.96869|5.18665||
+F|49.98270|5.09041||
+F|49.99646|5.06408|Tombe de Guerre Commonwealth|
+F|49.99778|5.19717|Nouveau cimetière de Transinne|
+M|49.90137|5.12895|Spar|
+M|49.92631|5.03272|Carrefour Market|
+M|49.93843|5.02200|Superette Georget|
+M|49.96261|5.17444|Proxy Delhaize|
+T|49.94206|5.01467||
+T|49.98872|5.18172||

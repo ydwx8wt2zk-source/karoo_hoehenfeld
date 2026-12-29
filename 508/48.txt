@@ -1,0 +1,104 @@
+B|50.80057|9.60596|Bäckerei Steinweg|
+B|50.80339|9.61320|Guter Gerlach|Mo-Fr 06:00-17:30; Sa 06:00-17:00; Su 07:30-17:00
+B|50.83340|9.72705|Guter Gerlach|Mo-Sa 07:00-21:00
+B|50.83543|9.72241|Drive in Bäckerei|
+B|50.83674|9.66965|Landbäckerei Brack|Mo-Fr 06:00-18:00; Sa 07:00-13:00
+B|50.84600|9.70149|Pappert|Mo-Sa 07:00-20:00
+B|50.86365|9.70684|Guter Gerlach|Mo-Fr 07:00-21:00; Sa 07:00-21:00
+B|50.86415|9.70968|Brandaus Backstube|
+B|50.86447|9.70229|Pappert|Mo-Fr 06:00-18:00; Sa 06:00-17:00; PH,Su 07:00-17:00
+B|50.86678|9.71144|Nolte Vortagsladen|Tu-Sa 08:00-13:30
+B|50.86746|9.70583|Backstube Brandaus|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su 07:30-10:30
+B|50.86767|9.71211|Brack|
+B|50.86779|9.70646|Guter Gerlach|
+B|50.86783|9.70969|Feinbäckerei Nolte|Mo-Fr 07:00-18:00; Sa 07:00-16:00
+B|50.86852|9.75895|Brack|Mo-Fr 05:00-17:00; Sa 06:00-13:00; Su 07:30-10:30
+B|50.86878|9.70877|Guter Gerlach|Mo-Sa 09:00-13:00
+B|50.86887|9.70501|Brot & Korn|Tu, Fr 07:00-17:00; We, Th 06:30-13:00; Sa 06:00-12:00
+B|50.86910|9.76829|Backstop|
+B|50.86941|9.70895|Pappert|
+B|50.87262|9.70548|Bäckerei Keim|
+B|50.87953|9.68944|Guter Gerlach|Mo-Fr 06:00-18:00; Sa 06:00-18:00; Su 07:30-10:30
+B|50.89816|9.74410|Landbäckerei Brack|
+C|50.85841|9.69369|Hessenstube|Mo 10:15-14:00,15:00-18:00; Tu,Th 09:15-14:00,15:00-20:00; We,Fr 09:15-14:00,15:00-18:00; Sa-Su,PH 14:30-18:00
+C|50.86316|9.70068|Pergola Gelato|Mo-Su 11:00-21:00
+C|50.86441|9.70225|Rhöner Eismanufaktur|Mo-Fr 11:00-18:00; Sa 09:00-18:00
+C|50.86596|9.71686|VIA-Cafe|Mo-Fr 09:30-17:00; Sa 10:00-14:00
+C|50.86673|9.70577|Café Landlust|Tu-Sa 09:30-17:30; Su 14:00-17:30
+C|50.86754|9.70594|Zanella|
+C|50.86770|9.70558|Pergola|
+C|50.86775|9.70637|Guter Gerlach|Mo-Sa 07:00-19:00, Su 07:30-19:00
+C|50.86782|9.70568|Memuzin|Tu-Sa 08:00-19:00; Su,PH 09:00-18:00
+C|50.86795|9.71028|Gelateria Zanella|Mo-Su 09:00-20:00
+C|50.86810|9.70760|Schwälmer Brotladen|Mo-Fr 07:00-18:00; Sa 07:00-16:30; Su 07:30-17:00
+C|50.86819|9.71167|Capulus Kaffeerösterei|
+C|50.86837|9.70632|Gelateria la Piazetta|
+C|50.86844|9.70875|Eiscafé Nuova Venezia|Mo-Sa 09:00-22:00; Su 10:00-22:00
+C|50.86881|9.70943|Pergola|Mo-Th 09:00-22:00; Fr,Sa 09:00-23:00; Su 10:00-22:00
+C|50.86941|9.70892|Pappert|
+C|50.86946|9.71039|Cafe Weltladen|
+F|50.80349|9.74384|Friedhof Bodes|
+F|50.80429|9.67915|Friedhof Hilperhausen|
+F|50.80570|9.77386|frühere Ausdehnung des Friedhofs|
+F|50.80598|9.77368||
+F|50.80697|9.77936|Friedhof Erdmannrode|
+F|50.81018|9.75768|Friedhof Fischbach|
+F|50.81131|9.65558|Friedhof Kerspenhausen|
+F|50.81402|9.74250|Friedhof Eitra|
+F|50.81929|9.72822|Friedhof Oberhaun|
+F|50.81974|9.73652|Friedhof Sieglos|
+F|50.82697|9.67735|Friedhof Kohlhausen|
+F|50.82859|9.65571|Friedhof Beiershausen|
+F|50.83052|9.62627|Friedhof Pfaffenwald|
+F|50.83268|9.77135|Friedhof Wippershain|
+F|50.83447|9.72608|Friedhof Unterhaun|
+F|50.83539|9.71508|Bergfriedhof Unterhaun|
+F|50.83575|9.66483|Friedhof Asbach|
+F|50.83787|9.73820|Friedhof Rotensee|
+F|50.84450|9.70119|Urnenfriedhof Johannesberg|
+F|50.85942|9.74130|Friedhof Hohe Luft|
+F|50.86525|9.74570|Friedhof Petersberg|
+F|50.86575|9.75828|Friedhof Sorga|
+F|50.86808|9.69351|Jüdischer Friedhof Bad Hersfeld|
+F|50.87149|9.69841|Friedhof Bad Hersfeld Am Frauenberg|
+F|50.88230|9.78213||
+F|50.88584|9.66666|Friedhof Allmershausen|
+F|50.88937|9.64819||
+F|50.89035|9.67998|Friedhof Heenes|
+F|50.89332|9.62873|Friedhof Untergeis|
+M|50.80322|9.61444|Lidl|Mo-Sa 08:00-20:00; Su off
+M|50.83318|9.72697|REWE|Mo-Sa 07:00-21:00
+M|50.83701|9.66952|Norma|Mo-Sa 08:00-20:00
+M|50.84614|9.70168|EDEKA Hellwig|Mo-Sa 08:00-20:00
+M|50.85787|9.72577|REWE|Mo-Sa 07:00-22:00
+M|50.85829|9.72281|Total|24/7
+M|50.86296|9.73438|Edeka|Mo-Sa 08:00-20:00
+M|50.86380|9.70844|Aldi|closed during construction
+M|50.86470|9.71226|Mix Markt|Mo-Fr 09:00-19:00; Sa 09:00-16:00
+M|50.86703|9.71098|Shahi Shop|
+M|50.86781|9.71238|LoKarl|
+M|50.86947|9.70829|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|50.86950|9.71048|Weltladen|Mo-Fr 09:30-18:00; Sa 09:30-14:00
+M|50.86986|9.71071|Welt Markt|
+M|50.86988|9.70840|City Market|Mo-Fr 08:30-19:00; Sa 08:30-17:00
+M|50.86996|9.70901|Diyar Markt|
+M|50.87024|9.70850|Anatolia Supermarkt|
+M|50.87085|9.71584|Yobsti|24/7
+M|50.87141|9.71035|Dunărea|Mo-Fr 10:00-20:00; Sa 10:00-19:30
+M|50.87836|9.72219|Lidl|Mo-Sa 07:00-21:00; Su off
+M|50.87867|9.68937|Lidl|Mo-Sa 07:00-21:00; Su off
+M|50.87988|9.68782|Aldi|Mo-Sa 07:00-21:00
+M|50.88023|9.72315|Aldi|Mo-Sa 07:00-20:00
+T|50.83245|9.67739||
+T|50.85294|9.72552||
+T|50.85974|9.70049||
+T|50.86136|9.70006||Apr-Sep Mo-Su 09:00-20:00; Oct-Mar Mo-Su 09:00-19:00
+T|50.86412|9.70943||
+T|50.86772|9.70536||
+T|50.86953|9.70952||
+T|50.86965|9.71605||
+T|50.87064|9.70926||
+W|50.81164|9.65574||
+W|50.82102|9.72726||
+W|50.86153|9.70032||Apr-Sep Mo-Su 09:00-20:00; Oct-Mar Mo-Su 09:00-19:00
+W|50.86352|9.70118||Apr-Oct Mo-Su 09:00-20:00

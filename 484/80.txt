@@ -1,0 +1,21 @@
+B|48.40980|16.09538|Bäckerei Berthold|Mo-Sa 06:30-11:30
+B|48.49324|16.12102|Robert Popberger|Mo-We,Fr 06:00-12:00,15:00-18:00; Th,Sa 06:00-12:00
+C|48.42872|16.16753|Cafe Bäckerei Angenbauer|Mo,Tu,Th,Fr 06:00-12:00, 15:30-18:00;We 06:00-12:00;Sa 06:00-11:00
+C|48.49427|16.11817|Bäckerei Konditorei Josef Bouchal|Mo-We 08:00-22:00; Fr-Su 08:00-22:00
+F|48.40943|16.01712|Friedhof Stetteldorf am Wagram|
+F|48.42299|16.15685|Wiener Tierfriedhof "Waldesruh"|
+F|48.42760|16.16731|Friedhof Sierndorf|
+F|48.44059|16.13316|Friedhof Oberhautzental|
+F|48.44883|16.18119|Friedhof Höbersdorf|
+F|48.44989|16.04176|Friedhof Niederrußbach|
+F|48.45630|16.07837|Friedhof Stranzendorf|
+F|48.45959|16.15419|Friedhof Obermallebarn|
+F|48.47393|16.05044|Friedhof Oberrußbach|
+F|48.48934|16.12008|Friedhof Göllersdorf|
+M|48.42936|16.16777|Kastner|Mo,We,Fr 06:00-12:00,15:30-18:00; Tu,Th 06:00-12:00; Sa 06:00-11:30; PH off
+M|48.49206|16.11003|Billa|Mo-Fr 07:15-19:30, Sa 07:15-18:00
+M|48.49254|16.10934||
+M|48.49414|16.11843|Spar|Mo-Fr 06:00-18:00; Sa 06:00-17:00
+W|48.40975|16.16305||
+W|48.44869|16.17551||
+W|48.49241|16.10961||

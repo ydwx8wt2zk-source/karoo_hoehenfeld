@@ -1,0 +1,67 @@
+B|53.12469|6.34817|Bakkerij Van Esch|
+B|53.14438|6.27014|Bakkerij De Groot|
+B|53.16292|6.38993|Van Esch|Mo-Fr 08:30-18:00; Sa 08:30-17:00
+B|53.17912|6.38546|Bakkerij Zigterman|
+C|53.10941|6.22309|Rustpunt de Kromhoeksterkip|
+C|53.12344|6.21374|Rustpunt De Haar|
+C|53.12375|6.34725|Appelhof|Fr-Sa 11:30-13:30,16:00-19:30; Su 16:30-19:30
+C|53.14319|6.30814|Rustpunt Nuis|
+C|53.14415|6.26816|Zuskes: koffie lunch & meer|
+C|53.14749|6.34743|Rustpunt Woodst|
+C|53.14880|6.38732|Theetuin "de Baggelhof"|
+C|53.15340|6.31189|In de Klaver|Tu-Fr 04:00-23:30; Sa-Mo 07:30-23:30
+C|53.16101|6.38883|Café de Vaart|
+C|53.16127|6.39375||
+C|53.16158|6.29246|Starbucks|
+C|53.16210|6.39243|Café Restaurant Max Otter|
+C|53.16268|6.39221|De Oude Bank|Mo-Tu off; We 16:00-23:00; Th-Fr 16:00-24:00; Sa 15:00-24:00; Su 15:00-21:00
+C|53.16286|6.39192|Barnies|
+C|53.16290|6.39185|Bruincafé de Buurvrouw|
+C|53.16436|6.39528|Het Havengebouw|
+C|53.16623|6.33431|Roesd|
+C|53.16656|6.39636|Nienoord|
+C|53.16766|6.39732||
+C|53.16783|6.39430|Grand Café Borg Nienoord|
+C|53.18361|6.29963|Theehuis Lucaswolde|
+C|53.18825|6.37285|Lunchroom 't Veld|Mo 09:30-15:00; Tu,Fr 09:30-16:00; We,Th 09:30-17:00; Sa,Su,PH off
+F|53.12276|6.25021|Algemene begraafplaats De Wilp|
+F|53.12755|6.34789||
+F|53.13141|6.31261||
+F|53.14530|6.25209|Algemene Hervormde begraafplaats Marum|
+F|53.14548|6.25304|Algemene Hervormde begraafplaats Marum|
+F|53.14783|6.36565|Joodse Begraafplaats|
+F|53.15091|6.30267|Begraafplaats Nuis|
+F|53.16269|6.32834|Begraafplaats Niebert|
+F|53.16987|6.25704||
+F|53.17227|6.36560||
+F|53.17240|6.36155||
+F|53.17385|6.22066||
+F|53.17985|6.39320||
+F|53.18100|6.24632||
+F|53.19986|6.24723||
+M|53.12302|6.35007|Poiesz|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00; Su 12:00-18:00
+M|53.14430|6.26911|Albert Heijn|Mo,Tu,We,Th,Fr,Sa 08:00-21:00; Su 12:00-18:00
+M|53.14469|6.26716|Lidl|Mo-Sa 08:00-21:00; Su 12:00-18:00
+M|53.15094|6.37076||Mo-Fr 07:00-20:00; Sa 08:00-18:00; Su off
+M|53.16101|6.39145|Lidl|Mo-We 08:00-20:00; Th,Fr 08:00-21:00; Sa 08:00-20:00; Su 12:00-18:00
+M|53.16165|6.29239||Mo-Fr 06:00-23:00; Sa-Su 07:00-23:00
+M|53.16201|6.38940|Poiesz|
+M|53.16253|6.39058|Albert Heijn|Mo,Tu,We,Th,Fr,Sa 08:00-21:00; Su 12:00-18:00
+M|53.16314|6.39122|Biowinkel Op 't hoekje|
+M|53.16559|6.37900|TinQ|Mo-Fr 07:00-21:00; Sa 08:00-20:00; Su 09:30-20:00
+M|53.16707|6.31299||
+M|53.16779|6.37742|Jumbo|Mo,Tu,We,Th,Fr,Sa 08:00-21:00; Su 12:00-18:00
+M|53.16933|6.37511|ALDI|
+M|53.17194|6.35983|Poiesz|Mo,Tu,We,Sa 08:00-20:00; Th,Fr 08:00-21:00; Su 12:00-18:00
+M|53.18092|6.38099|OK Shop|Mo-Fr 06:00-23:00; Sa 07:00-23:00; Su 08:00-23:00
+T|53.10114|6.37136||
+T|53.10914|6.34678||
+T|53.11877|6.28455||
+T|53.16145|6.39191||
+T|53.16171|6.29250|2theloo|
+T|53.16705|6.31287|2theloo|
+T|53.16880|6.39858||
+W|53.15291|6.27102||
+W|53.16382|6.38947|Watertappunt Oosterheerdtstraat|
+W|53.18452|6.37974|Watertappunt Leek Rotonde A7|
+W|53.18500|6.38070|Watertappunt OV Hub Leek|

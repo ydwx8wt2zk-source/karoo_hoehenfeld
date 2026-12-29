@@ -1,0 +1,46 @@
+B|48.70577|15.13956|Bäckerei Zwölfer|
+B|48.72314|15.08539|Bäckerei Bauer|
+B|48.74211|15.12589|Zuckerseiten Katrin Gindler|
+B|48.74541|15.18538|LUNZER Petra, Konditorin|
+B|48.74608|15.12259|Martinas Cake Art - Torten und Kuchen Kunststücke|
+B|48.75547|15.18467|Biobäckerei Brotocnik|
+B|48.75866|15.18326|Alois Trinko|
+B|48.77038|15.03559|Meisterkonditorin - Patisseresi|
+B|48.79281|15.07062|Bäckerei-Cafe Kaufmann|Mo-Sa 07:00-19:00; We,Su,PH off
+B|48.79338|15.06972|Cafe-Konditorei Bäckerei Betz|Mo-Fr 05:30-12:00,14:00-18:00; Sa 05:30-11:30; Su,PH off
+C|48.75709|15.18639|KRÖPPL Karin - Saunacafé|
+C|48.75875|15.18234|KAFFEEPLATZ'L - Tanja Bauer|
+C|48.77180|15.02583|Vero - Café&More|Mo-Tu 08:00-12:00,14:30-19:00; Th-Sa 08:00-12:00,14:30-19:00; Su 08:00-12:00
+C|48.79340|15.06958|Cafe-Konditorei Bäckerei Betz|Mo-Fr 07:00-18:30; Sa 07:00-12:00; Mar-Oct: Su 13:00-19:00; PH off
+C|48.79375|15.07363|I-RIE Treffpunkt Sandra Kutschera|
+C|48.79435|15.08499|UnterWasserReich|
+F|48.70959|15.14107||
+F|48.71197|15.06647||
+F|48.72613|15.09173|Friedhof Kirchberg am Walde|
+F|48.72818|15.01983||
+F|48.74270|15.12784||
+F|48.75503|15.17829|Friedhof der Marktgemeinde Vitis|
+F|48.77154|15.02055||
+F|48.77606|15.11166||
+F|48.78961|15.07575||
+M|48.72367|15.08625|Nah&Frisch Walenta|
+M|48.72920|15.01991|Nah & Frisch Nicole Oberbauer|
+M|48.74335|15.12579|Kaufhaus Hold|
+M|48.75603|15.18407|Billa|
+M|48.75663|15.19240|Spar Express|
+M|48.75688|15.19070|PENNY|
+M|48.79039|15.07030|Eurospar|Mo-Fr 07:15-19:30; Sa 07:15-18:00
+M|48.79181|15.06964|Lidl|Mo-Fr 07:15-19:30; Sa 07:15-18:00
+M|48.79225|15.05940||
+M|48.79282|15.06729|Hofer|Mo-Fr 07:15-19:00; Sa 07:15-18:00
+M|48.79307|15.06804|Billa|Mo-Fr 06:45-19:00; Sa 07:15-18:00
+T|48.74065|15.01388||
+T|48.74807|15.12561||
+T|48.75514|15.17814||
+T|48.75910|15.18216||
+T|48.77171|15.04233||
+T|48.77181|15.02607||
+T|48.78766|15.07402||
+T|48.79167|15.07077||
+T|48.79569|15.07824||
+W|48.78031|15.00579||

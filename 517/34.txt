@@ -1,0 +1,37 @@
+B|51.70499|6.96915|Stoffel|Mo-Fr 06:15-09:15; Sa 06:15-10:15
+B|51.74676|6.86522|Bäckerei Spangemacher|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:30-11:00
+B|51.75254|6.94531|Bäckerei Konditorei Heine|
+B|51.75267|6.93260|Büsch|Mo-Sa 07:00-21:00; Su,PH 07:00-12:00
+B|51.75724|6.99989|Bäckerei Spangemacher|Mo-Fr 06:00-18:00, Sa 06:00-13:00, Su 08:00-11:00
+B|51.76864|6.83620|Bäckerei Spangemacher|Mo-Fr 05:30-18:30; Sa 05:30-13:00; Su 07:30-11:00
+B|51.76905|6.84089|Biobäckerei Leiers|
+B|51.77000|6.83864|Bäckerei Schlegel|
+C|51.70650|6.95881|Café Allez|
+C|51.73602|6.84859|Alte Ziegelei|Mo-Su 10:00-18:00
+C|51.73621|6.84842|Picknick Wunderbar|
+C|51.74187|6.84699|Natalie's Bauerhof-Eis|
+C|51.74662|6.86353|AWO Begegnungsstätte|
+C|51.75234|6.94662|Eiscafé Roma|
+C|51.76383|6.82864|La Fontana|
+C|51.76480|6.82842|Bonhoff|
+C|51.76839|6.83860|Rathaus-Café|Mo-Th 09:30-19:00; Sa,Su 10:00-19:00
+C|51.76996|6.83940|Eiscafé Riviera|
+F|51.71167|6.97358|Friedhof der Pfarrgemeinde Herz-Jesu|
+F|51.74058|6.86592|Jüdischer Friedhof|
+F|51.74286|6.86776|Erler Friedhof|
+F|51.75317|6.92800|Friedhof der Pfarrgemeinde St. Urbanus|
+F|51.76704|6.83682|Friedhof Raesfeld|
+F|51.77819|6.85801|Judenfriedhof|
+M|51.74600|6.86544|EDEKA|Mo-Fr 08:00-20:00; Sa 08:00-18:00
+M|51.75200|6.93264|Aldi|Mo-Sa 07:00-21:00; PH off
+M|51.75268|6.94596|PENNY|Mo-Sa 07:00-21:00; PH off
+M|51.75274|6.93233|EDEKA Honsel|Mo-Sa 07:00-21:00; PH off
+M|51.76762|6.83706|Aldi|Mo-Sa 08:00-20:00
+M|51.76812|6.83692|K+K|Mo-Fr 08:00-24:00
+M|51.76837|6.83905|Rewe|Mo-Sa 08:00-20:00
+T|51.76187|6.82682||
+T|51.76511|6.83046||Mo-Su 06:00-22:00
+T|51.76667|6.83754||
+T|51.78310|6.96709||
+T|51.78363|6.96892||
+W|51.76519|6.83049||

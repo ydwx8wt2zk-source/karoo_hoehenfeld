@@ -1,0 +1,72 @@
+B|50.70531|4.99123|Boulangerie Yvens|
+B|50.72119|4.93496|La p'tite boulangerie|
+B|50.72237|4.87333|L'atelier du pain|Mo-Sa 06:30-18:30; Su 06:30-17:00
+B|50.72302|4.86466|La Suite Gourmande|Tu-Fr 06:30-18:00; Sa 07:00-18:00; Su 07:00-14:00
+B|50.72380|4.87128|Boulangerie du Bosquet|Mo-Sa 06:30-18:30; Su 06:30-17:30
+B|50.74704|4.97597|L'Atelier du Pain|
+B|50.76790|4.90786|Bakkerij Merveilleux|
+B|50.79092|4.94090|Het Brood|
+B|50.79379|4.98147|Bakkerij Ben|
+B|50.79832|4.93670|Bakkerij Armand|
+C|50.71894|4.86904|Les Marquises|
+C|50.72515|4.86773|Au Tonneau|
+C|50.75893|4.88354|Café De La Gare|
+C|50.77397|4.89807|Op de Brug|
+C|50.77413|4.88765|De Venetiaan|
+C|50.77436|4.88737|San Marco|
+C|50.77699|4.95308|Koninklijke Vliegclub De Wouw|
+C|50.78760|4.83749|Bonheur|
+C|50.78811|4.83761|Cafe bij Odette|
+C|50.79054|4.94098|Café Kennedy|
+C|50.79783|4.89283|Begijnhoeve|
+F|50.70175|4.93931|Cimetière de Nodrenge|
+F|50.70196|4.82062||
+F|50.70642|4.98898|Cimetière d'Orp-Le-Grand|
+F|50.70753|4.95286||
+F|50.70811|4.84133||
+F|50.71844|4.93024||
+F|50.72300|4.82436||
+F|50.72611|4.96985|Cimetière de Noduwez|
+F|50.72668|4.85967|Cimetière de Jodoigne|
+F|50.72809|4.91437||
+F|50.73953|4.89401||
+F|50.73969|4.82754||
+F|50.74502|4.87417||
+F|50.74699|4.85852||
+F|50.74754|4.97014|Cimetière d’Opheylissem|
+F|50.75947|4.98447|Cimetière de Neerheylissem|
+F|50.76172|4.89808||
+F|50.76651|4.91357|Begraafplaats Outgaarden|
+F|50.76791|4.95280|Begraafplaats Goetsenhoven|
+F|50.77093|4.88627|Begraafplaats Hoegaarden|
+F|50.77150|4.83219||
+F|50.78807|4.94036|Begraafplaats Bost|
+F|50.78949|4.84350|Begraafplaats Meldert|
+F|50.79110|4.91363||
+F|50.79437|4.98160||
+F|50.79824|4.87047|Kerkhof van Hoksem|
+F|50.79882|4.89027||
+M|50.70378|4.99254|La Corbeille|
+M|50.71671|4.86466|ALDI|Mo-Sa 08:30-19:00
+M|50.71859|4.86862||
+M|50.72007|4.87838|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00
+M|50.72337|4.87392|Intermarché|Mo 12:00-20:00; Tu-Sa 08:30-20:00; Su 08:00-12:00
+M|50.72418|4.85606|Delhaize|Mo-Su 08:30-20:00
+M|50.72420|4.87293|Byvoet L'Armoise|
+M|50.72452|4.87156|Presse - Night & Day|
+M|50.72561|4.87659|Colruyt|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00
+M|50.74654|4.97662|La main dans le vrac|Tu,We,Fr 10:00-18:30; Th 15:00-18:30; Sa 09:00-17:00
+M|50.74711|4.97328|Spar|
+M|50.77304|4.97509|Christines Delicatessen|
+M|50.77529|4.89241|Carrefour Express|
+M|50.77907|4.89397|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|50.78945|4.96093|Josiane|
+M|50.79144|4.94044|Simran Enterprise|
+T|50.72094|4.86955||
+T|50.72451|4.86723|Toilettes publiques|
+T|50.74676|4.97970||
+T|50.75310|4.95172||
+T|50.79439|4.98300||
+T|50.79449|4.98654||
+W|50.72326|4.82467||
+W|50.75315|4.95135||

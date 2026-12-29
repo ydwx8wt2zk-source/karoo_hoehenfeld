@@ -1,0 +1,26 @@
+B|50.63615|9.84659||
+B|50.63619|9.84644||
+C|50.63592|9.81557|Landcafe|Sa-Su 14:00-18:00
+C|50.63601|9.81546|Landcafe|Sa-Su 14:00-18:00
+C|50.67806|9.85246|Cafe Am Rosenbach|Tu-Su 14:00-18:00
+F|50.60646|9.90155|Friedhof Schwarzbach|
+F|50.61697|9.90095|Friedhof Gotthards|
+F|50.61804|9.93685|Friedhof Obernüst|
+F|50.63403|9.81903|Friedhof Silges|
+F|50.63642|9.97569|Friedhof Habel|
+F|50.63910|9.84838|Friedhof Hofaschenbach|
+F|50.64546|9.92935||
+F|50.65236|9.80503|Friedhof Mackenzell (Weißenborn)|
+F|50.65846|9.91406||
+F|50.65942|9.97154||
+F|50.66000|9.99307|Friedhof Günthers|
+F|50.67843|9.96448||
+F|50.68100|9.85225||
+F|50.68132|9.85890|Friedhof Haselstein|
+F|50.68140|9.92749||
+F|50.68777|9.80505|Friedhof Großenbach|
+F|50.69374|9.90643|Friedhof Setzelbach|
+F|50.69505|9.95393||
+M|50.60860|9.90071|Mein Markt|Mo-Sa 08:00-12:30; Tu, Th, Fr 15:00-18:00
+M|50.63128|9.84689|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su, PH off
+W|50.63690|9.84736||

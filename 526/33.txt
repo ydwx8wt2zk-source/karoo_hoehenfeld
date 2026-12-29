@@ -1,0 +1,51 @@
+B|52.60116|6.79057|Bäckerei Naber|
+B|52.62294|6.64898|Bakkerij Slatman|
+B|52.65053|6.61789||
+B|52.66090|6.74089|Sieben, De Echte Bakker|Mo,We-Fr 08:30-18:00; Tu,Sa 08:30-17:00
+B|52.66155|6.73987|Bakker Bart|
+B|52.66214|6.73842|Kalkdijk|
+B|52.66316|6.73502|Bakkerscafé De Loods|
+B|52.69894|6.75618|Bakkerij Kalkdijk|
+C|52.60775|6.77324|Pusteblume|
+C|52.61080|6.67519|The Alley|Tu-Th 18:00-01:00; Fr,Sa 16:00-03:00; Su 14:00-21:00; Jun-Aug Tu-Th 15:00-01:00; Jun-Aug Fr,Sa 15:00-03:00; Jun-Aug Su 15:00-21:00
+C|52.61085|6.67612|Bolte|
+C|52.61135|6.67824|Mommeriete|Mo-Th 10:00-17:00; Fr,Sa 10:00-23:00; Su 10:00-19:00
+C|52.61307|6.65212|Rustpunt Grannys Barn|
+C|52.62060|6.60389|Rustpunt Langs de Esch|
+C|52.63366|6.66269|Rustpunt Zorgboerderij De Melkgeit|
+C|52.65188|6.75167|Rustpunt Niemandsland an de Grens|
+C|52.66092|6.74102|IJssalon La Dolce|
+C|52.66143|6.74066|Candia|
+C|52.67399|6.77477|Grand Café|
+C|52.67466|6.77506|Factory Café|
+C|52.67921|6.64696|Rustpunt Aissatoe Museum|
+F|52.61051|6.65946|Gemeentelijke Begraafplaats Anerdijk|
+F|52.61297|6.73898||
+F|52.61671|6.72674|Kath. Friedhof|
+F|52.64053|6.63056||
+F|52.67100|6.69772||
+F|52.67154|6.73496|Joodse Begraafplaats|
+F|52.67294|6.73582|Oude Algemene Begraafplaats|
+F|52.67752|6.74667|Rooms-katholieke begraafplaats De Loo|
+F|52.67897|6.66520||
+F|52.68848|6.77654|Joodse Begraafplaats|
+F|52.69697|6.75363|Algemene Begraafplaats|
+F|52.69721|6.61937|Begraafplaats Nieuwlande|
+M|52.60133|6.79053|Nah und Gut|
+M|52.61026|6.67477|PLUS|Mo-Sa 08:00-20:00; Su 11:00-17:00
+M|52.61651|6.75555|Raiffeisen-Markt Laar|Mo-Fr 08:00-18:00, Sa 08:00-12:30
+M|52.65061|6.61717|Boon's Dagmarkt|Mo-Sa 08:00-20:00; Su 10:00-17:00
+M|52.66205|6.73342|Lidl|Mo-Sa 08:00-20:00; Su 10:00-18:00
+M|52.66213|6.73384|Jumbo|
+M|52.66218|6.73421|ALDI|
+M|52.66348|6.73812|Albert Heijn|Mo,Tu,We,Th,Fr,Sa 08:00-21:00; Su 10:00-18:00
+M|52.67050|6.73554|Jumbo|
+M|52.67398|6.77569|Foodstore|
+M|52.67947|6.66117|Dorpswinkel Trefpunt|
+M|52.69621|6.60956|Koster|
+M|52.69895|6.75500|PLUS|Mo-Th, Sa 08:00-20:00; Fr 08:00-20:30; Su 10:00-17:00
+T|52.60559|6.67502||
+T|52.67408|6.77514||
+W|52.66313|6.73611||
+W|52.69553|6.60964||
+W|52.69919|6.75666||

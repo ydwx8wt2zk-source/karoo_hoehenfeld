@@ -1,0 +1,50 @@
+B|49.52357|5.76227|Boulangerie Udasse|
+B|49.52476|5.76473|La Fournée|
+B|49.52484|5.76445|L’Atelier du Délice|Tu-Fr 05:00-19:00; Sa 05:00-18:00; Su 05:00-12:30
+B|49.53399|5.68389||
+B|49.55764|5.69554|Uyttersprot|
+B|49.55880|5.70598|Pau & Co|We-Fr 07:00-12:00,14:00-18:00; Sa 07:00-12:00,14:00-17:00; Su 07:00-12:00
+B|49.55952|5.74418|Bitaine|
+B|49.59231|5.72466|Nelson|
+C|49.52447|5.76439|Le Café Crème|
+C|49.54061|5.76231||
+C|49.54446|5.79818|Häagen-Dazs|
+C|49.54459|5.79883|Juice Box|
+F|49.50962|5.63235||
+F|49.51950|5.74823||
+F|49.52732|5.64790||
+F|49.52868|5.73270||
+F|49.52868|5.79588|Cimetière de Longlaville|
+F|49.53012|5.79403||
+F|49.53205|5.68453|Cimetière municipal|
+F|49.53509|5.65451||
+F|49.54083|5.61825|Cimetière de Saint-Remy|
+F|49.54231|5.78170||
+F|49.54414|5.68129|Nécropole nationale|
+F|49.54444|5.65188|Nécropole nationale|
+F|49.54863|5.78263||
+F|49.55420|5.63690|Cimetière de Signeulx|
+F|49.55748|5.68676|Cimetière de Baranzy|
+F|49.55777|5.66663|Cimetière militaire franco-allemand de Musson-Baranzy|
+F|49.56066|5.70539|Cimetière de Musson|
+F|49.56268|5.74423|Cimetière de Halanzy|
+F|49.56771|5.62907|Cimetière de Bleid|
+F|49.56837|5.66230|Cimetière de Mussy-la-Ville|
+F|49.57653|5.78373|Cimetière d'Aix-sur-Cloie|
+F|49.57926|5.70103|Cimetière de Willancourt|
+F|49.58246|5.76414|Cimetière de Battincourt|
+F|49.58858|5.72597|Cimetière de Rachecourt|
+F|49.59105|5.72739|Ancien cimetière de Rachecourt|
+M|49.52513|5.76340|Carrefour City|Mo-Sa 07:00-21:00; Su 08:30-13:00
+M|49.52516|5.76267|Hublau Photo|
+M|49.52920|5.76073|Match|Mo-Sa 08:00-19:30
+M|49.52994|5.76362|Brin de campagne|
+M|49.53430|5.68506||
+M|49.54019|5.79501|Lidl|Mo-Sa 08:30-20:00; Su 08:30-12:15
+M|49.54438|5.79711|Auchan|Mo-Sa 08:30-21:00; Su 09:00-12:15
+M|49.55772|5.70770|Spar|
+M|49.55935|5.72976|AD Delhaize|
+M|49.55951|5.74102|Halanzy Day Shop|
+M|49.56180|5.79652|Lune d'Afrique|Mo-Fr 10:00-20:00, Sa 10:00-20:30, Su 10:00-17:00; PH off
+T|49.52380|5.76272||
+T|49.53426|5.68408||

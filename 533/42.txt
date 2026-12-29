@@ -1,0 +1,52 @@
+B|53.31259|8.48181|Bäckermeister Haferkamp GmbH|Mo-Sa 06:30-19:00; Su 07:30-12:00
+B|53.32540|8.46559|Der Weserbäcker|
+B|53.32635|8.48018|Nane mé|Mo-Fr 06:30-18:00; Sa 06:30-16:00; Su 06:30-13:00
+B|53.32653|8.48125|Der Weserbäcker|Mo-Fr 07:00-18:00; Sa 07:00-13:00; Su 07:30-11:00
+B|53.33177|8.47813|Bäcker Meyer Mönchhof|Mo-Sa 06:00-19:00; Su 07:00-11:00
+B|53.33375|8.46148|Hoppmann|Mo-Sa 08:00-20:00
+B|53.33864|8.47964|Pfannkuchenbäckerei|
+B|53.34199|8.41898|Der Weserbäcker|
+B|53.35070|8.46641|Landbäckerei Torben zur Horst|
+B|53.35946|8.52330|Campe|
+B|53.38302|8.44847|Torben zur Horst|
+B|53.39766|8.45302|Landbäckerei Tönjes im Netto|Mo-Fr 07:00-19:00; Sa 07:00-18:00
+C|53.31337|8.48225|Hammelwarder Eiscafé|
+C|53.31608|8.42737|Melkhus Schildt|Mo-Sa 11:00-18:00
+C|53.32661|8.48192|Eiscafé Stadtmitte|Mo-Su 10:00-20:00
+C|53.32667|8.48505|Aurum Caffee|
+C|53.32788|8.46758|Stadtbadcafé|
+C|53.32842|8.52881||
+C|53.32916|8.48066|aipi.cafe|"nach Vereinbarung"
+C|53.33125|8.49804|Strandhalle Harriersand|
+C|53.33632|8.53215|Cafe-Salon 1900|
+C|53.35144|8.46546|Magenta - Café & KuchenManufaktur|Th-Su 14:00-18:00
+F|53.30513|8.48615||
+F|53.31061|8.58185||
+F|53.32754|8.53169||
+F|53.32961|8.47237|Friedhof-Mitte|
+F|53.34297|8.41296|Judenfriedhof|
+F|53.34400|8.42492||
+F|53.35188|8.46498|Friedhof Golzwarden|
+F|53.35975|8.52476||
+F|53.37872|8.51123|Friedhof Rechtenfleth|
+M|53.30331|8.40312|Edeka nah und gut Czwalinna|
+M|53.31256|8.48160|Combi|Mo-Sa 08:00-20:00
+M|53.32651|8.48377||
+M|53.33079|8.45869|Lidl|Mo-Sa 07:00-21:00
+M|53.33167|8.47778|Netto Marken-Discount|Mo-Sa 07:00-22:00; PH off
+M|53.33293|8.45974|Aldi|Mo-Sa 08:00-20:00
+M|53.33427|8.46173|famila|Mo-Sa 08:00-20:00
+M|53.34224|8.41900|Burgdorf Laden|
+M|53.34746|8.46795|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|53.35238|8.46673|Kiosk Golzwarden|Mo-Sa 08:00-19:00; Su off
+M|53.35916|8.52438|Tante Enso|
+M|53.39614|8.45100|Edeka|Mo-Sa 08:00-21:00
+M|53.39757|8.45290|Netto Marken-Discount|Mo-Sa 07:00-21:00
+T|53.32537|8.48582||09:00-20:00
+T|53.32637|8.46773||
+T|53.32670|8.46833||
+T|53.32676|8.46730||
+T|53.32880|8.48083||24/7
+T|53.33326|8.46058||
+T|53.33384|8.46174||Mo-Sa 08:00-20:00; Su off
+T|53.37870|8.51050||

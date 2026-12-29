@@ -1,0 +1,49 @@
+B|50.70968|7.45158|Bäckerei und Café Grund|
+B|50.71451|7.55479|Gilgen's|Mo-Fr 06:00-19:00,Sa,Su 07:00-18:00
+B|50.77188|7.44994|Bäckerei Auth|
+B|50.77203|7.46526|Bäcker Klein|Mo-Sa 08:00-18:00; Su,PH off
+C|50.71212|7.54882|Gilgen's Cafe und Backshop|Mo-Sa 07:00-20:00; Su,PH off
+C|50.71256|7.55092|Eis Cafe Nikis|
+C|50.74997|7.42340|Café Sieben Sachen|Tu-Fr 10:00-18:00, Sa-Su 09:30-18:00; Mo-We off
+C|50.76640|7.56071|Gilgen's|
+C|50.76931|7.44935|Cafekränzchen|Mo-Fr 05:30-18:00; Sa 05:30-13:00; Su 07:00-17:00
+C|50.77011|7.45056|Gilgen's|Mo-Fr 07:00-19:00; Sa 07:00-18:00; Su 08:00-18:00
+C|50.77056|7.44927|Das “kleine” Eiscafé am Markt|Oct-Feb off; Mar-Sep: Mo-Su 11:00-18:00
+C|50.77069|7.45038|Eiscafé Boutique|Mo-Su 09:00-20:00
+C|50.77089|7.44942|Café Lieblingsplatz|
+C|50.77191|7.44994|Cafe Auth|
+C|50.77486|7.44892|Jugendcafé Eitorf|Mo-Fr 12:30-18:30
+F|50.70624|7.58768|Friedhof Birnbach|
+F|50.70989|7.46694|Friedhof Kircheib|
+F|50.71250|7.56000|Friedhof Weyerbusch|
+F|50.71406|7.53428|Friedhof Hasselbach|
+F|50.71989|7.53715|Friedhof Werkhausen|
+F|50.72043|7.45531|Friedhof Obereip|
+F|50.72074|7.55125|Katholischer Friedhof Weyerbusch|
+F|50.73525|7.45254||
+F|50.75757|7.44824||
+F|50.76055|7.52308||
+F|50.76665|7.55951||
+F|50.76870|7.44693|Alter Friedhof|
+F|50.76995|7.46227|Jüdischer Friedhof Eitorf|
+F|50.77115|7.48793||
+F|50.78160|7.51060|Alter Friedhof|
+F|50.78389|7.50740||
+F|50.79262|7.45921|Begräbniswald Eitorf|
+M|50.71193|7.54880|EDEKA Jakobs|Mo-Fr 07:30-20:00; Sa 07:30-18:00; Su,PH off
+M|50.71404|7.56101|Penny|Mo-Sa 07:00-22:00; Su, PH off
+M|50.73250|7.45040||
+M|50.76504|7.48464|Gase Lüdenbach|
+M|50.76661|7.44665|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.76673|7.56040||
+M|50.76706|7.56047|Landmarkt Leuscheid|Mo,Tu 09:00-14:00; We-Fr 09:00-14:00,15:00-18:00; Sa 09:00-13:00
+M|50.76974|7.45101||
+M|50.76991|7.45024|Reformhaus Lichius|Mo-Fr 09:00-18:00; Sa 09:00-13:00
+M|50.77076|7.45183|Anadolu Frisch Markt|
+M|50.77173|7.45057|REWE am besten Petz|Mo-Sa 07:00-21:00; Su,PH off
+M|50.77198|7.46564|REWE|Mo-Sa 07:00-22:00; Su,PH off
+M|50.77211|7.46343|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|50.77241|7.53322|Bioladen Naturwaren Bönisch|Fr 09:00-18:30
+M|50.77302|7.46333|Lidl|Mo-Sa 07:00-21:00
+W|50.77544|7.44910||
+W|50.77948|7.50776||

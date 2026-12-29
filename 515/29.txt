@@ -1,0 +1,62 @@
+B|51.50506|5.95038|Bakkerij Vedder, De Echte Bakker|Mo,We,Fr 10:00-13:00; Sa 09:00-12:00
+B|51.52490|5.97539|Bakkertje Bakker|
+B|51.52598|5.97560|Bakkerij Vedder, De Echte Bakker|
+B|51.52673|5.97393|Broekmans Patisserie|
+B|51.53274|5.99180|Bakkerij Vedder, De Echte Bakker|Mo-Fr 08:30-18:00; Sa 08:00-16:00
+B|51.54920|5.81069|Yara's Glutenvrij Bakkerij|
+B|51.57150|5.94593|Bakkerij Vedder, De Echte Bakker|
+C|51.52428|5.97479|Miucha Bubble Tea|
+C|51.52467|5.97559|De stad|Mo 10:00-17:00; Tu-Sa 10:00+; Su 12:00+
+C|51.52487|5.97452|Bistrobar-Roos|
+C|51.52513|5.97408|De Artiest|
+C|51.52524|5.97429|Lion D'or|
+C|51.52547|5.96415|Theehuis Odapark|
+C|51.52553|5.97552|Knisper|
+C|51.52619|5.97450|Kaffee Met|Tu-Th 09:30-17:30; Mo 12:00-17:30; Su 12:00-19:00; Fr 09:30-23:00; Sa 09:30-19:00
+C|51.52630|5.97427|Eda Specialiteiten|Fr-Su 17:00-22:00
+C|51.52722|5.97489|Tof|Tu-Th 11:00-00:00; Fr-Sa 11:00-01:00; Su 12:00-22:00
+C|51.52724|5.97503|De Verleiding|
+C|51.52853|5.92802|Den Tommel|
+C|51.53742|5.84295|Theehuisje t Peelpaleis|
+C|51.56966|5.94824|IJssalon Clevers|Mar-Sep Mo-Su 10:00-22:00
+C|51.56975|5.95730|Museumcafé “De Vrijheid”|
+C|51.57090|5.95270|De Papegaai|
+C|51.58114|5.86411|Dinges|
+F|51.50528|5.94947||
+F|51.51007|5.97821||
+F|51.51070|5.93982|Natuurbegraafplaats Weverlo|
+F|51.52934|5.95549|Venray War Cemetery|
+F|51.52944|5.97567|Historisch Kloosterkerkhof|
+F|51.53008|5.93045||
+F|51.54231|5.86885||
+F|51.54487|5.99877||
+F|51.54545|5.99818||
+F|51.54556|5.99803||
+F|51.54558|5.99935|Begraafplaats Boschhuizen|
+F|51.54990|5.81018||
+F|51.57205|5.94871||
+F|51.57407|5.95791|Overloon War Cemetery|
+F|51.58277|5.86328||
+F|51.59942|5.92055||
+M|51.51175|5.98056|Smaak Smederij|Mo-Sa 06:00-20:00; Su 07:00-20:00
+M|51.51806|5.97992|Moments & More|Mo-Fr 06:00-23:00; Sa 07:30-23:00; Su 08:30-23:00
+M|51.51918|5.96498|Versmarkt Veltum|
+M|51.51925|5.96424|ALDI|Mo-Fr 08:30-20:00; Sa 08:30-20:00; Su 10:00-17:00
+M|51.51945|5.96484|Jumbo Winters|Mo-Sa 08:00-20:00; Su 08:00-18:00
+M|51.52222|5.97032|Supermarket Violetta|Mo 12:00-20:00; Tu-Th 10:00-20:00; Fr 10:00-21:00; Sa 10:00-19:00
+M|51.52278|5.99166|Lidl|Mo-Fr 08:00-21:00; Sa 07:30-21:00; Su 09:00-18:00
+M|51.52287|5.97305|Albert Heijn Jan Linders|Mo-Sa 08:00-21:30; Su,PH 09:00-20:00
+M|51.52320|5.99133|Jumbo Winters|Mo-Sa 07:00-21:00; Su 08:00-20:00
+M|51.52670|5.97286|Jumbo|Mo-Su 08:00-21:00
+M|51.52720|5.97429|Avondwinkel C&C|Mo-We 16:00-01:00; Fr-Sa 16:00-03:00; Su 16:00-00:00
+M|51.53029|5.97802|Van Gerven|Mo-Sa 07:30-20:00; Su 09:00-18:00
+M|51.53162|5.97959|Albert Heijn Jan Linders|Mo-Sa 08:00-21:00; Su 09:00-20:00
+M|51.53266|5.99183|PLUS Guido van Dijck|Mo-Fr 07:00-21:00; Sa-Su 08:00-20:00
+M|51.54011|5.86771||Mo-Th 05:30-18:30; Fr 05:30-17:30; Sa 07:30-16:30; Su off
+M|51.57052|5.94703|PLUS Verbeeten|Mo-Su 07:30-20:00
+M|51.58775|5.81177|Winkel Bronlaak|
+T|51.57713|5.94037||
+T|51.57816|5.93628||
+W|51.52362|5.96644||
+W|51.55136|5.81103||
+W|51.57044|5.94725||

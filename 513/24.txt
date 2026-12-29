@@ -1,0 +1,133 @@
+B|51.30405|4.88652|Vermeiren|
+B|51.30509|4.93792|Van Heuckelom Bakery|Mo-We, Fr 07:00-18:00; Sa-Su 07:00-13:00
+B|51.30629|4.88040|SAS|Tu,Th 07:00-17:00; We,Fr 07:00-13:00; Sa 07:00-16:00; Su 07:00-12:30
+B|51.30692|4.95252||
+B|51.31364|4.88925|Bakkerij Smits|
+B|51.31465|4.98447|Bakkerij Maarten en Dorien|
+B|51.31482|4.89005|Bakkerij Sas|
+B|51.31496|4.88823|Bakkerij Goris|
+B|51.31702|4.95055|Peeters|
+B|51.31777|4.95053||
+B|51.31889|4.93033|Brood & banquest Monique en Walter|
+B|51.31925|4.85268|Broodautomaat|
+B|51.31942|4.85257|Brood & Banket Kevin Brijs|
+B|51.31950|4.85453|Automat z chlebem|
+B|51.31989|4.86021|Bakkerij Smits|Mo,We,Th 07:00-18:00; Tu off; Fr,Su 07:00-13:00; Sa 07:00-15:00
+B|51.32121|4.84476|Automat z chlebem|
+B|51.32182|4.93969|Patisserie Govaerts|
+B|51.32374|4.93319|Hermans|
+B|51.33188|4.94745||
+B|51.33279|4.95916|Brood & Banket Kevin Brijs|
+B|51.33384|4.93571|Hartenbakker|Tu-Fr 10:00-17:00; Mo 13:00-17:00
+B|51.33896|4.97018|Bakkerij Selis|Mo-Th 05:30-18:00; Sa 06:00-16:00; Su 06:00-13:00
+B|51.35580|4.86136|Vermeersch-Vandepoel|Mo,Th,Fr 07:00-18:00; Sa 07:00-15:00; Su 07:00-13:00; Tu,We off
+C|51.30754|4.95243|Biescuit|
+C|51.30907|4.94940|Excelsior|
+C|51.31203|4.94553|Stadspark|Mo-Sa 11:30-21:30; PH,Su 11:29-21:00
+C|51.31329|4.88801|Café De Cingel|
+C|51.31398|4.88734|Mokkamour|
+C|51.31436|4.97957|Radio Mi-Amigo Noorderkempen|
+C|51.31572|4.93163|Rekruut|
+C|51.31793|4.98244|Den Ysbol|
+C|51.31819|4.98171|Sportlokaal|
+C|51.31932|4.85315|De Klepel|
+C|51.31973|4.85569|Bistro 2340|
+C|51.32011|4.92536|Hof Ter Duinen|
+C|51.32027|4.85595|Wiez|
+C|51.32189|4.94292|Bon-Bon jour/nuit|
+C|51.32195|4.95452|Café De Spytighen Duvel|Sa 15:00-03:00; Su 14:00-00:00; Tu-Th 14:00-01:00; Fr 14:00-02:00
+C|51.32213|4.93786|Stationsbuffet|
+C|51.32223|4.94789|Tati Coffee Roasters|Mo-Sa 08:00-18:00
+C|51.32235|4.94842|Café Sint Pieter|
+C|51.32241|4.94491|P'tit Tatì|We-Fr 10:00-17:00; Sa 09:00-18:00
+C|51.32350|4.94798|Roast|
+C|51.32399|4.83204|Parochiecentrum "De Schrans"|
+C|51.32399|4.94479|Eeden|
+C|51.32568|4.93123|Snackbar Den Toren|
+C|51.32710|4.94937|St. Bean coffee|08:00-18:00
+C|51.33660|4.80175|De Blakheide|
+C|51.35017|4.82758|De kleine boerderij|We,Sa 13:00-17:00; Su 10:00-17:00
+C|51.35633|4.93646|Klein Engelandhoeve|
+C|51.35742|4.82507|Brasserie Colonie 7|
+C|51.35782|4.86205|De Mart|Mo-Tu,Th-Su 10:00-23:00; We off
+C|51.35857|4.96950|Jachthaven Het Gevaer|
+C|51.36791|4.99336||
+C|51.37117|4.99344||
+C|51.37418|4.80804|Eetcafé Papenbos|Tu-Su 10:00-20:00
+C|51.39010|4.81219|tennis club langenberg|
+C|51.39271|4.93782|'t koffiehoekske|
+C|51.39295|4.98038|Kempische Aero Club|
+F|51.31078|4.89578|Begraafplaats Vosselaar Akkerveld|
+F|51.31166|4.88962|Begraafplaats Vosselaar Centrum|
+F|51.31551|4.99752|Begraafplaats Oud-Turnhout|
+F|51.31671|4.99911|Natuurbegraafplaats Oud-Turnhout|
+F|51.31842|4.95905|Begraafplaats Turnhout|
+F|51.32231|4.84650|Begraafplaats Beerse Beekakkersstraat|
+F|51.32250|4.98583|Begraafplaats Oud-Turnhout|
+F|51.32257|4.82373||
+F|51.33711|4.97455|Begraafplaats Oosthoven|
+F|51.33858|4.91093|Begraafplaats Turnhout Nazareth|
+F|51.36111|4.86266|Begraafplaats Merksplas|
+F|51.36318|4.82572|Landlopersbegraafplaats|
+F|51.36340|4.82790|pest kerkhof|
+F|51.37084|4.99573|Begraafplaats Ravels St.-Servaas|
+F|51.38009|4.98755|Begraafplaats Ravels|
+F|51.39556|4.93903||
+M|51.30523|4.93804|Carrefour Market|Mo, We-Sa 07:00-19:00; Su 08:00-19:00
+M|51.30627|4.95414|Schorvoort|
+M|51.30750|4.92242|ALDI|
+M|51.31176|4.85582|Total|
+M|51.31193|4.92573|Lidl|
+M|51.31198|4.95233|Carrefour|
+M|51.31261|4.86598|Lidl|
+M|51.31292|4.99023|Lidl|
+M|51.31320|4.88958|Carrefour Market|
+M|51.31428|4.99026|Promo|
+M|51.31462|4.88797|Star Nachtwinkel|
+M|51.31605|4.90155|Colruyt|Mo-Sa 08:00-20:00; Fr 08:00-21:00
+M|51.31806|4.89034|AD Delhaize|Mo 12:30-19:00; Tu-Sa 08:30-20:00; Su 08:30-12:30
+M|51.31885|4.85458|AD Delhaize|
+M|51.31990|4.85732|mini market|
+M|51.32000|4.97684|ALDI|Mo-Sa 08:30-19:00
+M|51.32020|4.94435|Carrefour Market|Mo-Sa 08:00-20:00
+M|51.32059|4.96804|Delhaize|Mo-Sa 08:00-19:00; Su 08:00-17:00
+M|51.32059|4.96893|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|51.32107|4.86146|ALDI|Mo-Sa 08:30-19:00
+M|51.32208|4.93948|Carrefour Express|We-Mo,PH 07:00-20:00
+M|51.32268|4.95259|Albert Heijn|Tu-Sa 08:00-20:00; Mo 12:00-20:00; Su 08:00-12:00
+M|51.32387|4.83307|Anja Walbers|
+M|51.32489|4.93150|Carrefour Market|We-Mo 08:00-19:00
+M|51.32550|4.93146|ALDI|Mo-Sa 08:30-19:00
+M|51.32665|4.94975|Biodynamika|Tu-Fr 09:00-18:00; Mo 12:00-18:00; Sa 09:00-17:00
+M|51.33320|4.95954|Bio-Planet|Mo-Th,Sa 09:00-19:30; Fr 09:00-20:00
+M|51.34778|4.80632|Jumbo|Tu-Sa 08:00-20:00; Mo 13:00-20:00; Su 08:30-12:00
+M|51.34837|4.80966|Albert Heijn|Mo 12:30-20:00; Tu-Sa 08:00-20:00; Su 08:00-12:30; PH off
+M|51.34861|4.81088|ALDI|Mo-Sa 08:30-19:00; PH off
+M|51.35559|4.86425|Delhaize|Mo 13:00-19:00; Tu-Sa 08:30-19:00; Su 08:00-13:00
+M|51.35796|4.95890||
+M|51.35918|4.86364|Carrefour Express|Mo,We-Sa 07:00-20:00; Tu off; PH,Su 08:00-20:00
+M|51.36698|4.99176|ALDI|
+M|51.36832|4.99211|Delhaize|Mo 13:00-19:00; Tu-Sa 08:30-19:00; Su 08:00-13:00
+M|51.39498|4.80194|'t Worteltje|
+M|51.39680|4.89300|Buurtwinkel Widar|
+T|51.31492|4.99763||
+T|51.31602|4.92993||
+T|51.31788|4.85633||Mo-Tu 09:00-18:00; We 06:00-18:00; Th-Fr 09:00-18:00
+T|51.32112|4.95521||
+T|51.32160|4.85535||
+T|51.32166|4.85430||Mo-Tu,Th-Fr 09:00-12:00,13:30-16:00; We 09:00-12:30,13:30-16:00
+T|51.32197|4.93776||
+T|51.32267|4.85586||
+T|51.32311|4.94766||
+T|51.32346|4.95166||
+T|51.32428|4.94348|Warande toilet|Mo-Su 09:00-12:00, 01:00-16:00
+T|51.32481|4.85635||
+T|51.32545|4.94763||
+T|51.32605|4.85455||
+T|51.35736|4.82446|Colonie 7|
+T|51.35844|4.86297||
+T|51.36083|4.96021||
+T|51.36356|4.86194||
+T|51.36870|4.86532||
+W|51.31006|4.84830||
+W|51.36305|4.86156||

@@ -1,0 +1,98 @@
+B|49.40221|7.57291|Edgar Schäfer|Mo-Fr 07:00-16:00; Sa 07:00-13:00; Su,PH off
+B|49.40482|7.43596|Bäckerei Jung|Su 08:00-11:00; Mo-Sa 05:00-13:00
+B|49.40769|7.43075|Bäckerei Jung|
+B|49.41203|7.54975|Barbarossa Bäckerei|
+B|49.41354|7.56926|Jung|
+B|49.41928|7.47690|Sprengard|
+B|49.44263|7.55392|Bäckerei Herbst|Tu-Fr 06:30-17:00; Sa 06:30-13:00
+B|49.44457|7.58807|Barbarossa Bäckerei|Mo-Su 06:00-16:00
+B|49.44560|7.55736|Barbarossa Bäckerei|Mo-Fr 06:00-17:00; Sa 06:00-12:00; Su 07:00-12:00
+B|49.44688|7.55765|Bäckerei Gillen|
+B|49.45014|7.55453|Bäckerei Jahke|
+B|49.45616|7.52892|Backparadies Kissel|Tu-Sa 07:00-01:00
+B|49.45633|7.52921|Feil|
+B|49.45794|7.55763|Jung|
+B|49.47132|7.58785|Landbäckerei Dusch|Mo-Fr 05:00-17:00; Sa 06:00-12:00; Su 07:30-10:30; PH off
+B|49.49504|7.45885|Müller|
+B|49.49623|7.59315||
+C|49.40919|7.56903|The Parlour|
+C|49.40939|7.56918|San Marco|
+C|49.41073|7.57047|Kröner|
+C|49.41074|7.56968|Markt-Cafe|
+C|49.41162|7.56862|Eiscafe Florencia|
+C|49.41211|7.56809|Barbarossa Bäckerei|
+C|49.41334|7.56723|Eiscafé Dolomiti|Mo-Su 11:00-22:00
+C|49.41374|7.57022|Cafe Konditorei Hotel Goldinger|Mo,We,Th,Fr,Sa 06:30-18:30; Su,PH 08:30-18:30
+C|49.41380|7.56711|Sander's Café|
+C|49.41390|7.57025|Hotel Café Konditorei Goldinger|
+C|49.41614|7.56578|Gleis 1|Mo-Fr 06:00-18:00; Sa 07:00-15:00; Su,PH off
+C|49.41615|7.56779|Müller|
+C|49.44509|7.58791|Baskin-Robbins|Mo-Sa 06:00-19:30; Su 08:00-19:30
+C|49.44565|7.55667|Eiscafé Venezia|
+C|49.44573|7.58783|Aviv Bubble Tea|Mo-Su 10:00-18:00
+C|49.44596|7.58730|Starbucks|Mo-Sa 06:00-20:00; Su 07:00-20:00
+C|49.44650|7.55579|Gugelhupf|
+C|49.45833|7.56720|Seewooghütte|
+C|49.47923|7.57584|Hofcafé|
+C|49.48447|7.44394|Zur Scheune|
+C|49.48524|7.44270|Milchhäuschen|Mo,We,Th,Fr 15:00-18:30; Sa 14:00-18:30; Su 11:00-18:00
+F|49.40025|7.49920||
+F|49.40947|7.43721|Friedhof Miesau|
+F|49.41148|7.45471||
+F|49.41171|7.56784|Ehrenfriedhof|
+F|49.41308|7.58100|Friedhof Landstuhl|
+F|49.41909|7.40351||
+F|49.42294|7.47614||
+F|49.42365|7.49922|Friedhof Spesbach|
+F|49.43007|7.50831|Friedhof Katzenbach|
+F|49.43553|7.43551|Friedhof Dietschweiler|
+F|49.43868|7.44462|Friedhof Nanzdietschweiler|
+F|49.43884|7.40084||
+F|49.44641|7.43892||
+F|49.44740|7.54924|Friedhof Ramstein|
+F|49.44817|7.56018|Kolumbarium|
+F|49.44853|7.52426|Friedhof|
+F|49.45150|7.48175||
+F|49.45741|7.46133||
+F|49.45822|7.52371||
+F|49.45855|7.47578||
+F|49.45951|7.50841||
+F|49.46420|7.40150||
+F|49.46463|7.40568|Friedhof Henschtal|
+F|49.46767|7.56223|Friedhof Miesenbach|
+F|49.46948|7.54397|Friedhof Kottweiler|
+F|49.47039|7.58161|Friedhof Mackenbach|
+F|49.47439|7.44429|Friedhof Glan-Münchweiler|
+F|49.47472|7.48385||
+F|49.47829|7.41854||
+F|49.48045|7.43856||
+F|49.48310|7.40444||
+F|49.48523|7.53004|Friedhof Schwanden|
+F|49.49253|7.49590|Friedhof Fockenberg-Limbach|
+F|49.49535|7.59879|Friedhof Schwedelbach|
+F|49.49715|7.55237|Friedhof Reichenbach-Steegen|
+F|49.49881|7.45465||
+M|49.40038|7.57246|Tante Enso|Mo-Su,PH 00:00-24:00 open "Zutritt mit Tante Enso-Karte" // Mo,Tu,Th 08:00-12:00 "Personalbesetzte Öffnungszeiten & Leergutannahme"
+M|49.40312|7.55922|Exchange shop|
+M|49.41215|7.54664|Lidl|Mo-Sa 07:00-21:00
+M|49.41267|7.55025|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.41307|7.55206|Kaufland|Mo-Sa 07:00-22:00
+M|49.41339|7.57226|Wasgau|Mo-Sa 07:00-21:00; PH,Su closed
+M|49.41471|7.58928|Penny|
+M|49.41558|7.56905|Edeka Herb|Mo-Sa 07:00-21:00
+M|49.41562|7.57346|ALDI Süd|Mo-Sa 08:00-20:00
+M|49.41995|7.47426|Bioland Hof Nau|Mo,Tu,We,Fr 08:30-12:00,14:00-18:00; Sa 08:30-12:00
+M|49.42141|7.49230|Wasgau|
+M|49.43082|7.51267|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|49.44692|7.55750|Netto Marken-Discount|Mo-Sa 08:00-21:00
+M|49.44873|7.59199|Ramstein AB Express|Mo-Su 00:00-24:00
+M|49.44971|7.55443|EDEKA|Mo-Sa 08:00-21:00
+M|49.45176|7.55229|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.46535|7.55621|Wasgau|Mo-Sa 08:00-21:00
+M|49.46613|7.41040|Nah & Frisch|
+M|49.46956|7.44416|Norma|Mo-Sa 08:00-20:00; Su,PH off
+M|49.47025|7.44406|EDEKA Eckstein|Mo-Sa 07:00-20:00
+M|49.47311|7.43968|Wasgau|Mo-Sa 08:00-20:00; Su,PH off
+T|49.41281|7.56955||
+T|49.41610|7.56505||
+W|49.46947|7.44451|Freiwillige Feuerwehr Glan-Münchweiler|

@@ -1,0 +1,68 @@
+B|50.63362|7.74497|Bäckerei & Café Grund|Mo-Fr 05:00-18:00; Sa 05:00-12:00; Su 08:00-11:00
+B|50.67659|7.78251|Hehl's Brotzeit|Mo-Fr 05:00-18:30; Sa 06:00-17:30; Su 08:00-17:30
+B|50.68636|7.63739|Backhaus Hehl|
+B|50.68921|7.72742|Grund|Mo-Fr 05:00-18:00; Sa 05:00-17:00; Su 07:00-17:00
+B|50.69519|7.65399|Gilgen's Bäckerei & Konditorei|Mo-Sa 07:00-20:00; Su 07:00-11:00
+C|50.68597|7.64066|Café Schneider|
+C|50.68664|7.64477|La Dolce Vita|Mo-Su 11:00-22:00+
+C|50.68706|7.64606|Eis-Cafe Garda|
+C|50.68773|7.64809|Café Inklusiv|Mo-Fr 06:30-17:00; Su 07:30-17:00
+C|50.69893|7.75264|Café am Wilhelmsteg|Sa,Su,PH 12:00-18:00
+F|50.60244|7.61205|Jüdischer Friedhof|
+F|50.60322|7.68403|Friedhof Roßbach|
+F|50.60473|7.63841|Friedhof Woldert|
+F|50.61173|7.73444|Friedhof Mündersbach|
+F|50.61229|7.79962|Friedhof Steinebach an der Wied|
+F|50.61855|7.73606|Waldruhe Mündersbach|
+F|50.61879|7.63621|Friedhof Steimel|
+F|50.61895|7.63276|Ruhewald|
+F|50.62557|7.65902|Friedhof Oberdreis|
+F|50.63612|7.74086|Friedhof Höchstenbach|
+F|50.63667|7.63947|Friedhof Rodenbach|
+F|50.63802|7.75844|Friedhof Wied|
+F|50.63984|7.66032|Friedhof Lautzert|
+F|50.64627|7.77279|Friedhof Merkelbach|
+F|50.65093|7.69336|Friedhof Berod|
+F|50.65244|7.71770|Friedhof Wahlrod|
+F|50.65429|7.78003|Friedhof Hattert-Hütte|
+F|50.65608|7.75494|Friedhof Niederhattert|
+F|50.66082|7.73658|Friedhof Mudenbach|
+F|50.66085|7.76479|Friedhof Mittelhattert|
+F|50.66158|7.67723||
+F|50.66190|7.65222|Friedhof Oberwambach|
+F|50.66300|7.71113|Friedhof Borod|
+F|50.66519|7.60088|Friedhof Schöneberg|
+F|50.66832|7.67692|Friedhof Gieleroth|
+F|50.66968|7.77230|Friedhof Oberhattert|
+F|50.67184|7.65998|Friedhof Amteroth|
+F|50.67568|7.79255|Friedhof Müschenbach|
+F|50.67613|7.62508|Friedhof Almersbach|
+F|50.68342|7.70801|Friedhof Ingelbach|
+F|50.68424|7.69082||
+F|50.68438|7.75084|Friedhof Marzhausen|
+F|50.68452|7.75153||
+F|50.68488|7.66599|Friedhof Michelbach|
+F|50.69060|7.64405|Jüdischer Friedhof Altenkirchen|
+F|50.69066|7.65614|Alter Friedhof an der Hochstraße|
+F|50.69233|7.66537|Waldfriedhof|
+F|50.69581|7.74164|Friedhof Kroppach|
+F|50.69625|7.78002|Friedhof Astert|
+F|50.69693|7.76080|Friedhof Heuzert|
+F|50.69703|7.61663|Friedhof Helmenzen|
+F|50.69812|7.68776|Friedhof Sörth|
+M|50.60446|7.73230|Dorfladen Lebensmittelpunkt|Mo-Fr 06:00-19:00; Sa 07:00-14:00
+M|50.65065|7.71583|Dorfladen Wahlrod|Mo-Fr 08:00-11:00,15:00-18:00; Sa 07:00-12:00
+M|50.65423|7.72695|Hofladen|
+M|50.66462|7.73451|Müller|
+M|50.68530|7.63788|REWE am besten Petz|Mo-Sa 07:00-22:00
+M|50.68739|7.63443|Lidl|Mo-Sa 07:00-21:00
+M|50.68766|7.63692|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|50.68856|7.64577|Penny|
+M|50.68942|7.64591|Rewe|
+M|50.69468|7.65366|Netto Marken-Discount|Mo-Sa 07:00-21:00
+T|50.61095|7.74027||
+T|50.68768|7.64716|Behinderten WC in Parkhaus|
+T|50.69219|7.66582||
+T|50.69586|7.79678||
+W|50.64219|7.73188|Brunnen|
+W|50.64544|7.66309||

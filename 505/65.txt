@@ -1,0 +1,83 @@
+B|50.52710|13.19270|Bäckerei Hesse|
+B|50.54538|13.04947|Bäckerei Weisbach|Mo-Fr 06:00-18:00, Sa 06:00-11:00; Su,PH off
+B|50.54677|13.04545|Bäckerei Röbert|Tu-Fr 06:00-17:30; Sa 06:00-10:00
+B|50.55448|13.16689|Feinbäckerei Hertel|Tu,Th,Fr 07:30-09:30; Sa 07:00-10:00; Mo,We,Su,PH off
+B|50.55570|13.15435|Bäckerei Hesse GmbH & CO. KG Fil. Steinbach|Mo-Su 07:00-17:30; Sa 06:00-11:00
+B|50.57428|13.00315|Bäckerei Wolter|
+B|50.57516|13.01044|Annaberger Backwaren|
+B|50.57523|13.11863|Jana's Backstübel|
+B|50.57855|13.07674|Bäckerei-Konditorei Matthias Brückner|
+B|50.57932|13.00181|Schokogusch'l Annaberger Backwaren|Th,Fr 13:00-17:00; Sa 11:00-17:00; Su-We,PH off
+B|50.57989|13.00189|Göpfert|Mo-Fr 07:00-18:00; Sa 07:00-14:00
+B|50.57990|13.01556|Bäckerei und Cafe Roscher|
+B|50.58023|13.00937|Schulz Andreas Bäckermeister|
+B|50.58027|13.00152|Cafe Zeitlos am Markt|Mo-Fr 06:00-18:00; Sa,Su 07:00-18:00
+B|50.58123|13.00624|Bäckerei Schultz|Tu-Fr 06:30-18:00; Sa 06:00-12:00
+B|50.58539|13.01543|Hubertus Wild|
+B|50.58639|13.03002|Annaberg Backwaren GmbH|Mo-Fr 06:30-18:00; Sa 06:30-17:00; Su 07:30-10:00,13:00-17:00
+B|50.58863|13.07015|Feinbäckerei Hertel|Mo 05:30-10:30; Tu-Th 05:30-12:00; Fr 05:30-17:00; Sa 05:30-10:00; Su,PH off
+B|50.59252|13.00911|Annaberger Backwaren GmbH|
+B|50.59347|13.01615|Roscher|
+B|50.59404|13.00832|Erzgebirgische Backwaren GmbH|
+B|50.59488|13.06983|Bäckerei & Konditorei Wolter|Mo,Sa 06:00-10:00; Tu-Fr 06:00-18:00; Su,PH off
+B|50.59874|13.02042|Erzgebirgische Backwaren|
+B|50.59983|13.06823|Bäckerei Meyer|
+B|50.59986|13.06362|Feinbäckerei Hertel|Mo-Fr 07:00-19:00; Sa 07:00-13:00; Su,PH off
+C|50.51481|13.08890|Eis-Cafe Bartsch|
+C|50.53536|13.19319|Hirtsteinbungalow|
+C|50.54557|13.11008|Cafe Bräuer|
+C|50.57699|13.00168|Anna + Sascha|Tu-Sa 08:00-17:00
+C|50.57726|13.00677|Reuter Eiscafe|
+C|50.57798|13.00192|Cafe & Snack Kult|Mo-Th 08:00-17:00; Fr 08:00-14:00; Sa,Su off
+C|50.57885|13.00226|Cortina|Mo-Sa 10:00-17:00
+C|50.57958|13.00266|SALON - Kunstcafe & Bar|We-Su,PH 18:00+; Mo,Tu off
+C|50.58039|13.00181|Cortina - Cafe|
+C|50.58044|13.00248|Ratsherrncafe|Mo-Sa 06:00-18:00; Su 07:00-10:30,13:30-18:00
+C|50.59395|13.00829|Begegnungszentrum Zur Spitze|Mo-Fr 10:00-18:00; Sa,Su,PH 11:00-18:00
+C|50.59804|13.12315|Kurt, der Kaffeemann|Sa-Su 10:00-17:00; PH 10:00-17:00
+F|50.50309|13.02595||
+F|50.50309|13.13351||
+F|50.51535|13.09093||
+F|50.52926|13.19545||
+F|50.53208|13.12777||
+F|50.54501|13.10758||
+F|50.54671|13.05051||
+F|50.55106|13.00576||
+F|50.55492|13.16001||
+F|50.57735|13.11885||
+F|50.58747|13.03765||
+F|50.58957|13.06824||
+F|50.59298|13.01136|Neuer Friedhof|
+F|50.59695|13.12488||
+M|50.54497|13.10184||
+M|50.54658|13.04686|Fachhandel Bergelt|
+M|50.54674|13.03963|Penny Im Pöhlatal|Mo-Sa 07:00-20:00; Su,PH off
+M|50.55320|13.04461||
+M|50.55488|13.15427|Simmel-Markt|Mo-Fr 08:00-18:00; Sa 08:00-16:00; Su,PH off
+M|50.56498|13.01146|Aldi|Mo-Sa 07:00-20:00; PH off
+M|50.56555|13.00938|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|50.57076|13.12251|Mehlis Getraenkeperle|
+M|50.57316|13.00335|EDEKA|Mo-Su 07:00-20:00
+M|50.57472|13.01058|Penny|Mo-Sa 07:00-20:00
+M|50.57747|13.00194|Rudis Laden - Ihr Lebensmittelhändler|Mo-Fr 08:30-17:30
+M|50.58055|13.00482|Weltladen|Mo-Fr 10:00-13:00,15:00-18:00; Sa 10:00-12:00
+M|50.58099|13.00548|Pfeffersack|Mo-Fr 09:00-18:00; Sa 09:00-12:00
+M|50.58660|13.03095|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.59110|13.01553|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.59258|13.00927|Lidl|Mo-Sa 07:00-21:00
+M|50.59345|13.01598|Edeka|Mo-Sa 07:00-20:00
+M|50.59657|13.06918|Anablu|
+M|50.59837|13.02044|Kaufland|Mo-Sa 07:00-22:00; PH off
+M|50.59862|13.02214|Aldi|Mo-Sa 08:00-20:00; PH off
+M|50.59979|13.06369|Penny|Mo-Sa 07:00-20:00; Su,PH off
+M|50.59991|13.06809|Edeka|Mo-Fr 07:00-19:00; Sa 07:00-16:00; Su,PH off
+T|50.53137|13.13046||
+T|50.54605|13.13715||
+T|50.55737|13.15006||
+T|50.57646|13.00156||
+T|50.57680|13.00139||
+T|50.57821|13.00529||09:00-18:00
+T|50.58031|13.00288||
+T|50.59822|13.02109||
+W|50.53504|13.13062||
+W|50.58415|13.03496||

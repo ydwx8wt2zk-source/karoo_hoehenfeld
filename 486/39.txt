@@ -1,0 +1,41 @@
+B|48.62410|7.85762|Bäckerei und Lebensmittel Torsten Karch|
+B|48.62768|7.89744|Backhaus Dreher|Mo-Fr 06:15-19:30; Sa 06:15-19:00
+B|48.65243|7.92483|Bäckerei Schmidt|Tu-Fr 05:00-17:00; Sa 05:00-12:00; Su,PH off
+B|48.65784|7.82860|Boulangerie Pâtisserie Maret|
+B|48.66250|7.93853|Bäckerei Orlemann|Mo-Fr 07:00-19:00; Sa 07:00-14:00
+B|48.67514|7.92759|Dreher|Mo-Sa 06:30-18:30; Su,PH off
+C|48.62536|7.89483|Eisbude|Mo-Fr 14:00-21:00; Sa, Su 12:00-22:00
+C|48.65527|7.83172|Popote et Papote|
+C|48.65588|7.99324|Steffi's Café in Maiwald|May-Dec: Th,Fr 14:00-18:00; Sa,Su 13:00-18:00
+C|48.66454|7.93961|Eiscafé Gelatissimo|Feb-Oct: Mo-Su 12:00-20:00
+C|48.68044|7.92226|Casa del gelato|Mo-Su 11:00-20:00
+C|48.68105|7.92187|Café LeCan|Mo-Sa 07:00-22:00
+F|48.60271|7.83644|Alter Friedhof Auenheim|
+F|48.60663|7.90097|Friedhof Zierolshofen|
+F|48.60735|7.84254|Friedhof|
+F|48.62410|7.99398||
+F|48.62649|7.89791||
+F|48.62692|7.85888|Friedhof Leutesheim|
+F|48.62742|7.91828||
+F|48.63969|7.87208||
+F|48.64635|7.93040||
+F|48.64897|7.89303||
+F|48.65651|7.92368|Friedhof Rheinbischofsheim|
+F|48.65899|7.93019||
+F|48.66098|7.93917|Alter jüdischer Friedhof Freistett|
+F|48.66770|7.93813|Friedhof Freistett|
+F|48.67268|7.97804|FriedWald Rheinau|
+F|48.68352|7.98405|Friedhof Memprechtshofen|
+F|48.69493|7.99205||
+M|48.60095|7.83651|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|48.62781|7.89741|PENNY Linx|Mo-Sa 07:30-21:00; Su,PH off
+M|48.63978|7.87137|s'Lädle|Mo-Fr 05:30-10:30; Sa 06:00-10:30
+M|48.65315|7.92681|Kolbio|Mo,Tu,Th,Fr 08:30-18:30; We 08:30-14:00; Sa 07:30-14:00
+M|48.65778|7.82790|Epicerie Italienne - Amore del Gusto|Mo-Fr 09:00-11:00,17:00-19:00; Sa 09:00-11:00; PH off
+M|48.66205|7.93821|PENNY Rheinau-Freistett|Mo-Sa 07:30-21:00; Su,PH off
+M|48.66351|7.93830|EDEKA Seifermann|Mo-Sa 08:00-20:00; Su,PH off
+M|48.66839|7.94583|Star Cafe|Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 08:00-21:00
+M|48.67485|7.92608|ALDI Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|48.67490|7.92662|Lidl|Mo-Sa 07:00-20:00; Su,PH off
+M|48.68103|7.92298|Bonjour|Mo-Fr 06:00-21:00; Sa,Su,PH 08:00-20:00
+T|48.67098|7.97782||

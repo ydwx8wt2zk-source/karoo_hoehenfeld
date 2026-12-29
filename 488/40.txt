@@ -1,0 +1,56 @@
+B|48.80050|8.11727|Peters gute Backstube|Mo-Sa 06:00-19:00; Su 08:00-12:00
+B|48.80843|8.19510|Peter's gute Backstube|Mo-Fr 06:00-18:00; Sa 06:00-16:00; Su 08:00-17:00
+B|48.81126|8.19502|Hatz|Mo-Su 04:45-20:30
+B|48.81971|8.15142|Peters gute Backstube|Mo-Sa 06:00-20:00; Su 08:00-11:00
+B|48.82026|8.14316|Bäckerei Kronimus|
+B|48.82405|8.13985|Bäckerei Leuchtner|Mo-Fr 06:00-18:00; We,Sa 06:00-13:00
+B|48.82486|8.08619|S’Dorflädel|
+B|48.85732|8.19609|Armbruster|Mo-Sa 07:00-19:00; PH off
+B|48.86651|8.19206|Silke's Café au lait|Tu-Fr 07:30-17:00; Sa 09:00-14:00; Su 09:00-17:00; PH 09:00-13:00
+B|48.87002|8.19676|Bäckerei Hatz|Mo-Fr 06:00-13:00; Sa 06:00-12:00; Su 07:00-12:00
+B|48.88429|8.15824|Rheinau-Bäck|
+B|48.88445|8.15503|Niklaus|
+C|48.80385|8.05881|restaurant bar relais du fort|
+C|48.80803|8.17983|Coffee Fellows|
+C|48.80893|8.19492|Café Krümelchen|Mo-Fr 06:30-15:30
+C|48.80997|8.19523|Eisdiele Isola|Mo-Su 11:00+
+C|48.82040|8.14886|Hardt-Cafe|Tu-Su 10:00-19:00; Th off
+C|48.82245|8.14216|Eiscafé Le Grotte|12:00-19:00
+C|48.82499|8.13336|Erdbeer-Café Huber-Hof|We-Su 11:30-22:00
+C|48.82669|8.14475|Café am Führring|"An Renntagen"
+C|48.83628|8.08850|Segafredo|Mo-Sa 08:00-18:45
+C|48.83663|8.08898|Amorino|Mo-Sa 10:00-19:00; Su,PH off
+C|48.87359|8.19827|Coffee Time|Mo-Fr 09:00-13:00; Su 10:00-13:00
+C|48.88283|8.15510|Eis Cassata|
+C|48.88335|8.15420|Café Pamina|Tu-Su 09:00-19:00
+F|48.80043|8.05578||
+F|48.80914|8.19048|Friedhof Sandweier|
+F|48.82416|8.15153|Friedhof Iffezheim|
+F|48.82510|8.08658|Cimetière|
+F|48.84946|8.14176||
+F|48.86471|8.15459|Friedhof Ottersdorf|
+F|48.88464|8.15935|Friedhof Plittersdorf|
+M|48.80050|8.11711|EDEKA Oser|Mo-Sa 08:00-20:00
+M|48.80835|8.19502|CAP-Markt|Mo-Fr 08:00-19:00; Sa 08:00-16:00
+M|48.81059|8.18398|Eni Shop|
+M|48.81960|8.15192|EDEKA Oser|Mo-Fr 08:00-20:00; Sa 07:30-20:00
+M|48.82205|8.14412|Zimmer Schreib- und Tabakwaren|Mo-Fr 07:30-19:00; Sa 07:30-18:00
+M|48.82308|8.16284|Q1 Oase|Mo-Fr 06:00-20:00; Sa 07:30-20:00; Su 09:00-20:00
+M|48.84208|8.13528|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|48.84221|8.13583|Biker-Zone Motorradbekleidung|Mo-Fr 09:00-17:00
+M|48.85739|8.19612|REWE|Mo-Sa 07:00-22:00; Su,PH off
+M|48.85779|8.16305|Netto|Mo-Sa 07:00-22:00
+M|48.86046|8.15350|s'Dorflädele|
+M|48.86641|8.18912|Mix Markt|Mo-Sa 08:00-20:00
+M|48.86860|8.19244|Edeka Liebich|Mo-Sa 07:00-20:00
+M|48.89370|8.19606|Edeka Huck|Mo-Sa 08:00-20:00
+T|48.80820|8.18007||24/7
+T|48.81061|8.18390||
+T|48.81124|8.18275||
+T|48.81630|8.19959||"Bei Veranstaltungen; Events"
+T|48.83694|8.08605||
+T|48.83696|8.08969||
+T|48.88743|8.13754||
+T|48.88847|8.13262||
+T|48.89057|8.13450||
+W|48.84932|8.14117||

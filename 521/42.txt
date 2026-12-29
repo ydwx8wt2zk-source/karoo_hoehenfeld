@@ -1,0 +1,94 @@
+B|52.13131|8.55828|Bäckerei Hensel|Mo-Fr 06:30-18:00; Sa 07:00-13:00; Su 08:00-11:00; PH off
+B|52.13769|8.55613|Hensel|Mo-Sa 06:00-18:30; Su,PH 07:00-18:00
+B|52.13829|8.48333|Bäckerei Bürenkemper|Mo-Sa 07:00-20:00; Su 08:00-17:00
+B|52.13862|8.55822|Bäckerei Strack|Mo-Fr 06:30-18:30; Sa 06:30-13:00; Su 08:00-11:00
+B|52.14102|8.50898|Bäckerei Karlchen's Backstube|Mo-Sa 07:00-20:00; Su 07:00-11:00
+B|52.14160|8.52001|Bäckerei Göhner|Tu-Th 07:00-13:00,15:00-17:30, Fr 07:00-13:00, Sa 08:30-12:00, Su 08:00-11:00
+B|52.14338|8.48315|Bäckerei Karlchen's Backstube|Mo-Fr 07:00-18:00; Sa 07:00-17:00; Su 08:00-17:00
+B|52.14430|8.49134||
+B|52.14440|8.48249|Bäckerei Hensel|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 08:00-17:00
+B|52.15444|8.57218|Bäckerei Hensel|Mo-Fr 06:30-18:00, Sa 06:30-14:00, Su 08:00-11:00
+B|52.18071|8.41502|Coors|
+B|52.18123|8.42582|Karlchen's Backstube|
+B|52.18758|8.59853|Bäckerei Schmidt|Mo-Sa 07:00-21:00
+B|52.19026|8.58280|Café und Bäckerei Erdbrügger|Mo-Fr 07:00-17:00; Sa 06:30-13:00; Su 08:00-11:00
+B|52.19179|8.59337|Bäckerei Schmidt|Mo-Fr 06:00-17:00; Sa 07:00-13:00; Su 07:30-12:00
+B|52.19287|8.52595|Bäckerei Karlchens Backstube|Mo-Sa 07:00-20:00; Su 07:00-11:00
+B|52.19663|8.58185|Konditorei Sechzehn|
+B|52.19760|8.58410|Bäckerei Schmidt|Mo-Fr 08:30-18:00; Sa 08:30-16:00; Su 08:00-17:00
+B|52.19779|8.56561|Bäckerei Schmidt|Mo-Fr 05:30-18:30; Sa 06:00-17:00; Su 07:30-17:00
+B|52.19876|8.58530|Bürenkemper|Mo-Fr 07:30-18:30; Sa 07:30-17:00; Su 08:00-17:00
+B|52.19970|8.45532|Bäckerei Schmidt|Mo-Fr 06:00-18:00; Sa 06:00-16:00; Su 07:30-17:00
+C|52.12529|8.48863|Cafe Wefing|
+C|52.13588|8.55912|KIZ Café SoLero Enger|
+C|52.13920|8.55742|Eis Degrassi|Mo-Su 10:30-19:00
+C|52.14099|8.49117|Eishörnchen|
+C|52.14202|8.47632|Café im Herrenhaus|Su 11:00-17:00
+C|52.14246|8.48319|Mina's Eiscafe|
+C|52.15108|8.59776|Hagen Hof|
+C|52.17933|8.52313|Seerose|Mo-Fr 14:00+; Sa-Su,PH 10:00+; Oct-Mar: Mo-Tu off
+C|52.19539|8.58567|Café am Markt|
+C|52.19623|8.58163|Eiscafé Venezia|
+C|52.19650|8.58390|Finlandia|
+C|52.19655|8.58157|Eiscafé Taormina|
+C|52.19673|8.58391|Adler's DELI|
+C|52.19686|8.58184|Café Santé|
+C|52.19781|8.57946|An der E.L.S.E|
+C|52.19793|8.58408|Eiscafé Roma|Tu-Sa 11:30-18:30; Su 12:00-18:30
+C|52.19817|8.59395|Café im Lukas-Krankenhaus|
+C|52.19847|8.57770|Die Kaffeemühle|Tu-Fr 11:00-17:00; Sa 09:00-17:00; Su 13:30-17:00; Mo off
+C|52.19930|8.57657|Café im Seniorenhaus "Domizil an der Else"|
+C|52.19936|8.57646||
+F|52.10326|8.58870|Friedhof Eickum|
+F|52.12002|8.54578|Friedhof Pödinghausen|
+F|52.12085|8.58092|Erbbegräbnis Ebmeier|
+F|52.12262|8.56097|Friedhof Oldinghausen|
+F|52.13894|8.51571||
+F|52.13937|8.55904||
+F|52.14272|8.44463||
+F|52.14398|8.56006|Friedhof Enger|
+F|52.14583|8.48239|Friedhof Spenge|
+F|52.14895|8.55397|Jüdischer Friedhof|
+F|52.15138|8.52891|Friedhof Dreyen|
+F|52.15224|8.55436||
+F|52.15393|8.42297||
+F|52.16569|8.46661|Friedhof Hoyel|
+F|52.17008|8.51015|Friedhof Hücker-Aschen|
+F|52.17380|8.48813|Friedhof Groß-Aschen|
+F|52.17961|8.41767||
+F|52.18659|8.57568|Friedhof Hunnebrock|
+F|52.18924|8.45174||
+F|52.19128|8.59733|Feldmarkfriedhof|
+F|52.19552|8.52529|Friedhof Ahle|
+F|52.19921|8.58280|Stadt- und Amtsfriedhof|
+M|52.13729|8.55351|Aldi|Mo-Sa 07:00-20:00
+M|52.13736|8.55198|EDEKA Center Wehrmann|Mo-Sa 07:00-21:00
+M|52.13817|8.48346|REWE|Mo-Sa 07:00-22:00
+M|52.13889|8.48156|Aldi|Mo-Sa 07:00-20:00; Su off
+M|52.13920|8.55913|PUR:PRODUKT|Mo,Tu,Th,Fr 09:30-18:00; We,Sa 09:30-13:30
+M|52.14090|8.50884|Combi|Mo-Sa 08:00-20:00
+M|52.14131|8.48193|Lidl|
+M|52.14167|8.56241|PENNY|Mo-Sa 07:00-21:00; PH off
+M|52.14171|8.54829|Paper&Pen|
+M|52.14422|8.49109|E-Center|Mo-Sa 07:00-21:00
+M|52.14785|8.56215|Lidl|Mo-Sa 07:00-21:00
+M|52.14885|8.48414||
+M|52.15448|8.57253|EDEKA|Mo-Sa 07:00-21:00
+M|52.18118|8.42584|Combi|Mo-Sa 07:00-20:00
+M|52.18299|8.57370|Combi|Mo-Sa 07:00-21:00
+M|52.18764|8.59821|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.18830|8.59886|EDEKA|Mo-Sa 07:00-21:00
+M|52.19182|8.59282|Aldi|Mo-Sa 08:00-20:00
+M|52.19190|8.59385|Markant|
+M|52.19276|8.52568|Combi|Mo-Sa 08:00-21:00
+M|52.19437|8.58812|Lidl|Mo-Sa 07:00-21:00
+M|52.19489|8.59756|REWE|Mo-Sa 07:00-22:00
+M|52.19959|8.45399|Lidl|Mo-Sa 08:00-21:00
+T|52.10806|8.57641|Sanitärgebäude|
+T|52.10863|8.57662|Sanitärgebäude|
+T|52.10928|8.57766|Sanitärgebäude|
+T|52.14084|8.55936||
+T|52.16685|8.51078||
+T|52.17207|8.55581||
+T|52.19740|8.58458||
+W|52.13916|8.56180||

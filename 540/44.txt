@@ -1,0 +1,9 @@
+B|54.00571|8.88041|Balzers Bistro|May-Oct Mo-Fr 06:00-17:00; May-Oct Sa 06:00-12:00; May-Oct Su 06:00-12:00; Nov-Apr Mo-Fr 06:00-12:00; Nov-Apr Sa 06:00-12:00; Nov-Apr Su 06:00-12:00
+B|54.02945|8.84126|Schlemmerland Jacobsen|Mo-Su 07:00-17:00
+C|54.02999|8.84027|Eiscafé Eisbutze|Mo-Su 13:00-18:00
+M|54.00712|8.88202|Edeka aktiv markt Arne Petersen|Mo-Fr 07:00-19:00,Sa 07:00-13:00; easter-Oct 31:Su,PH 11:00-13:00
+M|54.01492|8.89794|Rewe|Mo-Sa 07:00-20:00;PH off;Dec 17-Jan 08,easter-Oct 31 Mo-Sa 07:00-22:00;Dec 17-Jan 08,easter-Oct 31 Su,PH 11:00-17:00
+T|54.02967|8.83952||24/7
+T|54.03028|8.83852||
+T|54.03433|8.84268||
+T|54.08785|8.95634||

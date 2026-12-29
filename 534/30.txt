@@ -1,0 +1,19 @@
+B|53.47832|6.15941|Bakkerij Donders|Tu,Th-Sa 08:00-16:00; We 08:00-13:00
+C|53.40220|6.08308|Café de Zwarte Arend|
+C|53.40483|6.07700|Kofje & Te Drinkerij Yke-Muoi|
+C|53.47766|6.16173|Tox Bar|Mo-Su 10:00-02:00
+C|53.47943|6.16173|Koffiekajuit & De Croissanterie|
+F|53.40189|6.08511||
+F|53.40213|6.01612||
+F|53.47911|6.16055|Gemeentelijke Behraafplaats Schiermonnikoog|
+F|53.48507|6.18529|Zweedse Kerkhof|
+F|53.48584|6.18570|Begraafplaats Vredenhof|
+M|53.47844|6.16061|SPAR Brunekreef|Jan-Feb,Oct-Dec: Mo-Sa 08:30-18:00; Apr-Sep: Mo-Sa 08:30-18:00, Su 09:00-13:00; PH "limited opening"; Dec 25 off; Jan 01 off
+T|53.41019|6.19679||
+T|53.47055|6.16660||
+T|53.47741|6.16166||Mo-Sa 09:00-17:00; Su 10:00-14:00
+T|53.49107|6.14865||
+T|53.49689|6.18837||
+W|53.41040|6.19663|Watertappunt OV Hub Lauwersoog|
+W|53.47869|6.16115||
+W|53.48671|6.14709||

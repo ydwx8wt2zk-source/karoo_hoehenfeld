@@ -1,0 +1,15 @@
+B|52.61368|10.60288|Bäckerei Meyer|Mo-Fr 05:30-18:30; Sa 05:30-18:00; Su 07:00-17:00
+B|52.67882|10.70230|Heide Bäckerei Meyer|Mo-Sa 05:00-18:00; Su 07:00-10:00
+C|52.61365|10.60293|Café Hüüs Hoff|Mo-Fr 06:00-20:00; Sa 06:00-18:00; Su 07:00-10:00,10:30-13:00,13:30-18:00
+F|52.61488|10.60101|Friedhof Wahrenholz|
+F|52.62512|10.62780|Friedhof Schönewörde|
+F|52.64984|10.66057|Friedhof Vorhop|
+F|52.65105|10.79184||
+F|52.67085|10.78893|Friedhof Teschendorf- Küstorf|
+F|52.68277|10.70699|Friedhof Knesebeck|
+F|52.68619|10.76978||
+F|52.68921|10.74246||
+M|52.61331|10.60236|EDEKA Ankermann|Mo-Sa 07:00-20:00
+M|52.61332|10.60128|Wahrenholzer Marktplatz|
+M|52.67872|10.70229|NP|Mo-Sa 07:00-20:00
+T|52.67777|10.71337|Toiletten|

@@ -1,0 +1,88 @@
+B|51.90354|6.78742|Späker|Mo-Fr 06:30-18:00; Sa 06:30-14:00; Su 07:30-17:00
+B|51.90444|6.78509|Becker|
+B|51.96871|6.72226|Bakkerij Vaags|
+B|51.97150|6.71947|Bakker Bart|
+B|51.97153|6.71958|Duitse Bakkertje|
+B|51.97420|6.72014|Heyerman de Bakker|
+C|51.92485|6.65699|Rustpunt IJsboerderij 't Olde Pietepol|Apr-Nov 09:00-21:00
+C|51.92520|6.60274|Karpermeer|Tu-Fr 11:00-02:00; Sa-Su 11:00-02:00
+C|51.92548|6.70487|Rustpunt Weideterras Kótters|
+C|51.92716|6.69597|Boerenijs|
+C|51.93091|6.61412|Rustpunt Zuivelboerderij Wikkerink|
+C|51.93347|6.69730|Le Garage 't Ros|Apr-Oct 10:00-17:00
+C|51.93578|6.78980|Rustpunt Schaapskudde en Belevenishof Achterhoek|
+C|51.94030|6.68391|Rustpunt koffie&theetuin het Bloemenkabinet|Th-Mo 10:00-17:00
+C|51.94058|6.61706|Buitenplaats Welgemoed|
+C|51.94322|6.61661|Museumcafé De Zwaan|
+C|51.94665|6.72829|Brouwershuusken handwerkcafé|Th 13:30-16:00
+C|51.94907|6.69115|Camping Vreehorst|
+C|51.95167|6.74382|Rustpunt Landgoed De Zonnebloem|
+C|51.95309|6.78824|Keltisch Koffiehuis|
+C|51.95482|6.65350|Theetuin De Wacht|Apr-Nov Tu-Su 10:00-18:00
+C|51.96772|6.71566|Merlijn 2.0|
+C|51.97025|6.72099|Hesselink koffie|Mo 13:00-18:00; Tu-Fr 09:30-18:00; Sa 09:30-17:00
+C|51.97129|6.71980|Bijzonder gewoon|
+C|51.97185|6.72385|Villa Mondriaan|
+C|51.97220|6.72116|Il Caffè|
+C|51.97224|6.72001|Gelateria Talamini|Tu-Su 12:00-20:00; Sa 11:00-20:00
+C|51.97232|6.72008|IJssalon Roberto|
+C|51.97247|6.72002|Gusto espressobar|
+C|51.97354|6.72001|De Koets|
+C|51.97669|6.68505|Gastgalerij Ankomm'n|
+C|51.97693|6.76279|Rustpunt Terras zonder Naam|
+C|51.97854|6.67125|Rustpunt Terras Krosenbrink|
+C|51.98568|6.74744|Rustpunt Boerderij terras Good Gaon|
+C|51.98916|6.77045|Rustpunt Wijngaard Hesselink|
+C|51.99408|6.77312|Boerderij te Winkel ijs Clara Bella|Mo-Su 07:00-23:00
+F|51.90596|6.77834||
+F|51.90675|6.78049|Alter Friedhof Burlo|
+F|51.90697|6.78189||
+F|51.94099|6.61937|Joodse Begraafplaats|
+F|51.94631|6.61275||
+F|51.94653|6.61327||
+F|51.96723|6.70207|Joodse Begraafplaats|
+F|51.96850|6.71731|Joodse Begraafplaats|
+F|51.97257|6.71176|Rooms Katholieke Begraafplaats|
+F|51.97428|6.72315|Oude Begraafplaats Winterswijk|
+F|51.98047|6.72700|Algemene begraafplaats Winterswijk|
+F|51.98556|6.60859||
+M|51.90443|6.78519|K+K|Mo-Sa 08:00-21:00
+M|51.94140|6.62441|SPAR Wubbels|Mo-Fr 08:00-20:00; Sa-Su 08:00-18:00
+M|51.95994|6.73340|Moto Minimarkt|
+M|51.96039|6.73407|AVIA Winterswijk Kottenseweg|
+M|51.96385|6.71126|AVIA Winterswijk Koningsweg|
+M|51.96795|6.71857|Albert Heijn|Mo-Sa 08:00-21:00; Su 10:00-20:00
+M|51.96839|6.72159|PLUS Bruggers|Mo-Fr 08:00-22:00; Sa 08:00-20:00
+M|51.96894|6.71116|Lidl|Mo-Sa 08:00-21:00; Su 10:00-20:00
+M|51.97029|6.71839|Ekoplaza|
+M|51.97121|6.71207|Nettorama|Mo,Tu,We,Sa 08:00-20:00; Th,Fr 08:00-21:00; Su 10:00-19:00
+M|51.97124|6.71125|ALDI|Mo-Sa 08:00-20:00; Su 10:00-17:00
+M|51.97136|6.70600|Jumbo|Mo-Sa 08:00-21:00; Su 10:00-20:00
+M|51.97980|6.71747|PLUS Bruggers|Mo-Fr 08:30-20:00; Sa 08:30-18:00; Su 16:00-19:00
+T|51.92174|6.71930||
+T|51.92205|6.71968||
+T|51.93348|6.69722||
+T|51.93871|6.79094||00:00-24:00
+T|51.94877|6.64422||
+T|51.96724|6.72281||We 11:00-17:00; Th 13:30-17:00; Fr 09:00-20:00; Sa 09:00-17:00
+T|51.96844|6.72162||Mo-Fr 08:00-21:00; Sa 08:00-20:00
+T|51.96874|6.71545||Mo 09:00-19:00; Tu-Sa 09:00-17:00
+T|51.97024|6.72095||Mo 13:00-18:00; Tu-Fr 09:30-18:00; Sa 09:30-17:00
+T|51.97057|6.71409||Mo 11:00-18:00; Tu-Th 09:00-18:00; Fr 09:00-21:00; Sa 09:00-17:00
+T|51.97058|6.71668||Tu-Th 11:00-18:00; Fr 11:00-20:00; Sa 10:00-17:00
+T|51.97101|6.71908||Mo-Sa 09:00-18:00; Fr 09:00-21:00
+T|51.97126|6.70615||Mo-Fr 08:00-21:00; Sa 08:00-20:00
+T|51.97129|6.71982||Tu-Su 09:30-17:00; Fr,Sa 09:30-18:00
+T|51.97170|6.72358||Tu-Su 11:00-17:00
+T|51.97215|6.72216||Tu-Fr 10:00-17:30; Sa 10:00-17:00
+T|51.97247|6.72092||Tu-Th 11:00-23:00; Fr 00:00-02:00,11:00-02:00; Sa 11:00-00:00; Su 12:00-23:00
+T|51.97253|6.71814||Mo-Sa 10:00-16:00
+T|51.97327|6.79916||
+T|51.97432|6.70367||10:00-23:00
+T|51.97841|6.70178||00:00-24:00
+T|51.97849|6.67137||
+T|51.99649|6.72108||10:00-21:00
+W|51.96816|6.71507||
+W|51.97109|6.71807||
+W|51.97240|6.71810||
+W|51.97442|6.73453||

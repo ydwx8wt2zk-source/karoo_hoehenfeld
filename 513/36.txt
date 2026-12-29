@@ -1,0 +1,181 @@
+B|51.30098|7.34444|Büsch|Mo-Sa 07:00-20:00; Su,PH 07:00-12:00
+B|51.30239|7.21635|Evertzberg|Mo-Fr 06:00-18:00; Sa 06:00-15:00; Su 07:00-13:00
+B|51.30701|7.25747|Bäckerei - Cafe Dahlmann|
+B|51.30805|7.38644|Bäckerei An der Linde|Mo-Fr 05:30-17:00; Sa 07:00-13:00; Su off
+B|51.31819|7.33441|Steinbrink|
+B|51.31964|7.33968|Stadtbäckerei Kamp|Mo-Fr 07:00-17:30; Sa 07:00-14:00
+B|51.32088|7.26062|Borggräfe Drive-In|Mo-Fr 06:00-14:00, Sa 06:00-12:00, Su 08:00-11:00; PH off
+B|51.32259|7.34671|Steinbrink|
+B|51.33011|7.33605|Büsch|
+B|51.33113|7.28244|Koop|
+B|51.33306|7.27634|Borggräfe|Mo-Fr 07:00-18:30; Sa 07:00-17:00; Su 08:00-16:30; PH off
+B|51.33376|7.27860|Homann|Mo-Fr 05:30-13:00; PH,Sa,Su off
+B|51.33593|7.28478|Malzers|Mo-Sa 06:00-21:00;Su 07:30-15:00; PH off
+B|51.33960|7.39522|Bäckerei Borggräfe|Mo-Fr 05:00-18:00; Sa 06:00-18:00; Su,PH 07:30-16:30
+B|51.35087|7.33314||
+B|51.35111|7.33311|Helmut Koop|
+B|51.36016|7.37384|Borggräfe|Mo-Sa 07:00-20:00; PH off
+B|51.36261|7.24680|Bäckerei Löscher|Mo-Sa 07:00-21:00; Su,PH 07:00-11:30
+B|51.36384|7.24400|Borggräfe|Mo-Fr 07:00-20:00; PH closed
+B|51.36394|7.24619|Konditorei Heier|
+B|51.36654|7.24772|Backstube Malzers|
+B|51.36799|7.24859|Krauer|Mo-Fr 09:00-13:00,15:00-18:00; Sa,We 09:00-13:00
+B|51.36804|7.25120|Heier's Mühle|
+B|51.37076|7.38502|Vollkornbäckerei Niemand|
+B|51.37488|7.37077||Mo-Fr 05:00-18:30; Sa 06:00-17:00; Su 07:00-17:00
+B|51.37491|7.37069|Bäckerei Borggräfe GmbH|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 08:30-16:00
+B|51.38293|7.39343|Bäckerei Homann|
+B|51.38820|7.39694|Stadtbäckerei Kamp|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-11:00
+B|51.39459|7.21702|Bäckerei Büsch|Mo-Sa 07:00-20:00 // "Rosenmontag 07:00-13:00"; Su off
+B|51.39656|7.25837|Löscher|Mo-Fr 06:00-20:00; Sa 06:00-20:00; Su 07:00-11:30
+B|51.39843|7.34936|Bäckerei Heier|
+C|51.30203|7.34480|Konditorei & Confiserie Kartenberg|
+C|51.30644|7.38766|Del Longo Eissalon|Mar-Oct: Mo-Su 13:00-21:00
+C|51.30811|7.38609|Bea‘s Café|Sa-Tu 09:00-12:00, 15:00-18:00
+C|51.30921|7.38537|Eiscafe Muh-to-go|
+C|51.30983|7.38674|Das Siebte Zimmer|We-Su 15:00-24:00
+C|51.31510|7.25166|Café Pusteblume|Mo-Fr 09:00-17:30; Sa 09:00-17:00; Su 11:00-15:30
+C|51.31749|7.33265|Cafe Bistro Royal|
+C|51.31771|7.33218|Kuhbar Eiscafe|
+C|51.31787|7.33294|VHS Cafe|
+C|51.31823|7.33437|Bäckerei Steinbrink|
+C|51.31878|7.33629|Eiscafe Fontanella|
+C|51.31917|7.33816|LaVIE|Mo-Th 06:00-22:00, Fr-Sa 06:00-23:00, Su 06:00-22:00
+C|51.31938|7.34031|Eiscafe Concetta|
+C|51.31955|7.33835|Das kleine Kaffeehaus|Mo off; Tu-Fr 09:00-18:00; Sa 09:00-14:00; Su,PH off
+C|51.32333|7.32626||
+C|51.32892|7.26611|Löhken|
+C|51.33068|7.28543|Teatro Ristorante & Eiscafe|
+C|51.33343|7.27649|Eis-Bar Haßlinghausen|Feb-Apr,Sep-Nov: Mo-Su 12:00-19:00; Jun-Aug: Mo-Su 12:00-20:00; Dec-Jan off
+C|51.33792|7.38967|Iris Kantine|
+C|51.34440|7.28914|Dampf Bahn-Club Sprockhövel e. V.|Apr-Sep: Su[3] 11:00-17:00
+C|51.34474|7.24592|Mary’s Hütte|We-Su 11:30-18:30
+C|51.35460|7.28843|Konditorei Cafe Stolte|Tu-Sa 06:00-18:00; Su 13:00-18:00
+C|51.35754|7.32690|Café Kännchen|May 01-Sep 30 Fr 14:00-18:00, Sa 12:00-18:00, Su,PH 11:00-18:00
+C|51.36088|7.37608|Bonjour|Mo-Fr 06:00-22:00; Sa 07:00-22:00; Su,PH 08:00-22:00
+C|51.36585|7.24730|Eiscafé Civetta|Mo-Su 10:00-20:00
+C|51.36806|7.24831|Krokant|Mo off; Tu-Fr 09:00-18:00; Sa 09:00-14:00; Su 14:00-18:00
+C|51.36809|7.25104|Heiers Mühle|
+C|51.36907|7.37704|Cafe Mittendrin|
+C|51.36980|7.24956|Café Piccolino|Mo,Tu 09:30-18:30; We 09:00-13:00; Th, Fr 09:00-18:30; Sa off; Su, PH 11:00-18:30
+C|51.36993|7.24916|Metamorphose Café|Mo-Fr 09:00-20:00, Sa 09:00-18:00, Su 10:00-18:00
+C|51.37096|7.38470|Werkstatt Cafè am Dorfplatz|We-Su 08:30-12:00,14:00-17:00
+C|51.37131|7.37000||Mo-Fr 06:00-22:00; Sa 07:00-22:00; PH,Su 08:00-22:00
+C|51.38260|7.39390|Brunnencafe|
+C|51.38637|7.38849|1898|We 09:00-13:00; PH off
+C|51.38693|7.38626|Eiscafé Mandoliti|Mo-Fr 07:00-22:00; Sa 07:00-21:00; Su 10:00-21:00
+C|51.38710|7.38654|Stadtbäckerei Kamp|Mo-Sa 07:00-20:00; PH off
+C|51.38836|7.39898|Eiscafe Dolomiti|Su-Fr 10:00-18:00
+C|51.38923|7.39130|Café Heiner|Apr-Sep: Tu-Fr 09:00-19:00; Sa,Su 10:00-19:00; Oct-Mar Tu-Fr 09:00-18:00; Sa,Su 10:00-18:00
+C|51.38944|7.32228|Eggeklause|Mar-Oct: Su, PH 12:00-17:00
+C|51.39426|7.29696|Zum Biermann|
+F|51.30800|7.39080||
+F|51.31261|7.29152||
+F|51.31385|7.20811||
+F|51.31438|7.33429|Friedhof Lindengraben|
+F|51.31614|7.32925|Friedhof an der Erlöserkirche|
+F|51.32486|7.36051|Waldfriedhof Gevelsberg|
+F|51.33517|7.36467|Städtischer Friedhof|
+F|51.33546|7.28658|Katholischer Friedhof Haßlinghausen|
+F|51.33698|7.37924|Erbbegräbnis|
+F|51.33791|7.27902|Evangelischer Friedhof Haßlinghausen|
+F|51.34108|7.35765|Alter Berger Friedhof|
+F|51.34630|7.26685|Tierfriedhof Wolkenreise|
+F|51.34829|7.33215||
+F|51.36019|7.22449|Friedhof am Hackstück|
+F|51.36460|7.25040|Kommunalfriedhof|
+F|51.36462|7.24999|Kommunal Friedhof|
+F|51.36926|7.38002||
+F|51.36939|7.38047|Friedhof Volmarstein|
+F|51.36992|7.24606|ev. Friedhof|
+F|51.37019|7.24616|Evangelischer Friedhof Sprockhövel|
+F|51.37040|7.37069||
+F|51.37045|7.20921||
+F|51.37054|7.37690|Waldfriedhof|
+F|51.37210|7.21717||
+F|51.39085|7.38781|Park der Ruhe|Apr-Sep: Mo-Su 08:00-20:00; Oct-Mar: Mo-Su 08:00-17:00
+F|51.39504|7.22087||
+F|51.39860|7.25486|Friedhof Buchholz|
+F|51.39870|7.29407|Evangelischer Friedhof|
+M|51.30101|7.34466|Edeka Schlöder|Mo-Sa 07:00-20:00; Su,PH off
+M|51.30110|7.32342|Mini Mix|Mo-Fr 08:30-18:30
+M|51.30216|7.21505|HEM Shop|Mo-Fr 06:00-22:00; Sa 07:00-22:00; PH,Su 08:00-22:00
+M|51.30238|7.21625|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.30273|7.37776|REWE|Mo-Sa 08:00-22:00
+M|51.30351|7.25221|JET Shop|
+M|51.30641|7.39020|Aldi|Mo-Sa 07:00-20:00
+M|51.31541|7.24991|Oil!|
+M|51.31712|7.32435|Lidl|Mo-Sa 07:00-21:00
+M|51.31797|7.32844|Aldi|Mo-Sa 07:00-21:00
+M|51.31886|7.33649|Gevelsberger Markthalle|
+M|51.32074|7.33888|Kaufland|Mo-Sa 07:00-22:00
+M|51.32512|7.35317|Lietmann Mineralöle|Mo-Fr 05:00 - 23:00
+M|51.32573|7.35326|Denns BioMarkt|Mo-Fr 08:00-19:30; Sa 07:30-19:30; PH off
+M|51.32835|7.36686|REWE Ihr kaufpark|Mo-Sa 07:00-22:00
+M|51.32852|7.36762|Aldi Nord|Mo-Sa 07:00-21:00
+M|51.32929|7.36629|Naturgut|Mo-Fr 06:00-18:30; Sa 06:00-14:00; Su 07:30-17:00
+M|51.33009|7.26794||
+M|51.33013|7.33644|EDEKA|Mo-Sa 07:00-21:00
+M|51.33529|7.38319|Polnische Spezialitäten Lukullus|Mo-Fr 09:00-19:00; Sa 09:00-16:00; PH,Su off
+M|51.33553|7.38269|Lidl|Mo-Sa 07:00-20:00; Su,PH off
+M|51.33573|7.28461|Aldi|Mo-Sa 07:00-21:00; Su,PH off
+M|51.33593|7.28490|REWE Lenk Haßlinghausen|Mo-Sa 07:00-21:00; Su,PH off
+M|51.33744|7.28515|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su, PH off
+M|51.33772|7.38684|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|51.34027|7.28996|REWE to go|Mo-Th 05:00 - 22:00; Fr 05:00 - 23:00; Sa 06:00 - 23:00; Su 06:00 - 22:00
+M|51.34027|7.39483|ALDI Nord|Mo-Sa 07:00-21:00; Su,PH off
+M|51.34031|7.39518|REWE|Mo-Sa 07:00-22:00
+M|51.34083|7.39935|Penny An der Ennepe|Mo-Sa 07:00-22:00
+M|51.35958|7.37586|Aldi|Mo-Sa 07:00-21:00; PH off
+M|51.36253|7.24712|REWE|Mo-Sa 07:00-21:00; Su,PH off
+M|51.36407|7.24389|Lidl|Mo-Sa 07:00-20:00
+M|51.36488|7.24468|Alter Bahnhof, Getränkemarkt|
+M|51.36562|7.24396|ALDI Nord|Mo-Sa 08:00-20:00; Su,PH off
+M|51.36605|7.24448|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|51.36778|7.25309|PENNY|Mo-Sa 08:00-20:00;Su,PH off
+M|51.37114|7.38470|CAP-Markt|Mo-Fr 07:00-18:00; Sa 07:00-14:00
+M|51.37430|7.37019|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|51.38058|7.39173|Aldi|Mo-Sa 07:00-20:00; PH off
+M|51.38745|7.38614|Kaufland|Mo-Sa 07:00-22:00; PH off
+M|51.38827|7.39731|Daily - täglich frisch|Mo,Tu,Th,Fr 08:00-13:00,15:00-18:30; We,Sa 08:00-13:00; Su,PH off
+M|51.38917|7.38402|Lidl|Mo-Sa 08:00-21:00; PH off
+M|51.39453|7.21750|Edeka Zwiehoff|Mo-Fr 07:00-19:00; Sa 07:00-18:00; Su,PH off
+M|51.39473|7.21586|Lidl|Mo-Sa 08:00-21:00;Su,PH off
+M|51.39654|7.35180|Total Tankstelle|
+M|51.39661|7.25872|REWE|Mo-Fr 07:00-20:00; PH off
+M|51.39992|7.34712|Penny|Mo-Sa 07:00-22:00; PH off
+M|51.39994|7.34763|Iss Was!|Mo-Fr 10:00-19:00; Sa 10:00-15:00; Su, PH off
+T|51.30031|7.35553||
+T|51.30107|7.34464||
+T|51.30803|7.38802||
+T|51.30828|7.25274||
+T|51.31579|7.27078||
+T|51.31596|7.26806||
+T|51.31601|7.23205||
+T|51.32041|7.34008||
+T|51.32431|7.33995||
+T|51.32713|7.30961||
+T|51.32845|7.31607||
+T|51.33601|7.36254||
+T|51.34006|7.26992||
+T|51.34975|7.27551||
+T|51.36491|7.24453||
+T|51.36886|7.37716||
+T|51.38379|7.39308|WC im Stadtsaal|"nur bei Veranstaltungen"
+T|51.38422|7.39890||
+T|51.38476|7.39506|WC im Bürgerhaus|"bei Veranstaltungen"
+T|51.38485|7.38928|WC im Kulturzentrum|"bei Veranstaltungen"
+T|51.38518|7.37526||Tu-We 07:00-21:00; Th 07:00-18:00; Fr 07:00-21:00; Sa 08:00-14:00; Su 08:00-13:00
+T|51.38555|7.37556||
+T|51.38601|7.38707|WC im Veranstaltungszentrum der Stadtsparkasse|"bei Veranstaltungen"
+T|51.38664|7.38601||closed
+T|51.38689|7.39621|WC im Bauamt Wetter|closed
+T|51.38695|7.39876|WC im Rathaus|Mo 08:00-12:00,14:00-16:00; Tu-We 08:00-12:00; Th 08:00-12:00,14:00-17:00; Fr 08:00-12:00; PH off
+T|51.38739|7.38671||Mo-Sa 06:30-22:30; PH off
+T|51.38909|7.39292||closed
+T|51.38996|7.38936||Apr-Sep Mo-Su 08:00-20:00; Oct-Mar Mo-Su 08:00-17:00
+T|51.39018|7.38225|Shell Tankstelle|
+T|51.39409|7.39418||
+T|51.39518|7.39582||
+W|51.30820|7.38631||
+W|51.38920|7.39985||

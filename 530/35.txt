@@ -1,0 +1,36 @@
+B|53.02562|7.11300|Bakkerij Frans|
+B|53.03730|7.04296|Echte Bakker John Meinds|Tu-Fr 08:00-18:00; Sa 07:00-16:00
+C|53.00139|7.16899|Jes Theetuin|
+C|53.00664|7.19244|d'Oude Waght|Mo-Su 11:00-17:00
+C|53.02441|7.13857|Rustpunt de T-tuin|
+C|53.02471|7.01128|Rustpunt Boerderij Migchels|
+C|53.03911|7.07560|Rustpunt Voedselbos ter Wupping|
+C|53.04305|7.13317|Rustpunt Spetsehoeve|
+C|53.05399|7.08787|Rustpunt het Veerenhuis|
+C|53.06628|7.08909|Kopje genieten|We-Su 10:00-17:00
+C|53.06810|7.11265|Stee en Stoetje|
+C|53.07680|7.07777|Poffert & Zo|
+C|53.08593|7.08220||
+C|53.09882|7.02926|Rustpunt Camping Zomersbuiten|
+F|53.00760|7.18827||
+F|53.01341|7.18380|Joodse Begraafplaats|
+F|53.02567|7.12030||
+F|53.02656|7.15838|Joodse Begraafplaats|
+F|53.03035|7.04459||
+F|53.03693|7.09920|Begraafplaats Veelerkerkhof|
+F|53.04226|7.04466|Begraafplaats Onstwedde|
+F|53.04838|7.00531||
+F|53.05656|7.12019||
+F|53.07063|7.07494||
+F|53.07565|7.12345|Begraafplaats|
+M|53.02588|7.10713|Jumbo|Mo,Tu,We,Th,Fr 08:00-20:00; Sa 08:00-18:00; Su 13:00-17:00
+M|53.02683|7.11119|ALDI|Mo,Tu,We,Th,Fr,Sa 08:00-20:00; Su 12:00-18:00
+M|53.03569|7.04305|Poiesz|Mo-Sa 08:00-20:00; Su Off
+M|53.07784|7.18694|Tony's Coffee & More|Mo-Fr 07:00-20:00; Sa-Su 08:00-20:00
+M|53.08592|7.08256||08:00-17:00
+T|53.01010|7.18021||
+T|53.08387|7.08363||
+T|53.08873|7.08583||
+W|53.00923|7.18476||
+W|53.00964|7.18513||
+W|53.02779|7.10844|Watertappunt OV Hub Vlagtwedde|

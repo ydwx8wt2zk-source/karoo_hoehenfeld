@@ -1,0 +1,98 @@
+B|52.40144|7.06628|Wintering Biener Landbäckerei|Mo-Fr 06:00-19:00; Sa 06:00-17:00; Su 07:00-11:00
+B|52.41058|7.07726|Yaman|Mo-Fr 05:30-16:00; Sa 06:00-13:00; Su 08:00-12:00
+B|52.41563|7.06859|Lohner Landbäcker|Mo-Sa 07:00-19:00; Su,PH off
+B|52.41648|7.07180|Heuser|Mo-Fr 06:00-12:30,14:30-18:00; Sa 06:00-12:30; Su 09:00-11:00; PH off
+B|52.42267|7.07604|Sundag|Mo-Fr 07:00-18:00; Sa 07:00-18:00
+B|52.42494|7.04842|Heiko's Backstube|
+B|52.42691|7.03736|Lohner Landbäcker|Mo-Sa 07:00-19:00; PH off
+B|52.42771|7.06178|Lohner Landbäcker|Mo-Fr 07:00-20:00; Sa 07:00-19:00; Su 08:00-12:00
+B|52.42801|7.04653|Althoff|
+B|52.43060|7.06369|Arends|
+B|52.43087|7.05761|Wintering Biener Landbäckerei|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-11:00
+B|52.43120|7.06948|Lohner Landbäcker|Mo-Sa 07:00-19:00; PH off
+B|52.43347|7.06880|Sundag|
+B|52.43449|7.07014|Wintering Biener Landbäckerei|Mo-Fr 07:00-18:00; Sa-Su 07:00-17:00
+B|52.43586|7.07081|sundag|Mo-Sa 08:00-17:00; Su off
+B|52.43868|7.06558|MussWessels|
+B|52.43987|7.07853|Biener Landbäckerei Wintering|Mo-Fr 06:30-19:00; Sa 06:30-17:00; PH off
+B|52.44038|7.08914|Lohner Landbäcker|Mo-Sa 07:00-19:00; PH off
+B|52.44391|7.07085|Biener Landbäckerei Wintering|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su 07:00-11:00
+B|52.44437|7.05999|Sundag|
+B|52.44819|7.07452|Wintering Biener Landbäckerei|Mo-Fr 06:00-18:00; Sa06:00-17:00; Su06:00-11:00
+B|52.45719|7.06337|Backbar|Mo-Sa 06:00-19:00; Su 08:00-11:00
+B|52.47206|7.00723|arends Backbar|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 08:00-17:00
+C|52.41097|7.02570|Rustpunt Erve Wezenberg|
+C|52.41415|7.06937|EisGenuss|
+C|52.42723|7.08946|De MalleJan|
+C|52.43382|7.07150|Dolce Vita|Tu-Sa 10:30-19:30; Su 11:00-19:30; Mo off
+C|52.43408|7.06959|Cafe Extrablatt|Mo-Sa 09:00-24:00; Su,PH 09:30-24:00
+C|52.43450|7.10259|Wintering Biener Landbäckerei|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 06:00-17:00
+C|52.43497|7.07039|Lohner Landbäcker|Mo-Fr 08:00-18:00; Sa 08:00-17:00; Su,PH off
+C|52.43573|7.07205|Sapalotti Kaffeebar|
+C|52.43605|7.06719|Zeitlos im Park|
+C|52.43606|7.06126|Milchbar|
+C|52.43653|7.07020|Amore Mio|Mo-Su 11:00-19:00
+C|52.43664|7.07049|Pinocchio|
+C|52.43665|7.07152|Bon Café|
+C|52.43747|7.07012|Eiscafe Dolomiti|
+C|52.43806|7.06809|Eiscafe da Gino|
+C|52.43821|7.07146|Nordhörnchen|
+C|52.43846|7.06563|CaPhe Tasty Tea|
+C|52.43914|7.06730|HARU TEA|
+C|52.43990|7.06292|Samocca|
+C|52.44400|7.06288|Lohner Landbäcker|Mo-Fr 07:00-18:00; Sa 07:00-16:00; PH off
+C|52.44807|7.05989|EisGenuss|Mo-Su 13:00-20:00
+C|52.45000|7.05788|Bäckerei Sundag|
+C|52.45431|7.03859|Cafe am Kloster|
+C|52.46402|7.15996|Lohner Landbäcker|Mo-Fr 05:30-18:00;Sa 05:30-17:00;Su 07:30-17:00
+C|52.48079|7.01035|Strötkers Hofcafe|
+F|52.41429|7.05852||
+F|52.41473|7.05892||
+F|52.41498|7.05820||
+F|52.41547|7.05519||
+F|52.41582|7.05492|Südfriedhof|
+F|52.42217|7.08129|Jüdischer Friedhof|
+F|52.43872|7.08113|Neuer Friedhof Heseper Weg|
+F|52.44000|7.06833|Alter Friedhof|
+F|52.44182|7.07019|Nordfriedhof|
+F|52.45694|7.16519|Friedhof Klausheide|
+M|52.40114|7.06630|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.40133|7.03366|Avia Denekamp|
+M|52.40250|7.03392|Tensundern Supermarkt BV|Mo-Su 08:00-21:00
+M|52.40455|7.04843|Hofladen "Vinckehof"|
+M|52.41177|7.06831|Rezek Markt|Mo-Sa 09:00-20:00; Su,PH off
+M|52.41227|7.11931|Hüsemann (Naturland)|Tu 08:00-13:00,15:30-18:30; Fr 08:00-13:00,15:30-18:30
+M|52.41411|7.04530|Lidl|Mo-Sa 08:00-20:00; Su off
+M|52.41519|7.07760|Aldi|
+M|52.41570|7.06883|K+K|Mo-Sa 07:00-21:00; Su,PH off
+M|52.41980|7.08120|Lidl|
+M|52.42259|7.06866|Aldi|Mo-Sa 07:00-20:00
+M|52.42274|7.07483|Kaufland|Mo-Sa 07:00-22:00
+M|52.42295|7.06766|K+K|Mo-Sa 07:00-21:00; Su,PH off
+M|52.42659|7.03535|Eiskönig|Sa 09:00-14:00; Mo-Fr 09:00-18:00
+M|52.42719|7.03743|K+K|Mo-Sa 08:00-21:00; PH off
+M|52.42742|7.06154|REWE|Mo-Sa 06:00-22:00; PH off
+M|52.42852|7.06332|Aldi|Mo-Sa 07:00-21:00; PH off
+M|52.43112|7.05853|K+K|
+M|52.43113|7.06949|K+K|Mo-Sa 07:00-22:00; Su,PH off
+M|52.43383|7.06892|Weltladen|
+M|52.43555|7.07089|Reformhaus Kruse|Mo-Fr 09:00-18:00; Sa 09:00-16:00; PH off
+M|52.43855|7.06624|Kaufland|Mo-Sa 07:00-22:00; Su off
+M|52.43994|7.07885|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|52.44045|7.08936|K+K|Mo-Sa 08:00-22:00; PH off
+M|52.44105|7.06466|Kara Markt|
+M|52.44187|7.08332|Aldi|Mo-Fr 08:00-21:00; Sa 08:00-21:00
+M|52.44270|7.08191|Lidl|Mo-Sa 07:00-21:00; PH off
+M|52.44404|7.06049|ALDI Nord|
+M|52.44409|7.06314|K+K|Mo-Sa 07:00-24:00
+M|52.44458|7.05988|REWE|
+M|52.44816|7.07476|K+K|
+M|52.45703|7.06356|Klaas & Kock|Mo-Sa 07:00-22:00; Su,PH off
+T|52.42435|7.08357||
+T|52.42471|7.08253||
+T|52.42722|7.08969||
+T|52.42758|7.09240||
+T|52.42808|7.08914||
+T|52.43875|7.06572||
+W|52.43662|7.08194||
+W|52.43767|7.07077||

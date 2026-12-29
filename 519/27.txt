@@ -1,0 +1,79 @@
+B|51.90914|5.56752|Ad Bos, De Echte Bakker|Mo-Fr 08:00-17:30; Sa 08:00-16:00
+B|51.93345|5.57380|Brood- en banketbakkerij Huibers|Mo-Fr 08:00-18:00; Sa 08:00-16:00; Su off
+B|51.94405|5.51795|Het Suikertuintje van de Betuwe|
+B|51.95764|5.56519|Robert van Woerekom|Mo-Fr 08:30-18:00; Sa 08:30-17:00
+B|51.95788|5.56650|Brasserie Bakkerij Van Toor|Tu-Sa 08:30-17:30
+B|51.95832|5.56742|De Jong|
+B|51.96207|5.42630|Bakkerij Het Suikertuintje van de Betuwe|
+B|51.96891|5.45512|De Echte Bakker|
+B|51.97080|5.59140|Brood- en banketbakkerij Huibers|Mo-Fr 08:00-17:30; Sa 07:00-16:00; Su off
+B|51.98492|5.49586|Imminkhuizen|
+B|51.98513|5.49605|Ad Bos, De Echte Bakker|Mo 08:00-15:00; Tu-Sa 08:00-16:00
+B|51.99943|5.45477|Wim Aalbertsen Brood & Banket|
+C|51.94031|5.50098|Appelcafé Gruun|
+C|51.94705|5.51926|Eetcafé Het Wapen van Lienden|
+C|51.94928|5.51805|Torenzicht|
+C|51.94976|5.51883|Theetuin 1890|Mo-Tu,Fr-Sa 09:00-17:00; Su 11:00-17:00
+C|51.95026|5.45041|Het Zwarte Paard|
+C|51.95780|5.56521|Martino IJs|Mar,Apr,Sep,Oct 12:00-21:00; May-Aug 12:00-22:00
+C|51.95865|5.59012|Karlu Karlu Corner|
+C|51.95887|5.59178|Poffertjeskraam|
+C|51.95998|5.59120|Kioksi Karpatica|
+C|51.96590|5.42695|De molen van Maurik|Mar-Oct: Th-Su 10:00-17:00, PH 10:00-17:00
+C|51.96932|5.42911|Theetuin aan de Limes|
+C|51.97782|5.59379|Rustpunt PlukgeRust|
+C|51.98498|5.57477|Rustpunt Boerderijwinkel Boer de Bij|
+C|51.99718|5.45886|Kasteelwinkel Annebetje|
+F|51.90556|5.53223|Oude Kerkelijke Begraafplaats|
+F|51.90676|5.40499||
+F|51.90865|5.49906||
+F|51.90902|5.57032||
+F|51.91005|5.53584||
+F|51.91391|5.57800||
+F|51.93174|5.57157||
+F|51.93552|5.59907|Begraafplaats Markstraat|
+F|51.94592|5.52227|Oude Algemene Begraafplaats|
+F|51.94838|5.49301||
+F|51.95211|5.51977|Nieuwe Algemene Begraafplaats|
+F|51.95606|5.47841||
+F|51.96023|5.41897||
+F|51.96165|5.57429|Begraafplaats Rhenen-Stad|
+F|51.96247|5.42706||
+F|51.96265|5.43052||
+F|51.96298|5.46157||
+F|51.96317|5.46266||
+F|51.96352|5.46350||
+F|51.96607|5.57213|Joodse Begraafplaats|
+F|51.97755|5.54088|Begraafplaats de Larikshof|
+F|51.98477|5.49793|Oorlogsgraven van het Gemenebest|
+F|51.99576|5.45694|Dierenbegraafplaats|
+F|51.99900|5.46783|Oude Algemene Begraafplaats|
+M|51.90630|5.56566|ALDI|Mo-Sa 08:00-20:00
+M|51.90642|5.56459|Boon's Markt|Mo-Sa 08:00-20:00
+M|51.90981|5.45259||Mo-Fr 06:00-20:00; Sa 07:00-16:00; Su off
+M|51.93378|5.57437|Novuniek|Mo 13:30-17:30; Tu-Fr 09:00-17:30; Sa 09:00-17:00; Su closed
+M|51.93506|5.57403|PLUS|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00; Su off
+M|51.94017|5.51617||
+M|51.94324|5.51899|ALDI|
+M|51.94447|5.51885|Jumbo|
+M|51.95785|5.56882|Albert Heijn|Mo-Sa 08:00-22:00; Su 12:00-17:00
+M|51.95815|5.56726|Al Ousra|
+M|51.95824|5.56809|Jumbo Mostert|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00
+M|51.96255|5.42004|Jumbo|
+M|51.97034|5.45348|Boon's Markt|Mo-Sa 08:00-20:00; Su off
+M|51.97328|5.58140|PLUS Pieter Duijzer|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|51.97637|5.42984|SPAR enjoy|
+M|51.98515|5.49632|Albert Heijn|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00
+T|51.93889|5.59917||
+T|51.95623|5.59083||
+T|51.99266|5.55192||
+W|51.94138|5.50021||
+W|51.94684|5.51913||
+W|51.95443|5.57752||
+W|51.95743|5.58858||
+W|51.95772|5.57834||
+W|51.95776|5.56586||
+W|51.95880|5.42552||
+W|51.97310|5.55614||
+W|51.99800|5.46097||
+W|51.99935|5.47657|Drinkwater|

@@ -1,0 +1,42 @@
+B|52.60169|6.39167||
+B|52.65074|6.22107|UBAK brood en banket|
+B|52.67954|6.35854|Go Fresh Bakery|
+B|52.69664|6.21908|Echte Bakker Steenbergen|
+C|52.61315|6.22609|Rustpunt Kooiker|
+C|52.61619|6.38316||24/7
+C|52.62407|6.20771|Shell Café|
+C|52.62422|6.20753|Starbucks|Mo-Fr 07:00-19:00; Sa-Su 09:00-19:00
+C|52.64038|6.36968|Rustpunt Biologische boerderij De Pieperij|
+C|52.64211|6.35565|IJs en Melktap|Mo-Su 08:30-21:00
+C|52.64662|6.20790|IJsmakers|
+C|52.64817|6.29356|Rustpunt B&B De Bostuyn|
+C|52.66062|6.29211|KroKo MultiPunt|Mo,Th 10:30-18:00; Sa 10:00-15:00; Tu,Fr off
+C|52.66066|6.29210||Mo,Th 10:30-18:00; Sa 10:00-15:00; Tu,Fr off
+C|52.68970|6.35997|Feestlocatie de Bierlanderij|
+C|52.69734|6.37489|Rustpunt Zorgboerderij Refaja|
+F|52.62100|6.37220|Begraafplaats Oud Avereest|
+F|52.64411|6.20799||
+F|52.66400|6.28582|Begraafplaats IJhorst|
+F|52.66718|6.28682|Begraafplaats De Wijk|
+F|52.69895|6.31029|Begraafplaats Koekange|
+M|52.60037|6.39192|Poiesz|Mo-Th 08:00-20:00; Fr-Sa 08:00-21:00; Su 10:00-18:00
+M|52.62407|6.20760|Shell Select|24/7
+M|52.63731|6.20763||Mo-Fr 07:00-21:00; Sa 08:00-21:00; Su off
+M|52.64491|6.20897|Poiesz|Mo-Sa 08:00-21:00; Tu,Su off
+M|52.64690|6.20739|Nettorama|Mo-Sa 08:00-21:00
+M|52.64732|6.20695|Verscentrum Bergerslag|
+M|52.64735|6.20024|Lidl|Mo-Sa 08:00-21:00
+M|52.64740|6.20954|ALDI|
+M|52.67223|6.28991|Shell Select|
+M|52.67339|6.28684|PLUS Dunnink|
+M|52.67950|6.35864|SPAR express|24/7
+M|52.68275|6.36998|Wild Bean Cafe|24/7
+M|52.69650|6.21871|Albert Heijn|Mo,Tu,We,Th,Fr,Sa 08:00-21:00; Su 12:00-20:00
+M|52.69783|6.32212|Gewoon Coop Compact|Mo-Sa 08:00-20:00; Su 11:00-17:00
+T|52.62413|6.20755|2theloo|
+T|52.62594|6.27154||
+T|52.66067|6.29204||Mo-Su 07:00-20:00
+T|52.66858|6.37121||
+T|52.68682|6.26859||
+W|52.66349|6.28583||
+W|52.66385|6.28594||

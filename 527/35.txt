@@ -1,0 +1,32 @@
+B|52.75586|7.03300|E: Brood & Banket|
+C|52.72208|7.04029|Rustpunt Anneke's theetuin|
+C|52.72459|7.03178|Sportlandgoed|
+C|52.75539|7.03048|Café Veenlust|
+C|52.78646|7.17174|Bauernhofcafé Ferienhof Meutstege|
+C|52.79421|7.19731|Strandcafe|10:00-22:00
+F|52.70047|7.17574|Lager X Fullen|
+F|52.70303|7.04372|RK Begraafplaats|
+F|52.70957|7.09719|Friedhof Schöninghsdorf|
+F|52.72401|7.04385||
+F|52.72449|7.18877|Kriegsgräberstätte|
+F|52.74428|7.08443||
+F|52.75498|7.03675|Begraafplaats Barger-Compascuum|
+F|52.75619|7.03678||
+F|52.77185|7.14090|Kriegsgräberanlage Wesuwe 1941-1945|
+F|52.77953|7.10945|Friedhof Fehndorf|
+F|52.79386|7.18942|Friedhof der Familie Freiherr von Velen|
+M|52.71582|7.09945|Backshop Hüsers|
+M|52.72199|7.03944|SPAR Kroeze|
+M|52.77916|7.10687|Kleiner Dorfladen|
+T|52.73377|7.00109||
+T|52.75445|7.15507||
+T|52.75533|7.03434||
+T|52.75542|7.03036||
+T|52.75590|7.02592||
+T|52.75777|7.02564||
+T|52.77843|7.11972||
+T|52.77940|7.11107||
+T|52.78808|7.16999||
+T|52.79434|7.19747||
+T|52.79713|7.17311||
+W|52.75706|7.00365||

@@ -1,0 +1,120 @@
+B|50.60686|4.22637|La Huche a Pain|
+B|50.61629|4.34049|Panier à pain|
+B|50.61655|4.32506|La Mie Gourmande|
+B|50.64625|4.36227|Les Délices de Nicolas|Tu-Sa 06:30-18:30;Su 06:30-16:00
+B|50.64897|4.26469|La Brioche d'Or|
+B|50.66568|4.34734|La Grange|We-Sa 07:00-19:00, Su 07:00-18:00
+B|50.67956|4.36710|Le Quartier|
+B|50.68155|4.26717|Les Blés d'Or|
+B|50.68164|4.29814|Fleur des Champs|
+B|50.68318|4.27335|Boulangerie L'Ardennaise|
+B|50.68319|4.37946|Maison Demaret|Mo-Fr 07:00-18:30; Sa 07:00-17:30; Su 07:00-14:00; PH 07:00-14:00
+B|50.68433|4.37197|Le panier a pain|Mo-We, Fr 07:00-18:00; Th off; Sa 07:00-17:00; Su 07:00-13:00
+B|50.68454|4.37093|Boulangerie Pâtisserie David Laurent|
+B|50.68927|4.31815|The Place To Be|
+B|50.68931|4.36836|Maison des Arts Sucrés|Tu-Fr 07:00-18:00; Sa 07:00-17:00; Su 06:30-16:00
+B|50.69038|4.20223||
+B|50.69060|4.22253|Désirs Gourmands|
+B|50.69303|4.20418|Orientale|
+B|50.69584|4.36756|Passion et Tradition|
+B|50.69734|4.20245|Boulangerie Patisserie Christine|
+C|50.64170|4.21136|L'arrosé|
+C|50.67048|4.39503|Brasserie Hougoumont|
+C|50.68374|4.37168|Caribou|
+C|50.68481|4.37093|Les Voisins|Su-Mo off; Tu 15:00-23:00; We 13:00-23:00; Th 15:00-23:00; Fr 15:00-24:00; Sa 13:00-24:00
+C|50.68840|4.20888|Vanille et Compagnie|
+C|50.69237|4.20564|Le Fado|
+C|50.69288|4.20437|Il cappuccino|
+F|50.60076|4.36837|Cimetière de Thines|Mo-Tu,Th-Su 09:00-17:00; Mar-Sep Mo-Tu,Th-Su 09:00-18:00; Oct Mo-Su 09:00-17:00
+F|50.60173|4.27496|Cimetière de Bornival|Mo-Tu,Th-Su 09:00-17:00; Mar-Sep Mo-Tu,Th-Su 09:00-18:00; Oct Mo-Su 09:00-17:00
+F|50.61058|4.21933||
+F|50.61304|4.35185|Cimetière de Baulers (ancien)|Mo-Tu,Th-Su 09:00-17:00; Mar-Sep Mo-Tu,Th-Su 09:00-18:00; Oct Mo-Su 09:00-17:00
+F|50.61712|4.35140|Cimetière de Baulers (nouveau)|Mo-Tu,Th-Su 09:00-17:00; Mar-Sep Mo-Tu,Th-Su 09:00-18:00; Oct Mo-Su 09:00-17:00
+F|50.64391|4.21123||
+F|50.64810|4.36015|Cimetière de Lillois|Mo-Su 08:00-16:00; Apr 01-Nov 15 08:00-19:00
+F|50.64890|4.25605||
+F|50.65232|4.30127|Cimetière de Haut-Ittre|
+F|50.66517|4.34330|Cimetière d'Ophain|Mo-Su 08:00-16:00; Apr 01-Nov 15 08:00-19:00
+F|50.66668|4.21184|Cimetière de Oisquercq|
+F|50.67386|4.26596||
+F|50.67972|4.30570|Cimetière de Wauthier-Braine|
+F|50.68438|4.34910|Cimetière du Foriest|Mo-Su 08:00-16:00; Apr 01-Nov 15 08:00-19:00
+F|50.68645|4.37259|Cimetière du centre de Braine-l'Alleud|Mo-Su 08:00-16:00; Apr 01-Nov 15 08:00-19:00
+F|50.69140|4.22651|Cimetière de Clabecq - Saint-Jean|
+F|50.69167|4.21289|Cimetière de Tubize - Déportation|
+F|50.69862|4.23027|Cimetière de Clabecq - Mésanges|
+M|50.60127|4.32768|Pot & Carot|
+M|50.60140|4.34544|Mini Louis Delhaize|
+M|50.60829|4.22069|Épicerie du Village|
+M|50.61007|4.33690|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.61523|4.30087|Total|24/7
+M|50.61557|4.29925|TOTAL La boutique|
+M|50.61674|4.32531|Épicerie Gustave|Mo-Fr 10:00-19:00; Sa 09:00-19:00; Su 09:00-14:00
+M|50.63550|4.25298|Chez Christian|
+M|50.63887|4.36061|Proxy Delhaize|
+M|50.64111|4.21086|The Fresh Market|
+M|50.64397|4.36597|Deli Traiteur|Mo-Su 07:30-22:00
+M|50.64665|4.26032|Bee O Village|
+M|50.64979|4.26516|Deli Traiteur Ittre|
+M|50.66195|4.38121|Pumpy Services|24/7
+M|50.66429|4.34671|Carrefour Express|Mo-Fr 07:00-20:00; Sa,Su 08:00-20:00
+M|50.66902|4.27673|Intermarché|
+M|50.67121|4.38534|Aux Délices|
+M|50.67614|4.27422|Lidl|
+M|50.67626|4.38709|Les Délices de l’Impérial|
+M|50.67886|4.38414|Intermarché|Tu-Sa 08:00-20:00; Mo-Su 08:30-19:00; PH 08:30-19:00
+M|50.68095|4.24859|AD Delhaize|Mo 12:30-19:00; Tu-Th 08:30-19:00; Fr 08:30-20:00; Sa 08:30-19:00; Su 08:30-19:00
+M|50.68158|4.26408|Colruyt|Mo-Sa 08:00-20:00; Fr 08:00-21:00
+M|50.68279|4.27217|Day & Night Shop 1440|Mo-Su 15:00-23:00
+M|50.68305|4.37927|Épicerie de Braine|Mo-Su 10:00-21:00
+M|50.68323|4.29315|Etablissements Branders|
+M|50.68342|4.37201|Aldi|Mo-Sa 08:30-19:00
+M|50.68355|4.27400|Sapori Della Basilicata|Tu-Sa 10:00-18:30
+M|50.68356|4.22806|Intermarché|
+M|50.68372|4.37011|Mini Market|
+M|50.68384|4.36972|Carrefour Market|Mo 13:00-19:30; Tu-Sa 08:00-19:30; Su 08:00-13:00
+M|50.68399|4.37504|Bioshop|Mo-Sa 08:30-19:00; Su off
+M|50.68433|4.37148|One Stop|
+M|50.68445|4.37094|Kiosk by night|
+M|50.68445|4.37440|Braine Express|Su-Th 08:00-20:00; Fr-Sa 08:00-21:00
+M|50.68475|4.37094|My Portuguese Friends|Mo-Sa 10:00-19:00; Su 10:00-13:00
+M|50.68477|4.37498|Harji Alimentation|
+M|50.68525|4.37477|D-Braine Express|
+M|50.68575|4.38084|Delitraiteur|Mo-Su 07:00-22:00
+M|50.68657|4.38546|Marché Saint-Jean|Mo-Sa 10:00-18:30; Su 10:00-13:00
+M|50.68669|4.36890|Le P'tit Maga|Tu 16:00-18:00; Th 09:30-11:30
+M|50.68701|4.37448|Spar|Mo 13:00-19:30; Tu-Sa 08:00-19:30; Su 08:00-12:00
+M|50.68768|4.37172|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00; Su off; PH off
+M|50.68873|4.20125|Delhaize Shop & Go|
+M|50.68988|4.20159|DK Shop|
+M|50.69051|4.23317|Craft Land|
+M|50.69073|4.21149|Chez Pilato Spécialités italiennes|Tu-Fr 08:00-12:30, Tu-Fr 13:30-18:00, Sa 08:00-18:00, Su 08:00-12:00
+M|50.69108|4.32285|Rio Market|
+M|50.69142|4.20375|De Stunt|
+M|50.69149|4.20778|Delhaize|Mo-Sa 08:00-20:00; Fr 08:00-21:00
+M|50.69151|4.21036|Chez Pinto|
+M|50.69219|4.20755|Carrefour Market|
+M|50.69265|4.20502|Souk El Kheir|
+M|50.69373|4.20397|Adnan shop|
+M|50.69448|4.20462|Esso|
+M|50.69453|4.36596|Colruyt|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00
+M|50.69475|4.20666|Carrefour Market|
+M|50.69636|4.36208|Le Relais Bio|
+M|50.69711|4.36362|Bio-Planet|Mo-Th,Sa 09:00-19:30; Fr 09:00-20:00
+M|50.69815|4.20446|Lidl|
+M|50.69850|4.35903|Delitraiteur|Mo-Su 07:00-22:00
+M|50.69859|4.36181|Delhaize|Mo-Sa 08:00-20:00; Su 08:30-19:30; PH 08:30-19:30
+M|50.69870|4.35719||Jan 1 off
+T|50.60121|4.33504||
+T|50.65011|4.26407||
+T|50.65184|4.23426||
+T|50.66848|4.37899||
+T|50.67038|4.39471||
+T|50.67826|4.38640|Toilette du stade Gaston Reiff|
+T|50.67904|4.38647||
+T|50.68255|4.26599||
+T|50.68474|4.37564||Mo-Fr 05:45-20:00; Sa 06:00-20:30; Su 08:00-15:15
+T|50.68577|4.37283||
+T|50.68622|4.37187||
+W|50.68102|4.27135||
+W|50.68255|4.26601||

@@ -1,0 +1,61 @@
+B|54.62331|9.97473|Bäckerei Boysen|Mo-Sa 06:30-12:00, Mo-Fr 14:30-17:00, Su 08:00-10:30
+B|54.62334|9.97444|Ohm|
+B|54.65876|9.94912|Stadtbäckerei Tange|Mo-Sa 07:00-20:00; Su off
+B|54.66059|9.93046|Stadtbäckerei Tange|Mo-Fr 06:30-13:30; Sa 06:30-12:00
+B|54.66154|9.93254|Tange|Mo-Fr 06:30-18:00; Sa 06:30-16:00; Su off
+B|54.66240|9.93115|Meesenburg|Mo-Fr 08:00-18:00; Sa 08:00-17:00; Su 09:00-17:00
+B|54.66821|9.92463|Tange|Mo-Fr 08:30-20:00, Sa 08:00-18:00
+B|54.68317|9.99115|Klosterbäckerei|Mo-Sa 06:30-15:00; Su 07:00-15:00
+C|54.62883|9.93266|Zur Schleiperle|We-Su 12:00-17:00; Mo,Tu off
+C|54.63051|9.93168|Der Arnisser|Jan-Feb: off; Mar-Dec: Th-Su 13:00-17:30
+C|54.63066|9.93186|Mormor's|Mo-We 08:00-12:00; Th-Su 08:00-16:00
+C|54.64643|9.86137|Golf-Café am Stenerberg|
+C|54.66045|9.93165|Backstübchen Brix|Mo-Su 05:30-18:00+
+C|54.66048|9.93391|Janny's Eis|
+C|54.66093|9.93252|Erna's Café|Tu-Sa 11:00-17:00; Su,Mo off
+C|54.66096|9.93326|La Gondola|"Winterpause"
+C|54.66115|9.93125|Pinocchio|Mo-Su 10:00-22:00
+C|54.66118|9.93427|Günther|Su 07:30-17:00; Mo-Fr 07:00-18:00; Sa 07:30-17:00
+C|54.66180|9.93452|Giovanni L.|
+C|54.66235|9.93061|Gelatomania|Mo-Su 09:00-18:00
+C|54.66331|9.93591|Muu|Mo-Su 10:00-18:00
+C|54.66703|9.92937|Knaack Bäckerei & Café|Mo-Sa 08:00-20:00; Su,PH off
+C|54.68248|9.99296|Der kleine Eisladen|
+C|54.68303|9.99117|Baltic Conceptstore & Café|
+C|54.68508|9.99079|Sand am Meer|Mo,Tu,Th 12:00-18:00; Fr-Su 09:00-18:00; We off
+F|54.61306|9.81947||
+F|54.62283|9.97776|Friedhof Karby|
+F|54.62815|9.92908|Friedhof Arnis|
+F|54.64667|9.85501||
+F|54.66378|9.92687||
+F|54.67036|9.84540||
+F|54.67119|9.92313|Bestattungswald Wassermühlenholz|
+M|54.62340|9.97444|Ihre Kette Wohlfahrt|Mo-Sa 06:00-12:00, Mo-Fr 15:00-18:00, Su 07:00-10:30
+M|54.63530|9.94957|Bauernmarkt|
+M|54.65279|9.93149|Mohr Versicherungsschäden|Th,Fr 09:00-18:00; Sa 09:00-14:00; PH off
+M|54.65309|9.94885|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|54.65893|9.94937|REWE Tolksdorf|Mo-Sa 07:00-21:30; PH off
+M|54.65906|9.94885|Aldi|Mo-Sa 07:00-21:00
+M|54.66110|9.93069|Nah & Frisch|Mo-Sa 07:00-19:00; Su 11:00-17:00
+M|54.66216|9.93071|Prinz BioMarkt|Mo,We,Fr 10:00-18:00; Sa 10:00-14:00; Th 08:00-18:00
+M|54.66625|9.93404|PENNY An der Schlei|Mo-Sa 07:00-20:00
+M|54.66733|9.92929|EDEKA Center Otto|Mo-Sa 08:00-20:00; Su,PH off
+M|54.66809|9.92502|REWE Drescher|Mo-Sa 07:00-22:00; PH off
+M|54.66829|9.92442|Aldi|Mo-Sa 07:00-20:00
+M|54.68161|9.80132|Pfefferkorn|Mo-Fr 07:00-18:30; Sa 09:00-12:30; PH closed
+M|54.68338|9.99090|Hurtig-Markt|24/7 "nach Anmeldung"
+T|54.62790|9.92951||
+T|54.62861|9.93738||
+T|54.63061|9.93251||
+T|54.63189|9.92989||
+T|54.65663|9.93535||
+T|54.65958|9.92841||
+T|54.66001|9.94214||
+T|54.66083|9.93457||
+T|54.66105|9.92653||
+T|54.66317|9.92985||
+T|54.67000|9.94634||
+T|54.68316|9.99331||
+T|54.68433|9.84308||
+T|54.68638|9.99238||
+W|54.68331|9.99350||

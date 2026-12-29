@@ -1,0 +1,49 @@
+B|50.64567|4.87333|Ateliers Delcorps - Gillot|Mo,We,Th,Fr 07:00-17:30; Sa 07:00-17:00, Su 07:00-15:00
+B|50.66377|4.92511|Boulangerie Frippiat|
+B|50.66656|4.81847|L'Atelier du Pain / Thorembais-les-Béguines|Mo-Sa 06:30-18:30; Su 06:30-17:00
+B|50.68052|4.95629|Patisserie Le Vatel|
+F|50.60020|4.92979||
+F|50.60186|4.83580||
+F|50.60710|4.99865|Cimetière de Hemptinne|
+F|50.60811|4.89075||
+F|50.60821|4.89035||
+F|50.60836|4.91350||
+F|50.61175|4.88349||
+F|50.61669|4.93157||
+F|50.62064|4.94254||
+F|50.62303|4.81054||
+F|50.62380|4.95744||
+F|50.62904|4.97174||
+F|50.63460|4.86032|Cimetière de Grand-Rosière|
+F|50.64042|4.91968|Cimetière de Ramillies-Village|
+F|50.64364|4.86156|Cimetière de Petit-Rosière|
+F|50.64688|4.88060|Cimetière de Geest-Gérompont|
+F|50.64982|4.99929||
+F|50.65217|4.90726|Cimetière de Ramillies-Offus|
+F|50.65491|4.86375||
+F|50.65602|4.86721|Nouveau cimetière de Mont-Saint-André|
+F|50.65708|4.94223|Cimetière de Folx-les-Caves|
+F|50.65714|4.97685||
+F|50.65736|4.82074||
+F|50.66358|4.92601|Cimetière d'Autre-Église|
+F|50.66484|4.97660|Cimetière de Jandrain-Jandrenouille|
+F|50.66811|4.87355|Cimetière de Bomal|
+F|50.67001|4.80294||
+F|50.67416|4.97923||
+F|50.68160|4.83622|Cimetière de Glimes|
+F|50.68232|4.96587||
+F|50.68623|4.84945||
+F|50.69223|4.89289|Ancien cimetière d'Huppaye|
+F|50.69334|4.90647|Cimetière de Molembais|
+F|50.69437|4.93003||
+F|50.69488|4.91361|Nouveau cimetière d'Huppaye|
+M|50.63481|4.86484||
+M|50.64604|4.87380|Intermarché Contact|Mo 12:00-19:00; Tu-Sa 08:30-19:00; Su 08:30-18:00
+M|50.66042|4.81441|So Vrac So Good|Mo 13:00-18:30; Tu-Sa 09:00-18:30; Su 09:00-13:00
+M|50.66950|4.82766||
+M|50.68216|4.95612|Louis Delhaize|Mo-Sa 07:00-19:30; Su 07:30-19:30
+M|50.68789|4.80983|Delhaize|
+M|50.69580|4.98668|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+W|50.64706|4.88036||
+W|50.66348|4.92534||
+W|50.69332|4.90620||

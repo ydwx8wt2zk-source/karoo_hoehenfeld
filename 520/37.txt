@@ -1,0 +1,39 @@
+B|52.03696|7.45324|Essmann's Backstube|Mo-Fr 06:00-13:00; Sa,Su,PH off
+B|52.03715|7.45319|Ursprung Westfalen|
+B|52.04222|7.46887|Essmann's Backstube|Mo-Fr 06:30-21:00; Sa 06:30-21:00; Su 07:00-17:00; PH off
+B|52.04604|7.46994|Bäckerei Verspohl|Mo-Sa 07:00-20:00; Su 08:00-12:00
+B|52.05010|7.48231|Landbäckerei Elshoff|Mo-Fr 06:00-18:30; Sa 06:00-13:00; Su 07:00-12:00; PH off
+B|52.09005|7.48073|Schröer|
+B|52.09398|7.58958|Essmanns Backstube|Mo-Sa 06:30-20:00; Su 07:00-11:00
+C|52.01614|7.46227|Geuker Wiedemann|
+C|52.02528|7.48802|Garten Cafe|Sa,Su 12:00-20:00
+C|52.04517|7.46541|Bäckerei Verspohl|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su 08:00-12:00,14:00-18:00
+C|52.04559|7.46912|Café Sculptura|
+C|52.04584|7.46860|Fontanella|Mo-Fr 14:00-18:00
+C|52.08346|7.47966|Meister Bäcker Schröer|Mo-Fr 06:00-18:00; Sa 06:00-12:00; Su,PH 07:30-12:30
+C|52.08494|7.47993|Essmanns Backstube|
+C|52.08515|7.48093|Gelati & Frullati|10:00-22:00
+C|52.08993|7.59969|Bistro am Bahnhof|
+C|52.09255|7.59520|Kiepenkerl|Mo-Fr 06:00-18:00; Sa 06:00-14:00; Su 07:00-16:30
+C|52.09422|7.59535|Bäckerei - Werning|
+C|52.09677|7.55342|Bauernhofcafé Bönstrup|We-Th 14:00-18:00; Sa 14:00-18:00; Su 09:30-12:00, 14:00-18:00
+F|52.03936|7.53642|Friedhof Hansell|
+F|52.04686|7.47367|Friedhof der Gemeinde Altenberge|
+F|52.08050|7.47655|Katholischer Friedhof Nordwalde|
+F|52.08525|7.48948|Evangelischer Friedhof Nordwalde|
+F|52.08711|7.59233|FriedWald Gronenburg|
+M|52.04062|7.46962|Aldi|Mo-Sa 07:00-21:00
+M|52.04206|7.46920|Edeka|Mo-Sa 07:00-21:00; Su,PH off
+M|52.04595|7.46968|K+K|
+M|52.04606|7.46620|Bügers Bioladen|Mo-Fr 08:30-18:30
+M|52.04917|7.48232|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|52.08150|7.47662|Aldi|Mo-Sa 07:00-21:00; PH off
+M|52.08262|7.47691|Lidl|Mo-Sa 07:00-21:00; PH off
+M|52.09276|7.47980|Netto Marken-Discount|Mo-Sa 08:00-20:00
+M|52.09391|7.58952|EDEKA|Mo-Sa 08:00-20:00
+M|52.09439|7.59483|Couchdecken.de|
+T|52.04734|7.47354||
+T|52.04776|7.46698||09:00-21:00
+T|52.05488|7.44066||
+T|52.05636|7.44113||
+W|52.04619|7.46884||

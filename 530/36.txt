@@ -1,0 +1,72 @@
+B|53.00182|7.34269|Bäckerei Schmitz|
+B|53.04828|7.32627|Ganseforth Bäcker Aschendorf|Mo-Fr 07:00-18:00; Sa 07:00-16:00; Su 08:00-11:00
+B|53.04868|7.32537|Familienbäckerei Musswessels|Mo-Sa 07:00-19:00; Su,PH off
+B|53.05073|7.33118|Cafe Springub|
+B|53.05274|7.33295|Bäckerei Tombrink|off "Temporarily closed"
+B|53.05726|7.33791|Bäckerei Plüster|Mo-Fr 07:00-13:00,14:30-18:00; Sa 07:00-13:00; Su 09:00-12:00
+B|53.05952|7.27363|Bäckerei Musswessels|Mo-Fr 05:30-18:00; Sa 05:30-14:00; Su 07:00-11:00
+B|53.06130|7.27525|Familienbäckerei Musswessels|
+B|53.06210|7.27647|Familienbäckerei Musswessels|Mo-Sa 06:00-18:00; Su,PH 07:00-11:00
+B|53.07331|7.38757|Ganseforth|Mo-Fr 06:30-19:00; Sa 07:00-18:00; PH off
+B|53.07756|7.38906|Bäckerei Schute|off; PH off
+B|53.07886|7.38915|Ganseforth|Mo-Fr 07:00-18:00; Sa 07:00-14:00; Su 08:00-11:00
+B|53.08016|7.39184|Musswessels|Mo-Su 08:00-18:00
+B|53.08088|7.39206|Carioca Konditorei|Tu - Su 10:00-20:00
+B|53.08108|7.39602|Bäckerei Musswessels|Mo-Sa 06:00-20:00;Su 08:00-11:00
+B|53.08471|7.38215|Bäckerei Hoppmann|Mo-Sa 07:00-20:00
+C|53.04957|7.32120|Café Klahsen|Mo-Fr 09:30-18:30; Sa 09:30-18:00
+C|53.04994|7.32032|Café Klahsen|Mo-Fr 09:30-17:00; Sa 09:30-17:30
+C|53.05001|7.33027|Eiscafe de Filippi|
+C|53.05296|7.33639|Eiscafe Losengo|
+C|53.05896|7.27364|Bella Vita|
+C|53.07729|7.30384|Melkhüschen|
+C|53.07838|7.39223|Kneipe & Internetcafe Joys|
+C|53.07892|7.39258|La Piazza|
+C|53.07984|7.39172|Bio-Café|
+C|53.08147|7.38794|News Cafe|Mo-Th 10:00-24:00, Fr-Sa 10:00-02:00, Su 10:00-24:00
+C|53.08173|7.39157|Café Central & The Blueberry|Su 10:00-18:00; Mo-Sa 09:00-18:00
+C|53.08269|7.39048|Cafe Wiola|Tu-Th 09:00-18:00; Fr-Sa 09:00-20:00; Su 09:00-18:00
+C|53.08333|7.39000|Cafe Engels|
+C|53.08397|7.38976|Eiscafe Venezia|
+C|53.08973|7.38751|Café + Kiosk Zumba|Mo-Fr 06:00-16:00; Sa 08:00-13:00
+F|53.00329|7.34204||
+F|53.02609|7.23172||
+F|53.02670|7.39435|Begräbnisstätte Kriegsopfer|
+F|53.03268|7.28642||
+F|53.04408|7.39252||
+F|53.05386|7.32819|Friedhof Aschendorf|
+F|53.05480|7.27791||
+F|53.05501|7.27880||
+F|53.07075|7.31986||
+F|53.07421|7.38861||
+F|53.08034|7.39860|Friedhof St. Antonius|
+F|53.09875|7.28169|Friedhof Brual|
+F|53.09915|7.22984||
+M|53.04883|7.32672|ALDI Nord|Mo-Sa 07:00-20:00; PH off
+M|53.04897|7.32527|Combi|Mo-Sa 08:00-22:00
+M|53.05181|7.33594|Lidl|Mo-Sa 07:00-21:00
+M|53.05388|7.33894|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|53.05728|7.33787|nah und gut|Mo-Fr 07:00-13:00,14:30-18:00; Sa 07:00-13:00; Su 09:00-12:00
+M|53.05965|7.27385|Nah & Frisch|Mo-Sa 07:00-19:00
+M|53.06124|7.35631|Rumänische Spezialitäten|Mo-Fr 10:00-19:00; Sa 10:00-18:00
+M|53.06129|7.27495|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|53.06230|7.27656|K+K|Mo-Sa 08:00-21:00
+M|53.07294|7.38750|EDEKA Sievers|Mo-Sa 08:00-20:00; PH off
+M|53.07885|7.38784|Lidl|Mo-Sa 07:00-21:00; PH off
+M|53.07992|7.39202|Bio am Hauptkanal|Mo-Th 09:00-18:00; Fr 07:30-18:00; Sa 09:00-14:00
+M|53.08009|7.39252|Stratmann Reform|Mo-Th 09:00-13:00,14:30-18:00; Fr 08:30-18:00; Sa 09:00-13:00
+M|53.08088|7.39572|Combi|Mo-Sa 08:00-21:00
+M|53.08114|7.39044|Aldi|
+M|53.08363|7.38317|wiro café • bistro|Mo-Th 05:30-23:00; Fr-Sa 05:30-00:00; Su 08:00-23:00
+M|53.08389|7.38909|ibralim EL Sayeb|
+M|53.08405|7.38720|MARKTKAUF|Mo-Sa 08:00-22:00
+M|53.08501|7.38284|Kaufland|Mo-Sa 07:00-22:00
+T|53.00371|7.32116||
+T|53.07777|7.39334||
+T|53.07992|7.39637||
+T|53.08151|7.38797||
+T|53.08462|7.38207||Mo-Fr 09:00-20:00; Sa 08:00-18:00
+T|53.08618|7.23919||
+T|53.08647|7.38696||
+T|53.08654|7.24208||
+T|53.08990|7.38743||

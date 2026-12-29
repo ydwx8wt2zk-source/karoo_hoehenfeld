@@ -1,0 +1,63 @@
+B|51.21751|5.31318|Bakkerij Kadetje|
+B|51.21875|5.21358|Brood & Banket Katleen|
+B|51.22117|5.21092|Bakkerij 't Rauw|Mo-Tu off; We-Fr 07:00-18:00; Sa-Su 07:00-17:00
+B|51.22883|5.28279|Bakkerij Tartine|
+B|51.23162|5.30539|Mariën|
+B|51.23213|5.33226|Bakkerij Swinnen|
+B|51.23342|5.29162|Brud Boutique|
+B|51.23408|5.36853|Bakkerij Mannaerts|
+B|51.23552|5.37484|Bakkerij Leppens|
+B|51.24582|5.33522|Bakkerij Ulenaers|
+B|51.28770|5.32554|Bakkerij van Heeswijk|Mo-Fr 08:00-18:00; Sa 08:00-17:00; Su, PH off
+C|51.20047|5.30193|Sandens Ice Cream|
+C|51.20644|5.30888|Cremelien|
+C|51.21177|5.31212|'t Station|Mo-Tu 07:30-18:00; Th-Fr 07:30-18:00; Su 11:00-19:00
+C|51.21501|5.23637|De Withoef|
+C|51.21548|5.26017||
+C|51.23002|5.31157|De Scheppe|
+C|51.23008|5.30755|Het Trefhuysch|
+C|51.23013|5.30690|Coffee Time|
+C|51.23029|5.30958|Wolf|
+C|51.23095|5.30499|Coffee Lounge|
+C|51.23136|5.30836|Wolf Espressobar|
+C|51.23544|5.37420|Pronk|
+C|51.27496|5.37563|Woeste Polder|
+C|51.28054|5.29015|De Koperteut|Mo,Th,Fr,Sa 14:00-22:30; Su 10:00-22:30
+F|51.20052|5.21316|Begraafplaats Wezel|
+F|51.20936|5.32069||
+F|51.21667|5.36257|Poolse militaire begraafplaats|
+F|51.21886|5.34251|Begraafplaats Centrum|
+F|51.22105|5.20565||
+F|51.22457|5.26414|Begraafplaats Werkplaatsen|
+F|51.22826|5.22777|Begraafplaats Stevensvennen|
+F|51.25167|5.38345|Stedelijke begraafplaats Lommel Kolonie|
+F|51.28695|5.31351||
+F|51.28754|5.31393||
+F|51.29012|5.32115||
+M|51.20600|5.30805|Supra Kattenbos|
+M|51.22332|5.31250|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00
+M|51.22362|5.31371||
+M|51.22386|5.30171|ALDI|Mo-Sa 08:30-19:00
+M|51.22616|5.31411|Grewal night shop|
+M|51.22655|5.31622|Delhaize|Mo 13:00-20:00; Tu-Fr 08:00-20:00; Sa 08:30-19:00; Su 08:30-13:00
+M|51.22862|5.28274|DENOPRI|
+M|51.22889|5.32247|Jumbo|
+M|51.22930|5.31932|Colruyt|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00
+M|51.22954|5.31442|Carrefour|Mo-Th 08:30-19:00, Fr 08:30-20:00; Sa 08:30-19:00
+M|51.23040|5.27073|Spar Express|
+M|51.23265|5.35123|Eurospar|
+M|51.23316|5.30947|Sun 7 Night shop|
+M|51.23576|5.37607||
+M|51.24222|5.37958|Stop & Go|
+M|51.28696|5.32491|PLUS Van de Huijgevoort|
+T|51.22743|5.31380||
+T|51.22902|5.31631||
+T|51.23046|5.30440||
+T|51.24305|5.30569||
+T|51.24483|5.30640||
+T|51.25579|5.32694||
+T|51.25688|5.31977||
+T|51.29465|5.38101||
+W|51.20037|5.21344||
+W|51.20086|5.21341||
+W|51.28713|5.32280||

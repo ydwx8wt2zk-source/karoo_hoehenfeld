@@ -1,0 +1,47 @@
+B|53.00160|6.76521|Bakkerij Job|Mo-Fr 08:00-18:00; Sa 08:00-17:00; PH off
+B|53.05847|6.72446|Echte Bakker Pots|Tu-Fr 08:00-17:00; Sa 08:00-16:00
+B|53.07851|6.61761|'t Brughoes|Mo 09:00-13:00; Tu-Sa 08:00-14:00
+B|53.09231|6.68310|Bakkerij Haafs|
+B|53.09242|6.68351|Bakkerij Feenstra|
+B|53.09444|6.68711|Banketbakkerij Hovius|
+C|53.00035|6.63733|Schaapskooi Balloërveld|
+C|53.01319|6.61185|Rustpunt Herberg van Loon|
+C|53.03565|6.78445|Rustpunt d'aole school|
+C|53.04315|6.70100|Theeschenkerij Homanshof|
+C|53.07638|6.76484|Café 't Keerpunt|
+C|53.07669|6.68006|Rustpunt Zorgboerderij-landwinkel-theeschenkerij de Stiep|
+C|53.07947|6.66574|Rustpunt Camping de Vledders|24/7
+C|53.09239|6.68369|Fenomini|
+C|53.09274|6.68455|Koffieplein|Tu-Fr 10:00-17:30; Sa 10:00-17:00
+C|53.09337|6.68494|Room|
+C|53.09400|6.68620|Klasbak|Tu-Fr 08:00-17:30; Sa,Su 09:00-17:30
+F|53.01204|6.76138|Gemeentelijke Begraafplaats Gieten|
+F|53.02479|6.73513||
+F|53.02764|6.70720|Urnenveld Anloo|
+F|53.03202|6.70362||
+F|53.04646|6.70244||
+F|53.08134|6.67826|Natuurbegraafplaats Dennenoord|
+F|53.08252|6.77876||
+F|53.08553|6.69246|Begraafplaats De Walakker|
+F|53.08553|6.69246|De Walakker|
+F|53.08729|6.69180|Riyad Al Jannah|
+F|53.08921|6.69032|Oude Coevorderweg|
+F|53.09544|6.66355|Joodse Begraafplaats Zuidlaren|
+M|53.00081|6.76475|Lidl|Mo-Sa 08:00-20:00; Su 10:00-18:00
+M|53.00202|6.76472|Jumbo|Mo-Sa 08:00-20:00; Su 12:00-18:00
+M|53.01588|6.73305|Onze Winkel|
+M|53.05181|6.72335|Avia|Mo-Fr 06:30-21:00; Sa,Su 08:00-21:00
+M|53.05889|6.72391|ALDI|
+M|53.05894|6.72428|PLUS|Mo-Sa 08:00-20:00; Su 10:00-18:00
+M|53.07760|6.69879|Poiesz|
+M|53.07818|6.61679|Drogisterij Alldro|Tu-Fr 09:30-17:00; Sa 09:30-15:00
+M|53.07952|6.66593|Camping De Vledders|Mo-Th 10:00-17:00; Fr 10:00-19:30; Sa,Su 08:30-19:30
+M|53.09179|6.67837|Gio's Corner|
+M|53.09298|6.69019|Albert Heijn|Mo,Tu,We,Th,Fr,Sa 08:00-21:00; Su 09:00-18:00
+M|53.09309|6.68535|Jumbo|Mo-Sa 08:00-21:00; Su 09:00-18:00
+T|53.00025|6.63693||
+T|53.09932|6.68826||
+W|53.00890|6.75091||
+W|53.04324|6.70238||
+W|53.05630|6.72210||
+W|53.09403|6.68675||

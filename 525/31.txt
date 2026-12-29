@@ -1,0 +1,46 @@
+B|52.50359|6.25981|van der Most|
+B|52.57362|6.29202|Borger De Echte Bakker|Mo-Fr 08:30-12:15; Tu-Fr 13:15-18:00; Sa 08:00-16:00
+B|52.59222|6.28168|Bakkerij Timmer|
+C|52.50280|6.24511|Rustpunt Cottage Huize Goltstein|
+C|52.50368|6.25984|Moccaffe|
+C|52.51116|6.30663|Rustpunt rustpunt Hessum|
+C|52.52091|6.39616|Rustpunt van Lenthe Restorations|
+C|52.52250|6.33654|de Stuwe|Mo-Su 13:00-17:00
+C|52.53529|6.35623|Café Calluna|
+C|52.55332|6.37448|Rustpunt Atelier Witharen|
+C|52.55343|6.21895|Rustpunt Het Spijkerbroek|
+C|52.56299|6.39546|Rustpunt Tolhekke|
+C|52.58192|6.27034|Keetbeek|
+C|52.58908|6.39052||
+C|52.59034|6.28244|Zuid|
+C|52.59058|6.39112|Rustpunt Thomashuis|
+C|52.59635|6.35791|Rustpunt Flower Fashion|
+C|52.59865|6.28371|Boerderijwinkel de Zonnehorst|
+F|52.50633|6.25090|Begraafplaats Ruitenborgh|
+F|52.51058|6.26040|R. K. Begraafplaats|
+F|52.51073|6.35385|Rooms-katholieke Begraafplaats|
+F|52.51161|6.39810|Begraafplaats Laarmanshoek|
+F|52.51750|6.26796|Joodse Begraafplaats Beth Chaïm|
+F|52.51849|6.27944|Begraafplaats Welsum|
+F|52.57155|6.29138||
+F|52.57917|6.29119|Begraafplaats Nieuwleusen|
+F|52.58564|6.39313||
+M|52.50314|6.25858|Albert Heijn|
+M|52.50494|6.26195|ALDI|
+M|52.50582|6.26098|Jumbo Kamphuis|Mo-Sa 08:00-21:00, Su off
+M|52.50617|6.26196|Lidl|Mo-We 08:00-20:00; Th,Fr 08:00-21:00; Sa 08:00-20:00; Su 12:00-18:00
+M|52.50931|6.26360||Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 18:00-21:00
+M|52.53318|6.31223|Supermarkt Dirk Wennemars|
+M|52.57310|6.29086|PLUS|
+M|52.57355|6.29084|ALDI|
+M|52.58929|6.28308|Albert Heijn|Mo-Tu,Sa 08:00-20:00; Fr 08:00-21:00
+T|52.51475|6.39680||
+W|52.51398|6.39647||
+W|52.51477|6.39587||
+W|52.51489|6.39733||
+W|52.51590|6.39593||
+W|52.51623|6.39517||
+W|52.51660|6.39701||
+W|52.51706|6.39753||
+W|52.53010|6.36032||
+W|52.58116|6.28248||

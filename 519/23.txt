@@ -1,0 +1,78 @@
+B|51.92227|4.61004|Casteleijn|Mo 08:30-17:30; Tu-Th 08:00-17:30; Fr 08:00-18:00; Sa 08:00-16:00
+B|51.93302|4.78283|Banketbakkerij Blanken|
+B|51.93415|4.78287|Arjan van der Eijk|
+B|51.93521|4.78285|Casteleijn|
+B|51.93620|4.60240|Bakker Klootwijk|Mo-Sa 08:00-17:00; Su off
+B|51.96580|4.60688|Bakker Ammerlaan|Mo-Fr 08:00-17:30; Sa 08:00-17:00
+B|51.96848|4.61842|MultiVlaai|
+B|51.97182|4.77169|Het Suikerhuys|
+B|51.97242|4.77170|Bakkerij Blanken|
+B|51.98567|4.67064|Bakkerij van Meeteren|
+B|51.98691|4.66502|Bakker Johan|
+B|51.98699|4.66940|Bakker Johan|
+C|51.90113|4.68350|De Amstelbron|
+C|51.90142|4.66299|Rustpunt Kaasboerderij Speksnijder|
+C|51.91552|4.78643|Rustpunt Bergstoep|
+C|51.92139|4.63094|Rustpunt Kaasboerderij Boer Bas|
+C|51.93570|4.63329|LuuX|
+C|51.93582|4.60306|Café De Keizershof|Mo-Fr 10:00-24:00; Sa 00:00-01:00,10:00-24:00; Su 00:00-01:00,15:00-22:00
+C|51.95475|4.75726|De Hooiberg|
+C|51.95883|4.64126|Geen Idee|
+C|51.97206|4.77146|'t Wapen van Stolwijk|
+C|51.98952|4.74488|Rustpunt Beijersche Schuur|
+C|51.99011|4.68116|Rustpunt Meinsje's bloementuin|
+F|51.90018|4.69688||
+F|51.90261|4.68371|Joodse Begraafplaats|
+F|51.90290|4.69717||
+F|51.92202|4.78386||
+F|51.92344|4.60796|Begraafplaats IJsseldijk|
+F|51.93646|4.63854|Algemene Begraafplaats|
+F|51.94178|4.63882||
+F|51.94227|4.70730||
+F|51.94556|4.70923|Kerkhof Berkenwoude|
+F|51.95950|4.60738|Begraafplaats Essehof|
+F|51.96225|4.62418|Oude voormalige RK begraafplaats|
+F|51.96465|4.61865|Oude Begraafplaats|
+F|51.96711|4.64292|Aula Begraafplaats Lageweg|
+F|51.96716|4.64141|Lageweg|
+F|51.97367|4.77306|Algemene Begraafplaats|
+F|51.98482|4.67494||
+F|51.98729|4.66761||
+F|51.99160|4.65774|Algemene Begraafplaats|
+F|51.99203|4.67693|RK begraafplaats|
+M|51.90028|4.68399|Albert Heijn|Mo-Sa 07:00-21:00; Su 12:00-18:00
+M|51.90142|4.74290|SPAR Willemstein|Mo-Sa 08:00-20:00
+M|51.91467|4.61742|Jumbo|
+M|51.91512|4.61701|SPAR express|Mo-Fr 06:30-21:00; Sa 07:30-21:00; Su 10:00-21:00
+M|51.91554|4.60159|Nika Buurtsuper|Mo-Sa 09:00-22:00; Su 12:00-18:00
+M|51.91995|4.60436|Effe Lekker|
+M|51.92189|4.61053|Jumbo|
+M|51.92296|4.62266|Lidl|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00; Su 12:00-18:00
+M|51.92981|4.78045|SPAR express|Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 08:00-21:00
+M|51.93064|4.78622|Lidl|Mo-We 07:00-20:00; Th,Fr 07:00-21:00; Sa 07:00-20:00
+M|51.93502|4.63586|PLUS Vergeer|Mo-Fr 08:00-20:00; Sa 07:45-18:00; Su off
+M|51.93556|4.60060|Toko Tropical De Terp|Mo-Sa 09:00-18:00; Su 12:00-17:00
+M|51.93573|4.60275|Dirk|Mo-Sa 08:00-21:00; Su 12:00-21:00
+M|51.93594|4.60212|Lidl|Mo-Sa 07:00-20:00; Fr 07:00-21:00; Su 12:00-18:00
+M|51.93628|4.60234|Albert Heijn|Mo-Sa 08:00-22:00; Su 12:00-22:00
+M|51.93635|4.78296|PLUS|
+M|51.93700|4.75750|Jongehoeve Kaasboerderij|
+M|51.94208|4.60036|Lidl|Mo-Fr 08:00-21:00; Sa 08:00-20:00; Su 12:00-19:00
+M|51.94229|4.60158|Lukoil Shop|Mo-Fr 07:00-22:00; Sa 08:00-22:00; Su 09:00-22:00
+M|51.96583|4.60683|PLUS|
+M|51.96815|4.61780|Jumbo|
+M|51.96822|4.61900|Albert Heijn|Mo-Sa 08:00-22:00; Su 12:00-22:00
+M|51.97190|4.77056|Nettorama|Mo-Sa 08:00-20:00
+M|51.97303|4.77043|PLUS|
+M|51.98437|4.67493|J. Boerefijn|Tu-Fr 08:00-12:00; Sa 08:00-13:00
+M|51.98513|4.67591|Boon's Dagmarkt|Mo-Sa 08:00-19:00; Su off
+M|51.98666|4.66900|ALDI|
+M|51.98689|4.66925|Albert Heijn|
+T|51.90023|4.68405||
+T|51.92554|4.68989||
+W|51.92965|4.64842||
+W|51.93415|4.63622||
+W|51.93543|4.78322||
+W|51.96540|4.61666||
+W|51.96761|4.61720||
+W|51.97284|4.77484||

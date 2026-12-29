@@ -1,0 +1,24 @@
+B|54.42421|9.73468|Der Frischebäcker|Mo,Tu,Th,Fr 06:00-12:00,14:00-18:00; We,Sa 06:00-12:00; Su 08:00-10:30; PH off
+B|54.48209|9.69909|Bäckerei Detlefsen|Mo-Fr 05:00-18:00; Sa 05:00-12:30; Su 06:00-10:30
+B|54.48217|9.69647|Mordhorst|
+C|54.44389|9.70777|Schnackstuuv|
+C|54.47773|9.69227|Kunst-Café|Sa-Tu 14:00-18:00
+C|54.49197|9.62755|Big Bird Farm|
+F|54.40387|9.76360|Friedhof|
+F|54.42041|9.62760||
+F|54.43775|9.71757||
+F|54.46179|9.79080|Friedhof Westerthal|
+F|54.48295|9.69135||
+F|54.48692|9.68610|Friedhof der Familie von Schleswig-Holstein-Sonderburg-Glücksburg|
+M|54.40526|9.76950|EDEKA Frischemarkt Gottschalk|
+M|54.42114|9.62900|Tante Enso Brekendorf|
+M|54.45412|9.75326|Edeka Kock|Mo-Fr 07:00-13:00,14:30-18:30; Sa 07:00-13:00; Su off
+M|54.48034|9.71157|Bioland - Der Laden|
+M|54.48215|9.69639|Edeka Paasch|Mo-Sa 07:00-19:00; PH off
+M|54.49753|9.72907|Bioladen Hof Schoolbek|Mo,Fr 09:00-18:00; We,Sa 09:00-13:00
+T|54.40219|9.78492||
+T|54.40255|9.76933||
+T|54.43793|9.71805||
+T|54.49188|9.62746||Th-Sa 09:00-18:00
+T|54.49559|9.61379||
+T|54.49802|9.75044||

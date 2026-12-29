@@ -1,0 +1,28 @@
+C|47.12172|16.34031|Klaudias Kaffeestüberl|
+C|47.16961|16.35389|Pub WetWet|
+C|47.17905|16.34798|Hoamatl|
+C|47.19726|16.37841|Aloisia’s Mehlspeiskuchl & Kaffeestub’n|Mo-Su 08:00-20:00
+F|47.10040|16.28517||
+F|47.10049|16.28121||
+F|47.11014|16.28620||
+F|47.11021|16.25467||
+F|47.12092|16.34410|Friedhof Punitz|
+F|47.12448|16.23802||
+F|47.12861|16.26329||
+F|47.13583|16.23132||
+F|47.14832|16.38626|Friedhof Harmisch|
+F|47.15757|16.28777|Friedhof Güttenbach|
+F|47.16422|16.34590|Friedhof Kirchfidisch|
+F|47.16832|16.37213||
+F|47.16936|16.26047|Friedhof Neuberg im Burgenland|
+F|47.17613|16.35204||
+F|47.18780|16.20513|Friedhof Olbendorf|
+F|47.18916|16.20612|Friedhof Olbendorf|
+F|47.19326|16.34987|Friedhof Kotezicken|
+F|47.19599|16.37769|Friedhof Badersdorf|
+F|47.19898|16.31459|Friedhof Mischendorf|
+M|47.12649|16.26389|Spar|Mo-Fr 06:10-18:30; Sa 07:00-17:00
+M|47.17416|16.35787|Nah & Frisch Baumann|
+M|47.17934|16.34656|Spar|
+T|47.19496|16.20838||
+W|47.17442|16.24759|Wasserpumpe|

@@ -1,0 +1,17 @@
+C|48.00340|15.80419||
+C|48.02405|15.89709|Cafe Maria Theresia|
+F|48.00352|15.80631||
+F|48.01664|15.99387||
+F|48.01743|15.97076|Friedhof Thenneberg|
+F|48.02235|15.89494|Friedhof Kaumberg|
+F|48.04200|15.97402|Friedhof Klein-Mariazell|
+F|48.06707|15.92215|Friedhof St. Corona|
+M|48.00346|15.80390|Nah & Frisch|
+M|48.01578|15.99814|Billa|
+M|48.02402|15.89829|Nah & Frisch|
+T|48.01932|15.89849||
+T|48.02380|15.89774||
+W|48.00302|15.96846|Wildenauer-Brunnen|
+W|48.01055|15.98854|Heimkehrerbründl|
+W|48.06582|15.92343|Heilbrunnen|
+W|48.08311|15.95905||

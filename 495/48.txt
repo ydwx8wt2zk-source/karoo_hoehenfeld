@@ -1,0 +1,53 @@
+B|49.51450|9.68926|LBV Die Bäckerei in Bauernhand|Mo-Fr 06:30-13:00,14:00-18:00; Sa 06:30-12:30; Su 08:00-11:00
+B|49.52734|9.74752|Bäckerei Rolf Götz|Mo,Th,Fr 06:30-12:30,14:00-18:00;Tu off;We,Sa 06:30-12:30
+B|49.54291|9.73483|Weber|
+B|49.56891|9.70816|Smart Shop|
+B|49.56976|9.70768|Webers Bäckerei und Cafe|Mo-Fr 06:30-18:00; Sa,Su 07:30-18:00
+B|49.57946|9.70990|Webers|
+C|49.54737|9.73141|Antichi Sapori d Italia|
+C|49.56499|9.70898|Linie 1 Café & Bistro|
+C|49.56520|9.70937|Café-Bistro DaLi|Tu-Sa 10:00-20:00; Su 10:00-18:00
+C|49.56607|9.70600|Webers Paneria|Mo-Fr 06:30-17:00; Sa 06:30-12:00; Su 07:00-13:00
+C|49.56911|9.70705|Müllerbäck|
+C|49.56975|9.70762|Webers Bäckerei und Cafe|
+C|49.57042|9.70272|Casa del Gelato|
+C|49.57948|9.71000|Webers Cafe|Mo-Su 07:00-18:00
+F|49.50551|9.62646|Friedhof Epplingen|
+F|49.50723|9.78806|Friedhof Löffelstelzen|
+F|49.51505|9.75198|Friedhof Edelfingen|
+F|49.51587|9.68605|Friedhof Unterschüpf|
+F|49.52379|9.71085||
+F|49.52488|9.75119|Friedhof Unterbalbach|
+F|49.52514|9.67758|Friedhof Oberschüpf|
+F|49.52786|9.63698|Friedhof Lengenrieden|
+F|49.52818|9.75272|Jüdischer Friedhof Unterbalbach|
+F|49.52918|9.74797|Alter Friedhof Unterbalbach|
+F|49.53102|9.61684|Friedhof Kupprichhausen|
+F|49.54003|9.78934|Friedhof Oberbalbach|
+F|49.54537|9.70256|Friedhof Beckstein|
+F|49.54771|9.77071|Friedhof Deubach|
+F|49.54928|9.73600|Friedhof Königshofen|
+F|49.55065|9.63430|Friedhof Heckfeld|
+F|49.56558|9.72478|Friedhof Marbach|
+F|49.56626|9.69631|Lauda Bergfriedhof|
+F|49.56729|9.67651|Friedhof Oberlauda|
+F|49.56895|9.70538|Friedhof Lauda|
+F|49.57605|9.79032|Friedhof Messelhausen|
+F|49.57789|9.72172|Friedhof Gerlachsheim|
+F|49.58197|9.75730||
+F|49.58688|9.63911|Friedhof Dittwar|
+F|49.59618|9.68583|Friedhof Distelhausen|
+F|49.59878|9.78296||
+M|49.51514|9.74933|Götz Lebensmittel|
+M|49.54235|9.73404|Aldi Süd|Mo-Sa 08:00-20:00; Su off
+M|49.54737|9.73142|Antichi Sapori d Italia|
+M|49.56144|9.70716|Edeka|Mo-Sa 07:00-20:00
+M|49.56555|9.70694|Al Hayyan Markt|
+M|49.56898|9.70696|Rewe|Mo-Sa 07:00-22:00
+M|49.56966|9.70764|Penny|Mo-Sa 07:30-21:00; Su,PH off
+M|49.57006|9.70614|Beeren Bauer|Mo-Fr 09:00-19:00; Sa 09:00-18:00; Su,PH off
+M|49.59803|9.78501|Kapf|
+T|49.54898|9.73196||
+T|49.56629|9.70973||24/7
+T|49.57140|9.70270||24/7
+W|49.59639|9.68576||

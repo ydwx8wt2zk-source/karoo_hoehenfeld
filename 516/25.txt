@@ -1,0 +1,169 @@
+B|51.61005|5.13958|Meesterbakker van Iersel|
+B|51.61120|5.14362|Bakkeij Leo Geerts|Tu-Fr 08:00-17:00; Sa 08:00-16:00
+B|51.61153|5.14037|Bakkerij Beselink|Tu-Fr 08:00-17:00; Sa 08:00-16:00
+B|51.62506|5.17890|Bakkerij Leo Geerts|Mo-Th 08:00-12:30,13:00-16:00; Fr 08:00-12:30,13:00-15:45; Sa 09:00-12:00
+B|51.62656|5.07245|Floor van Lieshout|
+B|51.62761|5.07392|Bakkerij Leo Geerts|
+B|51.64767|5.04698|Bäckerei Krümel|
+B|51.66137|5.03322|Mulder|
+B|51.66148|5.03216|Piekfijn|
+B|51.66152|5.03408|Bakkerij van Lieshout|Mo-Fr 08:00-18:00; Sa 07:30-17:00
+B|51.68404|5.06758|Asija|
+B|51.68580|5.13293|Bakker Bart|
+B|51.68633|5.13234|Bakkerij van Lieshout|
+B|51.68689|5.13954|Bakker Allard|
+B|51.68949|5.06619|Bakker Bart|
+B|51.69039|5.06384|PartyVlaai|
+B|51.69170|5.19554|De Buurtbakker|
+C|51.60774|5.15470|De Schol|
+C|51.61177|5.14117|Café-Zaal 't Centrum|Mo, Th-Sa 12:00-24:00; 11:00-22:00; Tu,We off
+C|51.61442|5.09444|Blauwe Schaap|Mo,Tu closed; We-Th 10:00-17:00; Fr-Su 10:00-19:00
+C|51.62385|5.01391|Partycentrum 't Maoske|
+C|51.62404|5.16432|'t Gommelen|We-Su 10:00-22:00
+C|51.63550|5.11187|Bosch en Duin|Mo-Th 10:00-18:00; Fr 10:00-19:30; Sa 10:00-20:30; Su 09:30-20:30; 2026 Dec 25-26 10:00-17:00
+C|51.63974|5.14831|De Rustende Jager|Mar-Oct Mo-Su 09:00-18:00; Nov-Feb Mo-Su 09:00-17:00
+C|51.64721|5.05278|De Kombuys|
+C|51.64749|5.04602|Oase|
+C|51.64758|5.04910|Casa Caracol|
+C|51.64763|5.05262|De Parlevincker|
+C|51.64774|5.05404|De Rustende Reiziger|
+C|51.64787|5.04859|Unoxkraam Anderrijk|
+C|51.64794|5.05043|'t Melkhuysje|
+C|51.64805|5.05007|De Verkleumde Kompel|
+C|51.64810|5.05425|Wachtruimte 1e Klas|
+C|51.64953|5.04786|Kogeloog|
+C|51.64958|5.05359|De Flierefluiter|
+C|51.64960|5.04482|Biscuit|
+C|51.64993|5.04847|De Gebrande Boon|
+C|51.64997|5.04855|De Vorstelijke Vrieskamer|
+C|51.65082|5.04575|De Kleyne Klaroen|
+C|51.65196|5.05362|'t Speelkwartier|
+C|51.65220|5.04834|La Dame Blanche|
+C|51.65222|5.04593|De Gulden Gaarde|
+C|51.65244|5.04930|In den Hoorn des Overvloeds|
+C|51.65245|5.04613|Lekkernijen|
+C|51.65546|5.05107|Cafetaria D'n Bebbes|
+C|51.65630|5.15145|De Drie Linden|
+C|51.65687|5.04158|Happy Days|
+C|51.66071|5.03298|Sam-Sam eten en drinken|
+C|51.66152|5.03609|Biljartcentrum 't Snooker|
+C|51.66191|5.03114|De IJscolademan|10:00-21:00
+C|51.66325|5.13788|Eetcafe de Klinkert|
+C|51.67171|5.07829|'t Galgenwiel|Tu-Sa 11:30-22:00; Su 10:30-22:00
+C|51.67889|5.06726|Eeterij Mozart|
+C|51.68180|5.06836|'t Heike|Th-Su 16:00-20:00
+C|51.68606|5.13186|La Vittoria|
+C|51.68654|5.13095|Het lokaal|
+C|51.68887|5.06674|Meneer van Dijk|Mo-Tu off; We-Fr 10:00-17:30; Sa 10:00-17:00; Su 13:00-17:00
+C|51.68921|5.06444|Wollukse Koffie|
+C|51.68985|5.17438|D'n Bork|
+C|51.69055|5.06605|La Bella Vita|
+C|51.69407|5.08681|De Vergulden Erpel|
+C|51.69851|5.11845|'t Waaike|Th-Sa 09:30-17:00
+F|51.61063|5.14190|RK Kerkhof St. Lambertus|
+F|51.61087|5.14063||
+F|51.61488|5.14134|Particuliere begraafplaats Kasteel Strijdhoeve|
+F|51.61526|5.18821||
+F|51.62038|5.03266|Natuurbegraafplaats Huis ter Heide|
+F|51.62369|5.03366|Natuurbegraafplaats HtH|
+F|51.62398|5.17809|Rooms-katholieke Begraafplaats van Biezenmortel|
+F|51.62428|5.01327|RK Kerkhof Heilige Joachim kerk|
+F|51.62677|5.07203||
+F|51.62685|5.07256||
+F|51.62854|5.07720|R.K. Begraafplaats St. Jans Onthoofding (nieuw)|
+F|51.65598|5.01529|Kerkhof HH. Martelaren van Gorkum|
+F|51.65671|5.04747||
+F|51.66043|5.03495||
+F|51.66835|5.05489|Begraafplaats Tilburgseweg|
+F|51.66955|5.01318||
+F|51.67679|5.14931||
+F|51.68743|5.09941|Algemene begraafplaats Bloemendaal|
+F|51.68753|5.05479|RK Begraafplaats H. Maria Onbevlekt Ontvangen|
+F|51.68773|5.05201|Begraafplaats Hervormde Gemeente|
+F|51.68825|5.06154||
+F|51.68902|5.13008|Begraafplaats Rooms Katholieke Kerk Drunen|
+F|51.68914|5.06810||
+F|51.69151|5.09193||
+F|51.69240|5.17974|RK Begraafplaats Heilige Johannes de Doper|
+F|51.69522|5.09258|Begraafplaats Nederlands Hervormde Kerk|
+F|51.69840|5.18994|Algemene Begraafplaats Onsenoort|
+F|51.69999|5.13658||
+M|51.60794|5.15279|Jumbo|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00; Su 11:00-18:00
+M|51.60855|5.14938||Mo-Fr 05:00-21:00; Sa 07:00-21:00; Su 08:00-21:00
+M|51.60940|5.14266|PLUS Ammerlaan|Mo-Fr 08:00-20:00; Sa 08:00-18:00; Su 10:00-14:00
+M|51.62790|5.07393|PLUS|Mo-Fr 08:00-20:00; Sa 08:00-20:00; Su 11:00-17:00
+M|51.64206|5.05895||
+M|51.64673|5.03953|Kleyn Waerenhuys|Mo-Su 16:30-21:00, 08:00-11:30
+M|51.64805|5.04870|In den Swarte Kat|
+M|51.64827|5.01612|Zebra Shop|
+M|51.65560|5.04579|Haan|Mo-Fr 07:00-21:00; Sa 08:00-21:00; Su 09:00-21:00
+M|51.65674|5.03970|Albert Heijn|Mo-Su 07:00-22:00
+M|51.65880|5.03484|Lidl|Mo-Sa 07:30-21:00; Su 08:00-20:00
+M|51.65976|5.02971||Mo-Fr 07:00-21:00; Sa-Su 08:00-20:00
+M|51.66143|5.03445|Food plus|Tu-Su 09:00-21:00; Mo 10:00-21:00
+M|51.66175|5.03574|Jumbo|Mo-Su 08:00-21:00
+M|51.66288|5.03162|ALDI|Mo-We,Sa 08:30-18:00; Th-Fr 08:30-20:00
+M|51.66601|5.05383|Shell Select|Mo-Fr 06:30-21:00; Sa 08:00-21:00; Su 09:00-20:00
+M|51.66850|5.03448|Albert Heijn Jan Linders|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00; Su 09:00-18:00
+M|51.66990|5.02862|Bij Braat|Mo-Fr 06:30-21:00; Sa 07:00-20:00; Su,PH 08:00-20:00
+M|51.67047|5.02491|VIVO Lekkernijen|
+M|51.67141|5.02433|PLUS Frans Andriessen|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-18:00
+M|51.67647|5.05948|PLUS Stephan van Engelen|Mo-Su 08:00-20:00
+M|51.67677|5.05381|Jumbo|
+M|51.67786|5.05891||Mo-Fr 06:00-23:00; Sa 08:00-23:00; Su 09:00-23:00
+M|51.68082|5.13471|Circle K|Mo-Su 07:00-22:00
+M|51.68240|5.12983|Albert Heijn Jan Linders|Mo-Sa 08:00-21:00; Su 09:00-20:00
+M|51.68242|5.07839|Albert Heijn|Mo-Sa 08:00-22:00; Su 08:00-22:00
+M|51.68548|5.13212|Jumbo|Mo-Sa 08:00-21:00; Su 09:00-19:00
+M|51.68662|5.13477|Mutlu Market|
+M|51.68723|5.13574|Albert Heijn Jan Linders|Mo-Sa 08:00-21:00; Su 09:00-20:00
+M|51.68738|5.12544|Lidl|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00; Su 09:00-18:00
+M|51.68824|5.06559|Albert Heijn|Mo-Sa 08:00-21:00
+M|51.68861|5.06491|Sahan|Mo-Sa 08:00-19:30; Su 11:00-18:00
+M|51.68881|5.05572|Nettorama|
+M|51.68957|5.14619||24/7
+M|51.68976|5.05858|Polski Supermarket|
+M|51.68990|5.14539|ALDI|
+M|51.69101|5.07668|Jumbo|
+M|51.69119|5.08420|Lidl|Mo-Sa 07:30-21:00; Su 08:00-20:00
+M|51.69143|5.19544|Łowiczanka|Mo-Fr 11:00-19:00; Sa 10:00-19:00; Su 11:00-18:00
+M|51.69144|5.19534|De Varo Supermarkt|
+M|51.69201|5.19465|PLUS|Mo-Sa 08:00-20:00; Fr 08:00-21:00; Su 10:00-18:00
+M|51.69371|5.07976||Mo-Fr 06:00-24:00; Sa 08:00-24:00; Su 08:00-24:00
+M|51.69425|5.01839|Shell Select|Mo-Fr 06:00-23:00; Sa 07:00-23:00; Su 08:00-23:00
+M|51.69441|5.00860||
+M|51.69560|5.14694||Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 09:00-21:00
+M|51.69780|5.16158|Circle K|Mo-Fr 06:00-23:00; Sa 07:00-23:00; Su 08:00-23:00
+T|51.63994|5.14797||
+T|51.64010|5.03132||
+T|51.64406|5.04530||
+T|51.64822|5.04846|De Laetste Hoop|
+T|51.65039|5.04371|Toiletten Parkeerterrein|
+T|51.65151|5.04984|Changing Places Toilet|
+T|51.69416|5.01837|2theloo|
+T|51.69440|5.00875||
+W|51.61023|5.15163||
+W|51.62395|5.01356||
+W|51.62522|5.17106||
+W|51.62657|5.07051||
+W|51.62979|5.07270||
+W|51.64646|5.05179||
+W|51.64712|5.04637||
+W|51.64756|5.05265||
+W|51.64822|5.04858||
+W|51.64858|5.04901||
+W|51.64968|5.04987||
+W|51.65194|5.04928|Drinkebroer|
+W|51.65244|5.04799||
+W|51.65296|5.04869||
+W|51.65993|5.03209||
+W|51.66575|5.05361||
+W|51.67123|5.02390||
+W|51.67291|5.03887||
+W|51.67966|5.09022||
+W|51.68123|5.06489||
+W|51.68720|5.07153||
+W|51.68837|5.08808||
+W|51.68932|5.06543||
+W|51.69105|5.09869||
+W|51.69300|5.07281||

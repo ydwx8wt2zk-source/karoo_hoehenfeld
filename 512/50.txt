@@ -1,0 +1,41 @@
+B|51.20493|10.06448|Landbäckerei Bechthold-Stange|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su 08:00-10:30
+B|51.28852|10.18400|Bäckerei Montag|
+C|51.25124|10.16552||
+C|51.25170|10.16538|Glocken Cafe|
+C|51.28726|10.00811|Hof Sickenberg|Sa, Su 14:00-18:00
+F|51.20635|10.06226|Friedhof Grebendorf|
+F|51.21365|10.16473||
+F|51.21370|10.02289|Friedhof Jestädt|
+F|51.21421|10.15582||
+F|51.22401|10.01500|Jüdischer Friedhof Jestädt|
+F|51.22460|10.05362|Friedhof Neuerode|
+F|51.22527|10.14294||
+F|51.22801|10.08073|Friedhof Kella|
+F|51.23257|10.16312|Friedhof Geismar|
+F|51.23609|10.03799|Friedhof Motzenrode|
+F|51.24073|10.16911||
+F|51.24140|10.05835|Friedhof Hitzelrode|
+F|51.24902|10.09814||
+F|51.25017|10.09810|Friedhof Pfaffschwende|
+F|51.25174|10.12012|Friedhof|
+F|51.25309|10.13409||
+F|51.25807|10.07382|Friedhof Volkerode|
+F|51.25833|10.16037||
+F|51.26386|10.12626|Friedhof Lehna|
+F|51.26668|10.10522|Friedhof Wiesenfeld|
+F|51.28117|10.03082|Friedhof Asbach|
+F|51.28123|10.11625||
+F|51.28497|10.01016|Friedhof|
+F|51.28571|10.09171||
+F|51.28718|10.09149||
+F|51.28952|10.18608||
+F|51.29002|10.13508||
+F|51.29495|10.06844||
+F|51.29685|10.10212|Friedhof Dieterode|
+F|51.29834|10.01780||
+M|51.20113|10.02000|SB Union Edeka|
+M|51.20194|10.06525|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.23517|10.15749|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+T|51.21881|10.15748||
+T|51.26423|10.05923||
+W|51.22943|10.07847||

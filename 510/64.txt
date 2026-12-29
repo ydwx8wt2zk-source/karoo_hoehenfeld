@@ -1,0 +1,40 @@
+B|51.00860|12.94777|Bäckerei D. Sachse|Tu-Fr 05:00-17:00; Sa 05:00-11:00
+B|51.04529|12.80640|Bäckerei Börner|Mo,Su,PH off; Tu-Fr 06:00-13:00; Sa 06:00-11:00
+B|51.04543|12.80113|Feinbäckerei Krause|
+B|51.04554|12.80230|Bäckerei Sachse|Tu-Fr 06:15-17:30; Sa 05:45-11:15
+B|51.04605|12.80002|Bäckerei Börner Filiale|Tu-Fr 06:30-17:30; Sa 06:30-11:00; Mo,Su,PH off
+B|51.04675|12.80767|Bäckerei Stölzel|Mo-Sa 06:00-20:00
+B|51.07220|12.89824|Raddatz|
+B|51.07633|12.90210|Bäckerei Kreyßig|
+B|51.09575|12.97391|Veit Schüler|
+B|51.09962|12.96721|Bäckerei Schneider|
+C|51.00040|12.89991|Klatt-Eis Eisgarten Frankenau|Su 13:00-18:00 "außer bei Veranstaltungen, Webseite prüfen"
+C|51.06090|12.95081|Sunrise Eismanufaktur Brückner GbR|
+C|51.09394|12.97480|Softeis Homann|
+C|51.09740|12.97778|Mirjams Konditorei & Eiscafé|
+F|51.00706|12.93101|Friedhof Erlau|
+F|51.00892|12.99901|Friedhof Ringethal|
+F|51.02703|12.96659||
+F|51.03089|12.81932||
+F|51.03197|12.92315||
+F|51.03652|12.87945|Friedhof Milkau|
+F|51.04801|12.80635||
+F|51.06114|12.97014||
+F|51.07389|12.83953||
+F|51.07777|12.89815|Friedhof Geringswalde|
+F|51.09864|12.97958||
+M|51.04688|12.80794|PENNY|Mo-Sa 07:00-20:00
+M|51.06215|12.85050|Geflügelhof Hinkelmann|Mo,We,Fr 07:00-16:00; Tu,Th 07:00-18:00; Sa 08:00-12:00
+M|51.07157|12.90219|Norma|Mo-Sa 07:00-20:00
+M|51.07218|12.89850|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|51.07865|12.90997|Nahkauf|Mo-Sa 07:00-20:00
+M|51.07995|12.99577|Kaufland|Mo-Sa 07:00-22:00
+M|51.08042|12.85275|nah und gut|
+M|51.09086|12.97665|Edeka Werner|Mo-Sa 07:00-20:00; PH off
+M|51.09106|12.97561|Aldi|Mo-Sa 07:00-20:00; PH off
+M|51.09160|12.97506|Netto Marken-Discount|Mo-Sa 07:00-20:00;Su,PH off
+M|51.09988|12.97417|Nah & Frisch|Mo-Sa 07:00-20:00
+T|51.00578|12.99956||Mo-Su 10:00-17:00
+T|51.02678|12.99325||24/7
+T|51.04576|12.80027||Mo-Su 05:30-19:30
+T|51.09755|12.97828||

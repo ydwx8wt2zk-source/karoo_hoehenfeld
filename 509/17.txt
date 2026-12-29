@@ -1,0 +1,121 @@
+B|50.90384|3.52894|Bakkerij Nadine|Mo-Sa 07:30-12:15,13:30-18:30; We 07:30-12:15,13:30-17:00; Tu off; Th off; Su 07:30-12:15,13:30-17:30
+B|50.90529|3.52607|Bakkerij Raes|Mo-Su 06:00-19:00; Fr off
+B|50.90553|3.40454|Koekegoed|
+B|50.90668|3.52880|Bakkerij Rogge|Mo-Sa 07:00-18:30; Su 07:00-14:00; Th off
+B|50.91933|3.56746|Bakkerij Martin|Tu-Sa 07:00-12:30,13:30-18:30; Su 07:00-12:30
+B|50.92195|3.44463|Bakkerij Vervaeck|Tu-Sa 05:00-19:00
+B|50.93366|3.53960|Brood & Banket Mahieu|We,Th 07:00-12:30,13:30-18:30; Fr,Sa 07:00-12:30,13:30-18:00; Su 07:00-12:00
+B|50.95578|3.49299|Bakkerij Lars|Mo,Th off; Tu,We,Fr 06:30-16:00; Sa 07:00-15:00; Su 07:00-12:00
+B|50.95750|3.49112|Neirinck|Mo,Th,Fr 06:30-18:30; Sa 06:30-18:00; Su 06:30-13:00; Tu,We off
+B|50.95962|3.59960|Bossu|Tu-Fr 07:00-18:00; Sa 07:30-17:00; Su 07:30-13:00
+B|50.95978|3.59856|Broodhuis Vertriest|
+B|50.96408|3.42131|Broodmandje|
+B|50.96510|3.41721|De Nijs Brood en Banket|
+B|50.97299|3.53132|Delice|
+B|50.97416|3.53651|Patisserie Dumalin|
+B|50.97788|3.52856|Sweet Cakes|
+B|50.97823|3.53488|Déli@Go|
+B|50.97968|3.53269|Formidabel Brood & Banket|
+B|50.98181|3.52879|Tolpoort Bakkerij|Tu-Su 06:00-20:00
+B|50.98232|3.55473|Aernoudt|Mo-Fr 06:00-18:30; Sa-Su 06:00-18:00
+B|50.98325|3.56291|De Pourcq|Tu-Fr 07:00-18:30; Sa 07:00-18:00; Su 07:00-12:30
+B|50.98399|3.53202|Bakkerij Willy|Mo-Tu,Fr 06:00-18:00; Sa 06:00-17:00; Su 06:00-14:00
+B|50.98515|3.52583|Déli@Go|
+B|50.98597|3.53246|Cofys|
+B|50.98744|3.52390|In de Roskam|
+B|50.99023|3.51820|Bakkerij Vervaeck|Mo,We-Sa 06:30-18:00; Su 06:30-13:00
+B|50.99759|3.42155|Bakkerij Dries|
+C|50.90514|3.52846|Koffiehuis Eugenie|We-Fr 13:30-18:00; Sa-Su 10:30-18:00
+C|50.90789|3.40639||
+C|50.90894|3.52603|Koffieklets Den Ommegang|
+C|50.91611|3.40130||
+C|50.91978|3.56704|Café Aimé|
+C|50.95081|3.57290|IzyCoffee|Mo-Su 08:00-18:00
+C|50.95198|3.49760|De Avonden|
+C|50.95887|3.59582|Eetcafé Oostwest|
+C|50.95891|3.48734|'t Leiebolleke|
+C|50.95940|3.48519|D' Ouwe Leie|Mar-Oct We-Su,PH 11:15-20:00; Nov-Feb We-Su 11:15-18:00; Mo,Tu off
+C|50.97574|3.53521|Grand Café Driespoort|Mo 11:30-18:30; Tu-Sa 09:00-18:30
+C|50.97718|3.53363|Aubisque|
+C|50.97864|3.53459|Coffee, Beer & Vinyl|Tu-We,Fr-Sa 10:00-18:00
+C|50.97979|3.53338|Femkes Koffie Magie|Tu 13:30-17:30; We 10:00-17:30; Th 13:30-18:00; Fr 10:00-18:00; Sa 10:00-17:00
+C|50.97983|3.53228|Nikky's|Tu-Sa 10:00-19:00
+C|50.98014|3.51763|Brielschuur|
+C|50.98152|3.54998|Tartelier|We-Sa 10:00-18:00
+C|50.98207|3.52656|Leiecafé|
+C|50.98337|3.42526|Serelly's|We-Su 14:00-18:00
+C|50.98349|3.42563|Serellys|We-Su 14:00-18:00
+C|50.98357|3.52742|Letters & Co|Tu,Th 13:00-18:00; We,Sa 10:00-18:00; Fr 10:00-12:00,13:00-18:00
+C|50.98565|3.52613|Gelato Piccoli|
+C|50.98632|3.52536|Falstaff|
+C|50.98736|3.52399|'t Pompierke|
+C|50.98926|3.52015|Donza|
+C|50.99807|3.55577|De Vrienden van Vosselare Put|
+F|50.90427|3.53061|Militaire Begraafplaats|
+F|50.90448|3.53146|Gemeentelijke Begraafplaats Kruishoutem|
+F|50.90921|3.41815||
+F|50.91223|3.59667||
+F|50.92030|3.56759|Begraafplaats Lozer|
+F|50.92759|3.43908||
+F|50.93427|3.43261||
+F|50.93918|3.45256|Begraafplaats Olsene|
+F|50.94049|3.45608|Oude begraafplaats Olsene|
+F|50.94795|3.40519|Begraafplaats Markegem|
+F|50.95522|3.48182|Begraafplaats Machelen|
+F|50.95830|3.49017|Franse militaire begraafplaats van Machelen|
+F|50.95906|3.59682|Begraafplaats Nazareth Dorp|
+F|50.95963|3.48445||
+F|50.96441|3.46354||
+F|50.96675|3.42155|Begraafplaats Dentergem|
+F|50.97455|3.52716|Begraafplaats Petegem-aan-de-Leie|
+F|50.97590|3.47334||
+F|50.97605|3.47290|Begraafplaats Grammene|
+F|50.98107|3.55686|Begraafplaats Astene|
+F|50.98250|3.44645|Begraafplaats Wontergem|
+F|50.98805|3.52863|Begraafplaats Deinze|
+F|50.99610|3.50309||
+F|50.99809|3.41790|Aarsele Communal Cemetery|
+F|50.99849|3.41772|Begraafplaats Aarsele|
+F|50.99924|3.54739|Begraafplaats Bachte|
+M|50.90280|3.41007|AD Delhaize|Mo 12:00-20:00; Tu-Fr 08:00-20:00; Sa 08:00-19:00; Su,PH 08:00-12:00; Jan 01,Dec 25 off
+M|50.90447|3.52753|Proxy Delhaize|Mo 08:00-20:00; Tu-Sa 08:00-20:00; Su 08:00-20:00
+M|50.90518|3.52854|Nachtwinkel 't Eitje|
+M|50.90773|3.52925|Carrefour Market|Mo 07:45-19:00; Tu-Sa 07:45-19:00; Su 07:45-18:00
+M|50.91001|3.40036|Delhaize Shop 'n' Go|Mo-Fr 06:00-20:00, Sa 07:00-18:00
+M|50.92321|3.44951|Carrefour Market|
+M|50.92654|3.44917|Aldi|Mo-Sa 08:30-19:00
+M|50.92812|3.40175||
+M|50.92818|3.45436|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|50.93222|3.45811|Proxy Delhaize|
+M|50.93254|3.42595||
+M|50.95976|3.59563|Nachtwinkel Nazareth|
+M|50.95998|3.59400|Carrefour Market|Mo,We-Sa 08:00-19:00; Su 09:00-18:00
+M|50.96161|3.50234|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|50.97109|3.53916||Mo-Fr 06:30-19:00, Sa 08:00-16:00
+M|50.97264|3.53048|Carrefour Express|Mo-Su 07:00-20:00
+M|50.97288|3.52221|ALDI|Mo-Sa 08:30-19:00
+M|50.97630|3.53525|Albert Heijn|Mo 12:00-20:00; Tu-Sa 08:00-20:00; Su 09:00-11:45
+M|50.97723|3.53326|Market Deinze|Mo,We-Sa 08:30-19:00; Su 10:00-18:00
+M|50.97793|3.52926|Deinze Nachtwinkel|
+M|50.97798|3.52932|Deinze Dagwinkel|
+M|50.97842|3.52939|Dag Deinze|
+M|50.97983|3.53370|Aleppo Voeding|Tu-Su 10:00-20:00
+M|50.97999|3.53270|Faustina's African Shop|
+M|50.98058|3.54708|Colruyt|Mo-Sa 08:00-20:00; Fr 08:00-21:00; PH off
+M|50.98085|3.54282|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00; PH off
+M|50.98100|3.53667|AD Delhaize|Mo 12:00-20:00; Tu-Fr 08:00-20:00; Sa 08:00-19:00; Su 08:00-12:00
+M|50.98107|3.54411|Biotaste|Mo 12:30-18:30; Tu,Th-Fr 09:00-18:30; We 09:00-18:00; Sa 09:00-17:30; Su off
+M|50.98301|3.52704|Carrefour Market|Mo-Fr 08:00-19:00; Sa 08:00-18:30; Su off
+M|50.98407|3.53120|Oxfam|
+M|50.98415|3.52661|Promo Supermarket|Mo 12:00-20:00; Tu-Su 09:00-20:00
+M|50.98520|3.56866||Mo-Fr 07:00-19:30, Sa 07:00-14:00
+M|50.98528|3.52641|Buurt Winkel Deinze|Mo-Su 08:00-20:00
+M|50.99176|3.50412||
+M|50.99566|3.42334|Proxy Delhaize|
+T|50.90315|3.52694||
+T|50.97822|3.53503||
+T|50.98026|3.51839||
+W|50.93535|3.46642||24/7
+W|50.97058|3.52961||
+W|50.97841|3.53504||
+W|50.98021|3.51836||

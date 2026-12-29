@@ -1,0 +1,60 @@
+B|50.70456|4.16054|Boulangerie Vanholder|
+B|50.70800|4.06859|Dehaen - De Muylder|
+B|50.74753|4.09642|Vansnick|closed
+B|50.77370|4.06106|Dirk|Mo, Su off; Tu-Sa 08:00-19:00
+B|50.77483|4.07380|'t Bioschuurke|Fr 15:00-19:00; Sa 08:30-12:30; Mo, Tu, We, Th, Su off
+B|50.77779|4.11824|Josse Locus|Mo-Sa 07:00-18:00
+B|50.78031|4.19814|Hoevebakkerij De Haseleer|Fr 13:00-19:00; Sa 08:00-16:00
+B|50.79947|4.02292|Bakkerij Koen De Boeck / Francois Denderwindeke|
+C|50.72429|4.01385|De Coupee|Tu-Fr 11:45-17:00; PH off
+C|50.72648|4.02749|Choconelly|
+C|50.72658|4.02750|Choconelly|
+C|50.72932|4.09644|Terlindenhof|
+C|50.74021|4.17892|Bardaloue|
+C|50.74303|4.14588|Cremerie Hof Ter Kammen|We 14:00-18:00; Fr-Su 14:00-20:00
+C|50.77708|4.12284|Jona|
+C|50.79585|4.11387|Volkscafé De Cam|Mo,Tu off; We-Sa 10:00-21:30; Su 11:00-21:00
+C|50.79651|4.19757|Carletto|
+C|50.79850|4.18753|Land van Gaasbeek|
+F|50.70086|4.03469|Begraafplaats van Edingen|
+F|50.70090|4.03549|Sœurs du Couvent des Clarisses d'Enghien|
+F|50.70143|4.03512|Fratres Minores Capucini|
+F|50.70164|4.14410|Cimetière de Bierghes|
+F|50.70618|4.16287|Cimetière de Saintes|
+F|50.70878|4.06821||
+F|50.72515|4.02961||
+F|50.72969|4.03432|Begraafplaats Herne|
+F|50.73460|4.10920|Begraafplaats Heikruis|
+F|50.73516|4.11160||
+F|50.73545|4.13601|Begraafplaats Bogaarden|
+F|50.73881|4.17930||
+F|50.74030|4.00606|Begraafplaats Tollembeek|
+F|50.74162|4.17800|Begraafplaats Beert|
+F|50.74657|4.15510||
+F|50.75009|4.09673|Begraafplaats Herfelingen|
+F|50.75698|4.01786|Begraafplaats Vollezele|
+F|50.76038|4.02405||
+F|50.76083|4.19968|Begraafplaats Breedhout|
+F|50.76146|4.16229|Begraafplaats Pepingen|
+F|50.76463|4.12220|Begraafplaats Kester|
+F|50.77277|4.06518|Begraafplaats Oetingen|
+F|50.77289|4.06436||
+F|50.77790|4.11047|Begraafplaats Leerbeek|
+F|50.77963|4.17103||
+F|50.78114|4.19914|Begraafplaats Oudenaken|
+F|50.78791|4.19807||
+F|50.79214|4.05217||
+F|50.79293|4.08332|Begraafplaats Strijland|
+F|50.79739|4.12070|Begraafplaats Gooik|
+M|50.70638|4.15922|Louis Delhaize|
+M|50.71994|4.19741|'t Kramikske|
+M|50.72174|4.03897|Spar Express Herne|Mo 13:00-19:00; Tu-Sa 08:00-19:00; Su 08:00-12:30; PH 08:00-12:30
+M|50.72498|4.02775|Millo Buurtwinkel|Mo 07:00-13:00; Tu-Sa 07:00-17:00; Su 07:00-13:00
+M|50.75841|4.15851|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|50.75909|4.16357|Spar|Mo-Tu 08:00-19:00; We 08:00-13:00; Fr 08:00-19:00; Sa 08:00-18:00; Su 08:00-12:00
+M|50.76091|4.02574|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|50.78282|4.08851|Louis Delhaize|
+M|50.79597|4.12779|AD Delhaize Gooik|Mo 12:00-19:00; Tu-Sa 08:30-19:00; Su 08:00-12:00
+M|50.79975|4.02208|Spar|
+T|50.79660|4.19743||
+W|50.78931|4.08804||24/7

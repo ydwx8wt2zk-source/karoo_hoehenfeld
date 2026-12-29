@@ -1,0 +1,80 @@
+B|52.30112|8.86641|Bäcker-Becker|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su off; PH off
+B|52.30168|8.86366|Landbäckerei Niemeyer|Mo-Fr 06:00-17:00; Sa 06:00-13:00; Su 07:00-13:00
+B|52.30426|8.85472|Bäckerei Schmidt|Mo-Fr 07:00-18:00; Sa 07:00-16:00; Su 07:30-11:00
+B|52.30438|8.91552|Bäckerei Redeker|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-11:00
+B|52.30720|8.90410|Die Genuss-Backstube - Bäckerei Simon|Su 07:00-16:00; Mo-Fr 06:00-17:00; Sa 06:00-12:00
+B|52.30749|8.91610|Bäckerei Schäfer's|Mo-Sa 07:00-20:00
+B|52.31265|8.88657|Bäckerei Café Novecento|Mo-Sa 07:00-20:00
+B|52.31298|8.82146|Bäckerei Bertermann|Mo-Fr 06:00-17:00; Sa 06:00-13:00; Su 07:00-15:00
+B|52.31431|8.82221|Karlchen's Backstube|Mo-Sa 07:00-20:00
+B|52.31586|8.88858|Bäckerei Schlomann|Mo-Fr 06:00-13:00,15:00-18:00; Sa 06:00-13:00
+B|52.31741|8.87960|Niemeyer|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-13:00
+B|52.32147|8.90941|Bäckerei Bertermann|Mo-Sa 07:00-19:00; Su 07:00-14:00
+B|52.33437|8.85193|Bäckerei Konditorei Inhaber W. Seele|
+B|52.33541|8.89623|Bäckerei Schlomann|Mo-Fr 06:00-13:00,15:00-18:00; Sa 06:00-13:00
+B|52.33555|8.91801|Karlchen's Backstube|Mo-Fr 07:00-18:00; Sa 07:00-14:00; Su 07:00-11:00
+B|52.35498|8.80813|Bäckerei Wullbrandt|
+B|52.36999|8.98766|Jennys süße Aufträge|
+B|52.37678|8.95471|Bäckerei Bertermann|Mo-Sa 07:00-19:00
+B|52.37730|8.96582|Ferdinands Bäckerei & Restaurant|Mo-Sa 07:00-20:00; Su,PH 08:00-17:00
+B|52.37833|8.96935|Bäckerei Bertermann|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 08:00-17:00
+C|52.30254|8.89384|Eis Café Milano|Mo-Su 12:00-20:00
+C|52.30465|8.91589|Eiscafé Sweet Virginia|Mo-Su 11:00+
+C|52.30686|8.89841|Die Nascherei|Tu-Su 09:00-19:00
+C|52.30843|8.93404|Bäckerei Bertermann|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:00-14:00
+C|52.31161|8.81746|Das Glasbonbon|
+C|52.37724|8.96513|Eiscafe Venecia|
+C|52.37753|8.96515|Café-Konditorei Völlmecke|Mo-Sa 06:05-13:00, Mo,Tu,Th,Fr 14:30-18:00; Su 08:00-17:00; PH off
+C|52.38349|8.88855|Mühlencafe|
+C|52.38609|8.95773|Café Anna|We-Fr 14:00-18:00; Sa,Su,PH 09:30-18:00
+F|52.30727|8.91797||
+F|52.30860|8.84682|Friedhof Hahlen|
+F|52.31187|8.91742|Nordfriedhof|
+F|52.31317|8.82668||
+F|52.31476|8.93143|Friedhof Leteln|
+F|52.31532|8.88672|Friedhof Minderheide|
+F|52.31577|8.95151|Friedhof Aminghausen|
+F|52.31783|8.85903|Gefangenenfriedhof Minderheide|
+F|52.33385|8.89707|Friedhof Kutenhausen|
+F|52.33486|8.83074|Holzhausen II|
+F|52.33491|8.99425|Friedhof Frille|
+F|52.33496|8.92537|Friedhof Todtenhausen|
+F|52.33498|8.88056|Friedhof Stemmer|
+F|52.33666|8.95722|Friedhof Wietersheim|
+F|52.35228|8.84943|Alter Friedhof|
+F|52.35509|8.84542|Neuer Friedhof|
+F|52.36642|8.87795|Friedhof Südfelde|
+F|52.36847|8.99591|Friedhof Lahde|
+F|52.37177|8.97221|Friedhof Petershagen|
+F|52.37347|8.96616|Jüdischer Friedhof|
+F|52.37840|8.88109||
+F|52.38730|8.91305|Friedhof Maaslingen|
+F|52.38868|8.93069|Friedhof Eldagsen|
+F|52.39927|8.85069||
+M|52.30331|8.89311|Nur Market|Mo-Sa 08:00-20:00
+M|52.30400|8.91644|Penny|Mo-Sa 07:00-21:00
+M|52.30402|8.85468|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|52.30702|8.89958|Jet|Mo-Sa 06:00-22:00; Su 07:00-22:00
+M|52.30721|8.89900|Penny|Mo-Sa 07:00-22:00; Su, PH off
+M|52.30766|8.91628|WEZ|Mo-Sa 07:00-20:00
+M|52.30872|8.93382|Penny|Mo-Sa 07:00-21:00; Su off
+M|52.31013|8.88298|Akay Markt|Mo-Fr 08:30-19:00; Sa 08:30-17:00
+M|52.31268|8.88499|Aldi|Mo-Sa 07:00-21:00
+M|52.31277|8.88668|WEZ|Mo-Sa 07:00-22:00
+M|52.31417|8.82205|Combi|Mo-Sa 07:00-21:00
+M|52.32154|8.90912|EDEKA Röthemeier|Mo-Sa 07:00-22:00
+M|52.33558|8.87636|nah und gut Preuß|Mo-Sa 07:00-21:00
+M|52.33559|8.91813|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|52.33936|8.92648|Raiffeisen-Landbund eG Todtenhausen|Mo-Fr 09:00-18:00; Sa 09:00-12:00
+M|52.37396|8.99473|Tankstellenshop|Mo-Fr 06:00-22:00; Sa 07:00-22:00; Su 08:00-22:00
+M|52.37594|8.99665|Lidl|Mo-Sa 07:00-20:00
+M|52.37693|8.95492|Rewe|Mo-Sa 07:00-22:00
+M|52.37719|8.96625|Edeka Röthemeier|Mo-Sa 07:00-22:00
+T|52.30718|8.97393|ToiToi & Dixi Klo|24/7
+T|52.30840|8.97088|ToiToi & Dixi Klo|24/7
+T|52.30860|8.91594||
+T|52.31624|8.88738||
+T|52.33819|8.84235||
+T|52.39508|8.94351||
+W|52.37551|8.96865||
+W|52.37848|8.97029||

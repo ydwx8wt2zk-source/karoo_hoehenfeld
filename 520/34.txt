@@ -1,0 +1,71 @@
+B|52.02944|6.82364|Bäckerei-Konditorei-Geelink|Mo-Fr 06:00-18:30; Sa 05:30-13:00; Su 07:00-11:00
+B|52.03018|6.82427|Ebbing|
+B|52.03122|6.81976|Ebbing|Mo-Fr 06:00-18:30; Sa 06:00-12:30; Su 08:00-11:00
+B|52.03533|6.82537|Mensing|
+B|52.03624|6.82675|Rave|
+B|52.03648|6.82147|Brot & Wein Geelink|
+B|52.03673|6.83276|Mensing|
+B|52.03785|6.83826|Rawers|
+B|52.03976|6.83113|Ebbing|
+B|52.04164|6.82361|Vrenegor|
+B|52.06743|6.98364|Bäckerei Verweyen|
+B|52.06778|6.98123|Verweyen|Mo-Fr 06:00-18:00; Sa 06:00-16:30; Su, PH 07:00-17:00
+B|52.07162|6.91543|Rawers|
+B|52.07349|6.91850|Rawers|
+B|52.07381|6.91836|Bäckerei Franz Schlüter|
+B|52.07485|6.99951|Effing|
+B|52.08088|6.99525|Effing|
+B|52.08988|6.97104|Effing|Mo 06:00-12:00, Th-Fr 06:30-12:30; Sa 06:30-12:30; Su,PH 08:00-11:00
+B|52.09231|6.97570|Verweyen|Mo-Fr 06:00-18:00; Sa 06:00-16:30; Su,PH 07:00-17:00
+B|52.09273|6.96914|Backstube, Bäckerei Verweyen|
+C|52.02341|6.81513|Cafe & Drive In|
+C|52.03103|6.83043|Jugendcafe|
+C|52.03530|6.82348|Venezia Eiscafe|
+C|52.03581|6.82419|Cafe Extrablatt|
+C|52.03587|6.82618|Arcobaleno|
+C|52.03610|6.82458|Café Bloom|Mo-We, Fr 09:00-17:00; Th 09:00-18:00; Sa-Su 09:00-16:00
+C|52.03646|6.82553|Roseweiss|We,Th 11:00-22:00; Fr,Sa 11:00-00:00
+C|52.03648|6.82389|Riviera|
+C|52.04078|6.80829|Voss|Mo-Sa 07:00-21:00; Su 07:30-12:00,13:30-17:00
+C|52.04097|6.80653|Haus Berkelruh|
+C|52.06772|6.98121|Verweyen|Mo-Fr 06:00-18:00; Sa 06:00-16:30; Su, PH 07:00-17:00
+C|52.07142|6.85262|Café im St. Antoniusheim|
+C|52.09227|6.97569|Backshop Verweyen|Mo-Fr 06:00-18:00; Sa 06:00-16:30; Su, PH 07:00-17:00
+F|52.03093|6.82221|alter ev. Friedhof|
+F|52.03382|6.82848||
+F|52.03398|6.82875||
+F|52.03439|6.82829|Alter Friedhof|
+F|52.03928|6.81042|Jüdischer Friedhof|
+F|52.03964|6.80726|Städtischer Friedhof Zwillbrocker Straße|
+F|52.04014|6.81698|Alter Jüdischer Friedhof Vreden|
+F|52.06748|6.85567|Friedhof St. Antoniusheim|
+F|52.06964|6.97649|Friedhof Wüllen|
+F|52.07216|6.90788|St. Georg Ottenstein|
+F|52.09285|6.97429|Alter Friedhof Wessum|
+F|52.09636|6.97484|Neuer Friedhof Wessum|
+F|52.09858|6.86430|Friedhof Lünten|
+M|52.00005|6.91421|Magazin Romanesc Victoria|
+M|52.00376|6.91413|Landhandel Lösing|
+M|52.02988|6.82450|Aldi|
+M|52.03035|6.82450|K+K|
+M|52.03144|6.82176|Lidl|
+M|52.03254|6.82139|Tabak Eck - Naar de gele Kameel|
+M|52.03255|6.82137||Mo-Sa 08:30-19:00
+M|52.03523|6.82534|K&K|
+M|52.03557|6.83400|Aldi|
+M|52.03583|6.82643|Weltladen|
+M|52.03642|6.83285|K+K|
+M|52.03772|6.83841|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|52.04098|6.80864|EDEKA Kutsche|Mo-Sa 07:00-21:00; PH off
+M|52.04258|6.82439|Zenobia|
+M|52.04448|6.87139|Landmetzgerei Wesseler|
+M|52.06614|6.96473|Kaufland|Mo-Sa 07:00-22:00; PH off
+M|52.06709|6.98102|PENNY|Mo-Sa 07:00-21:00
+M|52.06756|6.98365|Behrendt Frischemarkt|Mo,Tu,Th,Fr 09:00-12:30,14:30-18:00, We,Sa 09:00-12:30; PH off
+M|52.07150|6.91527|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|52.07357|6.91871|Edeka Rewer|
+M|52.07499|6.99944|Edeka|
+M|52.09176|6.97008|K+K|
+T|52.03540|6.82303||
+W|52.03574|6.82312||
+W|52.07742|6.98320||

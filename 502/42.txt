@@ -1,0 +1,111 @@
+B|50.20081|8.58246|Kröger's Brötchen|Mo-Fr 07:00-18:30; Sa 07:00-14:00; Su 08:00-11:00
+B|50.20135|8.58143|Wiener Feinbäckerei|Mo-Fr 06:30-18:30; Sa 06:30-13:00; Su,PH off
+B|50.20162|8.58088|Der Bäcker Eifler|Mo-Fr 06:30-19:00; Sa 06:30-18:00; Su 07:00-18:00
+B|50.20297|8.58260|Schäfer Dein Bäcker|Mo-Fr 06:30-18:00;Sa 07:00-16:00;Su,PH 08:00-17:00
+B|50.20892|8.59977|Der Bäcker Eifler|
+B|50.21424|8.56795|Hinnerbäcker|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-12:00
+B|50.21501|8.55351|Markt-Bäckerei|Mo-Sa 07:00-21:00; PH,Su 08:00-11:00
+B|50.21715|8.40292|Café & Konditorei Sabel|Tu-Fr 08:00-18:00; Sa, Su 09:00-18:00
+B|50.22257|8.40632|Die Mühlenbäcker|Mo-Sa 07:00-20:00
+B|50.22561|8.57965|Der Bäcker Eifler|Mo-Sa 07:00-20:00; Su 07:00-16:00
+B|50.23491|8.59953|Hinnerbäcker|
+B|50.23958|8.58638|Bäckerei Moos|Mo-Sa 07:00-22:00
+B|50.24003|8.58660|Hinnerbäcker|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-12:00
+B|50.24646|8.43108|Café Waldschmitt|
+B|50.26875|8.44144|Die Mühlenbäcker|Mo-Sa 07:00-19:00; Su 07:00-14:00
+B|50.27619|8.53143||Sa,Su 10:00-17:00
+B|50.29116|8.50587|Taunusbrot|Mo-Tu 06:00-11:00, We-Sa 06:00-12:00
+B|50.29301|8.51061|Hinnerbäcker|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-11:00
+C|50.20051|8.58281|Schäfer Dein Bäcker|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su,PH 08:00-17:00
+C|50.20091|8.58269|Fräulein Menke|Su-Th 09:00-18:00; Fr-Sa 09:00-19:00
+C|50.20154|8.58105|Orscheler Genuss|Mo-Fr 07:00-18:30; Sa 07:00-15:00
+C|50.20165|8.58109|coffee, ‍brownies & downies|Mo-Fr 08:30-18:00; Sa 09:00-17:00; Su 10:00-16:00
+C|50.20186|8.57874|Kulturcafé Windrose|Su,Mo,PH off; Tu-Th 09:00-22:00; Fr,Sa 09:00-23:00
+C|50.20200|8.57800|Trian Café Bistro|
+C|50.20209|8.57716|Craftwork Coffee & Cake|Mo-We, Fr 10:00-17:00; Sa-Su 11:00-14:00; Th off
+C|50.20209|8.57998|Café Klatsch|Mo-Su 09:00-19:00
+C|50.20212|8.58178|Epinay|Mo-Sa 09:00-21:00; Su,PH 10:00-21:00
+C|50.20249|8.58248|Cafe Heller|Mo-Sa 08:00-18:00; Su,PH 10:00-18:00
+C|50.20258|8.57932|Erste Sahne|Tu-Su 09:30-18:00
+C|50.20278|8.58362|Europa Cafe|Mo-Su 14:00-18:00+
+C|50.21439|8.55844|Eiscafé Epinay|Mo-Sa 10:00-21:00; Su 11:00-21:00
+C|50.21464|8.55636|Eiscafé Corona|Mo-We,Fr,Sa 12:00-20:00; Su 11:00-20:00; Th off
+C|50.21523|8.55383|Café mayi,m|Mo-Sa 09:00-17:00, Su off
+C|50.22705|8.57391|Alte Wache Oberstedten|
+C|50.23419|8.57482|Museumscafé|Tu-Sa 14:00-17:00; Su 10:00-18:00; Mo closed
+C|50.26542|8.45319|Taunus-Stübchen|Sa-Su 12:00-17:00
+C|50.26928|8.44460|Cafe Ochs|
+C|50.27735|8.52394|Martinsklause aus Remsfeld|Mar-Oct PH,Mo-Su 11:00-17:00
+C|50.28962|8.50872|Henrici|Mo-Fr 08:30-15:00
+C|50.28969|8.50907|Otto Ernst|Mo-Fr 06:30-18:30; Sa 06:30-14:00; Jul-Aug Su 07:30-12:00; Sep-Jun 07:30-12:00, 14:00-17:00
+C|50.29024|8.53993|LSC Bad Homburg Clubheim|Sa-Su
+C|50.29259|8.49825|Becker|We-Su 13:00-17:00
+F|50.20774|8.56635|Jüdischer Friedhof Oberursel|
+F|50.20996|8.54011|Hauptfriedhof Oberursel|
+F|50.22180|8.40842|Waldfriedhof Glashütten|
+F|50.22545|8.55984|Waldfriedhof Oberstedten|
+F|50.22839|8.57334|Alter Friedhof Oberstedten|
+F|50.23633|8.40700|Friedhof Oberems|
+F|50.23834|8.42586|Friedhof Niederreifenberg|
+F|50.24409|8.58977|Friedhof Dornholzhausen|
+F|50.24456|8.42893|Alter Friedhof Niederreifenberg|
+F|50.24603|8.43410|Friedhof Oberreifenberg|
+F|50.25945|8.41796|Friedhof Seelenberg|
+F|50.26128|8.45469||
+F|50.26175|8.45368|Friedhof Arnoldshain|
+F|50.26596|8.44910|Friedhof Schmitten|
+F|50.26843|8.42956|Jüdischer Friedhof Schmitten|
+F|50.28067|8.45736|Friedhof Dorfweil|
+F|50.28251|8.54581|Friedhof Obernhain|
+F|50.28784|8.50801|Alter Friedhof|
+F|50.29443|8.46784|Friedhof Brombach|
+F|50.29499|8.41506|Friedhof Finsternthal|
+F|50.29594|8.43654|Friedhof Treisberg|
+F|50.29899|8.45586|Friedhof Hunoldstal|
+M|50.20261|8.58067|Reformhaus Herrmann|Mo-Fr 09:00-19:00; Sa 09:00-18:00
+M|50.20263|8.58181|Netto City|Mo-Sa 07:00-22:00
+M|50.20356|8.59648|Aldi Süd|Mo-Sa 08:00-21:00;Su,PH off
+M|50.20385|8.57978|Rewe|Mo-Sa 07:00-22:00
+M|50.20512|8.57982|Bioladen Ganesha|Mo-Fr 08:00-19:00; Sa 08:00-15:00
+M|50.21169|8.56923|Lidl|Mo-Sa 07:00-21:00
+M|50.21398|8.56632|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|50.21419|8.56041|Oberurseler Markt|Mo-Sa 08:00-20:00; PH off
+M|50.21502|8.55341|Edeka|Mo-Sa 08:00-21:00
+M|50.21503|8.55303|Tabak-Carree-Rhode|Mo-Fr 08:00-19:00; Sa 08:00-18:00
+M|50.21665|8.54977|Handokmall|Mo-Fr 08:30-19:00; Sa 08:30-18:00
+M|50.22148|8.40706|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.22278|8.40640|Rewe|Mo-Sa 07:00-22:00
+M|50.22541|8.57978|REWE Oberstedten|Mo-Sa 07:00-22:00
+M|50.23715|8.59260|REWE To Go|
+M|50.23820|8.43435|Lidl|Mo-Sa 07:00-21:00
+M|50.23951|8.58620|Rewe|Mo-Sa 07:00-22:00
+M|50.24330|8.59410|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|50.26796|8.44109|Rewe|Mo-Sa 08:00-21:30
+M|50.28285|8.58439|Eingang/Kasse|Mo-Su 09:00-16:30
+M|50.28959|8.50872|HENRICI24|24/7
+M|50.29140|8.50964|Evas Bioladen Naturkost Maks|
+M|50.29584|8.51370|PENNY Limes-Blick|Mo - Sa 07:30-21:00
+T|50.20097|8.58062||
+T|50.20232|8.57623||Mo-Su,PH 00:00-00:00
+T|50.20708|8.59960||
+T|50.22596|8.56031||
+T|50.23163|8.45715||Mo-Su,PH 00:00-24:00
+T|50.23664|8.59742||
+T|50.24357|8.44433||
+T|50.24375|8.58969||
+T|50.27572|8.53147||
+T|50.27642|8.52777||
+T|50.27646|8.52882||
+T|50.27742|8.52382||
+T|50.27893|8.52458||
+T|50.28255|8.58555||
+T|50.28297|8.58484||
+T|50.28339|8.58652||
+T|50.28416|8.58421||
+T|50.28545|8.58194||
+T|50.29645|8.56722||
+W|50.20043|8.58360||
+W|50.20180|8.58148||
+W|50.20297|8.57697||
+W|50.22943|8.45091|Feldbergborn|
+W|50.27201|8.54087|Alte Obernhainer Quelle|

@@ -1,0 +1,64 @@
+B|50.50548|9.12788|Pappert Bäcker|
+B|50.57640|9.19450|Knopp|Tu-Fr 07:00-12:30, 14:00-18:00; Sa 07:00-13:00; Su,Mo,PH off
+B|50.57861|9.19890|Vulkan Bäcker|Mo-Fr 07:00-19:00; Sa 07:00-15:00; Su 07:30-11:00
+B|50.58131|9.09424|Halbich|
+B|50.58396|9.04892|Vulkan Bäcker|Sa 07:30-12:00
+C|50.50224|9.12504|Wohnzimmer|
+C|50.50232|9.12471|Eiscafe Zarnardo|
+C|50.50272|9.12354|Cafe zeitlos|
+C|50.50348|9.12499|Vulkan Cafe|Mo-Sa 05:30-18:00; Su,PH 07:00-18:00
+C|50.50357|9.12426|Ha-Jo's Altstadt Bistro|
+C|50.50368|9.12426|Treffpunkt Altstadtbistro|
+C|50.50498|9.12607|CaRe|Mo-Th 09:00-18:00, Fr-Su 09:00-21:00
+C|50.50846|9.13863|Zuckerbäcker Haas|
+C|50.51215|9.14250|Café-Restaurant Vogelpark|Mo-Fr 12:30-17:30; Sa,Su,PH 12:00-17:30
+C|50.57641|9.19448|Knopp|Tu-Fr 07:00-12:30, 14:00-18:00; Sa 07:00-13:00; Su,Mo,PH off
+F|50.50296|9.07847|Jüdischer Friedhof Einartshausen|
+F|50.50346|9.15760|Friedhof Michelbach|
+F|50.50382|9.13039|Friedhof Schotten|
+F|50.50476|9.07063|Friedhof Einartshausen|
+F|50.51510|9.12546|Friedhof Betzenrod|
+F|50.51561|9.02685|Friedhof Gonterskirchen|
+F|50.51749|9.13732|Friedhof Götzen|
+F|50.51999|9.17672|Friedhof Rudingshain|
+F|50.54429|9.02808|Ruheforst Buchwald|
+F|50.54633|9.01347|RuheForst (1) Vogelsberg/Laubach|
+F|50.55373|9.18507|Friedhof Feldkrücken|
+F|50.55596|9.16287|Friedhof Kölzenhain|
+F|50.55917|9.04164|Friedhof Freienseen|
+F|50.56438|9.10319|Friedhof Altenhain|
+F|50.57522|9.18622||
+F|50.57543|9.12571|Friedhof Wohnfeld|
+F|50.57595|9.18967|Kriegsgräberstätte|
+F|50.57831|9.18553|Friedhof Ulrichstein|
+F|50.58054|9.13007|Friedhof Bobenhausen|
+F|50.58193|9.09763|Friedhof Sellnrod|
+F|50.58311|9.14562||
+F|50.58319|9.01609|Friedhof Weickartshain|
+F|50.58398|9.05036|Friedhof Lardenbach|
+F|50.58760|9.04891|Friedhof Klein-Eichen|
+F|50.59158|9.16046|Friedhof Ober-Seibertenrod|
+F|50.59181|9.10524|Friedhof Höckersdorf|
+F|50.59369|9.02812|Friedhof Stockhausen|
+F|50.59710|9.07630|Friedhof Groß-Eichen|
+M|50.50064|9.12758|Lidl|
+M|50.50494|9.12680|EDEKA|
+M|50.50568|9.12818|Edeka|
+M|50.51562|9.02231|Alfreds Dorfladen|Mo,Sa 08:00-13:00; Tu-Fr 08:00-13:00,15:00-18:00
+M|50.57864|9.19879|Nahkauf|Mo-Fr 07:00-19:00; Sa 07:00-15:00; PH off
+M|50.59925|9.07176|EDEKA Fuchs|Mo-Sa 06:00-19:00
+T|50.51159|9.14274||
+T|50.55114|9.01131||
+T|50.55187|9.00844||
+T|50.55228|9.00984||
+T|50.55379|9.00798||
+T|50.57424|9.19459||
+T|50.57453|9.01547||
+W|50.51549|9.02664||
+W|50.52506|9.14311|Hochbehälter Götzen|
+W|50.55916|9.04153||
+W|50.56423|9.10312||
+W|50.58315|9.01659||
+W|50.58327|9.01599||
+W|50.59172|9.10518||
+W|50.59388|9.02808||

@@ -1,0 +1,49 @@
+B|47.80850|9.26713|Bäckerei Baader - Gläserne Backstube|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:30-12:00
+B|47.81049|9.27096|Markt-Bäckerei|Mo-Fr 08:00-19:00; Sa 08:00-18:00
+B|47.81402|9.27279|Bäckerei Baader|Mo-Fr 06:00-18:00; Sa 06:00-12:30; Su off
+B|47.82435|9.25389|Bäckerei Seidel|
+B|47.86027|9.37270|Bäckerei Butscher|Mo-Sa 07:00-12:30; Su 07:30-11:00
+B|47.89578|9.30910|Schwägler|
+C|47.80610|9.38176|Café-Bistro Kurz|Th-Sa 15:00-22:00; Su 10:00-22:00; Mo-We off
+C|47.82069|9.31276|einLaden Bistro|Mo-Tu,Th-Fr 07:00-18:00; We 07:00-13:30; Sa 07:30-12:30; Su off
+C|47.83581|9.33489|Das Landei|Fr,Sa 15:00-22:00
+C|47.88203|9.22329|Cafe Lautenbach|
+C|47.88211|9.22308|CENTRO Laden & Café|
+C|47.88991|9.22037|Schlemmerstall|
+F|47.80238|9.32676||
+F|47.80468|9.23356||
+F|47.80537|9.38150|Friedhof Deggenhausen|
+F|47.81363|9.27211|Friedhof Frickingen|
+F|47.81588|9.32188|FriedWald Elisenruhe|
+F|47.81842|9.34719||
+F|47.82339|9.38944||
+F|47.82391|9.25998||
+F|47.82451|9.31795|Friedhof Heiligenberg|
+F|47.82578|9.30599|FriedWald Heiligenberg|
+F|47.82662|9.25611|Alter Friedhof|
+F|47.83210|9.32445|Friedhof Röhrenbach|
+F|47.84962|9.21825||
+F|47.86520|9.37672|Friedhof Illmensee|
+F|47.86740|9.23931||
+F|47.87316|9.39698||
+F|47.89806|9.30882|Friedhof Denkingen|
+F|47.89992|9.24135|Aftholderberg|
+M|47.81053|9.27106|Frischemarkt Hiller|Mo-Fr 08:00-19:00; Sa 08:00-18:00
+M|47.82070|9.31287|einLaden Heiligenberg|Mo-Tu,Th-Fr 07:00-18:00; We 07:00-13:30; Sa 07:30-12:30; Su off
+M|47.82920|9.31016|Hofladen Lärchenhof|Mo-Su 07:00-20:00
+M|47.86083|9.37432||Mo-Su 09:30-12:30,14:30-21:00; PH open
+M|47.86215|9.23538|HeimatMarkt|24/7
+M|47.86372|9.37596|m+m Frischemarkt|Mo,Tu,Th,Fr 06:30-18:00; We,Sa 06:30-13:00
+M|47.88163|9.22541|Naturkostladen Querbeet|Mo 14:30-17:00; Tu 08:00-12:00,14:30-17:00; Th 08:00-12:00; Fr 08:00-12:00,14:30-17:00
+T|47.81878|9.31045||
+T|47.82174|9.21167||
+T|47.82351|9.30952||
+T|47.86082|9.37440||
+T|47.86292|9.37995||
+T|47.86433|9.37542||
+T|47.87664|9.39571||
+W|47.80357|9.23992||
+W|47.81126|9.27445||
+W|47.82488|9.31748||
+W|47.84700|9.30601||
+W|47.87225|9.39687||

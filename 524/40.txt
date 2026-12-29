@@ -1,0 +1,27 @@
+B|52.40696|8.00304|Bäckerei Justus|Mo-Fr 05:30-18:00; Sa 05:30-17:00; Su 08:00-17:00
+B|52.47971|8.09777|Wolke|Mo-Sa 06:00-19:00; Su 07:30-11:00
+B|52.48015|8.00900|Wolke|Mo-Sa 06:00-19:00; Su 07:30-11:00
+C|52.40701|8.00304|Bäckerei Justus|
+C|52.40709|8.00452|Gelato e Vai|Tu-Su 13:00-19:00
+C|52.44894|8.02687|Café Lindenblüte|Mo-Fr 06:30-20:00, Sa-Su 07:30-20:00
+C|52.47170|8.06989|Café Bauerndiele|We-Su 14:00-18:00; Fr off
+C|52.47859|8.09644|Eiscafe Kiru|
+C|52.48623|8.01578|Riesterei|We 15:00-16:00; Sa 10:00-12:00
+C|52.48857|8.05941|Joliente Kaffeerösterei|Mo-Su 09:00-17:00
+C|52.48869|8.18281|Café Tillia's Fly In|Tu-Su 09:00-18:00+
+F|52.44787|8.02696|Alter Friedhof Klosterkirche Malgarten|
+F|52.44798|8.02747|Neuer Friedhof Klosterkirche Malgarten|
+F|52.47674|8.00945|Friedhof|
+F|52.47939|8.09462||
+F|52.49565|8.02367|Lager Friedhof|
+M|52.40717|8.00934|EDEKA Kuhlmann|Mo-Sa 07:00-21:00
+M|52.41149|8.00692|nah und gut|
+M|52.41358|8.09913|Lamla|
+M|52.47964|8.09805|Combi|Mo-Sa 07:00-20:00; PH off
+M|52.48018|8.00934|Combi|Mo-Sa 07:00-21:00; Su,PH off
+T|52.40801|8.13085||
+T|52.41532|8.03202||24/7
+T|52.42084|8.00195||
+T|52.42338|8.03043||24/7
+T|52.48491|8.01092||
+T|52.49674|8.02448||

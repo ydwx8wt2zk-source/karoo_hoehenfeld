@@ -1,0 +1,56 @@
+B|50.60454|3.83704|Boulangerie LEROY|Mo-Tu 07:30-18:00; Th-Sa 07:30-18:00; Su 07:30-12:30
+B|50.61028|3.95000|La Boîte à Tartines|
+B|50.61313|3.81527|L'Atelier Gourmand|
+B|50.65724|3.87316|L'artisanal|
+B|50.66541|3.81808||
+B|50.67693|3.93345|Le Comptoir du Pain|We-Sa 07:00-18:00; Su 07:00-12:00
+B|50.68566|3.81594|Au bon cantieau|
+B|50.68868|3.85637|Boulangerie Louise|Mo-Sa 07:30-19:00; Su 07:30-12:00; PH 07:30-12:00
+B|50.69532|3.88493|Gourmandine|Tu-Fr 07:30-12:30, 14:00-18:30; Sa 07:30-18:30; Su 07:30-13:00
+C|50.64045|3.92340|Le Vieux Moulin|
+C|50.65311|3.87335|La barrière|Mo-Su 10:00-22:00
+C|50.65927|3.87315|Café de la Gare|
+C|50.68303|3.82737|Recharge Ô Joie|
+F|50.60126|3.84390|Parcelle de dispersion|
+F|50.60147|3.84405|Cimetière de Mévergnies|
+F|50.60150|3.84440|Carré des enfants|
+F|50.60224|3.83948|Cimetière d'Attre|
+F|50.60401|3.89337||
+F|50.60413|3.89353|Parcelle de dispersion|
+F|50.60681|3.89142||
+F|50.61085|3.81453||
+F|50.61091|3.81454|Ancien cimetière d'Arbre|
+F|50.61465|3.95132||
+F|50.61519|3.81719|Cimetière d'Arbre|
+F|50.61962|3.92021|Pelouse de dispersion|
+F|50.61969|3.92015||
+F|50.62146|3.80976|Cimetière de Maffle|
+F|50.62709|3.91125||
+F|50.63447|3.99733||
+F|50.63849|3.88836|Cimetière de Gibecq|
+F|50.64904|3.84662||
+F|50.65268|3.92693||
+F|50.65429|3.80372|Cimetière de Lanquesaint|
+F|50.65683|3.88013|Cimetière de Ghislenghien|
+F|50.66309|3.88903||
+F|50.66441|3.89535||
+F|50.66585|3.82140|Commonwealth War Graves|
+F|50.66585|3.82195|Aire de dispersion|
+F|50.66591|3.82143|Cimetière d'Isières|
+F|50.66657|3.98794|Anciens combattants|
+F|50.66671|3.98788||
+F|50.67287|3.93642||
+F|50.68741|3.81200|Cimetière de Papignies|
+F|50.68982|3.86150|Pelouse des Étoiles|
+F|50.69030|3.86189|Cimetière d'Ollignies|
+F|50.69405|3.80060|Cimetière de Wannebecq|
+F|50.69685|3.88826|Ancien cimetière de Bois-de-Lessines|
+F|50.69888|3.89814|Nouveau cimetière de Bois-de-Lessines|
+M|50.65053|3.92512|Proxy Silly|Mo-Sa 08:00-20:00
+M|50.65443|3.88236|Carrefour Market|Mo 08:30-13:00; Tu 13:00-18:30; We-Sa 08:30-19:30; PH,Su 08:30-18:00
+M|50.66823|3.93790|Vrac|
+M|50.68425|3.89752||
+M|50.68777|3.85855|Petit Magasin "Chez Jennifer"|Tu-Sa 09:00-12:30,14:00-18:30; PH 09:00-12:30
+T|50.61602|3.80420||
+T|50.63895|3.80766||
+T|50.68980|3.86145||

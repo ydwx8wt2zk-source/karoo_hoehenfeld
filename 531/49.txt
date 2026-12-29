@@ -1,0 +1,31 @@
+C|53.10933|9.98356|Coffee Fellows|Mo-Su 06:00-22:00
+C|53.11112|9.98321|Coffee Fellows|24/7
+C|53.14547|9.92243|Hofcafé Bockelmann|Mo-Su,PH 12:00-17:00
+C|53.16549|9.90194|Cafe Forstgut Einem|
+C|53.16581|9.96361|Mein Teegarten|May-Oct We-Su 12:00-18:00
+C|53.17330|9.80962|Gelis Hofcafe|We-Su 14:00-20:00
+C|53.19276|9.97767|Heide Erlebniszentrum|We-Su 10:30-17:00
+C|53.19467|9.97640|Brunnen Cafe|Mo-Su 11:00-18:00
+C|53.19621|9.97590|Hof café Schnucken-Stop|
+C|53.19793|9.97725|Die Teestube|Mo,Fr 14:00-20:00; Tu-Th off; Sa 14:00-21:00; Su 09:00-18:00
+F|53.12016|9.95314||
+F|53.13723|9.97549|Friedwald Lüneburger Heide|
+F|53.19035|9.82205|Wintermoorer Friedhof|
+F|53.19317|9.96514||
+M|53.18552|9.82524|Frischemarkt Max Manke|Mo-Fr 05:00-12:00,15:00-18:00; Sa 05:00-12:00
+M|53.19577|9.97589|Heitmanns Hökerladen|
+T|53.10338|9.81868|WC-Anlage Feriendorf/Pietzmoor|Mo-Su 08:00-19:00
+T|53.10902|9.98335||24/7
+T|53.10927|9.98356||
+T|53.10993|9.98164||24/7
+T|53.11101|9.98313||24/7
+T|53.12572|9.96870||
+T|53.13605|9.80602|Behinderten Toilette|24/7
+T|53.14252|9.91996||
+T|53.16342|9.96044||
+T|53.16370|9.96053|Milchhalle|
+T|53.16560|9.90232||
+T|53.17589|9.88419||
+T|53.19343|9.97656||Mo-Su 10:00-18:00
+W|53.14311|9.91926||
+W|53.18341|9.91644|Forsthaus Helmbuch|

@@ -1,0 +1,93 @@
+B|49.63335|10.00292|Scheckenbach|
+B|49.63819|10.12085|Bäckerei Gebert|
+B|49.65681|10.16584|Bäckerei Friedlein|
+B|49.65700|10.16673|Pröschel|
+B|49.66174|10.06788|BrotHaus|Mo-Sa 06:30-20:00; Su,PH 07:30-10:30
+B|49.66405|10.08520|Bärental Bäckerei Spenkuch|
+B|49.66446|10.06503|Der Bäcker SCHECKENBACH|Mo,Sa 06:30-13:00; Tu-Fr 06:30-17:30; Su 08:00-13:00; PH 08:00-13:00
+B|49.66462|10.06273|Bäckerei Gebert|Mo-Fr 06:30-18:00; Sa 06:00-12:30; PH off
+B|49.66508|10.07550|Marktbäckerei Fuchs|
+B|49.66537|10.06836||
+B|49.66741|10.14413|Bäckerei Gebert|
+B|49.66813|10.14102|Marktbäckerei Fuchs|
+B|49.66871|10.06257|Marktbäckerei Fuchs|Mo-Sa 07:00-18:00; Su,PH off
+B|49.67082|10.09453|Bäckerei Stephan|Mo,Sa 06:00-12:00; Tu-Fr 06:00-18:00; Su off
+B|49.68665|10.14521|Matthäus|
+B|49.69663|10.13490|Bäckerei Matthäus|
+C|49.65699|10.16676|Bäckerei Pröschel|
+C|49.65755|10.16686|CafeMeile|Tu,Fr 15:00+; We 16:00+; Su 14:00+
+C|49.66370|10.06663|Eis Lazzaris|
+C|49.66407|10.06514|Neues Stadtcafe Ochsenfurt|Mo-Su 09:00-19:00
+C|49.66452|10.06442|Café Krüger|Tu-Sa 08:00-18:00; Su 09:00-18:00; Mo off
+C|49.66472|10.06325|Cafe & Bäckerei Spenkuch im alten Rathaus|Mo-Fr 06:30-17:00; Sa,Su 07:30-17:00; PH 13:00-17:00
+C|49.66581|10.06770|SALVA'S Eis & Bar|Mo-Sa 13:00-23:00; Su,PH 11:00-21:00; We off
+C|49.66680|10.14323|Dolce ambiente|
+C|49.66720|10.14257|Cremamarena|Mo,Tu,Th-Sa 11:00-20:30; We,Su 11:30-20:30
+C|49.66721|10.14383||
+C|49.67076|10.09319|Salvas Eisladen|Jun-Aug
+C|49.67076|10.09347|Weinbistro Frickenhausen|Apr-Oct: Mo-Sa 12:00-22:00; Apr-Oct: Su 13:00-22:00
+C|49.68657|10.14501|Matthäus|
+F|49.60053|10.13618||
+F|49.60157|10.10375||
+F|49.60394|10.10638||
+F|49.60630|10.16030||
+F|49.60980|10.06559||
+F|49.61175|10.01404||
+F|49.61716|10.03196||
+F|49.61788|10.18394||
+F|49.62087|10.14780||
+F|49.63352|10.13967||
+F|49.63667|10.12203||
+F|49.64694|10.00008|Friedhof Acholshausen|
+F|49.65335|10.16434||
+F|49.65385|10.02388|Friedhof Tückelhausen|
+F|49.65593|10.04503||
+F|49.66184|10.06589|Hauptfriedhof|
+F|49.66591|10.14242||
+F|49.67104|10.09367|Heldenfriedhof|
+F|49.67113|10.09051||
+F|49.67338|10.14291||
+F|49.67365|10.05151||
+F|49.67881|10.02968||
+F|49.68750|10.08642||
+F|49.69416|10.13493|Friedhof Marktsteft|
+F|49.69886|10.17886|Friedhof Michelfeld|
+M|49.65925|10.16113|diska|Mo-Sa 07:00-20:00
+M|49.66162|10.06743|E-Center Schmidt|Mo-Sa 07:00-20:00; Su,PH off
+M|49.66163|10.06224|Gebr. AX Steinmetz Bildhauer Grabmale|
+M|49.66216|10.07615|ALDI Süd|Mo-Sa 08:00-20:00
+M|49.66219|10.08376|Blacky's Dragon Tattoo|
+M|49.66229|10.07336|Lidl|Mo-Sa 07:00-20:00; Su,PH off
+M|49.66366|10.06671|Zauberschlössle - Der Magie Laden|
+M|49.66398|10.06597|OTTO|
+M|49.66419|10.06616|Melisa Markt|
+M|49.66424|10.07564|bioGalerie|
+M|49.66443|10.06599|Foto Mark|
+M|49.66463|10.05777|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|49.66467|10.06335|Eisenwaren Juks|
+M|49.66488|10.06323|Weltladen - Fairer Handel|
+M|49.66512|10.07513|REWE|
+M|49.66514|10.05896|Kunstgewerbestube St. Michael|
+M|49.66544|10.06330|Quelle Shop|
+M|49.66563|10.06334|Tea-Shirt Geschenke & Tee|
+M|49.66571|10.06331|TerHof|
+M|49.66703|10.14500|Flohmarktladen|
+M|49.66797|10.14070|Rewe|Mo-Sa 07:00-20:00
+M|49.66886|10.06225|Norma|Mo-Sa 07:00-20:00
+M|49.68654|10.14587|NORMA|Mo-Sa 07:00-20:00
+T|49.62543|10.17683||
+T|49.62603|10.01182||
+T|49.62635|10.17502||
+T|49.62665|10.17534||
+T|49.65919|10.16604||
+T|49.66377|10.06558||
+T|49.66584|10.06434|Öffentliche Toilette am Spitäle|24/7
+T|49.66601|10.06311||
+T|49.66808|10.14400||
+T|49.66915|10.07488||
+T|49.67124|10.09264||
+T|49.67177|10.14972||
+T|49.68621|10.03800||
+W|49.62110|10.14789|Cimetière pas de contre indication d'eau non potable|
+W|49.62546|10.17676||
+W|49.67211|10.15012|AquaStar|

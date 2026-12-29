@@ -1,0 +1,56 @@
+B|52.40722|6.89704|Rien Schulten|Tu,We 08:00-18:00; Th,Fr 07:30-18:00; Sa,Su 08:00-16:30
+B|52.41035|6.89765|Twents Broodhoes|
+B|52.49119|6.98093|Lohner Landbäcker|Mo-Sa 08:00-19:00; PH off
+B|52.49322|6.87978|Familienbäckerei Musswessels|Mo-Sa 07:00-19:00; Su,PH off
+B|52.49608|6.88631|Arends|Mo-Sa 06:00-18:00; Su 08:00-18:00
+B|52.49694|6.96242|Bäckerei Arends|Mo-Fr 06:00-18:00; Sa 06:00-12:30
+B|52.49818|6.89082|Biener Landbäckerei Wintering|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 06:00-17:00
+B|52.49902|6.96655|Möhlenkamp|Mo 06:00-12:00,14:00-18:00; Tu 06:00-12:00; We-Fr 06:00-12:00,14:00-18:00; Sa 06:00-12:00
+C|52.40008|6.94234|Rustpunt IJsboerderij 't Groot|
+C|52.40085|6.93369|Rustpunt Minicamping Erve-Bekhuis|
+C|52.40274|6.89734|Rustpunt Erve Höwerboer|
+C|52.40735|6.89526|Van der Poel|
+C|52.40748|6.89643|Pieck Fijn|
+C|52.40758|6.99724|Rustpunt Het Brook|
+C|52.40796|6.89712|Het IJs Atelier|
+C|52.40801|6.89734|Stadscafe 'In Den Guldene Crone"|
+C|52.40824|6.89712|Rien Schulten|
+C|52.40863|6.89324|Engel's Tuin|We-Su 11:00-17:00
+C|52.40863|6.89826|De Wal|
+C|52.41601|6.81080|Rustpunt Camping Bats Jan Tubbergen|
+C|52.42435|6.85357|Theehuis Dennenoord|
+C|52.42684|6.88387|Rustpunt SVR camping De Reke|
+C|52.43424|6.91414|Rustpunt Vakantieverblijf De Springendalse Beek|
+C|52.44191|6.89465|Rustpunt Hoeve Springendal|
+C|52.44651|6.98271|Rustpunt Erve Meestersplaatsje|
+C|52.44864|6.81284|Rustpunt Stayble|
+C|52.47068|6.96186|Malle Mühle|
+C|52.49631|6.88781|Ital. Eiscafé bei Franco|
+C|52.49738|6.93854|Epmann's Hof-Café|
+C|52.49829|6.96671|Eiscafé Tuttobene|
+F|52.40400|6.89716|R.K. begraafplaats Ootmarsum|
+F|52.40565|6.95069||
+F|52.40658|6.88384|Joodse Begraafplaats Ootmarsum|
+F|52.41012|6.89491||
+F|52.42872|6.97967|Rooms-katholieke Begraafplaats|
+F|52.43455|6.83346||
+F|52.47208|6.95904||
+F|52.48663|6.96122|Jüdischer Friedhof|Su-Th 09:00-17:00; Fr 09:00-14:00; Sa off
+F|52.48921|6.88709|Neuer Friedhof|
+F|52.49147|6.88760|Alter Friedhof|
+F|52.49490|6.97567|Kath. Friedhof|
+F|52.49696|6.95865||
+M|52.40998|6.89844|Albert Heijn|Mo-Sa 08:00-21:00; Su 10:00-18:00
+M|52.41045|6.89810|Lidl|Mo-Sa 08:00-21:00; Su 10:00-18:00
+M|52.43362|6.83222|PLUS Droste|Mo-We 08:00-18:00; Th-Fr 08:00-20:00; Sa 07:30-17:00
+M|52.49110|6.98023|K+K|Mo-Sa 08:00-21:00; PH off
+M|52.49290|6.87961|Combi|Mo-Sa 08:00-20:00; PH off
+M|52.49400|6.87754|Lidl|Mo-Sa 07:00-21:00
+M|52.49555|6.88583|K+K|
+M|52.49742|6.89058|Aldi|Mo-Sa 07:00-20:00
+T|52.40476|6.88795||
+T|52.44554|6.84315||24/7
+T|52.48856|6.87987||
+T|52.49617|6.96671||
+W|52.40477|6.88788||
+W|52.40785|6.89747||

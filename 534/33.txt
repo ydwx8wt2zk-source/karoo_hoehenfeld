@@ -1,0 +1,14 @@
+B|53.40628|6.67623|Bakkerij Marinus|Mo-Fr 08:30-17:00; Sa 08:30-16:00
+F|53.40271|6.68138|Algemene begraafplaats Heerdweg|
+F|53.40386|6.74897||
+F|53.40510|6.61029||
+F|53.40577|6.67024|Israëlitische begraafplaats Uithuizen|
+F|53.40638|6.67013|Oude algemene begraafplaats Uithuizen|
+F|53.40658|6.66643|RK Begraafplaats|
+F|53.40797|6.71339|Algemene begraafplaats Uithuizermeeden|
+F|53.41498|6.79288|Algemene Begraafplaats Oosteinde|
+M|53.40492|6.67801|Lidl|Mo-Sa 08:00-21:00; Su 10:00-18:00
+M|53.40565|6.67713|Jumbo|Mo-Sa 08:00-21:00; Su 10:00-18:00
+M|53.40772|6.67411|Albert Heijn|Mo,Tu,We,Th,Fr,Sa 08:00-21:00; Su 09:00-18:00
+M|53.41464|6.72552|PLUS Verstraete|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00; Su off
+W|53.40946|6.67528|Watertappunt OV Hub Uithuizen|

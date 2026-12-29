@@ -1,0 +1,21 @@
+B|52.51789|7.13364|Elsen|
+B|52.51968|7.12963|Musswessels|
+B|52.52071|7.12904|Lohner Landbäcker|Mo-Fr 06:00-19:00; Sa 06:00-18:00; PH off
+C|52.51665|7.13471|Stiftscafé|
+C|52.52265|7.14089|Hof Cafe Rosen|
+C|52.52765|7.19963|Coffee Fellows|24/7
+C|52.52862|7.19675|Coffee Fellows|24/7
+C|52.54119|7.00681||
+C|52.58052|7.09276|Moorbaumschule Vennegerts|
+F|52.51049|7.00255||
+F|52.51260|7.12902|Waldfriedhof|
+F|52.55225|7.12181|Friedhof Füchtenfeld|
+F|52.56048|7.11778|Kriegsgräberstätte Füchtenfeld|
+F|52.56894|7.07295||
+M|52.51954|7.12949|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|52.52076|7.12912|K+K|Mo-Sa 07:00-21:00; PH off
+M|52.56918|7.07232|Ulli's Laden|
+T|52.50552|7.19747||
+T|52.52771|7.19947||24/7
+T|52.52856|7.19690||24/7
+T|52.59524|7.06905||

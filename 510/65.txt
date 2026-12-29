@@ -1,0 +1,45 @@
+B|51.03152|13.15451|Bäckerei Brauer|
+B|51.04211|13.03191|Piefke|
+B|51.04216|13.05674|Nowack's|
+B|51.04913|13.17529|Bäckerei Thümer|Tu-Fr 09:00-16:30
+B|51.05076|13.18705|Bäckerei Thümer|
+B|51.06020|13.18280|Bäckerei Raddatz|Mo-Fr 07:00-19:00; Sa 07:00-17:00; Su,PH off
+B|51.06310|13.18204|Bäckerei Körner GmbH - Filiale|Mo-Fr 07:00-17:00; Sa 07:00-11:00
+B|51.06329|13.18049|Feinbäckerei Zschiesche|
+B|51.06502|13.18977|Bäckerei Franke|Mo-Fr 06:30-12:00; Sa 07:00-09:00
+B|51.06618|13.18664|Bäckerei Schmidt|Mo 05:30-13:00; Tu-Fr 05:30-13:00,14:00-17:00; Sa 05:30-10:00; Su,PH off
+B|51.07087|13.02414|Kuchen-Hof|
+B|51.07227|13.02381|Diedrich|Mo-Fr 06:30-18:00; Sa 06:30-12:00; Su 07:00-09:00,13:00-17:00; PH off
+B|51.07291|13.18522|Bäckerei Schmidt|Mo-Fr 07:00-19:00; Sa 07:00-16:00; Su,PH off
+B|51.07569|13.00800|Groschupf|Mo-Fr 06:30-17:00; Sa 06:30-11:00
+B|51.09860|13.12936||
+C|51.04275|13.01312|Eiscafé Kriebstein|
+C|51.04912|13.17528|Thümer|Mo 09:00-13:00, Tu-Fr 09:00-16:30
+C|51.06470|13.18242|Bäckerei Möbius|Mo-Fr 07:00-16:00; Sa 07:00-11:00; Su 07:00-10:00,13:00-16:00
+C|51.07279|13.02438|Venezia|
+C|51.07308|13.02379|Bäckerei Möbius|Mo-Fr 07:00-18:00; Sa 07:00-12:00,14:00-17:00; Su 07:00-10:00,13:00-17:00
+C|51.07328|13.02107|Ernst's Eis Café & Konditorei|Mo-Tu off; We-Th 10:00-17:00; Fr 08:00-17:00; Sa-Su 07:00-17:00
+F|51.00972|13.14924|Beschwitz-Grabstätte|
+F|51.02599|13.11388||
+F|51.03263|13.14691||
+F|51.04034|13.06174||
+F|51.05073|13.18014||
+F|51.05806|13.18553|Friedhof russischer Kriegsgefangener|
+F|51.06796|13.10036||
+F|51.06859|13.18749|Friedhof Roßwein|
+F|51.07020|13.02639|Waldheimer Friedhof|
+F|51.07868|13.15116||
+F|51.08912|13.08473|Friedhof Knobelsdorf|
+M|51.04912|13.17526|Thümer|Mo 09:00-13:00, Tu-Fr 09:00-16:30
+M|51.05928|13.18331|Penny|Mo-Sa 07:00-20:00; Su, PH off
+M|51.06009|13.18259|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH,Su off
+M|51.06069|13.18300|Das Lädchen|
+M|51.06532|13.17553|Lidl|Mo-Sa 07:00-20:00; Su,PH off
+M|51.06889|13.03192|Penny|Mo-Sa 07:00-20:00
+M|51.07300|13.18484|Edeka|Mo-Sa 07:00-20:00; Su,PH off
+M|51.07401|13.02005|CAP-Markt|Mo-Fr 07:00-19:00; Sa 07:00-16:00
+M|51.07560|13.00778|Lidl|Mo-Sa 07:00-20:00
+T|51.03045|13.01239||
+T|51.03685|13.00628||
+T|51.07372|13.02238||
+W|51.06513|13.18491|Trinkwasserspender am Roßweiner Markt|

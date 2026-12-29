@@ -1,0 +1,80 @@
+B|50.71029|5.27795|Boulangerie - Pâtisserie Liebens|
+B|50.72262|5.34588|Maitre-Boulanger|
+B|50.74963|5.29934|Bakkerij Ceulemants|Tu-Fr 08:00-12:30,13:30-18:00; Sa 08:00-18:00; Su 08:00-12:30
+B|50.75768|5.33341|Bakkerij Swerten|
+B|50.76890|5.35627|Bakkerij Stephane Malais|
+B|50.78875|5.22886|Bakkerij Broughmans|We-Fr 07:00-18:00; Sa 07:00-17:00; PH,Su 07:00-12:00
+C|50.70792|5.25224|Bonjour|
+C|50.71022|5.27824|Café des Ecuyers|
+C|50.74960|5.29941||
+C|50.75434|5.33143|Hoeve-ijs|
+C|50.75736|5.37532|Hoeve Picard IJs|
+C|50.75772|5.33334|Bakkerij Bistro Swerten|
+C|50.76387|5.26295|'n Koud Kunstje|
+C|50.76899|5.35617|Stephane Malais|
+C|50.76967|5.26121||
+C|50.78098|5.29108|Martenshof|
+C|50.78968|5.20654|Cafetaria Airport|
+C|50.79194|5.27520|Hels Ijsje|PH,Mo-Su 13:00-18:00; Th off
+C|50.79585|5.21693|IJssalon Maestro|PH,Tu-Su 12:00-21:00
+F|50.70006|5.21075||
+F|50.70050|5.25058|Cimetière de Waremme|
+F|50.70098|5.38544||
+F|50.70780|5.21760||
+F|50.71012|5.30710|Cimetière de Lantremange|
+F|50.71150|5.29451||
+F|50.71417|5.23733||
+F|50.71582|5.32497||
+F|50.71622|5.39806||
+F|50.71626|5.28174|Begraafplaats Oleye|
+F|50.71972|5.33223||
+F|50.72416|5.39296||
+F|50.72577|5.36067||
+F|50.72852|5.25414||
+F|50.73009|5.25989|Begraafplaats Rukkelingen|
+F|50.73414|5.20878|Begraafplaats Jeuk|
+F|50.73656|5.38416||
+F|50.73710|5.29350|Kerkhof Opheers|
+F|50.73744|5.28139||
+F|50.73830|5.26574|Begraafplaats Mechelen-Bovelingen Achterstraat|
+F|50.74092|5.26171|Begraafplaats Mechelen-Bovelingen Schoolstraat|
+F|50.74639|5.23364|Kerkhof Boekhout centrum|
+F|50.75553|5.30178|Kerkhof Heers|
+F|50.75554|5.21579||
+F|50.75847|5.33284||
+F|50.75947|5.36397|Kerkhof Sint-Pieters-Heurne|
+F|50.76112|5.37354||
+F|50.76311|5.30541||
+F|50.76570|5.31031|Begraafplaats Veulen|
+F|50.76734|5.36709|Begraafplaats Heks|
+F|50.76825|5.25778|Kerkhof Gelinden|
+F|50.76977|5.35764||
+F|50.77069|5.27543||
+F|50.77097|5.31834||
+F|50.77189|5.25545|Begraafplaats Engelmanshoven|
+F|50.78105|5.28941||
+F|50.78174|5.21341|Begraafplaats Aalst|
+F|50.78217|5.33222|Kerkhof Broekom|
+F|50.78246|5.26541||
+F|50.78543|5.25780|Begraafplaats Groot-Gelmen|
+F|50.78979|5.39113|Kerkhof Haren|
+F|50.79374|5.36181||
+F|50.79824|5.32946|Oude begraafplaats Hendrieken|
+M|50.73093|5.34549|Carrefour Market Oreye|Mo 13:00-19:00; Tu-Sa 08:30-19:00; Su 09:00-13:00
+M|50.73572|5.36636|Bio 4 Seasons|
+M|50.73688|5.21079|Buurtwinkel Simke|
+M|50.74101|5.26355|Spar|Tu-Fr 07:00-18:30; Sa 08:00-18:00; Su 08:00-16:00; Mo off
+M|50.75257|5.30227|Delhaize|24/7
+M|50.75417|5.21221|Spar Express|Tu-Fr 08:00-18:00; Sa 08:00-17:00; Su 08:00-12:30
+M|50.75471|5.28771|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|50.77022|5.26769|Spar|Mo-Sa 08:00-19:00, Su 08:00-17:00, Tu closed
+M|50.78753|5.39663|Supra|Mo 07:00-09:00,13:00-18:30; Tu-Fr 07:00-18:30; Sa 07:30-18:00; Su 08:30-12:00
+M|50.79927|5.20998|Esso|24/7
+M|50.79970|5.35917|ALDI|Mo-Sa 08:30-19:00
+T|50.72981|5.24540||
+T|50.75239|5.29512||
+T|50.79156|5.35444||
+W|50.71617|5.28130||
+W|50.75234|5.29519||
+W|50.78065|5.29091||
+W|50.79177|5.27519||24/7

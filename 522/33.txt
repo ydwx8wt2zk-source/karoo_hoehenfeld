@@ -1,0 +1,104 @@
+B|52.24209|6.77218|Hush|Mo-Fr 06:00-21:00; Sa 08:00-19:00; Su 10:00-18:00
+B|52.25592|6.78944|Nollen|Mo-Fr 08:00-18:00; Sa 08:00-17:00
+B|52.26234|6.71373|Ter Avest|Tu-Sa 08:30-17:00
+B|52.26288|6.71357|Van Otten|Mo-Fr 08:00-17:30; Sa 07:30-16:00
+B|52.26402|6.79333|Bakker Bart|Mo-Sa 08:00-17:00; Su 09:30-16:00
+B|52.26579|6.79625|Oonk|
+B|52.26700|6.79495|Banketbakkerij Gustaf|
+B|52.27659|6.79257|Wouda, De Echte Bakker|Tu-Fr 08:00-18:00; Sa 08:00-17:00
+B|52.29603|6.74309|Baker Alink|
+B|52.29863|6.75746|Nollen|
+B|52.29921|6.75670|Limburgia|Mo 08:30-12:00; Tu-Fr 08:30-16:00; Sa 08:30-15:00
+C|52.20466|6.67766|Rustpunt Scheetje Beef|
+C|52.20964|6.65284|Rustpunt Melkgeitenbedrijf Veelers|
+C|52.21210|6.78464|Rustpunt deWieckse|We-Sa 09:00-16:00
+C|52.22632|6.63001|Rustpunt Erve Toeschen|
+C|52.23699|6.75154|Rustpunt Stichting Erve het Geurts|
+C|52.24271|6.64594|Rustpunt Erve Tankink|
+C|52.24701|6.76714|Twents Bierbrouwerij proeflokaal|We-Th 16:00-22:00; Fr-Sa 12:00-23:00; Su 12:00-22:00
+C|52.25360|6.62334||
+C|52.25455|6.65981|Rustpunt de Molensteen|
+C|52.25592|6.78570|'n Zoalt-toorn|Tu-Th,Su 14:00-24:00, Mo,Fr,Sa 14:00-02:00
+C|52.26076|6.75305|Rustpunt Ligt Groen|We-Su 09:30-18:00
+C|52.26240|6.63348|Rustpunt K&K-Pleats|
+C|52.26307|6.71241|Anne|Tu-Su 12:00-18:00
+C|52.26350|6.79398|The 49|
+C|52.26438|6.79498|Poe Poe|
+C|52.26478|6.79293|Snooker en Pool Centrum|Mo-Th 19:00-24:00; Fr 16:00-01:00, Sa 12:00-01:00, Su 12:00-24:00
+C|52.26478|6.79591|Kami Bubble Tea|
+C|52.26513|6.79127|Lili's Eetcafé|Th-Sa 17:00-01:00
+C|52.26517|6.79403|Intenzo Basic Italian|Mo off; Tu-Fr 12:00-22:00; Sa 11:00-22:00; Su 12:00-22:00
+C|52.26531|6.79264|Grand-Café De Twee Wezen|Mo,Tu 09:00-24:00, We,Th 09:00-01:00, Fr,Sa 09:00-02:00, Su 10:00-24:00
+C|52.26541|6.79234|'t Pleintje|
+C|52.26546|6.79336|de Basiliek|Mo-We 09:00-18:00; Th-Sa 09:00-22:00; Su 11:00-21:00
+C|52.26559|6.79280|De Hoptimist|Th-Sa 11:00-01:00, We 11:00-23:00, Su 12:00-23:00
+C|52.26565|6.79261|Jansen|Mo 11:00-00:00; Tu-Th 10:00-00:00; Fr,Sa 10:00-03:00; Su 11:00-24:00
+C|52.26585|6.78967|Café de Cactus|
+C|52.26594|6.79078|Speciaalbiercafé Het Uurwerk|Mo 18:30-00:00; We,Th 16:00-00:00; Fr,Sa 15:00-04:00; Su 14:00-22:00
+C|52.26631|6.79428|Røllesmølle|Mo,Su off; Tu-Fr,PH 10:00-16:00; Sa 09:00-17:00
+C|52.26654|6.79340|Carpe Diem Lunch & Diner|
+C|52.26711|6.71471|Oranjerie|
+C|52.26834|6.79172|Van der Poel|
+C|52.27581|6.79306|Het Trefpunt|
+C|52.27694|6.79370|Café Ortam|
+C|52.28162|6.64865|Rustpunt Boerderij De Horst|
+C|52.28510|6.60423|Rustpunt Stichting Binnengait|
+C|52.29946|6.75303|Mie'n Moat|
+F|52.20129|6.63829||
+F|52.20306|6.78963||
+F|52.21376|6.74398||
+F|52.22600|6.68469|R.K. Begraafplaats|
+F|52.24885|6.71977|Joodse begraafplaats|
+F|52.26154|6.72690|Israelitisch Kerkhof|
+F|52.26170|6.69064|Algemene begraafplaats|
+F|52.26287|6.70609|Rooms-katholieke Begraafplaats|
+F|52.26918|6.78977|Algemene Begraafplaats Bornsestraat|
+F|52.26942|6.79420|Joodse Begraafplaats|
+F|52.28691|6.73602||
+F|52.29925|6.74622|Joodse Begraafplaats|
+M|52.20039|6.63873|Bio Markt Eco Twente|Th-Fr 08:30-18:00; Sa 08:30-13:00
+M|52.20379|6.79880|Gewoon Coop Compact|Mo-Th 08:00-18:30; Fr 08:00-19:00; Sa 08:00-17:00; Su off
+M|52.22481|6.68141|Dagwinkel|Mo-Th 08:00-18:00; Fr 08:00-19:00; Sa 08:00-17:00
+M|52.24309|6.76466|Shell Select|24/7
+M|52.25222|6.78759|Market Istanbul|Th-Sa 09:00-17:00
+M|52.25299|6.69821|De Strookappe Aanhangwagens|
+M|52.25515|6.78626|Albert Heijn|Mo-Sa 08:00-22:00; Su 09:00-21:00
+M|52.25620|6.78934|Jumbo Klieverik|Mo-Sa 08:00-21:00; Su 09:00-18:20
+M|52.25626|6.78387|Toko Anak Mas|Tu-Sa 10:00-17:00
+M|52.25642|6.78928|ALDI|Mo-We,Fr,Sa 08:00-20:00; Th 08:00-21:00; Su 10:00-18:00
+M|52.25789|6.77444|PLUS|Mo-Sa 08:00-20:00; Su 10:00-20:00
+M|52.26125|6.70852|Albert Heijn|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00; Su 11:00-17:00
+M|52.26185|6.70992|Kleinvakheukske Ity|Tu-Fr 09:00-12:30,13:30-18:00; Sa 09:00-16:00
+M|52.26194|6.71307|Dirk|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00; Su 12:00-17:00
+M|52.26217|6.79354|Albert Heijn to go|Mo-Fr 06:30-20:00; Sa 08:00-20:00
+M|52.26258|6.71248|Deuvo Gietvloeren|Th-Sa 10:00-15:00
+M|52.26488|6.79729|LocAsian|
+M|52.26556|6.78855|Lider|Mo-Sa 09:00-19:00; Su 12:00-18:00
+M|52.26564|6.79692|Ekoplaza|Mo 10:00-18:30; Tu-Fr 08:30-18:30; Sa 08:30-18:00
+M|52.26672|6.79350|Sam's Toko|
+M|52.26683|6.79371|Albert Heijn|Mo-Fr 07:00-21:00; Sa 08:00-21:00; Su 10:00-21:00
+M|52.26998|6.77367|Jumbo|Mo-Sa 08:00-20:00
+M|52.27671|6.79227|Albert Heijn|Mo-Sa 08:00-21:00; Su 09:00-20:00
+M|52.27687|6.79182|ALDI|
+M|52.28324|6.77538||24/7
+M|52.29013|6.76835||Mo-Fr 07:00-21:00; Sa 09:00-21:00; Su 09:00-20:00
+M|52.29450|6.76090|PLUS|Mo-Sa 08:00-20:00; Fr 08:00-21:00; Su 12:00-17:00
+M|52.29540|6.75456|AVIA Borne|24/7
+M|52.29587|6.74329|Nettorama|
+M|52.29714|6.73445||Mo-Fr 06:30-21:00 ; Sa-Su 07:30-21:00
+M|52.29785|6.76074|Essie first class Borne|
+M|52.29993|6.75606|Albert Heijn|Mo-Sa 08:00-22:00; Su 10:00-18:00
+T|52.26179|6.79447||
+T|52.26339|6.79290||
+T|52.26444|6.79555||
+T|52.26445|6.79287||
+T|52.26516|6.79036||
+T|52.28518|6.60433||
+W|52.26022|6.71480||
+W|52.26116|6.79350||
+W|52.26222|6.79400||
+W|52.26238|6.79488||
+W|52.26427|6.79262||
+W|52.26582|6.79453||
+W|52.26626|6.79239||
+W|52.29848|6.74900||

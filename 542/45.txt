@@ -1,0 +1,17 @@
+B|54.20080|9.09933|Mühlen Bäcker|Mo-Fr 06:00-18:30; Sa 06:00-13:00;PH off
+B|54.20775|9.08920|Balzers Bistro|Mo-Fr 06:00-17:00; Sa-Su 06:00-12:00
+B|54.20905|9.10920|Eiderland|Mo-Fr 05:00-19:00;Sa 05:00-18:00
+B|54.28458|9.15927|Eiderland-Bäckerei|Mo-We 05:00-12:00; Th,Fr 05:00-18:00; Sa 05:00-12:00
+C|54.21711|9.10636|Waldcafe "Altes Forsthaus"|
+F|54.23740|9.09136||
+F|54.23875|9.09041||
+F|54.27930|9.16073||
+F|54.28697|9.01928||
+M|54.20198|9.08808|Unser Bioladen Rita Prasse|
+M|54.20329|9.08982|Netto Marken-Discount|Mo-Sa 07:00-22:00; Su,PH off
+M|54.20687|9.08676|Lidl|Mo-Sa 07:00-20:00; PH off
+M|54.20778|9.08594|ALDI Nord|Mo-Sa 07:00-20:00; Su,PH off
+M|54.20888|9.10905|Netto Marken-Discount|Mo-Fr 07:00-21:00;Su,PH off
+M|54.23958|9.08666|EDEKA Bill|Mo-Sa 07:00-19:00
+M|54.28342|9.16981|REWE|Mo-Sa 07:00-22:00; Su,PH off
+M|54.28410|9.17254|Netto Marken-Discount|Mo-Sa 07:00-21:00;Su,PH off

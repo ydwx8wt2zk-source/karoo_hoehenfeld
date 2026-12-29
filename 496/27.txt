@@ -1,0 +1,31 @@
+B|49.66968|5.56430|L'Atelier Ponsar|
+B|49.67333|5.56175|La Gourmandise|
+B|49.67373|5.59853|Campagne Boulangerie|We-Fr 07:00-18:00; Sa 07:00-17:00
+B|49.68273|5.52055|Boulangerie Bitaine|Mo-Sa 06:00-18:00; Su,PH 06:00-17:00
+B|49.68596|5.41497|Boulangerie Mille et une miettes|
+C|49.69479|5.42041|Bar à Goûts|Th-Sa 17:00-22:00; Su 16:00-20:00
+F|49.60475|5.48171|Cimetière de Meix-devant-Virton|
+F|49.61718|5.42312|Cimetière de Gérouville|
+F|49.61829|5.40516||
+F|49.61932|5.42577||
+F|49.64673|5.50082|Cimetière de Lahage|
+F|49.64994|5.59543|Cimetière de Buzenol|
+F|49.66147|5.57127|Cimetière de Fratin|
+F|49.66433|5.51473|Bellefontaine Franco-German military cemetery|
+F|49.66547|5.49793|Cimetière de Bellefontaine|
+F|49.67407|5.56516|Cimetière de Sainte-Marie|
+F|49.67724|5.47866|Cimetière de Saint-Vincent|
+F|49.67751|5.51534|Nouveau Cimetière de Tintigny|
+F|49.68374|5.51410|Ancien Cimetière de Tintigny|
+F|49.68835|5.43112|Nouveau cimetière de Jamoigne|
+F|49.69749|5.42139|Ancien cimetière de Jamoigne|
+M|49.60290|5.48141|L'Épicentre|
+M|49.66425|5.49679|Épicerie Coeur de Village|Mo 14:00-19:00; Tu-Fr 08:30-12:00, 13:30-19:00; Sa 09:00-12:00, 13:30-19:00; Su 09:00-12:00
+M|49.67236|5.58694|Glacier de la Ferme du Moulin|Mar-Sep: Th-Sa 14:00-18:00; Oct-Feb: Sa 14:00-18:00
+M|49.67311|5.59279|Intermarché|
+M|49.67342|5.59549|Un poids c'est tout|We-Fr 09:00-12:30,14:00-18:30; Sa 09:00-12:30,14:30-18:00
+M|49.67997|5.43337|Chocolatier|
+M|49.68588|5.50408|Au Panier de Victor|
+M|49.69220|5.41327|Eurospar|Mo 14:00-19:00; Tu-Sa 09:00-19:00; Su 09:00-12:30
+W|49.67456|5.51215||
+W|49.69409|5.48988||24/7

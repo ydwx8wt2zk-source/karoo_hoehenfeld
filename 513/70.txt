@@ -1,0 +1,25 @@
+B|51.35709|14.14103|Bäckerei Ermer|Fr 09:00-18:00, Sa 08:00-11:00; Su,PH off
+B|51.35930|14.16647|Landbäckerei Scholze|Tu-Fr 06:00-17:00; Sa 06:00-11:00; Mo,Su,PH off
+B|51.36828|14.06381|Bäckerei Bresan|
+B|51.36882|14.06437|Bäckerei Emer|Mo-Th 07:00-12:00; Fr 07:00-17:30; Sa 07:00-11:00; Su,PH off
+B|51.37419|14.07042|Raddatz|Mo-Fr 07:00-19:00; Sa 07:00-16:00; PH closed
+B|51.37574|14.07072|Dreißig|Mo-Sa 05:30-20:00; Su 06:00-10:00
+B|51.37834|14.06584|Bäckerei Ermer|Mo-Fr 05:15-18:00; Sa 05:30-12:00; Su 07:00-10:00
+B|51.38813|14.03166|Bäckerei Logk|
+C|51.35227|14.05811|Softeisverkauf Bernsdorf|Tu-Su,PH 14:00-17:30
+C|51.37741|14.07186|Eiscafe Steger|We-Su,PH 12:00-19:00
+F|51.30783|14.12779|Friedhof Zschornau-Schiedel|
+F|51.31721|14.06357||
+F|51.33405|14.01316||
+F|51.34620|14.07148||
+F|51.34765|14.01235||
+F|51.35899|14.16787|Friedhof Oßling|
+F|51.36964|14.06469||
+F|51.37037|14.06867||
+F|51.37172|14.06155|Friedhof Bernsdorf|
+F|51.38195|14.01436||
+F|51.38449|14.15442|Friedhof Zeißholz|
+M|51.36591|14.06237|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.37399|14.07040|Edeka|Mo-Sa 07:00-20:00; PH closed
+M|51.37576|14.07086|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+T|51.36852|14.03512||

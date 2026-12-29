@@ -1,0 +1,58 @@
+B|54.14604|9.07058|Eiderland-Bäckerei|
+B|54.14700|9.07221|Balzer Bäckerei Cafe|
+B|54.17170|9.18263|Der Nordseebäcker Kruse|
+B|54.17539|9.09254|Kalle-Bäcker|
+B|54.17708|9.09399|von Allwörden|Mo-Sa 08:00-21:00; PH off
+B|54.17742|9.18114|Mühlen Bäcker|
+B|54.19050|9.07608|Der Nordseebäcker Kruse|
+B|54.19070|9.09818|Der Nordseebäcker Kruse|Mo-Fr 06:00-18:00; Sa 06:00-12:00;PH off
+B|54.19217|9.08906|Mühlen Bäcker|Mo-Fr 05:00-19:00; Sa 05:00-18:00; Su off
+B|54.19286|9.09111|Heider Confiserie & Kaffeerösterei|Mo-Fr 09:30-13:30,14:00-18:00; Sa 09:00-14:00
+B|54.19409|9.11163|Der Nordseebäcker Kruse|Mo-Fr 06:00-18:00; Sa 06:00-12:00
+B|54.19425|9.09398|Balzers Bistro|Mo-Fr 06:00-17:00; Sa 06:00-13:00; Su 07:00-11:00
+B|54.19454|9.09096|von Allwörden|Mo-Fr 07:00-18:00; Sa 07:00-17:00
+B|54.19495|9.08990|Knaack|
+B|54.19635|9.10456|Der Nordseebäcker Kruse|
+B|54.19749|9.11471|Mühlen Bäcker|Mo-Fr 06:00-18:30; Sa 06:00-17:00
+B|54.19863|9.12377|Heuer-der Elbbäcker|Mo-Sa 08:00-20:00
+B|54.19990|9.08548|Der Nordseebäcker Kruse|
+C|54.15398|9.00073|Cafe Bunte Kuh|Fr-Su 14:00-18:00
+C|54.18550|9.08522|Cafe Klön&Bloomstuv|
+C|54.18620|9.08974|Balzers Bistro|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-11:30
+C|54.19325|9.09120|Eis Café Nelo|
+C|54.19434|9.09466|Cafe Böttcher|Mo-Fr 10:00-18:00;Sa 10:00-16:00;PH off
+C|54.19443|9.09617|Cafe Rosalie|
+C|54.19469|9.09532|GAL|Mo-Th 09:00-18:30; Fr,Sa 09:00-18:30
+C|54.19478|9.09488|Eis-Café Cortina|Mo-Sa 09:30-22:00; Su 11:00-22:00
+C|54.19482|9.09722|Annabella|Mo-Sa 08:30-18:00; Su 12:00-18:00
+F|54.11807|9.17721||
+F|54.14486|9.07393|Neuer Friedhof|
+F|54.14677|9.07333|Alter Friedhof|
+F|54.16985|9.18241|Kirchhof Nordhastedt|
+F|54.18407|9.08300|Südfriedhof|
+F|54.18694|9.07027||
+F|54.19998|9.09557|Nordfriedhof|
+M|54.14800|9.07298|Tante Enso Hemmingstedt|
+M|54.17316|9.18475|Edeka Bill|Mo-Sa 07:00-20:00;Su,PH closed
+M|54.17696|9.09393|famila|Mo-Sa 08:00-20:00;Su,PH off
+M|54.18347|9.09110|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|54.19124|9.09315|Aldi|Mo-Sa 07:00-20:00; PH off
+M|54.19131|9.09146|MARKTKAUF|Mo-Sa 07:00-20:00; PH off
+M|54.19210|9.09068|Die Snacker|
+M|54.19329|9.10067|Avec|
+M|54.19369|9.09101|Reformhaus Engelhardt|Mo-Fr 09:00-18:00; Sa 08:30-14:00; PH off
+M|54.19422|9.08927|Balkan Markt|
+M|54.19449|9.08927|Mikael Markt|
+M|54.19512|9.08937|Kaufland|Mo-Sa 08:00-21:00;PH off
+M|54.19524|9.09782|Spätkauf Heide|
+M|54.19699|9.13197|Lidl|Mo-Sa 07:00-21:00;Su,PH off
+M|54.19814|9.12099|Aldi|Mo-Sa 07:00-21:00; PH off
+M|54.19895|9.12344|E Center Frauen|Mo-Sa 07:00-21:00; PH off
+T|54.17689|9.09388||
+T|54.19177|9.09166||
+T|54.19308|9.10074||06:00-22:00
+T|54.19436|9.09301||
+T|54.19475|9.09044||
+T|54.19557|9.09427||Mo-Su 06:00-22:00
+T|54.19875|9.12386||Mo-Sa 08:00-20:00
+W|54.19405|9.09239||

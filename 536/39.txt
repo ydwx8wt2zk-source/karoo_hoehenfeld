@@ -1,0 +1,38 @@
+B|53.63803|7.84441|Schoof Landbäckerei|
+B|53.66133|7.91627|Lorenz Bäcker Victorbur GmbH|Mo-Fr 06:30-17:00; Sa 06:30-13:00; Su 08:00-11:00
+B|53.66179|7.91695|Buss|Tu,Th,Fr 06:30-12:00,14:00-17:00; We 06:30-12:00; Sa 06:30-11:30
+B|53.69072|7.80784|Bäckerei Ulfers Eden|Mo-Sa 08:00-21:00; Su 10:00-18:00; PH off
+B|53.69113|7.80337|Lorenz Bäcker Victorbur|Mo-Su, PH 06:30-18:00
+C|53.60516|7.92775|Bauernhof Museumscafe|Mo-Su 10:00-13:00
+C|53.61789|7.98255|Café Lüttje Klönstuv|Tu-Su 14:00-18:00
+C|53.66241|7.91903|De Lüttje Teestuuv|Mo-Th 13:00-17:00; Su 13:00-17:00; Fr-Sa off
+C|53.67098|7.92798|Sturmbude|
+C|53.69050|7.80223|Brackwasser|Mo-Su,PH 11:00-17:30 "in der Nebensaison nur am Wochenende"
+C|53.69059|7.80331|Eisstübchen Café Carolinensiel|
+C|53.69090|7.80104|Eiscafé Hafenliebe|We-Mo 11:00-19:00; Tu off
+C|53.69163|7.80139|Valentin's Eisboutique|Mo-Su 07:00-18:00
+C|53.69195|7.80197|Puppencafe|Fr-Su 13:00-17:00
+C|53.69365|7.80447|Tüdelpott|12:00-18:00; PH off
+C|53.69716|7.85516|Pusteblume|
+F|53.60471|7.83931||
+F|53.60750|7.95711||
+F|53.60915|7.95657||
+F|53.62865|7.81420||
+F|53.63426|7.84340||
+F|53.63505|7.92698||
+F|53.63844|7.88145||
+F|53.65830|7.98443||
+F|53.66280|7.91649||
+F|53.66833|7.95180||24/7
+F|53.68678|7.89853|Friedhof Mederns|
+M|53.66692|7.91060|Aldi|Mo-Sa 08:00-20:00; PH off
+M|53.66788|7.90986|Lidl|Mo-Sa 07:00-20:00
+M|53.68831|7.80099|Netto Marken-Discount|Mo-Sa 08:00-20:00; Su 10:00-15:00
+M|53.69029|7.80236|EDEKA Marktplatz Scheidemann|Mo-Su,PH 00:00-24:00
+M|53.69060|7.80811|EDEKA Scheidemann|Mo-Sa 08:00-20:00; Su 10:00-18:00; PH off
+M|53.69081|7.80329||
+M|53.69159|7.80125|Christian Janssen|Mo-Fr 09:30-13:00; Mo,Tu,Th,Fr 15:00-18:00
+T|53.66244|7.91609||Mo-Su,PH 00:00+
+T|53.67551|7.86442||
+T|53.69175|7.80379||
+T|53.69612|7.80655||

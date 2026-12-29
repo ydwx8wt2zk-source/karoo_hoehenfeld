@@ -1,0 +1,32 @@
+B|53.00340|7.41376|Bäckerei Flint|
+B|53.00353|7.49493|Familienbäckerei Musswessels|Mo-Fr 06:00-18:00; Sa 06:00-16:00; Su,PH 07:30-11:00
+B|53.04642|7.44076|Tigris Backstube|Mo-Sa 06:00-12:00; Su 08:00-11:00
+B|53.06900|7.41858|Ganseforth|Mo-Fr 07:00-18:00; Sa 07:00-16:00; Su 08:00-11:00
+B|53.07294|7.43964|H. Tombrink|Mo-Fr 06:30-19:00; Sa 06:30-18:00; Su 06:30-11:00
+B|53.07508|7.44103|Bäckerei Dreyer|Mo,Tu,Th,Fr 05:00-18:00; We 05:00-13:00; Sa 06:00-13:00; Su 07:30-10:30
+B|53.07590|7.44411|Ganseforth|Mo-Sa 07:00-19:00; Su 08:00-11:00
+B|53.08578|7.40211|Bäckerei u. Konditorei Musswessels|
+B|53.08857|7.40354|Musswessels|Mo-Fr 04:00-17:00; Sa 04:00-15:00; Su 08:00-17:00
+C|53.07486|7.44137|Eiscafe Venezia|
+C|53.07875|7.56268|Dat Hofcafé|We-Su 09:30-17:00
+F|53.00269|7.48476|Friedhof Börgermoor|
+F|53.00579|7.40969||
+F|53.01189|7.57345|Begräbnisstätte Esterwegen|
+F|53.03539|7.57261||
+F|53.04153|7.46271|Friedhof St. Marien|
+F|53.07348|7.44396|Friedhof Sankt Michael|
+F|53.07457|7.58304||
+M|53.00345|7.49517|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|53.03601|7.57434|nah und gut|
+M|53.04368|7.46632|Markant nah&frisch Ulrichs|Mo-Sa 06:00-19:00; PH off
+M|53.06916|7.41849|Netto Marken-Discount|Mo-Sa 07:00-21:30; PH off
+M|53.07217|7.43950|Lidl|Mo-Sa 07:00-21:00
+M|53.07312|7.43931|Markant|Mo-Sa 08:00-20:00
+M|53.07462|7.44079|Bulgarische Lebensmittel Nadejda|
+M|53.07617|7.44413|Combi|Mo-Sa 08:00-21:00
+M|53.07664|7.40132|Deine Hofkiste|Th-Sa 07:00-13:00; Th-Fr 15:00-18:00
+M|53.07675|7.44534|ALDI Nord|Mo-Sa 07:00-20:00; PH off
+M|53.08209|7.42136|EDEKA|Mo-Sa 08:00-20:00; PH off
+M|53.08223|7.42959|Tankstelle mit Bedienung|
+M|53.08586|7.40252|EDEKA Sievers|Mo-Sa 07:00-20:00
+T|53.02567|7.54091||

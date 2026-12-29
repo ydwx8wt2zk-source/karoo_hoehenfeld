@@ -1,0 +1,27 @@
+B|54.50191|9.84240|Boysen|Su 07:30-10:30; Mo-Sa 06:30-11:00
+B|54.51925|9.88979|Mordhorst|Mo-Sa 06:00-11:30; Su 07:30-11:00
+B|54.53298|9.98128|Boysen|Mo,Tu,Th,Fr 06:00-12:00,14:30-18:00; We,Sa 06:00-12:00; Su 07:00-10:00
+B|54.54177|9.81794|Hofbäckerei Hecker|Mo-Fr 07:00-18:00; Sa 07:00-13:00; PH,Su off
+B|54.54272|9.80831|Bäckerei Boysen|Mo-Fr 07:00-18:30; Sa 07:00-13:00; Su,PH off
+B|54.57060|9.95641|Mordhorst|
+B|54.57073|9.95832|Boysen|Mo-Fr 07:00-18:30; Sa 07:00-18:00; Su,PH off
+C|54.51247|9.98184|Strandräuber Spelunke|
+C|54.52239|9.94735|MultiGolf Sophienhof|
+C|54.54192|9.81300|Riesby Krog Café|We-Sa 13:00-17:00; Su 08:00-11:30, 13:00-17:00
+C|54.56732|9.87939|Cafe Grünlund|Apr-Oct: Su,PH 14:00-18:00
+C|54.57996|9.82445|Obsthof Stubbe|Fr-Su 09:00-17:00; Mo-Th off
+C|54.58583|9.81811|Zur Schleibrücke|Mo-Su 12:00-18:00
+C|54.58748|9.80339|Gonzo's Café und Biergarten|May-Oct: Fr-Mo 11:30-20:00
+C|54.58835|9.80253|Café Lindauhof|Mar-Oct: Tu-Fr 11:00-19:00; Sa,Su,PH 09:00-19:00; Mo off; Nov,Dec: Sa,Su,PH 09:00-19:00; Jan,Feb: off
+F|54.50066|9.84123|Friedhof Barkelsby|
+F|54.53429|9.98597||
+F|54.54272|9.81346||
+F|54.59395|9.86064|Friedhof Sieseby|
+M|54.50260|9.95716||
+M|54.53169|9.99996|Ostseemarkt Campingplatz Heide|Mo-Fr 08:00-12:00,14:00-18:00; Sa 08:00-18:00; Su 08:00-16:00
+M|54.54299|9.80850|Edeka Reimer|Mo-Fr 07:00-19:00; Sa 07:00-16:00; Su,PH off
+M|54.57066|9.95834|Edeka Hartmann|Mo-Fr 07:00-12:30,14:30-18:30; Sa 07:00-13:00
+T|54.51602|9.98679||
+T|54.58659|9.81601||
+T|54.58714|9.81418||
+T|54.59341|9.86356||24/7

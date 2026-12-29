@@ -1,0 +1,40 @@
+B|52.98707|6.84496|Timmer De Echte Bakker|
+B|52.98749|6.95372|Limburgia|Mo-Fr 08:00-18:00; Sa 08:00-17:00
+C|52.91061|6.81489|Paviljoen de Swieber|
+C|52.94865|6.91677|Rustpunt HolmHuis Brocante & Theeschenkerij|
+C|52.95854|6.86729|Rustpunt 25° Noord|
+C|52.97186|6.97485|Rustpunt Streekhistorisch Centrum|
+C|52.97356|6.88685|Rustpunt ONS Kantelhuis|
+C|52.98576|6.83297|Theehuis|
+C|52.98796|6.85967|Rustpunt koffie-en theeschenkerij Reiling Hoeve|
+C|52.98960|6.95156|V.O.F. 't Mingelmouse|
+C|52.99902|6.93427|Tijger Boba|
+F|52.91256|6.94105||
+F|52.95074|6.91932||
+F|52.95517|6.92913||
+F|52.96772|6.86479||
+F|52.96875|6.97369|Joodse Begraafplaats|
+F|52.97010|6.97516|Gemeentelijke Begraafplaats|
+F|52.97699|6.96384|Gemeentelijke Begraafplaats|
+F|52.97768|6.96444|Begraafplaats NH kerk|
+F|52.97975|6.84754||
+F|52.98935|6.86038||
+F|52.98954|6.86113||
+F|52.99208|6.94707||
+M|52.90849|6.81350|that's fresh|
+M|52.97432|6.95418|ALDI|Mo-Sa 08:00-20:00, Su 12:00-17:00
+M|52.97555|6.95477||Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 08:00-21:00
+M|52.98223|6.96105|Lidl|Mo-Sa 08:00-21:00; Su 12:00-18:00
+M|52.98639|6.95592|Jumbo Froukje Sloot|Mo-Sa 08:00-21:00; Su 12:00-20:00
+M|52.98699|6.84479|Coop|Mo-Sa 08:00-19:00; Su 09:00-17:00
+M|52.98705|6.95432|Nettorama|Mo-Sa 08:00-21:00; Su 12:00-18:00
+M|52.98791|6.95615|Albert Heijn|Mo,Tu,We,Th,Fr,Sa 08:00-21:00; Su 12:00-20:00
+M|52.99088|6.94722|'t doppertje Natuurvoeding|
+M|52.99105|6.94947|ALDI|
+M|52.99282|6.96239||Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 09:00-21:00
+M|52.99432|6.94188|Jumbo|
+M|52.99697|6.96508|Poiesz|Mo,Tu,We,Sa 08:00-20:00; Th,Fr 08:00-21:00; Su 12:00-18:00
+T|52.91094|6.81515||
+T|52.98134|6.83581||
+W|52.98695|6.95610|Watertappunt OV Hub Stadskanaal|
+W|52.98918|6.95110|Watertappunt Stadskanaal Menistenlaan|

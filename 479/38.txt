@@ -1,0 +1,132 @@
+B|47.91033|7.70392|Heitzmann|
+B|47.91524|7.75259|Filiale Bäckerei Heitzmann|Mo-Fr 06:00-18:00; Sa 06:30-17:30; Su 07:00-17:30
+B|47.91556|7.70063|Kaisers Gute Backstube|Mo-Fr 06:30-18:30; Sa 06:30-13:00; Su,PH 08:00-11:00
+B|47.91717|7.74603|Bäckerei Kaiser|
+B|47.91747|7.69800|Heitzmann|Mo-Sa 06:30-18:30; PH,Su 08:00-18:00
+B|47.92117|7.74012|Bäckerei Heitzmann GmbH & Co.|
+B|47.92152|7.70994|Backstand|Mo-Sa 07:00-20:00 open; Su 08:00-20:00 open "Brötchenverkauf"
+B|47.92338|7.74124|Bäckerei Schlecht|Tu-Fr 06:00-12:30,14:00-18:00; Sa 06:00-12:00
+B|47.93662|7.62757||
+B|47.93703|7.72380|Bäckerei Heitzmann|Mo-Sa 07:00-22:00; Su,PH 08:00-11:00
+B|47.93851|7.63358|Kaisers Gute Backstube|Mo-Fr 06:30-18:30; Sa 06:30-13:30; PH,Su 08:00-11:00
+B|47.94012|7.68552|Bäckerei Heitzmann GmbH & Co. KG|
+B|47.94230|7.75424|Kaiser's gute Backstube|
+B|47.95673|7.77614|Stefans Käsekuchen (Werksverkauf)|Mo,Fr 14:00-16:00; Tu,We 13:00-15:00; Th 14:00-18:30; PH -1 day off
+B|47.95864|7.71306|Bäckerei Kaiser|
+B|47.96082|7.75895|Petras Back-Lädele|Sa 06:30-11:00; Su 08:00-11:00
+B|47.96201|7.76814|Kaisers Gute Backstube|Mo-Sa 07:00-20:00
+B|47.96693|7.69475|Bäckerei Dreher|
+B|47.98145|7.79598|Maritas Bäckerlädele|Mo-Th 06:30-16:00; Fr 06:30-15:00
+B|47.98226|7.71515|Kaisers Gute Backstube|Mo-Fr 06:30-18:30; Sa 06:30-18:00; Su,PH 08:00-18:00
+B|47.98564|7.67124|Bäckerei Café Meier|
+B|47.98689|7.79846|Bäckerei Yildirim|Mo-Sa 08:00-18:00
+B|47.98842|7.79266|Reiß-Beck|Mo-Fr 07:00-19:00; Sa 08:00-19:00
+B|47.98985|7.79298|Dreher|Mo-Sa 07:00-20:00
+B|47.99186|7.78900|Heitzmann|
+B|47.99768|7.79511|Heitzmann|Mo-Fr 06:00-18:30; Sa-Su,PH 07:00-18:00
+B|47.99857|7.71456|Bäckerei & Café Second Sandwich Schlesische Wurstspezialitäten|
+B|47.99865|7.79302|Kaisers Gute Backstube|Mo-Fr 06:30-18:30; Sa 06:30-18:00; Su 07:30-18:00
+B|47.99893|7.79247|Heitzmann|Mo-Sa 06:30-13:00; Su 07:30-13:00
+C|47.90794|7.70682|Der Leckerladen|Mo-Fr 08:00-17:00; Sa,Su 08:00-14:00
+C|47.91499|7.69960|Eiscafé Dolomiti|
+C|47.91637|7.62515|Kunstscheune|
+C|47.91712|7.70173|Café Mohrenköpfle|
+C|47.91723|7.69850|Eiscafé Venezia|
+C|47.91726|7.69144|Cafeteria in der Theresienklinik|Mo-Fr 09:00-20:00; Sa,Su,PH 11:00-20:00
+C|47.91810|7.68927|Sahnehäuble|
+C|47.91948|7.70132|Kaisers Gute Backstube|
+C|47.91974|7.69795|Heitzmann|Mo-Fr 06:00-19:30; Sa 06:00-17:00; Su,PH 07:30-18:30
+C|47.92252|7.73133|derKaiser|Mo-Fr 05:00-18:30; Sa 06:30-17:00; Su 07:30-17:00
+C|47.92375|7.68746|Schwarzwald Café|
+C|47.92443|7.69978|Eiscafé Gio Gelati|
+C|47.92456|7.69948|Rustico Da Francesco|Tu-Th 07:30-20:00; Fr 07:30-14:00,17:30-21:00; Sa 08:00-14:00,17:30-21:00; Su 08:00-21:00
+C|47.92568|7.69051|Café Am See|
+C|47.94094|7.68487|Heitzmann BäckereiCafé|Mo-Fr 05:30-18:30, Sa 05:30-18:00, Su 07:00-18:00
+C|47.95838|7.75549|Amici|Tu-Su 12:00-18:00
+C|47.95841|7.76353|Cafe Endlos|Mo-Fr 06:00-18:30; Sa 06:00-18:00; PH,Su 07:00-18:00
+C|47.96168|7.76116|Schwarzwälder Eismanufaktur GmbH|Mo-Fr 08:00-16:30
+C|47.97114|7.72251|Coffee Fellows|
+C|47.98128|7.79543|La Gondola|
+C|47.99869|7.79294|Tutti Frutti Eiscafé|
+C|47.99939|7.79228|Cafe im Glashaus|Mo-Tu,Sa-Su off; We-Fr 14:30-17:30
+F|47.90456|7.65932||
+F|47.91098|7.74907||
+F|47.91170|7.70124||
+F|47.91627|7.62646||
+F|47.92370|7.78649|Friedhof Bollschweil|
+F|47.92451|7.73644||
+F|47.92518|7.67867||
+F|47.93231|7.68326||
+F|47.93324|7.70909||
+F|47.93537|7.64427||
+F|47.93735|7.63321||
+F|47.93893|7.72156||
+F|47.93984|7.75116|Friedhof Pfaffenweiler|
+F|47.94589|7.73407||
+F|47.95585|7.77854|Neuer Friedhof|
+F|47.95662|7.77999|Alter Friedhof|
+F|47.95668|7.67150|Friedhof Hausen|
+F|47.96205|7.76456|Friedhof Wolfenweiler|
+F|47.96988|7.70400|Friedhof Munzingen|
+F|47.97011|7.72371|Friedhof Mengen|
+F|47.97663|7.60375||
+F|47.98166|7.71954|Friedhof Tiengen|
+F|47.98198|7.79041|Friedhof St. Georgen|
+F|47.98276|7.78802|Jüdischer Friedhof|
+F|47.98408|7.64639|Grüninger Friedhof|
+F|47.98899|7.66765|Friedhof Niederrimsingen|
+M|47.90268|7.66924|Bäckerei Klein|
+M|47.91609|7.69967|CAP-Markt|Mo-Sa 07:30-19:00
+M|47.91701|7.74605|Rewe|Mo-Sa 07:00-22:00
+M|47.91717|7.62264|Baumann's|
+M|47.91865|7.70731|ZG Raiffeisen|Mo-Fr 08:30-18:00; Sa 08:30-14:00
+M|47.91912|7.70199|Biomarkt Bad Krozingen|Mo-Fr 09:00-18:30, Sa 08:00-12:30
+M|47.91928|7.70676|Rewe|Mo-Sa 07:00-21:45
+M|47.91979|7.70028|Orient Markt|
+M|47.91991|7.70353|Penny|Mo-Sa 07:30-21:00
+M|47.92112|7.79002|Tante-M|06:00-22:00
+M|47.92132|7.70542|Aldi Süd|Mo-Sa 08:00-20:00
+M|47.92168|7.70981|Edeka Hieber|Mo-Sa 08:00-20:00; PH off
+M|47.92373|7.70708|Lidl|Mo-Sa 08:00-21:00; PH off
+M|47.93695|7.72408|Rewe|Mo-Sa 07:00-22:00; PH off
+M|47.93846|7.63376|Penny|Mo-Sa 07:30-21:00; PH closed
+M|47.94242|7.75407|CAP-Markt|Mo-Sa 08:00-20:00
+M|47.95780|7.77678|Baydar's Dorflädele|Mo,Tu,Th,Fr 08:00-18:30, We,Sa 08:00-14:00, PH off
+M|47.96225|7.76818|REWE|Mo-Sa 07:00-22:00
+M|47.96678|7.69454|Rewe|Mo-Sa 07:00-22:00; PH off
+M|47.97904|7.66248|Tante-M|05:00-23:00
+M|47.98186|7.71788|REWE To Go|Mo-Fr 06:00-21:00; Sa-Su,PH 07:00-21:00
+M|47.98320|7.71936|Edeka Brand|Mo-Sa 08:00-20:00
+M|47.98679|7.79753|Kaufland|Mo-Sa 07:00-22:00; Su,PH off
+M|47.98932|7.79978|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|47.99169|7.78882|Aral Tank- & Waschzentrum Gewerbegebiet Haid|Mo-Su,PH 05:00-24:00
+M|47.99781|7.79526|Lidl|Mo-Sa 07:00-21:00
+M|47.99876|7.79282|Familien Sparmarkt|
+M|47.99913|7.72007|Edeka Brand|Mo-Fr 08:00-20:00; Sa 07:30-20:00; PH off
+M|47.99949|7.79021|Edeka|Mo-Sa 08:00-21:00
+M|47.99983|7.79038|Bio Marktladen|Mo-Fr 08:00-19:00, Sa 08:00-14:00; PH off
+T|47.91046|7.77459||"Bei buchung"
+T|47.91571|7.70041||
+T|47.91695|7.69736||
+T|47.91939|7.69740||24/7
+T|47.91955|7.69766||24/7
+T|47.92026|7.69308||
+T|47.92092|7.73891||Mo-Su 06:00-19:00
+T|47.92566|7.69050||
+T|47.95636|7.77671|Wohnmobilstellplatz Ebringen|
+T|47.96838|7.69927||
+T|47.97045|7.72059||
+T|47.97105|7.72247|Sanifair|
+T|47.98114|7.79319||
+T|47.98822|7.79617||
+W|47.90649|7.70543||
+W|47.91062|7.77425||
+W|47.92247|7.74725||
+W|47.93735|7.76564||
+W|47.93817|7.63549|Atlantis Trinkwassertechnik|
+W|47.93885|7.72160||
+W|47.95015|7.78621||
+W|47.97393|7.78741|Ölebrünnele|24/7
+W|47.97499|7.79710||
+W|47.97588|7.79237||
+W|47.97795|7.79140||

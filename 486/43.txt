@@ -1,0 +1,69 @@
+B|48.60498|8.66054|Backwelt Broß|
+B|48.62419|8.71653|La petite – Die kleine Bäckerei|
+B|48.62513|8.74687|Sehne|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 08:00-17:00
+B|48.62606|8.74252|Bäckerei Raisch|Mo-Sa 07:00-20:00
+B|48.64955|8.77395|Sehne|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-17:00
+B|48.66136|8.69583|Bäckerei Roller|
+B|48.66199|8.69155|Sehne|Mo-Sa 06:30-20:00; Su 08:00-11:00
+B|48.66291|8.69211|Raisch|Mo-Fr 06:00-18:30; Sa 06:00-17:30; Su 08:00-17:30
+B|48.66656|8.68528|VesperKult Bäckerei|Mo-Sa 07:00-19:00
+B|48.69494|8.76703|Wimbis Backhaus|Sa 07:30-13:00
+B|48.69562|8.77154|Bäckerei Raisch|Mo-Fr 06:00-18:00; Sa 06:00-12:00; Su 07:30-11:00
+B|48.69594|8.76685|Haus des Bäckers|
+B|48.69696|8.77709|Bäckerei|
+C|48.61565|8.75444|FSV Wächtersberg e.V.|
+C|48.65408|8.70004|Cafe Waldlust|off
+C|48.65956|8.74372|Café Zimtschnecke|
+C|48.66180|8.69610|Altes Rathaus|
+C|48.66363|8.68963|Eiscafe|
+C|48.69428|8.68955|Bäckerei Haag|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:30-17:00
+C|48.69445|8.68892|Café Zavel|Fr 14:00-18:00; Sa,Su 12:00-18:00
+C|48.69578|8.77199|Alte Feuerwehr|We-Sa 09:30-17:00, Fr 20:00-24:00, Su 14:00-17:00
+F|48.60681|8.61411|Friedhof Berneck|
+F|48.60824|8.65992||
+F|48.60929|8.69981|Friedhof Rotfelden|
+F|48.62058|8.66553|Friedhof Wenden|
+F|48.62111|8.73083|Friedhof Wildberg|
+F|48.62130|8.64425|Friedhof Wart|
+F|48.62253|8.71686|Friedhof Effringen|
+F|48.62313|8.77796|Friedhof Sulz am Eck|
+F|48.62681|8.74468|Alter Friedhof|
+F|48.63708|8.69928|Friedhof Schönbronn|
+F|48.64128|8.63354|Friedhof Martinsmoos|
+F|48.64775|8.77770|Friedhof Gültlingen|
+F|48.65584|8.74117|Friedhof Holzbronn|
+F|48.65712|8.67817|Friedhof Oberhaugstett|
+F|48.66427|8.70410|Friedhof Altbulach|
+F|48.66476|8.69034|Friedhof Neubulach|
+F|48.66874|8.63326|Friedhof Breitenberg|
+F|48.67621|8.67815|Friedhof Liebelsberg|
+F|48.67775|8.62472|Friedhof Oberkollwangen|
+F|48.68376|8.65270|Friedhof Schmieh|
+F|48.68802|8.70937|Friedhof Sommenhardt|
+F|48.69149|8.66575||
+F|48.69226|8.68637|Friedhof Bad Teinach|
+F|48.69451|8.69018|Gotsacker Zavelstein|
+F|48.69513|8.73067|Friedhof Kentheim|
+F|48.69557|8.76905|Friedhof Stammheim|
+F|48.69922|8.68182|Waldfriedhof Zavelstein|
+M|48.61644|8.78024|SUPER MÄRKTLE|Mo-Su 05:00-23:00
+M|48.62602|8.74225|Edeka|Mo-Sa 08:00-21:00
+M|48.63669|8.74625|Lidl|Mo-Sa 07:00-21:00
+M|48.63676|8.74717|Bonjour|Mo-Su, PH 07:00-20:00
+M|48.63884|8.62587|Getränkemarkt Dürr Fruchtsaftkellerei & Getränkevertrieb GmbH|
+M|48.66106|8.69472|Mittendrin Dienstleistungszentrum|
+M|48.66180|8.69147|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|48.66645|8.68488|Edeka|Mo-Sa 08:00-21:00, Su off, PH off
+M|48.68880|8.69059|Bad Teinacher Nudelmanufaktur|Mo-Fr 09:00-12:30,14:00-18:00; Sa 09:00-12:30,14:00-17:00; Su,PH off
+M|48.69426|8.76953|Bio Oase|
+M|48.69703|8.77731|Netto Marken-Discount|Mo-Sa 07:00-22:00
+T|48.62190|8.74560||
+T|48.62502|8.74319||24/7
+T|48.65541|8.70557||
+T|48.67805|8.69188|Sanitärhaus 2|
+T|48.68808|8.68609||
+T|48.68903|8.65056||
+T|48.68922|8.68835||
+T|48.69293|8.69063||
+T|48.69551|8.68860|Öffentliches WC|
+W|48.69502|8.73030||

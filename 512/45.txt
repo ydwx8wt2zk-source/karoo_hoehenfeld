@@ -1,0 +1,43 @@
+C|51.20604|9.06297|Eiscafé Italia Bistro|Mo-Su 11:30-19:00
+C|51.20610|9.06183|Genusswerkstatt|Th-Tu 07:00-18:00
+C|51.20671|9.06082|Café zur Tortenfee|Tu-Su 10:00-17:00; Jan off
+C|51.24881|9.16567|Zur alten Post- Backhaus Schwarz|
+C|51.24934|9.16563|Eiscafé Venezia|
+C|51.24993|9.13673|Café Hasenacker|Tu-Fr 11:00-19:00; Sa-Su 10:00-22:00; Mo off
+C|51.25028|9.15931||
+C|51.27830|9.06110|Rad-Wander-Café Wildwuchs|
+C|51.28013|9.14712|Café Stübchen im Hopfenweg|
+F|51.20619|9.06465|Friedhof Waldeck|
+F|51.20680|9.06479||
+F|51.20934|9.05683||
+F|51.21309|9.00907|Friedhof Nieder-Werbe|
+F|51.22497|9.09340|Friedhof Netze|
+F|51.23922|9.07074||
+F|51.24505|9.01130||
+F|51.24545|9.00306|Friedhof Sachsenhausen|
+F|51.24987|9.16309|Friedhof Naumburg|
+F|51.25295|9.16561|Jüdischer Friedhof Naumburg|
+F|51.27211|9.19241|Friedhof Altenstädt|
+F|51.27675|9.06334|Friedhof Freienhagen (Waldeck)|
+F|51.27915|9.14470|Friedhof Ippinghausen|
+F|51.29732|9.03237|Friedhof Dehringhausen|
+M|51.20580|9.06221|Nahkauf|Mo-Fr 08:00-18:30; Sa 08:00-13:30; Su 09:30-12:00
+M|51.24104|9.01017|Aldi|Mo-Sa 08:00-20:00
+M|51.24164|9.01281|Lidl|Mo-Sa 07:00-21:00
+M|51.24301|9.01062|EDEKA Schmidt|Mo-Sa 08:00-20:00
+M|51.25184|9.16362|Edeka|Mo-Sa 07:00-20:00
+M|51.28202|9.14408|Bürgerladen Ippinghausen|Mo-Sa 07:30-12:00, Mo-Tu 15:00-18:00; Th-Fr 15:00-18:00
+T|51.20317|9.01467||
+T|51.20349|9.05718||
+T|51.20387|9.05522||
+T|51.20679|9.06148||
+T|51.21038|9.00161||
+T|51.24448|9.00673|Rathaus Toilette|
+T|51.24466|9.14170||
+T|51.24990|9.15627||
+T|51.25063|9.15981||
+T|51.27254|9.14466||
+W|51.20600|9.06419||
+W|51.20608|9.06227||24/7
+W|51.27894|9.14470||
+W|51.27955|9.14474||

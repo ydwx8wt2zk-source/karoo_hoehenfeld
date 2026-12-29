@@ -1,0 +1,86 @@
+B|48.80023|9.97300|Bäckerei Köhler|Mo-Fr 06:30-12:30, Mo,Tu,Th,Fr 14:30-18:00, Sa 06:30-12:00, Su 13:30-16:00
+B|48.80138|9.80061|Backparadies Berroth|Mo-Sa 07:00-20:00; PH off
+B|48.80429|9.93811|Mühlhäuser|
+B|48.80459|9.83995|Reimann|Mo-Sa 09:00-20:00
+B|48.80871|9.85490|Bäckerei Ecker|Mo-Fr 06:00-18:00, Sa 06:00-12:30
+B|48.81752|9.92150|Backhaus Schmid-Kuhn GmbH|Mo-Sa 07:00-21:00
+B|48.82085|9.84902|Bäckerei Wendel|
+B|48.82127|9.96252|Holzofenbäckerei Ecker|Mo-Fr 05:30-18:30; Sa 05:30-13:00
+B|48.82134|9.84739|Schmid und Kuhn Filiale|
+B|48.82417|9.95775|Bäckerei Köhler|Mo-Sa 06:00-20:00
+B|48.83006|9.81737|Bäckerei Bläse|Mo-Sa 05:00-18:00; Su 07:00-11:00
+B|48.83025|9.87642|Bäckerei - Konditorei Mühlhäuser|
+B|48.83313|9.87279|Bäckerei Wendel|
+B|48.83480|9.82453|Bäckerei - Konditorei Mühlhäuser|Mo-Fr 06:30-19:00, Sa 07:00-19:00; PH off
+B|48.84204|9.86405||Mo-Sa 08:00-20:00; Su, PH off
+B|48.84940|9.87709|Bäckerei und Konditorei Weith|
+B|48.85202|9.94240|Bäckerei Klingenmaier|Mo-Fr 05:00-18:00, Sa 05:00-13:00
+B|48.85619|9.87974|Bäckerei Ecker|
+B|48.86015|9.88247|Bäckerei Weith|Mo,Tu,Th,Fr 06:00-18:00; We 06:00-13:00; Sa 06:00-12:30
+B|48.88335|9.87630|BackKUltur|Mo-Sa 08:00-20:00; Su, PH off
+B|48.88466|9.87653|Landbäckerei Hilbert|Mo-Fr 05:00-18:00; Sa 05:00-13:00; Su, PH off
+C|48.80103|9.80087|Yipee|Mo-Sa 11:00-20:00; Su,PH off
+C|48.80154|9.80081|Grace|
+C|48.80253|9.80056|Deniz Cafe|
+C|48.80636|9.84867|Carlo & Maria - Saal39|
+C|48.82197|9.96264|Remstal Cafe|
+C|48.84936|9.87628|Gelateria Avigliano|
+C|48.84969|9.87635|Konditorei Café Armin Leinmüller|Mo 08:30-18:00; We-Sa 08:30-23:00; Su 10:30-22:00
+C|48.88525|9.96975|Dorfgemeinschaftshaus Neubronn|
+F|48.80375|9.80421|Leonhards-Friedhof|
+F|48.80750|9.92332||
+F|48.80892|9.85182|Ehemaliger Friedhof|
+F|48.80937|9.85867||
+F|48.82128|9.95858||
+F|48.82181|9.85015||
+F|48.82313|9.92171||
+F|48.82634|9.82241|Friedhof Lindach|
+F|48.82955|9.87738|Friedhof Iggingen|
+F|48.84776|9.88159|Friedhof Leinzell|
+F|48.84779|9.88116|Friedhof Leinzell|
+F|48.84813|9.91701||
+F|48.85228|9.94117||
+F|48.85237|9.83260||
+F|48.85905|9.88106||
+F|48.86990|9.91365||
+F|48.87067|9.94928||
+F|48.87935|9.99490||
+F|48.88535|9.96920||
+F|48.88908|9.82083||
+F|48.89156|9.86446||
+F|48.89397|9.91115||
+F|48.89626|9.93270||
+M|48.80008|9.82229|Lidl|Mo-Sa 08:00-21:00, PH off
+M|48.80123|9.80094|Edeka|Mo-Sa 07:00-20:30; Su, PH off
+M|48.80134|9.80088|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|48.80146|9.80658|SEDA Supermarkt|Mo-Sa 09:00-18:00; Su,PH off
+M|48.80190|9.81713|NORMA|Mo-Sa 07:00-21:00; Su, PH off
+M|48.80407|9.80640|Aldi Süd|Mo-Sa 08:00-20:00; Su, PH off
+M|48.80445|9.84014|Kaufland|Mo-Sa 08:00-22:00, PH off
+M|48.81583|9.95882|Aldi Süd|Mo-Sa 08:00-20:00; Su, PH off
+M|48.81744|9.92117|REWE|Mo-Sa 07:00-21:00
+M|48.82133|9.84758|Edeka Knauerhase|Mo-Sa 07:30-18:00; PH off
+M|48.82216|9.91918|Das Frische-Eck|Mo-Fr 06:00-18:00; Sa 06:00-12:30; Su 07:30-10:30
+M|48.82334|9.95807|Aral|
+M|48.82422|9.95741|Edeka Hudelmaier|Mo-Fr 08:00-20:00; Sa 07:00-20:00; Su, PH off
+M|48.83484|9.82477|Netto Marken-Discount|Mo-Sa 07:00-20:00, PH off
+M|48.84221|9.86430|EDEKA|Mo-Sa 08:00-21:00; Su, PH off
+M|48.84277|9.86559|Lidl|Mo-Sa 07:00-21:00, PH off
+M|48.84899|9.87606|Moni's Lädle|
+M|48.84938|9.90707|Horner Mühle|
+M|48.85314|9.94250|nah und gut|
+M|48.85604|9.87956|PENNY|Mo-Sa 07:30-21:00; PH off
+M|48.88367|9.87615|EDEKA|Mo-Sa 08:00-21:00; Su, PH off
+M|48.89932|9.93538|s’Dorflädle|Mo-Th 06:00-12:30; Fr 06:00-12:30,14:30-18:00; Sa 06:00-12:30
+T|48.80144|9.80039||Mo-Sa 07:00-22:00
+T|48.80788|9.81499||
+T|48.81530|9.92161||
+T|48.82078|9.95874||Mo-Su 09:00-18:00
+T|48.82660|9.82112||
+T|48.87430|9.91464||
+T|48.89391|9.99841||24/7
+W|48.80710|9.92330|Brunnen|
+W|48.81162|9.92472||
+W|48.82083|9.95884||
+W|48.82342|9.96203||
+W|48.82931|9.87761||

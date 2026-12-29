@@ -1,0 +1,80 @@
+B|50.51219|8.39424|redhardt|Mo-Fr 06:00-17:00; Sa 06:00-12:00; Su 07:30-10:30
+B|50.51298|8.27372|Schäfer Dein Bäcker|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 08:00-17:00
+B|50.51541|8.26636|Die Mühlenbäcker|Mo-Sa 06:00-20:00; Su,PH 07:00-17:00
+B|50.51806|8.39113|Bäckerei Pfister|Sa 06:00-13:00
+B|50.51815|8.28827|Jugendraum + Backes|
+B|50.51965|8.39967|Schäfers Backstuben|Mo-Sa 07:00-20:00
+B|50.52006|8.39926|Schäfer Dein Bäcker|
+B|50.52679|8.20676|altes Backhaus|"hier backen die Landfrauen ein paarmal im Jahr"
+B|50.53035|8.30678|Bäckerei Bölzer|Mo-Sa 07:00-20:00
+B|50.53209|8.31410|Bölzer|Mo-Sa 06:00-12:00; Tu 06:00-12:00,14:00-18:00; Su 07:00-10:30,14:00-17:30
+B|50.53692|8.30768|Bölzer Bäckerei & Café|
+B|50.54675|8.36052|Bäckerei und Cafe Schuppner & Koschare|Tu-Fr 06:00-12:30, 14:30-18:00; Sa 06:00-12:30
+B|50.54928|8.35706|Backhaus Redhardt|
+B|50.59652|8.38215|Redhard|Tu-Fr 05:30-16:00; Sa 07:00-13:00; Mo off
+B|50.59671|8.39032|Hermann Redhardt|
+C|50.50842|8.27521||
+C|50.51093|8.27125|Bäckerei Folsche|
+C|50.51343|8.38773|Café & Shop im Schloss|PH,Sa,Su 11:00-16:00
+C|50.51433|8.39042|Eis Café Chintemi|Mo-Su 10:00-21:00
+C|50.51444|8.39019|Kleines Café am Markt|Mo-Su 09:00-18:00
+C|50.51499|8.39226|Café Vogel|Mo-Fr 09:00-17:30; Sa-Su 08:00-17:30
+C|50.52090|8.38107|Café im Seniorenzentrum Falkeneck|Mo-Fr 08:30-17:30; Sa,Su 14:00-17:30
+C|50.52599|8.38258|Cafeteria Orthopädische Klinik|Mo-Fr 08:30-13:00, 14:00-17:00; Sa,Su,PH 10:00-17:00
+C|50.54208|8.36849|Bistro-Pavillon Leun|
+C|50.54333|8.20191|Kleine Stube|
+C|50.54797|8.35899|Eiscafé Venezia|10:00-20:00
+F|50.50167|8.24867|Friedhof Waldhausen|
+F|50.50304|8.31248|Friedhof Drommershausen|
+F|50.50883|8.38948|Friedhof Braunfels|
+F|50.51685|8.29025|Friedhof Selters|
+F|50.51727|8.27177|Friedhof Löhnberg|
+F|50.52068|8.20076|Friedhof Barig-Selbenhausen|
+F|50.53175|8.21920||
+F|50.53483|8.31410|Friedhof Biskirchen|
+F|50.53547|8.33493|Friedhof Tiefenbach|
+F|50.53769|8.39893|Jüdischer Friedhof|
+F|50.53905|8.32214|Friedhof Stockhausen|
+F|50.53919|8.31119|Jüdischer Friedhof Biskirchen|
+F|50.54006|8.26180|Friedhof Niedershausen|
+F|50.54646|8.21188|Friedhof Dillhausen|
+F|50.55151|8.35787|Friedhof Leun|
+F|50.55297|8.30734|Alter Friedhof|
+F|50.55797|8.30586|Neuer Friedhof|
+F|50.56529|8.24048|Friedhof Obershausen|
+F|50.57635|8.29363|Friedhof Allendorf|
+F|50.58082|8.29460|Friedhof Ulm|
+F|50.58225|8.20243|Friedhof Nenderoth|
+F|50.59087|8.21005|Friedhof Odersberg|
+F|50.59528|8.28821|Friedhof Holzhausen|
+F|50.59550|8.24291|Friedhof Rodenroth|
+M|50.51517|8.26451|Penny|Mo-Sa 07:30-20:00; Su,PH off
+M|50.51544|8.26289|REWE|Mo-Sa 07:00-22:00; Su,PH off
+M|50.51567|8.26655|Norma|Mo-Sa 07:30-21:00
+M|50.51589|8.38187|Mixi Müsli|
+M|50.51793|8.39471|Lidl|Mo-Sa 07:00-21:00;PH off
+M|50.51953|8.39926|Edeka|Mo-Sa 07:00-21:00; Su,PH off
+M|50.51968|8.39816|Edeka Neukauf|
+M|50.53051|8.30678|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|50.54237|8.36737|Rewe|Mo-Sa 07:00-22:00; PH off
+M|50.54688|8.36035|Edeka|Mo-Sa 08:00-18:00; Mo,We-Fr 14:30-18:00
+M|50.59291|8.27561|REWE|Mo-Fr 07:00-21:00; Sa 07:00-21:00; Su,PH off
+M|50.59781|8.38226|Emin Markt|
+T|50.51114|8.38317||
+T|50.51351|8.38753||
+T|50.51423|8.39087||
+T|50.51509|8.38613||08:00-21:00
+T|50.51537|8.26281||
+T|50.54000|8.37987||
+T|50.54082|8.36164||
+T|50.54091|8.36122||
+T|50.55105|8.35301||
+W|50.51306|8.23422||
+W|50.51508|8.38611||
+W|50.51543|8.27451|Sauerborn Löhnberg|
+W|50.52953|8.29917|Biskirchener Heilquelle - Karlssprudel|
+W|50.53302|8.30802|Sauerborn Biskirchen|
+W|50.53418|8.33554||
+W|50.54140|8.20973|Sauerborn Probbach|
+W|50.55570|8.20650|Sauerborn Dillhausen|
+W|50.57519|8.21424|Ködinger Quelle|

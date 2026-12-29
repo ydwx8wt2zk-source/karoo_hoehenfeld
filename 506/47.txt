@@ -1,0 +1,56 @@
+B|50.60598|9.47323|Bäckerei Schröter|
+B|50.62182|9.50732|Pappert|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:00-17:00
+B|50.62419|9.45125|Pappert|
+B|50.62620|9.50641|Bäckerei Grenz|Mo,We,Sa 06:00-13:00; Tu,Th,Fr 06:00-18:00; Su 07:30-10:30
+B|50.62949|9.44378|Holzofenbrot|Tu-Fr 07:30-13:00
+B|50.63730|9.40071|Becker|Mo-Sa 06:30-20:00; Su 15:00-20:00
+B|50.67046|9.55683|Lind|
+B|50.67868|9.56241|Café & Bäckerei Guter Gerlach|
+C|50.62158|9.50563|Gelatetia da Santo|
+C|50.62533|9.50533|Roma|
+C|50.62685|9.50044|Luther Bistro Haus Waldeck|Su-Tu, Th 11:00-17:00
+C|50.62951|9.44306|Perilli|Mo-Su,PH 10:00-22:00
+C|50.63728|9.40072|Cafe am Wichhaus|
+C|50.64187|9.51008|Smugglers Inn|
+C|50.67396|9.55995|Vorderburg|Mo-Su,PH 14:30-18:00
+C|50.67396|9.56300|Eiscafé Rossano|
+C|50.67441|9.56196|Eiscafé Venezia|
+C|50.67639|9.56293|Bäckerei Happ|Mo-Fr 05:00-18:00; Sa 05:00-17:00; Su 07:00-17:00
+F|50.61026|9.48040|Friedhof Landenhausen|
+F|50.61339|9.52491|Friedhof Eichenau|
+F|50.62325|9.51297|Friedhof Bad Salzschlirf|
+F|50.62400|9.50880||
+F|50.63044|9.58050|Friedhof Hartershausen|
+F|50.63134|9.44919|Friedhof Angersbach|
+F|50.64152|9.51612|Friedhof Ützhausen|
+F|50.64682|9.57991|Friedhof Uellershausen|
+F|50.65319|9.51931|Friedhof Nieder-Stoll|
+F|50.65336|9.53855||
+F|50.65511|9.43461||
+F|50.66047|9.59719|Friedhof Pfordt|
+F|50.67977|9.42761|Friedhof Wernges|
+F|50.68007|9.55669|Friedhof Schlitz|
+F|50.68196|9.55441|Jüdischer Friedhof|
+F|50.68465|9.47089|Friedhof Willofs|
+F|50.68754|9.57598|Friedhof Hutzdorf|
+F|50.69793|9.59695|Friedhof Sandlofs|
+M|50.62128|9.51296|Edeka|Mo-Sa 08:00-20:00
+M|50.62441|9.45212|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.67433|9.56305|Regionalladen Schlitz|Th-Fr 14:30-18:30; Sa 08:00-13:00
+M|50.67746|9.56361|Edeka|Mo-Sa 07:00-21:00
+M|50.67986|9.56435|Lidl|Mo-Sa 07:00-21:00
+M|50.68069|9.56491|Rewe|Mo-Sa 07:00-21:00
+M|50.68218|9.56726|Norma|Mo-Sa 07:00-20:00
+T|50.62168|9.50446||
+T|50.62270|9.50401||
+T|50.62466|9.50718||
+T|50.62541|9.50435||
+T|50.63063|9.46367||
+T|50.63140|9.44912||
+T|50.63650|9.58601||
+T|50.63673|9.40073||
+T|50.63853|9.40171||
+T|50.64369|9.40706||
+T|50.65693|9.53361||
+T|50.67068|9.56690||
+T|50.67387|9.56056||

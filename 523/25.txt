@@ -1,0 +1,110 @@
+B|52.30601|5.04135|Banketbakkerij J.J. Wesselman|
+B|52.30647|5.04138|Bakkerij Cor Mühl|
+B|52.30768|5.04149|Ons Backhuys|
+B|52.30826|5.04078|Bakkerij Abbekerk|Mo-Fr 07:30-18:00; Sa 07:30-16:00
+B|52.31834|5.04431|Bakker van Maanen|Mo-Sa 08:00-18:00; Su 09:00-14:00
+B|52.32696|5.11595|Bakkerij Tetteroo Muiderberg|
+B|52.33018|5.06978|Bob Bakt|We-Sa 08:30-16:00; Su 08:30-13:30
+B|52.34673|5.14998|Fijnbakkerij Bouman|
+B|52.34674|5.15008|Bakkerij de Bakfiets|
+B|52.35142|5.00674|Lia Brood- en Banketbakkerij|
+C|52.30634|5.04161|Lunchroom 't Hoekje|Mo-Tu,Th-Fr 08:30-17:00; We off; Sa-Su 09:00-17:00
+C|52.30825|5.04098|Nelis' IJssalon|We-Sa 10:00-22:00, Mo,Tu 13:00-22:00, Tu 09:30-13:00, PH,Su 11:00-22:00
+C|52.31186|5.04377|Stationshuiskamer|Mo-Fr 06:00-19:00; Sa-Su 09:30-16:30
+C|52.31814|5.04418|Grand Café Deux|
+C|52.32749|5.11785|Kafee|Tu-Su 10:00-16:00
+C|52.32845|5.12238|De Leeuwenkuil|
+C|52.33372|5.07182|Tuinkamer|Mo-Su 10:00-17:00
+C|52.34673|5.14992|IJspressi|
+C|52.34834|5.15246|Take a break|Mo-Th 08:00-17:00; Fr 08:00-23:00; Su 10:00-17:00
+C|52.35201|5.00191|Espressofabriek|Mo-Fr 08:00-17:00; Sa-Su 09:00-17:00
+C|52.35224|5.00745|IJscuypje|Mo-Su 12:00-22:00
+C|52.36776|5.19070|Stations Huiskamer|Mo-Fr 06:00-18:00; Sa 09:00-15:00
+C|52.39094|5.17931|De Kapitein|
+F|52.30414|5.19673|Begraafplaats Nieuw Valkeveen|
+F|52.30423|5.01216|Algemene begraafplaats Driemond|
+F|52.30482|5.19942|Natuurbegraafplaats Nieuw Valkeveen|
+F|52.31304|5.04972|Begraafplaats Landscroon|
+F|52.32632|5.10784|Joodse Begraafplaats Muiderberg|
+F|52.32641|5.06347|R.K. Begraafplaats|
+F|52.32792|5.12060|Algemene Begraafplaats|
+F|52.32875|5.06236|Algemene Begraafplaats Muiden|
+F|52.32899|5.11417||
+F|52.38030|5.18814|Joodse begraafplaats|
+F|52.38073|5.18862|Vlinderveld|
+F|52.38093|5.18889|Grafkamer 2|
+F|52.38100|5.18849|Grafkamer 3|
+F|52.38120|5.18689|Grafkamer 8|
+F|52.38120|5.18749|Familiehofjes|
+F|52.38140|5.18634||
+F|52.38145|5.18985|Familiehofjes|
+F|52.38148|5.18940|Grafkamer 1|
+F|52.38153|5.18713|Grafkamer 7|
+F|52.38161|5.18904|Grafkamer 5|
+F|52.38165|5.18797|Begraafplaats en Crematorium Almere|
+F|52.38172|5.18661|Begraven naar het Oosten|
+F|52.38183|5.18960|Grafkamer 6|
+F|52.38190|5.19011|Islamitische begraafplaats - Raza ul Mawa|
+F|52.38207|5.18767|Grafkamer 9|
+F|52.38229|5.18707|Urnentuin|
+F|52.38255|5.18828|Grafkamer 10|
+M|52.30261|5.03551|Tony's Coffee & More|Mo-Fr 06:00-23:00; Sa-Su 08:00-23:00
+M|52.30475|5.14574|AH Pickup point|
+M|52.30620|5.04021|Vomar|Mo-Sa 07:30-22:00; Su 08:00-22:00
+M|52.30649|5.03973|Albert Heijn|
+M|52.31049|5.03294|DekaMarkt|
+M|52.31061|5.03381|Albert Heijn|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00; Su 12:00-17:00
+M|52.31064|5.03411|Boz Versmarkt|
+M|52.31383|5.04205||Mo-Fr 06:00-21:00; Sa 08:00-21:00; Su 09:00-21:00
+M|52.31854|5.04409|Albert Heijn|Mo-Sa 07:00-22:00; Su 08:00-22:00
+M|52.32080|5.07805|SPAR express|24/7
+M|52.32185|5.08352|Shell Select|24/7
+M|52.32727|5.11664|SPAR van den Bosch|Mo-Fr 08:00-19:00; Sa 08:00-18:00; Su 10:00-18:00
+M|52.33020|5.06833|Verswinkel Pronk|
+M|52.33283|5.05292|Albert Heijn|Mo-Sa 08:00-22:00; Su 09:00-22:00
+M|52.33479|5.02117|Lidl|Mo-Th 08:00-21:00; Fr 08:00-22:00; Sa 07:00-21:00; Su 09:00-20:00
+M|52.33490|5.02181|Albert Heijn XL|Mo-We 08:00-20:00; Th,Fr 08:00-21:00; Sa 08:00-20:00
+M|52.34045|5.13727|PLUS|Mo-Sa 08:00-21:00; Su 09:00-21:00
+M|52.34606|5.15291|Albert Heijn|Mo,Tu,We,Th,Fr 07:00-22:00; Sa,Su 08:00-22:00
+M|52.34917|5.17447|SPAR express|Mo-Sa 06:00-24:00; Su 08:00-24:00
+M|52.35193|5.00833|Versmarkt|Mo-Sa 08:00-19:00; Su 10:00-18:00
+M|52.35221|5.13911|Albert Heijn|Mo,Tu,We,Th,Fr,Sa 07:00-22:00; Su 08:00-22:00
+M|52.35222|5.00735|Midnight IJburg|Mo-Sa 10:00-03:00, Su 18:00-24:00
+M|52.35258|5.00853|DekaMarkt|Mo-Su 08:00-22:00
+M|52.35694|5.15457|PLUS|Mo-Sa 08:00-22:00; Su 08:00-21:00
+M|52.35695|5.15407|Minisupermarkt|
+M|52.35761|5.18313|Vomar|Mo-Sa 07:00-22:00; Su 08:00-22:00
+M|52.36680|5.19065|Albert Heijn|Mo,Tu,We,Th,Fr,Sa 07:00-21:00; Su 08:00-21:00
+M|52.37077|5.17964|PLUS|Mo-Su 08:00-21:00
+M|52.38227|5.19859|Albert Heijn|Mo,Tu,We,Th,Fr,Sa 07:00-22:00; Su 08:00-22:00
+M|52.38867|5.17807|Vomar|Mo-Sa 07:30-22:00; Su 08:00-22:00; PH 08:00-19:00
+T|52.30582|5.00334||
+T|52.30949|5.14519||
+T|52.31048|5.14368||
+T|52.31620|5.14567||
+T|52.32172|5.08343|2theloo|
+T|52.32788|5.06281||Mo-Su 09:00-21:00
+T|52.32892|5.14874||
+T|52.32940|5.11989||
+T|52.32995|5.14444||
+T|52.33479|5.02205||
+T|52.33487|5.14235||
+T|52.33799|5.13188||
+T|52.33858|5.13643||
+T|52.33932|5.13335||
+T|52.35703|5.15373||
+W|52.30715|5.01896||
+W|52.30725|5.04549||
+W|52.31172|5.04393||
+W|52.31696|5.04677||
+W|52.32917|5.11999||
+W|52.32998|5.14444||
+W|52.33007|5.07163||
+W|52.33489|5.14238||
+W|52.33851|5.09148||
+W|52.33860|5.13645||
+W|52.34990|5.00744||
+W|52.35395|5.02994||
+W|52.35504|5.00013||
+W|52.36788|5.19054||
+W|52.39687|5.00105||

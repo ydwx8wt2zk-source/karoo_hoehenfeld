@@ -1,0 +1,23 @@
+B|53.61740|8.62793|Berger's|Mo-Sa 06:00-18:00; Su 07:00-11:00
+C|53.68584|8.68361|Melkhus Hof van Heuckelum|
+F|53.60973|8.68507|Friedhof Wehden|
+F|53.61149|8.60917|Friedhof Langen|
+F|53.61724|8.73300|Friedhof Drangstedt|
+F|53.62036|8.64072|Friedhof Debstedt|
+F|53.63517|8.79056|Friedhof Fickmühlen|
+F|53.63939|8.61811|Friedhof Sievern|
+F|53.64294|8.67230|Friedhof Hymendorf|
+F|53.66352|8.79998|Friedhof Flögeln|
+F|53.67598|8.67882|Alter Friedhof|
+F|53.68443|8.68592|Friedhof Am Theesberg|
+F|53.69251|8.62428|Friedhof Holßel|
+M|53.61275|8.75266|Tante Enso Drangstedt|Mo,We,Fr 08:00-12:00,16:00-18:00; Th,Sa 08:00-12:00
+M|53.61747|8.62767|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|53.64540|8.60499|Tante Enso|
+M|53.67762|8.68706|EDEKA Eschermann|
+M|53.68812|8.61952|Spar|Mo-Fr 06:30-18:00; Sa 06:30-14:00; Su 06:30-10:00
+T|53.60749|8.65903||
+T|53.60882|8.65825||
+T|53.60953|8.60310||Mo-Su 18:00+ off // "with eurokey"
+T|53.61166|8.60817||
+T|53.63931|8.61700||

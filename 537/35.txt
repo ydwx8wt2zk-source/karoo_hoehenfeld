@@ -1,0 +1,51 @@
+B|53.70519|7.14024|Strandbäcker|Mo-Su,PH 07:00-17:00
+B|53.70608|7.14391|Insel-Bäckerei Bethke|Tu-Sa 07:00-17:00; Su 07:30-12:00
+B|53.70733|7.14397|Norderneys Konditorei|Mo-Sa 07:30-12:00
+B|53.70741|7.13913|Inselloft Bäckerei|Tu-Su 07:00-17:00
+B|53.70742|7.14683|Middelberg|Mo-Su 06:00-18:00
+B|53.70749|7.14708|Grünhoff|Mo-Sa 06:30-13:00; Su 07:30-13:00
+B|53.70766|7.14716|Insel-Bäckerei Bethke|Tu-Sa 06:30-17:00; Su 07:30-12:00
+B|53.71389|7.16991|Inselbäckerei Bethke|Tu-Fr 06:00-13:00,14:00-17:00; Su 07:30-12:00; "Ausserhalb der Saisson eingeschränkte Zeiten"
+C|53.70472|7.14409|Cafe Extrablatt|Mo-Su,PH 09:00-24:00
+C|53.70479|7.14636|Frieseneis|Tu-Su 11:00-18:00
+C|53.70514|7.14325|Stadtcafé|We-Sa 09:00-18:00; Su 09:00-17:00
+C|53.70532|7.14013|Strandcafé|
+C|53.70566|7.14284|Eis-Bäckerei|
+C|53.70577|7.14236|Waffelbäckerei|We-Mo,PH 13:00-17:00
+C|53.70581|7.14403|Eiscafé Norderney|
+C|53.70582|7.14230|Bittersüss|Mo-Fr 13:00-17:00; PH open
+C|53.70701|7.13836|Marienhöhe Norderney|We-Su 12:00-22:00
+C|53.70710|7.14323|Gran Café Veneziano|
+C|53.70729|7.14527|Eiscafé San Marco|Tu-Su,PH 10:00-22:00; Mo off
+C|53.70753|7.14438|Kaffeegenießerei Norderney|Mo-Sa 09:00-17:00
+C|53.70770|7.14754|Eis Café Ristorante Salento|Th-Tu 11:00-21:00
+C|53.70773|7.14807|Bar Silvi|We-Mo 09:30-19:30
+C|53.70899|7.14417|Inselbuden Norderney|
+C|53.71248|7.15098|SurfCafe|Mo-Su 10:00-22:00
+C|53.71344|7.17462|Meierei|Tu-Su 11:00-22:00; Mo off
+C|53.71427|7.15873|Cornelius|
+F|53.70639|7.14233|Alter Norderneyer Friedhof|
+F|53.70892|7.15279|Friedhof der ev.-luth. Kirchengemeinde Norderney|
+F|53.71444|7.18891|Tierfriedhof Norderney|
+M|53.70002|7.15887|EDEKA|Mo-Sa 08:00-19:00; Su,PH 10:00-17:00
+M|53.70087|7.15678|Penny|Mo-Sa 07:00-21:00; Su 09:00-17:00
+M|53.70563|7.14211|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su 10:00-18:00
+M|53.70599|7.14220|Weltladen Regenbogen|Mo-Fr 10:00-12:30, Tu,Th,Fr 16:00-18:00, Su 11:00-12:00
+M|53.70689|7.14558|Stoppel's Lüttje Laden|Mo-Sa 09:00-13:00,15:00-22:00; Su 16:00-22:00
+M|53.70748|7.14720|Mein Inselmarkt|Mo-Sa 08:00-19:00; Su 10:00-18:00
+M|53.70824|7.15783|Netto Marken-Discount|Mo-Sa 08:00-20:00; Su 10:00-18:00
+M|53.70928|7.14637|Combi|Mo-Sa 06:00-23:00; Su,PH 10:00-18:00
+M|53.71348|7.16835|Manfred Kruse Mein Inselmarkt|Mo-Fr 08:00-18:30; Sa 08:00-18:00; Su 09:00-13:00,16:00-18:00
+T|53.70163|7.14281||
+T|53.70401|7.14021||
+T|53.70454|7.14531||
+T|53.70479|7.15584||
+T|53.70647|7.13847||
+T|53.70824|7.13884||
+T|53.70828|7.15151||
+T|53.71245|7.15078||
+T|53.71350|7.15580|Tante Theda|
+T|53.71406|7.15737||
+T|53.71588|7.16618||
+T|53.71625|7.16368||
+W|53.70959|7.14698||

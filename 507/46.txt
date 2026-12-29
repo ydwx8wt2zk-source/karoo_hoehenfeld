@@ -1,0 +1,62 @@
+B|50.71494|9.21784|Lind|
+B|50.71500|9.22206|Lind|
+B|50.73556|9.27621|Bäckerei - Konditorei Günther|
+B|50.74287|9.25762|Pappert|Mo-Fr 07:00-19:00, Sa 07:00-18:00, Su 07:00-17:00
+B|50.74576|9.26741|Stadtbäckerei Rahn|
+B|50.75050|9.27077|Markt-Cafe|
+B|50.75111|9.26629|Guter Gerlach|Mo-Fr 06:00-18:00, Sa closed, Su 07:30-18:00
+B|50.75139|9.27062|Günther|Mo-Fr 07:00-18:00; Sa 07:00-13:00; Su 07:30-11:00
+B|50.75173|9.27881|Schwälmer Brotladen|Mo-Fr 06:30-18:30, Sa 06:30-16:30, Su 07:00-17:30
+B|50.75241|9.26790|Schwälmer Brotladen|
+B|50.75304|9.27768|Guter Gerlach|
+B|50.75945|9.23018|Selzer's Backshop|Mo-Sa 06:30-13:00, Mo-Fr 15:00-18:00
+C|50.71493|9.22164|Perilli|
+C|50.73822|9.24693|Eni Café|
+C|50.74974|9.26948|Cafe Rahn|Mo 07:00-14:00; Sa 07:00-17:00; Su 13:30-17:00; Tu-Fr 07:00-18:00
+C|50.75014|9.27177|Das Kleine Café|
+C|50.75022|9.27009|Eiscafé Italia|
+C|50.75079|9.27259|Gelateria Da Antonio|
+C|50.75093|9.27088|buonissimo|Mo-Sa 10:00-18:00;Su 12:00-18:00
+C|50.75103|9.27261|Bistrinna|Tu-Fr 08:00-11:00; Sa-Su 09:00-12:00
+C|50.75211|9.27045|Eiscafe Venezia|
+C|50.75274|9.27011|Ludwig - espressobar & bistro|Mo-Fr 08:00-18:00, Sa 09:00-17:00
+C|50.75941|9.22866|Antikgalerie & Vinothek|
+C|50.76016|9.35893|Segafredo|
+F|50.70102|9.29468|Friedhof Hopfgarten|
+F|50.71196|9.22374|Friedhof Romrod|
+F|50.71385|9.24288|Friedhof Liederbach|
+F|50.71483|9.33642|Friedhof Rainrod|
+F|50.72441|9.26948||
+F|50.73253|9.26993|Friedhof Altenburg|
+F|50.74714|9.35125|Friedhof Eifa|
+F|50.75546|9.20195|Friedhof Angenrod u. Billertshausen|
+F|50.75583|9.26488|Friedhof Alsfeld|
+F|50.75622|9.26565|Jüdischer Friedhof Alsfeld|
+F|50.75801|9.23903|Friedhof Leusel|
+F|50.76711|9.29403|Friedhof Eudorf|
+F|50.77384|9.35956||
+F|50.77474|9.35912|Friedhof Berfa|
+F|50.77825|9.22694||
+F|50.78116|9.33274|Friedhof Elbenrod|
+F|50.78341|9.29452|Freiherren von Rotsmann|
+F|50.78497|9.25675|Friedhof Schwabenrod|
+F|50.79385|9.31061|Friedhof Hattendorf|
+M|50.71487|9.21803|Rewe|Mo-Sa 07:00-21:00
+M|50.74184|9.25700|Aldi|Mo-Sa 07:00-20:00
+M|50.74219|9.25754|Penny|Mo-Sa 07:30-21:00
+M|50.74412|9.25828|Lidl|Mo-Sa 07:00-21:00
+M|50.74995|9.27008|Biologisch Naturkostladen Alsfeld|
+M|50.75004|9.27007|BIOlogisch|
+M|50.75011|9.27162|Slavjanka|
+M|50.75032|9.27823|REWE|Mo-Sa 07:00-21:00
+M|50.75056|9.27213||
+M|50.75166|9.27000|Rebeccas Asia-Shop|
+M|50.75247|9.26780|Herkules|Mo-Sa 08:00-21:00
+M|50.75380|9.27787|Aldi|Mo-Sa 07:00-21:00
+T|50.73348|9.24167||
+T|50.73815|9.24694||
+T|50.75105|9.27021||
+T|50.75587|9.26550||
+T|50.75710|9.35253||
+T|50.75989|9.35780||
+T|50.76015|9.35887||

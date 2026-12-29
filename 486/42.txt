@@ -1,0 +1,33 @@
+B|48.63027|8.50697|Sehne|
+B|48.63066|8.50628|Raisch|
+B|48.65828|8.59902|Haag|
+B|48.66642|8.47344|Haag|Mo-Sa 06:00-18:00; Su 07:30-10:30
+C|48.66610|8.54860|Forsthaus Rehmühle|Sa 10:00-21:00 // "an Märchenabenden bis 17.30 Uhr"
+C|48.66651|8.47304|Cafe Klösterle|
+C|48.66737|8.46555|Café Am Hirschpark|Tu-Su
+C|48.68242|8.48261|Angis Bergcafé|Mo-Th off; Fr-Sa 15:00-22:00; Su 09:00-20:00
+F|48.60072|8.44481|Friedhof Eisenbach|
+F|48.60199|8.58312||
+F|48.61130|8.49951|Friedhof Fünfbronn|
+F|48.61427|8.55164|Friedhof Ettmannsweiler|
+F|48.62060|8.52262|Friedhof Simmersfeld|
+F|48.62378|8.57691|Friedhof Hornberg|
+F|48.63522|8.59538|Friedhof Gaugenwald/Zwerenberg|
+F|48.64129|8.54056|Friedhof Aichhalden/Oberweiler|
+F|48.65330|8.59962|Friedhof Neuweiler|
+F|48.65949|8.46555|Friedhof Mittelenztal|
+F|48.66428|8.52153|Friedhof Aichelberg|
+F|48.66956|8.47253|Friedhof Enzklösterle|
+F|48.67450|8.54559|Friedhof Hünerberg|
+F|48.69209|8.58430|Friedhof Agenbach|
+F|48.69596|8.54803|Friedhof Meistern|
+F|48.69754|8.50495|Friedhof Sprollenhaus|
+M|48.63024|8.50712|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|48.66678|8.47200|Das Supermärktle|Mo-Su 05:00-23:00
+W|48.62640|8.43912||
+W|48.67064|8.42810||
+W|48.68758|8.49502||
+W|48.69566|8.48561||
+W|48.69677|8.49505||
+W|48.69703|8.50115||
+W|48.69749|8.49779||

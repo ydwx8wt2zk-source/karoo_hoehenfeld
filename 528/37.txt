@@ -1,0 +1,25 @@
+B|52.83962|7.52173|Bäckerei Meyer|Mo-Fr 06:00-19:00; Sa 06:00-16:00
+B|52.87361|7.50698|Anneken|
+C|52.83935|7.52694|Bäckerei Anneken|Mo-Th 06:00-14:00; Sa 06:00-12:00; Su 07:45-11:00
+C|52.83945|7.58781|Gabys Kiosk|
+C|52.84078|7.52234|Eis Café Venezia Sögel|
+C|52.84092|7.51994|Café Zum Amtsbrunnen|Mo-Tu,Th,Sa 12:00-24:00; Su 11:00-21:00; Fr 11:00-24:00
+C|52.84123|7.51994|Ganseforth|Mo-Fr 06:30-18:00; Sa 06:30-16:00; Su 08:00-17:00
+C|52.87373|7.50663|Brinkstube|
+F|52.83725|7.58972|Großsteingrab Ostenwalde|
+F|52.83811|7.58771|Urnenfriedhof Ostenwalde|
+F|52.84080|7.59477|Steingrab Ostenwalde|
+F|52.84408|7.52288||
+F|52.84822|7.52923|Jüdischer Friedhof Sögel|
+F|52.85124|7.57261|Bestattungswald „Spahner Südholz“|
+F|52.86160|7.43603|Friedhof Wahn|
+F|52.87408|7.50833||
+M|52.83895|7.52209|Aldi|Mo-Sa 07:00-20:00; Su,PH off
+M|52.83957|7.52430|Lidl|Mo-Sa 07:00-21:00
+M|52.84140|7.52084|Anastasia|Mo-Sa 09:00-19:00; PH off
+M|52.84304|7.52258|EDEKA|Mo-Sa 08:00-22:00; PH off
+M|52.84497|7.51393|Combi|Mo-Sa 08:00-20:00; Su,PH off
+M|52.85112|7.51746|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|52.86910|7.59859|Dörpsladen|
+T|52.83819|7.53595||
+T|52.83840|7.53820||

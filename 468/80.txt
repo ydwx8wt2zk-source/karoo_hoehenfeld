@@ -1,0 +1,19 @@
+C|46.83566|16.07740|Twins Caffe|
+C|46.83923|16.09908|Okrepčevalnica "Dolička Raužica Bettina"|
+C|46.84852|16.06966|Vanilla Kavarna|
+F|46.80800|16.00325|pokopališče Kramarovci|
+F|46.82292|16.00229|pokopališče Ocinje|
+F|46.82567|16.02701|pokopališče|
+F|46.83134|16.04915|pokopališče Sotina|
+F|46.83686|16.08638||
+F|46.84539|16.08562||
+F|46.86281|16.07780||
+F|46.87107|16.02895|Friedhof Neuhaus am Klausenbach|
+F|46.88082|16.06126|Friedhof Minihof-Liebau|
+M|46.81774|16.02889|Market|
+M|46.86247|16.07618|Nah & Frisch|
+M|46.88567|16.18453||
+M|46.89070|16.18930|Vegyesbolt és Presszó|
+T|46.86876|16.11391||
+W|46.85209|16.12867|SajarnI vodnjak|
+W|46.87221|16.04572||

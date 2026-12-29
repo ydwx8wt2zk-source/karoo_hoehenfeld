@@ -1,0 +1,83 @@
+B|52.10217|8.09183||
+B|52.11257|8.18306|BackCafé Birkholz|Mo-Fr 06:00-18:00, Sa 06:00-16:00, Su 08:00-16:00
+B|52.11474|8.16351|Bäckerei Brinkhege|Mo-Fr 06:30-18:00; Sa 06:30-16:00; Su 08:00-11:00
+B|52.11484|8.19864|Middelbergs Baking Friends|
+B|52.13637|8.14781|Brinkhege|
+B|52.14232|8.09225|Middelberg|Mo-Fr 05:30-13:00; Sa 05:30-11:00; Su,PH 08:00-11:00
+B|52.14571|8.05491|Brinkhege|
+B|52.15019|8.03684|Brinkhege|
+B|52.15059|8.03650|Middelberg|Mo-Fr 06:00-18:30; Sa 06:00-18:00; Su 07:00-12:00
+B|52.15613|8.04533|Conny's Backstube|
+B|52.15821|8.04661|Brinkhege|
+B|52.16262|8.04948|Middelberg|
+B|52.18803|8.19009|Bäckerei Annes Backstube|Mo-Fr 05:30-18:00; Sa 05:30-11:30; Su 07:30-10:30
+B|52.18975|8.06796|Conny's Backstube|
+B|52.19682|8.08599|Bäckerei Brink-Gehrmeier|Mo-Fr 06:00-12:00,14:00-18:00; Sa 06:00-12:00; Su off
+C|52.10064|8.15689|Cafe Hotel-Garni Forstgarten|Sa-Th 13:00-18:00; Dec 28-Jan 31 off
+C|52.10092|8.08802|La Piazza|Tu-Su 17:00-22:00
+C|52.10134|8.08755|Casa del Gelato|Mo, We-Su 11:00-19:00
+C|52.10250|8.08696|Bäckerei Meyer|Mo-Fr 05:30-18:00; Sa 05:30-12:30
+C|52.10621|8.09129|Park Café|Mo-Su 11:00-18:00
+C|52.10729|8.16155|Café Strathmann|Mo-Sa 06:00-18:00; Su 08:00-18:00
+C|52.10735|8.15467|Alleecafé|Apr-Oct 08:30-18:00, Nov-Mar Sa-Su 14:30-18:00, Dec 16-31 off
+C|52.10764|8.16139|Eiscafé Brino|Nov-Jan off
+C|52.10770|8.16770|Minigolf-Anlage|Mo-Su 14:00-22:00
+C|52.10853|8.16366|Café am Kurpark|
+C|52.10931|8.15934|Café Middelberg|
+C|52.10931|8.16444|Salinencafe|Tu off; Mo-Su 09:30-18:00
+C|52.10936|8.16465|Cafe Coeurchen|Mo,Th-Sa 09:00-22:00; Tu 09:00-18:00; Su 09:00-17:00
+C|52.10963|8.16679|Eiscafé Venezia|Nov-Jan: Mo-Su 10:00-19:00; Nov-Jan: Tu off
+C|52.10978|8.16242|Café Dreyer|Mo-Su 08:00-18:00
+C|52.11013|8.16088|Bistro und Mehr|Mo-Su 10:30-23:00
+C|52.11023|8.15948|Café in Moll|
+C|52.11053|8.16918|Café im Kurhotel Drei Birken|
+C|52.11061|8.16176|Eiscafe Breda|Tu-Su 11:00-20:00; Nov-Jan: off
+C|52.11247|8.16472|Cafè Schüchtermann-Klink|
+C|52.14658|8.05403|Eiscafe Cristallo|
+C|52.15552|8.04443|Cafe Auszeit|
+C|52.15652|8.04540|Feinbäckerei & Stadtcafe Große-Rechtien|Mo-Su,PH 06:30-18:00
+C|52.15680|8.04554|Eiscafé San Marco|
+C|52.15738|8.04420|Kroneck-Salis|
+C|52.15753|8.04486|Kaffee & Kuchen|
+C|52.15791|8.04578|Sophie Charlotte|Mo-Sa 10:00-23:00; Su 10:00-19:00
+C|52.15837|8.04483|Eiscafé Venezia|Feb-Nov
+F|52.10424|8.08307||
+F|52.10744|8.14745||
+F|52.12804|8.10537|Friedhof Remsede|
+F|52.13723|8.14077||
+F|52.14824|8.05267||
+F|52.15454|8.05792|Parkfriedhof|
+F|52.15671|8.04913|Alter Friedhof|
+F|52.18428|8.13804||
+F|52.19200|8.18629||
+F|52.19812|8.06082|Parkfriedhof|
+M|52.10075|8.10142|Lidl|Mo-Sa 07:00-21:00
+M|52.10098|8.08336|K+K|Mo-Fr 08:00-22:00; Sa 08:00-22:00
+M|52.10217|8.09160|Frischmarkt Bad Laer|Mo-Fr 07:00-19:00; Sa 07:00-16:00; Su 07:00-11:30
+M|52.10311|8.16578|Aldi|off
+M|52.10353|8.16751|Edeka|Mo-Fr 07:30-21:00; Sa 07:00-21:00
+M|52.10415|8.16423|Tiwa-Markt|Mo-Fr 07:00-18:30; Sa 07:00-16:30; PH,Su off
+M|52.11048|8.17385|LiDL|
+M|52.11475|8.16366|K+K|Mo-Sa 07:00-22:00; Su,PH off
+M|52.11483|8.19803|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.13378|8.15165|Rewe Getränkemarkt|
+M|52.13453|8.15133|REWE MARKT|Mo-Sa 06:00-21:00; Su, PH off
+M|52.13725|8.13687|EDEKA|Mo-Sa 06:30-21:00; Su, PH off
+M|52.13757|8.13798|Aldi|Mo-Fr 08:00-20:00; Sa 08:00-18:00
+M|52.15011|8.03648|E-Center|Mo-Sa 07:00-21:00
+M|52.15110|8.03684|Aldi|Mo-Sa 07:00-20:00
+M|52.15519|8.04362|REWE|Mo-Sa 07:00-22:00
+M|52.16244|8.04944|Edeka Dütmann|Mo-Sa 08:00-21:00
+M|52.18570|8.14016|Combi|Mo-Sa 08:00-21:00
+T|52.10799|8.16775||
+T|52.14735|8.05648||
+T|52.15763|8.04190||
+T|52.15802|8.04019||
+T|52.15849|8.04637||
+T|52.15851|8.04741||
+T|52.16139|8.03649||
+T|52.17003|8.15539||
+T|52.17004|8.15687||
+T|52.17082|8.15652||
+T|52.19434|8.08642||
+T|52.19754|8.06053||

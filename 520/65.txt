@@ -1,0 +1,51 @@
+B|52.00169|13.07507|Bubner|Mo-Sa 07:00-19:00; Su,PH off
+B|52.08158|13.16100|Wendorf|
+B|52.08696|13.17101|Bäckerei Bubner e.K.|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su 07:00-13:00; PH off
+B|52.08788|13.16568|KONRAD|Mo-Sa 07:00-14:00; Su 07:00-11:00
+B|52.08908|13.17630|Ober's Bäckerei|Tu-Fr 07:00-18:00, Sa 07:00-11:00
+B|52.09140|13.15680|Landbäckerei Schwarz|Tu-Fr 07:15-16:00; Sa 07:00-11:00
+B|52.09250|13.17765|Meisterbäckerei Steinecke|Mo-Sa 07:00-21:00
+B|52.09805|13.15165|Bäckerei Kubick|Mo-Fr 05:30-18:00
+C|52.08168|13.16212|Elissa's Eismanufaktur|Mo-Su 12:00-18:30
+C|52.08819|13.17267|Janny's Eis|Mo,We,Fr,Sa 10:00-17:00; Tu,Th 09:00-17:00; Su 12:00-17:00
+C|52.08831|13.17214|Stadt Café|Mo-Fr 08:30-17:00
+C|52.08869|13.17332|BoBa Tea & Sushi Luckenwalde|Tu-Fr 10:00-20:00; Sa,Su 11:00-20:00
+C|52.08881|13.16379|Eis Café 21|
+C|52.08882|13.17274|Eiscafé 21|Tu-Su 12:00-17:30
+C|52.09041|13.16086|Lesecafe im Foyer|Tu 10:00-18:00; We,Fr 13:00-18:00; Th 10:00-16:00; Sa 10:00-13:00
+C|52.09059|13.16089|Bäckerei & Cafè im Postbahnhof|Mo-Fr 06:00-17:00; Sa 07:00-11:00
+C|52.09065|13.17508|Eisdörfer Softeis|
+C|52.09071|13.17410|Café am Markt|
+C|52.09501|13.17590|klassMo Kulturcafe & Gästehaus|Th-Su 10:00-20:00
+F|52.00165|13.07973|Franzosenfriedhof Jüterbog|
+F|52.01348|13.00299|Friedhof Altes Lager|
+F|52.02181|13.05728|Friedhof Neuheim|
+F|52.02560|13.08094||
+F|52.02629|13.10208||
+F|52.03111|13.08542||
+F|52.04030|13.13848||
+F|52.06089|13.16031||
+F|52.07918|13.16084|Vor dem Jüterboger Tor|
+F|52.09006|13.12865|Gedenkstätte Ehrenfriedhof Stammlager III A|
+F|52.09165|13.18706|Friedhof Vor dem Baruther Tor|
+F|52.09271|13.02235||
+M|52.00159|13.07492|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|52.07824|13.15784|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su, PH off
+M|52.08614|13.16977|Nahkauf|Mo-Sa 07:00-21:00; Su off
+M|52.08703|13.17117|Der Tante Ella Laden|Tu-Fr 10:00-18:00; Sa 09:00-12:00
+M|52.08722|13.17140||
+M|52.08755|13.17130|Orientalischer Markt|Mo-Sa 10:00-20:00; PH off
+M|52.09197|13.17261|Aldi|Mo-Sa 07:00-20:00
+M|52.09222|13.17792|Kaufland|Mo-Sa 07:00-22:00; Su, PH off
+M|52.09366|13.17142|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|52.09460|13.15273|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|52.09479|13.16413|EDEKA|Mo-Sa 08:00-20:00
+M|52.09622|13.16534|Netto|Mo-Sa 07:00-20:00
+M|52.09809|13.17798|Lidl|Mo-Sa 07:00-20:00
+T|52.01073|13.09101||
+T|52.05981|13.16657||Apr-Oct: Mo-Su,PH 00:00-18:00+
+T|52.07922|13.15966||
+T|52.08434|13.17472||
+T|52.08983|13.17325||
+T|52.09056|13.16092||04:00-20:00
+W|52.01018|13.09060||

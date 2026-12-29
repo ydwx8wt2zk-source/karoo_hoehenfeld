@@ -1,0 +1,83 @@
+B|50.50043|3.66015|Place au Pain|
+B|50.50406|3.78937|Au pain soleil|Mo,We-Sa 07:00-12:30,13:30-18:00; Su 07:30-13:00
+B|50.52055|3.63726|picron et fils|
+B|50.52383|3.60149|Chez Firmin|
+B|50.52546|3.64897|Éric Gourdin|Mo,We-Fr 07:00-12:30, 13:30-18:00; Sa 07:00-17:30;Su 07:00-12:00; Tu off
+B|50.58365|3.78306|Ferme Fourmanoy|
+B|50.59673|3.61775|Artisien|Tu,We,Fr 08:00-18:30; Sa,Su 07:30-18:30
+B|50.59787|3.61828|Gabriels Xavier|
+B|50.59830|3.61591|Mercier|
+B|50.59842|3.61784|Artisien|
+C|50.50490|3.69554|Le Réconfort|
+C|50.51909|3.67970|Le But|
+C|50.53224|3.69181|A l'boule de feu|
+C|50.54873|3.73509|Le vieux Beloeil|
+C|50.54875|3.73498|La terrasse|
+C|50.54977|3.73249|Taverne du Château|
+C|50.59720|3.61774|Café de L'Europe|
+F|50.50215|3.70488||
+F|50.50660|3.71888|Cimetière de Stambruges|
+F|50.50834|3.78444|Cimetière de Sirault|Nov 03-Mar 31 09:00-17:00; Apr 01-Nov 02 08:00-18:30
+F|50.51973|3.67476|Cimetière de Quevaucamps|
+F|50.52750|3.65852||
+F|50.52815|3.65816|Basècles|
+F|50.52851|3.78519|Cimetière de Neufmaison|
+F|50.52960|3.79302||
+F|50.53792|3.64714||
+F|50.53802|3.64730|Cimetière de Wadelincourt|
+F|50.53907|3.62626||
+F|50.54388|3.63498|Cimetière de Ramegnies|
+F|50.54699|3.76161|Cimetière de Grosage|
+F|50.55182|3.73945|Cimetière de Belœil|
+F|50.55956|3.67716|Cimetière d'Ellignies-Sainte-Anne|
+F|50.56732|3.60506|Espace de dispersion|
+F|50.56747|3.60539|Cimetière de Willaupuis|
+F|50.56780|3.60563|Sépulture des religieuses franciscaines|
+F|50.56880|3.75570|Cimetière de Huissignies|
+F|50.57361|3.77309|Cimetière de Ladeuze|
+F|50.57390|3.65267|Espace de dispersion|
+F|50.57390|3.65303|Cimetière de Tourpes|
+F|50.57419|3.67615||
+F|50.58413|3.77360|Cimetière de Tongre-Notre-Dame|
+F|50.58414|3.77334|Pelouse d’honneur|
+F|50.58639|3.79173|Cimetière de Tongre-Saint-Martin|
+F|50.58730|3.69727|Cimetière de Blicquy|
+F|50.58925|3.71891|Cimetière d'Autreppe|
+F|50.59446|3.75827|Commonwealth War Graves|
+F|50.59478|3.75872|Cimetière d'Ormeignies|
+F|50.59696|3.67087|Cimetière de Chapelle-à-Oie|
+F|50.59767|3.63264|Carré E|
+F|50.59777|3.63156|Commonwealth War Graves|
+F|50.59784|3.63218|Carré C|
+F|50.59799|3.63148|Carré B|
+F|50.59815|3.63214|Cimetière de sœurs|
+F|50.59823|3.63293|Carré F|
+F|50.59838|3.63245|Carré D|
+F|50.59864|3.63181|Carré A|
+M|50.50150|3.60175|Delhaize|
+M|50.50206|3.66147|Subhan Tabac Shop|
+M|50.50434|3.66626|Carrefour Market|
+M|50.50454|3.78997|Spar|Mo 12:00-19:00; Tu-Sa 08:00-19:00; Su 08:00-12:30
+M|50.50751|3.72212|Dall'Angelo / Claudio|
+M|50.51125|3.71345|L'Épicerie des Meuniers|Mo-Sa 08:00-18:00; Su 08:00-13:00
+M|50.51181|3.68113|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.51191|3.67262|Lidl|
+M|50.51579|3.67162|Au Bio Village|
+M|50.51624|3.67240|Intermarché|
+M|50.52259|3.60007|Extra|
+M|50.52308|3.60226|Intermarché|
+M|50.52414|3.65046|Hobby vert|
+M|50.52442|3.60009|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00; Su,PH off
+M|50.52521|3.64902|Droguerie basecloise|
+M|50.52559|3.60035|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.52623|3.65039|Proxy Delhaize|
+M|50.52649|3.60040|ALDI|Mo-Sa 08:30-19:00
+M|50.54147|3.73215|Proxy Delhaize|
+M|50.56722|3.74742|Chez Benjamin|
+M|50.57238|3.76775|La Gourmandise|Mo 07:00-13:00,14:30-18:00; We 06:30-13:00,14:30-18:30; Th 06:30-13:00,14:30-18:30; Fr 06:30-13:00,14:30-18:30; Sa 06:30-13:00,14:30-18:30; Su 07:30-12:30; Tu off
+M|50.59519|3.61836|Delhaize|
+M|50.59613|3.61922|Colruyt|Mo-Sa 08:00-20:00; Fr 08:00-21:00
+T|50.51894|3.60824||
+T|50.58206|3.77550||
+T|50.59897|3.63191||
+W|50.51892|3.60819||

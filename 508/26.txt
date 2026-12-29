@@ -1,0 +1,110 @@
+B|50.80242|5.34897|Lismont|
+B|50.80283|5.21472|Bakkerij Vanleeuw|
+B|50.81826|5.20084|Boerebekker|
+B|50.82893|5.20190|Bakkerij Maris|
+B|50.83484|5.25838|Van Grootloon|Su,PH off; Mo,Th 06:30-14:00; Tu,We,Fr 06:30-17:00; Sa 06:00-14:00
+B|50.84092|5.33251|Bakkerij Somers|Mo 07:00-13:00; Tu,Th,Fr 07:00-18:00; Sa 07:00-17:00; Su 07:30-12:00; We off
+B|50.85908|5.39054|Huygen brood & banket|We-Sa 07:00-17:00; Su 07:00-12:00
+B|50.87907|5.27215|VANGROOTLOON|Mo-Sa 07:00-18:00
+B|50.88089|5.34319|Bakkerij Vanderstaeten|
+B|50.89047|5.30121|La Lorraine|
+B|50.89284|5.21403|Bakkerij Noël - Bij Anja|
+B|50.89851|5.27829|De Eik|Tu-Fr 08:00-18:00, Sa 07:30-17:00, Su 07:30-13:00
+B|50.89968|5.22410|Bakkerij Wiame|
+C|50.80104|5.34526|De Kapelanij koffie & pastabar|Tu,Th,Fr 08:30-23:59; Sa 17:00-23:59
+C|50.80269|5.34872|Koffiebar - Huize Schaberg|Tu-Su 09:00-18:00
+C|50.80297|5.34256|Bloesemsteek|
+C|50.80621|5.29603|Hof Ter Hercke|
+C|50.82867|5.20235|Limone|
+C|50.83850|5.24104|Fietscafé Gravenhof|
+C|50.83959|5.33904|Siwel|
+C|50.84084|5.33664|Vangrootloon|Mo-Fr 07:00-18:00; Sa 06:30-18:00
+C|50.84434|5.25675|'t Zeppers Crèmeke|
+C|50.86033|5.39304|Bigaro|Mo-Su 13:00-21:00
+C|50.87584|5.31245|Verano Ice Bar|Mar 01-Jun 30 Mo,We-Fr 13:00-21:00; Sep 01-30 Mo,We-Fr 13:00-21:00; Jul 01-Aug 31 Mo-Su 13:00-21:00
+C|50.87588|5.35911|Cafetaria Stonehill stables|
+C|50.88171|5.27573|Tartufo|
+C|50.88231|5.21856|Snoetjes & Toetjes|We-Su 13:00-19:00; Th off; Fr off
+C|50.88500|5.31249|'t Alks Mattijske|We-Su 11:00-24:00
+F|50.80095|5.33372|Centrale Begraafplaats Hendrieken|
+F|50.80227|5.21930|Begraafplaats van Brustem|
+F|50.80359|5.26122||
+F|50.80369|5.34609|Begraafplaats Borgloon|
+F|50.80458|5.31057||
+F|50.80618|5.39129|Begraafplaats Jesseren|
+F|50.80831|5.28449|Begraafplaats Hoepertingen|
+F|50.81097|5.24448||
+F|50.81121|5.23492|Kerkhof Ordingen|
+F|50.81622|5.36265||
+F|50.81772|5.31067||
+F|50.81916|5.24983|Begraafplaats Zepperen|
+F|50.82207|5.24738||
+F|50.82310|5.39625|Kerkhof Gors-Opleeuw|
+F|50.83289|5.33308||
+F|50.83314|5.33279|Kerkhof Herten|
+F|50.84124|5.30906|Overdekte begraafplaats|
+F|50.84130|5.30949||
+F|50.84162|5.33759|Kerkhof Wellen|
+F|50.84488|5.34429|Zonneveld|
+F|50.85618|5.23903|Begraafplaats Kortenbos|
+F|50.86104|5.38840|Begraafplaats Kortessem|
+F|50.87103|5.26896|Begraafplaats Sint-Joris|
+F|50.87444|5.30655|Begraafplaats Alken|
+F|50.87503|5.31420|Begraafplaats Alken|
+F|50.87553|5.30751||
+F|50.87563|5.23993|Kerkhof Kozen|
+F|50.88292|5.35279||
+F|50.88511|5.34619|Begraafplaats Wimmertingen|
+F|50.89524|5.22470|Begraafplaats Wijer|
+F|50.89737|5.27723|Kerkhof Terkoest|
+F|50.89794|5.22435|Kerkhof Wijer|
+M|50.80177|5.20720|Jumbo|Tu-Sa 08:00-20:00; Mo 12:00-20:00; Su 08:00-12:00
+M|50.80205|5.34691|Spar Express|
+M|50.80386|5.33567|Spar|Tu-Fr 08:00-19:00; Sa 08:00-18:00; Su 08:00-16:00; Mo off
+M|50.80684|5.28650|Kabir Super Markket|Th,Sa-Mo 06:00-20:00; Tu 06:00-13:00; We 13:00-20:00; PH,Fr 06:00-21:00
+M|50.80711|5.29004|Proxy Delhaize|
+M|50.80817|5.28790|Nachtwinkel|We-Mo 18:00-22:00
+M|50.80920|5.22797|Carrefour|Tu-Sa 08:30-19:00; Su 08:30-17:00; Mo off
+M|50.80965|5.23238|Dagwinkel Kafle|
+M|50.81167|5.34242|Carrefour Market|Mo,We-Sa 08:30-19:00; Su 08:30-17:00; Tu off
+M|50.81263|5.28507|Huis Neven|Mo-Sa 08:00-12:00,13:00-18:00; Su 09:00-12:00
+M|50.81947|5.24583|M&S Nachtwinkel|24/7
+M|50.82814|5.20171|Lukoil|
+M|50.82973|5.25898|Spar|Mo 13:00-18:45; Tu-Fr 08:30-18:45; Sa 08:30-18:00; Su 08:30-12:30
+M|50.83293|5.25743|S.K. Dagwinkel|Mo 14:00-20:00; Tu-Th,Sa 06:00-20:00; Fr 06:00-21:00; PH,Su 08:00-20:00
+M|50.83566|5.33988|GMG Versmarkt|Mo,We-Sa 08:00-20:00; Su 08:00-18:00; Tu off
+M|50.83570|5.33969|Suptermarkt Bij Pawan|
+M|50.84081|5.32838|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00; Su,PH off
+M|50.85989|5.38424|Bruno's Food Corner|24/7
+M|50.86011|5.39326|Proxy Delhaize|Mo 08:00-13:00; Tu 13:00-18:30; We-Fr 08:00-18:30; Sa 08:00-18:00; Su 08:00-17:00
+M|50.86039|5.38395|Spar|Mo 13:00-18:30; Tu-Fr 08:00-18:30; Sa 08:00-18:00; Su 08:00-12:00
+M|50.86307|5.38030|Alvo|Mo 12:30-20:00; Tu-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00; Su 08:00-12:30
+M|50.87151|5.27408|Buurtwinkel Wouters|Tu-Fr 07:30-18:00; Sa 07:30-12:00
+M|50.87500|5.36503|ALDI|Mo-Sa 08:30-19:00
+M|50.87542|5.30599|Oxfam Wereldwinkel|We 14:00-17:00; Sa 10:00-16:00
+M|50.87719|5.30909|Carrefour Market|Mo 13:00-19:00; Tu-Th,Sa 08:00-19:00; Fr 08:00-20:00; Su 08:00-13:00
+M|50.87832|5.27139|Wel'come|
+M|50.88312|5.22611|Spar Express|Mo 12:00-19:30; Tu-Fr 08:30-19:30; Sa 08:30-19:00; Su 08:30-14:30
+M|50.88349|5.29776|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|50.89792|5.27361|Spar|Mo 12:00-19:00;Tu-Fr 08:00-20:00; Sa,Su 08:00-15:00
+M|50.89794|5.27484|MAHI Nachtwinkel|Mo-Fr 18:00-02:00; Sa 18:00-03:00; Su 16:00-03:00; Tu off
+T|50.80150|5.38316||
+T|50.80229|5.34305||
+T|50.81045|5.34386||
+T|50.81471|5.35739||
+T|50.81686|5.22739||
+T|50.81826|5.36474||
+T|50.85302|5.21719||
+T|50.85315|5.38677||
+T|50.85576|5.32410||
+T|50.85817|5.39236||
+W|50.80159|5.35457||
+W|50.81076|5.24459||
+W|50.81387|5.23413||
+W|50.84128|5.30844||
+W|50.84260|5.34182||
+W|50.85331|5.21802||
+W|50.85811|5.39234||
+W|50.87294|5.30715||Mo-Fr 07:00-12:00,15:30-19:30; We 07:00-12:00,14:00-19:30; Sa,Su 10:00-12:00
+W|50.87563|5.30909||
+W|50.87564|5.31141||

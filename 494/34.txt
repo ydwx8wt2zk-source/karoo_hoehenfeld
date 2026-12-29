@@ -1,0 +1,110 @@
+B|49.40698|6.90257|Dahlem|
+B|49.40865|6.91069|Condè|
+B|49.40934|6.94792|Brunner|
+B|49.40999|6.90990|Bäckerei Bost|
+B|49.41017|6.91079|Bäckerei Dahlem|
+B|49.41057|6.89460|Ziegler|
+B|49.41148|6.94479|Werner Schirra|
+B|49.41297|6.93628|Bäckerei Bost|Mo-Fr 05:30-18:00; Sa 05:30-12:30; Su,PH 07:00-11:00
+B|49.41354|6.95119|Bäckerei Klose|Mo,We,Sa 06:00-12:00; Tu,Th,Fr 06:00-12:00,15:00-18:00
+B|49.41615|6.84880|Bäckerei Adelmann|Mo-Fr 06:00-17:00; Sa,Su 06:00-13:00
+B|49.42032|6.84252|Bäckerei Wasgau|
+B|49.42347|6.84447|Bäckerei Bost|
+B|49.43499|6.84703|Welling|
+B|49.43878|6.86918|Bost|
+B|49.44192|6.96674|Bäckerei Conrad|
+B|49.44223|6.85340|Bäckerei Konditorei Welling|
+B|49.44398|6.96156|Bäckerei Conrad|
+B|49.44599|6.85235|Marie's Bistro|
+B|49.44902|6.96821|Bäckerei Bost|
+B|49.45151|6.89730|Bäckerei Schmitt|Mo-Sa 05:30-12:00; Su 06:00-12:00
+B|49.45290|6.90159|Bolle der Sauerteigbäcker|Tu 15:00-18:00; Sa 06:00-11:00
+B|49.46046|6.95803|Reinhard Klein|
+B|49.48480|6.83975|Bäckerei Dahlem|
+B|49.48527|6.84002|Albayrak|
+B|49.48761|6.83918|Wasgau Bäckerei|Mo-Sa 07:00-20:00; Su 08:00-11:00; PH unknown
+B|49.48933|6.97898|Conrad|
+B|49.49061|6.83707|Bäckerei Brausch|
+C|49.40825|6.96787|Konditorei Cafe Resch|Tu-Fr 09:00-12:30,13:30-18:00; Sa 09:00-17:30; Su 11:00-17:30; PH 11:00-17:30
+C|49.40831|6.96868|Eiscafe Venezia|Apr-Sep Tu 09:30-22:00; Apr-Sep We-Su,PH 10:00-22:00; Oct-Mar Tu 09:30-21:00; Oct-Mar We-Su,PH 10:00-21:00; Mo off "Nach Feiertagen: Ruhetag Mittwoch"
+C|49.40876|6.90940|Eis Costantin|Tu-Su 12:00-21:00
+C|49.40914|6.90804|Peach Pit|
+C|49.40916|6.91009|Pickard Cafe|
+C|49.41040|6.91032|Zeitvertreib|
+C|49.41060|6.90927|Cafe am Markt|
+C|49.41091|6.90850|Jesolo|
+C|49.41174|6.94381|Cafe Klatsch|
+C|49.41342|6.94939|Café Schloss Buseck|
+C|49.41880|6.84414|Bistro Mocca|closed
+C|49.42394|6.83544|Becker's Eck|
+C|49.43975|6.85720|Naschraum|
+C|49.44178|6.85714|Cafe Klein|
+C|49.44194|6.85487|Kaffeehaus Erbel|
+C|49.44194|6.85657|Eiscafé Laguna|
+C|49.44213|6.85209|Eiskaffee Francesco|
+C|49.45160|6.89726|Cafe L'Orange|
+C|49.45716|6.93839|Cafe Waldfrieden|
+C|49.46377|6.99885|Bost|Mo-Fr 05:30-18:00; Sa 05:30-12:30,07:00-11:00
+C|49.47627|6.90060|Kaffemühle|
+C|49.48786|6.82211|Hofcafe Nunkirchen|Th-Su 09:00-12:00
+C|49.49000|6.83393|Gemüsehof Buntes Grün|Tu 15:00-18:00; Fr 11:00-21:00; Sa 10:00-21:00; Oct-Mar Fr 11:00-19:00; Oct-Mar Sa 10:00-19:00; PH off
+C|49.49027|6.97814|Bost|
+C|49.49066|6.83706|Café Romantik|
+C|49.49120|6.98242|Cafe Fit|
+C|49.49221|6.85131|Hachenbach Hütte|
+C|49.49707|6.82027|Café Schloss Münchweiler|
+F|49.40195|6.96486||
+F|49.40313|6.94339||
+F|49.41378|6.90887|Ehrenfriedhof|
+F|49.41473|6.90747||
+F|49.41580|6.95079|Friedhof Calmesweiler|
+F|49.41630|6.90706||
+F|49.41837|6.99879|Friedhof Dirmingen|
+F|49.42335|6.91258||
+F|49.42347|6.83997|Friedhof Hüttersdorf|
+F|49.43403|6.94512||
+F|49.44354|6.85806|Friedhof Bettingen|
+F|49.44624|6.95810||
+F|49.44787|6.84871|Friedhof Außen|
+F|49.45355|6.90728|Friedhof Gresaubach|
+F|49.46490|6.96035||
+F|49.46544|6.83158||
+F|49.47017|6.95758||
+F|49.47768|6.90103||
+F|49.47819|6.90200|Alter Friedhof|
+F|49.48221|6.83858||
+F|49.48576|6.94079||
+F|49.48750|6.97519||
+F|49.49503|6.97820|Ehemaliger Friedhof|
+F|49.49571|6.86620||
+F|49.49614|6.93943||
+M|49.40695|6.95400|Lidl|Mo-Sa 07:00-20:00
+M|49.40702|6.96936|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|49.40776|6.96147|Backschwestern-Laden|Mo-Fr 09:00-12:30,14:00-17:30; Sa 09:00-12:00
+M|49.40884|6.96982|Wasgau|Mo-Sa 08:00-20:00; Su,PH off
+M|49.40885|6.90512|Kaufland|Mo-Sa 08:00-20:00
+M|49.40889|6.91019|Orientmarkt|
+M|49.41045|6.90964|Asia Markt Long|
+M|49.41052|6.89869|Lidl|Mo-Sa 07:00-20:00; Su, PH off
+M|49.41137|6.89489|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.41466|6.92319||
+M|49.42023|6.84209|Rewe|Mo-Sa 07:00-20:00
+M|49.43241|6.84497|Lidl|Mo-Sa 07:00-20:00
+M|49.43514|6.84662|REWE|
+M|49.43608|6.84665|ALDI Süd|Mo-Sa 08:00-20:00
+M|49.43738|6.87130|Kaufland|Mo-Sa 07:00-20:00
+M|49.43880|6.87314|Pauls Frischekiste|Mo 10:00-18:00; Tu 09:00-13:00; We 10:00-18:00; Th 09:00-13:00; Fr 10:00-18:00; Sa 09:00-13:00; PH off
+M|49.44111|6.85294|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|49.44430|6.96184|Frischemarkt Schmitt|
+M|49.45099|6.96234|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|49.45141|6.89735|Friedas 24|
+M|49.47877|6.89965|Penny|Mo-Sa 07:30-20:00
+M|49.48743|6.83912|Wasgau Frischemarkt|Mo-Sa 08:00-20:00; PH off
+M|49.48945|6.97926|EDEKA Groß|
+T|49.40843|6.90794||
+T|49.43271|6.99535||08:00-22:30
+T|49.43546|6.84126||
+T|49.44135|6.85428||
+T|49.45210|6.89663||
+T|49.45297|6.85878||
+T|49.47656|6.89760||"nur während Veranstaltungen"

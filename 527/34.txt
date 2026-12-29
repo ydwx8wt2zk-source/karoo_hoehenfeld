@@ -1,0 +1,124 @@
+B|52.71569|6.85234|Ambachtsbakker ten Napel|
+B|52.72448|6.98949|Puur Ambacht|
+B|52.72542|6.98665|Sieben, De Echte Bakker|Mo-We,Fr 08:30-18:00; Th 08:30-20:00; Sa 08:30-17:00
+B|52.75065|6.89012|Sieben, De Echte Bakker|Mo-Fr 08:00-18:00; Sa 08:00-17:00
+B|52.76326|6.91721|Versbakker Van Veenen|
+B|52.76484|6.88782|Versbakker Van Veenen Bargeres|
+B|52.77344|6.80209|Echte Bakker Herman Schepers|Mo-Fr 08:00-18:00; Sa 09:00-16:00
+B|52.77773|6.89675|Bakker Joost|
+B|52.77960|6.92173|Schoemaker, De Echte Bakker|Mo-Fr 08:00-18:00; Sa 08:00-17:00
+B|52.78154|6.89136|MultiVlaai|Mo-Su 08:00-18:30
+B|52.78230|6.89360|Bakker Bart|Mo-Fr 08:00-18:30; Th 08:00-21:30; Sa 08:00-17:00
+B|52.78433|6.89363|t Vlaaienbackertje|
+B|52.78555|6.89366|Bakker Bart|
+B|52.79266|6.93754|Sieben, De Echte Bakker|Mo-Fr 08:00-18:00; Sa 08:00-17:00
+B|52.79853|6.89558|'t Vlaaienbackertje|
+C|52.71500|6.86079|Cafe Postkantoor|
+C|52.72333|6.81086|Rustpunt Holsloot|
+C|52.72427|6.98898|Toscana|
+C|52.72778|6.96111|Rustpunt Mellesas|
+C|52.75580|6.81966|De Holten Ploeg|Th 18:00-23:30; Fr 18:00-00:30; Sa 11:00-00:30; Su 10:00-21:30
+C|52.76161|6.87307|Stadsboerderij 't Nije Hoff|
+C|52.77313|6.80225|Lunchroom 't Veurhuus|
+C|52.77620|6.84467|Flocafé|Mo-Fr 06:00-21:00; Sa 08:00-21:00; Su 09:00-21:00
+C|52.77971|6.92274|Café Fleur Limburgia|Mo-Sa 08:00-18:00
+C|52.78257|6.89019|IJskiosk Majaka|24/7 "Hangt af van de openingstijden van het park. Depends on the opening hours of the park it's in."
+C|52.78284|6.89696|Toscana|
+C|52.78300|6.89321|Grand Café Plein|
+C|52.78385|6.89335|Grand Café Karakter|
+C|52.78584|6.89373|Markant|Mo 11:00-22:30; Tu,We 10:00-22:30; Th 10:00-24:00; Fr 09:00-02:00; Sa 10:00-03:00; Su 11:00-22:30
+C|52.78604|6.89390|Café De Zwetser|Mo-We 12:00-01:00; Th 12:00-02:00; Fr 10:00-04:30; Sa 12:00-06:00; Su 12:00-24:00
+C|52.78613|6.89404|De Brasserie|Mo-Th,Sa 10:00-24:00; Fr 09:00-24:00; Su 11:00-24:00
+C|52.78624|6.89412|Barista Cafe|Mo,Su 09:30-17:00; Tu-Sa 09:00-17:00
+C|52.78631|6.89414|De Drie Paardjes|
+C|52.78693|6.89425|Sfeer eetcafe|Tu-Th 14:00-22:00; Fr-Sa 10:00-22:00; Su 00:00-23:59
+C|52.78721|6.89499|Toscana|
+C|52.79851|6.89802|Cafe de Hakkelaar|
+F|52.70636|6.84612||
+F|52.71287|6.85369||
+F|52.71689|6.92817|Begraafplaats Havenstraat|
+F|52.71695|6.93562|R.K. Begraafplaats|
+F|52.71946|6.84599|Oude Gemeente Begraafplaats|
+F|52.72316|6.99660||
+F|52.72402|6.84452||
+F|52.72669|6.98250||
+F|52.75201|6.96654||
+F|52.75777|6.89445|Dierenbegraafplaats Emmen|
+F|52.76992|6.94136|Natuurbegraafplaats Emmen|
+F|52.77127|6.96281||
+F|52.77132|6.94084|Oeverse Bos|
+F|52.77172|6.94464||
+F|52.77188|6.93518||
+F|52.77216|6.94419||
+F|52.77220|6.94223||
+F|52.77238|6.93908||
+F|52.77666|6.80481|Begraafplaats Sleen;Uitvaartcentrum Sleen|
+F|52.77932|6.87001||
+F|52.78005|6.80854|Joodse begraafplaats|
+F|52.78055|6.89941||
+F|52.78118|6.90045||
+F|52.78206|6.89827||
+M|52.71125|6.92624|PLUS Schepers|Mo-Sa 08:00-20:00; Su 10:00-17:00
+M|52.71404|6.86144|Lidl|Mo-Sa 07:30-21:00; Su 10:00-18:00
+M|52.71453|6.85737|Albert Heijn|Mo,Tu,We,Th,Fr,Sa 08:00-20:00; Su 10:00-18:00
+M|52.71484|6.85713|ALDI|
+M|52.71559|6.85311|PLUS|
+M|52.72311|6.85022|OK Café|Mo-Fr 07:00-21:00; Sa-Su 09:00-18:00
+M|52.72322|6.99514|PLUS Fischer|
+M|52.72384|6.99782|ALDI|Mo-Fr 08:30-20:00; Sa 08:30-18:00; Su 12:00-17:00
+M|52.72416|6.99710|Lidl|Mo-Sa 08:00-21:00; Su 09:00-18:00
+M|52.72420|6.99643|Nettorama|Mo,Su 10:00-18:00; Tu-Sa 08:00-21:00
+M|52.72470|6.99206|Jumbo|
+M|52.73008|6.90451|De Markt|Mo-Sa 08:00-20:00; Su 08:00-18:00
+M|52.73127|6.97952||Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 09:00-19:00
+M|52.73277|6.98047||Mo-Fr 06:00-22:00; Sa 08:00-22:00; Su 09:00-22:00
+M|52.74927|6.96760|Boon's Dagmarkt|Mo-We 08:30-19:00; Th,Fr 08:30-20:00; Sa 08:00-18:00; Su 10:00-16:00
+M|52.74933|6.87318|OK Café|Mo-Fr 06:00-21:00; Sa 08:00-21:00; Su 09:00-21:00
+M|52.75065|6.88952|Jumbo|Mo-Fr 08:00-22:00; Sa 08:00-21:00; Su 10:00-18:00
+M|52.75094|6.89047|De Knabbelaar|Mo 11:00-18:00; Tu-Fr 09:00-18:00; Sa 09:00-17:00
+M|52.75126|6.89016|Lidl|Mo-Sa 08:00-21:00; Su 10:00-18:00
+M|52.76283|6.90977||Mo-Fr 06:00-20:00; Sa 08:00-18:00; Su off
+M|52.76400|6.88639|Nettorama|
+M|52.77322|6.80249|Albert Heijn|Mo,Tu,We,Th,Fr,Sa 08:00-20:00; Su 10:00-18:00
+M|52.77555|6.89455|Lidl|Mo-Sa 08:00-21:00; Su 10:00-18:00
+M|52.77622|6.89641|Nettorama|Mo-We,Sa 08:00-20:00; Th,Fr 08:00-21:00; Su 12:00-16:00
+M|52.77767|6.89788|KB Supermarkt|Mo-Fr 09:30-18:00; Sa 09:30-17:00
+M|52.77805|6.89691|Jumbo|Mo-We,Sa 09:00-20:00; Th-Fr 09:00-21:00; Su 10:00-18:00
+M|52.77966|6.92216|Anavatan Market|
+M|52.77976|6.92217|Rademaker's Poeliersbedrijf Angelslo Emmen|
+M|52.77982|6.92280|Jumbo|Mo-Sa 08:00-20:00; Su 10:00-18:00
+M|52.78021|6.92324|ALDI|Mo-Fr 08:30-08:00
+M|52.78145|6.89386|Albert Heijn|Mo,Tu,We,Th,Fr,Sa 08:00-22:00; Su 10:00-18:00
+M|52.78151|6.89299|Dirk|Mo-Sa 08:00-21:00; Su 10:00-18:00
+M|52.78346|6.89625|Ekoplaza|Mo-Fr 08:30-18:30; Sa 08:30-18:00
+M|52.79190|6.89851|Jumbo|Mo-We,Sa 08:00-20:00; Th-Fr 08:00-21:00; Su 10:00-18:00
+M|52.79233|6.93613|Gülcan Market|
+M|52.79256|6.93843|Jumbo|
+M|52.79258|6.93606|Lidl|Mo-We 08:00-20:00; Th,Fr 08:00-21:00; Sa 08:00-20:00; Su 10:00-18:00
+M|52.79270|6.89838|Deniz Market|Mo-Sa 09:00-19:00; Su off
+M|52.79665|6.90599||Mo-Fr 07:00-21:00; Sa 08:00-21:00; Su 09:00-21:00
+M|52.79796|6.89507|PLUS|Mo-Sa 08:00-20:00; Su 10:00-18:00
+M|52.79875|6.89640|Amer Foods|
+M|52.79890|6.89686|ALDI|
+T|52.71674|6.80250||
+T|52.73060|6.90466||
+T|52.73948|6.90524||
+T|52.77827|6.88683||24/7 "Hangt af van de openingstijden van het park. Depends on the opening hours of the park it's in."
+T|52.77882|6.88803||24/7 "Hangt af van de openingstijden van het park. Depends on the opening hours of the park it's in."
+T|52.77990|6.88552||24/7 "Hangt af van de openingstijden van het park. Depends on the opening hours of the park it's in."
+T|52.78069|6.88966||24/7 "Hangt af van de openingstijden van het park. Depends on the opening hours of the park it's in."
+T|52.78094|6.88778||24/7 "Hangt af van de openingstijden van het park. Depends on the opening hours of the park it's in."
+T|52.78157|6.88493||24/7 "Hangt af van de openingstijden van het park. Depends on the opening hours of the park it's in."
+T|52.78185|6.88916||24/7 "Hangt af van de openingstijden van het park. Depends on the opening hours of the park it's in."
+T|52.78226|6.89125||24/7 "Hangt af van de openingstijden van het park. Depends on the opening hours of the park it's in."
+T|52.78265|6.88749||24/7 "Hangt af van de openingstijden van het park. Depends on the opening hours of the park it's in."
+T|52.78334|6.89146||
+T|52.78623|6.89543||
+W|52.71516|6.86158||
+W|52.71557|6.85677||
+W|52.72582|6.98569||
+W|52.77382|6.80143||
+W|52.78340|6.89185||
+W|52.78652|6.88786||
+W|52.79005|6.89951||24/7
+W|52.79298|6.93562||

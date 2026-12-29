@@ -1,0 +1,4 @@
+C|55.03565|8.38869|Bam-Bus|
+F|55.08060|8.37549|Lister Tief (Sylt Nord)|
+T|55.03730|8.38592||Nov-Mar closed "Im Winter geschlossen"
+T|55.03734|8.39198||

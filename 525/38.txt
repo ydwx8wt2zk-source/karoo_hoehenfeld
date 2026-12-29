@@ -1,0 +1,22 @@
+B|52.51682|7.67454||
+B|52.51702|7.67628|Biener Landbäckerei Wintering|Mo-Fr 07:00-18:00; Sa 07:00-13:00; Su 07:00-18:00
+B|52.51778|7.74728|Bäckerei Büscher|Mo-Fr 05:00-13:00; Sa 05:00-12:00; Su 07:30-10:30
+B|52.58244|7.74013|Bäckerei Meyer|
+C|52.51740|7.67824|Eiscafe Venezia|
+C|52.57266|7.79423|Reiterhotel Vox|
+C|52.59333|7.73056|Hofcafe Nyenhuis|Su 14:00-18:00
+F|52.51635|7.73381||
+F|52.51666|7.66810|Alter Friedhof|
+F|52.51866|7.74863||
+F|52.52745|7.66340|Neuer Friedhof|
+F|52.52758|7.66247|Jüdischer Friedhof Eingang|
+F|52.52775|7.66218|Jüdischer Friedhof|
+F|52.58503|7.73550|Friedhof Bippen|
+M|52.51332|7.67232|Aldi|
+M|52.51348|7.67991|Lidl|Mo-Sa 07:00-21:00
+M|52.51462|7.68153|K+K|
+M|52.51500|7.68802|EDEKA|Mo-Sa 07:00-20:00; PH off
+M|52.52470|7.66816|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|52.58379|7.73473|K+K|
+T|52.53843|7.64279||
+T|52.56716|7.70765||

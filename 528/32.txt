@@ -1,0 +1,39 @@
+B|52.85776|6.51973|Echte Bakker Berghuis|
+B|52.85926|6.51396|Bakkerij Mulder|
+C|52.80195|6.46635|Boeronijs bij MijnBoerin|
+C|52.81340|6.41079|Achter 't Zaand|Su 11:00-17:00
+C|52.81873|6.45813|De Boslounge|
+C|52.84676|6.53174|Rustpunt Molen van Makkum|
+C|52.84934|6.50035|Rustpunt zorgboerderij de Hanse Hof|
+C|52.88289|6.41193|Strand 34|
+C|52.88301|6.52684|Rustpunt de Panta Rhei|
+C|52.88892|6.46303|Rustpunt minicamping de Tuinfluiter|
+C|52.89925|6.54582||
+F|52.81726|6.51270||
+F|52.85710|6.51293|Algemene begraafplaats|
+F|52.85749|6.51505|Algemene begraafplaats|
+F|52.86597|6.52054||
+F|52.86633|6.52106|Algemene begraafplaats|
+F|52.86636|6.52165||
+F|52.86651|6.52167||
+F|52.86658|6.52049||
+F|52.87180|6.52306|Joodse begraafplaats|
+F|52.87679|6.52117|Begraafplaats Eursingerhof|
+F|52.87679|6.52117||
+M|52.81763|6.51808|Wiester "Ons Dorp"|
+M|52.84508|6.48782|OK Shop|24/7
+M|52.84594|6.48725|OK Café|
+M|52.85853|6.51276|Jumbo|
+M|52.85866|6.51353|ALDI|
+M|52.86059|6.51614|Albert Heijn|Mo,Tu,We,Th,Fr,Sa 08:00-21:00; Su 10:00-18:00
+M|52.86067|6.51681|Lidl|Mo-Sa 08:00-21:00; Su 10:00-18:00
+M|52.86302|6.50585|Poiesz|Mo-Sa 08:00-20:00; Su 10:00-18:00
+T|52.80213|6.48576||
+T|52.81343|6.41071||
+T|52.81869|6.45812||
+T|52.84983|6.58988||
+W|52.84968|6.58916||
+W|52.84971|6.59085||
+W|52.85080|6.58858||
+W|52.85506|6.52098||
+W|52.85901|6.51204||

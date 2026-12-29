@@ -1,0 +1,122 @@
+B|49.40235|7.16965|Klosterbäckerei|
+B|49.40387|7.16102|Rathaus-Bäckerei|
+B|49.40515|7.16395|Bäckerei - Café Gillen|Mo-Sa 05:00-19:00; Su,PH 07:00-17:00
+B|49.41756|7.11881||
+B|49.41769|7.01351|Bost|
+B|49.41795|7.11684||
+B|49.42975|7.07558|Recktenwald|Mo-Sa 05:30-12:00; Su off
+B|49.45335|7.15001|Gillen|
+B|49.46079|7.15549|Bost|
+B|49.46282|7.16045|Biebelhausener Mühle|
+B|49.46502|7.16175|Snackinsel|Mo-Sa 08:00-20:00
+B|49.46667|7.16898|Bäckerie Schäfer|
+B|49.46691|7.16819|Gillen|
+B|49.46855|7.14613|Gillen|Mo-Sa 06:00-17:00; Su,PH 07:30-17:00
+B|49.46924|7.17502||
+B|49.47013|7.17032|Spindler|
+B|49.47240|7.07021|Gillen|
+B|49.47250|7.07006|Recktenwald|
+B|49.47551|7.10207|Bäckerei Kaiser|Mo 05:30-12:00; Tu,Th,Fr 05:30-12:00,14:30-18:00; Sa 05:00-12:00; We,Su,PH off
+B|49.48196|7.03168|Bost|
+B|49.48262|7.03948|Ecker|
+B|49.49534|7.11264|Gillen|
+C|49.40144|7.16330|Anja's Frühstücksladen|Mo-Fr 06:30-12:30
+C|49.40171|7.16251|Cafe Schneider|
+C|49.40433|7.16147|Colonialwaren Onkel Toms Hütte.|
+C|49.40435|7.16180|La Passione del Gelato|
+C|49.40500|7.16184|Zwinger|
+C|49.41023|7.15383|EduScho|Mo-Sa 06:00-12:00
+C|49.41188|7.16742|Bistro Blau-Weiß|
+C|49.42962|7.07588|Gelato Chioccolato|
+C|49.45139|7.05726|Mariencafe|
+C|49.45141|7.05533|Eiscafe Trento|
+C|49.45150|7.04616|Terrasse Marpinger Check-in|"Öffnungszeiten abhängig von Wetter und Saison"
+C|49.45318|7.17756|Café Soleil|
+C|49.46333|7.17602|Bistro|
+C|49.46685|7.16908|Bacino • Coffee • Wine • Vinothek|Mo-Th 10:00-22:00, Fr 10:00-24:00, Sa 12:00-24:00, Su 12:00-22:00
+C|49.46715|7.16822|Eiscafé Venezia|
+C|49.46739|7.16380|Gillen|Mo-Sa 05:00-20:00; Su 07:30-18:00
+C|49.46767|7.17088|El Corazon|
+C|49.46767|7.17216|Cafe am Brunnen|Mo-Sa 09:00-18:00; Su,PH 10:00-18:00
+C|49.46782|7.17038|Event Galerie|Mo-Fr 09:30-17:00
+C|49.46785|7.17012|Eiscafe Cortina|
+C|49.46809|7.17181|Café Jonas|
+C|49.46863|7.16925|Eiscafe Lido|Tu-Su 10:00-20:00
+C|49.46895|7.15336|BISTRO SCHLECKO im Rocklands|
+C|49.46905|7.16888|MONKEY'S|
+C|49.48148|7.03225|La Petite Provence|
+C|49.48199|7.03204|Palazzo|
+C|49.49413|7.11313|Bäckerei-Zweigstelle & Cafe / Wohnhaus|
+C|49.49913|7.02626|Cafe Annette|
+F|49.40099|7.08543|Friedhof Hirzweiler|
+F|49.40498|7.14812|Jüdischer Friedhof|
+F|49.40513|7.17294||
+F|49.40533|7.14810||
+F|49.40586|7.08958|Alter Evangelischer Friedhof Hirzweiler|
+F|49.42343|7.11533||
+F|49.42985|7.07251|Friedhof Urexweiler|
+F|49.43363|7.02644|Friedhof Berschweiler|
+F|49.43475|7.16141||
+F|49.44395|7.11594||
+F|49.45231|7.05092|Marpinger Friedhof|
+F|49.45537|7.09374||
+F|49.45755|7.15043||
+F|49.46150|7.17805||
+F|49.46453|7.19701||
+F|49.46722|7.00555||
+F|49.47289|7.07420||
+F|49.47368|7.00182||
+F|49.47405|7.18322||
+F|49.47626|7.09654||
+F|49.47692|7.09682||
+F|49.48014|7.17032||
+F|49.48032|7.17031|Jüdischer Friedhof St. Wendel|
+F|49.48177|7.04192|Friedhof Tholey|
+F|49.49066|7.04434|Jüdischer Friedhof|
+F|49.49074|7.04458|Kriegsgräberstätte|
+F|49.49157|7.15965|Friedhof Baltersweiler|
+F|49.49614|7.10162|Friedhof Bliesen|
+F|49.49689|7.10457||
+M|49.40412|7.16999|Nimschderer Lädche|
+M|49.40426|7.16549|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|49.40457|7.16562|Edeka Schuck|Mo-Sa 07:00-20:00; Su,PH off
+M|49.40537|7.16404|REWE To Go|
+M|49.41765|7.01502|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|49.41866|7.01139||
+M|49.43326|7.16098|Mini Asia|
+M|49.45213|7.05598|Edeka Scherer|Mo-Fr 07:30-19:30; Sa 07:30-18:00
+M|49.45719|7.06259|NORMA|
+M|49.46398|7.15623|Lidl|Mo-Sa 07:00-20:00; PH off
+M|49.46506|7.16370|ALDI Süd|Mo-Sa 08:00-20:00
+M|49.46507|7.16178|Martinshof|
+M|49.46552|7.16146|Globus|Mo-Sa 08:00-20:00
+M|49.46661|7.16265|Orange Markt|
+M|49.46707|7.16201|Schneider's bioladen|Mo-Fr 08:00-19:00; Sa 08:00-16:00
+M|49.46923|7.17538|Wasgau|
+M|49.47019|7.10644|Penny|Mo-Sa 07:30-20:00; Su, PH off
+M|49.47019|7.17119|ALDI Süd|Mo-Sa 08:00-20:00; PH off
+M|49.47517|7.17766|Pistone's|
+M|49.48198|7.04020|Lidl|
+M|49.48285|7.03963|EDEKA|
+M|49.48296|7.03716|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|49.49456|7.11246|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|49.49935|7.02288|Friedas24 Theley|24/7
+T|49.40100|7.16383||
+T|49.40334|7.16220||
+T|49.44359|7.05876||
+T|49.44678|7.06864||
+T|49.45017|7.06824||
+T|49.45093|7.04510|Toilette Herren|"Öffnungszeiten abhängig von Wetter und Saison"
+T|49.45095|7.04495|Toilette Damen|"Öffnungszeiten abhängig von Wetter und Saison"
+T|49.45215|7.05467|Toilettenanlage|
+T|49.46717|7.16879||
+T|49.46829|7.13741||
+T|49.47102|7.19349||Mo-Su 07:00-22:00
+T|49.47112|7.19359||Mo-Su 08:00-20:00
+T|49.47323|7.18907||
+T|49.47430|7.18311||
+T|49.48626|7.02870||
+T|49.48966|7.10459||
+W|49.41545|7.11612||
+W|49.44670|7.06867|Marienquelle|
+W|49.49034|7.09277|Brunnen|

@@ -1,0 +1,62 @@
+B|53.51944|8.63845|Dat Backhus|
+B|53.52349|8.60506|Engelbrecht - Das Gute von Gestern|
+B|53.52670|8.64577|Starke Bäcker|Mo-Fr 07:00-20:00; Sa 06:30-20:00
+B|53.52990|8.62894|Dat Backhus|Mo-Fr 05:30-18:00, Sa 05:30-13:00, Su 06:30-10:30
+B|53.53052|8.60255|Stadtbäckerei Engelbrecht|Mo-Sa 07:00-20:00; PH off
+B|53.53125|8.63351|Starke Bäcker|Mo-Fr 06:30-19:30; Sa 06:30-19:00; Su 07:30-11:00
+B|53.55163|8.70242|Bäckerei Otten|
+B|53.57270|8.63134|Bäckerei|Mo-Fr 06:00-18:00; Sa 06:00-13:00
+B|53.58337|8.62765|Engelbrecht|Mo-Sa 08:00-19:00; PH closed
+B|53.58841|8.61729|Starke Bäcker|Mo-Sa 07:00-20:00; Su 08:00-11:00
+B|53.58890|8.60755|Brötchengeber|Sa 07:00-12:00; Mo-Fr 06:30-16:00
+C|53.51678|8.60400|Cafe Relax|
+C|53.51702|8.63304|Annie's Café|Mo-Tu,Th-Sa 08:00-12:00,14:00-17:00; We off; Su 09:00-16:00
+C|53.53145|8.62859|Toddy's Eis|Tu-Su 14:00-18:00; PH 14:00-18:00
+C|53.53759|8.63844|Engelbrecht|Mo-Fr 06:00-20:00; Sa,Su 08:00-18:00
+C|53.55025|8.60631|Engelbrecht|
+C|53.57044|8.61282|Café Blume|
+C|53.59152|8.61691|Café|
+F|53.50573|8.79823|Friedhof Wehdel|
+F|53.52256|8.72959|Friedhof Sellstedt|
+F|53.52802|8.65822|Friedhof Schiffdorf|
+F|53.52805|8.60576|Friedhof Geestemünde|
+F|53.55237|8.69747||
+F|53.56540|8.60445|Friedhof Lehe III|
+F|53.56747|8.60158|Tierfriedhof Lehe|
+F|53.56852|8.61517|Friedhof Spadener Höhe|
+F|53.57112|8.62592|Friedhof Spaden|
+F|53.57332|8.60447|Jüdischer Friedhof Bremerhaven|
+F|53.57664|8.67573|Friedhof Laven|
+F|53.58693|8.78313|FriedWald Cuxland|
+F|53.58772|8.74649|Friedhof Elmlohe|
+M|53.50856|8.79248|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|53.50939|8.60873|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|53.51308|8.72147|Tante Enso|
+M|53.52001|8.60551|Asya Supermarket|
+M|53.52148|8.60516|Penny|Mo-Sa 07:00-22:00; Su off
+M|53.52459|8.60416|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|53.52592|8.60140|Asya Market|
+M|53.52664|8.64486|Aldi|Mo-Sa 07:00-21:00
+M|53.52689|8.64624|EDEKA Gayk|Mo-Fr 07:00-21:00; Sa 07:00-21:00
+M|53.52805|8.62019|Eiskönig|Mo-Fr 09:00-19:00; Sa 09:00-18:00; PH off
+M|53.52810|8.62067|Canlar|
+M|53.53030|8.61559||
+M|53.53076|8.60223|E-Center|Mo-Sa 07:00-22:00
+M|53.53134|8.63248|Lidl|Mo-Sa 08:00-21:00; PH off
+M|53.58221|8.63021|Lidl|Mo-Sa 07:00-21:00
+M|53.58257|8.62611|Aldi|Mo-Sa 07:00-20:00
+M|53.58716|8.60704|Lidl|
+M|53.58835|8.61693|E-Center Cord|Mo-Sa 07:00-22:00
+M|53.58866|8.60986|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|53.58919|8.61843|Aldi|Mo-Sa 07:00-20:00
+M|53.59103|8.61963|Maximal Markt|Mo-Fr 09:00-19:00; Sa 09:00-16:00
+M|53.59160|8.61875|Agat-Markt|Mo-Fr 09:00-19:00; Sa 09:00-18:00; PH off
+M|53.59184|8.61707|Lidl|Mo-Sa 08:00-21:00; PH off
+T|53.53046|8.64854||
+T|53.53704|8.61057||sunrise-sunset
+T|53.53757|8.63789||
+T|53.58378|8.62771||Mo-Sa 08:00-21:00; PH closed
+T|53.58446|8.61209||Mo-Fr 10:00-18:00
+T|53.58851|8.78389||
+T|53.58891|8.61763||
+T|53.59240|8.61522||

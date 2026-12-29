@@ -1,0 +1,22 @@
+B|49.50028|9.54120|Seitz Bäckerei|
+B|49.53501|9.50572|Bäcker Seitz|
+B|49.59444|9.58711|Café und Bäckerei Berberich|
+F|49.50373|9.58909|Friedhof Uiffingen|
+F|49.50381|9.54263|Friedhof Eubigheim|
+F|49.51950|9.44510|Friedhof Altheim|
+F|49.53416|9.50286||
+F|49.54078|9.55442|Friedhof Buch|
+F|49.55586|9.49551|Friedhof Erfeld|
+F|49.56679|9.44823|Friedhof Waldstetten|
+F|49.56707|9.55345||
+F|49.56771|9.55508|Evangelischer Friedhof|
+F|49.57065|9.55784|Friedhof Brehmen|
+F|49.57988|9.48446|Friedhof Bretzingen|
+F|49.58435|9.52719|Friedhof Pülfringen|
+F|49.59387|9.59049|Friedhof Gissigheim|
+F|49.59763|9.58985|Judenfriedhof Gissigheim|
+M|49.50213|9.53919|Edeka Langer|
+M|49.59459|9.58717|Zeh Landmetzgerei|
+W|49.50962|9.44234||
+W|49.53399|9.50244||
+W|49.54898|9.49783||

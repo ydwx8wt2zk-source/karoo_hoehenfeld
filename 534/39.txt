@@ -1,0 +1,49 @@
+B|53.41576|7.97173|Hoopmann|
+B|53.41791|7.97484|Schulze-Mühlenfeld - Bäcker, Cafe|
+B|53.45104|7.84155|Stadtbäckerei Siemens|
+B|53.45305|7.83958|Frölje|
+B|53.45938|7.83805|Hoppmann|
+B|53.47946|7.98620|Ulfers Bäckerei|
+B|53.48627|7.84407|Bäckerei Ulfers|
+C|53.41303|7.92060|Dorfcafé Bohlenbergerfeld|Su 13:00-17:00
+C|53.41609|7.97296|Eiscafé|
+C|53.41650|7.97302|Müller & Egerer|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:30-17:00
+C|53.42067|7.97528|Backhaus Fröllje|
+C|53.42139|7.97719|Eis-Eck|
+C|53.44840|7.84907|Lütten T & Café|
+C|53.45302|7.82973|Cafe Rosenhof|Mo-Tu 13:30-18:00; Sa 13:30-18:00; Su 10:00-18:00; Fr off
+C|53.45577|7.83788|Eiscafé Friedburg|
+C|53.45785|7.88240|Leguano Cafés Barfußpark|Mo-Su 10:00-17:00
+C|53.45938|7.83796|Hoppmann|
+C|53.46119|7.99005|Katja's Melkhus|Apr-Oct: Mo-Sa 14:00-18:00; Su 11:00-18:00
+C|53.46486|7.95576|Hofcafe Horster Grashaus|Mo-Tu,Fr-Sa 14:00-18:00; Su 10:00-18:00; We-Th off
+F|53.41899|7.96457|Neuer Friedhof|
+F|53.42303|7.97129||
+F|53.43583|7.85539|Friedhof Marx|
+F|53.43730|7.86067|Neuer Friedhof Marx|
+F|53.45189|7.83177|Waldfriedhof Friedeburg|
+F|53.45267|7.94199||
+F|53.46777|7.90507||
+F|53.47794|7.98418||
+F|53.48037|7.97374|Jüdischer Friedhof Neustadtgödens|
+F|53.48044|7.98525||
+F|53.48662|7.84511|Alter Friedhof Reepsholt|
+F|53.48841|7.84954|Neuer Friedhof Reepsholt|
+F|53.49882|7.96441||
+M|53.41427|7.96809|Aldi|Mo-Sa 07:00-21:00
+M|53.41557|7.97152|REWE|Mo-Sa 07:00-22:00; PH off
+M|53.41681|7.97278|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|53.41789|7.97549|Lidl|Mo-Sa 07:00-21:00
+M|53.45096|7.83987|SCORE-SB-STATION|Mo-Fr 05:00-23:00; Sa 06:00-24:00; Su 06:00-23:00
+M|53.45167|7.84057|Zum Knotenpunkt|
+M|53.45411|7.94422|Tante Enso|Mo,Th 08:00-12:00; Tu,Fr 08:00-12:00,15:00-18:00; Sa 08:00-12:00; We,PH off
+M|53.45440|7.83934|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|53.45887|7.83846|Aldi|Mo-Sa 08:00-20:00
+M|53.45952|7.83841|Combi|Mo-Sa 08:00-21:00
+M|53.46486|7.95609|Hofladen Horster Grashaus|Mo, Tu, Fr, Sa 14:00-18:00; Su 10:00-18:00
+M|53.47772|7.98984|Ina's Lädchen|Mo-Sa 07:00-12:00; Mo-Tu 15:00-18:00; Th-Fr 15:00-18:00; PH off
+T|53.41348|7.92106||
+T|53.41662|7.97099||
+T|53.41758|7.98303||
+T|53.41820|7.98382||
+T|53.48734|7.89926||

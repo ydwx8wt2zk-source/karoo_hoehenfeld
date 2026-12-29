@@ -1,0 +1,32 @@
+B|52.08504|6.44955|Bakkerij Oude Wesselink|
+C|52.00420|6.51901|Bruntjes Café|
+C|52.01154|6.58310|Rustpunt Old Ikink|
+C|52.01233|6.47225|Café Wieggers|
+C|52.01644|6.46325|De Tolhut|Mo-Th 18:00-00:00; Fr 15:00-01:00; Sa 15:00-02:00; Su 10:30-00:00
+C|52.01874|6.52155|Rustpunt Koffiesköpke Olde Moat, fam. ten Have|
+C|52.02803|6.40353|Café-Zaal De Bocht|We-Th 19:00-24:00; Fr-Su 12:00-24:00
+C|52.04201|6.56046|Groenzicht|
+C|52.05396|6.51783|De Duif Ruurlo Cafe Restaurant|Mo-Su 11:00-21:00; Tu off
+C|52.05535|6.57971|Halfweg|
+C|52.06143|6.48649|Rustpunt de Rinkelaer|
+C|52.06874|6.46334|Rustpunt Wildwestruurlo|
+C|52.07840|6.58260|Rustpunt Tokke Wekke|
+C|52.08807|6.44933|De Tapperij|
+F|52.00312|6.51246||
+F|52.01091|6.59556||
+F|52.01165|6.47285||
+F|52.06850|6.56230||
+F|52.08290|6.45043||
+F|52.09059|6.46236|Algemene Begraafplaats Ruurlo|
+F|52.09099|6.51404||
+M|52.00252|6.51996|SPAR|Mo-Fr 08:00-20:00; Sa 08:00-17:00; Su,PH off
+M|52.06503|6.56086|RiBo|Mo-Fr 08:00-20:00; Sa 08:00-18:00; Su 10:00-15:00
+M|52.08538|6.44848|T&G Yvonne'Shop|
+M|52.08552|6.44841|Nettorama|Mo-Th 08:00-20:00; Fr-Sa 08:00-21:00; Su 10:00-18:00
+M|52.08768|6.44834|ALDI|
+M|52.08792|6.45033|PLUS|
+T|52.08097|6.44959||
+W|52.00389|6.51959||
+W|52.01147|6.59374||
+W|52.06697|6.56235||
+W|52.08096|6.44953|Join The Pipe|

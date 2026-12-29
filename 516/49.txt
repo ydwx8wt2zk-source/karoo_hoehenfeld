@@ -1,0 +1,76 @@
+B|51.62355|9.93428|Thiele|Mo-Sa 07:00-20:00; PH off
+B|51.62809|9.93612|Tuchtfeld's|Tu-Fr 07:00-18:00; Sa 07:00-13:00
+B|51.62863|9.93723|Thiele|Mo-Sa 07:00-19:00; PH off
+B|51.63009|9.93631|ruch|Mo-Fr 06:00-14:00; Sa 06:00-12:00; Su,PH 07:30-11:00
+B|51.64883|9.83555|ruch|Mo-Sa 07:00-21:00; Su,PH 08:00-11:00
+B|51.65321|9.83235|mannamia|Mo-Fr 06:00-18:00; Sa 07:00-16:00; Su,PH 07:00-17:00
+B|51.69025|9.98371|mannamia|Mo-Sa 08:00-19:30; PH off
+B|51.69344|9.86879|Hermann|Mo-Sa 07:00-20:00; Su,PH 08:00-11:00
+B|51.69767|9.99437|Thiele|Mo-Th 06:30-11:30; PH off
+B|51.69849|9.99267|Bäckerei Hermann|
+C|51.60073|9.85418|tedox Gute Stube|
+C|51.61876|9.93390|Creperie und Eiscafe Wenzel|
+C|51.62591|9.93481|mannamia|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su,PH 07:00-17:00
+C|51.64394|9.82600|Erdbeerhof Hartmann|Mo-Su, PH 12:00-19:00
+C|51.65157|9.83100|Soul|
+C|51.65220|9.83095|Tropical|Mo-Su,PH 12:00-19:00
+C|51.69885|9.86779|Eisdiele Laubinger|
+C|51.69928|9.87025|Ratskeller Moringen|Su 14:00-17:00
+F|51.60592|9.98517|Friedhof Reyershausen|
+F|51.61178|9.90528||
+F|51.61434|9.81385|Friedhof Asche|
+F|51.61661|9.90574|Friedhof Parensen|
+F|51.62050|9.93734|Friedhof Angerstein|
+F|51.62348|9.85080|Friedhof Gladebeck|
+F|51.62597|9.93774|Friedhof Nörten-Hardenberg|
+F|51.63196|9.90590|Friedhof Lütgenrode|
+F|51.63208|9.88215|Friedhof Wolbrechtshausen|
+F|51.63212|9.96670|Friedhof Bishausen|
+F|51.63403|9.80676|Friedhof Ellierode|
+F|51.63533|9.93559||
+F|51.63709|9.86935|Friedhof Hevensen|
+F|51.63881|9.94961||
+F|51.64859|9.82289|Friedhof Hardegsen|
+F|51.65119|9.99365|Friedhof Bühle|
+F|51.65359|9.90144|Friedhof Behrensen|
+F|51.66083|9.84727|Friedhof Lutterhausen|
+F|51.66177|9.94426||
+F|51.66826|9.98195|ehem. Jüdischer Friedhof|
+F|51.67006|9.86822|Friedhof Thüdinghausen|
+F|51.67044|9.91017|Friedhof Großenrode|
+F|51.67421|9.97783|Friedhof Sudheim|
+F|51.67806|9.81544|Friedhof Trögen|
+F|51.68181|9.94667|Friedhof Hillerse|
+F|51.68684|9.95135|Alter Friedhof|
+F|51.68870|9.80553|Friedhof Üssinghausen|
+F|51.69184|9.91288|Friedhof Schnedinghausen|
+F|51.69213|9.88303|Jüdischer Friedhof|
+F|51.69421|9.93419|Friedhof Berwartshausen|
+F|51.69498|9.87356|Friedhof Moringen|
+F|51.69978|9.96115|Friedhof Höckelheim|
+M|51.62361|9.93452|EDEKA|Mo-Sa 07:00-20:00; PH off
+M|51.62429|9.93708|Lidl|Mo-Sa 07:00-21:00
+M|51.62857|9.93747|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.64867|9.83562|Rewe|Mo-Sa 07:00-22:00
+M|51.65119|9.83541|Aldi|Mo-Sa 07:00-20:00
+M|51.65252|9.83082|Edeka|Mo-Sa 07:00-20:00
+M|51.69040|9.98710|Wiglo Wunderland Northeim|
+M|51.69053|9.98644|Wiglo Wunderland Northeim|
+M|51.69072|9.98357|Marktkauf|Mo-Fr 08:00-21:00; Sa 08:00-20:00; PH off
+M|51.69334|9.86906|Rewe|Mo-Sa 06:00-22:00
+M|51.69862|9.99273|PENNY|Mo-Sa 07:00-21:00
+T|51.60299|9.90656||
+T|51.60579|9.90490||
+T|51.61291|9.84647||
+T|51.62698|9.96646||
+T|51.62973|9.93788||
+T|51.62983|9.92254||
+T|51.65014|9.83048||
+T|51.65062|9.82301||
+T|51.65677|9.81964||
+T|51.69772|9.86993||
+W|51.62579|9.93894||
+W|51.62607|9.93792||
+W|51.62630|9.93686||
+W|51.62637|9.93627||
+W|51.65106|9.83085||off

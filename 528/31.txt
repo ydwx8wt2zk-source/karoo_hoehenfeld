@@ -1,0 +1,43 @@
+B|52.85602|6.31749|De Echte Bakker|
+C|52.80095|6.34742|Rustpunt de Kleine Koffiestop|
+C|52.82257|6.28845|Rustpunt Verse Melktap Wittelte|
+C|52.83290|6.36615|Fanelli's ijs & koffie|
+C|52.83379|6.35991|Groepsaccomodatie De Vogelsangh|
+C|52.83451|6.36540|Hotel De Brink|
+C|52.83846|6.33169|Rustpunt Oldendieverbrug|
+C|52.85598|6.31990|IJssalon Smaak|
+C|52.86863|6.36347|Rustpunt De Haarsluis|
+C|52.87982|6.21343|Rustpunt Hoeve de Werkhorst|
+C|52.89022|6.20821|Rustpunt Schooltje Boschoord|
+C|52.89387|6.26137|Koffiehoek Infomatiecentrum|
+F|52.81609|6.34315|Familiegraf Westra van Holthe|
+F|52.82066|6.37026|Joodse begraafplaats|
+F|52.83126|6.23700||
+F|52.83157|6.36449||
+F|52.85213|6.21515||
+F|52.85363|6.21427||
+F|52.85760|6.32284||
+M|52.83270|6.36627|Albert Heijn|Mo,Tu,We,Th,Fr,Sa 08:00-21:00; Su 11:00-18:00
+M|52.83796|6.37365|ALDI|
+M|52.85411|6.31974|PLUS|Mo-Sa 08:00-20:00; Su 11:00-18:00
+M|52.85717|6.21109|PLUS Simonides|
+T|52.80233|6.27374||
+T|52.80371|6.27361||
+T|52.80480|6.27348||
+T|52.81638|6.36687||
+T|52.84430|6.34004||
+T|52.84810|6.34244|Shell|
+T|52.85002|6.20784||
+T|52.85048|6.20536||
+T|52.86331|6.26534||
+T|52.87624|6.22655||
+T|52.88773|6.31883||
+T|52.89382|6.26130||
+W|52.81399|6.36824||
+W|52.81437|6.36651||
+W|52.81515|6.36820||
+W|52.81592|6.36648||
+W|52.81626|6.36788||
+W|52.81666|6.36508||
+W|52.83376|6.36543||
+W|52.85805|6.32016||

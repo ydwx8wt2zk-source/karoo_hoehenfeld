@@ -1,0 +1,83 @@
+B|52.23270|6.58644|Nollen|
+B|52.23318|6.58680|Meinders De Echte Bakker|Tu-Fr 08:30-17:30; Sa 08:00-16:00
+B|52.23523|6.49355|Meinders De Echte Bakker|Tu-Fr 08:15-18:00; Sa 07:30-16:00
+B|52.25903|6.45918|Bakker De Poppe|08:30-10:00
+B|52.28163|6.42228|Nijkamp|Mo-Fr 08:00-18:00; Sa 08:00-17:00; Su off
+B|52.29218|6.57590|Nollen|
+B|52.29356|6.57672|Van Otten|Mo-Fr 08:00-18:00; Sa 07:30-17:00
+B|52.29376|6.55797|Hush|Mo-Fr 06:00-20:00; Sa 08:00-18:00; Su 09:00-18:00
+C|52.20029|6.55104|Reggedal|
+C|52.20058|6.54853|Reggehuis|
+C|52.20073|6.51319|Café Vennebekken|
+C|52.21044|6.44073|Rustpunt 't Vreebroek|
+C|52.22350|6.54406|Effinks koffiehuuske|
+C|52.23296|6.58645|Anderz ijssalon en chocolaterie|
+C|52.23512|6.49419|De Spieker|
+C|52.24362|6.50917|Alldrik|
+C|52.25480|6.40886|Rustpunt Stichting Broer, 'n leven lang Boer|
+C|52.26157|6.52416|Rustpunt De Keujer|
+C|52.26676|6.59361|Rustpunt Vakantieboerderij Kolhoop|
+C|52.27352|6.53769|Rustpunt familie Wessels|
+C|52.28078|6.47579|Rustpunt Het BuitenKansje|
+C|52.28113|6.47827|Rustpunt Het BuitenKansje|
+C|52.28156|6.42215|Gelateria Martino|Mo-Sa 08:00-21:00; Su 09:00-21:00
+C|52.28163|6.42219|Petit Restaurant Nijkamp|Mo-Sa 08:00-21:00; Su 09:00-21:00
+C|52.28231|6.42127|Café de Bakker|
+C|52.28369|6.42129|Grand Café De Biester|Mo closed; Tu-Sa 12:00-21:00; Su 10:30-21:00
+C|52.28475|6.46296|Rustpunt Minicamping de Elshof|
+C|52.28960|6.48434|Het Overveen|
+C|52.29278|6.57671|Eetcafé de Bakker|
+C|52.29503|6.57750|Van der Poel|
+C|52.29606|6.56154|Rustpunt Achteresvarken|
+C|52.29640|6.57753|Café Bolscher|
+C|52.29917|6.58358|De Waarf|
+F|52.21016|6.55172|Joodse Begraafplaats|
+F|52.23406|6.59438|Rooms Katholieke Begraafplaats|
+F|52.23408|6.50516|Algemene Begraafplaats Markelo|
+F|52.23426|6.55774|Algemene Begraafplaats Goor|
+F|52.23474|6.58344|Oude Begraafplaats|
+F|52.23682|6.58877|Joodse Begraafplaats|
+F|52.28272|6.42396|Oude Algemene Begraafplaats|
+F|52.28360|6.40833|Nieuwe Algemene Begraafplaats (nieuwe deel)|
+F|52.28475|6.40784|Nieuwe Algemene Begraafplaats (oude deel)|
+F|52.29277|6.51910|Joodse Begraafplaats|
+F|52.29367|6.57484||
+F|52.29555|6.57421||
+F|52.29847|6.57027||
+F|52.29946|6.42810|Canadese Begraafplaats Holten|
+M|52.23138|6.58509|Albert Heijn|
+M|52.23204|6.58380|ALDI|
+M|52.23243|6.58358|Orient Markt|Tu-Sa 08:30-18:00; Mo 13:00-18:00
+M|52.23287|6.58223|Lidl|Mo-Sa 08:00-21:00; Su 09:00-17:00
+M|52.23433|6.57790|Jumbo Leussink|Mo-Sa 08:00-21:00; Su 08:00-17:00
+M|52.23454|6.49459|PLUS|Mo-Sa 08:00-20:00; Su 10:00-17:00
+M|52.23530|6.49424|Dirk|Mo-Sa 08:00-20:00; Su 10:00-17:00
+M|52.24082|6.57028|2Wielerreus|Tu-Fr 09:00-18:00; Sa 09:00-17:00
+M|52.25272|6.43075|OK Shop|24/7
+M|52.25545|6.43751|Shell Select|24/7
+M|52.27123|6.40584|Albert Heijn|Mo-Sa 07:00-22:00; Su 13:00-18:00
+M|52.27875|6.43043|Avia|
+M|52.28210|6.42080|PLUS Léon Haanstra|Mo-Fr 08:00-21:00; Sa 08:00-20:00; Su 13:00-18:00
+M|52.28286|6.42203|ALDI|Mo-Sa 08:00-20:00; Su 13:00-18:00; PH off
+M|52.28711|6.44803|Parkshop|
+M|52.29249|6.57608|ALDI|
+M|52.29255|6.57758|Albert Heijn|
+M|52.29299|6.56804|TinQ Enter|Mo-Fr 06:00-21:00; Sa 08:00-20:00; Su 10:00-17:00
+M|52.29768|6.57814|PLUS|Mo-Sa 08:00-20:00; Su 11:00-18:00
+T|52.24048|6.51580||
+T|52.25536|6.43755|2theloo|
+T|52.25901|6.45933||
+T|52.26573|6.52029||
+T|52.26777|6.47285||
+T|52.28406|6.42155||Mo-Th 05:45-00:30; Fr 05:45-01:15; Sa 06:15-01:15; Su 07:30-13:30
+T|52.28508|6.46273||
+T|52.29101|6.54814||
+T|52.29244|6.43073||
+T|52.29279|6.43231||
+T|52.29318|6.43422||
+T|52.29769|6.42085||
+T|52.29874|6.42929||
+W|52.23043|6.58468||
+W|52.23337|6.40559||
+W|52.28205|6.42173|Dorpspomp|
+W|52.28397|6.42141||

@@ -1,0 +1,76 @@
+B|51.90765|6.86160|Jägers|
+B|51.90787|6.86171|Ebbing|
+B|51.90822|6.85497|Bäckerei Späker|Mo-Fr 06:30-18:00; Sa 06:30-12:00; Su off
+B|51.91082|6.86480|Brot- und Feinbäckerei Späker|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:30-17:00
+B|51.93376|6.81200|Terschluse|Mo-Sa 06:00-11:00; Su 07:30-11:00
+B|51.93425|6.80695|Becker|
+B|51.93436|6.81070|Späker|Mo-Su 07:00-18:00; Sa 07:00-17:00; Su 07:30-17:00
+B|51.93761|6.80580|Späker|
+B|51.94378|6.86840|Schlüter|
+B|51.94446|6.86472|Bäckerei Tenk-Bomkamp|
+B|51.95461|6.99893|Schütte|Mo-Fr 06:00-20:00; Sa 06:00-18:00; Su 07:30-11:00
+B|51.96011|6.99537|Ebbing|Mo-Fr 07:00-20:00; Sa 07:00-18:00
+B|51.98517|6.93262|Schlüter|
+B|51.98713|6.94174|Ebbing|Mo-Fr 06:00-19:00; Sa 06:00-18:00; Su 07:00-17:00
+B|51.98921|6.90086|Kappelhoff|
+B|51.99176|6.91641|Back König|Mo-Fr 06:30-18:30; Sa 06:30-17:00; Su 08:00-17:00
+B|51.99221|6.89897|Mensing|
+B|51.99224|6.91771|Spezialbäckerei & Conditorei Zumbusch|
+B|51.99433|6.91375|Ebbing|
+B|51.99633|6.92875|Späker|Mo-Fr 08:00-19:00; Sa 08:00-18:00
+B|51.99728|6.91571|Bäckerei Terschluse|Mo-Fr 06:00-18:00; Sa 06:00-12:30; Su 07:30-11:00
+B|51.99855|6.91434|Spezialbäckerei & Conditorei Zumbusch|Mo-Fr 06:00-18:00, Sa 06:00-13:00, Su 07:00-11:00
+C|51.90925|6.85673|Eis cafe Riviera|Mo-Fr 12:00-21:00; Sa-Su 11:00-21:00
+C|51.91734|6.98518|Warnsing|
+C|51.93438|6.81062|Späker|Mo-Fr 07:00-18:00; Sa 07:00-17:00; Su 07:30-17:00
+C|51.93439|6.80863|San Remo|
+C|51.94443|6.86912|Cafe Porthook|We-Sa 14:30-17:00; Su,PH 11:30-17:00; Mo,Tu off
+C|51.94506|6.86728|Eis-Café San Remo|Tu-Fr 10:00-22:00; Sa-Su 10:00-21:00
+C|51.94942|6.87121|Tutmhaus,Café & Bäckerei Hosselmann|
+C|51.97518|6.94010||
+C|51.97523|6.93997|Classic Motor Café|
+C|51.98575|6.82113|Rustpunt Boerderijterras te Selle|
+C|51.98888|6.91312|Café & Drive|
+C|51.99090|6.93151|Eiskönig|
+C|51.99108|6.91622|Café Hattken|
+C|51.99128|6.91836|Eiscafe Pinnochio|
+C|51.99358|6.91609|Eiscafe Arcobaleno|
+C|51.99409|6.91878|Essmanns Backstube|Mo-Sa 07:00-20:00; Su 07:00-17:00
+C|51.99708|6.92196|Johannes-Café|
+F|51.90009|6.98757|Neuer Friedhof|
+F|51.90619|6.85092|Friedhof St. Ludgerus|
+F|51.93447|6.80370|Friedhof St. Jakobus|
+F|51.93684|6.80239|Evangelischer Friedhof Oeding|
+F|51.94292|6.86234|Jüdischer Friedhof|
+F|51.94892|6.86847|St. Vitus Friedhof|
+F|51.95538|6.99736|Jüdischer Friedhof|
+F|51.99158|6.91925|alter Jüdischer Friedhof|
+F|51.99427|6.89901|Friedhof|
+F|51.99864|6.93114||
+M|51.90755|6.86177|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.90804|6.86194|K+K|Mo-Sa 08:00-20:00
+M|51.93360|6.80848|REWE|Mo-Sa 07:00-22:00; Su, PH off
+M|51.93364|6.80781|ALDI Nord|Mo-Sa 07:00-21:00
+M|51.93437|6.80697|K+K|Mo-Sa 07:00-22:00
+M|51.94614|6.86986|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.95043|6.87045|EDEKA|Mo-Fr 07:30-21:00, Sa 07:30-20:00
+M|51.95460|6.99925|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su off
+M|51.95996|6.99530|K+K|Mo-Sa 08:00-21:00
+M|51.98762|6.94143|Aldi|Mo-Sa 07:00-21:00; PH off
+M|51.98822|6.91265|K+K|
+M|51.98912|6.91353|Esch-Markt|
+M|51.99042|6.91403|Lidl|
+M|51.99094|6.91521|BG-Market BURGAS|
+M|51.99122|6.89957|Aldi|Mo-Sa 07:00-21:00
+M|51.99346|6.91907|Tan Markt|
+M|51.99352|6.91318|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.99425|6.91904|Edeka|
+M|51.99454|6.91374|K+K|
+M|51.99647|6.92889|K+K|
+T|51.90124|6.85701||
+T|51.90414|6.85427||
+T|51.99253|6.91816||
+T|51.99325|6.92125||
+T|51.99535|6.90076||
+T|51.99815|6.92493||
+W|51.96636|6.85812||

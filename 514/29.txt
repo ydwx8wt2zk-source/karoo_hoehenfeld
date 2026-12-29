@@ -1,0 +1,34 @@
+B|51.40433|5.81208|Go Fresh Bakery|
+B|51.41186|5.82435|Bakkerij Vedder, De Echte Bakker|
+B|51.45655|5.80406|Bakkerij Vedder, De Echte Bakker|
+B|51.47329|5.80260|Godfried de Vocht De Echte Bakker|Mo-Fr 08:00-17:30; Sa 08:00-16:00
+B|51.48914|5.89510|Bakkerij van Gassel|Mo-Fr 08:30-18:00; Sa 08:00-16:00
+B|51.49036|5.89541|Bakkerij Vedder, De Echte Bakker|
+C|51.41965|5.89454|Hoeve Willem III|
+C|51.45670|5.95078|Grand Café|
+C|51.48016|5.96937|Bij Nijholt|
+C|51.49030|5.89538|Roelanzia|
+F|51.40662|5.96116||
+F|51.41428|5.81993|Kerkhof Liessel|
+F|51.41545|5.99952||
+F|51.43676|5.97905||
+F|51.44262|5.87901||
+F|51.45426|5.81718|Kerkhof Zeilberg|
+F|51.46971|5.89674|Duits Militair Kerkhof|
+F|51.47305|5.80753|Kerkhof Walsberg|
+F|51.48220|5.95447||
+F|51.48848|5.89675||
+M|51.40428|5.81213|SPAR express|24/7
+M|51.41579|5.81950|Albert Heijn Jan Linders|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00; Su 10:00-18:00
+M|51.44872|5.96295|Daily Foodstore|Tu-Th,Sa,Su 08:00-18:00; Mo,Fr 08:00-20:00
+M|51.45563|5.81492|PLUS Bouwmans|Mo-Th,Sa 07:30-20:00; Fr 07:30-21:00; Su 08:00-19:00
+M|51.45616|5.80412|Jumbo|
+M|51.45694|5.95214|Daily Foodstore|Mo-Su 08:00-20:00
+M|51.46763|5.80133|ALDI|Mo-Sa 08:00-20:00; Su 09:00-18:00
+M|51.49051|5.89544|Boon's Dagmarkt Van Buel|Mo-Fr 08:00-20:00; Sa 08:00-18:00; Su 10:00-16:00
+T|51.40079|5.98478||
+T|51.44894|5.96251||
+T|51.45615|5.95171||
+T|51.45632|5.95108||
+T|51.46977|5.80292||
+W|51.48660|5.89787||

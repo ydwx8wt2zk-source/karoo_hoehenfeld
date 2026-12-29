@@ -1,0 +1,101 @@
+B|49.00072|9.29357|der obere Beck|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-17:00; PH 07:00-17:00
+B|49.00507|9.30298|Bäckerei Nestel - Verkaufswagen|Mo-Fr 06:30-19:30; Sa 06:30-16:00; Su 05:00-12:00
+B|49.02322|9.32318|Bäckerei Nestel|Mo-Sa 07:00-20:00
+B|49.02345|9.31892|Bäckerei Nestel|
+B|49.03966|9.31526|Bäckerei Nestel|Mo-Th 05:30-13:45; Fr 05:30-18:30; Sa 05:30-11:30
+B|49.05478|9.24196|Bäckerei Nestel|Mo-Fr 05:30-19:00; Sa 05:30-18:00; Su 06:30-14:00
+B|49.05519|9.25759|Armbruster|
+B|49.05571|9.27665|Bäckerei Kern|Mo-Sa 07:00-19:00
+B|49.05845|9.26119|Mitterer|
+B|49.05880|9.28068|Bäckerei Valez|Mo-Fr 06:00-12:30,14:30-18:30; Sa 06:00-13:00; Su off
+B|49.05961|9.27531|Bäckerei Konditorei Nestel|Mo-Fr 05:30-19:30; Sa 05:30-16:00; Su 06:30-11:30; PH 08:00-11:00
+B|49.06802|9.29044|Bäckerei Cafe Trunk|Mo-Sa 06:00-18:30; Su 06:30-18:30
+B|49.06879|9.26546|Backhäusle|
+B|49.08514|9.32100|Bäckerei Konditorei Stoll|Tu-Fr 05:30-18:00; Sa 06:30-12:00; Su 08:00-11:00
+B|49.08968|9.27543|Bäckerei Härdtner|
+B|49.09898|9.21442|Kipp|
+C|49.00125|9.29269|Pistakkio Gelateria|Mo-Su 11:00-18:00
+C|49.02431|9.31942|Eiscafé Baci|
+C|49.03732|9.31621|Café Drive|
+C|49.04035|9.31394|AMO Café Bar Gelato|Mo-Tu,Th-Sa 14:00-21:00; Su 13:00-21:00; We off
+C|49.04472|9.26572|Coffee Fellows|
+C|49.04491|9.26242|Coffee Fellows|
+C|49.05299|9.21767|Oettinger Mühle|Tu 09:00-13:00; We 09:00-18:00; Th-Fr 08:00-18:00; Sa 07:00-16:00; Su 10:00-16:00; Mo off
+C|49.05604|9.25039|Aggy's Eiscafe|
+C|49.07671|9.30260|Café Dalucci|Mo-Th 07:30-16:00; Fr 07:30-14:30
+C|49.07793|9.30513||
+C|49.08848|9.27743|Eiscafe Gelateria|10:00-22:00
+C|49.08975|9.27533|Härdtner|
+C|49.09520|9.38025|Sammet|
+C|49.09995|9.21450|Café Marly|
+F|49.00219|9.28715|Friedhof Großbottwar|
+F|49.00275|9.28541|Neuer Friedhof Großbottwar|
+F|49.01102|9.31812|Friedhof Hof und Lembach|
+F|49.01568|9.20250|Friedhof Ottmarsheim|
+F|49.02430|9.31595|Ortsfriedhof|
+F|49.02608|9.26568|Friedhof Winzerhausen|
+F|49.02738|9.38991||
+F|49.02869|9.32244|Petersbergfriedhof|
+F|49.03142|9.33803|Friedhof Gronau|
+F|49.04277|9.33090|Friedhof Schmidhausen|
+F|49.04452|9.31204||
+F|49.05629|9.24574|Alter Friedhof Ilsfeld|
+F|49.05636|9.24563||
+F|49.05652|9.24621||
+F|49.05716|9.24467||
+F|49.05740|9.24486|Neuer Friedhof Ilsfeld|
+F|49.05763|9.24538||
+F|49.05971|9.27942|Friedhof Auenstein|
+F|49.06109|9.36393|Friedhof Billensbach|
+F|49.06535|9.21921|Friedhof Schozach|
+F|49.06710|9.28611|Friedhof Abstatt|
+F|49.07513|9.37631|Friedhof Etzleswenden|
+F|49.08567|9.32733|Alter Friedhof Unterheinriet|
+F|49.08676|9.29260||
+F|49.08965|9.31906|Neuer Friedhof Unterheinriet|
+F|49.09236|9.27637|Alter Friedhof Untergruppenbach|
+F|49.09541|9.38593|Waldfriedhof Löwenstein|
+F|49.09758|9.27873|Neuer Friedhof Untergruppenbach|
+M|49.00492|9.30180|Lidl|Mo-Sa 07:00-21:00
+M|49.00800|9.30164|PENNY|Mo-Sa 07:30-21:00
+M|49.02306|9.31893|Mayers Frischemarkt|
+M|49.02308|9.32281|EDEKA|Mo-Sa 07:00-21:00
+M|49.02398|9.31936|TorKa Markt|
+M|49.02460|9.26512|Tante-M|Mo-Su 05:00-23:00
+M|49.03474|9.31591|Aral|
+M|49.03759|9.31351|REWE|Mo-Sa 07:00-22:00; PH off
+M|49.03793|9.31497|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.04228|9.31308|Schnäppchenmarkt|
+M|49.05478|9.24210|Markthalle|Mo-Sa 07:00-19:00
+M|49.05587|9.27639|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su off
+M|49.05809|9.26100|Kaufland|Mo-Sa 07:00-22:00; PH off
+M|49.06585|9.26295|BactoDes Werksverkauf|Mo-Fr 08:00-17:00
+M|49.06758|9.21632|Hofladen Sauer|Mo-Fr 18:00-21:00
+M|49.06780|9.29005|CAP-Markt|Mo-Fr 07:30-20:00; Sa 07:30-18:00; PH off
+M|49.07293|9.27022|Biohof Föll|Tu-Fr 09:00-18:00; Sa 09:00-13:00
+M|49.07402|9.29130|Aldi Süd|Mo-Sa 08:00-20:00; PH, Su off
+M|49.08520|9.32288|Tante-M|Mo-Su,PH 05:00-23:00
+M|49.08624|9.27508|Aral|24/7
+M|49.08650|9.27786|Edeka|Mo-Sa 07:00-21:00
+M|49.08682|9.27558|Aral|
+M|49.08850|9.22384|Talheimer Hof Hofladen|Tu-Fr 10:00-12:00,13:00-18:00; Sa 09:00-15:00 // "sowie nach Vereinbarung"
+M|49.08857|9.27124|Lidl|Mo-Sa 07:00-21:00; Su off
+M|49.08985|9.27505|Eine Welt Laden|
+M|49.09534|9.38035|Tante-M|Mo-Su 05:00-23:00
+T|49.03200|9.32056||
+T|49.03218|9.32031||
+T|49.04109|9.31741|Burg Hohenbeilstein|
+T|49.04384|9.26391||
+T|49.04567|9.26388||
+T|49.05164|9.24011||
+T|49.05533|9.26000||
+T|49.06473|9.20064|Planzen Mauk|
+T|49.06484|9.26374||
+T|49.06679|9.29132||
+T|49.08916|9.28192||
+T|49.09266|9.38309||
+T|49.09306|9.39618|Löwensteiner Platte|
+T|49.09491|9.27791||
+T|49.09511|9.37994||08:00-20:30
+W|49.06787|9.28975||
+W|49.09635|9.37940||

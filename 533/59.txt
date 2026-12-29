@@ -1,0 +1,12 @@
+B|53.31068|11.97526|Bäckerei Lemke|
+F|53.30590|11.86069||
+F|53.30944|11.97011|Friedhof Suckow|
+F|53.31428|11.92206|Friedhof Marnitz|
+F|53.31724|11.93220||
+F|53.32072|11.81480||
+F|53.33851|11.85002|Friedhof Poltnitz|
+F|53.34677|11.89553|Friedhof Tessenow|
+F|53.37899|11.98005|Friedhof Groß Pankow|
+F|53.38627|11.93776|Friedhof Siggelkow|
+F|53.39577|11.85405||
+M|53.31645|11.93186|Ihr Kaufmann|

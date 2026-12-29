@@ -1,0 +1,60 @@
+B|51.63542|9.56062|Amthor|
+B|51.63798|9.55790|Krome's Backstube|Mo-Sa 07:00-20:00; Su 07:30-11:00
+B|51.64235|9.41120|Kayser|Mo-Sa 06:30-12:30; We-Fr 14:30-18:00
+B|51.64285|9.45175|Krome’s Backstube|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:30-17:00
+B|51.64488|9.44829|Amthor|Mo-Sa 07:00-18:00
+B|51.68921|9.56137|Bäckerei Götze|Tu-Fr 06:00-12:30,14:30-18:00; Sa 06:30-12:00
+C|51.60721|9.43009|Mehlschwalbe|Apr-Oct PH,We-Su 11:00-18:00, Nov-Mar off
+C|51.62856|9.52239|Cafe und Werkstatt Haus Landleben|
+C|51.62875|9.52551|WeserWiese Wahmbeck|Sa-Su 14:00-18:00
+C|51.63019|9.46165|Bäckerei-Café Schürmann|Mo-Fr 07:00-17:00; Sa 07:00-13:00
+C|51.63025|9.45668|Meister Kaffee|
+C|51.63158|9.45604|Café zur Krukenburg|"Vorübergehend geschlossen"
+C|51.63677|9.42759|Bauernhof-Cafe Erlenhof|Tu-Sa 13:00-17:00; Su 13:00-18:00
+C|51.63701|9.55910|Eiscafé Taranto|
+C|51.63756|9.55622|Restaurant und Café Kretaliano|Tu-Sa 17:30-22:00; Su,PH 11:30-22:00
+C|51.64158|9.45184|Café am Hafen|We-Su 11:00-17:00
+C|51.64326|9.45177|Cortina|Mo-Su 10:00-20:00
+C|51.64589|9.45559|Café an der Saline|Mo-Sa 14:00-17:30; Su,PH 11:30-18:30
+C|51.67776|9.57835|Landcafé im Gasthaus Gollart|Fr-Su,PH 13:00-18:00; 2026 Mar 23-Apr 02 off; 2026 Aug 31-Sep 17 off; 2026 Dec 24-26,31 off
+C|51.69582|9.51180|Hofcafe|We,Th,Sa,Su 14:00-18:00
+F|51.60632|9.43714||
+F|51.62573|9.53628|Friedhof Gewissenruh|
+F|51.62630|9.56015|Friedhof Lippoldsberg|
+F|51.62717|9.46170|Friedhof Helmarshausen|
+F|51.62728|9.46744|Jüdischer Friedhof Helmarshausen|
+F|51.63131|9.51763|Friedhof Wahmbeck|
+F|51.63246|9.42063|Jüdischer Friedhof|
+F|51.63944|9.41557|Friedhof Herstelle|
+F|51.64146|9.54346|Jüdischer Friedhof|
+F|51.64328|9.40897|Friedhof Würgassen|
+F|51.64335|9.55477|Friedhof Bodenfelde|
+F|51.64601|9.45818|Friedhof Bad Karlshafen|
+F|51.66643|9.59815|Friedhof Sohlingen|
+F|51.66868|9.54144||
+F|51.67911|9.40421||
+F|51.67921|9.57310|Friedhof Kammerborn|
+F|51.69201|9.56929|Friedhof Schönhagen|
+F|51.69555|9.43606||
+F|51.69566|9.51549||
+M|51.62434|9.56614|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|51.62844|9.46367|Edeka|Mo-Fr 08:00-19:00, Sa 07:00-16:00
+M|51.63539|9.56054|Edeka|Mo-Fr 08:00-20:00; Sa 08:00-18:00; PH off
+M|51.63782|9.55783|Nahkauf|Mo-Sa 07:00-21:00; PH off
+M|51.64321|9.45173|Portugiesischer Supermarkt Edulydia|Mo-Su 09:00-19:00
+M|51.64352|9.45209|Anitas Kiosk|
+M|51.64375|9.45485|Nahkauf|Mo-Sa 06:00-20:00
+M|51.64415|9.44835|Gutkauf|
+M|51.64483|9.44831|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|51.69619|9.43706|Nah und Gut Schäfer|
+T|51.62418|9.55225||
+T|51.64250|9.45085||
+T|51.64325|9.41881||
+T|51.64429|9.44809||
+T|51.64485|9.44582||
+T|51.64586|9.44584||24/7
+T|51.64678|9.45677||
+T|51.67259|9.52186||
+T|51.69304|9.42990|Öffentliche Tolietten|
+W|51.69558|9.43611||
+W|51.69724|9.58834||

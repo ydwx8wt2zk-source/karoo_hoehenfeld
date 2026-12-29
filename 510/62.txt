@@ -1,0 +1,57 @@
+B|51.00186|12.43751|Bäckerei Förster (im Lidl)|Mo-Sa 07:00-20:00; Su,PH off
+B|51.01356|12.45540|Bäckerei Stölzel|Mo-Fr 08:00-19:00; Sa 08:00-18:00; Su,PH off
+B|51.01556|12.41961|Lieblingskuchen|Apr-Oct: Mo-Fr 08:00-19:00; Apr-Oct: Sa 08:00-14:00; Apr-Oct: Su,PH off
+B|51.01886|12.57389|Bäckerei Reiße|Mo 06:00-10:30; Tu-Fr 06:00-16:15; Sa 06:00-11:00; Su,PH off
+B|51.04720|12.46695|Bäckerei Schulze (Bäckerei und Verkauf)|
+B|51.05343|12.45238|Bäckerei Schulze - Filiale Treben|Mo-Fr 06:00-12:00,14:00-17:00; Sa 07:00-10:00
+B|51.05663|12.56054|Bäckerei Frank|Mo-Fr 06:00-12:30,14:00-17:30; Sa 05:30-10:30; Su,PH off
+B|51.05691|12.55990|Bäckerei Reiße|Mo 06:00-11:00; Tu-Fr 06:00-17:30; Sa 06:00-11:00; Su,PH off
+B|51.05699|12.55549|Feinbäckerei Grieser|
+B|51.05733|12.58292|Bäckerei Claus|Tu-Fr 07:00-18:00; Sa 06:30-11:00; Mo,Su,PH off
+B|51.05931|12.55388|Emil Reimann|Mo-Fr 07:00-19:00; Sa 07:00-18:00; Su,PH off
+B|51.06650|12.55620|Emil Reimann|Mo-Sa 07:00-20:00; Su,PH off
+B|51.09081|12.44407|Backhaus Hennig|Mo-Th 07:00-19:30; Fr 07:00-20:00; Sa 07:00-17:00; Su,PH off
+C|51.04626|12.50024|Strandcafé Pahna|We-Su 12:00-18:00
+C|51.05401|12.55840|Schlosscafè Frohburg|
+C|51.05474|12.55565|Eiscafe "Florencia"|
+C|51.05499|12.55570|Eiscafé Piccolo Dolce|
+C|51.08111|12.50036|Mühlencafe|Sa,Su,PH 14:00-18:00; Mo-Fr off
+C|51.09008|12.44198|Eisdiele "Zur Alten Post"|
+C|51.09180|12.44085|Meißner's Eiscafé|Th,Fr,Sa 14:00-20:00; Su,PH 11:30-19:00; Mo-We off
+F|51.00384|12.44369|Friedhof Rasephas|
+F|51.00699|12.52258||
+F|51.00897|12.42081||
+F|51.01269|12.56884||
+F|51.01654|12.57249||
+F|51.01738|12.46684|Friedhof Windischleuba|
+F|51.02902|12.44238||
+F|51.03714|12.51996||
+F|51.03844|12.57099||
+F|51.05171|12.55197||
+F|51.05376|12.55394|Alter Friedhof|
+F|51.05495|12.45961|Friedhof Fockendorf|
+F|51.05669|12.58487||
+F|51.06384|12.43994||
+F|51.07085|12.53857||
+F|51.08026|12.51310||
+F|51.08346|12.52881|Friedhof Neukirchen|
+F|51.08350|12.42796||
+F|51.08529|12.56523||
+F|51.09127|12.45044|Friedhof Regis|
+M|51.00064|12.45062|Netto Marken-Discount|Mo-Fr 07:00-21:00; Sa 07:00-20:00; Su,PH off
+M|51.00202|12.43726|Lidl|Mo-Sa 07:00-20:00; Su,PH off
+M|51.01361|12.45605|Rewe|Mo-Fr 06:00-22:00; Sa 06:00-20:00; Su,PH off
+M|51.05683|12.55958|Lebensmittelgeschäft Fischer|
+M|51.05733|12.55146|Norma|Mo-Sa 07:00-20:00; Su,PH off
+M|51.05838|12.55151|Lidl|Mo-Sa 07:00-20:00; Su,PH off
+M|51.05923|12.55428|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|51.06631|12.55598|Edeka|Mo-Sa 07:00-20:00; Su,PH off
+M|51.08982|12.43099|nah und gut|Mo-Sa 07:30-18:30; Su,PH off
+M|51.09072|12.44372|Netto Marken-Discount|
+M|51.09388|12.44378|NORMA|Mo-Sa 07:00-20:00; Su,PH off
+T|51.01747|12.57660||
+T|51.01849|12.57606||
+T|51.04697|12.50272||
+W|51.00386|12.44387||
+W|51.01745|12.57662||
+W|51.08370|12.42783||

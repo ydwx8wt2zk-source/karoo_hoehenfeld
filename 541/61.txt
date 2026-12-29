@@ -1,0 +1,17 @@
+B|54.11618|12.20852|Landbäckerei|Mo-Sa 06:00-17:00; Su 08:00-09:00
+B|54.17362|12.34255|Landbäckerei Lange|Mo,PH off; Tu,Th-Fr 06:00-11:00,15:00-17:00; We 06:00-11:00; Sa 06:00-10:00; Su 07:00-09:00
+B|54.17534|12.23646|Stadtbäckerei Kühl|
+C|54.13169|12.29310|Stall.dich.ein|Mo-Th 08:00-14:00; Fr-Sa 13:00-17:00; Su 09:00-17:00
+C|54.14128|12.33529|Crissy's Gaumenfreude|
+C|54.15207|12.22859|Junge|Mo-Su 06:30-19:00
+C|54.16024|12.23190|Erdbeer-Waffelhaus|Mo-Su,PH 11:00-18:00
+F|54.11389|12.20313||
+F|54.14996|12.26403|Friedhof Volkenshagen|
+F|54.17002|12.34384||
+F|54.17421|12.24172|Friedhof Rövershagen|
+F|54.18759|12.23256|RuheForst Rostocker Heide|
+M|54.15256|12.22806|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|54.16181|12.23236|Raupen-Shop|Mo-Su 09:30-19:00
+M|54.17292|12.24020|PENNY|Mo-Sa 07:00-20:00
+M|54.17530|12.23615|NETTO|Mo-Sa 07:00-20:00; Su,PH off
+T|54.16121|12.23144||

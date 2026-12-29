@@ -1,0 +1,39 @@
+B|53.70875|10.21103|Kock|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-11:00
+B|53.71425|10.31668|Rosie's Backshop|Mo 06:30-14:00, We-Fr 06:30-14:00, Sa-Su 07:00-14:00
+B|53.72123|10.27651|braakermühle|Mo-Sa 06:02-20:02; Su 07:02-16:02
+B|53.72124|10.26903|Hofbäckerei Wittmaack|Mo-Fr 03:00-12:00
+B|53.72829|10.26256|Café Kock Bistro|Mo-Fr 05:30-18:30; Sa 05:30-17:00; Su 06:30-17:00
+B|53.72980|10.25747|Bäckerei Bielfeldt|Tu-Fr 05:00-17:00; Sa 05:00-12:00; Su 07:00-11:00
+B|53.72982|10.26808|Hansebäcker Junge|Mo-Fr 07:00-18:00; Sa,Su 07:00-16:00
+B|53.73044|10.26913|Dat Backhus|
+B|53.76566|10.26127|Stadtbäckerei Schacht|Mo-Fr 06:00-18:00; Sa 07:00-13:00; Su 08:00-14:00
+C|53.71332|10.32193|Nordi‘s Stehcafé|Mo-Fr 05:00-11:00
+C|53.72833|10.26148|Eiscafe am Markt|
+C|53.72962|10.26291|Lucido Bubble Tea|
+C|53.72963|10.26688|Luka's Lounge|Mo-Th 09:00-21:00; Fr-Sa 09:00-22:00; Su 09:00-20:00
+C|53.72989|10.26958|Elvis Eis|Mo-Sa 09:00-18:00; Su 12:00-18:00
+C|53.73009|10.26729|Café Svenssøn|
+C|53.73055|10.25694|Croque & Crêpes Bargteheide|Tu-Fr 11:00-21:30; Sa-Su 16:00-21:30
+C|53.76420|10.35356|Schachts Gasthof|Su,PH 14:00+
+C|53.76662|10.26551|von Allwörden|Mo-Sa 07:00-19:00
+C|53.78765|10.29886|Lütte Leev|Fr-Su 12:00-17:00
+C|53.79982|10.23051|Eiscafé Jella|
+F|53.72797|10.25625||
+F|53.72804|10.24633|Friedhof Bargteheide|
+F|53.74883|10.22926|Begräbniswald Waldfrieden am Barockpark|
+F|53.79928|10.35329|Friedhof Oldesloe|
+M|53.70885|10.21186|Netto|Mo-Sa 07:00-21:00
+M|53.71668|10.29062|Aldi|Mo-Sa 07:00-21:00; PH off
+M|53.72125|10.27717|famila|Mo-Sa 08:00-21:00
+M|53.72310|10.25446|Lidl|Mo-Sa 07:00-21:00
+M|53.72949|10.26628|EDEKA|Mo-Sa 07:00-21:00; Su,PH off
+M|53.72960|10.26082|REWE|Mo-Sa 07:00-22:00
+M|53.72972|10.26770|Reformhaus Zündorf|Mo-Fr 09:00-18:00; We,Sa 09:00-13:00; PH off
+M|53.72985|10.26465|Penny|Mo-Sa 08:00-21:00; PH off
+M|53.73063|10.25641|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|53.76636|10.26549|Markant|Mo-Sa 07:30-21:00; PH off
+M|53.76647|10.26523|Griechische Spezialitäten|
+M|53.76705|10.26608|Aldi|Mo-Sa 08:00-21:00; PH off
+T|53.72319|10.25119||
+T|53.73546|10.32239||
+T|53.73584|10.32406||

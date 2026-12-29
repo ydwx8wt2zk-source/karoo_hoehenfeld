@@ -1,0 +1,31 @@
+B|49.13887|12.33359|Bäckerei Soller|
+B|49.14364|12.33368|Backstube Wünsche|
+B|49.14865|12.34692|Bäckerei Schweiger|Mo-Fr 06:00-18:00; Sa 06:00-12:00
+B|49.18577|12.37928|Bäckerei Weingärtner|
+B|49.19643|12.26764|Stadtbäckerei Schaller|Mo-Sa 06:30-20:00; Su 08:00-11:00
+B|49.19673|12.27090|Jobst Peter Bäckerei|
+C|49.18217|12.34801|Klosterschenke Reichenbach|May-Aug: Mo-Fr 09:00-19:00; May-Aug: Sa 14:00-19:00; May-Aug: Su,PH 11:00-19:00
+C|49.18520|12.38187|Café-Restaurant "Papageno"|
+C|49.19757|12.27131|Stadtcafé|Oct-May Mo,Tu off, We-Sa 08:00-18:00; May-Sep Tu off, Mo,We-Sa 08:00-18:00; Su,PH 13:00-18:00
+C|49.19757|12.27287|Das tapfere Schneiderlein|Mo-Tu,Fr-Su 08:00-18:00;We,Th off
+C|49.19772|12.27250|Eiskiosk da Marco|Mo off; Tu-Su 10:00-21:00
+F|49.10691|12.36380||
+F|49.12167|12.21349||
+F|49.12907|12.25311|Neuer Friedhof|
+F|49.13019|12.25561||
+F|49.13043|12.25546||
+F|49.13919|12.28051||
+F|49.14917|12.34204||
+F|49.17886|12.34937|Kloster Reichenbach|
+F|49.17952|12.34733||
+F|49.18474|12.37587||
+F|49.19720|12.26802|Friedhof Nittenau|
+M|49.14351|12.33378|Edeka|
+M|49.15019|12.34833|Rogelfrei|
+M|49.18476|12.37505|Edeka|
+M|49.19649|12.26765|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|49.19852|12.20279|Hofladen Fam. Doll|Sa 09:00-12:00; Fr[1] 09:00-12:00,13:00-18:00
+T|49.18460|12.35116||24/7
+T|49.18488|12.35164||
+T|49.19767|12.27131||Mo-Su 07:30-20:00, 07:00-21:00
+W|49.13773|12.39097||

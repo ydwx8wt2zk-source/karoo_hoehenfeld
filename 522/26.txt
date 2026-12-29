@@ -1,0 +1,114 @@
+B|52.20552|5.38431|Go Fresh Bakery|
+B|52.21174|5.28428|Kees Blaak|Tu,We,Fr,Sa 07:30-13:30; Th,Su,Mo off
+B|52.23738|5.37911|RengersCorner|Mo-Tu 09:00-16:30; We-Th 08:30-18:00; Fr 09:00-19:00; Sa 09:00-16:00
+B|52.24480|5.37495|Kanat bakkerij en patisserie|Mo-Th 11:30-20:30; Fr,Sa 11:30-21:00
+B|52.25158|5.37697|Warme Bakker Klaas Hartog|Mo-Th 07:30-18:00; Fr 07:00-21:00; Sa 07:00-17:00
+B|52.25304|5.26465|Bakkerij Tetteroo|
+B|52.25377|5.37777|Limburgia|Tu-Fr 09:00-17:30; Sa 09:00-17:00
+B|52.25408|5.22718|Dekker & Winkler|
+B|52.25415|5.22711|Bakkerij Tetteroo|
+B|52.25473|5.38061|Ru van Wouter van Geurten|Mo-Fr 07:00-18:00; Sa 07:00-15:00
+B|52.25538|5.22493|Kletersteeg|
+B|52.25842|5.22716|Bakkerij Tetteroo|
+B|52.26093|5.22754|Koek & Chocolade|
+B|52.29192|5.25388|Bakkerij Olivers|Tu-Fr 07:00-18:00; Sa 07:00-17:00
+B|52.29437|5.26334|Tetteroo|
+B|52.29493|5.26382|Bakker t' Gooi|
+B|52.29693|5.23527|Olsthoorn|
+B|52.29738|5.23383|Bakkerij Kruijmer|
+B|52.29790|5.23500|Bakker Bart|Mo-Fr 08:00-16:00; Sa 06:00-17:00
+C|52.20172|5.23246|Theehuis 't Hooge Erf|Mo-Sa 10:00-17:00;Su 10:00-19:00
+C|52.20828|5.28184|Stationshuiskamer|Mo-Fr 06:00-18:30; Sa 08:00-16:00; Su 09:00-16:30
+C|52.21183|5.28769|Your Coffee|Tu-Sa 08:30-17:00; Su 10:00-17:00
+C|52.21201|5.34085|Shell Café|
+C|52.21210|5.34084|Starbucks|Mo-Sa 07:00-17:00; Su 08:00-17:00
+C|52.21361|5.28579|Petershof|Th 18:00-01:00, Fr,Sa 18:00-02:00; Su-We off
+C|52.24817|5.37592|Thuus Eetcafé 2.0|Tu-Th 14:00+; Fr,Sa 12:00+
+C|52.25336|5.37821|SJIK Borrels & Bites|Mo,We 10:00-24:00; Th-Sa 10:00-01:00
+C|52.25341|5.37764|Grand Café 033|Tu-Sa 10:00-01:00
+C|52.25351|5.37828|De Krâplâp|We,Th 10:00-01:00; Fr,Sa 10:00-02:30
+C|52.25412|5.37788|IJssalon de Spatel|Mo-Fr 10:00-21:00; Sa 09:00-21:00
+C|52.25484|5.38069|Bar en Eetcafé De Slok|Mo 12:00-19:00; Tu 11:00-20:00; We-Th 11:00-00:00; Fr 11:00-01:00; Sa 11:00-02:00
+C|52.25618|5.22529|Ron Gastrobar Supersoft|
+C|52.25793|5.22645|Belle Folie|
+C|52.25949|5.39564|Time Out|
+C|52.27361|5.24335|IJssalon De Hoop|Mo-Fr 12:00-22:00; Sa,Su 11:00-22:00
+C|52.27566|5.22540|De Eendracht|
+C|52.29489|5.26393|Lunchroom 't Gooi|
+C|52.29498|5.26480|Sundaes IJssalon|
+C|52.29538|5.26346|Cafetaria De Buren|
+C|52.29560|5.26548|Kapadokya|
+C|52.29739|5.23134|Chielato's|
+F|52.20213|5.29308|Nieuwe Algemene Begraafplaats Baarn|
+F|52.21382|5.20974||
+F|52.21502|5.28389|Algemene begraafplaats (gesloten)|
+F|52.21513|5.29533||
+F|52.24277|5.37044|Begraafplaats Memento Mori|
+F|52.24356|5.38490|Begraafplaats De Akker|
+F|52.24551|5.20901|Algemene begraafplaats gemeente Laren|
+F|52.24641|5.20889|Sint Janskerkhof|
+F|52.24846|5.26355||
+F|52.25347|5.25097|Algemene begraafplaats|
+F|52.27083|5.25216||
+F|52.27219|5.24023||
+F|52.28092|5.24827|Algemene Begraafplaats Blaricum "De Woensberg"|
+F|52.29646|5.23139|Oude begraafplaats|
+F|52.29742|5.22213|Nieuwe algemene begraafplaats|
+M|52.20199|5.38971|Die Spens|Mo-Fr 10:00-17:30; Sa 10:00-17:00; Su off
+M|52.20357|5.29683|Nettorama|
+M|52.20561|5.38430|SPAR express|24/7
+M|52.21188|5.28569|Jumbo|Mo-Sa 07:00-21:00; Su 08:00-20:00
+M|52.21202|5.34078|Shell Select|24/7
+M|52.21222|5.28445|Cahaya Baru|Tu-Sa 12:00-18:30; Su,Mo off
+M|52.21280|5.28510|ALDI|Mo-Sa 08:00-20:00; Su 10:00-17:00
+M|52.21305|5.28256|Odin|Mo-Fr 08:30-18:30; Sa 08:30-18:00
+M|52.21413|5.28601|Albert Heijn|Mo-Sa 08:00-22:00; Su 08:00-20:00
+M|52.21474|5.30212||
+M|52.21850|5.26282|SPAR express|Mo-Fr 06:00-21:00; Sa-Su 07:00-21:00
+M|52.21876|5.28297|PLUS|Mo-Sa 08:00-19:00; Su 10:00-18:00
+M|52.22362|5.22787|Super Speciaal|
+M|52.22393|5.37140|Bling Bling|Mo-Fr 06:00-20:00; Sa 06:00-19:00
+M|52.23129|5.36490||
+M|52.23357|5.36710|BP Shop|Mo-Fr 06:30-20:00; Sa 06:30-18:30; Su off
+M|52.23751|5.37918|Vomar|Mo-Th 07:30-21:00; Fr-Sa 07:30-22:00
+M|52.24044|5.36539|Albert Heijn|Mo-Sa 07:00-21:00
+M|52.24729|5.36808|Albert Heijn|Mo-Sa 07:00-21:00
+M|52.24950|5.25014||Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 08:00-21:00
+M|52.25089|5.38227|Lidl|Mo-Fr 08:00-21:00; Sa 08:00-20:00
+M|52.25193|5.37912|Jumbo|Mo-Sa 08:00-21:00
+M|52.25345|5.26391|Lidl|We-Sa 08:00-21:00; Su 09:00-18:00
+M|52.25355|5.26393|PLUS|
+M|52.25431|5.22663|Albert Heijn|Mo-We 08:00-20:00; Th,Fr 08:00-21:00; Sa 08:00-20:00; Su 12:00-18:00; PH off
+M|52.25464|5.22961|Jumbo|
+M|52.25793|5.22334|Health plus|
+M|52.25872|5.22356|Organic|
+M|52.25928|5.22779|Toko Jadi|
+M|52.26085|5.22761|Java Cuisine|
+M|52.26402|5.25519|Scheiwijk voor Fijnproevers|Mo-Fr 05:00-21:00; Sa-Su 07:00-21:00
+M|52.26538|5.25443|Moments & More|
+M|52.27345|5.24355|Albert Heijn|Mo-Fr 08:00-21:00; Sa 08:00-20:00; Su 12:00-18:00
+M|52.28681|5.26521|PLUS Van den Hoven|Mo-Sa 08:00-20:00; Su 12:00-18:00
+M|52.29031|5.24522|PLUS Van den Hoven|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00; Su 12:00-18:00
+M|52.29195|5.25442|Jumbo|Mo-Sa 08:00-21:00; Su 10:00-18:00
+M|52.29198|5.25391|Halal Supermarket|
+M|52.29401|5.26091|Shell Select|Mo-Fr 06:00-23:00; Sa 08:00-23:00; Su 09:00-23:00
+M|52.29447|5.26306|Albert Heijn|Mo-Sa 07:00-22:00; Su 09:00-22:00
+M|52.29461|5.26440|PLUS|
+M|52.29502|5.26361|Ela Supermarkt|
+M|52.29716|5.23504|Albert Heijn|Mo-Fr 08:00-22:00; Sa 07:00-22:00; Su 09:00-21:00
+M|52.29827|5.23387|Ekoplaza|
+M|52.29852|5.22680|Supermarkt Huizen|Mo-Sa 08:30-19:00
+T|52.21203|5.34100|2theloo|
+W|52.20823|5.28236||
+W|52.21056|5.29153||
+W|52.21888|5.29288||
+W|52.22022|5.28287||
+W|52.23677|5.38136||
+W|52.24641|5.36715||
+W|52.25276|5.37777||
+W|52.25564|5.26359|Join The Pipe|
+W|52.25660|5.22562||
+W|52.28039|5.24808||
+W|52.28549|5.22517||
+W|52.28551|5.25383||
+W|52.29784|5.23541||

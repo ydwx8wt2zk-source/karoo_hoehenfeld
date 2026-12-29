@@ -1,0 +1,86 @@
+B|51.15508|2.84694|Stutn En Toartn|Mo-Fr 07:00-12:30,14:30-18:45; We-Th off; Sa-Su 07:00-12:30, 13:30-18:45
+B|51.15673|2.96622|Bakkerij Edelweiss|
+B|51.17261|2.87865|Vanmaele|
+B|51.17300|2.87848|De Munter|
+B|51.18546|2.82038|Confiserie Carine|
+B|51.18581|2.82224|Herreman|
+B|51.18610|2.81024|Kramikske|
+B|51.18700|2.99685|Bakkerij Devriendt|Mo-Tu 07:00-18:30, Fr-Su 07:00-18:30
+B|51.18702|2.81895|Patisserie Littoral|Tu-Fr 06:30-12:30,13:30-18:00; Sa 06:30-12:30,13:30-17:00; Su 06:30-13:00
+C|51.11782|2.98199|Bistro Lange Max|
+C|51.12248|2.87900|Kapelleweidehof|Apr Sa 10:30-17:00; May-Sep Sa 10:30-18:00; May-Sep Su,PH 13:30-18:00
+C|51.14942|2.92741|Godelievezaal|
+C|51.15347|2.96245|La Gare|Mo 09:00-22:00; We-Su 10:00-22:00; Fr 09:00-22:00
+C|51.15351|2.96185|Gelato di Franco|
+C|51.15553|2.84747|'t Oud Gemeentehuis|
+C|51.15596|2.96589|Sansuniek|
+C|51.17197|2.87895|Brasserie Bootsman|
+C|51.18196|2.80070|Deauville|Mo-Tu,Fr-Su 10:00-21:00; We-Th off
+C|51.18302|2.80301|De Promenade Beach|Mo,Fr-Su 15:00-02:00; Tu-Th off
+C|51.18424|2.87436|Desserthuisje|Jul-Aug: 14:00-18:00
+C|51.18516|2.80809|Bonbini|
+C|51.18518|2.80697|Pata Pata|
+C|51.18564|2.80922|La Vie En Rose|
+C|51.18616|2.81040|IJssalon Dolce & Gelati|
+C|51.18626|2.81062|'t Genot|
+C|51.18634|2.81083|Roomijs Cremerietje|
+C|51.18640|2.81209|Que Pasa?|
+C|51.18657|2.81249|Cheff's|
+C|51.18677|2.81182|Piccolo|
+C|51.18711|2.81259|Roomijs Ice Paradise|
+C|51.18775|2.81410|Australian Ice Cream|
+C|51.18804|2.81477|Manderley|
+C|51.18813|2.81618|Veneziana|
+C|51.18820|2.81847|Cécile|Mo,Th-Su 08:30-17:00
+C|51.18831|2.81548|Zandbank|
+C|51.18833|2.81809|La Fonda|
+C|51.18854|2.81607|Riviera|
+C|51.18861|2.81624|Oase|
+C|51.18865|2.81632|Littoral|
+C|51.18874|2.82237|Viking|
+C|51.18897|2.81709|Bristol|
+C|51.18975|2.81892|IJs-Wafels Mistral|
+C|51.19095|2.82210|Carlton|
+F|51.10066|2.89119||
+F|51.11137|2.83943|Begraafplaats Schore|
+F|51.11998|2.92146||
+F|51.12212|2.95575||
+F|51.12553|2.81781||
+F|51.12667|2.87545|Begraafplaats Sint-Pieters-Kapelle|
+F|51.15530|2.84790|Begraafplaats Slijpe|
+F|51.15534|2.84840|Slijpe Churchyard|
+F|51.16110|2.98402|Begraafplaats Gistel-Warande|
+F|51.17459|2.93684||
+F|51.17805|2.87634|Begraafplaats Leffinge|
+F|51.18136|2.83985|Begraafplaats Wilskerke|
+F|51.18572|2.82894|Begraafplaats Middelkerke|
+F|51.18635|2.82856|Begraafplaats oud-strijders|
+F|51.18666|2.82930|Middelkerke Communal Cemetery|
+M|51.10022|2.89176|Bij Lut (momenteel dicht)|
+M|51.13404|2.81772|Day to Day|
+M|51.13572|2.82065|Day to Day|
+M|51.14965|2.95546|Lidl|
+M|51.15092|2.95871|Carrefour Market|Mo-Sa 08:30-19:00; Su 08:30-12:30
+M|51.15758|2.97806|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|51.18334|2.80488|Rapallo|
+M|51.18560|2.81018|Lootens|
+M|51.18646|2.81226|Spar|
+M|51.18664|2.81930|Proxy Delhaize|Mo-Sa 08:30-19:00; Su 08:30-12:30
+M|51.18695|2.81341|Carrefour Express|
+M|51.18706|2.81423||Mo-Su 18:00-03:00
+M|51.18842|2.81805|Spar|08:00-20:00
+M|51.19249|2.83945|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00; Su,PH off
+M|51.19288|2.84290|Jumbo|Mo-Su 08:00-20:00
+M|51.19309|2.84095|Colruyt|Mo-Sa 08:00-20:00; Fr 08:00-21:00
+M|51.19361|2.89891|Jumbo|Mo-Su 08:00-20:00
+M|51.19483|2.84382|ALDI|Mo-Sa 08:30-19:00
+M|51.19547|2.90246|Wibra|
+M|51.19909|2.90203|Wel'come|
+T|51.13433|2.81877||
+T|51.15698|2.96749||
+T|51.17179|2.99496||
+T|51.17368|2.99510||
+T|51.18510|2.81703||
+T|51.18643|2.81740||
+T|51.18660|2.82265|Marktplein|
+W|51.16080|2.96643||

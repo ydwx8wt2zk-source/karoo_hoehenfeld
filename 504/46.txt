@@ -1,0 +1,40 @@
+B|50.48906|9.33862|Bäckerei / Cafe Pappert|Mo-Fr 06:00-18:00, Sa 06:00-17:00, Su 07:00-17:00
+B|50.49923|9.38542|Backhaus Schell|
+C|50.42348|9.20286|SchlossCafé|
+C|50.45789|9.36710|Heidi’s Caféstübchen|
+C|50.46423|9.38147||
+C|50.48404|9.27528|Vogelschmiede|Mo-Su 09:00-11:00, 18:00-18:00
+C|50.48928|9.33949||
+F|50.40322|9.23822|Friedhof Mittel-Seemen|
+F|50.40417|9.39173|Friedhof Fleschenbach|
+F|50.40518|9.35904|Friedhof Preußisch Radmühl|
+F|50.40709|9.37350|Friedhof Radmühl|
+F|50.41420|9.34417|Friedhof Wettges|
+F|50.41892|9.33033|Friedhof Wüstwillenroth|
+F|50.42094|9.23527|Jüdischer Friedhof|
+F|50.42192|9.23568|Friedhof Ober-Seemen|
+F|50.43068|9.36214|Friedhof Salz|
+F|50.43524|9.32932|Friedhof Lichenroth|
+F|50.44783|9.28187|Friedhof Volkartshain|
+F|50.45219|9.29424|Friedhof Völzberg|
+F|50.46008|9.36522|Friedhof Ober-Moos|
+F|50.46329|9.39651|Friedhof Gunzenau|
+F|50.46624|9.38569|Friedhof Nieder-Moos|
+F|50.46838|9.21613|Friedhof Kaulstoß|
+F|50.47054|9.32140|Friedhof Bermuthshain|
+F|50.47243|9.27238||
+F|50.47772|9.26621|Friedhof Herchenhain|
+F|50.47917|9.23601|Friedhof Sichenhausen|
+F|50.48528|9.33362|Friedhof Grebenhain|
+F|50.48774|9.35420|Friedhof Crainfeld|
+F|50.49924|9.39459|Friedhof Bannerod|
+F|50.49966|9.36098|Friedhof Vaitshain|
+M|50.43639|9.32428|Gutkauf|Mo,We,Sa 07:00-12:00; Tu,Th,Fr 07:00-12:00,15:00-18:00; Su,PH off
+M|50.46626|9.37602|Campingplatz Markt|Mo-Th 08:30-09:30, Fr 08:30-09:30, Fr 14:00-18:00, Sa,Su 08:00-18:00
+M|50.48527|9.34796|Dorfladen Crainfeld|Mo-Sa 07:00-13:00, Tu,Th,Fr 15:00-18:00
+M|50.49584|9.34949|Netto Marken-Discount|Mo-Sa 07:00-21:00
+T|50.46623|9.37202||
+T|50.46633|9.37513||
+T|50.47742|9.34466||
+T|50.48571|9.39244||
+T|50.49602|9.31565|Jugendzeltplatz Oberwald|

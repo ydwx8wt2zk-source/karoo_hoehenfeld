@@ -1,0 +1,125 @@
+B|52.63906|5.03652|Bakker Koning|Mo-Fr 08:00-17:30; Sa 08:00-17:00
+B|52.63987|5.05960|De Bakker van Hoorn|Tu-Fr 08:00-17:00; Sa 08:00-16:30; Su 08:30-12:30
+B|52.64085|5.05992|v.d. Berg's Banketbakkerij|Mo-We 08:30-17:30; Th 08:30-21:00; Fr 08:30-18:00; Sa 08:30-17:00
+B|52.64229|5.05461|MultiVlaai|Mo-Fr 08:00-17:30; Sa 08:30-17:00; Su 12:00-17:00
+B|52.64233|5.05489|Bakker Bart|Mo-Fr 09:00-17:30; Sa 08:00-17:00
+B|52.64247|5.05822|Bakkerij Smit|Mo-Fr 08:00-17:30; Sa 07:30-17:00
+B|52.64261|5.05495|Gewoon Lekker Zoet|
+B|52.64266|5.05915|Almajd|
+B|52.64726|5.05712|Otten|Mo-Fr 08:00-17:30; Sa 08:00-16:30
+B|52.65200|5.08520|Bakkerij Otten|Mo-Fr 08:30-17:30; Sa 08:30-16:30
+B|52.65823|5.05486|Bakkerij Otten|Mo-Fr 08:30-17:45; Sa 08:30-17:00
+B|52.66125|5.08882|Bakkerij Otten|Mo-Fr 08:30-17:30; Sa 08:30-16:30
+B|52.66596|5.04760|Bakkerij Otten|Mo-Fr 08:30-17:45; Sa 08:30-16:45
+B|52.67090|5.09972|De Krijgsman|We 09:00-13:00; Th-Sa 09:00-16:00
+B|52.67098|5.09170|Bakkerij Otten|Mo-Fr 08:30-17:30; Sa 08:30-16:30
+B|52.68200|5.02357|Bakker Schoutsen|
+B|52.69149|5.06280|Peter Kool|
+B|52.69338|5.17729|Bakkerij 't Broodhuys|
+B|52.69557|5.17730|Gerard Besseling De Echte Bakker|
+C|52.62428|5.15546||
+C|52.63425|5.12290|De Dregt|
+C|52.63497|5.15739|Bar en Eetcafé De Bierstal|
+C|52.63905|5.05936|The Coffee Brothers|Mo-Fr 09:00-17:00; Sa,Su 09:30-17:00
+C|52.63935|5.03681|Cafetaria Lunchroom Celine|Mo 16:00-21:00; Th-Sa 11:00-21:00; Su 12:00-21:00
+C|52.64037|5.05853|Het Koffielokaal|Tu-Sa 08:00-17:00; Su 10:00-17:00
+C|52.64038|5.05741|Lunchroom De VierJaargetijden|Tu-Sa 09:00-17:00; Su 12:00-17:00
+C|52.64062|5.05818|De Zwarte Olifant|
+C|52.64074|5.05964|IJssalon De Mient|Mo-Su 13:00-21:00
+C|52.64121|5.05838|Toetie & Bo Kidscafé|Mo-Sa 09:00-17:00; Su 11:00-17:00
+C|52.64160|5.07688|Slijs|
+C|52.64258|5.05613|Bagels & Beans|Mo-Sa 08:00-17:00; Su 09:00-17:00
+C|52.64258|5.05634|IJssalon Vivaldi Hoorn|Su-We,Fr 12:00-21:30; Th,Sa 12:00-21:00
+C|52.64266|5.05851|Turf Hoorn|Su-Mo 10:00-18:00; Tu-Sa 09:00-18:00
+C|52.64281|5.05763|30ML|Mo-Fr 08:00-17:00; Sa 09:00-17:00; Su 10:00-17:00
+C|52.64308|5.05463|Café JP Coen|Mo-Th 15:30-00:00; Fr 15:30-03:00; Sa 15:00-03:00; Su 15:30-22:00
+C|52.64982|5.05012|30ML|Mo-Tu 10:00-16:30; We-Sa 09:00-16:30; Su 11:00-16:30
+C|52.65254|5.08726|Huiskamer voor de buurt|Mo-Fr 09:30-15:00
+C|52.66588|5.04692|Dekamarkt Cafe|
+C|52.67258|5.07021|Zwarte Roes|
+C|52.67496|5.19981|Rustpunt Fruitbedrijf van der Aarde|
+C|52.68228|5.03681|Rustpunt Het Land van Ooit|
+C|52.69415|5.17634|Bantam|
+F|52.62304|5.01483|Algemene Begraafplaats|
+F|52.63458|5.12153||
+F|52.63467|5.12090||
+F|52.63558|5.15620||
+F|52.64618|5.04750|Algemene begraafplaats Keern|
+F|52.64625|5.03633|Verstrooiveld|sunrise-sunset
+F|52.64661|5.03830|Begraafplaats Berkhouterweg|
+F|52.64900|5.07337|Rooms-katholieke begraafplaats Drieboomlaan|
+F|52.65169|5.11753|Algemene begraafplaats Zuiderveld|
+F|52.66139|5.09438|R.K. Begraafplaats|
+F|52.66146|5.18321||
+F|52.66197|5.09007||
+F|52.66443|5.19893|RK begraafplaats|
+F|52.66486|5.06705||
+F|52.66801|5.07741||
+F|52.66853|5.11610||
+F|52.66985|5.12022||
+F|52.67949|5.14508|Algemene begraafplaats Binnenwijzend|
+F|52.67986|5.02615||
+F|52.68508|5.01915|RK Begraafplaats|
+F|52.68661|5.14475|RK Begraafplaats Sint-Martinusparochie|
+F|52.68768|5.12814|Heidens Kerkhof|
+F|52.69037|5.05864|RK Begraafplaats|
+F|52.69376|5.06525|Algemene begraafplaats Nibbixwoud|
+F|52.69387|5.17863|Rooms-katholieke begraafplaats van de Sint-Laurentiuspraochie|
+F|52.69574|5.17809|Algemene begraafplaats Hoogkarspel|
+M|52.63568|5.05772|Havenwinkel Hoorn|Fr 13:00-22:00; Sa-Su 12:00-17:00
+M|52.63876|5.03659|ALDI|Mo-Sa 08:00-20:00; Su 10:00-18:00
+M|52.63905|5.03695|DekaMarkt|Mo-Sa 07:30-21:00; Su 09:00-20:00
+M|52.64103|5.05648|Albert Heijn|Mo-Sa 08:00-20:00; Su 09:00-19:00
+M|52.64294|5.05572|Hoorn Supermarkt|Mo-Sa 09:00-18:00; Su 12:00-16:00
+M|52.64317|5.05894|Belhuis Hoorn|
+M|52.64359|5.05468|Hilal Supermarkt|Mo 10:00-18:00; Tu-We 09:00-18:00; Th 09:00-20:30; Fr 09:00-18:00; Sa 08:30-18:00
+M|52.64367|5.05373|Shaam|
+M|52.64470|5.08034|Lidl|Mo-Sa 07:30-21:00; Su 09:00-20:00
+M|52.64504|5.04981|OK Shop|Mo-Fr 06:00-22:00; Sa 07:00-22:00; Su 08:00-22:00
+M|52.64512|5.05227|Ekoplaza|Mo-We 09:00-18:30; Th 09:00-21:00; Fr 09:00-18:30; Sa 09:00-17:30
+M|52.64619|5.05154|Albert Heijn|Mo-Su 08:00-22:00
+M|52.65048|5.06094|Vomar|Mo-Sa 07:00-22:00; Su 08:00-22:00
+M|52.65156|5.08613|Albert Heijn|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00; Su 09:00-18:00
+M|52.65209|5.08535|Buurtwinkel Efe Naz|
+M|52.65263|5.08461|Vomar|Mo-Sa 07:30-22:00; Su 08:00-22:00
+M|52.65328|5.09855|Albert Heijn|Mo-Su 08:00-21:00
+M|52.65463|5.08332|Mleczko Delikatesy|Mo-Sa 09:00-22:00; Su 09:00-21:00
+M|52.65480|5.08265|Toko Minh Tam|Tu-Fr 13:00-19:30; Sa 10:30-19:00
+M|52.65527|5.06049|OK Shop|Mo-Fr 06:00-23:00; Sa 07:00-23:00; Su 08:00-23:00
+M|52.65548|5.07574||Mo-Fr 06:00-23:00; Sa 08:00-23:00; Su 09:00-23:00
+M|52.65756|5.05574|Albert Heijn|Mo-Sa 08:00-21:00, Su 08:00-21:00
+M|52.65759|5.05447|Lidl|Mo-Sa 08:00-20:00; Su 10:00-18:00
+M|52.65828|5.05484|Home Asian Supermarket|
+M|52.66029|5.08559|ALDI|Mo-Tu 08:00-19:00; We-Fr 08:00-20:00; Sa 08:00-18:00; Su 10:00-18:00
+M|52.66109|5.08846|DekaMarkt|Mo-We 07:00-20:00; Th-Fr 07:00-21:00; Sa 07:00-20:00; Su 09:00-20:00
+M|52.66429|5.19941|Vomar|Mo-Sa 07:30-21:00; Su 08:00-21:00
+M|52.66562|5.04704|DekaMarkt|Mo-Sa 07:30-21:00; Su 09:00-20:00
+M|52.66606|5.04802|Polskie Smaki|Mo 10:00-20:00; Tu-Fr 09:00-20:00; Sa 10:00-19:00
+M|52.66839|5.07532|Albert Heijn|
+M|52.67130|5.09165|Albert Heijn|Mo-Sa 08:00-21:00; Su 09:00-20:00
+M|52.67167|5.06050||
+M|52.68163|5.02397|Albert Heijn|Mo-Sa 07:00-21:00; Su 08:00-21:00
+M|52.68190|5.02216|Lidl|Mo-Sa 08:00-20:00; Su 10:00-19:00
+M|52.69090|5.02805||Mo-Fr 06:00-21:00; Sa 08:00-21:00; Su 09:00-21:00
+M|52.69125|5.05676|Albert Heijn|
+M|52.69402|5.17773|Albert Heijn|Mo-Sa 08:00-21:00; Su 09:00-21:00
+M|52.69575|5.17744|DekaMarkt|
+M|52.69625|5.11816|Jumbo Monique|Mo-Sa 07:00-21:00; Su 09:00-18:00
+M|52.69721|5.11707|ALDI|
+T|52.63137|5.17140||
+T|52.63557|5.05760||
+T|52.63742|5.06341||24/7
+T|52.63950|5.04343||May-Sep: sunrise-sunset
+T|52.64001|5.04417||May-Sep: sunrise-sunset
+T|52.64154|5.07676||
+T|52.64492|5.05467||
+T|52.65298|5.08462||
+T|52.68631|5.04812||
+W|52.63415|5.12240||
+W|52.64437|5.05392||Dec-Feb off
+W|52.65359|5.08572||
+W|52.66234|5.19929||
+W|52.66539|5.04309||
+W|52.68489|5.13300||
+W|52.69048|5.18228||
+W|52.69532|5.17785||

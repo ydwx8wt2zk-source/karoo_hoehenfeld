@@ -1,0 +1,14 @@
+B|54.22805|9.51401|Eiderland Bäckerei|
+B|54.25668|9.53367|Green|Mo-Fr 05:00-18:00; Sa 05:00-12:00
+B|54.29810|9.50076|Meikes Brotkorb|24/7
+B|54.29975|9.50428|Richmann und Neu|
+C|54.20081|9.56123|Bio Cafe Flora|We-Su 14:00-18:00
+C|54.20631|9.57357||
+C|54.25764|9.53491|Elsdorfer Eis|
+C|54.29973|9.49533|Cafe im Rosenhof|
+F|54.21375|9.53370|Breiholzer Friedhof|
+F|54.22172|9.52001||
+M|54.21304|9.41651|Eider-Glück|08:00-20:00
+M|54.22807|9.51388|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|54.29966|9.50705|Edeka Schlüter|Mo-Sa 07:00-20:00
+T|54.21950|9.43574||

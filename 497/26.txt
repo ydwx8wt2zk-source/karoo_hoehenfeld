@@ -1,0 +1,22 @@
+B|49.73505|5.33865|Sous les fourneaux|
+B|49.77688|5.23953|Boulangerie Piquard|Tu-Su 07:30-12:00
+C|49.72851|5.24126|La Forgerie|
+F|49.70729|5.26275||
+F|49.70826|5.26085|Cimetière de Chassepierre|
+F|49.71519|5.31667|Cimetière de Lacuisine|
+F|49.71538|5.30908|Cimetière de Martué|
+F|49.71751|5.23707|Cimetière de Fontenoille|
+F|49.72806|5.23987|Cimetière de Sainte-Cécile|
+F|49.74091|5.34130|Cimetière de Chiny|
+F|49.78253|5.23423|Cimetière d'Herbeumont|
+F|49.79655|5.38064||
+F|49.79716|5.21288|Cimetière de Mortehan|
+M|49.70327|5.32790|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|49.72902|5.24310|Chez Jeanne|Mo 08:00-14:00; Tu-We off; Th-Sa 07:30-18:00; Su 08:00-14:00
+M|49.73877|5.34113|L'Épi-cerise|Sa,Su 08:00-12:00; We 08:00-12:00; Tu,Th,Fr 08:00-12:00,14:00-18:00; Mo off
+M|49.78065|5.23656|Louis Delhaize|
+T|49.78739|5.22919||
+W|49.70784|5.26108||
+W|49.72804|5.24043||
+W|49.77724|5.23721||
+W|49.78219|5.23460||

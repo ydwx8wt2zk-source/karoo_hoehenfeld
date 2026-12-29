@@ -1,0 +1,29 @@
+B|52.71538|6.64469|Go Fresh Bakery|
+B|52.72374|6.75162|Eising De Echte Bakker|
+C|52.72796|6.63130|De Brogge|
+C|52.72815|6.64094|Rustpunt Boerderijwinkel Wolting|
+C|52.74699|6.79737||
+C|52.75268|6.69635|Talenti|
+C|52.77172|6.77678|Rustpunt Melk & Meer Sleen|
+C|52.78087|6.64696|Rustpunt B&B Bosinn|
+C|52.78305|6.69328|Nonas|
+C|52.78370|6.69648|Theeschenkerij De Lindebloesem|
+C|52.79298|6.72840|eetcafe Alleman|
+F|52.70127|6.60877||
+F|52.72799|6.62904|Algemene begraafplaats|
+F|52.74807|6.70884|Joodse Begraafplaats|
+F|52.75471|6.71327||
+F|52.78636|6.67283|Natuurbegraafplaats Mepperdennen|
+F|52.79353|6.73661||
+M|52.71533|6.64480|SPAR express|Mo-Fr 05:00-20:00; Sa 06:00-22:00; Su 08:00-22:00
+M|52.71610|6.64342|Café Bonjour|Mo-Fr 06:00-22:00; Sa 06:00-22:00; Su 08:00-22:00
+M|52.72708|6.63362|Superrr|
+M|52.75495|6.71943|SPAR|Mo-Fr 08:00-19:00; Sa 08:00-18:00; Su 10:00-15:00
+M|52.78979|6.72195|PLUS|Mo-Sa 08:00-20:00; Su 10:00-17:00
+M|52.79763|6.70558|Park Shop|Su,PH 08:00-17:00; Mo-Th,Sa 08:00-18:00; Fr 08:00-20:00
+T|52.71557|6.63980||
+T|52.71607|6.64332|One Hundred Restrooms|Mo-Fr 05:00-22:00; Sa 06:00-22:00; Su 08:00-22:00
+T|52.73314|6.70017||
+T|52.77866|6.68184||
+T|52.77949|6.68375||
+W|52.70081|6.75484||

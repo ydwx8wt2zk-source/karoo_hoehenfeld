@@ -1,0 +1,35 @@
+B|52.34774|13.87250|Hennig|
+C|52.34999|13.83559|Holly's Galerie Cafe|Th-Su 11:00-17:00; Mo off
+F|52.30658|13.89017||
+F|52.31311|13.93657|Friedhof Neu Waltersdorf|
+F|52.31391|13.96353|Friedhof Briesenluch|
+F|52.32327|13.94120|Friedhof Neu Markgrafpieske|
+F|52.32450|13.95981|Friedhof Altona|
+F|52.32848|13.95855|Friedhof Wulschen|
+F|52.33539|13.95130|Friedhof Langendamm|
+F|52.33976|13.94071||
+F|52.34424|13.87725|Friedhof Spreenhagen|
+F|52.34609|13.83008||
+F|52.35446|13.85146|Friedhof Hartmannsdorf|
+F|52.35840|13.96164||
+F|52.36244|13.95864||
+F|52.36416|13.87583|Friedhof Kirchhofen|
+F|52.36683|13.84447||
+F|52.38865|13.95106|Waldfriedhof Hangelsberg|
+F|52.39132|13.88510||
+F|52.39510|13.94978|Friedwald Fürstenwalde|
+F|52.39786|13.94944|FriedWald Fürstenwalde|
+F|52.39846|13.92184|Friedhof Hangelsberg - Am Bahnhof|
+M|52.32447|13.89950|Esso Autohof Spreenhagen|24/7
+M|52.34798|13.87267|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|52.36401|13.83967|Quick Shop|Mo-Fr 06:15-17:00; Sa 07:15-16:00; Su 07:45-16:30
+M|52.38075|13.85142||
+M|52.38779|13.88120|Bioladen Michelhof|Fr 10:00-19:00, Sa 10:00-13:00
+M|52.39300|13.94062|L38-Markt|Mo-Fr 07:00-18:00; Sa 07:00-12:00
+T|52.31056|13.95235||
+T|52.31236|13.95241||
+T|52.36795|13.99679||
+T|52.38075|13.85018||
+T|52.38820|13.94876||
+T|52.39406|13.93387||
+W|52.34410|13.87782||

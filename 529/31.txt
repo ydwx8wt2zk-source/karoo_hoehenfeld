@@ -1,0 +1,55 @@
+B|52.90569|6.39743|Brood en Banket Hoogeveen|
+B|52.95382|6.35707|De Echte Bakker|
+B|52.95456|6.35432|De Echte Bakker|
+B|52.97433|6.24801|Bakkerij Het Lage Woud|Th-Su 08:00-13:00
+B|52.98950|6.29077|De bakkers van verloop|
+B|52.99380|6.29480|Bakkerij Jansen en Terpstra|Mo-Fr 08:30-12:30,13:30-18:00; Sa 08:00-16:00
+C|52.90350|6.37907|Cafetaria de Reeënwissel|
+C|52.91720|6.28441|Rustpunt Laurentius hoeve|
+C|52.94627|6.33472|Theeschenkerij OlmenEs|Mo 14:00-17:00; Tu-Fr 10:00-17:00
+C|52.95319|6.31057|De Bosch Spot|Mo-Su 10:00-17:00
+C|52.96719|6.32306|Rustpunt Melkveebedrijf De Broodhoek|
+C|52.97339|6.34482|Rustpunt Woonzorgboerderij de Flint|
+C|52.98917|6.29342|Grand Café Stationsplein 2|
+C|52.99046|6.29156|Eetcafe BC|
+C|52.99944|6.31079|Rustpunt b&b theetuin Meester-van Kampen|
+F|52.91022|6.20015||
+F|52.91956|6.25614||
+F|52.92002|6.25671||
+F|52.92306|6.25530||
+F|52.93837|6.23797|Begraafplaats Elsloo|
+F|52.95050|6.35707|Begraafplaats Oosterse Es|
+F|52.95318|6.30673|Begraafplaats Terwisscha|
+F|52.95591|6.31723||
+F|52.96986|6.27046|Begraafplaats|
+F|52.98081|6.21668||
+F|52.98469|6.22195||
+F|52.98512|6.33779|Begraafplaats Fochteloo|
+F|52.98556|6.33896||
+F|52.99377|6.29322||
+F|52.99491|6.29163|Prandingahof|
+M|52.90607|6.39777|CoopCompact|Mo-Th 08:00-18:00; Fr 08:00-20:00; Sa 08:00-17:00; Su 10:00-16:00
+M|52.93815|6.34160||
+M|52.94616|6.33467|Winkel - Theeschenkerij OlmenEs|Mo 14:00-17:00; Tu-Fr 10:00-17:00
+M|52.95496|6.35379|Poiesz|Mo-We 08:00-20:00; Th-Sa 08:00-21:00; Su 09:00-18:00
+M|52.98891|6.29032|ALDI|Mo-Sa 08:00-20:00; Su 09:00-18:00
+M|52.98940|6.29162|Lidl|Mo-Sa 08:00-21:00; Su 09:00-18:00
+M|52.99003|6.28997|Albert Heijn|Mo,Tu,We,Th,Fr,Sa 08:00-21:00; Su 09:30-18:00
+M|52.99086|6.29031|Budget Food|Mo-We,Fr-Sa 09:00-18:00; Th 09:00-20:00; Su 12:00-17:00
+M|52.99122|6.29028|Natuurvoedingswinkel Oosterwolde|Tu-Fr 09:00-18:00; Sa 09:00-17:00
+M|52.99523|6.29648|Poiesz|Mo-Sa 08:00-21:00; Su 09:00-18:00
+T|52.92004|6.34454||
+T|52.92090|6.34366||
+T|52.93463|6.28683||
+T|52.93562|6.34381||
+T|52.93637|6.34838||
+T|52.93842|6.34327||
+T|52.94097|6.34282||
+T|52.95103|6.32980||24/7
+T|52.95369|6.35761||
+T|52.98966|6.29054||
+T|52.99208|6.28729|Toiletgebouw Turgroute|
+W|52.94493|6.32571||
+W|52.95034|6.32955||24/7
+W|52.95056|6.32968||24/7
+W|52.95251|6.34383||

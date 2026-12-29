@@ -1,0 +1,8 @@
+C|53.92147|10.40414|Café Kunterbunt|
+C|53.99947|10.57475|Bauernhof-Eis Steffens|Mar-Oct 3: Fr 14:00-18:00; Mar-Oct 3: Sa,Su,PH 12:30-18:00; easter off; Oct 4-Feb off
+F|53.95814|10.47108||
+F|53.95946|10.47188||
+F|53.99818|10.48964|Friedhof Gnissau|
+M|53.93509|10.45722|Ihr Kaufmann H. Goerke|Mo-Fr 06:30-12:30, Mo,Tu,Th,Fr 14:30-18:00
+M|53.99935|10.57802|CLASSIC Tankstelle|Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su,PH 08:00-21:00
+T|53.95823|10.47243||

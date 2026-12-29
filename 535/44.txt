@@ -1,0 +1,19 @@
+C|53.50606|8.89764|Hofcafé Gut Frelsdorfermühlen|"permanently closed"
+C|53.50814|8.85887|Prenzler|
+C|53.53499|8.91218|Hofcafé von Kamp|Mar-Sep: Su 14:00-17:30
+C|53.53847|8.87761|Café „Yesterday“|Mo-Su 12:00-20:00;Tu off
+C|53.56051|8.85129|Engelcafé|Sa, Su 14:00-18:00
+F|53.50588|8.90562||
+F|53.51079|8.84659|Friedhof Geestenseth|
+F|53.51891|8.97646||
+F|53.51955|8.94221||
+F|53.52212|8.99487||
+F|53.52766|8.81922||
+F|53.53198|8.88042|Friedhof Köhlen|
+F|53.56129|8.85139|Friedhof Ringstedt|
+F|53.56568|8.96126|Friedhof Großenhain|
+F|53.57650|8.80590|Friedhof Kührstedt|
+F|53.58060|8.87719|Friedhof Hainmühlen|
+F|53.59446|8.81160|Friedhof Alfstedt|
+F|53.59893|8.94175|Friedhof Meckelstedt|
+W|53.57847|8.87665||

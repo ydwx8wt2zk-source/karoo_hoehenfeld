@@ -1,0 +1,67 @@
+B|52.11523|7.39776|Bäckerei Bäumer|
+B|52.12019|7.39197||
+B|52.12054|7.39320|Brotliebe|
+B|52.12499|7.37661|Landbäckerei Elshoff|
+B|52.12748|7.39458|Verspohl|
+B|52.14124|7.32944|Essmann|
+B|52.14359|7.33663|Cafe Essmann's Backstube|
+B|52.14429|7.21378|Voss Bäckerei|
+B|52.14593|7.21974|Bäckerei Bäumer|
+B|52.14768|7.33923|Probst|Tu,Fr 07:00-18:00; We,Th 08:00-18:00; Sa,Su 12:00-18:00
+B|52.14861|7.33743|Bäckerei Probst|
+B|52.14927|7.32754|Triffterer|Mo-Fr 06:00-17:30; Sa 07:00-12:00
+B|52.15008|7.34219|Bäckerei Voss|Mo-Fr 06:00-18:00; Sa 06:00-17:00, Su 07:30-17:00
+B|52.15136|7.34599|Bäckerei Bäumer|Mo-Fr 06:00-14:00
+B|52.15202|7.33259|Bäumer|Mo-Fr 05:30-18:30; Sa 05:30-14:00; Su 07:00-11:00
+B|52.19744|7.23688|Bäckerei Bäumer|Mo-Fr 05:30-18:00; Sa 05:30-12:00; Su 07:00-11:00
+C|52.12338|7.39541|Cafe Sibel|
+C|52.12356|7.39392|Zum Schuster|
+C|52.12389|7.39434|Eiscafe Venezia|
+C|52.12606|7.39619|Zanella|
+C|52.12696|7.39704|KaterCafé|Su, We-Fr 14:00-17:00
+C|52.13582|7.32220|Cafe Haus Veltrup|
+C|52.14096|7.35622|Bagnocafé|We-Sa 11:00-18:00; Su 09:30-18:00
+C|52.14513|7.21895|Eiscafé Venezia|
+C|52.14749|7.33981|Café am Markt|Mo-Tu 09:30-17:30; Fr-Su 09:30-17:30
+C|52.14774|7.33924|Eiscafé "Da Marco"|
+C|52.14789|7.33870|Café Schwan|Mo-Sa 09:00-19:00; Su 10:00-19:00
+C|52.14871|7.33993|Machina Milch- und Kaffeewerkstatt|Tu,Fr 10:00-18:00; Th 12:30-18:00; Sa,Su 12:30-18:00; Mo,We off
+C|52.16377|7.34148|Melkhus - Bauerncafe|
+C|52.19034|7.25371|Alter Posthof|
+F|52.10921|7.29545|Friedhof|
+F|52.11726|7.29708|Alter Friedhof|
+F|52.12807|7.29831|Friedhof Haus Loreto|
+F|52.14070|7.34894||
+F|52.14158|7.21312|Jüdischer Friedhof Metelen|
+F|52.14509|7.34593|Alter Judenfriedhof|
+F|52.14547|7.33742|Katholischer Friedhof|
+F|52.14694|7.21360|Alter Friedhof|
+F|52.15129|7.21671|Kommunalfriedhof|
+F|52.15418|7.32922|Jüdischer Friedhof|
+F|52.15475|7.33303|Evangelischer Friedhof|
+F|52.15658|7.33336|Kommunalfriedhof|
+F|52.15740|7.33315|Muslimischer Friedhof|
+M|52.11348|7.29451|Unser Dorfladen in Leer|
+M|52.11681|7.38551|Penny|
+M|52.11835|7.39669|Lidl|
+M|52.12032|7.39261|Aldi|Mo-Sa 07:00-20:00; PH off
+M|52.12042|7.39150|E-Center|Mo-Sa 07:00-21:00
+M|52.12255|7.39280|K+K|Mo-Sa 08:00-18:00
+M|52.12750|7.39478|K+K|
+M|52.13874|7.32505|Edeka Uskaner|Mo-Sa 07:00-21:00
+M|52.14031|7.21216|Aldi|Mo-Sa 07:00-20:00
+M|52.14225|7.21168|K+K|Mo-Sa 08:00-22:00
+M|52.14247|7.32239|Campus Bistro|Mo-Fr 08:00-18:00
+M|52.14395|7.33725|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su off
+M|52.14410|7.33762|Lidl|
+M|52.14545|7.33619|K+K|Mo-Sa 07:00-22:00
+M|52.14623|7.21983|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.14723|7.33204|Aldi|Mo-Sa 07:00-21:00
+M|52.14874|7.33851|K+K|Mo-Sa 07:00-21:00
+M|52.14888|7.33982||Mo-Fr 02:30-11:00, We 02:30-10:00
+M|52.15222|7.33232|PENNY|Mo-Sa 08:00-22:00
+T|52.12273|7.39503||
+T|52.13973|7.33373||
+T|52.14048|7.35571||
+T|52.15091|7.25254||
+T|52.15184|7.25218||

@@ -1,0 +1,23 @@
+B|51.71610|4.28534|Bakkerij Wolfert|
+B|51.75070|4.36743|Bakkerij Boender|
+C|51.70489|4.39705|De Banaan|
+C|51.75457|4.31795|Terras de Zeearend|
+C|51.76011|4.33807|Rustpunt Achter d'n Daik|
+F|51.71381|4.28448||
+F|51.71590|4.28194|Begraafplaats van het Gemenebest|
+F|51.71619|4.28204|Oude Begraafplaats|
+F|51.73790|4.24031||
+F|51.73854|4.24031||
+F|51.74623|4.36634||
+F|51.74911|4.36707||
+F|51.79151|4.27747|Algemene Begraafplaats|
+F|51.79330|4.31444||
+F|51.79342|4.32037|Algemene Begraafplaats Piershil|
+M|51.75065|4.36689|Albert Heijn|Mo-Th 08:00-20:00; Fr-Sa 08:00-21:00; Su 12:00-17:00
+M|51.79351|4.31100|Heikoop Supermarkt|Mo-Fr 08:00-19:00; Sa 08:00-18:00
+M|51.79370|4.28138|Coop|Mo-Fr 08:00-19:00; Sa 08:00-18:00; Su off
+T|51.70653|4.39723||
+T|51.72253|4.23073||
+T|51.75448|4.31806||
+W|51.75397|4.32147||
+W|51.79311|4.27514||

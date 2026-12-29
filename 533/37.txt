@@ -1,0 +1,54 @@
+B|53.30025|7.59357|Hoppmann|Mo-Sa 07:00-21:00; Su 08:00-11:00; Jan 01 off; Dec 25 off; Dec 26 off
+B|53.30457|7.59353|Berliner Lüttje Backeree|Sa, Su, Th, PH 11:00-17:00
+B|53.30922|7.48648|Lorenz-Bäcker-Victorbur|Mo-Sa 08:00-21:00; PH off
+B|53.30958|7.48235|Familienbäckerei Musswessels|Mo-Fr 06:00-18:00; Sa,Su,PH 06:00-17:00
+B|53.31256|7.48537|Bäcker Buchholz|Mo-Sa 08:00-20:00; Su off; PH off
+B|53.31841|7.47314|Back Paradies|Su 12:00-16:00; PH off
+B|53.31893|7.51735|Buchholz|
+B|53.36580|7.52129|Bäcker Buchholz|
+C|53.30243|7.50792|Harlekin Cafe & Geschenkartikel|Mo off; Tu-Fr 10:00-18:00; Sa off; Su 14:00-18:00
+C|53.30557|7.59291|Musswessels|Mo-Sa 06:00-16:00; Su 08:00-16:00
+C|53.30802|7.59402|Backhuus Café|
+C|53.30918|7.48593|Café Klönsnack|Mo-Fr 09:00-12:00,14:30-18:00; Sa-Su off; PH off
+C|53.30942|7.48317|Dolomiti|Tu-Su 14:00-19:00; PH off
+C|53.33504|7.57034|Cafe am Gut|
+C|53.34527|7.45446|Alte Küsterei - Teestube und Café|Sa-Su 14:00-18:00
+C|53.36030|7.51441|Strandcafe Timmel|
+C|53.38602|7.51926|Teestube Eiland|We-Su 13:00-17:00
+C|53.39490|7.57131|Leinercafé im Park|
+F|53.30296|7.43374|Friedhof Neermoor|
+F|53.30535|7.58879||
+F|53.30802|7.48114|Friedhof Neermoorpolder|
+F|53.30871|7.49877|Friedhof Warsingsfehn-Ost|
+F|53.31906|7.49026|Friedhof Warsingsfehn|
+F|53.32758|7.47645|Friedhof Warsingsfehn-West|
+F|53.32899|7.52276||
+F|53.33376|7.57671|Waldfriedhof Stikelkamper Busch|
+F|53.33591|7.56274|Friedhof Neukamperfehn|
+F|53.33610|7.50639||
+F|53.33973|7.52850|Friedhof Hookswieke|
+F|53.34624|7.45112|Historischer Friedhof Ayenwolde|
+F|53.35502|7.46462|Friedhof Hatshausen-Ayenwolde|
+F|53.35620|7.48412|Alter Friedhof Hatshausen|
+F|53.36747|7.52461||
+F|53.36829|7.52615|Timmeler Friedhof|
+F|53.39210|7.55290|Friedhof Mittegroßefehn Schrahörnstraße|
+F|53.39364|7.56759||
+F|53.39607|7.57023||
+M|53.30044|7.59392|Combi|Mo-Sa 08:00-21:00; PH off
+M|53.30396|7.44502|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|53.30581|7.59419|REWE TO GO|
+M|53.30597|7.58628|Nah und Gut Kleen|Mo-We,Fr 07:30-12:30,14:30-18:00; Th 07:30-12:30,14:30-19:00; Sa 07:00-13:00
+M|53.30843|7.48867|Lidl|Mo-Sa 07:00-21:00; Su off; PH off
+M|53.30892|7.48650|Combi|Mo-Sa 07:00-21:00; PH off
+M|53.30970|7.48756|Aldi|Mo-Sa 08:00-20:00; Su off; PH off
+M|53.30979|7.48041|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su off; PH off
+M|53.31275|7.48527|EDEKA Vela|Mo-Sa 08:00-20:00; PH off
+M|53.31843|7.51701|Eckhoffs Speisekammer|Mo-Su, PH 06:00-22:00
+M|53.33799|7.55799|Unser Dorfmarkt mit Herz|Mo-Fr 06:30-18:00; Sa 07:00-13:00; Su 07:00-11:00
+M|53.36570|7.52094|Nah und Gut|Mo-Sa 06:30-19:00; Su 08:00-16:00
+M|53.39608|7.56927|Mein Dorfladen Mitte|Mo-Sa 06:30-18:00; Su off; PH off
+T|53.36026|7.51435||
+T|53.36221|7.51397||
+W|53.30855|7.49845||
+W|53.30890|7.49899||

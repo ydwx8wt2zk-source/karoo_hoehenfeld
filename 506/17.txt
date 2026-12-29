@@ -1,0 +1,46 @@
+B|50.60328|3.40567|Boulangerie Louise|
+B|50.60432|3.41327|Boulangerie d'Antan|Tu-Fr 06:00-18:00; Sa 06:30-16:00
+B|50.61422|3.40765|Boulangerie Pâtisserie du Nord|
+B|50.64366|3.42111|Au vieux fournil|
+B|50.66932|3.48629|Boulangerie Plume|
+B|50.69125|3.58124|Luc|
+C|50.60212|3.40571|Australian Ice Cream|
+C|50.60305|3.40583|Vanille & Chocolat|
+C|50.61494|3.40892|Le 24 Août|
+C|50.61621|3.46340|Le petit paradis|
+C|50.68317|3.56197||
+C|50.69236|3.43020|Mon Village|
+F|50.60000|3.44257|Gaurain-Ramecroix War Cemetery|
+F|50.60643|3.57637||
+F|50.60993|3.42747|Cimetière de Warchin|
+F|50.61726|3.45774||
+F|50.61831|3.54889||
+F|50.62014|3.43790||
+F|50.62140|3.50172||
+F|50.63488|3.57824|Cimetière d’Herquegies|
+F|50.63492|3.57809||
+F|50.63551|3.51047||
+F|50.64250|3.57145|Cimetière de Montrœul-au-Bois|
+F|50.64707|3.48134||
+F|50.65145|3.51198||
+F|50.65413|3.44468||
+F|50.65418|3.59301|Cimetière d’Hacquegnies|
+F|50.67269|3.48530||
+F|50.67311|3.53577||
+F|50.67450|3.59079||
+F|50.68276|3.56077||
+F|50.68283|3.56127|Pelouse de dispersion|
+F|50.68702|3.53083|Cimetière de Cordes|
+F|50.69225|3.43107||
+F|50.69494|3.42755||
+M|50.60047|3.40523|ALDI|Mo-Sa 08:30-19:00
+M|50.60278|3.54438|Drink Deparis|Mo-Fr 08:00-17:00
+M|50.60335|3.40653|Delhaize|
+M|50.60375|3.41672|Lukoil Shop|
+M|50.60377|3.54474|AutoCenter Boite|Mo-Sa 08:00-18:00
+M|50.60406|3.42575|Extra|
+M|50.60449|3.40746|Lidl|
+M|50.61418|3.40849|Colruyt|Mo-Sa 08:00-20:00; Fr 08:00-21:00
+M|50.61682|3.46723|VM supérette|
+M|50.66892|3.48567|Chez Anne-Marie & Michel|
+W|50.63539|3.51042||

@@ -1,0 +1,64 @@
+B|51.00385|9.47071|Feinbäckerei Nolte|Mo-Fr 06:00-17:00; Sa 07:00-13:00; Su 07:00-11:00
+B|51.00639|9.47058|Schwälmen Brotladen|Mo-Sa 07:00-20:00; Su 07:30-11:30
+B|51.01510|9.53247|Schneidemüller Bäckerei|
+B|51.03134|9.41405|Guter Gerlach|Mo-Fr 06:30-18:00; Sa 06:30-17:00; Su 07:00-17:00
+B|51.03270|9.40661|Bäckerei Stübing|Mo-Fr 05:00-13:00; Sa 05:00-12:30; Su 05:00-10:30
+B|51.03287|9.40105|Schwälmer Brotladen|Mo-Fr 06:00-18:30; Sa 06:00-17:00; Su 07:00-17:00
+B|51.03310|9.40167|Bäckerei Glanz|
+B|51.03958|9.58373|Backhaus Wichte|
+B|51.07712|9.55104|Back Stop Beiseförth|Mo-Fr 05:00-14:00; Sa 05:00-12:00; Su,PH 07:30-12:15
+B|51.08103|9.54050|Bäckerei/Konditorei Achim Theis e.K.|
+C|51.00496|9.47968|Caféino|
+C|51.00600|9.53690|Cafe Eiszeit|
+C|51.03192|9.40098|Eiscafé Bressan|Tu-Su 10:00-20:00
+C|51.03306|9.40114|Bistro Café Feinkost Tunc|Mo,Tu,Th,Fr 07:00-18:00; Sa 07:00-14:00; We off
+C|51.03386|9.40496|Eiscafé & Bar in den Schirnen|
+C|51.03546|9.48910|Segafredo|
+C|51.04052|9.52182|Landhaus Beisetal|Mo-Fr 07:00-12:00; Tu 15:00-18:00; Th 15:00-18:00
+F|51.00213|9.46509|Friedhof Remsfeld|
+F|51.00708|9.53220|Friedhof Rengshausen|
+F|51.01609|9.45297|Friedhof Relbehausen|
+F|51.01865|9.51013|Friedhof Lichtenhagen|
+F|51.01906|9.59012|Friedhof Licherode|
+F|51.02672|9.42949|Friedhof Holzhausen|
+F|51.02867|9.46711|Friedhof Welferode|
+F|51.03573|9.50264|Friedhof Oberbeisheim|
+F|51.03760|9.40186|Friedhof Homberg (Efze)|
+F|51.03909|9.52823|Friedhof Niederbeisheim|
+F|51.03909|9.58248|Wichter Friedhof|
+F|51.04430|9.44475|Friedhof Mörshausen|
+F|51.04467|9.48431|Friedhof Berndshausen|
+F|51.05571|9.46230|Friedhof Dickershausen|
+F|51.06379|9.48180|Friedhof Sipperhausen|
+F|51.06388|9.56682|jüdischer Friedhof Binsförth|
+F|51.06761|9.44013|Friedhof Hombergshausen|
+F|51.07235|9.56910|Friedhof Binsförth|
+F|51.07708|9.41180||
+F|51.07801|9.59614|Friedhof Heina|
+F|51.08094|9.54909|Friedhof Beiseförth|
+F|51.08166|9.51019|Friedhof Dagobertshausen|
+F|51.08174|9.48130|Friedhof Ostheim|
+F|51.08292|9.46073|Friedhof Mosheim|
+F|51.08994|9.53984|Friedhof Malsfeld|
+F|51.09396|9.42867|Friedhof Hesserode|
+F|51.09728|9.50966|Friedhof Elfershausen|
+M|51.00621|9.47060|Edeka|Mo-Sa 07:00-20:00; PH off
+M|51.01700|9.59103|Lindenlädchen|
+M|51.02951|9.42468|Norma|Mo-Sa 07:00-20:00
+M|51.03003|9.41775|Lidl|Mo-Sa 07:00-21:00
+M|51.03049|9.42377|Herkules Edeka|Mo-Sa 08:00-21:00
+M|51.03338|9.40538|Homberger Frischemarkt|
+M|51.03400|9.40727|EinLaden am Obertor|Mo,We,Fr 08:30-16:00; Tu,Th 08:30-17:00
+M|51.03469|9.48785|Aral|24/7
+M|51.03678|9.48769|ARAL|24/7
+M|51.04044|9.52524|Gutkauf|Mo, We 07:30-12:30; Tu, Th-Fr 07:30-12:30, 15:00-18:00; Sa 07:30-12:00
+M|51.08705|9.48607|ESSO|24/7
+M|51.09338|9.54049|Edeka|Mo-Fr 08:00-20:00; Sa 08:00-18:00; PH off
+T|51.03280|9.40100||
+T|51.03318|9.40488||
+T|51.03485|9.48798||
+T|51.03558|9.48926||
+T|51.03579|9.48607||
+T|51.03662|9.48763||
+W|51.03356|9.40504||
+W|51.03695|9.40578||

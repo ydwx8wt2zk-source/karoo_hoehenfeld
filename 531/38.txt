@@ -1,0 +1,55 @@
+B|53.10216|7.67903|Bäckerei Glup|Mo-Fr 06:00-17:00; Sa 06:00-13:00; Su 07:30-11:00
+B|53.10365|7.67355|Behrens-Meyer|Mo-Sa 06:30-19:00; Su 07:00-11:00
+B|53.12218|7.74720|Schönhöft - Bäckerei & Konditorei|
+B|53.12687|7.67564|Behrens-Meyer|Mo-Fr 06:30-18:30; Sa 06:30-18:00; Su 07:00-11:00
+B|53.13867|7.60983|Musswessels|
+B|53.13910|7.63387|Hoppmann|
+B|53.13954|7.60874|Hoppmann|Mo-Fr 08:00-19:00; Sa 08:00-18:00; Su 08:00-11:00
+B|53.14004|7.63897|Hackmann|
+B|53.16828|7.74640|Behrens-Meyer|Mo-Fr 06:00-19:00; Sa 06:00-18:00; Su 07:00-11:00; Jan 01 off; Dec 25 off; Dec 26 off
+B|53.16915|7.74137|Glup|
+C|53.10762|7.76749|Cafe zur Schleuse|Apr-Oct: Su 13:00-18:00; easter +39 days 07:00-18:00 // "nach Vereinbarung"
+C|53.12627|7.74203|Café Zauberhafte LebenZart|We-Sa 09:00-18:00; Su 09:30-18:00
+C|53.13972|7.61874|Be Vie Brunch & Dinner|09:30 - 22:30
+C|53.14525|7.60006|Hofcafé Jula Weers|We-Sa 13:30-18:00
+C|53.15113|7.71273|Teestube beim Moor- und Fehnmuseum Elisabethfehn|Mar 15 - Oct 31: Th-Su, PH 10:30-18:00; Nov 1 - Dec 18: Sa-Su, PH 11:00-17:00; Feb 4 - Mar 14: Sa-Su, PH 11:00-17:00
+C|53.16210|7.66475|Kloster-Café Bokelesch|Apr-May We-Su 14:00-17:00; Jun-Aug We-Su 14:00-17:00; Sep-Oct We-Su 14:00-17:00
+C|53.16881|7.74524|Backhaus Gröneweg|Mo-Fr 05:30-17:00; Sa 05:30-12:00; Su 08:00-17:00
+C|53.16951|7.74238|Eiscafé EJona|Mo-Sa 11:00-20:00; Su 11:00-19:00
+C|53.19073|7.72500|Bauerncafé Oltmanns|May-Oct: We-Su 14:00-18:00
+F|53.10464|7.68509|Friedhof Ramsloh|
+F|53.11352|7.63357|Evangelischer Friedhof Idafehn-Süd|
+F|53.11556|7.62234|Friedhof Schifferstraße Ostrhauderfehn|
+F|53.11976|7.74779|Friedhof Elisabethfehn|
+F|53.12559|7.66335|Friedhof Strücklingen|
+F|53.14201|7.60775||
+F|53.14957|7.71013|Friedhof Christus Kirche Elisabethfehn|
+F|53.15686|7.61529|Evangelisch Lutherischer Friedhof|
+F|53.16164|7.64086|Evangelischer Friedhof Idafehn-Nord|
+F|53.16426|7.74695|Friedhof Barßel|
+F|53.17758|7.77888|Friedhof Nordloh|
+F|53.18443|7.61272||
+M|53.10347|7.67590|Aldi|Mo-Sa 07:00-20:00; Su,PH off
+M|53.10374|7.67496|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|53.10378|7.67394|Markant|Mo-Sa 08:00-20:00
+M|53.12677|7.67524|K+K|Mo-Sa 07:30-20:00
+M|53.13760|7.63325|Lidl|Mo-Sa 07:00-21:00; PH off
+M|53.13857|7.61035|EDEKA Schmidt|Mo-Sa 08:00-21:00
+M|53.13924|7.63388|Mini Supermarket|
+M|53.13933|7.60655|ALDI Nord|Mo-Sa 07:00-20:00
+M|53.13980|7.63670|GLS Paketshop|
+M|53.13985|7.63670|Hermes Paketshop|
+M|53.13990|7.63670|DPD Paketshop|
+M|53.14013|7.60590|Combi|Mo-Sa 08:00-21:00
+M|53.14042|7.60656|Woolworth|
+M|53.15235|7.71208|AVIA|Mo-Fr 05:00-21:00; Sa 06:00-21:00; Su 07:00-21:00
+M|53.15286|7.71336|Markant|Mo-Sa 08:00-19:00
+M|53.16006|7.75574|EDEKA|Mo-Sa 07:00-20:00
+M|53.16026|7.75540|ALDI Nord|Mo-Sa 07:00-20:00
+M|53.16247|7.75158|Lidl|Mo-Sa 07:00-21:00
+M|53.16836|7.74621|K&K|Mo-Sa 07:00-22:00; Su off; PH off
+M|53.16904|7.74124|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+T|53.15370|7.64261||
+T|53.16748|7.73678||
+T|53.16754|7.73464||
+W|53.16816|7.73362||

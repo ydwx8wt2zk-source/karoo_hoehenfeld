@@ -1,0 +1,33 @@
+B|51.60116|3.84773|Wim & Francien|
+B|51.65342|3.90913|Bakkerij ‘t Zand|Mo-Fr 07:30-17:00, Sa 07:30-16:00; PH,Su off
+C|51.64718|3.92703|Grand café de Werf|Tu-Su 11:00-21:00
+C|51.64856|3.90851|Lunchroom de Punt|Tu-Sa 10:30-16:30
+C|51.65027|3.91668|'t Loket|
+C|51.65045|3.91973|IJs van Capri|
+F|51.60009|3.84166||
+F|51.62422|3.98255|Algemene Begraafplaats|
+F|51.64552|3.96850||
+F|51.64922|3.92771|Joodse Begraafplaats|
+F|51.65047|3.93580|Algemene Begraafplaats Zierikzee|
+F|51.65344|3.92421|R.K. Begraafplaats St. Barbara|
+F|51.68593|3.90217|Algemene Begraafplaats|
+F|51.68709|3.98207|Algemene Begraafplaats|
+F|51.69278|3.93601||
+M|51.62322|3.98609||
+M|51.64624|3.99820|ALDI|Mo-Sa 08:00-20:00
+M|51.64646|3.99781|Jumbo Schot|Mo-Fr 08:00-21:00; Sa 08:00-20:00
+M|51.65174|3.92057|Albert Heijn|Mo-Sa 08:00-21:00; Su 09:00-18:00
+M|51.65345|3.90874|Albert Heijn|PH "unknown"; Mo-Sa 08:00-22:00; Su 08:00-18:00
+M|51.65347|3.90961|Lidl|Mo-Fr 08:00-21:00; Sa 08:00-20:00; Su 08:00-18:00
+M|51.65409|3.91684|SPAR express|Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 08:00-21:00
+M|51.65477|3.90527|ALDI|
+T|51.60505|3.83316||
+T|51.61637|3.96345||
+T|51.62970|3.91446||
+T|51.64625|3.91638||
+T|51.64668|3.91816||
+T|51.64676|3.92850|Openbare Toiletten Parkeerterrein Havenpoort|
+T|51.64735|3.92526||
+T|51.65232|3.91151||
+W|51.62974|3.91446||
+W|51.65015|3.91659||

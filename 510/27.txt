@@ -1,0 +1,64 @@
+B|51.00071|5.50776|Gerits|
+B|51.00127|5.57775|Bakkerij Scheepers|Mo,Tu,Th-Sa 07:00-18:00; Su 07:00-14:00; We off
+B|51.00562|5.49775|Bakkerij De Zavel|
+B|51.00779|5.58346||
+B|51.01314|5.48832|Bakkerij D'hondt|
+B|51.02425|5.48129||
+B|51.04185|5.58156|Bemong|
+B|51.04699|5.58489|Bakkerij Buntinx - Dreezen|
+B|51.08913|5.58831|Bakkerij Het Smulhuys|
+B|51.09317|5.44474|Bakkerij Patrick|
+B|51.09585|5.52272|Gielen|
+B|51.09991|5.52745|Kenis|Mo-We, Fr 08:00-18:00; Sa 07:30-17:00; Su 07:30-13:00
+C|51.00456|5.49595|Tricolore|
+C|51.00787|5.58868|ijs & co|Fr-Su 13:00-21:00
+C|51.00965|5.51840|Fenix Cafe Laila|
+C|51.02335|5.46378|Tivitti|We, Th, Sa, Su 09:00-18:00; Fr 09:00-20:00
+C|51.04010|5.57511|Tievishoeve|
+C|51.05633|5.58506|'t Fleurig IJsje|We-Su 13:00-20:00; Th off; Fr off
+C|51.06277|5.43017|Hoeveijs Sonnisheide|
+C|51.06924|5.50659|De Bullenschool zomerterras/Fietscafé|
+C|51.07424|5.58218|'t Goed Geluk|
+C|51.09732|5.44599|Het Linnerke|
+F|51.00482|5.58872|Begraafplaats As|
+F|51.00702|5.52882|Begraafplaats Waterschei|
+F|51.00842|5.58582||
+F|51.04606|5.58572|Oude Begraafplaats Opglabbeek|
+F|51.05600|5.59375|Begraafplaats Opglabbeek|
+F|51.09001|5.58530|Begraafplaats Gruitrode|
+F|51.09598|5.44345|Kerkhof Linde Peer|
+F|51.09743|5.53428|Gemeentelijke Begraafplaats|
+M|51.00009|5.50653|Mata Polska|
+M|51.00012|5.56491|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00; Su off; PH off
+M|51.00057|5.57345|Bruno Foodcorner|Mo-Sa 05:00-23:59; Su,PH 06:00-23:59
+M|51.00167|5.50753|Biedronka|
+M|51.00229|5.50942|Bizim|We-Mo 09:00-20:00; Tu off
+M|51.00252|5.51022||
+M|51.00423|5.58059|Proxy As|Mo-Sa 08:00-19:00; Th off
+M|51.00436|5.50879||
+M|51.00544|5.50934|Buurtwinkel|
+M|51.00601|5.49755|Harput supermarkt|
+M|51.00611|5.49466|ALDI|
+M|51.01405|5.46659|Campingwinkel|
+M|51.01486|5.51871|Vimar Spar|
+M|51.02270|5.46347|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|51.02399|5.46266|Carrefour Market|Mo 12:00-19:00; Tu-Sa 08:30-19:00; Su 08:30-12:00
+M|51.04142|5.57975|Carrefour Market|
+M|51.04268|5.57770|ALDI|
+M|51.04340|5.58393|Proxy Delhaize|
+M|51.08657|5.58869|Spar Express|
+M|51.08959|5.52428|Bruno Food Corner|
+M|51.09002|5.58794|Nachtwinkel Sandhu|
+M|51.09102|5.52372|ALDI|
+M|51.09670|5.52021|Proxy Delhaize|Mo 12:00-19:00; Tu-Fr 08:30-19:00; Sa 08:30-18:00; Su 09:00-12:00
+M|51.09744|5.44597|Spar Express|
+M|51.09905|5.52548|Spar|Mo-Sa 08:00-19:00; Th off; Su 08:00-17:30
+M|51.09956|5.52182|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+T|51.00404|5.53287||
+T|51.00605|5.46129|WC|
+T|51.00749|5.52940||
+T|51.01329|5.48991||
+T|51.05407|5.57086|Bostoilet|
+T|51.05564|5.59131||
+W|51.00743|5.59566||
+W|51.01688|5.58093||

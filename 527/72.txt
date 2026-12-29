@@ -1,0 +1,4 @@
+C|52.70041|14.41066|Zum blauen Anker|
+C|52.70102|14.41126|Verladeturm|Mo-Su,PH 14:00-17:00
+F|52.70182|14.40421|Friedhof Groß Neuendorf|
+F|52.70348|14.40457|Jüdischer Friedhof|

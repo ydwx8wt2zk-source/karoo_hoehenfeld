@@ -1,0 +1,129 @@
+B|51.40398|5.74719|Broekmans|
+B|51.40549|5.74488|Bakker Bart|
+B|51.44204|5.61538|Bakkerij Jenny van der Putten|
+B|51.44207|5.61908|'t Bakkertje|Mo-Th 08:00-18:00; Fr 07:30-18:00; Sa 07:00-17:00; Su off
+B|51.46025|5.61021|'t Bakkertje|Mo-Th 08:00-18:00; Fr 07:30-18:00; Sa 07:30-17:00
+B|51.46218|5.79688|Godfried de Vocht De Echte Bakker|Mo-Fr 08:00-17:30; Sa 08:00-17:00
+B|51.46280|5.78641|Bakkerij Vedder, De Echte Bakker|
+B|51.46466|5.79598|Bakkerij Vedder, De Echte Bakker|Mo-Fr 08:00-18:00; Sa 07:30-16:00
+B|51.46666|5.63504|'t Bakkertje|Mo-Th 07:30-18:00; Fr 07:00-18:00; Sa 07:00-17:00; Su off
+B|51.46982|5.70312|Bakkerij Vedder, De Echte Bakker|Mo-Fr 08:00-18:00; Sa 08:00-16:00
+B|51.47636|5.64368|Bakkerij Vedder, De Echte Bakker|
+B|51.47657|5.64295|Godfried de Vocht De Echte Bakker|Tu-Fr 09:00-14:30; Sa 08:30-14:00
+B|51.47875|5.65578|Bakker Bart|Mo 10:00-17:30; Tu-Th 08:30-17:30; Fr 09:30-19:00; Sa 08:00-17:00
+B|51.47959|5.64876|'t Bakkertje|Mo-Th 08:00-18:00; Fr 07:30-18:00; Sa 07:00-16:00; Su off
+B|51.48047|5.65659|Sweet Sisters|
+B|51.48091|5.68034|'t Bakkertje|Mo-Th 08:00-18:00; Fr 07:30-18:00; Sa 07:00-17:00; Su off
+B|51.48278|5.66714|Bakkerij der Kinderen|Mo-Fr 08:00-17:30; Sa 07:30-16:00
+B|51.49519|5.66797|Der Kinderen|
+C|51.40410|5.74630|Jan van Hoek|Mo,Su 10:00-21:30; Tu 10:00-24:00; We off; Th-Sa 10:00-24:00
+C|51.40412|5.74524|Bacio|Mo,Tu 13:00-20:30; We,Th,Fr,Su 13:00-20:30; Sa 11:00-20:30
+C|51.40474|5.74385|Het Wapen van Asten|
+C|51.40601|5.74656|'t Stuupke|Mo off; Tu-Th 11:00-19:45; Fr 11:00-12:00,12:45-19:45; Sa-Su 11:00-19:45
+C|51.41488|5.65395|Boscafe van Moorsel|Mo-Tu off; We-Fr 10:00-18:00; Sa-Su 09:00-18:00
+C|51.41668|5.75580|Brasserie De Stegen|
+C|51.42121|5.68182|Cafe De Babbelaar|We 14:00-02:00; Th Closed; Fr 14:00-02:00; Sa 19:00-00:00; Su 10:00-00:00; Mo-Tu Closed
+C|51.42201|5.74844|Ons Jantje|Mo off; Tu 12:00-01:00; We off; Th-Fr 12:00-01:00; Sa 12:00-24:00; Su 10:00-24:00
+C|51.44274|5.61862|Bacio|Mo,Tu,Th,Sa 10:00-20:30; We,Fr 12:00-20:30; Su 13:00-20:30
+C|51.46634|5.63441|Nemanja|
+C|51.47886|5.65206|Il Primo|
+C|51.47896|5.65758|Scoopies|
+C|51.47909|5.64950|Koffieboetiek|Tu-Sa 09:00-16:00
+C|51.48019|5.65415|De Lunch Club|Mo-Th 09:00-16:30; Fr-Su 09:00-17:00
+C|51.48048|5.65837|de Wal|
+C|51.48709|5.61583|Il Circo|
+C|51.49095|5.67298|Oma's Appel fabriek|
+F|51.40066|5.74353|Begraafplaats Missiezusters Franciscanessen van de H Antonius van Padua|
+F|51.40146|5.74406|Parochiekerkhof Heilige Maria Presentatie|
+F|51.41867|5.68164|Begraafplaats Lierop|
+F|51.42179|5.78728|Natuurbegraafplaats Hoeve Ruth|
+F|51.42455|5.74236||
+F|51.42458|5.74750|Parochiekerkhof Ommel|
+F|51.43798|5.61893|Begraafplaats Mierlo|
+F|51.44505|5.75826||
+F|51.45255|5.78532|Kerkhof Sint-Jozef|
+F|51.45938|5.77807|Begraafplaats Jacobshof|
+F|51.46020|5.69977||
+F|51.46359|5.79294|Protestantse Begraafplaats|
+F|51.46379|5.79283|Joodse Begraafplaats|
+F|51.46460|5.79474|Kerkhof Sint-Willibrorduskerk|
+F|51.46642|5.63287|Begraafplaats Sint-Lucia|
+F|51.47646|5.63222|Begraafplaats Onze Lieve Vrouwe|
+F|51.47819|5.66928|Hervormde Begraafplaats|
+F|51.47896|5.66853|Algemene Begraafplaats Molenstraat|
+F|51.47964|5.66958||
+F|51.48603|5.61747|Begraafplaats Sint-Trudo|
+F|51.48708|5.66876|Begraafplaats Leonardus|
+M|51.40416|5.74717|Albert Heijn|Mo-Sa 08:00-21:00; Su 10:00-20:00
+M|51.40438|5.75037|Shell|Mo-Fr 06:30-22:00; Sa 07:00-22:00; Su 08:00-22:00
+M|51.40448|5.74672|Pasta e Più|
+M|51.40528|5.75128|ALDI|Mo-Sa 08:00-20:00; Su 10:00-17:00
+M|51.40531|5.74464|PLUS Erik Gorissen|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00; Su 10:00-18:00
+M|51.40535|5.74536|Lidl|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00; Su 09:00-18:00
+M|51.42400|5.66750|Deli2Go|
+M|51.44209|5.61875|Albert Heijn|Mo-Fr 08:00-21:00; Sa 08:00-20:00; Su 09:00-18:00
+M|51.44220|5.61869|Lidl|Mo-Fr 08:00-21:00; Sa 08:00-20:00; Su 09:00-18:00
+M|51.44338|5.61953|PLUS|Mo-Su 08:00-21:00
+M|51.44357|5.61039|ALDI|
+M|51.44413|5.61278|Tony's Coffee & More|Mo-Fr 06:00-23:00; Sa 07:00-23:00; Su 08:00-23:00
+M|51.45018|5.79831|Effe Lekker|
+M|51.45123|5.78528|PLUS Bouwmans|Mo-Sa 07:30-20:00; Fr 07:30-21:00; Su 08:00-19:00
+M|51.45645|5.78298|Lidl|Mo-Fr 08:00-21:00; Sa 08:00-20:00; Su 09:00-18:00
+M|51.45971|5.61081|Albert Heijn|Mo-Sa 08:00-21:00; Su 09:00-21:00
+M|51.46065|5.60956|Jumbo|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00; Su 09:00-19:00
+M|51.46176|5.79228|Jumbo|
+M|51.46221|5.78469|Albert Heijn Jan Linders|Mo-Sa 08:00-21:00; Su 09:00-20:00
+M|51.46228|5.79686|Albert Heijn|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00; Su 16:00-20:00
+M|51.46377|5.63344|ALDI|
+M|51.46565|5.63397|Albert Heijn Jan Linders|Mo-Sa 08:00-21:00; Su 09:00-20:00
+M|51.46597|5.77124|SPAR express|Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 08:00-21:00
+M|51.46710|5.63488|Jumbo|Mo-Sa 08:00-21:00; Su 10:00-19:00
+M|51.46974|5.63346|Diepvriesspecialist Helmond|Mo-Th 09:00-18:00; Fr 09:00-20:00; Sa 09:00-17:00
+M|51.46999|5.70288|Biedroneczka Poolse Delicatessen|Mo-Sa 09:00-20:00; Su 11:00-18:00
+M|51.47007|5.70208|Albert Heijn|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00
+M|51.47143|5.70461|ALDI|Mo-Sa 08:00-20:00; Su 09:00-18:00
+M|51.47166|5.66222|Lidl|Mo-Sa 08:00-21:00; Su 09:00-19:00
+M|51.47214|5.69667|Café Bonjour|Mo-Fr 06:00-23:00; Sa 08:00-23:00; 09:00-23:00
+M|51.47257|5.63415|Shell Verbakel|Mo-Fr 07:00-20:00; Sa 08:00-20:00; Su 09:00-20:00
+M|51.47340|5.67458|SPAR express|Mo-Fr 06:00-18:30; Sa 07:00-18:00; Su 10:00-17:00
+M|51.47511|5.63534|Esso Snack & Shop|
+M|51.47599|5.70639|Jumbo|
+M|51.47603|5.64511|Jumbo|
+M|51.47647|5.67467|Jumbo|Mo-Sa 08:00-21:00; Su 09:00-21:00
+M|51.47823|5.65725|Cantinho da Saudade|
+M|51.47917|5.64956|Ekoplaza|
+M|51.48012|5.65821|Zapolski|Mo-Sa 09:00-22:00; Su 10:00-22:00
+M|51.48049|5.65715|Toko 't Vogelnestje|
+M|51.48098|5.68060|Lidl|Mo-Fr 08:00-21:00; Sa 08:00-20:00; Su 09:00-18:00
+M|51.48324|5.66474|Lidl|Mo-Sa 08:00-21:00; Su 09:00-18:00
+M|51.48372|5.66512|Polo Smak II|
+M|51.48444|5.65374|Albert Heijn XL|Mo-Sa 07:00-22:00; Su 08:00-22:00
+M|51.48515|5.62098|Jumbo|Mo-Su 08:00-20:00
+M|51.48830|5.66764|Albert Heijn Jan Linders|Mo-Sa 08:00-21:00; Su 09:00-20:00
+M|51.48932|5.66897|Lets Ruilwinkel|
+M|51.49462|5.66813|Beliz|Mo-Th 09:00-18:00; Fr 09:00-20:00; Sa 09:00-18:00; Su 11:00-17:00
+M|51.49477|5.66762|ALDI|Mo-Sa 08:00-20:00; Su 10:00-18:00
+M|51.49514|5.66636||Mo-Fr 06:00-22:00; Sa 07:00-22:00; Su 08:00-22:00
+M|51.49540|5.66779|Vers Gemaeckt|Mo-Th 08:00-18:00; Fr 08:00-19:00; Sa 08:00-17:00
+M|51.49547|5.66756|PLUS|Mo-Sa 08:00-21:00; Su 09:00-19:00
+M|51.49906|5.72809||Mo-Fr 07:00-21:00; Sa 07:30-20:00; Su 08:30-20:00
+M|51.49973|5.74269|Jumbo|
+T|51.40452|5.74654||
+T|51.42400|5.66736|2theloo|
+T|51.43900|5.61930||
+T|51.47507|5.71776||
+T|51.47733|5.71911||
+W|51.40412|5.74558||
+W|51.41976|5.68209||
+W|51.43548|5.62143||
+W|51.44355|5.62001||
+W|51.44793|5.78488||
+W|51.45625|5.78775||
+W|51.46061|5.61045||
+W|51.46204|5.62880||
+W|51.46233|5.60925|Brabant Water drinkpunt|
+W|51.46814|5.63119||
+W|51.47088|5.70144||
+W|51.47547|5.66050||
+W|51.47950|5.66782||
+W|51.48392|5.63891||

@@ -1,0 +1,28 @@
+B|50.33705|5.23688|La grigne de Gauthier|
+B|50.38636|5.24418|Boulangerie Kempinaire|
+B|50.38779|5.23651|Tartines & Potiquets|
+B|50.39561|5.39396|Les Co'pains|Mo, Tu, Th-Sa 06:30-18:00; Su 06:30-16:00
+C|50.35492|5.31264|Le Pré en Boule|
+F|50.30545|5.38738||
+F|50.31078|5.21697|Cimetière de Scy|
+F|50.33137|5.26449||
+F|50.33388|5.36818||
+F|50.33958|5.29136|Cimetière de Failon|
+F|50.34277|5.24249||
+F|50.35176|5.24768|Cimetière de Jeneffe|
+F|50.35500|5.31089|Cimetière de Maffe|
+F|50.36219|5.33398||
+F|50.37020|5.25492|Cimetière de Miécret|
+F|50.37136|5.38043||
+F|50.37430|5.36374||
+F|50.39132|5.23301|Cimetière d'Havelange|
+F|50.39282|5.32491||
+F|50.39660|5.39568|Cimetière de Ocquier|
+F|50.39755|5.33749||
+M|50.30004|5.37669|épicerie "Spar"|
+M|50.35190|5.30701|Chez Françoise|
+M|50.36780|5.27897|Au Panier Nature|Mo-Fr 08:30-12:30,14:00-18:30; Sa 08:30-12:30,14:30-17:00
+M|50.38876|5.24030|Au panier de Victor|
+M|50.39454|5.24218|Proxy Delhaize|Mo 13:00-19:00; Tu-Sa 08:30-19:00; Su 08:30-12:30
+M|50.39627|5.39489|Au panier d'Ocquier|
+T|50.39622|5.39559||

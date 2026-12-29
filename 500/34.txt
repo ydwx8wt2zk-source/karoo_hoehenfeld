@@ -1,0 +1,42 @@
+B|50.00373|6.90454|Mühlenbäckerei Lüxem|"Rufen Sie uns an"
+B|50.01313|6.99636|Pauli|
+B|50.09277|6.81265|Z&J Stehcafe & Bäckerei|
+C|50.04008|6.86193|Café im Jägerhof|Sa-Su 12:00-18:00
+C|50.09121|6.81703|Kleines Café im Burghof|
+C|50.09130|6.81247|Bistro am Park|
+C|50.09298|6.81285|De Port Weincafe|
+F|50.00051|6.90236|Friedhof Lüxem|
+F|50.00478|6.94498|Friedhof Neuerburg|
+F|50.00539|6.94521|Islamischer Friedhof|
+F|50.00700|6.83375|Friedhof Minderlittgen|
+F|50.01552|6.99918|Friedhof Bausendorf|
+F|50.01696|6.82377||
+F|50.01728|6.92632||
+F|50.02321|6.97392||
+F|50.02452|6.87093|Friedhof Plein|
+F|50.02556|6.80178||
+F|50.03499|6.84156||
+F|50.03937|6.80066|Friedhof Karl|
+F|50.04043|6.90585||
+F|50.05306|6.90513|Friedhof Hasborn|
+F|50.05868|6.88843||
+F|50.06390|6.94624|Friedhof Niederscheidweiler|
+F|50.06417|6.99185|Friedhof Hontheim|
+F|50.06479|6.87005||
+F|50.07913|6.86177||
+F|50.09305|6.87410|Friedhof Wallscheid|
+F|50.09344|6.81455||
+F|50.09922|6.83633||
+M|50.05430|6.91035||
+M|50.06926|6.87935|Raststätte Eifel West|24/7
+M|50.06944|6.88150|Raststätte Eifel Ost|24/7
+M|50.08364|6.86988|Netto Marken-Discount|Mo-Sa 07:00-20:00;Su,PH off
+M|50.08555|6.80859|Penny|Mo-Sa 08:00-20:00; PH off
+T|50.06921|6.87947||
+T|50.06949|6.88138||
+T|50.09123|6.81224||
+T|50.09274|6.81266||
+T|50.09943|6.83695||
+W|50.00321|6.90538||
+W|50.01507|6.93309|Hochbehälter Flussbach|
+W|50.05823|6.89146|Edeltrudis-Brunnen|

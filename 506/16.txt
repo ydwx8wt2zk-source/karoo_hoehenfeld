@@ -1,0 +1,187 @@
+B|50.60442|3.39360|Holderbeke / Alain|
+B|50.60503|3.36616|Boulangerie Saint-Lazare|
+B|50.60526|3.39870|Mespreuve-Foucart|
+B|50.60580|3.38750|La Traditions Française|
+B|50.60630|3.38452|Dupont B|
+B|50.60646|3.38308|Les Gourmandises de Kathy mini'z|
+B|50.60684|3.38224|Maison Devos|
+B|50.60729|3.38612|Boulangerie Guérin|We-Sa 07:00-18:00; Su 07:00-14:00
+B|50.60862|3.25280|Boulangerie Umamie|Mo-Fr 07:00-12:45,16:00-19:00; Sa 07:00-12:30,15:00-18:00; Su 07:00-12:30
+B|50.60939|3.39205|Vienne|
+B|50.61054|3.39359|Pâtisserie Bruynooghe|
+B|50.61065|3.39421|Pâtisserie Delhaye G.|
+B|50.61198|3.39532|Pâtisserie Quenoy|
+B|50.61359|3.37377|Walcarius|
+B|50.61944|3.38496|Philippe et Esmeralda|
+B|50.62144|3.39216|Épi d'Or|
+B|50.62156|3.29921||
+B|50.63108|3.23871|Soleil du Midi|06:00-15:00
+B|50.64429|3.27938|Walcarius|
+B|50.64550|3.28401|Maison Devos|
+B|50.64847|3.22263|Coeur de Lys|Tu-Fr 06:45-13:30; Sa,Su 07:00-12:30
+B|50.66084|3.22807|Boulangerie Delecluse|Mo-Fr 09:00-19:00; Sa 08:00-13:30,15:00-19:00; Su 08:00-13:00
+B|50.67907|3.24628|Meyer|
+B|50.68015|3.24141|La Chocoline|
+B|50.68296|3.31734||
+B|50.68573|3.33660||
+B|50.68592|3.33886||
+B|50.68659|3.33862|Quignet|
+B|50.68763|3.27050|La Boul' de Pât'|
+B|50.69341|3.20634|Marie Blachère|Mo-Sa 06:30-19:30; Su off
+B|50.69655|3.36155|La Ferme des Saveurs|
+B|50.69849|3.20586|Chez Youssouf|
+C|50.60223|3.39137|Le Petit Palais|
+C|50.60300|3.39591|l'As de Carreau|
+C|50.60375|3.38574|Aux Amis réunis|
+C|50.60535|3.38969|Au Coq Wallon|
+C|50.60559|3.39129|Capitol Café|
+C|50.60559|3.39979|Chez Lilie|
+C|50.60589|3.38793|Le Dragon|
+C|50.60592|3.38715|Batista Bar (Grand'Place)|Mo-Fr 08:00-18:00; Sa-Su 09:00-18:00
+C|50.60592|3.38716|Barista Bar|
+C|50.60593|3.38778|Le Vintage|
+C|50.60593|3.38809|Le gotham|
+C|50.60613|3.38749|8 Etoiles|
+C|50.60625|3.39206|Café Shisha|
+C|50.60633|3.39041|Phenix Brothers|
+C|50.60634|3.38514|Au Vieux Tournay|
+C|50.60642|3.38531|À la Botte de Lin|
+C|50.60644|3.38083|L"Ampoule|
+C|50.60660|3.38675|Vanille et Chocolat|
+C|50.60687|3.38098|La Terrasse|
+C|50.60688|3.38632|Au Soleil|
+C|50.60692|3.38591|Le Kennedy|Mo-We 08:00-21:00+, Th 08:00-22:00+, Su 10:00-22:00+, Sa 10:00-02:00+, Fr 08:00-02:00+
+C|50.60692|3.38628|Elephant Coffee|
+C|50.60726|3.39171|O Rhum|
+C|50.60766|3.27153|Le Noir Pignon|
+C|50.60767|3.39497|Au Roy Childéric|
+C|50.60794|3.38804|Aux Glaces d'antan|
+C|50.60804|3.29106|Au Faisan|
+C|50.60815|3.39201|Corto Malté|
+C|50.60856|3.38629|La Tête d'argent|
+C|50.60880|3.39169|Le Picardie|
+C|50.60900|3.39158|Le Royal|Mo-Fr 10:00-24:00, Sa 11:00-01:00
+C|50.60957|3.38661|Café José|
+C|50.60964|3.38676|Le Lion d'Or|
+C|50.61083|3.39444|Chez Pêch|
+C|50.61126|3.39518|Le Bara|
+C|50.61215|3.39545|Le Regina|
+C|50.61512|3.37508|Le Derby|
+C|50.61683|3.37886|Ok d'Alach|
+C|50.62611|3.36959|La Taverne|
+C|50.62883|3.38679|Clef d'Or|
+C|50.64449|3.28500|Le sixties|
+C|50.64473|3.28288|Le Central|
+C|50.64474|3.28217|Le Communal|
+C|50.64630|3.34373|La Calandre|
+C|50.64805|3.22154|Café de la Mairie|
+C|50.66161|3.29072|Le Marais|
+C|50.67952|3.24788|Café Le Petit Vandamme|
+C|50.68291|3.31738|A la cave de Bourgogne|Mo-Su 10:00-22:00
+C|50.68304|3.32103||
+C|50.69091|3.25752|La Maison du Canal|Mo 11:00-18:00; Tu-Su 11:00-21:00
+C|50.69196|3.26477|Chez Simone|
+C|50.69217|3.22832|Esteban H.|
+F|50.60778|3.24476||
+F|50.60866|3.34844||
+F|50.61046|3.32582|Cimetière de Marquain|
+F|50.61326|3.28919|Cimetière d'Hertain|
+F|50.61484|3.39900|Cimetière du nord|
+F|50.62608|3.35841||
+F|50.62678|3.30889|Cimetière de Blandain|
+F|50.62839|3.24677||
+F|50.64077|3.38155||
+F|50.64185|3.28856|Cimetière de Templeuve|
+F|50.64247|3.22481||
+F|50.65160|3.33533||
+F|50.65475|3.39926||
+F|50.65814|3.23165||
+F|50.66466|3.34865||
+F|50.66519|3.27036||
+F|50.66531|3.36450||
+F|50.66839|3.31883||
+F|50.67351|3.35001||
+F|50.67941|3.25394||
+F|50.68201|3.24874||
+F|50.68223|3.31800||
+F|50.68611|3.27636||
+F|50.69067|3.34026|Cimetière de Pecq|
+F|50.69710|3.22738|Cimetière Intercommunal|
+F|50.69893|3.22673||
+M|50.60069|3.38069|Couche-Tard|
+M|50.60164|3.39131|Epicerie Delto|
+M|50.60315|3.38498|Alimentation générale Superette|
+M|50.60471|3.35553|Intermarché|
+M|50.60491|3.36683|Saint-Lazare|
+M|50.60552|3.39205|Superette Tournaisienne|
+M|50.60587|3.39202|Press Shop|
+M|50.60604|3.39170|Abubaker Jemal|
+M|50.60608|3.38491|Chez Pino|
+M|50.60610|3.38523|Nomi shop|
+M|50.60616|3.39039|Express Shop|
+M|50.60649|3.38962|Tabac Shop|
+M|50.60661|3.38218|Ali-Mentation Générale|
+M|50.60683|3.38079|Carrefour Express|
+M|50.60709|3.39401|Nouritou - Tabac Shop|
+M|50.60715|3.39411|Massa Sham|
+M|50.60731|3.39433|Tabac Shop|
+M|50.60739|3.38870|Oxfam Magasins du monde|Tu-Sa 10:00-12:30,14:00-18:00; Mo 14:00-18:00; PH closed
+M|50.60794|3.27407|Louis Delhaize|
+M|50.60870|3.39641|Alternatur|Mo-Fr 09:30-19:00; Sa 09:30-18:00
+M|50.60875|3.38677|Express Shop|
+M|50.60911|3.39152|Carrefour Express|
+M|50.60917|3.39223|Tabac Shop|Mo-Sa 10:00-20:00
+M|50.60940|3.24676|Aldi|Mo-Sa 08:30-20:00; Su 08:30-12:30
+M|50.60965|3.39364|Solutions Market|Mo-Sa 10:00-20:00
+M|50.60981|3.38621|Colruyt|Mo-Sa 08:00-20:00; Fr 08:00-21:00
+M|50.61006|3.37024|Loft Market|
+M|50.61222|3.39547|S.F. Market|
+M|50.61227|3.39550|Easy BE|
+M|50.61364|3.38099|Shop and More|
+M|50.61391|3.39192|Shop & Go|
+M|50.61501|3.37523|Louis Delhaize|
+M|50.61508|3.39130|Intermarché|
+M|50.61777|3.37361|Grine|
+M|50.61903|3.34062|Shop & Go|
+M|50.61934|3.37194|Coprosain|Tu-Fr 09:30-19:00; Sa 09:00-18:00; PH off
+M|50.61971|3.33947|Shop & Go|
+M|50.62302|3.37058|ALDI|Mo-Sa 08:30-19:00
+M|50.62351|3.36989|Bio-Planet|Mo-Sa 09:00-19:30; Fr 09:00-20:00
+M|50.62480|3.37344|Lidl|
+M|50.62633|3.36993|Carrefour|
+M|50.63016|3.23633|Lidl|Mo-Sa 08:30-20:00; Su 08:30-12:15
+M|50.63049|3.23771|Le Coin du Vrac|Tu-Fr 09:30-13:00,15:00-19:00; Sa 09:00-13:00,14:30-18:00
+M|50.63763|3.37870|Carrefour Market Kain|
+M|50.63788|3.37504|Épicerie Chérie|
+M|50.64365|3.27696|ALDI|
+M|50.64415|3.27944|Taxi Marquette|
+M|50.64775|3.28585|Intermarché|
+M|50.65791|3.24113||
+M|50.66091|3.22937|Les Jardins Fleuris|Tu-Sa 08:00-12:30,15:00-19:00; Su 09:00-12:00
+M|50.66674|3.26515|Chez Max|Mo-Sa 10:00-18:00; We,Su 10:00-12:00
+M|50.67107|3.22912|Aldi|Mo-Sa 08:00-20:00; Su 08:00-12:30
+M|50.67679|3.33928|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|50.67961|3.24805|CocciMarket|
+M|50.68011|3.24162|Au Panier garni|
+M|50.68577|3.25841|Proxy Delhaize|
+M|50.68767|3.33863|Intermarché|
+M|50.69402|3.20619|Aldi|Mo-Sa 08:00-20:00; Su 08:30-12:30
+M|50.69535|3.21120|Lidl|Mo-Sa 08:30-20:00; Su 08:30-12:15
+M|50.69643|3.20286|Epicerie Carnot|
+M|50.69714|3.20482||
+M|50.69787|3.20942|E.Leclerc|Mo-Sa 08:30-20:00; Su 08:30-12:30
+T|50.60328|3.27338||
+T|50.60498|3.38090||
+T|50.60657|3.39274||
+T|50.61149|3.39487||
+T|50.61271|3.39714||
+T|50.61900|3.34051||
+T|50.61965|3.33960||
+T|50.62286|3.36964||
+T|50.62629|3.36949||
+W|50.60228|3.39352||
+W|50.60365|3.39732|Watertape|
+W|50.60914|3.38475||
+W|50.60979|3.39262||
+W|50.65483|3.39960||
+W|50.65867|3.23275||

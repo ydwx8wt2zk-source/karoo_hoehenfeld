@@ -1,0 +1,72 @@
+B|50.70250|8.47968|Schäfers Backstuben|Mo-Sa 07:00-20:00; Su 07:00-17:00; PH off
+B|50.75256|8.56318|Blaumühle|
+B|50.75336|8.49184|Bäckerei Pitzer|Mo-Fr 06:00-18:00; Sa 06:00-12:00; Su off; PH off
+B|50.75646|8.54169|Bäckerei Moos|Mo-Sa 06:00-20:00; Su 07:30-11:30
+B|50.75740|8.47846|Schäfers Backstuben|Mo-Sa 07:00-21:00; Su,PH off
+B|50.75769|8.57891|Bäckerei Leinweber|
+B|50.76845|8.58276|Bäckerei Leinweber|
+B|50.76854|8.58541|Schäfers Backstuben|Mo-Sa 07:00-22:00; PH off
+B|50.76884|8.58104|Schäfers Backstuben|Mo-Fr 06:00-18:00; Sa 06:30-13:00; Su 07:00-18:00
+B|50.79479|8.56129|Panetteria|Mo-Fr 05:30-12:30
+C|50.75271|8.48941|Mein kleines Café|Th-Su 13:00-18:00; PH off
+C|50.75337|8.49732|Eisdiele Il Gelato|Mo-Su 10:30-22:00
+C|50.75556|8.48619|Cafe Dennoch|Mo-Su 08:45-17:30
+C|50.75689|8.46210|Eisdiele Grünewald|Mo-Fr 14:00-20:00; Sa,Su 13:00-20:00
+C|50.76813|8.58220|Cafe FAIR|
+C|50.76876|8.58137|Eiscafe San Remo|
+C|50.76880|8.58010|Café Klingelhöfer|
+C|50.76952|8.58222|Eiscafe Alessandro|
+F|50.70286|8.49536|Jüdischer Friedhof Niederweidbach|Su-Fr 00:00-00:00; Sa off "Schlüssel in der Gemeindeverwaltung, an jüdischen Feiertagen geschlossen."
+F|50.70423|8.50710|Friedhof Roßbach|
+F|50.70425|8.48620|Friedhof Niederweidbach|
+F|50.71124|8.45402|Friedhof Bischoffen|
+F|50.71896|8.58056|Friedhof Seelbach|
+F|50.72354|8.42282|Friedhof Übernthal|
+F|50.72377|8.55745|Friedhof Rodenhausen|
+F|50.72405|8.51579|Friedhof Oberweidbach|
+F|50.72932|8.41622|Friedhof Eisemroth|
+F|50.74050|8.47288|Friedhof Günterod|
+F|50.74900|8.49012|Friedhof Bad Endbach|
+F|50.75057|8.41380|Friedhof Oberndorf|
+F|50.75141|8.56823|Friedhof Erdhausen|
+F|50.75189|8.49155|Alter Friedhof Bad Endbach|
+F|50.75423|8.59916|Friedhof Mornshausen|
+F|50.75763|8.45885|Neuer Friedhof|
+F|50.75814|8.41253|Friedhof Tringenstein|
+F|50.76092|8.54929|Friedhof Weidenhausen|
+F|50.76135|8.49601|Friedhof Wommelshausen|
+F|50.76309|8.46193|Friedhof Schlierbach|
+F|50.77269|8.56248|Friedhof Kehlnbach|
+F|50.77601|8.59248||
+F|50.77739|8.53717|Friedhof Römershausen|
+F|50.77742|8.44202|Friedhof Wallenfels|
+F|50.77959|8.48475|Friedhof Hülshof|
+F|50.78441|8.50343|Friedhof Dernbach|
+F|50.78704|8.53082|Friedhof Rachselshausen|
+F|50.79188|8.55163|Friedhof Runzhausen|
+F|50.79713|8.57634|Friedhof Bellnhausen|
+F|50.79760|8.59278|Friedhof Sinkershausen|
+M|50.70256|8.47985|REWE Faulhammer|Mo-Sa 07:00-21:00; PH off
+M|50.73247|8.40995|Tante-M|Mo-Su,PH 05:00-23:00
+M|50.73956|8.46921|Udos Bäckerlädchen|
+M|50.75621|8.48224|Lidl|Mo-Sa 08:00-21:00;Su,PH off
+M|50.75629|8.54130|EDEKA|Mo-Sa 08:00-20:00
+M|50.75762|8.47860|Rewe|Mo-Sa 07:00-21:00; Su,PH off
+M|50.75774|8.46207|Dorfladen ´s Lädche|
+M|50.76699|8.57996|Lidl|Mo-Sa 08:00-21:00; PH off
+M|50.76810|8.58236|Weltladen Gladenbach|
+M|50.76830|8.58571|REWE|Mo-Sa 07:00-22:00; PH off
+M|50.76849|8.57995|Sparfuchs|
+M|50.76857|8.58675|Aldi|Mo-Sa 08:00-20:00; PH off
+M|50.76889|8.58082|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su, PH off
+M|50.76925|8.58237|Koch & Seitz|
+T|50.70164|8.46723||
+T|50.75316|8.48320||
+T|50.75726|8.46279||
+W|50.70724|8.50268||
+W|50.71894|8.58040||
+W|50.72370|8.55725||
+W|50.75112|8.56783||
+W|50.75813|8.41243||
+W|50.76629|8.46566||
+W|50.79996|8.40936||

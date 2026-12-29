@@ -1,0 +1,12 @@
+B|52.75282|10.05214|Dorfbäckerei Herrmann|
+C|52.76795|10.03731|Up de Sülten|We-Th 09:00-21:00, Su 09:00-21:00, Fr-Sa 09:00-22:00
+C|52.79987|10.08609|Sommercafe Rabehof|May-Sep Mo-Su,PH 14:00-18:00
+F|52.73391|10.02803|RuheForst Südheide / Feuerschützenbostel|
+F|52.76829|10.04158|Friedhof Sülze|
+M|52.70318|10.06287|Behrens-Hof Kaminholz|
+M|52.76549|10.03793|Tante Emma|Mo-Fr 08:30-20:00
+M|52.77122|10.03748|Neufundland|
+M|52.77136|10.03668|Frischmarkt Peisker|Mo-Sa 08:00-18:00
+M|52.78273|10.03846|Grahlhers Hofladen|
+T|52.75377|10.05159||
+T|52.78849|10.12632||

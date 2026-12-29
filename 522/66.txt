@@ -1,0 +1,37 @@
+B|52.21536|13.21406|KONRAD|Mo-Fr 06:30-17:30; Sa 07:00-12:00; Su 07:00-17:00
+B|52.21614|13.21633|Landbrotbäckerei Dennler|Mo-Fr 06:30-17:00; Sa 06:30-11:00; Su,PH off
+B|52.21639|13.22641|Wahl|Mo-Fr 07:00-18:00; Sa 07:00-13:00
+B|52.22350|13.21884|Bäcker Wahl|Mo-Sa 07:00-18:00
+B|52.27096|13.30655|Brotglück|Th-Sa 09:00-18:00;Su 09:00-16:00
+C|52.21537|13.23120|Softeis|
+C|52.22789|13.31437|Beate's Eiscafé|
+C|52.25033|13.24268|Eiscafe Thyrow|
+C|52.27295|13.28141|Café Dörthe|Mo-Sa 14:00-17:00
+C|52.27330|13.35059|Vierseithofcafé "land.wirt.schaft"|"nach Vereinbarung, nur bei Veranstaltungen"
+F|52.20036|13.20995||
+F|52.21054|13.28444||
+F|52.21878|13.39754||
+F|52.21898|13.21647|Friedhof Evangelische Kirchengemeinde Trebbin|
+F|52.22050|13.22000||
+F|52.22993|13.35192|Friedhof Schünow|
+F|52.23180|13.31475||
+F|52.24206|13.29174||
+F|52.24382|13.21699||
+F|52.24493|13.33946|Friedhof Werben|
+F|52.25078|13.37892||
+F|52.25206|13.23942||
+F|52.25722|13.24853|Waldfriedhof|
+F|52.26231|13.21323|Waldfriedhof|
+F|52.26743|13.36034||
+F|52.26855|13.31943||
+F|52.27218|13.27727||
+F|52.28400|13.20986|Friedhof Evangelische Kirche Siethen|
+F|52.28893|13.26013|Waldfriedhof Ludwigsfelde|
+F|52.28972|13.30890|Friedhof Löwenbruch|
+F|52.29465|13.31655||
+M|52.21623|13.23068|Norma|Mo-Sa 07:00-20:00
+M|52.21640|13.22669|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su, PH off
+M|52.22240|13.22111|Lidl|Mo-Sa 07:00-21:00
+M|52.22348|13.21929|REWE|Mo-Sa 06:00-22:00
+M|52.25078|13.24409|Lika|Mo-Sa 05:00-23:00
+M|52.29679|13.26629|Lidl|Mo-Sa 07:00-21:00; PH off

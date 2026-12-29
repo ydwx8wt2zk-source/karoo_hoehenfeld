@@ -1,0 +1,72 @@
+B|51.70307|6.23033|Scholten|
+B|51.73642|6.28877|Bäckerei Heicks und Teutenberg|
+B|51.73829|6.29222|Bäckerei Reffeling|Mo-Fr 06:30-18:00; Sa 06:30-17:00; Su 07:00-17:00
+B|51.73876|6.29161|Brödje|
+B|51.75830|6.39821|Filiale Bäckerei Gerards|
+B|51.75924|6.39589|Bäckerei Jansen|Mo-Fr 06:00-18:30; Sa 06:00-17:30; Su 07:00-17:30
+C|51.73895|6.29185|Eis Café Venezia|
+C|51.73899|6.29221|Glüxxklee|Mo-Tu,Th-Su 11:00-22:00; We off
+C|51.73901|6.29239|Mango|
+C|51.74048|6.27045|Café der Seniorenresidenz Haus Horst|
+C|51.75113|6.39492|Landhaus-Café am Rhein GbR|We-Su 12:00-18:00
+C|51.75458|6.23742|Café am Schloss Moyland|
+C|51.75700|6.39713|Rösen|
+C|51.75721|6.39427|Cafebar 837,5|Fr,Sa 13:00-20:00, Su,PH 12:00-18:00
+C|51.75751|6.39417|Bistro Leno & Theo|
+C|51.75786|6.39635|Eiscafé Roma|
+C|51.75799|6.39614|Café Marché|
+C|51.75803|6.39472|Zum Froschkönig - Café & Bistro|Tu-Sa 08:30-18:00; Su 11:30-18:00; Mo off
+C|51.75872|6.39574|Eis-Café Chiarelli|
+C|51.75913|6.39585|Reeser Caféhaus Jansen|Mo-Fr 06:00-18:30; Sa 06:00-17:30; Su 07:00-17:30
+C|51.75949|6.39565|Bäckerei Bors|
+C|51.76276|6.32656|Grand Cafe|
+C|51.76634|6.20346||
+C|51.77222|6.29568|Dünencafé|
+C|51.77475|6.29085|Café Kemnade|Sa-Su 10:00-17:00
+C|51.78716|6.31683|Griether Hanselädchen|
+C|51.78742|6.31744|De Deichgräf|We-Su 11:00-22:00
+F|51.70002|6.37645||
+F|51.70095|6.37771||
+F|51.71075|6.28892||
+F|51.72387|6.35097||
+F|51.72968|6.22766|Gemeindefriedhof Louisendorf|
+F|51.73505|6.31427||
+F|51.73871|6.28816||
+F|51.74064|6.29537||
+F|51.74483|6.38687||
+F|51.75223|6.24091||
+F|51.75476|6.33088||
+F|51.75796|6.39347|jüdischer Stadtmauer-Friedhof|
+F|51.76021|6.39317|Ehrenfriedhof|
+F|51.76144|6.39277||
+F|51.76208|6.39955|Ev. Friedhof|
+F|51.76375|6.25870||
+F|51.77143|6.28699||
+F|51.78721|6.31225||
+F|51.79030|6.23217||
+F|51.79125|6.34048||
+F|51.79755|6.36919|Kriegsgräber|
+F|51.79799|6.36932|Friedhof Bienen|
+M|51.73362|6.29755|ALDI Süd|Mo-Sa 08:00-20:00
+M|51.73466|6.28960|Netto Marken-Discount|Mo-Sa 07:00-22:00; PH off
+M|51.73519|6.28928|Lidl|
+M|51.73605|6.28723|Rewe|
+M|51.74412|6.38843|Ingendaa|
+M|51.75744|6.39613|MILA Supermarket|Mo-Sa 09:00-20:00
+M|51.75855|6.39448|Bioladen "Naturkost und mehr"|Mo 15:00-18:30; Tu-Fr 10:00-13:00,15:00-18:30; Sa 10:00-14:00
+M|51.76095|6.28546|Backshop|
+M|51.76104|6.39410|REWE|Mo-Sa 07:00-21:00
+M|51.76241|6.39544|Lidl|Mo-Sa 08:00-20:00
+M|51.76256|6.39670|Aldi Süd|
+M|51.76729|6.38182|Kaufland|Mo-Sa 07:00-22:00
+M|51.76731|6.39233|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.77369|6.29035|Dorfladen|
+T|51.73905|6.29290|Öffentliche Toiletten am Rathaus|
+T|51.75109|6.39496||
+T|51.75742|6.39583||
+T|51.76080|6.39275||
+T|51.76105|6.29025||
+T|51.76343|6.32731||
+T|51.76452|6.32828||
+W|51.73848|6.29198||
+W|51.75570|6.24393||

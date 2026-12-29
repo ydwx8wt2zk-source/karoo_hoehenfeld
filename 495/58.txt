@@ -1,0 +1,40 @@
+B|49.50381|11.70336|Bäckerei Übler GmbH|
+B|49.50408|11.73807|Café Übler|Mo-Fr 06:00-13:00; Sa 06:30-11:00
+B|49.52527|11.62149|Bäckerei Grünthaler|Tu-Fr 05:30-17:00; Sa 05:30-12:00
+B|49.53186|11.79810|Stadtbäckerei Schaller|Mo-Sa 07:00-20:00; Su 07:30-10:30
+B|49.55769|11.64455|Bäckerei Martini|Mo-Th 05:30-12:00,16:00-18:00; Fr 05:30-18:00; Sa 05:30-12:00; Su,PH off
+B|49.57652|11.73283||
+B|49.57818|11.69503|Bäckerei Heuberger|
+C|49.50055|11.74577|Café/Bäckerei Übler|Mo-Fr 06:00-18:00; Sa 06:00-12:00
+C|49.50113|11.74186|Bavaria Parkcafé|14:00-17:00; Mo off
+C|49.50375|11.74494|Bäckerei & Konditorei Kredler|Mo-Sa 06:00-20:00; Su 07:00-10:30
+C|49.50424|11.74122|Eis Europa|
+C|49.50451|11.73738||
+C|49.50461|11.74112|Altstadt-Café|Mo-Fr 08:00-18:00; Su 09:00-18:00
+C|49.50477|11.74037|Café B1|09:00-18:00; Th off
+C|49.50510|11.73893|Café Minerva|Mo-Th 09:00-18:00; Fr 08:30-18:00; Sa 09:00-13:00
+C|49.50539|11.73935|Café Centro|
+C|49.50550|11.73918|Eisdiele - Café Sommariva|
+C|49.52636|11.61714|Grünthaler|Mo-Sa 07:15-20:00; PH closed
+C|49.57795|11.69054|Cafe Heldrich|We-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:30-18:00
+F|49.50237|11.74415|Stadtfriedhof|
+F|49.50317|11.77067|Waldfriedhof|
+F|49.51668|11.74090|Jüdischer Friedhof Sulzbach-Rosenberg|
+F|49.53007|11.63138||
+F|49.55803|11.64725|Friedhof Holnstein|
+F|49.57502|11.69598||
+F|49.57859|11.61700||
+F|49.57942|11.72633||
+M|49.50368|11.74515|E Center Kunert|Mo-Sa 07:00-20:00
+M|49.50385|11.74464|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|49.51024|11.74667|Lidl|Mo-Sa 07:00-20:00
+M|49.52622|11.61710|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH closed
+M|49.53173|11.79805|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|49.55544|11.64624|Lebensmittel Binder|
+M|49.57752|11.69649||
+T|49.50143|11.73962||
+T|49.50502|11.73976||
+T|49.50503|11.73482||
+T|49.59685|11.74549||24/7
+T|49.59935|11.64749||
+W|49.50531|11.73881||

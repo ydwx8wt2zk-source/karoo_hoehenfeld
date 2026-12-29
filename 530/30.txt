@@ -1,0 +1,54 @@
+B|53.00174|6.06605|Bakkers van Verloop|Mo-Th 08:00-18:00; Fr 08:00-18:00,19:00-20:00; Sa 08:00-17:00
+B|53.00490|6.12398|Bakkerij Greidanus|
+B|53.08302|6.04530|Fryske Bakkerij Baarsma|
+B|53.09504|6.17205|Bakkerij De Groot|
+C|53.01558|6.09626|Rustpunt T-Terras Bamboe Friesland Tuin en meer|
+C|53.02300|6.18648|Rustpunt De Oude Trambrug|
+C|53.02991|6.04302|Rustpunt In kopke op 'e pole|
+C|53.03199|6.12225|Rustpunt de Weefplaats|
+C|53.03819|6.18256|Rustpunt Boerderij Meestringa|
+C|53.03886|6.15143|Blokhut Sparjebird|
+C|53.04049|6.14087|Rust|
+C|53.08104|6.07824|Rustpunt Theetuin Bij Buurman|
+C|53.08296|6.04560|Het Spijshuys|Mo closed; Tu-Fr 17:30-24:00; Sa-Su 12:00-16:00,17:30-24:00
+C|53.09261|6.05231|Rustpunt de Tippe|
+C|53.09422|6.01255|Rustpunt Zorgboerderij Bûtengewoan|
+C|53.09520|6.17303|It Alde Ste|
+C|53.09533|6.10307|Level XL|
+C|53.09544|6.16920|Cafeteria Peti|
+F|53.00380|6.06362||
+F|53.00759|6.12823|Begraafplaats Jubbega|
+F|53.01701|6.09197||
+F|53.01895|6.03816|Begraafplaats Terwispel|
+F|53.03085|6.13834||
+F|53.04226|6.17751||
+F|53.06028|6.07485||
+F|53.06494|6.07180||
+F|53.06654|6.10068||
+F|53.06669|6.00427||
+F|53.06676|6.05047||
+F|53.07212|6.11820||
+F|53.07793|6.07338||
+F|53.08230|6.04411||
+F|53.09514|6.15467||
+F|53.09588|6.07993||
+F|53.09598|6.07742||
+F|53.09913|6.10117|Zuiderbegraafplaats|
+M|53.00154|6.06217|ALDI|Mo-Sa 08:00-20:00; Su 10:00-18:00
+M|53.00233|6.06647|de Rounte Natuurvoeding|Sa 09:00-17:00; Tu-Fr 09:00-18:00
+M|53.00290|6.06701|Poiesz|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00; Su 10:00-18:00
+M|53.00349|6.06646|Albert Heijn|Mo,Tu,We,Th,Fr,Sa,Su 08:00-21:00
+M|53.00355|6.05691|Jumbo|Mo-Sa 09:00-21:00; Su 12:00-18:00
+M|53.00494|6.12196|PLUS|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00; Su 10:00-17:00
+M|53.01895|6.02111|OK Shop|Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 08:00-21:00
+M|53.02938|6.01971|SPAR express|24/7
+M|53.03180|6.02089|Shell Select|
+M|53.05885|6.07510|PLUS Berkenbosch|
+M|53.07049|6.00029|Dagwinkel|Mo-Th 08:30-18:00; Fr 08:30-19:00; Sa 08:30-17:00; Su off
+M|53.08749|6.04373|Poiesz|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00; Su 09:00-18:00
+M|53.09402|6.17474|Poiesz|Mo-Sa 08:00-20:00; Th-Fr 08:00-21:00
+M|53.09647|6.09822|Bysûnder|
+M|53.09874|6.07401|Lidl|Mo-Sa 08:00-21:00; Su 09:00-18:00
+M|53.09888|6.07431|Jumbo|Mo-Sa 08:00-21:00
+T|53.00540|6.05705||
+T|53.03175|6.02084|2theloo|

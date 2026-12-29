@@ -1,0 +1,45 @@
+B|49.40180|9.50102|Rösner|
+B|49.42833|9.42193|Rösner|
+B|49.42857|9.55755|LBV Hohenloher Bauerngenossenschaft|Tu-Fr 06:00-17:00,Sa 06:00-12:00,Su 08:00-11:00
+B|49.42885|9.42023|Webers|Mo-Sa 07:00-19:00
+C|49.40992|9.45325|Landgut Marienhöhe|Apr - Oct Su,PH 11:00-18:00;Nov - Mar Fr-Sa 17:30-21:00,Su, PH 12:00-21:00
+C|49.42725|9.42156|Webers Café & Backkunst|Mo-Fr 07:00-18:00; Sa 07:00-15:00; Su 07:00-10:30
+C|49.42965|9.42590|Römercafé|Tu-Su 09:00-18:00; Mo off
+C|49.43020|9.42179|Café Köpfle|We-Fr,Su 07:30-17:00; Tu,Sa 07:30-13:00
+C|49.43042|9.42728|Eiscafé Italia|Mar-Oct Mo-Su 11:00-22:00
+C|49.43116|9.44044|Café Bärbel's|
+C|49.45588|9.47490|Café Dorfladen|Mo-Fr 07:00-18:00; Sa 07:00-13:00
+F|49.40096|9.51487|Jüdischer Friedhof Merchingen|
+F|49.40301|9.51018|Friedhof Merchingen|
+F|49.40639|9.59467|Friedhof Oberndorf|
+F|49.41028|9.51996|Friedhof Hüngheim|
+F|49.41241|9.54720|Friedhof Unterwittstadt|
+F|49.41999|9.43113|Waldfriedhof Osterburken|
+F|49.42054|9.43035|Friedhof Osterburken|
+F|49.42655|9.55785|Friedhof Oberwittstadt|
+F|49.42818|9.40105|Friedhof Hemsbach|
+F|49.45412|9.59918|Friedhof Schwabhausen|
+F|49.45837|9.47222|Alter Friedhof|
+F|49.45925|9.46440|Friedhof Rosenberg|
+F|49.45989|9.57704|Friedhof Schillingstadt|
+F|49.47268|9.41503||
+F|49.47540|9.50262|Friedhof Hirschlanden|
+F|49.47786|9.53999|Friedhof Berolzheim|
+F|49.48678|9.45149|Friedhof Sindolsheim|
+F|49.48773|9.59728|Friedhof Angeltürn|
+F|49.49200|9.52143|Friedhof Hohenstadt|
+F|49.49880|9.54622|Jüdischer Friedhof Eubigheim|
+M|49.40193|9.50090|Edeka Vogt|Mo-Sa 07:00-20:00
+M|49.42711|9.42117|Penny|Mo-Sa 07:30-21:00; Su,PH off
+M|49.42769|9.41832||
+M|49.42814|9.42151|EDEKA Tischer|Mo-Sa 07:00-20:00; PH,Su off
+M|49.42868|9.42008|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.45582|9.47479|Dorfladen Rosenberg|Mo-Fr 07:00-18:00; Sa 07:00-13:00
+T|49.43090|9.42846||
+T|49.45103|9.42103||
+T|49.47142|9.41167||
+W|49.43058|9.42919||
+W|49.46508|9.42401|Löhleinsbrunnen|
+W|49.47249|9.41481||
+W|49.47272|9.41531||
+W|49.49215|9.52141||

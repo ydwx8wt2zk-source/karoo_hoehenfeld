@@ -1,0 +1,90 @@
+B|52.20965|7.92216||
+B|52.21352|7.88793|Bäckerei Blömker|
+B|52.21908|7.81518|Bäckerei Werning|Mo-Fr 06:00-17:00; Sa 06:00-17:00; Su 07:00-17:00
+B|52.23708|7.96289|Coors|Mo-Fr 06:30-19:00; Sa 07:00-19:00; Su 08:00-12:00; PH off
+B|52.23750|7.96408|Bäckerei Schmidt|Mo-Fr 06:00-19:00; Sa 06:00-18:00; PH off
+B|52.23778|7.82107|Kiepenkerl Bäckerei|Mo-Fr 06:00-18:30; Sa 06:00-15:00; Su 08:00-11:30
+B|52.24280|7.96256|Brinkhege|Mo-Sa 06:30-19:00; Su 07:00-11:00
+B|52.25547|7.99147|Steinofenbäcker|
+B|52.26029|7.99852|Brinkhege|Mo-Sa 06:30-20:00; Su 08:00-11:00
+B|52.26108|7.98632|G. Rahe|Mo-Fr 06:00-18:30; Sa 06:00-13:00; Su 08:00-12:00
+B|52.26619|7.96599|Wellmann|Mo-Sa 05:00-18:00; Su 07:00-17:00
+B|52.27335|7.91431|Bäckerei Remke|
+B|52.27444|7.91373|Backstube Cord|
+B|52.27570|7.91587|Bäckerei Wellmann|Mo-Fr 05:30-18:00; Sa 05:30-13:00; PH off
+B|52.28082|7.94974|Wellmann - Gläserne Backstube|
+B|52.29647|7.99702|Wieking|Mo-Fr 05:30-18:00, Sa 05:30-12:30, Su 08:00-11:30
+B|52.29836|7.98590|Brinkhege Treffpunkt Landwehrviertel|Mo-Sa 07:00-20:00; Su 07:00-12:00
+C|52.21387|7.88601|Samocca|Mo-Fr 06:30-18:00; Sa 06:30-12:30
+C|52.21949|7.81242|Café Elisabeth im Lindenhof|Th-Mo 10:00-17:30
+C|52.21973|7.81255|Eiscafe La Fenice|Tu-Su 10:30-18:00; Mo off
+C|52.21976|7.81205|Konditorei Café Rabbel|Mo-Su 09:00-18:00
+C|52.21980|7.81357|Louise|Th-Su 13:00-18:00; Mo-We off
+C|52.23149|7.87666|Segafredo|
+C|52.23425|7.88269|Coffee Fellows|
+C|52.24273|7.95799|Eis Café La Piazza|Mo-Sa 10:00-21:00; Su 11:00-21:00
+C|52.25214|7.98510||
+C|52.25698|7.95015|Wieking|Mo-Fr 05:30-19:30, Sa 05:30-18:00, Su 08:00-12:00
+C|52.26024|7.84795|Segafredo|
+C|52.26147|7.84796|Segafredo|
+C|52.26305|7.98477|Eiscafé Aida|Mo-Sa 11:00-20:00
+C|52.26644|7.94096|Landcafé Am Goldbach|We-Fr 14:00-18:00, Sa 09:00-18:00, Su 09:00-13:00
+C|52.27329|7.91507|Eiscafe Cristallo|
+C|52.28915|7.98950|Café-Bistro am Rubbenbruchsee|
+F|52.20168|7.97694||
+F|52.20236|7.97649||
+F|52.21304|7.88113|Friedhof Leeden|
+F|52.22005|7.81597|Evangelischer Friedhof|
+F|52.22023|7.81312||
+F|52.23161|7.96907|Friedhof Ohrbeck|
+F|52.23655|7.96503|Alter Friedhof Hasbergen|
+F|52.24069|7.81302|Friedhof Ledde|
+F|52.24323|7.95062|Friedhof am Kirchberg|
+F|52.25796|7.99808|Friedhof Hellern|
+F|52.25908|7.95261||
+F|52.26975|7.98225|Tierfriedhof|
+F|52.27173|7.99838|Heger Friedhof|
+F|52.27374|7.99857|Heger Friedhof|
+F|52.27380|7.91672|Evangelischer Friedhof Lotte|
+F|52.29673|7.95278|Atter Friedhof|
+F|52.29833|7.99714|Eversburger Friedhof|
+M|52.20107|7.94027|Lidl|Mo-Sa 07:00-21:00
+M|52.20350|7.93128|Nahkauf|Mo-Sa 08:00-20:00; Su 09:00-12:00
+M|52.20355|7.90132|Landhandel Kortlüke|
+M|52.20976|7.92201|Combi|Mo-Sa 07:00-21:00; PH off
+M|52.21386|7.88613|Gut Kauf|Mo-Fr 06:30-18:00; Sa 06:30-12:30
+M|52.21959|7.81417|Omis Lädchen|
+M|52.21991|7.81426|Nahkauf Drewel|
+M|52.23725|7.96303|REWE|Mo-Sa 07:00-21:00; Su 09:00-12:00; PH off
+M|52.23760|7.96427|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|52.23778|7.82126|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|52.24226|7.96179|Aldi|Mo-Sa 07:00-20:00
+M|52.24289|7.96231|Edeka|Mo-Sa 07:30-21:00
+M|52.25547|7.99135|SuperBioMarkt|Mo-Fr 08:00-19:00; Sa 08:00-18:00
+M|52.25704|7.95026|Nahkauf Gaste|Mo-Fr 08:00-20:00, Sa 08:00-18:00
+M|52.26012|7.99847|EDEKA Dütmann|Mo-Sa 07:00-20:00
+M|52.26466|7.96127|Brauer Abholmarkt|Mo-Fr 08:00-18:00, Sa 08:00-14:00
+M|52.27217|7.91589|Aldi Nord|Mo-Sa 08:00-20:00
+M|52.27466|7.91348|Edeka Cord|Mo-Sa 08:00-21:00
+M|52.29844|7.98627|Rewe|Mo-Sa 07:00-22:00
+T|52.20162|7.97600||08:00-21:00
+T|52.20331|7.97776||24/7
+T|52.21362|7.88443||Apr-Oct 09:00-20:30; Nov-Mar 09:00-18:00
+T|52.21648|7.81819||
+T|52.21888|7.80942||
+T|52.22042|7.81399||
+T|52.22109|7.81632||
+T|52.22584|7.80732||
+T|52.23012|7.88796|Sanitärgebäude 2|
+T|52.23048|7.88996||
+T|52.23051|7.89224|Sanitärgebäude 1|
+T|52.23101|7.88746|Sanitärgebäude 3|
+T|52.23135|7.87663||
+T|52.23172|7.89129|Sanitärgebäude 4|
+T|52.23230|7.88022||
+T|52.23261|7.87851||24/7
+T|52.26011|7.84776||
+T|52.26169|7.84806||
+T|52.27405|7.99999||
+T|52.28973|7.98937||
+W|52.24315|7.95814||

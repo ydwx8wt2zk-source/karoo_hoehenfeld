@@ -1,0 +1,27 @@
+B|53.60101|7.20658|Bäckerei Grünhoff|
+B|53.60103|7.29150|Lorenz|
+B|53.60204|7.29141|Lüttje Backhörn|Mo-Fr 06:00-19:00; Sa 06:00-17:00; Su 07:00-11:30
+B|53.60310|7.28495|Lorenz Bäcker Victorbur|Mo-Fr 06:00-18:00, Sa 06:00-12:00, Su 07:30-10:30, 14:00-17:00
+B|53.67128|7.35444|Der Backfriese|Mo-Sa 07:00-18:00
+C|53.60049|7.26012|Schlossparkcafé Lütetsburg|Apr 01-Oct 31: Mo-Su 11:00-18:00
+C|53.60309|7.28628|Eiscafe Costa Smeralda|
+C|53.60695|7.39303|Puppen und Bären Cafe|
+C|53.64525|7.23778|Kleemann|
+C|53.64926|7.24435|Lüttje Kaiser - kleinste Waffelstube der Welt|Su-Fr 13:30-17:30; Sa off; PH "only after reservation"
+C|53.67299|7.35590|Zum Alten Hafen|
+F|53.60063|7.20185|Jüdischer Friedhof|
+F|53.60212|7.20192|Parkfriedhof Zingel (Neuer Friedhof)|
+F|53.60229|7.28387||
+F|53.60335|7.27417||
+F|53.60547|7.20011|Friedhof Barenbuscher Weg|
+F|53.60847|7.38600|Friedhof Arle|
+F|53.60929|7.39169||
+F|53.65406|7.38068||
+M|53.60092|7.29185|Combi|Mo-Sa 08:00-21:00
+M|53.60177|7.27373|Lidl|Mo-Sa 07:00-20:00
+M|53.60186|7.28288|EDEKA Center Kruse|Mo-Sa 08:00-21:00
+M|53.60213|7.29148|Aldi|Mo-Sa 07:00-20:00
+M|53.60308|7.28682|Dein Bioladen|Mo-Tu 09:00-13:00,15:00-18:00; We 09:00-14:00; Th-Fr 09:00-13:00,15:00-18:00; Sa 09:00-13:00
+M|53.67130|7.35437|Nordsee-Markt|Mo-Fr 08:15-19:00; Su 08:00-12:00; Sa 08:00-18:00
+T|53.60051|7.26039||
+T|53.68547|7.35915||

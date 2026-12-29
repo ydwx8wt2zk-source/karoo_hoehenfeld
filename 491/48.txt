@@ -1,0 +1,137 @@
+B|49.10107|9.69284|Gräter|Mo-Fr 07:00-18:00; Sa 07:00-13:00; Su 08:00-11:00
+B|49.10149|9.69366|Landbäckerei Tauberschmidt|Mo-Fr 07:00-19:00; Sa 07:00-17:00
+B|49.10592|9.77361|Balkan Bäckerei Fitimi|Mo-Fr 06:00-19:00; Sa,Su 08:00-19:00
+B|49.10938|9.79313|Bäckerei Scholl|Mo-Sa 07:00-21:00
+B|49.11232|9.73504|Bäckerei Brunner|Mo-Fr 07:30-18:00; Sa 07:00-13:00
+B|49.11235|9.73095|Scheu|
+B|49.11283|9.71981|Bäcker|
+B|49.11301|9.73420|Gräter|Mo-Fr 07:30-18:00; Sa 07:30-13:00; Su 08:00-11:00
+B|49.11331|9.73636|Pfisterer & Oettinger|Mo-Fr 07:00-18:30; Sa 07:00-14:00; Su 07:30-10:30
+B|49.11345|9.73460|Nedis Kitchen|Tu-Fr 07:30-18:30; Sa 07:30-17:00
+B|49.11503|9.75077|Kern|Mo-Sa 07:00-18:00
+B|49.11612|9.73504|Bäcker-Bistro Kronmüller|Mo-Fr 06:45-16:00
+B|49.11765|9.73620|Bäckerei Renner|Mo-Sa 06:30-13:00
+B|49.11924|9.75042|Scholl|Mo-Su 20:00-06:00
+B|49.12121|9.73441|Scholl|
+B|49.15344|9.73259|Krimmers Backstub|Tu-Fr 07:00-18:00
+B|49.15487|9.73188|Kern|
+B|49.18884|9.64279|Zum Kirchersbäck|Tu-Sa 06:30-18:30; Mo 06:30-13:00; Su 07:00-18:30
+B|49.18921|9.64288|Hermann Strecker|Mo,We-Fr 07:00-18:30; Tu 07:00-12:00; Sa 07:00-14:00
+C|49.10718|9.73960|Anlagencafé|Th-Sa 18:00-22:00; Su 10:00-18:00
+C|49.10869|9.76372|Café Scholl Hessental|
+C|49.11026|9.69553||
+C|49.11053|9.73432|Ableitner|We-Sa 09:00-18:00; Su,PH 11:00-18:00; Mo,Tu off
+C|49.11093|9.76997|Cafe Sonnenrain|Su-Fr 09:00-17:00
+C|49.11112|9.73330||
+C|49.11171|9.73546|Cafe/Eisdiele Brenta|
+C|49.11172|9.73659|hartmann’s|
+C|49.11192|9.73565|Eiscafé Venezia|
+C|49.11223|9.73494|Buongiorno Italia|
+C|49.11243|9.73518|Café Heimweh|Tu-Sa 09:00-18:00; Su 09:00-17:00
+C|49.11249|9.73497|Eisdiele Simonetti|
+C|49.11251|9.73505|Coffee Time|
+C|49.11254|9.73553|Café Hammel|Mo-Fr 09:00-17:30; Sa 09:00-17:00; Su,PH off
+C|49.11268|9.73202|Bistro Relax|
+C|49.11277|9.73487|VOJO|Mo-Fr 08:00-17:00; Sa 09:00-14:30
+C|49.11284|9.73720|Café am Markt|Mo-Fr 09:00-18:00; Sa,Su 09:00-17:00
+C|49.11297|9.73473|Dolce & Cafe|
+C|49.11297|9.73486|Suite 21 Café|We-Fr 11:00-19:00; Sa 10:00-19:00; PH,Mo-Tu,Su closed
+C|49.11314|9.73609|Tuk Tuk Café|Tu, Th, Fr 09:00-18:00; Sa 09:00-16:00; We 09:00-21:00
+C|49.11323|9.73668|Caffee Auszeit|Mo-Su 08:30-18:30
+C|49.11340|9.73296|Zur Ilge|Mo,We,Th 17:00-22:00, Fr 17:00-02:00, Sa 12:00-02:00, Su 14:00-22:00
+C|49.11394|9.73668|Alte Wache|Mo-Fr 11:30-17:30; PH off
+C|49.11461|9.77655|Cafeteria Melber|Mo-Fr 09:30-13:00, 14:00-18:00; Sa 09:30-13:00
+C|49.11476|9.73496|Samocca|Mo-Fr 09:00-18:00; Sa 09:00-14:00
+C|49.11512|9.73601|Sedran|
+C|49.15399|9.73237|Café Wolf|
+C|49.18629|9.64176|Klaus und Sohn|Mar-Sep: Sa,Su 13:00-18:00
+C|49.18884|9.64273|Zum Kirchersbäck|Su 07:00-18:30; Mo-Sa 06:30-18:30
+C|49.18925|9.64284|Café Mainzer Tor|
+C|49.18957|9.64322|Waldenburger Schatzkästle|Tu-Fr 09:00-12:15,13:15-17:30; Sa 09:00-13:00; Su,Mo off
+C|49.19911|9.79170|D'Schwarz|
+F|49.10101|9.74973|Invalidenfriedhof - Friedhof des Königlich-Württembergischen Ehreninvalidencorps|
+F|49.10214|9.74611||
+F|49.10321|9.74368|Jüdischer Friedhof Steinbach|
+F|49.10425|9.68407|Bergfriedhof|
+F|49.10460|9.76796|Friedhof Hessental|
+F|49.10857|9.69530|Waldfriedhof|
+F|49.11698|9.62724|Friedhof Neunkirchen|
+F|49.11968|9.73821|Nikolaifriedhof|
+F|49.12000|9.73566|Nikolaifriedhof|
+F|49.12552|9.71524||
+F|49.12576|9.75219|Friedhof Weckrieden|
+F|49.12678|9.74466|Schwesternfriedhof|
+F|49.12780|9.65358|Friedhof Gnadental|
+F|49.13325|9.74294|Friedhof Gelbingen|
+F|49.13667|9.64080|Friedhof Sailach|
+F|49.14358|9.76739|Friedhof Eltershofen|
+F|49.14858|9.69224|Friedhof Gailenkirchen|
+F|49.14911|9.61138||
+F|49.15396|9.73341|Friedhof Untermünkheim|
+F|49.16259|9.75633|Friedhof Enslingen|
+F|49.17001|9.78811|Friedhof Geislingen am Kocher|
+F|49.17641|9.71234||
+F|49.17735|9.67401|Friedhof Beltersrot|
+F|49.18425|9.63086|Friedhof Waldenburg|
+F|49.19417|9.68949||
+F|49.19922|9.78964|Friedhof Braunsbach|
+F|49.19950|9.79024||
+M|49.10006|9.73713|nah und gut Greiner|Mo-Fr 07:00-19:00; Sa 07:00-18:00
+M|49.10107|9.69460|Aldi Süd|Mo-Sa 08:00-20:00, PH off
+M|49.10229|9.69561|Denns BioMarkt|Mo-Sa 07:00-20:00
+M|49.10350|9.77169|Gärtnerei Krummrein-Bruder|Mo,Tu,Th,Fr 16:00-18:00; Sa 09:00-12:00
+M|49.10351|9.72552|nah und gut|Mo-Fr 07:30-19:00; Sa 07:30-16:00; Su off
+M|49.10475|9.70238|Kaufland|Mo-Sa 07:00-22:00
+M|49.10647|9.70911|Lidl|Mo-Sa 07:00-21:00
+M|49.10780|9.77147|Kalinka Frischemarkt|Mo-Fr 08:00-19:00; Sa 08:00-16:00
+M|49.10909|9.79520|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.10933|9.76450|Lidl|Mo-Sa 07:00-21:00
+M|49.10968|9.79268|Kaufland|Mo-Sa 07:00-22:00
+M|49.11030|9.71502|SK Shop|24/7
+M|49.11152|9.74030|Aegis Asian Shop|Mo-Sa 10:30-17:30
+M|49.11177|9.73750|Reformhaus Mohring|Mo-Fr 08:30-18:00; Sa 08:00-13:00
+M|49.11260|9.73154|Asia World|Mo-Fr 09:30-18:00; Sa 09:30-14:00
+M|49.11290|9.73278|Asian Grocery|
+M|49.11298|9.71953|nah und gut Greiner|Mo-Fr 07:30-19:00; Sa 07:30-16:00
+M|49.11306|9.73184|BioRitter|Mo-Sa 08:00-20:00
+M|49.11332|9.73201|Edeka Möller|Mo-Sa 08:00-20:00
+M|49.11344|9.73617|Shop 24/7|
+M|49.11447|9.73604|Can Market|
+M|49.11470|9.73493|Rewe|Mo-Sa 07:00-21:00
+M|49.11483|9.73631|Weltladen|Mo-Fr 09:30-18:00; Sa 09:30-14:00; PH off
+M|49.11519|9.73599|Arabische Produkte|
+M|49.11532|9.75157|Feinkost Knausenberger|Mo-Fr 08:00-19:00; Sa 08:00-14:00
+M|49.11920|9.75009|NORMA|Mo-Sa 21:00-07:00
+M|49.12149|9.73450|Rewe|Mo-Sa 07:00-22:00
+M|49.12170|9.72134|Unser Dorfladen|Mo-Sa 07:30-12:30
+M|49.12266|9.73748|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.13543|9.69814|Museumsladen|
+M|49.14688|9.69145|Unser Dorfladen|Tu-Fr 07:30-12:30, 15:00-18:00; Mo, Sa 07:30-12:30
+M|49.15500|9.73185|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.16252|9.64445|SB Markt|
+M|49.16787|9.76023|Hof Engelhardt Ökokiste|
+M|49.18954|9.64270|Beck Metzgerei Feinkost|Mo-Fr 08:00-12:30,14:30-18:30; Sa 08:00-13:00
+M|49.19912|9.79161|D'Schwarz|Mo-Fr 06:30-17:00; Sa 06:30-12:00
+T|49.10986|9.69502||
+T|49.11041|9.73838||
+T|49.11109|9.73538||
+T|49.11207|9.73388||
+T|49.11272|9.73848||Mo-Su,PH 08:00-23:00
+T|49.11278|9.73665|Toilette für alle|Oct 16-Apr 30: Mo-Su,PH 08:00-20:00; May 01-Oct 15: Mo-Su,PH 08:00-23:00
+T|49.11470|9.73501||
+T|49.11560|9.73343||
+T|49.11620|9.73508||
+T|49.12520|9.74114||
+T|49.13208|9.69160||
+T|49.13479|9.69436||
+T|49.13540|9.70003||
+T|49.13577|9.69872||
+T|49.13658|9.69801||
+T|49.16407|9.64609||
+T|49.17482|9.79417||24/7
+T|49.17699|9.79633||24/7
+T|49.18472|9.63909||
+T|49.18985|9.64331||
+T|49.19679|9.79093||
+W|49.11082|9.73546||
+W|49.11284|9.73567||

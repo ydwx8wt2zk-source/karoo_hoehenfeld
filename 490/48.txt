@@ -1,0 +1,48 @@
+B|49.00042|9.76871|Landbäckerei Tauberschmidt|Mo-Fr 06:00-18:00; Sa 06:00-15:00
+B|49.00194|9.76279|Tauberschmidt|
+B|49.01244|9.67654|Bäckerei Kern|Mo-Sa 06:00-19:00
+B|49.02951|9.74893|Bäckerei Sanwald|
+B|49.05519|9.73420|Landbäckerei Tauberschmidt|Mo-Fr 08:00-19:00; Sa 07:00-18:00
+B|49.06921|9.72468|Gräter's Backhaus und Café|
+B|49.06922|9.76499|Bäckerei Gräter|Mo 06:45-13:00; Tu-Fr 06:45-18:00; Su 08:00-11:00; Sa 06:30-12:00
+B|49.07333|9.72565||
+B|49.08313|9.68886|Bäckerei Glück|Mo-Fr 06:30-12:30, 14:00-18:00; Sa 07:00-12:00; Su 08:00-11:00
+B|49.09711|9.68030|Churr|
+B|49.09769|9.71143|Bäckereicafé Scholl|
+C|49.00015|9.77077|Eiscafé Rialto|Mo-Su 10:00-19:00
+C|49.00030|9.76944|Café Intermezzo|Mo,We,Fr 09:00-22:00; Tu,Th 09:00-18:00; Sa 09:00-13:00; Su off
+C|49.00273|9.76894|Mein Lieblingscafé Gaildorf|Tu-Fr 10:30-16:00; Sa 09:00-12:00, 15:00-18:00; Su 12:00-17:00; Mo off
+C|49.00287|9.76845|La Dolce Vita|
+C|49.01396|9.61462|Dorfcafé Klenk|Su 13:30-18:00
+C|49.05741|9.75535|Hofcafé Speck|Fr-Su 14:00-18:00; PH 14:00-18:00
+F|49.00393|9.68229|Friedhof Hausen an der Rot|
+F|49.00443|9.76856|Friedhof Gaildorf|
+F|49.01099|9.66312|Friedhof Oberrot|
+F|49.02721|9.77348|Friedhof Eutendorf|
+F|49.02920|9.74704|Friedhof Ottendorf|
+F|49.03575|9.68620|Frankenberger Friedhof|
+F|49.05887|9.73091|Friedhof Westheim|
+F|49.05975|9.73058||
+F|49.06191|9.65118|Friedhof Sittenhardt|
+F|49.06438|9.60093|Friedhof Hütten|
+F|49.06587|9.70902|Friedhof Rieden|
+F|49.06795|9.77199|Friedhof Michelbach an der Bilz|
+F|49.08383|9.69175|Friedhof Bibersfeld|
+F|49.08524|9.72992|Friedhof Tullau|
+F|49.08711|9.61506|Friedhof Bubenorbis|
+F|49.09762|9.67858||
+M|49.00077|9.76397|Norma|Mo-Sa 07:00-21:00
+M|49.00109|9.75828|Lidl|Mo-Sa 07:00-21:00
+M|49.00299|9.75749|EDEKA Möller|Mo-Sa 07:00-21:00
+M|49.01261|9.67647|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.01358|9.66460|Stengelin|
+M|49.05523|9.73425|Ströbel Markt|Mo-Fr 07:00-20:00; Sa 07:00-20:00
+M|49.07328|9.76034|Penny|Mo-Sa 07:30-20:30; PH off
+M|49.07341|9.72590|Netto Marken-Discount|Mo-Sa 07:00-22:00; PH off
+M|49.08461|9.69680|Hofladen Schieber|
+T|49.06532|9.70656||
+T|49.09082|9.77611||
+T|49.09691|9.76728||06:00-20:00
+T|49.09988|9.75082||
+W|49.00996|9.75877||
+W|49.08363|9.78567||

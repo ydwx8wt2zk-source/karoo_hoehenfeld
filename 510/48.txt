@@ -1,0 +1,42 @@
+B|51.04832|9.66399|Bäckerei Inacker|
+B|51.06423|9.62157|Pappert|Mo-Sa 07:00-20:00; Su 07:00-12:00; PH off
+B|51.06837|9.61373|Schneidemühle|Mo-Sa 07:30-20:00
+C|51.00102|9.71554|ZUMBIS|
+C|51.08367|9.63660|Café Mühlengrund|Sa,Su 13:00+; "und nach Absprache"
+F|51.00410|9.68748|Friedhof Braach|
+F|51.00504|9.73504|Jüdischer Friedhof Rotenburg|
+F|51.01159|9.64652|Friedhof Sterkelshausen|
+F|51.01697|9.66462|Jüdischer Friedhof Baumbach|
+F|51.01738|9.77478|Friedhof Schwarzenhasel|
+F|51.02227|9.63442|Friedhof Oberellenbach|
+F|51.02274|9.66417|Friedhof Baumbach|
+F|51.03048|9.69853|Friedhof Hergershausen|
+F|51.03581|9.76255|Friedhof Erkshausen|
+F|51.04145|9.65284|Friedhof Niederellenbach|
+F|51.04583|9.62358|Friedhof Konnefeld|
+F|51.04769|9.67079|Friedhof Heinebach|
+F|51.05220|9.76234|Friedhof Seifertshausen|
+F|51.05642|9.70447|Friedhof Niedergude|
+F|51.06092|9.60556|Friedhof Neumorschen|
+F|51.06911|9.62035|Friedhof Altmorschen|
+F|51.06922|9.77477|Friedhof Dankerode|
+F|51.07067|9.71105|Friedhof Obergude|
+F|51.08416|9.74584|Friedhof Herlefeld|
+F|51.08612|9.69896|Friedhof Metzebach|
+F|51.08621|9.63462|Friedhof Eubach|
+F|51.09224|9.72176|Friedhof Nausis|
+F|51.09316|9.78478|Friedhof Stolzhausen|
+F|51.09534|9.70827|Friedhof Landefeld|
+M|51.00254|9.72828|Rewe|
+M|51.02446|9.66825|EDEKA|Mo-Fr 07:00-18:00, Sa 07:00-13:00
+M|51.02518|9.63715|Dorfladen|
+M|51.04970|9.65976|EDEKA|Mo-Sa 07:00-20:00
+M|51.06433|9.62182|Edeka|Mo-Sa 07:30-20:00
+M|51.08437|9.74405|Edeka|Tu 13:00-17:00; Sa 08:00-12:00
+T|51.00138|9.78594||
+T|51.00649|9.74595||24/7
+T|51.00766|9.72731||
+T|51.03508|9.73983||
+T|51.05116|9.67175||
+W|51.00040|9.72116||
+W|51.06082|9.60480||

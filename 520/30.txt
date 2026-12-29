@@ -1,0 +1,121 @@
+B|52.00505|6.03595|Bakker Hilvers|Mo-Fr 07:30-17:30; Sa 07:30-16:00
+B|52.01327|6.13614||Tu-Fr 08:30-17:30; Sa 07:00-16:30
+B|52.01359|6.13717|Bertram & Brood|Mo-Sa 09:00-17:00
+B|52.03228|6.09204|Brood en banket Samberg|
+B|52.04810|6.10263|Bakkerij Koers|Mo-Fr 08:30-17:30; Sa 08:00-16:00
+B|52.05007|6.10079|Hilvers|Mo-Fr 08:00-18:00; Sa 08:00-17:00
+B|52.05250|6.09849|Het Goede|We-Sa 08:00-16:00
+B|52.08678|6.15641|Banketbakkerij Jolink|
+B|52.08709|6.15645|Bakkerij de Winkel|
+B|52.08745|6.15582|Bakkerij De Winkel|Mo-Th 07:30-15:00; Fr-Sa 07:30-17:00; Su 08:30-12:30
+B|52.08795|6.15331|Jan en Willy Teeselink|Mo-Th 08:30-17:30; Fr 08:30-18:00; Sa 08:00-16:00
+C|52.00523|6.03578|IJsclusief|
+C|52.00568|6.03323|Café partycentrum Ons Huis|
+C|52.00570|6.03450|Hansi's Grill|
+C|52.01307|6.13628|Sonja's Zoon|
+C|52.01347|6.13563|Hans|
+C|52.01358|6.13708|IJssalon Hendrick|Mo-Fr 12:00-21:00; Sa-Su 11:00-21:00; Oct-Feb off
+C|52.01426|6.13714|'T Gilde Café|
+C|52.01488|6.13424|Koffiebar Granos|Tu-Fr 09:00-17:00; Sa-Su 09:30-17:00
+C|52.01507|6.13490|Cafe Lalique|Tu-Su 11:00-17:00
+C|52.01578|6.02494|Brasserie Veluwezoom|Tu-Su 10:00-17:00
+C|52.01991|6.07109|Oranjerie Middachten|Su-Fr 10:30-16:30
+C|52.03226|6.09191|Brood en banket Samberg|
+C|52.04218|6.10529|De Oranjerie Dieren|We-Su 10:00-18:00
+C|52.04437|6.10706|IJs-sol|
+C|52.05032|6.10006|Udine|
+C|52.05126|6.10049|Lekker Eten & Drinken|
+C|52.05374|6.16337|Rustpunt Boerderijwinkel Fruitbedrijf Horstink|
+C|52.06373|6.18657|Big Bread|Tu-Th 12:00-20:45; Fr,Sa 12:00-21:00; Su 12:00-20:45
+C|52.07025|6.07917|Priesnitzhoeve|
+C|52.07445|6.11032|Rustpunt De Kievit|
+C|52.07510|6.17488|Het Keukengemaal|
+C|52.07543|6.18090|Chocolade & Meer..|We-Fr 11:00-17:00; Oct 01-easter Sa-Su 11:00-17:00
+C|52.08278|6.17112|Eethuis De Veerstoep|
+C|52.08681|6.15611|IJsschuur Jolink|13:00-18:00
+C|52.08780|6.15217|Dorpslokaal Concordia|
+C|52.09019|6.15475|'t Centrum|Tu-Th 16:00-21:00; Fr-Su 12:00-21:00
+C|52.09079|6.08952|Theehuus Kanaalzicht|We-Su 10:30-17:00
+C|52.09676|6.15261|Eetcafé 't Zwientje|
+C|52.09767|6.13087|De Vroolijke Frans|Tu-Su 11:00-24:00
+F|52.00571|6.19941|Oude Begraafplaats|
+F|52.00609|6.16300||
+F|52.00628|6.19903|Nieuwe Begraafplaats|
+F|52.00787|6.00657||
+F|52.00793|6.00470||
+F|52.00794|6.00333||
+F|52.00804|6.00408||
+F|52.00825|6.00619||
+F|52.00852|6.00914||
+F|52.00858|6.00779||
+F|52.00862|6.00383||
+F|52.00868|6.00278||
+F|52.00885|6.03519|N.H. begraafplaats De Pinkel|
+F|52.00911|6.01047||
+F|52.00931|6.00722||
+F|52.00932|6.00613||
+F|52.00942|6.00464||
+F|52.00970|6.00535||
+F|52.00974|6.00878||
+F|52.00979|6.00372||
+F|52.00981|6.00676||
+F|52.00984|6.00724|Heiderust|
+F|52.00992|6.00602||
+F|52.01019|6.00346||
+F|52.01030|6.00833||
+F|52.01062|6.00480||
+F|52.01068|6.00700||
+F|52.01074|6.00587||
+F|52.01295|6.14258||
+F|52.01531|6.13973|Algemene Begraafplaats|
+F|52.01795|6.06244|Begraafplaats Rooms Katholieke kerk De Steeg|
+F|52.02267|6.18091||
+F|52.03057|6.07888|Begraafplaats Ellecom|
+F|52.04388|6.12389||
+F|52.04726|6.09201|Joodse Begraafplaats|
+F|52.04762|6.09678|Algemene Begraafplaats Dieren|
+F|52.04888|6.09615|Algemene Begraafplaats Dieren|
+F|52.04940|6.09560|Rooms Katholieke Begraafplaats Dieren|
+F|52.05790|6.11451||
+F|52.06018|6.09742|Imboslaan|
+F|52.06431|6.18450|CWGC Plot - Steenderen General Cemetery|
+F|52.06475|6.18400||
+F|52.06508|6.18805||
+F|52.07719|6.18093|Joodse Begraafplaats Bronkhorst|
+F|52.08681|6.14993||
+F|52.09613|6.06188|Monuta Begraafplaats|
+F|52.09843|6.15093||
+M|52.00210|6.03014|DekaMarkt|Mo-Sa 08:00-20:00; Su 12:00-18:00
+M|52.00318|6.12617|DekaMarkt|
+M|52.00470|6.03587|Albert Heijn|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00; Su 12:00-18:00
+M|52.00606|6.14655|ALDI Doesburg|Mo-Sa 08:00-20:00; Su 10:00-18:00
+M|52.00631|6.14631|Nisali|
+M|52.00988|6.05142|Supermarkt|
+M|52.01317|6.13590|Albert Heijn|Mo-Sa 08:00-20:00
+M|52.01423|6.13463|Staarink Warenhuis|Mo 13:00-18:00; Tu-Th 09:00-18:00; Fr 09:00-20:00; Sa 09:00-17:00
+M|52.03150|6.16146|Recra IJsselstrand|
+M|52.04858|6.10141|ALDI|Mo-Sa 08:00-20:00; Su 10:00-18:00
+M|52.04992|6.10124|Ekoplaza|Mo-Sa 08:30-19:00
+M|52.05042|6.10195|Albert Heijn|Mo-Sa 08:00-22:00; Su 09:00-20:00
+M|52.05070|6.10101|Natuurwinkel De Veluwe|Mo 13:00-17:30; Tu-Fr 09:30-17:30; Sa 09:30-17:00
+M|52.05137|6.09949|Jumbo Dieren Diderna|Mo-Sa 08:00-20:00; Su 12:00-19:00
+M|52.05149|6.10036|Lidl|Mo-Sa 08:00-21:00; Su 12:00-19:00
+M|52.06210|6.18806|PLUS|
+M|52.06337|6.09119|SPAR|Mo-Sa 07:30-20:00; Su 12:00-18:00
+M|52.08815|6.15604|DekaMarkt|Mo-Sa 08:00-20:00; Su 09:00-20:00
+M|52.08822|6.15442|Jumbo|Mo-Sa 08:00-20:00, Su 21:00-19:00
+M|52.09141|6.03394|ParkShop|Fr 08:00-19:00; Tu-Th,Sa,Su 08:00-17:00; Mo 08:00-18:00
+M|52.09387|6.15230|Kuster Energy|Mo-Fr 07:00-20:00; Sa 08:00-20:00; Su 10:00-18:00
+T|52.00101|6.04386||
+T|52.00285|6.04650||
+T|52.01006|6.03142||
+T|52.01714|6.13107||
+T|52.04482|6.10310||24/7
+W|52.00639|6.02228||
+W|52.01004|6.03125||
+W|52.01427|6.13480||
+W|52.02950|6.02195||
+W|52.03662|6.08943||
+W|52.04471|6.10214||
+W|52.04577|6.09796||
+W|52.05637|6.08364||

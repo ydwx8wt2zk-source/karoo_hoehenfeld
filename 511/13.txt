@@ -1,0 +1,176 @@
+B|51.10538|2.65036|Tyteca|Mo,Th-Su 06:30-18:30; Tu 06:30-14:00
+B|51.10649|2.64863|Dirk & Pascale|
+B|51.10677|2.64838|Helvetia|
+B|51.10742|2.61424|Kapelhof|Mo,Tu,Fr,Sa 07:00-18:30; Su,PH 07:00-16:00; We,Th off
+B|51.10960|2.76038|‘t Bakkerijtje|Th-Tu 06:30-18:00
+B|51.10981|2.61243|De Strooper|
+B|51.11326|2.61549|Danny en Martine|
+B|51.11610|2.68325|Vandamme|
+B|51.11656|2.63752|Du Littoral|
+B|51.11657|2.63848|Laurent & Cécile|
+B|51.11713|2.68117|Gheysen|
+B|51.11735|2.63665|Leterme|We-Sa 07:00-18:00; Su 07:00-16:45
+B|51.11814|2.62676|Diema's|We-Su,PH 07:00-18:30
+B|51.12128|2.63654|Diema's Boerenbrood|
+B|51.12153|2.63592|Charlotte|
+B|51.12824|2.75016|Bakkerij Dhondt Nancy|
+B|51.12874|2.76215||
+B|51.13092|2.67230|Espero|
+B|51.13175|2.67229|De Zoete Zonde|
+B|51.13257|2.67257|Diema's|We-Su,PH 07:00-18:30
+B|51.13338|2.75452|Bakkerij Snauwaert|
+B|51.13358|2.75418|Madies boerenbrood|
+B|51.14560|2.70990||
+B|51.14855|2.71670|Bakker Albert|
+B|51.14957|2.71903|Diemas|
+B|51.14994|2.71995|De Franse Bakker|
+B|51.15011|2.72082|Madies Boerenbrood|
+B|51.15917|2.76505|Daenen|
+B|51.17078|2.77617|Wim|
+B|51.17125|2.78861||
+B|51.17127|2.77552|'t Bretoentje Krokant|Mo-Tu 09:00-20:00; Fr-Su 09:00-20:00
+B|51.17153|2.77828|De Tennis|
+C|51.10585|2.64990|Ukk's Koffie & Krant|
+C|51.10771|2.64910|Tennisclub Koksijde|
+C|51.10791|2.65018|Hoge Blekkerbad|
+C|51.10856|2.76244|Dorpspompe|Fr-We 10:30-21:00
+C|51.10945|2.61277|Dantes|
+C|51.11030|2.63112|De Gasterie|Mo-Su 14:00-17:30
+C|51.11040|2.61180|New Melinda|
+C|51.11102|2.61171|Boïte|
+C|51.11136|2.61031|F'lo Bar|
+C|51.11137|2.61057|Australian Homemade|
+C|51.11157|2.61087|Bellagio|
+C|51.11162|2.61102|Bière sur Mer|Tu off
+C|51.11171|2.61129|La Pequeña|
+C|51.11179|2.61142|'t Zwart schaap|
+C|51.11206|2.61214|Taverne Europe|
+C|51.11499|2.63799|cafein|
+C|51.11621|2.68840|Sporthal Hazebeek|
+C|51.11628|2.63784|La Terasse|
+C|51.11659|2.63796|Bistro Nova|
+C|51.11758|2.63600|Le Parasol|
+C|51.11797|2.63536|Rosa|
+C|51.11906|2.63521|Australian|
+C|51.11922|2.63385|Kantine|
+C|51.11934|2.63486|St. Catherine|
+C|51.11995|2.63443|Santos Palace|
+C|51.12024|2.63250|Milot|
+C|51.12057|2.63475|Koxydelice Jacques|
+C|51.12076|2.63389|Gelato di franco|
+C|51.12133|2.63530|Dali|
+C|51.12150|2.63583|Al Parma|
+C|51.12197|2.63711|Le Malouin|
+C|51.12203|2.63731|'t Wit Zand|
+C|51.12210|2.63749|Bruno's Bistro|
+C|51.12267|2.63899|Aloha|
+C|51.12303|2.64002|Kings Farm|
+C|51.12420|2.71157|De Zeeberm|
+C|51.12980|2.75180|In de Luwte|
+C|51.13092|2.75228|Cornet de la Mer|
+C|51.13183|2.66822|Shorebreak|
+C|51.13206|2.75469|Fredt|Mo-Fr 08:00-17:30; Sa 08:00-14:00; Su off
+C|51.13209|2.75136|Cappuchino|
+C|51.13210|2.67209|Amadeus|
+C|51.13225|2.67019|Roos|
+C|51.13249|2.67081|Mile's|
+C|51.13258|2.67110|Rubens|
+C|51.13269|2.67172|'t Zand|
+C|51.13288|2.67205|'t Zoet Genot|
+C|51.13288|2.75658|Oma's ijs|
+C|51.13316|2.67307|De Barkentijn|
+C|51.13327|2.67340|De Klipper|
+C|51.13332|2.75181|De Blauwe Vogel|Mo,Tu,Fr,Sa,Su 09:00-18:00
+C|51.13334|2.67518|'t Goed Gevoel|
+C|51.13344|2.67389|De Verbeelding|
+C|51.13351|2.67409|Da Noi|
+C|51.13356|2.67437|'t Zoet genot|
+C|51.13388|2.67541|'t Genieterken|
+C|51.13926|2.70853|Brasserie Beaufort|
+C|51.14169|2.69710|Windekind|
+C|51.14392|2.70435|Ricardo|
+C|51.14635|2.71250|Bar Guidon|Mo-Su 10:00-18:00; Tu-We off
+C|51.14637|2.71259||
+C|51.14803|2.71372|Paulina|
+C|51.14803|2.71566|Au Blason|
+C|51.14889|2.71750|St. Catherine|Tu-Su 11:30-20:30
+C|51.15084|2.72045|Tearoom Nelson|Sep-Jun 11:00-19:00; Jul-Aug 11:00-20:30; We off
+C|51.15107|2.72193|Tortu|
+C|51.16588|2.77272|'t Vervolg|Th-Mo 10:00-19:00
+C|51.17084|2.77452|Cocorico|
+C|51.17153|2.77778|La Terrazza|
+C|51.17207|2.77771|Bar du Soleil|
+C|51.17587|2.79407|Kroko|
+F|51.10058|2.70012|Begraafplaats Wulpen|
+F|51.10077|2.70067|Wulpen Churchyard|
+F|51.10249|2.65469|Begraafplaats Koksijde-Dorp|
+F|51.10272|2.65399|Carré militaire français de Coxyde|
+F|51.10512|2.64202|Coxyde Military Cemetery|
+F|51.10942|2.76296||
+F|51.11401|2.76407|Belgische militaire begraafplaats van Ramskapelle|
+F|51.12136|2.69613|Begraafplaats Oostduinkerke|
+F|51.12191|2.69665|Oostduinkerke Communal Cemetery, Commonwealth Plot|
+F|51.12846|2.76783|Ramscapelle Road Military Cemetery|
+F|51.12874|2.79109|St. Joris Communal Cemetery|
+F|51.12883|2.79140||
+F|51.12917|2.76440|Nieuwpoort Communal Cemetery, Commonwealth Plots|
+F|51.12948|2.76449|Begraafplaats Nieuwpoort|
+F|51.14914|2.75764|Begraafplaats Lombardsijde|
+F|51.14928|2.75797|Lombardsijde Churchyard|
+F|51.15770|2.77327|Westende Communal Cemetery|
+F|51.15772|2.77325||
+F|51.15803|2.77323|Begraafplaats Westende|
+M|51.10333|2.64446|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00; Su off; PH off
+M|51.10373|2.64518|ALDI|Mo-Sa 08:15-21:00
+M|51.10592|2.64776|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|51.10974|2.61164|Spar|Mo-Sa 09:00-19:00; Su 08:00-13:00
+M|51.11324|2.61539|The Sea Shop|
+M|51.11796|2.68115|Spar|
+M|51.11843|2.63547|De Block|
+M|51.11880|2.63250|Proxy Delhaize|
+M|51.11998|2.63511|Spar|Mo-Su 07:30-19:00
+M|51.12145|2.67915|Carrefour Express|
+M|51.13195|2.67155|Proxy Delhaize Oostduinkerke|PH,Mo-Su 07:00-21:00
+M|51.13219|2.71128|Sunparks Shop|
+M|51.13308|2.75143|Spar|Mo-Su,PH 07:00-19:00
+M|51.13724|2.73948|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|51.13792|2.73846|Aldi|Mo-Sa 08:30-19:00
+M|51.14485|2.75672|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|51.14837|2.71639|Carrefour|Mo-Su 09:00-19:00; Sep-Jun Tu off
+M|51.14998|2.72004|Proxy Delhaize|Mo-Su,PH 08:00-19:30
+M|51.17004|2.77519|Junior's Day and Nicht Grocery|
+M|51.17081|2.77665|AD Delhaize|Mo-Sa 08:30-18:30; Su 08:00-13:00
+T|51.10079|2.69933||summer
+T|51.11165|2.61054||
+T|51.11397|2.63682||
+T|51.11460|2.61833||
+T|51.11835|2.62721||24/7
+T|51.12082|2.63303||
+T|51.12933|2.65680||
+T|51.12934|2.71697||
+T|51.13231|2.67284||24/7
+T|51.13262|2.75130||
+T|51.13279|2.67021||
+T|51.13421|2.74080||
+T|51.14019|2.74606||
+T|51.14212|2.69864||
+T|51.14959|2.72711||
+T|51.14963|2.75754||
+T|51.14979|2.72381||
+T|51.15048|2.72021||
+T|51.16901|2.77285||
+T|51.17134|2.77509|Meeuwenlaan Westende-Bad|
+T|51.17482|2.79219||
+T|51.17804|2.79173||
+W|51.10332|2.65363||
+W|51.10535|2.69948||
+W|51.10974|2.65778||
+W|51.11076|2.61162||
+W|51.11556|2.68791||
+W|51.12089|2.66017||
+W|51.12930|2.65653||
+W|51.13252|2.73865||
+W|51.13540|2.70497||
+W|51.13636|2.68195||
+W|51.14657|2.73265||
+W|51.17653|2.79345||

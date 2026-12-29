@@ -1,0 +1,105 @@
+B|51.72928|5.88177|Bakkerij Loeffen|Mo 08:00-14:30; Th-Fr 08:00-17:30; Sa 08:00-16:00
+B|51.72940|5.88001|'t Kraayennest|Mo-Fr 08:00-17:30; Sa 08:00-17:00; Su 08:30-11:00
+B|51.77741|5.93305|Bakker Bart|
+B|51.77860|5.93289|Hans De Echte Bakker|
+B|51.78189|5.85326|Bakker Bart|Mo 09:30-17:30; Tu-Th 08:30-18:00; Fr 08:30-19:00; Sa 08:00-17:00
+B|51.78227|5.85370|De Echte Bakker|
+B|51.78261|5.85271|Bakkerij 't Kraayennest|Mo-Fr 08:00-18:00; Sa 08:00-17:00
+C|51.70107|5.96952|XIEje|Mo-Su 10:00-16:30
+C|51.70189|5.98514|Café De Pub|
+C|51.70221|5.98498|Heldro IJsbedrijf|
+C|51.70847|5.81302|Uutbloashuuske Landgoed het Barendonk|
+C|51.71273|5.91651|Bezoekerscentrum Sint Agatha|May-Oct: We-Su 13:00-17:00; Sa off
+C|51.71735|5.95098|Theehuisje Milsbeek|Th,Sa-Su 12:00-20:00; Fr 12:00-22:00
+C|51.71752|5.85661|Cafetaria De Hei|
+C|51.72863|5.88227|Café de Posthoorn|We-Su 14:00-22:00
+C|51.72900|5.87957|'t HeereHuys|Mo-Th 09:30-18:00; Fr 09:30-00:00; Sa 09:30-18:00
+C|51.72912|5.87899|Lunchroom De Dom|Tu-Sa 09:30-17:00; Su 10:30-17:00
+C|51.72972|5.88240|Café Tapperij Kansas|Mo-We 20:00-01:00; Th off; Fr-Sa 20:00-03:00; Su 16:00-22:00; Jul-Aug Mo off
+C|51.73664|5.91984|IJssalon Clevers|Mar-Sep Mo-Su 10:00-22:00
+C|51.74209|5.85785|Bistro Het Boothuys|Tu-Su 11:30-21:00
+C|51.74825|5.95562|Merlijn|
+C|51.75305|5.87071|Theetuin Bij ons|Fr, Sa 12:00-18:00; Su 11:00-17:00
+C|51.76771|5.87338|'t Hoekje|Mo-Su 11:00-21:00
+C|51.77408|5.96935|de Horst|
+C|51.77494|5.97023|De Billiard|
+C|51.77655|5.93272||
+C|51.77840|5.93183|IJssalon Passione|Tu-Su 12:00-20:00
+C|51.78163|5.85269|Petit Malden|Mo-Fr 09:00-18:00; Sa 09:00-17:00
+C|51.78399|5.93444|Eetcafe de Oude Molen|
+C|51.79588|5.93133|Het Balkon van Groesbeek|Su 10:00-14:00
+C|51.79977|5.94745|IJsboerderij Foxhill|Sa-Su 11:00-18:00; Fr 13:00-18:00
+F|51.70175|5.98230||
+F|51.70280|5.96858||
+F|51.70913|5.96898||
+F|51.71321|5.91375||
+F|51.71582|5.87476|Joodse Begraafplaats|
+F|51.71589|5.87502|Algemene Begraafplaats|
+F|51.71664|5.87480||
+F|51.71879|5.85737||
+F|51.72188|5.88485|Begraafplaats Kouwenberg|
+F|51.72396|5.91646||
+F|51.72602|5.95030||
+F|51.72605|5.82703||
+F|51.72607|5.94976|Milsbeek War Cemetery|
+F|51.74470|5.87487||
+F|51.74924|5.83337||
+F|51.75049|5.88120||
+F|51.75089|5.87081||
+F|51.75355|5.88629|Rooms-Katholieke Begraafplaats|
+F|51.75408|5.88552|Mook War Cemetery|
+F|51.75827|5.94171|RK Begraafplaats Antonius van Padua|
+F|51.76371|5.84577||
+F|51.76534|5.87448|Begraafplaats parochie Molenhoek|
+F|51.76914|5.89531|Natuurbegraafplaats Landgoed Mookerheide|
+F|51.77208|5.83871|Dierenbegraafplaats 't Jagtveld|Mo-Su sunrise-sunset
+F|51.77465|5.97246||
+F|51.77631|5.93401|Begraafplaats Rooms Katholieke kerk Groesbeek|
+F|51.77860|5.93136|Kerkhof Hervormde Kerk Groesbeek|
+F|51.77884|5.93745|Kloosterbegraafplaats Mariëndaal|
+F|51.78099|5.92291||
+F|51.78163|5.85069|Begraafplaats H. Antonius Abt Malden|
+F|51.78249|5.86947|Algemene Begraafplaats Malden|
+F|51.78259|5.86960||
+F|51.79820|5.93214|Groesbeek Canadian War Cemetery|
+M|51.72192|5.88842|Albert Heijn Jan Linders|Mo-Su 08:00-21:00
+M|51.72348|5.94939|SPAR Willemsen|Mo-Fr 08:00-19:00; Sa 08:00-18:00; Su 09:00-13:00
+M|51.72462|5.83178|Buurtmarkt Beers|
+M|51.72862|5.87961|Tan Food Company|
+M|51.72944|5.87350|Albert Heijn|Mo-Sa 08:00-22:00; Su,PH 09:00-21:00
+M|51.72973|5.88015|PLUS|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00; Su 11:00-17:00
+M|51.73065|5.87836|ALDI|Mo-Sa 08:00-20:00, Su 09:00-18:00
+M|51.73135|5.86023|Shell|Mo-Fr 06:00-23:00; Sa 07:30-23:00; Su 08:00-23:00
+M|51.73691|5.87359|Lidl|Mo-Fr 08:00-21:00; Sa 08:00-20:00; Su 10:00-18:00
+M|51.73715|5.87445|Sahin Market|
+M|51.74156|5.85916|Jumbo|Mo-Su 08:00-21:00
+M|51.75045|5.88340|Jumbo|Mo-Sa 08:00-20:00; Su 10:00-19:00
+M|51.75105|5.88478|PLUS|Mo-Sa 08:00-20:00; Su 10:00-19:00
+M|51.75889|5.94340|Buurtmarkt Breedeweg|
+M|51.76734|5.87305|SPAR|Mo-Su 07:30-20:00
+M|51.76977|5.93431|T-Energy Groesbeek|Mo-Fr 07:00-20:00; Sa 08:00-20:00; Su 09:00-20:00
+M|51.77017|5.93313|Lidl|Mo-Sa 08:00-21:00; Su 10:00-18:00
+M|51.77115|5.94457|PLUS|
+M|51.77299|5.93383|Jumbo|
+M|51.77726|5.93511|ALDI|Mo-Sa 08:00-20:00; Su 10:00-17:00
+M|51.77743|5.93519|Albert Heijn Jan Linders|Mo-Sa 08:00-21:00; Su 09:00-20:00
+M|51.78211|5.85375|Albert Heijn|Mo-Sa 08:00-21:00; Su 10:00-18:00
+M|51.78218|5.85337|PLUS|Mo-Sa 08:00-21:00; Su 10:00-18:00
+T|51.72716|5.87416||
+T|51.74042|5.80446||
+T|51.74804|5.84844||
+T|51.78006|5.91840||Mo-Su 00:00-24:00
+T|51.78496|5.91758||
+W|51.70136|5.96925||
+W|51.71784|5.85721||
+W|51.72221|5.95074||
+W|51.72716|5.87414||
+W|51.72861|5.88327||
+W|51.73513|5.87276||
+W|51.73830|5.91945||
+W|51.75887|5.94262||
+W|51.76422|5.90761||
+W|51.76816|5.87352||
+W|51.78011|5.91839||
+W|51.78294|5.88731||
+W|51.79035|5.85996||

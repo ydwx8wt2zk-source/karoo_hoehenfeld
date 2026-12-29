@@ -1,0 +1,73 @@
+B|52.20827|9.54977|Lorey|
+B|52.20839|9.55195|Schlombs|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su,PH off
+B|52.20863|9.55491|Gutes von Gestern|Tu-Th 10:00-16:00; Fr 10:00-14:00; Su 10:00-13:00; Mo,PH off
+B|52.20930|9.55502|Calenberger Backstube mit Café-Bereich|Mo-Fr 07:00-18:00; Sa 07:00-17:00; Su 08:00-17:00
+B|52.20940|9.54007|Bäckerei Schlombs|
+B|52.21266|9.56847|Bäckerei am Deister|
+B|52.21615|9.54450|Calenberger Backstube|Mo-Sa 06:30-19:00; Su 08:00-11:00
+B|52.23701|9.42271|Café & Backstube am Deister|
+B|52.27246|9.56828|Schäfer's|Mo-Sa 06:55-21:00; Su 08:00-11:00
+B|52.27291|9.56958|Hünerberg|Mo-Fr 06:15-18:00; Sa 06:00-13:00; PH off
+B|52.27304|9.57310|Bernhardt|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-11:00
+B|52.28154|9.57551|Hünerberg|
+B|52.28396|9.51440|Hünerberg, Filiale Egestorf|Mo-Fr 06:00-18:00; Sa 06:00-12:30
+B|52.28711|9.50855|Backerei Hünerberg|
+B|52.28953|9.50145|Backerei Hünerberg|
+B|52.29068|9.49172|Der kleine Bäcker|
+C|52.20838|9.55518|A Modo Mio|Mo-Sa 10:00-14:30,16:30-22:00
+C|52.20858|9.55380|da Nonna Enza|Tu-Sa 10:00-18:00; Mo,Su,PH off
+C|52.20863|9.55402|Eiscafé Martino|Mo-Su 09:00-19:00
+C|52.20933|9.55681|Eiscafe Venezia|
+C|52.21152|9.55800|Key Largo|Tu-Fr 09:30-18:00; Su 09:30-13:00
+C|52.21260|9.56849|Cafe am Deister|
+C|52.21796|9.46097|Hofcafe Volker|Fr,Sa 14:00-18:00; Su 12:00-18:00
+C|52.23597|9.40977|Museumscafé|May-Oct Su 14:00-18:00;Nov Su [1] 14:00-18:00
+C|52.27175|9.56778|Eis & Fantasy|
+C|52.27240|9.56839|Ladage's Bistro|Mo-Sa 06:55-19:00; Su 08:00-11:00; PH off
+C|52.27327|9.56983|Deister-Café Woller|Mo,Tu 14:00-18:00; We-Sa 12:00-18:00; Su 13:00-18:00
+C|52.28041|9.51575|WÜNSCH DIR WAS|We-Fr 09:00-18:00; Sa 09:00-13:00; Su 10:00-17:00; Tu 09:00-13:00
+C|52.28629|9.57182|Kaffeediele Degersen|Sa 14:00-18:00, Su 09:00-18:00; Dec Mo[3]-Jan Fr[4] Off
+F|52.20157|9.46810|Friedhof der jüdischen Gemeinde Bad Münder|
+F|52.20241|9.59611|Friedhof Alvesrode|
+F|52.20634|9.54169|Neuer Friedhof|
+F|52.20953|9.56094|Neuer Jüdischer Friedhof|
+F|52.21083|9.56000|Alter Friedhof|
+F|52.21440|9.45516||
+F|52.22234|9.57384|Waldfriedhof Sophienhöhe|
+F|52.22954|9.42339||
+F|52.24511|9.40425|Jüdischer Friedhof Eimbeckhausen|
+F|52.25823|9.45024||
+F|52.26315|9.43748|Waldfriedhof der Hannoverschen Kinderheilanstalt|
+F|52.26740|9.53086|Waldfriedhof Wennigser Mark e.V.|
+F|52.27257|9.57644|Wennigser Friedhof|
+F|52.28836|9.49933|Friedhof Egestorf|
+F|52.29674|9.56155||
+F|52.29713|9.46073|Alter jüdischer Friedhof Barsinghausen|
+M|52.20764|9.54744|PENNY|Mo-Sa 07:00-22:00
+M|52.20836|9.55092|Diyar Market|
+M|52.20901|9.55564|Nachbarschaftsladen Doppelpunkt|Tu 10:00-15:00; We,Fr 10:00-12:00; Th 10:00-17:00
+M|52.21180|9.55386|Dorf Markt|
+M|52.21256|9.56916|Edeka E-Center|Mo-Sa 07:00-21:00
+M|52.21274|9.57068|Aldi|Mo-Fr 07:00-20:00; Dec 24 07:00-14:00; Dec 31 07:00-14:00; PH off
+M|52.21566|9.55107|Lidl|Mo-Sa 07:00-21:00; PH off
+M|52.21630|9.54440|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.23709|9.42271|EDEKA|
+M|52.27246|9.56792|EDEKA Ladage|Mo-Sa 06:55-21:00
+M|52.27340|9.57300|Naturkost an der Sonnenuhr|Mo-Fr 08:00-18:00; Sa 08:00-13:00
+M|52.28065|9.57398|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|52.28143|9.57557|REWE|Mo-Sa 07:00-22:00; Su,PH off
+M|52.28191|9.57502|ALDI Nord|Mo-Sa 07:00-20:00; PH off
+M|52.28846|9.50426|EDEKA|Mo-Sa 07:00-21:00
+M|52.29031|9.50938|Aldi|Mo-Sa 07:00-20:00
+M|52.29116|9.51933|BioDirekt Nietmann|
+T|52.21012|9.55450||Mo-Sa 11:00-21:00; Su 16:00-21:00
+T|52.21470|9.55610||Mo-Fr 05:00-21:00; Sa 07:00-21:00; Su 09:00-20:00
+T|52.24684|9.50867||
+T|52.27000|9.45320||Tu-Su 10:00-17:00
+T|52.27135|9.56692||05:00-22:00; Mo-Su 08:00-22:00
+T|52.27277|9.57574||
+T|52.27357|9.57267||
+T|52.27886|9.51393||
+W|52.20541|9.54302||
+W|52.20848|9.55384||
+W|52.27136|9.56693||

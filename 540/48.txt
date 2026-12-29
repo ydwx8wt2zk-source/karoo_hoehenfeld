@@ -1,0 +1,31 @@
+B|54.08396|9.78789|Bäckerei Tackmann|Mo-Sa 07:00-20:00
+B|54.08941|9.64955|Dallmeyers Backhus|Mo-Sa 07:00-20:00; PH off
+B|54.08958|9.65503|Martin's Meiserbäckerei|
+B|54.08990|9.65056|Bäckerei Balzer|Mo-Fr 07:00-17:00; Sa 06:00-12:00; Su 07:00-11:00
+C|54.05864|9.76576|Cafe Tönsheide|
+C|54.08022|9.77844|Erlenhof Café|
+C|54.08261|9.78262|Eiscafé San Fior|
+C|54.08662|9.78939|Alte Kaffeewirtschaft|Sa-Su,PH 13:00-17:30
+C|54.09015|9.65435|Eiscafe Venezia|
+C|54.09040|9.65342|Linden Café|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:00-17:00
+F|54.03113|9.71527|Friedhof Hennstedt|
+F|54.05401|9.74289|Ruheforst Aukrug-Waldhütten|
+F|54.07060|9.76991|Ehrenfriedhof Homfeld|
+F|54.07885|9.78675|Kriegsgräberstätte|
+F|54.07917|9.78635|Kriegsgräberstätte|
+F|54.07928|9.78670|Friedhof Aukrug|
+F|54.07985|9.78559|Kriegsgräberstätte|
+F|54.08795|9.65276|Alter Friedhof|
+F|54.09349|9.66282|Neuer Friedhof|
+M|54.08264|9.78120|Aldi Nord|Mo-Sa 07:00-20:00; PH off
+M|54.08376|9.78807|Markant|Mo-Sa 07:00-20:00
+M|54.08492|9.65093|Lidl|Mo-Sa 07:00-21:00
+M|54.08612|9.65037|REWE|Mo-Sa 07:00-22:00; PH closed
+M|54.08756|9.65049|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su off
+M|54.08910|9.64966|EDEKA|Mo-Sa 08:00-20:00
+M|54.09008|9.65001|Aldi Nord|Mo-Sa 07:00-20:00; PH off
+T|54.05699|9.76895||
+T|54.07867|9.78601||
+T|54.08390|9.78784||
+T|54.09032|9.65472||
+W|54.08265|9.78335||

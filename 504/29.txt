@@ -1,0 +1,60 @@
+B|50.40967|5.80689|Boulangerie Bourotte Stoumont|Mo-Su 09:00-19:00
+B|50.45409|5.95299|Boulangerie Albert-Cabron|
+B|50.45568|5.95224|Boulangerie Aux Mille Délices|
+B|50.48909|5.87169||
+B|50.49001|5.86302|Dôme & Fils|We-Fr 04:00-18:00; Sa 04:00-17:00
+B|50.49068|5.86354|Fonk|Mo-Su 06:30-18:00
+B|50.49090|5.86638||
+B|50.49148|5.85776|Boulangerie Lambert Poncelet|Mo,Tu,Th,Fr 07:00-18:00; Sa 07:30-16:00; Su 07:30-16:00; We off
+B|50.49191|5.86790|Maison Demartin|Mo, Fr-Su 08:00-17:00; Th 10:00-17:00
+B|50.49243|5.86138|Chez Blanche|
+C|50.40968|5.80689|Bourotte|
+C|50.46062|5.97249|Café Bertrand|Fr 15:00-18:30; Sa 10:00-18:00; Su 08:00-12:30
+C|50.49052|5.86321|Chez Hanson|
+C|50.49198|5.86295|Glacier|
+C|50.49241|5.86538|La Boule Royale|
+C|50.49262|5.86652|Gourmandise & Vous|
+C|50.49272|5.86510|Little Arthur|
+C|50.49282|5.86603|Gio Cafe|Tu-Sa 08:30-17:30
+F|50.40580|5.80622|Cimetière de Stoumont|
+F|50.41048|5.84620||
+F|50.42069|5.87777|Cimetière de Moustier|
+F|50.45343|5.94885|Cimetière de Francorchamps|
+F|50.46078|5.81027|Cimetière Desnié-Ancien|
+F|50.46584|5.81416|Cimetière Desnié-Nouveau|
+F|50.47504|5.84516|Cimetière de Creppe|
+F|50.47806|5.82311|Cimetière de Winamplanche|
+F|50.48189|5.98751||
+F|50.49679|5.86206|Cimetière de Spa|
+M|50.41264|5.84584|Au Circuit Court|We-Sa 07:30-18:30; Su,PH 08:30-13:30; Mo-Tu off
+M|50.46057|5.97251|Ô P'tit Sterlain|Fr 15:00-18:30; Sa 10:00-18:00; Su 08:00-12:30
+M|50.48884|5.84386|Delhaize Spa|Mo-Sa 08:30-19:00; Su 08:30-12:00
+M|50.48898|5.84532|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00
+M|50.48961|5.84743|ALDI|
+M|50.49122|5.85273|Shop & Go|
+M|50.49129|5.87348|Intermarché Spa|Mo-Sa 08:30-19:30; Su 09:00-18:00
+M|50.49157|5.85806|Spa Night Shop|
+M|50.49169|5.86218|Carrefour Express|
+M|50.49242|5.86164|Demain l'épicerie|Tu,We 09:30-13:00,14:15-18:00; Th 14:00-18:00; Fr 09:30-13:00,14:15-18:00; Sa 09:30-13:00,14:00-17:00; Su,Mo off
+T|50.41038|5.95220||
+T|50.42838|5.97539||
+T|50.42843|5.97552||
+T|50.43412|5.97340||
+T|50.44099|5.97307||
+T|50.44323|5.96523||
+T|50.44404|5.96922||
+T|50.44502|5.96568||
+T|50.49037|5.85586||
+T|50.49182|5.86658||24/7
+W|50.42702|5.97214||
+W|50.42888|5.97723||
+W|50.44096|5.97303||
+W|50.44317|5.96527||
+W|50.44403|5.96920||
+W|50.44542|5.96747||
+W|50.47093|5.87708|Pouhon Pia|
+W|50.47447|5.86273|Source Barisart|
+W|50.48507|5.89826|Pouhon du Groesbeek|
+W|50.48514|5.89825|Pouhon La Sauvenière|
+W|50.49299|5.86284|Pouhon aux Armes d'Autriche|
+W|50.49304|5.86257||

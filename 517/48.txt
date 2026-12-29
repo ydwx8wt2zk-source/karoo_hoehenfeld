@@ -1,0 +1,21 @@
+B|51.73532|9.79153|Spellauge|
+B|51.76559|9.76006|Bäckerei/Konditorei Koch|
+B|51.79985|9.69997|Biel's Backhaus|Mo-Sa 07:00-19:00; Su off
+C|51.73567|9.78817|Kaffeelino|We-Su 14:00-18:00
+C|51.73615|9.79450|Klett|13:00-18:00
+C|51.76808|9.75838|Eiscafé Papenberg|Mo-Th 14:00-20:00; Fr 14:00-21:00; Sa,Su 12:00-21:00
+F|51.70129|9.78242|Friedhof Espol|
+F|51.73523|9.79582||
+F|51.75981|9.67464||
+F|51.76276|9.67203|Ruhewald Solling|
+F|51.76976|9.64095||
+F|51.77103|9.66219|Friedhof Sievershausen|
+F|51.77239|9.75828|Friedhof Lauenberg|
+F|51.77420|9.72349|Friedhof Hilwartshausen|
+F|51.77761|9.69629||
+F|51.79213|9.76382||
+F|51.79301|9.78306||
+M|51.73435|9.78949|Herman Traupe|Mo-Sa 07:30-13:00
+M|51.79873|9.69824|Lidl|Mo-Sa 07:00-20:00
+M|51.79975|9.70017|REWE|Mo-Sa 07:00-21:00
+T|51.73614|9.79057||

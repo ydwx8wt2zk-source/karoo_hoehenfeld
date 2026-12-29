@@ -1,0 +1,51 @@
+B|50.73324|8.14028|Rothe|Mo-Sa 07:00-20:00; Su 07:30-10:30
+B|50.74642|8.18374|Bäckerei Rothe|Mo-Fr 05:30-13:00; Sa 05:30-12:00; Su 07:30-10:30
+B|50.75274|8.06777||
+B|50.75842|8.12681|Bäckerei Rothe|
+B|50.75863|8.12757|Bäckerei Mampe|Mo-Fr 05:30-18:00; Sa 05:30-12:00; Su 07:00-11:00
+B|50.76458|8.15829|Bäckerei Rothe|Mo-Fr 05:30-18:00; Sa 05:30-17:00; Su 07:30-17:00
+B|50.77095|8.08503|Emde|
+B|50.78959|8.00097|Schneider Bäckerei|
+B|50.79444|8.01131|Bäckerei Hampe|
+B|50.79552|8.01366|Bäckerei Rothe|
+B|50.79613|8.01945||
+C|50.70923|8.18662|Raststation Zu den wilden Weibern|May-Oct: Su 11:00-17:00
+C|50.72064|8.13654|Rothe|Mo-Sa 06:00-19:00; Su 07:00-11:00, 13:30-17:00
+C|50.72611|8.07041|Zur Wache|08:00-22:00
+C|50.74551|8.07975|Eiscafe|
+F|50.71239|8.05876||
+F|50.71491|8.18831|Friedhof Langenaubach|
+F|50.71674|8.14218|Friedhof|
+F|50.71996|8.10695||
+F|50.72299|8.12927|Friedhof|
+F|50.72319|8.02149|Friedhof Emmerzhausen|
+F|50.73073|8.17379||
+F|50.74101|8.14765||
+F|50.74168|8.07934||
+F|50.74533|8.18234|Muslimisches Gräberfeld|
+F|50.74549|8.18294|Friedhof Allendorf|
+F|50.75953|8.12761||
+F|50.76076|8.05817||
+F|50.76721|8.17440|Friedhof Haigerseelbach|
+F|50.76981|8.08281||
+F|50.77557|8.18709|Friedhof Steinbach|
+F|50.78205|8.04235|Friedhof Wiederstein|
+F|50.78532|8.01972|Friedhof Zeppenfeld|
+F|50.78576|8.01977|Friedhof Zeppenfeld|
+F|50.79205|8.00391|Friedhof Neunkirchen|
+F|50.79230|8.19864|Friedhof Fellerdilln|
+F|50.79781|8.02121|Friedhof Salchendorf|
+M|50.72034|8.13587|Weltladen Hickengrund|Mo-Fr 15:30-18:00, Tu,Sa 10:00-12:30
+M|50.72080|8.13659|Norma|Mo-Sa 07:00-20:00
+M|50.72573|8.13840|Eni|Mo-Fr 05:00-22:00; Sa 06:00-22:00; Su 07:00-22:00
+M|50.73335|8.14049|Nahkauf|Mo-Sa 08:00-20:00; Su,PH off
+M|50.74522|8.08650|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.74541|8.07787|Rewe XXL|
+M|50.74838|8.07791|Aldi Süd|08:00-20:00
+M|50.78325|8.02018|Lidl|
+M|50.78344|8.01761|Aldi Süd|08:00-20:00
+M|50.78949|8.00134|REWE am besten PETZ|Mo-Sa 07:00-21:00
+T|50.70728|8.07622||
+T|50.76032|8.17043||
+W|50.70514|8.13408||
+W|50.79878|8.12457|Ad’r Batterie|

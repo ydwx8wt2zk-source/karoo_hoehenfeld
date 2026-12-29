@@ -1,0 +1,119 @@
+B|50.90248|5.46933|Bakkerij De Molen|
+B|50.90568|5.41709|Bakkerij Koelen|We-Fr 07:00-18:00; Sa 07:30-16:00; Su,PH 07:30-13:00; Mo,Tu off
+B|50.90977|5.41616|La Baguette|Mo-Fr 07:30-18:00; Sa 07:30-17:00; Su 07:30-12:00; We off
+B|50.91452|5.45951||
+B|50.93120|5.57410|Bakkerij Nulens|Su 08:00-12:00; Sa 08:00-16:00; Mo-Fr 07:30-16:00
+B|50.93962|5.55932|De Korenaar|
+B|50.95186|5.55878|Bakkerij Wieme|
+B|50.95637|5.48370|Bij den Bakker|
+B|50.96133|5.45064|Bakkerij Deneubourg|
+B|50.96348|5.48793|Bakkerij Dana|
+B|50.96492|5.44835|Bakkerij Tomassen|
+B|50.96532|5.50057||
+B|50.96575|5.40613|Mariën Meesterbakkers|
+B|50.96599|5.49876|Vangrootloon|
+B|50.96623|5.47843|Koek en Brood|
+B|50.97233|5.51638|De Korenaar|
+B|50.97599|5.51973|'t Koffiekoekje|
+B|50.97724|5.47781|Bakkerij Busak|
+B|50.97875|5.49042|Bakkerij Goiris|
+B|50.98033|5.49231|Bakkerij Yagnur|
+B|50.99257|5.51687|Bakkerij Erik en Sabine|
+B|50.99379|5.51856|Bakkerij Vangrootloon.|
+B|50.99565|5.53013|Natuurbakkerij Herteleer|
+B|50.99926|5.57665|Bakkerij Kuypers|Tu-Th 07:00-18:00; Fr 07:00-17:30; Sa 07:00-17:00; Mo off
+B|50.99974|5.50643|Bakkerij Bon Appetit|Tu-Su 07:00-19:00
+C|50.90319|5.47276|Eetcafé De Zjat|
+C|50.90677|5.42120|Koffiehuis De Bratzer|
+C|50.90767|5.41920|Kaffee-Cyclette|
+C|50.91752|5.44754|Fietscafé 'De Schoverik'|Tu-Su 11:00-23:00
+C|50.92248|5.57419|Lieteberg|
+C|50.92812|5.57472|Dolce|
+C|50.93286|5.52773||
+C|50.93886|5.55897|IJssalon Tropical|
+C|50.94775|5.43854|Koffiehuis 't Genoegen|
+C|50.95993|5.40728|hof van gaby|
+C|50.96436|5.41105|Bartizan|
+C|50.96454|5.49956|De Potter|
+C|50.96472|5.50502|Intermezzo|
+C|50.96528|5.50214|Bunker|We-Su 09:30-17:30
+C|50.96533|5.50099|Joeyz|
+C|50.96559|5.50052|Brunchie|
+C|50.96627|5.47831||
+C|50.96698|5.49604|Bruno's Food Corner|Mo-Fr 05:00-22:00; Sa,Su 08:00-22:00
+C|50.96749|5.44947|IJsmeesters|
+C|50.97867|5.49041|Gelateria Principe|
+C|50.99082|5.40238|Cremerie Chapeau|
+C|50.99799|5.42521|Cafetaria Holsteenbron|09:30-21:30; PH open
+C|50.99815|5.51598|The Sting|10:00+
+F|50.90577|5.42553|Begraafplaats Diepenbeek|
+F|50.92781|5.57102|Begraafplaats Zutendaal|
+F|50.93604|5.42171||
+F|50.95443|5.43469|Kerkhof van de Broeders|
+F|50.95624|5.50441|Begraafplaats Genk-Centrum|
+F|50.96000|5.48722|begraafplaats paters Dominikanen|
+F|50.96366|5.40693||
+M|50.90008|5.43519|Brandstoffen TNG|Mo-Fr 07:00-18:30; Sa 08:00-18:00; PH,Su off
+M|50.90187|5.47906|Supra Denise Schoonbeek|Mo 13:00-19:00; Tu-Fr 08:00-12:15,13:00-19:00; Sa 08:00-19:00; Su 08:00-12:15
+M|50.90197|5.43806||
+M|50.90677|5.41964|Carrefour Express|Mo-Fr 07:00-20:00; Sa-Su 08:00-20:00
+M|50.90764|5.42659|Carrefour|Mo-Th 08:30-19:00; Fr 08:30-20:00; Sa 08:30-19:00
+M|50.90786|5.42801|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:30; PH off
+M|50.91068|5.41859|Bruno's Food Corner|Mo-Sa 05:00-24:00; Su 06:00-24:00
+M|50.91380|5.40802|ALDI|Mo-Sa 08:30-19:00
+M|50.92449|5.45154|Proxy Delhaize|
+M|50.92636|5.55191|Winkel|
+M|50.92677|5.43852|Spar|Mo-Fr 08:00-19:00; Sa 08:00-18:00
+M|50.92867|5.56464|Bruno Foodcorner|
+M|50.92902|5.53148|Sledderlo Market|
+M|50.92990|5.57044|Carrefour Market|
+M|50.93119|5.57399|Night shop|
+M|50.93133|5.46535|Shop & Go|Mo-Su 06:00-22:00
+M|50.93244|5.52101|Özpa supermarkt|
+M|50.93435|5.52178|Spar|
+M|50.95157|5.51203|Carrefour Express|
+M|50.95180|5.50499|Lidl|
+M|50.95854|5.44277|Asia Food Center|Tu-Sa 09:00-19:00; Su 09:00-18:00
+M|50.96112|5.45369|Albert Heijn|
+M|50.96127|5.45186|Colruyt|Mo-Sa 08:00-20:00; Fr 08:00-21:00; PH off
+M|50.96149|5.50226|ALDI|Mo-Sa 08:30-19:00
+M|50.96157|5.50255|Mand nachtwinkel|
+M|50.96307|5.46513|Jumbo Genk|Mo-Su 08:00-20:00
+M|50.96403|5.46910|Lidl|
+M|50.96428|5.46828|Aldi|Mo-Sa 08:30-19:00
+M|50.96485|5.50556|Albert Heijn|
+M|50.96640|5.49835|NIGHTWALKER|
+M|50.97078|5.50014|Carrefour Express Genk Kuilenweg|
+M|50.97246|5.51663|Fruitboutique|
+M|50.97485|5.46005|Spar|
+M|50.97486|5.47573|'t Winkeltje|
+M|50.97727|5.49062|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.98084|5.49157|ALDI|
+M|50.98153|5.42579|Spar Express|
+M|50.99140|5.51502|Lidl|
+M|50.99438|5.51721|Delhaize|
+M|50.99463|5.55178|Carrefour Market|Mo-Sa 08:00-20:00; Tu off; Su 08:00-18:00; PH off
+M|50.99806|5.51647|Euro Supermarket|
+M|50.99986|5.50629|Rila Bulgaarse buurtwinkel|
+M|51.00000|5.52860|Louis Delhaize|
+T|50.90728|5.41877||
+T|50.91318|5.41708||
+T|50.92235|5.57391||Mo-Su 10:00-19:00;PH open
+T|50.92698|5.55490||
+T|50.95507|5.53235||
+T|50.95759|5.53688||
+T|50.95980|5.40633|Washuis Metsteren|24/7
+T|50.96342|5.49687||
+T|50.96351|5.40619||
+T|50.96402|5.52056||
+T|50.96428|5.51728||
+T|50.96495|5.49494||
+T|50.96502|5.41083||
+T|50.96524|5.50556||
+T|50.98273|5.49072||
+T|50.99453|5.53659||
+T|50.99794|5.42515||
+W|50.90730|5.41882||Tu 14:00-19:00; We 10:00-17:00; Th 14:00-17:00; Fr 14:00-17:00; Sa,Su 10:00-12:30
+W|50.91379|5.42121||
+W|50.92799|5.57169||24/7
+W|50.96488|5.49969||

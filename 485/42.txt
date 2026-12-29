@@ -1,0 +1,49 @@
+B|48.52601|8.56464|Backwelt Broß|Tu-Th 06:00-13:00, 14:30-18:00; Sa 06:00-12:30; Su 08:00-11:00; Mo 06:30-12:30; Fr 06:00-18:00
+B|48.52641|8.56539|Kern|Mo-Fr 06:30-18:30; Sa 06:30-12:30
+B|48.52833|8.40118|Ziegler Backstube|
+B|48.53660|8.56998|Renschler Genuss Bäckerei|
+B|48.57052|8.54504|Bäckerei Kern|
+B|48.57951|8.46837|Bäckerei Braun|
+B|48.59222|8.41793|Raisch Bäckerei & Konditorei|Mo-Fr 06:00-18:00, Sa 06:00-17:00, Su 08:00-17:30
+B|48.59641|8.41964|Bäckerei Haag|
+C|48.52568|8.56394|Mamma Mia Eiscafe und Espressobar|Mo-Su 11:00-20:00
+C|48.53033|8.40193|Cafe Erle|Tu-Sa 09:00-18:00
+C|48.53742|8.57040|Zieglers Backstube|Su 07:00-18:00; Mo-Sa 06:00-20:00
+F|48.50165|8.56185|Friedhof Cresbach|
+F|48.50568|8.46809|Friedhof Obermusbach|
+F|48.50912|8.53566||
+F|48.51725|8.59408||
+F|48.51915|8.54640||
+F|48.52889|8.57065|Friedhof Pfalzgrafenweiler|
+F|48.53436|8.49737||
+F|48.53757|8.43997|Friedhof Igelsberg|
+F|48.53930|8.40275||
+F|48.54604|8.47268||
+F|48.56254|8.59335|Friedhof Spielberg|
+F|48.57267|8.54926|Alter Friedhof|
+F|48.57509|8.55402|Friedhof Grömbach|
+F|48.58044|8.47532|Friedhof Göttelfingen|
+F|48.58657|8.50654|Friedhof Hochdorf|
+F|48.59772|8.54300|Friedhof Beuren|
+F|48.59825|8.58398||
+F|48.59918|8.42723||
+M|48.52853|8.40117|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|48.53026|8.56954|Biopunkt Naturkost Mark|
+M|48.53584|8.56889|Aldi Süd|Mo-Sa 08:00-20:00
+M|48.53655|8.57023|EDEKA Rentschler|Mo-Sa 07:00-20:00
+M|48.53713|8.57173|PENNY|Mo-Sa 07:30-21:00
+M|48.53759|8.57059|Lidl|Mo-Sa 07:00-21:00
+M|48.57960|8.46941|Pfeiflehof Frischedienst|
+M|48.59748|8.42218|Dorfladen Besenfeld|Mo-Fr 07:30-18:30; Sa 07:30-13:00
+T|48.52492|8.56448||Oct-Mar: Mo-Su 07:00-18:00; Apr-Sep: Mo-Su 07:00-21:00
+T|48.52498|8.56457||
+T|48.52577|8.40218||
+T|48.53951|8.40303||
+T|48.55016|8.48146||
+T|48.55066|8.49430||
+T|48.55069|8.47451||
+T|48.55879|8.49915||
+W|48.53798|8.41690|Grundwald Brunnen|
+W|48.57486|8.57006||
+W|48.59264|8.41996|Fleckenbrunnen|
+W|48.59725|8.42186||

@@ -1,0 +1,76 @@
+B|51.81807|9.44859|Bäckerei Klingenberg|
+B|51.82120|9.46846|Bäckerei Koss|
+B|51.82409|9.44996|Bäckerei Engel im EDEKA|
+B|51.82618|9.44962|Bäckerei Jünke|
+B|51.82767|9.43841||
+B|51.82782|9.44954|Bäckerei Klingenberg|
+B|51.82787|9.46729|Bäckerei Westbomke|
+B|51.82810|9.44942|Bäckerei Engel|
+B|51.82855|9.46997|Krome's Backstube|Mo-Sa 07:00-20:00; Su 07:00-14:00; PH off
+B|51.83388|9.45387||
+B|51.83529|9.46180|Bäckerei Klingenberg|
+B|51.84038|9.46629|Bäckerei Siebrecht|
+B|51.85257|9.57757|Landbäckerei Diener|
+B|51.85530|9.49330|Bäckerei Engel|
+B|51.86181|9.59333|Stephan Diener Landbäckerei Diener|
+B|51.89651|9.40620|Klingenberg|
+C|51.82567|9.45024|Pizza Cafe S.A.M.|Mo-Fr 11:00-14:00, Mo-Su 17:00-22:00
+C|51.82725|9.44927|Le Piano|
+C|51.82788|9.44784|SALUT|
+C|51.82791|9.44906|Eissalon Mosena|
+C|51.82818|9.44659|Eiscafé La Luna|Mo-Su 10:00-22:00
+C|51.82821|9.44701|Tropicana Eiscafé|Mo-Su 11:00-20:00
+C|51.82857|9.44595|Beirut Café|
+C|51.82860|9.44828|Café Lücke|Tu-Su 08:00-19:00; Mo,Tu off
+C|51.82869|9.44673|Eiscafé Amalfi|Mo-Su 09:00-19:00
+C|51.83390|9.45395|Café und Bäckerei Engel|Mo-Fr 06:00-18:00; Sa 07:30-17:00; Su 06:00-17:00
+C|51.83462|9.46029|Eis Express|
+C|51.85437|9.57734|Schorborn-Café|Su 15:00-18:00
+C|51.85734|9.49461|Eiscafe Bruno|Mo-Tu,Th-Su 10:00-20:00; We off
+C|51.88500|9.44244||
+C|51.89918|9.54640|Ofen-Haus|Sa-Su 14:00-18:00
+C|51.89980|9.40527|Why Not Café & Ferienwohnungen|
+F|51.82083|9.47186||
+F|51.82211|9.49310||
+F|51.83672|9.45980||
+F|51.83705|9.42671||
+F|51.83766|9.42807||
+F|51.84013|9.45947||
+F|51.84127|9.43071|Jüdischer Friedhof|
+F|51.85204|9.57946|Friedhof Schorborn|
+F|51.86222|9.51563|Friedhof Lobach|
+F|51.86274|9.48744|Friedhof Bevern|
+F|51.86368|9.59406||
+F|51.86986|9.56700|Friedhof Arholzen|
+F|51.88148|9.44163||
+F|51.89078|9.57457|Friedhof Negenborn|
+F|51.89439|9.47646||
+F|51.89777|9.52205||
+M|51.82130|9.46871|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|51.82412|9.45037|EDEKA|Mo-Sa 07:00-20:00; Su off
+M|51.82760|9.43786|Edeka - E center|Mo-Sa 08:00-21:00
+M|51.82767|9.44810|Asia Shop|
+M|51.82808|9.44918|Naturkost Korn und Kram|Mo-Th 09:00-13:30,15:00-18:00; Fr 09:00-18:00; Sa 09:00-13:00
+M|51.82855|9.44930|NABU UmWeltladen|Mo-Fr 10:00-13:00,15:00-18:00; Sa 10:00-13:00
+M|51.82867|9.44896|Star Markt|
+M|51.82883|9.46995|REWE|Mo-Sa 07:00-21:30
+M|51.83017|9.44790|Familien Center|
+M|51.83198|9.44717|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.83415|9.46051|Lidl|Mo-Sa 07:00-21:00
+M|51.83507|9.46144|denn's BioMarkt|Mo-Sa 10:00-18:00; Su off
+M|51.84077|9.46673|Kaufland|Mo-Sa 07:00-22:00
+M|51.84275|9.46565|ALDI Nord|Mo-Sa 07:00-21:00
+M|51.85697|9.49271|Rewe|Mo-Sa 07:00-21:00
+M|51.85766|9.49840|Kaffeestube am Beverbach|Sa,Su,PH 14:00-18:00
+M|51.86612|9.52280|Nahkauf|
+M|51.89638|9.40636|nah & gut Rinza|Mo-Sa 07:00-20:00; Su, PH off
+M|51.89995|9.54535|Amalys nahkauf Box|24/7
+T|51.82719|9.44549||
+T|51.82796|9.44731||
+T|51.83594|9.46944||
+T|51.88500|9.44221||
+T|51.88514|9.43552||
+T|51.89601|9.59447||
+T|51.89825|9.40660||
+W|51.82843|9.44590|Euro-Trinkbrunnen|
+W|51.86290|9.51038||

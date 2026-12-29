@@ -1,0 +1,46 @@
+B|51.02999|8.37575|Bäckerei Schwan|Mo-Fr 06:00-18:00; Sa 06:00-12:00
+B|51.03483|8.35623|Sommer|
+B|51.04357|8.39132|Schäfer's Backstube|
+B|51.04896|8.39229|Bäckerei Schwan|
+B|51.05178|8.29052|Bäckerei Eckhardt|Mo-Sa 07:00-20:00
+B|51.05283|8.39286|Birkelbach|
+B|51.05437|8.39475|Bäckerei Isken|
+B|51.05614|8.39360|Schäfer's Backstube|Mo-Sa 06:00-18:00; Su 07:00-18:00
+C|51.04634|8.38207|Café Hof Klingelbach|
+C|51.04841|8.39216|Bistro Kaffeemühle|
+C|51.05095|8.38940|Goetheplatz Café|May-Sep 09:00-18:30; Oct-Apr We-Su 09:00-18:00; Oct-Apr Mo,Tu off
+C|51.05173|8.39334|Eiscafé Venetto|09:00-21:00
+C|51.05245|8.38908|Anno Dazumal|Fr 15:00-18:00; Su 14:00-18:00; "Nach Vereinbarung"
+C|51.05394|8.38865|Eiscafé San Remo|
+C|51.06447|8.38992|Grobbels Handgemachtes Cafe und Laden|We-Su 14:00-18:00; Mo-Tu off
+C|51.06693|8.27999|Sonnenhof Cafe & Restaurant|
+C|51.07795|8.28020|Wiesencafe|Mo-Su 10:00-21:00
+C|51.09238|8.26560|Wisent-Hütte|closed
+F|51.00138|8.29093||
+F|51.00597|8.34685||
+F|51.00787|8.25579||
+F|51.01196|8.28814||
+F|51.01495|8.36620||
+F|51.01574|8.27067||
+F|51.02850|8.37795||
+F|51.03555|8.35412||
+F|51.03556|8.25479||
+F|51.04657|8.29657|Friedhof Aue|
+F|51.04687|8.38564|Jüdischer Friedhof Bad Berleburg|
+F|51.04767|8.38669|Bad Berleburg|
+F|51.05302|8.38661|Alter jüdischer Friedhof Bad Berleburg|
+F|51.05647|8.38179|RuheForst Schloss Berleburg|
+F|51.06213|8.28721||
+F|51.07068|8.32865||
+M|51.03407|8.35018|Dorfladen|
+M|51.04322|8.39067|Lidl|Mo-Sa 08:00-21:00
+M|51.04985|8.39284|Bioladen Grüne Wiese|Mo-Fr 09:00-18:00; Sa 09:00-13:00
+M|51.05174|8.29082|Nahkauf|Mo-Sa 07:00-20:00
+M|51.05183|8.39237|e-Kiosk|24/7
+M|51.05447|8.39393|Aldi|Mo-Sa 07:00-21:00
+M|51.05461|8.39489|HIT|Mo-Sa 08:00-21:00
+M|51.05650|8.39514|REWE|Mo-Sa 06:00-22:00; Su 07:00-11:00
+M|51.06900|8.28924|EDEKA|
+M|51.06914|8.28926|Dorfladen Wingeshausen|Mo-Fr 07:00-13:00,14:30-18:00; Sa 07:00-12:00; Su,PH off
+T|51.09238|8.26550||closed
+W|51.00466|8.21409||

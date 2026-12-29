@@ -1,0 +1,39 @@
+B|51.00513|9.88072|Bäckerei Glapa|
+B|51.01209|9.93321|Guter Gerlach|Mo-Fr 06:00-17:00; Sa 06:30-12:00; Su 07:00-11:30
+B|51.04297|9.86213|Landbäckerei Bechthold-Stange|Mo,Sa 07:00-13:00; Tu-Fr 07:00-13:00,14:30-18:00; Su 08:00-10:30
+B|51.07147|9.93462|Guter Gerlach|
+C|51.04297|9.86214|Unser Dorfladen|
+C|51.07021|9.93385|Guter Gerlach|Mo-Fr 06:00-16:30; Sa 06:00-16:00; Su 07:00-12:30
+C|51.07069|9.96158|Hütten-Café Windhause|
+C|51.07087|9.93597|Eis Cafe Veneto|
+F|51.00328|9.82812|Friedhof Braunhausen|
+F|51.00715|9.88515|Friedhof Solz|
+F|51.01023|9.94039|Friedhof Nentershausen|
+F|51.01086|9.82036|Friedhof Asmushausen|
+F|51.01559|9.92251|Jüdischer Friedhof Nentershausen|
+F|51.02374|9.90298|Friedhof Dens|
+F|51.02452|9.83416|Friedhof Rautenhausen|
+F|51.03949|9.90187|Friedhof Mönchhosbach|
+F|51.03961|9.93628|Friedhof Weißenhasel|
+F|51.04403|9.86292||
+F|51.04440|9.97265|Friedhof Lindenau|
+F|51.04459|9.85667|Friedhof Cornberg|
+F|51.05101|9.85625|Friedhof Rockensüß|
+F|51.05843|9.90872|Friedhof Hornel|
+F|51.05939|9.88800|Friedhof Berneburg|
+F|51.06553|9.82447|Friedhof Königswald|
+F|51.06769|9.93808|Friedhof Sontra|
+F|51.07290|9.87250|Friedhof Heyerode|
+F|51.07516|9.96483|Friedhof Weißenborn|
+F|51.08102|9.85154|Friedhof Diemerode|
+F|51.08822|9.97920||
+F|51.09513|9.82782|Friedhof Eltmannsee|
+F|51.09697|9.88853|Friedhof Stadthosbach|
+F|51.09906|9.81154|Friedhof Gehau|
+F|51.09988|9.87198|Friedhof Thurnhosbach|
+M|51.01268|9.93347|Edeka|Mo-Fr 08:00-19:00; Sa 08:00-16:00
+M|51.07169|9.93433|Lidl|Mo-Sa 07:00-21:00
+M|51.07485|9.93599|Edeka|
+T|51.06921|9.93426||
+T|51.07040|9.96189||
+W|51.04461|9.85741||

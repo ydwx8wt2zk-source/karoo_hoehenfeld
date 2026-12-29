@@ -1,0 +1,69 @@
+B|52.61588|6.18582|Ubak|
+B|52.62289|6.04073||
+B|52.62505|6.04603|Groot Koerkamp|
+B|52.64022|6.07069|Jan Ekkelenkamp|Mo 08:00-12:15; Tu-Fr 08:00-12:15,13:15-18:00; Sa 07:00-16:00
+B|52.64030|6.07196|Bakkerij Nieborg|Tu-Fr 08:00-12:15,13:30-18:00; Sa 07:00-16:00
+B|52.64077|6.19777|Bakkerij Slager|
+B|52.68709|6.18499|Bakkerij Ubak|
+B|52.69520|6.19055|Bas Bakt|
+B|52.69576|6.19470|Brownies per Post|
+B|52.69624|6.19390|Bakkerij Meppel|
+B|52.69686|6.19044|Bakker Bart|
+B|52.69885|6.19066|Banketbakker Nijstad|
+B|52.69952|6.18863|Echte Bakker Steenbergen|
+C|52.60768|6.16169|Rustpunt Alpa Farm Rouveen|
+C|52.62335|6.04041|Buitenbosch|
+C|52.62502|6.04195|d'Olde Soldoat|
+C|52.62591|6.03945|schippers welvaren|
+C|52.62803|6.08781|Rustpunt Zorgboerderij Lenteheuvel|
+C|52.63516|6.04542|Rustpunt Camping de Noorde|
+C|52.64013|6.07082|IJssalon 'Snoepers'|We-Su 14:00-20:00; Th off
+C|52.65722|6.18860|Rustpunt Heidehoogte|
+C|52.66693|6.10896|Rustpunt Hoeve Beukers|
+C|52.68490|6.00430|Theeschenkerij de Wieden|Apr 01-Nov 01 We-Su 10:00-17:00
+C|52.69208|6.19765|Stationshuiskamer|Mo-Fr 06:15-20:00; Sa 08:00-17:00; PH,Su 09:00-20:00
+C|52.69240|6.19719|Bistrobar 't Leeuwtje|
+C|52.69498|6.19071|Hendriks|
+C|52.69879|6.19058|Roeth|
+C|52.69933|6.18913|IJsmakers|
+F|52.61478|6.19051||
+F|52.61515|6.19051|Begraafplaats Scholenweg|
+F|52.61517|6.18701|Kerkhof NH-Kerk|
+F|52.61612|6.18374|Algemene Begraafplaats (Oud)|
+F|52.61821|6.10558||
+F|52.61822|6.10552|Begraafplaats Zwartewaterklooster|
+F|52.62203|6.03866|Begraafplaats De Greente|
+F|52.62558|6.03834|Begraafplaats Blokhuishof|
+F|52.63919|6.05987|Begraafplaats Barsbeek|
+F|52.64137|6.07238|Joodse Begraafplaats|
+F|52.64237|6.07218|'t Cingel|
+F|52.66434|6.01268|Algemene Begraafplaats Heetveld|
+F|52.69286|6.18335|R.K. Begraafplaats Hesselingen|
+F|52.69947|6.10885||
+M|52.61347|6.18861||Mo-Fr 07:00-18:00; Sa 08:00-18:00; Su off
+M|52.62388|6.04543|Albert Heijn|
+M|52.62473|6.04549|ALDI|
+M|52.62521|6.04527|Nettorama|
+M|52.64089|6.07055|PLUS|Mo-Sa 07:00-21:00
+M|52.67882|6.00274|Gewoon Coop Compact|Mo-Sa 08:00-20:00; Su off
+M|52.67920|6.19182||Mo-Fr 07:00-21:00; Sa 08:00-21:00; Su 09:00-21:00
+M|52.68713|6.18544|ALDI|
+M|52.68728|6.18661|Jumbo|
+M|52.69645|6.19345|Bab Tuma|
+M|52.69730|6.19569|Jumbo|
+M|52.69783|6.19602|Lidl|Mo-We 07:00-21:00; Th,Fr 07:00-22:00; Sa 07:00-21:00; Su 12:00-20:00
+M|52.69810|6.18895|Albert Heijn|Mo,Tu,We,Th,Fr,Sa 08:00-22:00; Su 12:00-20:00
+M|52.69833|6.19382|Ekoplaza|
+M|52.69907|6.19665||Mo-Su 10:00-18:00
+M|52.69917|6.18953|Family Market|
+T|52.64619|6.11725||
+T|52.68969|6.13072||
+T|52.69140|6.09017||
+T|52.69207|6.19771||
+T|52.69296|6.07012||
+T|52.69594|6.18053||
+T|52.69750|6.19008||
+W|52.64298|6.07243||
+W|52.69215|6.19763||
+W|52.69723|6.19025||
+W|52.69921|6.18767||

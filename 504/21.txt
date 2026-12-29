@@ -1,0 +1,194 @@
+B|50.40719|4.32016|Boulangerie Michelle|
+B|50.40732|4.23743|Thirion|
+B|50.41003|4.21503|La Levalloise|
+B|50.41010|4.31412|Chez M (Boulangerie)|
+B|50.43422|4.35655|Aux délices des 4 seigneuries|
+B|50.43985|4.33714|Schamp|Mo-Sa 06:00-17:30; Su 07:00-16:00; PH 07:00-16:00
+B|50.45431|4.24223|Armand Dehaen|
+B|50.45438|4.24316|Thirion|
+B|50.45497|4.37940|Van Hove|We-Fr 09:00-18:00; Mo,Tu off; Sa 08:30-18:00; Su 07:30-15:00
+B|50.45539|4.22036|Aux délices d'Arman|Tu-Sa 07:00-18:00; We,Fr 07:00-14:00; Su 07:00-16:00
+B|50.45761|4.24654|Pâtisserie Mulara|
+B|50.46194|4.20043|Aux Petites Saveurs|
+B|50.46352|4.37422|Richard|Mo-Su 06:30-18:00
+B|50.46732|4.28619|Thirion|
+B|50.46768|4.20837|L'Artisanale|Mo-Sa 07:30-18:30; Su 07:30-17:00
+B|50.47101|4.28096|Aux délices du château|
+B|50.47179|4.28131|Au Crousti Pain|
+B|50.47671|4.23919|Brousmiche|
+B|50.47732|4.21994|Pâtisserie Debeur|
+B|50.47753|4.22413|Chez Sonia|
+B|50.48255|4.22756|Le Tordoir|
+B|50.48960|4.28427|Boulangerie du Champ d'En Haut|
+B|50.48993|4.20914|L'Épi d'Or|
+B|50.49080|4.32995|L'Instant Pause|Lu-Ve 07:00-17:00 Sa 08:00-13:00
+C|50.40325|4.21765||
+C|50.40475|4.27545|Le Baril|
+C|50.40716|4.32461|Café du Congo|
+C|50.40721|4.32641|Le Richelieu|
+C|50.40845|4.27031|Aux Bons Vivants|
+C|50.40949|4.26767|L'Esplanade|
+C|50.41072|4.32448|Bellino II|
+C|50.45457|4.24289|Au Combattant|
+C|50.45491|4.24230|Chez Pierrot|
+C|50.45710|4.20426|Le Coin Bastien|
+C|50.45731|4.24657|La Vecchia Signora|
+C|50.45734|4.24571|Chez Renata|
+C|50.45774|4.24671|Café Villarosa|
+C|50.45796|4.24702|Au Bistrot|
+C|50.45827|4.24688|Café de la Gare|
+C|50.46078|4.20223|Café de l'Hôtel de Ville|
+C|50.46241|4.20286|Chez Sylviane|
+C|50.46244|4.20264|Maison du Peuple|
+C|50.47072|4.28082|Le Comte d'Artois|
+C|50.47089|4.28216|Maison du Peuple|
+C|50.47112|4.28102|L'Hotel de Ville|
+C|50.47164|4.28123|Le Postillon|
+C|50.47184|4.28188|La Magie d'antan|
+C|50.47258|4.21600||Mo-Tu,Th-Su 11:00-21:00; We 13:30-21:00
+C|50.47377|4.23486|La Marinière|
+C|50.47448|4.21903|La Vie en Rose|
+C|50.47527|4.22013|La Maison du Peuple|
+C|50.47535|4.23693|Le Duc de Bourgogne|
+C|50.47605|4.21636|Le Diamant Vert|
+C|50.47632|4.21648|Taverne du Calvaire|
+C|50.47696|4.22236|Le Picsou|
+C|50.48484|4.20238|La Porte du Prince|Mo-Sa 10:00-20:00
+C|50.48554|4.20289|Smoothes 'n Coffee|Mo-Sa 10:00-20:00
+C|50.48588|4.20342|Le Bar|Mo-Sa 09:00-20:00
+C|50.48606|4.20392|Australian|Mo-Sa 10:00-20:00
+C|50.48984|4.22692|Café de l'Hôtel de Ville|
+C|50.49074|4.20475|Le Pré Corbeau|
+C|50.49368|4.20155|L'Astrid|
+F|50.40114|4.20387|Cimetière d'Epinois|
+F|50.40140|4.34344||
+F|50.40748|4.26152|Cimetière d'Anderlues|
+F|50.41049|4.26271||
+F|50.41347|4.30942|Cimetière de Fontaine-l'Évêque|
+F|50.41391|4.37539|Cimetière de Monceau-sur-Sambre|
+F|50.41629|4.35670|Cimetière de Goutroux|
+F|50.42447|4.21537|Cimetière de Leval-Trahegnies|
+F|50.42475|4.25873|Cimetière Français 1914-1918|
+F|50.42507|4.23604|Cimetière de Mont-Sainte-Aldegonde|
+F|50.44081|4.31795|nouveau cimetière|
+F|50.44123|4.29897||
+F|50.44123|4.38884|Cimetière de Roux|
+F|50.44124|4.31841|1er cimetière|
+F|50.44163|4.31879|2ème cimetière|
+F|50.44283|4.24458||
+F|50.45234|4.34365|Cimetière de Souvret|
+F|50.45255|4.23068||
+F|50.45437|4.24387|Ancien cimetière|
+F|50.45642|4.20207||
+F|50.46009|4.35943|Cimetière de Courcelles|
+F|50.46072|4.35761|Cimetière de Courcelles|
+F|50.47247|4.29441||
+F|50.47304|4.33363|Cimetière de Trazegnies|
+F|50.47306|4.21051|Ancien cimetière de Jolimont|
+F|50.47346|4.29136||
+F|50.47923|4.23898||
+F|50.48158|4.20509|Cimetière de La Louvière|
+F|50.48352|4.25108||
+F|50.48371|4.33087|Cimetière|
+F|50.49037|4.30155|Cimetière de Godarville|
+F|50.49360|4.22403|Cimetière de Fayt|
+F|50.49368|4.21785||
+F|50.49808|4.24818|Cimetière de Longsart|
+M|50.40063|4.27900|Colruyt|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00
+M|50.40519|4.26999|Intermarché Contact|Mo 13:00-19:00; Tu-Sa 08:30-19:00; Su 08:30-13:00
+M|50.40615|4.31533|Lidl|
+M|50.40651|4.32583|Comarché|Mo-Sa 08:00-20:00; Su 08:00-13:00
+M|50.40664|4.28164|Carrefour Market Anderlues|Mo-Sa 08:00-19:30; Su,PH 08:00-18:00
+M|50.40666|4.28560|ALDI Anderlues|Mo-Sa 08:30-19:00; PH off
+M|50.40678|4.23407|Intermarché|Mo 10:30-20:00; Tu-Sa 08:30-20:00; Su 08:00-19:00; PH 08:00-19:00
+M|50.40731|4.31730|AD Delhaize|Mo-Su 08:00-19:00
+M|50.40779|4.32172|Intermarché|Mo 12:00-20:00; Tu-Fr 09:00-20:00; Sa 09:00-19:00; Su 08:00-12:00
+M|50.40892|4.20970|Shop Express|
+M|50.40911|4.38313|ALDI|
+M|50.40912|4.39297|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.40924|4.20187|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.41027|4.38771|Lidl|
+M|50.41536|4.38803|Carrefour Market|
+M|50.41676|4.28370|Ideale Supermercato|Tu-Fr 09:00-18:00; Sa 09:00-12:30
+M|50.42215|4.22148|Carrefour Market|Mo-Su 08:00-19:00
+M|50.43144|4.33262|Intermarché|
+M|50.43505|4.33467|Proxy Delhaize|Mo 12:00-19:00; Tu-Sa 08:30-19:00; Su 08:30-18:00
+M|50.43710|4.38561|Lidl|
+M|50.43837|4.32000||
+M|50.44295|4.39237|Carrefour Market|
+M|50.44338|4.35654|Seven Eleven|Mo-Su 07:00-23:00
+M|50.45106|4.24608|Night & Day|
+M|50.45325|4.24990|Lidl|
+M|50.45396|4.25308|Zaman Night Shop|
+M|50.45526|4.24394|Shakospakos|
+M|50.45556|4.24256|Luck 786 Shop|
+M|50.45572|4.37182|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|50.45732|4.24580|Green Way|
+M|50.45756|4.23348|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.45831|4.24139|Intermarché Super|
+M|50.45902|4.26664|Delhaize|
+M|50.46026|4.37966|Carrefour Market|PH,Mo-Su 08:00-20:00
+M|50.46156|4.37151|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00
+M|50.46157|4.20128|Mini Market|
+M|50.46167|4.20004|Tabac Shop|
+M|50.46210|4.33786|Intermarche|Mo 12:00-20:00; Tu-Fr 09:00-20:00; Sa 09:00-19:00; Su 08:00-12:00
+M|50.46247|4.35276|ALDI|Mo-Sa 08:30-19:00
+M|50.46266|4.35857||
+M|50.46271|4.35853|Pumpy Go|
+M|50.46314|4.33277||
+M|50.46328|4.35175|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.46334|4.33183||
+M|50.46369|4.20748|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.46400|4.37761|Carrefour Market|Su 08:30-18:00; Mo-Fr 08:00-19:30; Sa 08:30-19:30
+M|50.46430|4.20131|ALDI|Mo-Sa 08:30-19:00
+M|50.46495|4.20020|Night & Day|
+M|50.46581|4.21022|Extra|
+M|50.46626|4.21107|Carrefour Market|Mo-Sa 08:30-20:00
+M|50.46676|4.26659|Intermarché|
+M|50.46683|4.27633|Intermarché|
+M|50.46712|4.28346|Seven Press|
+M|50.46728|4.26945|Lidl|
+M|50.46742|4.27549|Yonhoo Benelux|
+M|50.46754|4.20787|Biocentre|
+M|50.46778|4.26708|ALDI|Mo-Sa 08:30-19:00
+M|50.46785|4.27820|Supermercato Leonardo|Mo 12:30-18:30; Tu-Sa 09:00-18:30; Su 09:00-12:30
+M|50.46905|4.21737|Luisa Storelli|
+M|50.46964|4.21039|Paparazzi Shop|
+M|50.47259|4.21643|Chez Gian|
+M|50.47348|4.23395|Mani Alimentation|
+M|50.47515|4.27270|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.47528|4.22060|Delhaize Shop & Go|
+M|50.47536|4.21561|Press Market|
+M|50.47619|4.23873|Carrefour Express|
+M|50.47636|4.21650|Ali-Mentation|
+M|50.47661|4.21568|Night & Day|Mo-Fr 07:00-20:00; Sa, Su 08:00-20:00
+M|50.47725|4.22218|Food Shop|
+M|50.47754|4.22404|Chez Sonia|
+M|50.47759|4.22368|Karibu Afro Shop|
+M|50.47780|4.20756|Carrefour Express|Mo-Fr 06:00-19:00; Sa,Su 10:00-17:00
+M|50.47823|4.22338|Supermarché Jolimonde|
+M|50.47936|4.20139|La Ferme|
+M|50.47937|4.24466|Go Shop|
+M|50.48018|4.34912|Mike Shop|
+M|50.48171|4.22834|the shop|
+M|50.48208|4.22633|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00
+M|50.48211|4.20335|DailyGo Shop|
+M|50.48265|4.22759|Kiosk|Mo-Tu,Th-Sa 06:00-20:00; Su 06:00-18:00
+M|50.48463|4.20280|Delhaize|Mo-Su 08:00-20:00
+M|50.48697|4.32875|Epicerie|We-Mo 08:00-20:00
+M|50.48702|4.22926|Louis Delhaize|
+M|50.48861|4.20045|Night & Day|
+M|50.48941|4.20565|Il Vecchio Mulino|
+M|50.49067|4.22252|Sita|
+M|50.49279|4.33005|La Ménagère|Mo 13:00-18:00, Tu-Su 08:00-12:15, Tu-Sa 13:15-18:00
+M|50.49478|4.20447|Louis Delhaize|
+M|50.49552|4.20996|Louis Delhaize|
+T|50.47656|4.21563||
+T|50.47736|4.20742||
+T|50.47822|4.20786||
+T|50.48595|4.29705||
+T|50.48697|4.29627||
+T|50.48716|4.29811||
+T|50.48723|4.29418||
+T|50.48726|4.29715||
+T|50.48763|4.29881||

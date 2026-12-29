@@ -1,0 +1,70 @@
+B|49.60223|8.01377|Bäckerei Schmidt|Mo,Tu,Th,Fr 06:00-12:00,14:30-18:00; We,Sa 06:00-12:00
+B|49.60613|8.18449|Weisenheimer Backstube|
+B|49.64155|8.13374|Schmitt's Backstube|Mo-Fr 06:00-12:00,14:30-18:00; Sa 06:00-12:00
+B|49.64971|8.09652|Schmitt's Backstube|Mo-Sa 06:00-12:00; Su 07:30-10:30
+B|49.65940|8.07248||
+B|49.65941|8.01515|Schmitt's Backstube|Mo-Fr 05:00-18:00; Sa 05:00-13:00; Su 07:30-10:30
+B|49.66187|8.01380|Barbarossa Bäckerei|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:00-17:00
+B|49.66599|8.01639|Bäckerei Theurer|Mo-Sa 08:00-21:00
+C|49.60876|8.17898|Café Brunnett|Fr-Mo 14:00-18:00
+C|49.66402|8.01209|Eiscafe Venezia|
+C|49.66410|8.01124|Café Enkler|Mo,Tu,Th,Fr 10:00-17:00; Sa 10:00-13:00; Su 10:00-17:00
+C|49.66454|8.01059|Casa Del Gelato|
+C|49.66626|8.01145|Cafe Mandala|Mo-Fr 09:35-18:30; Sa 10:04-16:00
+C|49.66795|8.01996|Bäcker Görtz|Su 07:30-18:00; Mo-Fr 05:00-18:00; Sa 05:00-17:00
+F|49.60627|8.01368||
+F|49.60654|8.10989||
+F|49.60699|8.15154|Alter Friedhof|
+F|49.60724|8.11359||
+F|49.60778|8.15233|Neuer Friedhof|
+F|49.61003|8.15346|Jüdischer Friedhof Kindenheim|
+F|49.61043|8.18863|Friedhof Nord|
+F|49.61277|8.04711||
+F|49.61551|8.01128||
+F|49.61734|8.08995||
+F|49.62679|8.10854|Friedhof Ottersheim|
+F|49.62814|8.12386|Friedhof Bubenheim|
+F|49.63140|8.03173||
+F|49.63494|8.03967||
+F|49.63504|8.17209|Friedhof Wachenheim|
+F|49.63650|8.10614|Friedhof Immesheim|
+F|49.64316|8.01044|Friedhof Bolanden|
+F|49.64320|8.12910|Friedhof Harxheim|
+F|49.64346|8.15168|Friedhof Niefernheim|
+F|49.64409|8.01415||
+F|49.64456|8.16324|Friedhof Mölsheim|
+F|49.64866|8.14499|Friedhof Zell|
+F|49.65137|8.12756|Friedhof Einselthum|
+F|49.65138|8.09595||
+F|49.65380|8.09239|Jüdischer Friedhof Albisheim|
+F|49.65881|8.07109|Jüdischer Friedhof Gauersheim|
+F|49.66028|8.07595|Friedhof Gauersheim|
+F|49.66597|8.05844||
+F|49.67078|8.08868||
+F|49.67090|8.01881||
+F|49.67233|8.02914||
+F|49.68362|8.16120|Friedhof Ober-Flörsheim|
+F|49.68459|8.15981|ehemaliger Mennonitenfriedhof|
+F|49.69073|8.07183||
+F|49.69155|8.07143||
+F|49.69268|8.15622|Friedhof Flomborn|
+F|49.69557|8.19874||
+F|49.69837|8.02644||
+M|49.65108|8.09691|Edeka Röss|Mo-Sa 07:00-21:00
+M|49.66018|8.01851|EDEKA Röss|Mo-Sa 08:00-20:00
+M|49.66056|8.02033|Aldi Süd|Mo-Sa 07:00-20:00
+M|49.66118|8.01814|Netto Marken-Discount|Mo-Fr 07:00-22:00; Sa 06:30-22:00
+M|49.66618|8.01611|HIT|Mo-Sa 08:00-21:00
+M|49.66696|8.01618|Lidl|Mo-Sa 07:00-21:00
+M|49.67013|8.09444|Dorfladen|
+M|49.68925|8.15115|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.69700|8.02545|Dorfladen|Mo-Sa 06:00-11:00, Fr 15:00-18:00
+T|49.60952|8.18115||
+T|49.65209|8.08425||
+T|49.65924|8.07240||
+T|49.66504|8.00973||
+T|49.66638|8.01527||
+T|49.66858|8.01625||
+T|49.68678|8.03599||
+T|49.68704|8.03828||
+W|49.60924|8.16063||

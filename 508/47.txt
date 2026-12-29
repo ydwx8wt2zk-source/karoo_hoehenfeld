@@ -1,0 +1,47 @@
+B|50.83369|9.57278|Guter Gerlach|Mo-Sa 06:00-22:00
+B|50.83479|9.57506|Bäckerei Gronowski|Mo-Su 09:00-18:00
+B|50.83848|9.57507|Feinbäckerei Nolte|
+B|50.85585|9.46973|Schneider|
+B|50.85690|9.46905|Gronowski|
+B|50.85791|9.46907|Pappert|Mo-Fr 06:00-18:00; Sa-Su 07:00-17:00
+C|50.81852|9.52523||
+C|50.83481|9.57499|Das Café Kirchheim|Mo-Sa 09:00-17:30; Su 14:00-17:30
+C|50.85552|9.46221|Feinbäckerei Nolte|Mo-Fr 06:00-20:00; Sa 06:00-18:00
+C|50.85812|9.47046|Eiscafe royal|
+C|50.85835|9.47091|Café Schneider|Mo-Th 07:00-12:30,14:30-22:30; Fr 07:00+; Sa 06:30+; Su 07:00-22:00
+F|50.80433|9.59722|Jüdischer Friedhof Niederaula|
+F|50.80497|9.56596|Friedhof Hattenbach|
+F|50.80501|9.59867|Friedhof Niederaula|
+F|50.80516|9.48584|Friedhof Machtlos|
+F|50.80985|9.42709|Friedhof Görzhain|
+F|50.81904|9.57007|Friedhof Kleba|
+F|50.81941|9.51293|Friedhof Kemmerode|
+F|50.82055|9.53286|Friedhof Reimboldshausen|
+F|50.82157|9.43827|Friedhof Weißenborn|
+F|50.82688|9.49420|Friedhof Ibra|
+F|50.82751|9.53265|Friedhof Allendorf|
+F|50.83012|9.55034|Friedhof Gershausen|
+F|50.83562|9.41289|Friedhof Schorbach|
+F|50.84539|9.45661|Friedhof Hausen|
+F|50.84650|9.57244|Friedhof Kirchheim|
+F|50.85000|9.54932|Friedhof Heddersdorf|
+F|50.85213|9.49222|Friedhof Wahlshausen|
+F|50.85318|9.53260|Friedhof Frielingen|
+F|50.85433|9.42761|Friedhof Olberode|
+F|50.85436|9.47327|Jüdischer Friedhof Oberaula|
+F|50.85693|9.51091|Friedhof Gersdorf|
+F|50.85857|9.58229|Friedhof Goßmannsrode|
+F|50.85959|9.47445|Friedhof Oberaula|
+F|50.86121|9.59365|Friedhof Reckerode|
+F|50.87032|9.51069|Friedhof Willingshain|
+F|50.87216|9.56284|Friedhof Rotterterode|
+F|50.87839|9.46488|Friedhof Friedigerode|
+F|50.89528|9.40836|Friedhof Hauptschwenda|
+M|50.80402|9.48635||
+M|50.83195|9.57345|Aldi|Mo-Sa 08:00-20:00
+M|50.83386|9.57252|Rewe Messerschmidt|Mo-Sa 06:00-22:00; Su,PH off
+M|50.85561|9.46233|Rewe|Mo-Sa 07:00-21:00
+M|50.85569|9.46996|EDEKA Fürstenberg|Mo-Sa 07:00-19:00
+T|50.83079|9.57619||
+T|50.85789|9.47011||
+W|50.85343|9.53200||

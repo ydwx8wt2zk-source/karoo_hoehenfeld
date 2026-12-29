@@ -1,0 +1,62 @@
+B|50.90591|9.23219|Schumann|Mo-Sa 06:00-18:00
+B|50.91048|9.24227|Pappert|Mo-Sa 07:00-19:00, Su 07:00-17:00
+B|50.91116|9.23656|Backhaus|Mo-Fr 07:00-13:00; Sa 07:00-12:30
+B|50.91163|9.24226|Bäckerei Möller|Mo-Fr 06:00-17:00; Sa 06:00-13:00; Su 07:00-16:00
+B|50.91244|9.24711|Schwälmer Brotladen - Brotfreunde|Mo-Fr 05:30-18:00; Sa 06:00-17:00; Su 07:00-17:00
+B|50.91842|9.20256|Bäckerei Viehmeier|
+B|50.97315|9.32114|Feinbäckerei Nolte|
+B|50.97382|9.31644|Mein Möller Bäcker|
+B|50.97901|9.32636|Schwälmer Brotladen|
+C|50.91112|9.23631|Schwälmer Brotladen|Mo-Fr 06:00-18:00; Sa 06:00-16:30; Su 07:00-17:00
+C|50.91138|9.23998|Da Giorgio|
+C|50.91244|9.24479|Gelateria La Perla|Mo,We-Sa 10:00-20:00; Su,PH 10:30-19:00
+C|50.97541|9.32582|Bistro Netzwerk|Th 14:00-17:00, Fr-Su 09:00-17:00
+C|50.97627|9.34310|De Baggstubb am Silbersee|PH,Su 13:30-17:00
+C|50.97811|9.33844||
+F|50.90348|9.28276|Friedhof Trutzhain|
+F|50.90662|9.21002|Friedhof Ascherode|
+F|50.90922|9.23875|Friedhof Ziegenhain|
+F|50.90928|9.35794|Friedhof Seigertshausen|
+F|50.90942|9.25555|Friedhof Niedergrenzebach|
+F|50.92171|9.30334|Friedhof Obergrenzebach|
+F|50.93108|9.29148|Friedhof Schönborn|
+F|50.94044|9.37237||
+F|50.94092|9.25395|Friedhof Rörshain|
+F|50.94245|9.37040||
+F|50.94418|9.28720|Friedhof Leimsfeld|
+F|50.95071|9.21681|Friedhof Allendorf an der Landsburg|
+F|50.96429|9.23611|Friedhof Michelsberg|
+F|50.96488|9.31629|Friedhof Spieskappel|
+F|50.96496|9.27772|Friedhof Linsingen|
+F|50.96514|9.37277|Friedhof Lenderscheid|
+F|50.96689|9.33125||
+F|50.97108|9.35970|Friedhof Lanertshausen|
+F|50.97574|9.23161|Friedhof Dorheim|
+F|50.97609|9.32072||
+F|50.97753|9.29443|Friedhof Todenhausen|
+F|50.98197|9.35599|Friedhof Siebertshausen|
+F|50.98856|9.27509|Friedhof Neuenhain|
+F|50.98916|9.30626|Friedhof Welcherod|
+F|50.99257|9.21188|Friedhof Waltersbrück|
+F|50.99354|9.33858|Friedhof Verna|
+F|50.99373|9.36252|Friedhof Wernswig|
+F|50.99755|9.38664|Friedhof Sondheim|
+F|50.99760|9.28272|Friedhof Dillich|
+M|50.90608|9.23234|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.90993|9.24285|Edeka|Fr,Sa 07:00-21:00; Mo-Th 07:00-20:00
+M|50.91060|9.24383|Aldi|Mo-Sa 07:00-21:00
+M|50.91225|9.24682|Lidl|Mo-Sa 07:00-21:00
+M|50.91873|9.20130|Lidl|Mo-Sa 07:00-21:00; PH off
+M|50.91897|9.23420|Penny|Mo-Sa 07:30-20:00
+M|50.97425|9.31762|Penny|
+M|50.97882|9.32628|Edeka|
+T|50.91062|9.23460||
+T|50.91217|9.36511||
+T|50.91231|9.24004||
+T|50.96658|9.32081||
+T|50.97549|9.32568||
+T|50.97808|9.34490||
+T|50.97811|9.33848||
+T|50.98195|9.34465||
+W|50.90496|9.23243||
+W|50.93983|9.36929||

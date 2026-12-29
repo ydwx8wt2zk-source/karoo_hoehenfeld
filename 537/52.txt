@@ -1,0 +1,16 @@
+B|53.74819|10.57064|Berkenthiner Dorfbackstube|
+B|53.74836|10.57040|Dorfbackstube|
+B|53.79989|10.40344|Junge|Mo-Sa 07:00-18:30
+C|53.70768|10.51897|Antik-Café Labenz - bric-a-brac and more|Sa-Su 10:00-18:00
+C|53.70906|10.46213|Alter Haferkasten|
+C|53.76673|10.57691|Café im Garten|Oct-May closed; Jun-Sep Sa 12:00-17:00
+F|53.71736|10.40674||
+F|53.71847|10.41546||
+F|53.74957|10.52817||
+F|53.75139|10.52532|Neuer Friedhof|
+F|53.77927|10.44303|Friedhof Rethwisch|
+M|53.74844|10.56624||
+M|53.74888|10.56561|Tante Enso|
+M|53.79996|10.40313|famila|Mo-Sa 07:00-20:00
+T|53.75122|10.52601||
+T|53.79334|10.40942||

@@ -1,0 +1,41 @@
+B|50.65095|13.36311|Bäckerei Schmieder|Mo 07:00-17:00; Tu-Th 06:00-17:30; Fr 06:00-17:00; Sa 06:00-11:00; Su,PH off
+B|50.65459|13.23776|Erzgebirgische Landbäckerei Drebach|
+B|50.65637|13.34737|Bäckerei Göpfert|Mo-Fr 07:00-18:00; Sa 07:00-13:00; Su,PH off
+B|50.65759|13.32692|Bäckerei Schellenberger|
+B|50.65812|13.23487|Konditor und Bäckerei Kolar|Tu-Fr 05:00-17:00; Sa 05:00-10:00; PH off
+B|50.65939|13.33583|Torten Eck|Tu-Sa 10:00-17:00; Su,PH 12:00-17:00; Mo off
+B|50.66060|13.33857|Bäckerei Göpfert|Mo-Fr 07:00-18:00; Sa 07:00-12:00; Su,PH off
+B|50.66159|13.33785|Bäckerei Witschel|Tu-Fr 06:00-17:30; Sa 06:00-11:00
+B|50.67099|13.31718|Brot- und Feinbäckerei Konditoreiwaren Gutte|Mo 06:00-17:00; Tu-Fr 06:00-17:30; Sa 06:00-11:00
+B|50.69658|13.38253|Bäckerei Spiegelhauer|Tu-Fr 06:30-12:30, 14:00-17:00; Sa 06:30-10:30; Mo,Su,PH off
+B|50.69822|13.35224|Bäckerei & Konditorei Volker Gehmlich|
+C|50.63325|13.21095|Softeisdiele Nestler|
+C|50.63733|13.21703|Cafe Zechenstube|
+C|50.64761|13.25306|Café Graupner|
+C|50.65724|13.32701|Café Böhme|
+F|50.63152|13.37337||
+F|50.63265|13.39453||
+F|50.64184|13.39741||
+F|50.64257|13.22103|Friedhof Pobershau|
+F|50.65200|13.37090|Friedhof Oberneuschönberg|
+F|50.65546|13.23579||
+F|50.65876|13.32661|Friedhof Olbernhau|
+F|50.68798|13.25542||
+F|50.69736|13.32067||
+F|50.69872|13.35317|Friedhof Pfaffroda|
+F|50.69969|13.38412||
+M|50.63624|13.21523|Nah-Kauf|Mo-Fr 08:00-18:00; Sa 08:00-12:00
+M|50.65036|13.37137|Global free|Mo-Su 09:00-19:00
+M|50.65134|13.35104|Aldi|Mo-Sa 07:00-20:00; Su,PH off
+M|50.65205|13.35424|Lidl|Mo-Sa 07:00-21:00
+M|50.65450|13.23805|Netto Marken-Discount|Mo-Sa 07:00-20:00;Su,PH off
+M|50.65657|13.34694|Edeka|Mo-Sa 07:00-20:00; Su,PH off
+M|50.65695|13.33941|Mein Penny - Am Gessingplatz|Mo-Sa 07:00-20:00; Su,PH off
+M|50.65698|13.33712|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|50.65869|13.33730|REWE|Mo-Sa 07:00-22:00; Su,PH off
+M|50.66198|13.32708|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+T|50.64929|13.36900||
+T|50.65530|13.23433||
+T|50.66028|13.33826||
+T|50.66090|13.33456||
+W|50.61848|13.36710||

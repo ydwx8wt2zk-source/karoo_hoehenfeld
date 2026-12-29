@@ -1,0 +1,39 @@
+B|48.51629|13.87422|Kaufhaus - Bäckerei und Postpartnerstelle|Mo-Fr 05:30-12:30,14:30-18:30; Sa 05:30-12:30; Su 07:00-11:00
+B|48.52558|13.99458|Bäckerei Engleder|
+B|48.54471|13.90528|Bäckerei Oberngruber|
+B|48.57055|13.99317|Mühlviertler Landbäckerei (MLB)|
+B|48.57185|13.99154|Bäckerei Oberngruber|
+B|48.57295|13.99080|Bäckerei – Ledermühle Bindl|
+B|48.57774|13.87089|Bio-Hofbäckerei Mauracher|
+B|48.58477|13.91586|Hoamatladen|
+C|48.50441|13.82667|Panoramacafe Bauer|
+C|48.54480|13.90531|Spitz Pizzeria Cafe Bar|We-Th 17:00-24:00; Fr-Sa 17:00-04:00; Su,PH 08:30-12:00,16:00-24:00
+C|48.56718|13.98031|Treffpunkt|
+C|48.56810|13.98023|Brot und Café Oberngruber|Mo-Fr 07:00-18:00; Sa 07:00-16:00
+C|48.57050|13.99367|Eiscafé Delphin OG|
+C|48.57192|13.99125|La Vità|
+C|48.57230|13.99042|Café Leibetseder|Mo,Tu,Th,Fr 07:30-17:00; We,Sa 07:30-13:30; Su,PH 08:30-17:00
+C|48.57302|13.99098|Burns Bar|
+C|48.57316|13.99285|Café-Pub KaRo|
+C|48.57324|13.99088|Stadtcafé|
+C|48.57763|13.87069|Feinschmeckerei Mauracher|
+F|48.50382|13.82485|Friedhof von Pfarrkirchen im Mühlkreis|
+F|48.50726|13.83088|THANRUH Urnenforst|
+F|48.51288|13.87312|Friedhof Putzleinsdorf|
+F|48.52183|13.99451||
+F|48.54680|13.90472||
+F|48.57570|13.99100||
+M|48.54213|13.90556|Spar|Mo-Fr 07:15-18:30; Sa 07:15-17:00
+M|48.56752|13.98232|Billa|
+M|48.56767|13.98115|Hofer|
+M|48.57012|13.99235|Spar|
+M|48.57072|13.99228|Norma|
+M|48.57141|13.99265|LieblingsSpeis|
+T|48.50373|13.82589||
+T|48.57191|13.97815||
+T|48.57242|13.99088||
+W|48.50374|13.82577||
+W|48.55341|13.90665||
+W|48.57443|13.96328||
+W|48.58353|13.85552||
+W|48.58639|13.85382||

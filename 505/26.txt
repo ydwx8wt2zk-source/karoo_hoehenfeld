@@ -1,0 +1,132 @@
+B|50.50183|5.39487|Point Chaud|
+B|50.50588|5.32513||
+B|50.50849|5.37029|Boulangerie Michaux|
+B|50.51012|5.39910|Boulangerie Crosset|
+B|50.51772|5.24136|Boulangerie Pâtisserie|
+B|50.51782|5.24091|Champaign|Mo off; Tu-Fr 08:30-17:00; Sa 07:30-17:00
+B|50.51869|5.23939|Boulangerie Croque Noisette|Mo off; Tu-Fr 07:00-17:30; Sa, Su 06:00-17:30
+B|50.52626|5.25407|Boulangerie Le Fournil de Michel|
+B|50.53676|5.21509||
+B|50.53966|5.23126|Boulangerie Patisserie, les Desserts de Leumont|
+B|50.53981|5.28737|La Gayole à pain|Mo-Fr 07:30-17:00; Sa 07:30-16:00; Su 07:30-13:00
+B|50.54372|5.22400|Boulangerie Winters|
+B|50.54674|5.32111|Boulangerie Jacques|Mo-We,Fr 08:30-13:00,13:45-18:00; Sa 07:30-15:00
+B|50.54813|5.31706|Boulangerie Le Fourmil de Michel|Mo-Fr 07:00-17:00; Sa 07:00-16:00
+B|50.54896|5.31867|Chez Jeanne|Mo,Th,Fr 07:00-18:00; Sa 08:00-18:00; Su 08:00-13:00
+B|50.55776|5.30597|Boulangerie & Pâtisserie Liemans|Tu-Fr 06:00-18:00, Sa 06:00-17:00, Su 06:00-13:00
+B|50.56186|5.23155|Boulangerie de Vinalmont|
+B|50.56288|5.26757|Boulangerie Bada|
+B|50.56894|5.23960|Ferme de la croix|
+B|50.58169|5.35672|Boulangerie Liemans|Tu-We,Fr 07:00-18:00; Sa 07:00-17:00; Th,Su 07:00-13:00
+B|50.59898|5.34469|Un pain en avant|
+C|50.51514|5.36458|La Vache à Glace|Apr-Sep: Tu-Su 14:00-21:00
+C|50.51754|5.24180|Muzette|We-Fr 09:00-17:00; Sa 12:00-19:00
+C|50.51788|5.23924|Au Pingouin|
+C|50.51797|5.24056|La Brasserie|
+C|50.51812|5.24046|Le Léopold|
+C|50.51832|5.23943|Le Vieux Huy|
+C|50.51856|5.24102|Crêperie Pile et Face|Tu-Sa 10:00-17:00
+C|50.51886|5.24012|Capoue|
+C|50.51930|5.23890|Omata - Crème glacée|Th-Tu 14:00-21:00
+C|50.51948|5.23956|Mur Coffee and Cycling|
+C|50.52676|5.23324|Buffet de la gare de Huy|Mo-Fr 06:00-22:00; Sa 07:00-18:00; Su,PH 07:00-12:00
+C|50.53298|5.21850||
+C|50.53531|5.21471|La Chinoiserie|Tu-Sa 10:00-18:00
+C|50.53648|5.21487|Le Wembley|
+C|50.53666|5.21488|Capoue|
+C|50.53951|5.24394|Buvette EJFEW|
+C|50.57550|5.32154|Tea Room|
+C|50.58692|5.36119|Bar du T.C. Warfusée|
+C|50.58964|5.36153|Ô Douce|
+C|50.59921|5.34477|Avalanche de Saveurs|
+F|50.50715|5.32719||
+F|50.51214|5.37337|Cimetière|
+F|50.51401|5.22352||
+F|50.51524|5.25469|Cimetière de la Sarte|
+F|50.52253|5.22927|Cimetière de la Buissière|
+F|50.52408|5.21963||
+F|50.52640|5.26345|Cimetière de Tihange|
+F|50.53026|5.28868||
+F|50.53116|5.22068||
+F|50.53903|5.20694|Cimetière de Wanze|
+F|50.53956|5.20537||
+F|50.54046|5.33023||
+F|50.54150|5.28027||
+F|50.54832|5.27554|Cimetière d'Ampsin|
+F|50.54900|5.39406|Cimetière de Aux Houx|
+F|50.55024|5.30481||
+F|50.55078|5.31126||
+F|50.55315|5.23740|Cimetière d'Antheit|
+F|50.55333|5.23797|Tombe de guerre du Commonwealth|
+F|50.55359|5.35641||
+F|50.56240|5.33450||
+F|50.56296|5.22581|L'ancien cimetière de Vinalmont|
+F|50.56556|5.22994|Cimetière de Vinalmont|
+F|50.56726|5.27307||
+F|50.57455|5.31720|Cimetière de Jehay|
+F|50.57760|5.32297||
+F|50.58479|5.39697|Nouveau cimetière d'Engis|
+F|50.58554|5.30363||
+F|50.58559|5.35627||
+F|50.58938|5.28087||
+F|50.59207|5.23133||
+F|50.59304|5.35715||
+F|50.59893|5.35844||
+M|50.50214|5.39500|Extra|
+M|50.50231|5.39522|Intermarché Super Tinlot|
+M|50.50260|5.39546|ALDI Tinlot|
+M|50.50590|5.39604|Louis Delhaize|
+M|50.50798|5.39781|Shop & Go|
+M|50.50812|5.39698|La Halle Locale|Tu-Sa 12:00-18:00
+M|50.50905|5.39806|Deux poids deux mesures|
+M|50.51686|5.24001|Carrefour Express|08:00-20:00
+M|50.51780|5.23988|Night and Day|Mo-Su 12:00-02:00
+M|50.51837|5.23917||
+M|50.51871|5.24094|Oxfam Magasins du Monde|
+M|50.51914|5.23857|Épicerie de la Halle|We-Sa 10:00-18:00
+M|50.51914|5.23962|Nightshop|
+M|50.51978|5.24252|Proxie Delhaize|
+M|50.51998|5.23539|Comarché|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00; Su 08:00-13:00
+M|50.52124|5.21923|Bio-Planet|Mo-Th,Sa 09:00-19:30; Fr 09:00-20:00
+M|50.52252|5.21852|Colruyt|Mo-Sa 08:00-20:00; Fr 08:00-21:00
+M|50.52280|5.23308|NR asia supermarket|
+M|50.52388|5.21868|Louis Delhaize|
+M|50.52394|5.21676|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00
+M|50.52446|5.24679|Intermarché|
+M|50.52457|5.23550|Près de chez vous|
+M|50.52487|5.21806|Carrefour Market|Mo-Fr 08:30-19:30; Sa 08:30-19:00; Su 08:30-18:00
+M|50.52551|5.23437|Huy Express|
+M|50.53044|5.27735|Bio Dis-moi|Mo-Fr 09:30-18:30; Sa 09:30-18:00
+M|50.53249|5.26304|Intermarché|Mo-Su 08:00-19:00
+M|50.53311|5.25063|ALDI|
+M|50.53330|5.26153|Proxy Delhaize|Mo 09:30-19:00; Tu-Sa 08:30-19:00; Su 08:30-12:00
+M|50.53349|5.22153|ALDI|
+M|50.53404|5.21854|Eurospar|Mo 13:00-20:00; Tu-Sa 08:00-20:00; Su 08:00-13:00
+M|50.53778|5.23872|Bio Vital|Mo-Th 09:30-18:30; Fr 09:30-19:00; Sa 09:30-18:00
+M|50.53779|5.21182|AD Delhaize Wanze|
+M|50.54054|5.29763|Aldi|Mo-Fr 08:30-19:00
+M|50.54067|5.30098|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00
+M|50.54272|5.30593|Shop & Go|Mo-Su 06:00-22:00
+M|50.54296|5.30805|Drink'Eat store|Tu-Sa 10:00-18:00
+M|50.54467|5.31207|Delhaize|Mo-We,Fr-Sa 08:00-20:00; Th 08:00-19:00; Su 08:00-13:00
+M|50.54550|5.31249||Mo-Su 06:00-21:00
+M|50.54559|5.31267|Esso|
+M|50.54743|5.31675|Amayshop|
+M|50.54798|5.31679|Zeeman|Mo-Fr 09:30-18:00; Sa 09:00-18:00
+M|50.54810|5.31716||
+M|50.55677|5.30457|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.55790|5.36411|Spar Express|Mo-Fr 08:00-18:30; Sa 08:00-17:00; Su off
+M|50.56795|5.27076|Louis Delhaize|
+M|50.57532|5.25904|Intermarché super|Tu-Sa 08:30-19:30; Mo 12:30-19:30; Su 08:00-12:30
+M|50.59018|5.36242|Carrefour|Tu-Sa 08:00-19:30; Su 09:00-18:00; Mo off
+M|50.59235|5.30438|Delhaize|
+M|50.59310|5.30241|Delhaize|
+T|50.51720|5.23723||
+T|50.55624|5.30557||
+T|50.57732|5.32429||
+T|50.59327|5.30281||
+W|50.50980|5.39365||
+W|50.52144|5.23999||
+W|50.52617|5.26334||
+W|50.53573|5.21446||
+W|50.56580|5.22970||

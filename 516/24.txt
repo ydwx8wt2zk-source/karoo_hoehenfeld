@@ -1,0 +1,140 @@
+B|51.60304|4.84178|Go Fresh Bakery|
+B|51.62436|4.93910|Bakkerij Pim Filius|
+B|51.62594|4.94368|Supervlaai|
+B|51.62720|4.85748|Vermeulen & Den Otter|
+B|51.62757|4.85772|Saaba|
+B|51.63328|4.86398|Turkse bakkerij Abla|
+B|51.64344|4.86018|Snelders Brood en Banketlokaal|
+B|51.64370|4.85790|Bakker Bart|
+B|51.64393|4.85584|specialiteitenhuis Kastelijns|
+B|51.64494|4.86375|Patisserie Speekenbrink|
+B|51.64542|4.85621|De Jong Brood en Delicatessen|
+B|51.65811|4.86331|Heidi's Lekkernijenbakkerij|
+B|51.65891|4.86404|Bakkerij Vromans|
+B|51.69645|4.87307|Brood en meer|
+B|51.69682|4.87398|Edwin Broeders|
+B|51.69733|4.87650|Bakkerij Wiercx|
+C|51.61143|4.80823|Bij Snoek (Melkveehouderij, IJsboerderij en Landwinkel)|We-Sa 09:30-21:00
+C|51.62397|4.94742|De Gouden Leeuw|
+C|51.62441|4.93994|Café De Valk|Th 19:00-00:00; Fr 19:30-00:00
+C|51.62486|4.93701|IJssalon Smaak|Tu-Su 12:00-20:00
+C|51.62535|4.94275|Yummi's Aziatische Traiteur|
+C|51.63148|4.84244|Koffiekamer|
+C|51.64373|4.85970|Caffè Perfetto|Mo-Sa 09:00-18:00; Su 12:00-17:00
+C|51.64414|4.86304|Studio Waves Koffiebar|
+C|51.64451|4.86125|IJssalon Via Via|
+C|51.64707|4.85950|Café-Cafetaria Het Bosje|Th-Su 12:00-21:00
+C|51.65888|4.81251|Café de Vier Linden|
+C|51.67594|4.94472|Theetuin "De lage brug"|
+C|51.67678|4.95946|De Frietketel|
+C|51.68569|4.90088|Koffie en Theeschenkerij Landgoed Het Broeck|
+C|51.68735|4.94564|Hieriest|
+C|51.68790|4.94594|'t Trefpunt|
+C|51.69546|4.87453|Timmy's eethuys|
+F|51.61128|4.81648||
+F|51.61640|4.83607||
+F|51.62336|4.93555|Begraafplaats Hervormde Kerk Dongen|
+F|51.62676|4.92684||
+F|51.62999|4.91165||
+F|51.63270|4.93778|Kloosterbegraafplaats Zusters van Dongen|
+F|51.63285|4.93854|Rooms-Katholieke begraafplaats Dongen|
+F|51.63853|4.87453||
+F|51.63970|4.82003|Joodse Begraafplaats|
+F|51.64141|4.85126|Protestantse begraafplaats Oosterhout|
+F|51.64317|4.96644||
+F|51.64518|4.87568||
+F|51.64518|4.90156||
+F|51.64541|4.87321||
+F|51.65756|4.94834||
+F|51.66007|4.81344||
+F|51.67574|4.96023||
+F|51.67697|4.98955||
+F|51.67698|4.98864||
+F|51.67790|4.98869||
+F|51.67802|4.98972||
+F|51.68649|4.94659|RK Begraafplaats St. Bartholomeus- en Barbarakerk|
+F|51.68770|4.90597|RK Begraafplaats Sint Bavo|
+F|51.68795|4.94639|Protestants kerkhof Waspik|
+F|51.68832|4.94659|Protestants kerkhof Waspik|
+F|51.69162|4.98807|NH begraafplaats|
+F|51.69252|4.94226||
+F|51.69328|4.87372|Kerkhof OLV Hemelvaart Raamsdonksveer|
+F|51.69357|4.84200||
+F|51.69391|4.90593|Nieuwe kerkhof Lambertuskerk|
+F|51.69440|4.90448|Oude Kerkhof Hervormde Lambertuskerk|
+M|51.60313|4.84174|SPAR express|24/7
+M|51.60946|4.82258|Jumbo|
+M|51.60974|4.82268|ALDI|
+M|51.60985|4.88907|'t Haasje|
+M|51.61189|4.85661||
+M|51.61811|4.94318|Nettorama|
+M|51.62529|4.94250|Albert Heijn|Mo-Sa 08:00-21:00; Su,PH 09:00-21:00
+M|51.62647|4.94389|ALDI|
+M|51.62697|4.85847|Lidl|Mo-Sa 08:00-21:00; Su 08:00-20:00
+M|51.62718|4.92271|Supermarkt|
+M|51.62752|4.85669|Jumbo|Mo-Su 08:00-21:00
+M|51.62762|4.85828|Albert Heijn|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00
+M|51.62768|4.85802|Toko Noor|
+M|51.62787|4.94239|Jumbo|
+M|51.62832|4.86684||Mo-Fr 06:30-22:30; Sa 07:30-22:30; Su 08:00-22:30
+M|51.62917|4.92780|OK Shop|Mo-Fr 06:30-21:00; Sa 07:00-21:00; Su 09:00-21:00
+M|51.63103|4.93791||Mo-Fr 06:30-21:00; Sa 08:00-21:00; Su 09:00-21:00
+M|51.63104|4.83174|Foodmarket|Mo-We 08:00-18:00; Fr 08:00-19:00; Sa 08:00-18:00; Su 08:00-17:00
+M|51.63150|4.92489|Polski Winkel Oliwia|
+M|51.63336|4.86352|Vera Markt|
+M|51.63536|4.86872|Polski Market|
+M|51.63553|4.93113|Lidl|Mo-Sa 08:00-21:00; Su 08:00-20:00
+M|51.63603|4.86153|Polski sklep Oosterhout Baltik|
+M|51.63714|4.86881|Nettorama|
+M|51.64147|4.95239|Natuurlijk Henriëtte|
+M|51.64230|4.85302|Jumbo|Mo-Su 08:00-21:00
+M|51.64249|4.87053|ALDI|
+M|51.64310|4.86056|Albert Heijn|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00
+M|51.64357|4.86006|Broeders Gezondheidsw|
+M|51.64611|4.85900|Ün Sal versmarkt|
+M|51.64730|4.83273|PLUS|Mo-Fr 08:00-20:00; Sa 08:00-19:00; Su 10:00-18:00
+M|51.64961|4.86951|Shell Select|Mo-Fr 06:00-22:00; Sa 07:00-22:00; Su 09:00-22:00
+M|51.65116|4.85253|ALDI|Mo-Sa 08:00-20:00; Su 10:00-18:00
+M|51.65119|4.85914|Nettorama|
+M|51.65820|4.86349|Jumbo|Mo-Su 08:00-21:00
+M|51.65823|4.94124|Coop|Mo-Sa 08:00-19:30; Su 11:00-17:00
+M|51.65926|4.86365|Albert Heijn|Mo-We 08:00-20:00; Th,Fr 08:00-21:00; Sa 08:00-20:00; Su 16:00-19:00
+M|51.65950|4.86418|Marhaba|
+M|51.67324|4.82437|PerSzè|Mo-Fr 06:00-20:00; Sa 08:00-17:00; Su 10:00-17:00
+M|51.67360|4.81948|OK Shop|24/7
+M|51.67619|4.82708|SPAR express|Mo-Fr 05:30-21:00; Sa-Su 06:00-21:00
+M|51.68611|4.94312|PLUS Picokrie|
+M|51.68763|4.94698|ALDI|
+M|51.69167|4.89000||Mo-Fr 07:00-21:00; Sa 07:30-21:00; Sa 08:00-20:00
+M|51.69607|4.87471|Kalash Mini Markt|
+M|51.69623|4.86763|Jumbo|
+M|51.69626|4.87294|Albert Heijn|Mo-Sa 08:00-21:00; Su 08:00-20:00
+M|51.69707|4.85496|SPAR express|Mo-Sa 06:00-21:00; Su 07:00-21:00
+M|51.69730|4.87435|Lidl|Mo-Sa 08:00-21:00; Su 08:00-20:00
+M|51.69777|4.88119||Mo-Fr 06:30-22:00; Sa 08:00-22:00; Su 09:00-22:00
+T|51.61050|4.83298||
+T|51.61592|4.86524||
+T|51.62945|4.82685||
+T|51.63120|4.83181||
+T|51.63860|4.80780||
+T|51.66340|4.83102||
+T|51.67344|4.81953||
+W|51.60276|4.83264||
+W|51.60755|4.81336||
+W|51.60982|4.82596||
+W|51.62182|4.85494||
+W|51.62587|4.94069||
+W|51.62636|4.94343||
+W|51.63819|4.86221||
+W|51.64364|4.96699||
+W|51.64385|4.85881||
+W|51.64506|4.86571||
+W|51.64573|4.90122||
+W|51.65020|4.82440||
+W|51.65530|4.86565||
+W|51.66003|4.81271||
+W|51.66339|4.83102||
+W|51.66450|4.84542||
+W|51.68155|4.94818||
+W|51.68503|4.94438||
+W|51.69749|4.85146||

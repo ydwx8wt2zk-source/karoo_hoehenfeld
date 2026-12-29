@@ -1,0 +1,88 @@
+B|52.41716|9.37748|Ihr Brotkorb|
+B|52.43242|9.32020|Landbäckerei Vehrenkamp|
+B|52.43425|9.32326|Bäckerei Schäfer's|Mo-Sa 07:00-19:00
+B|52.45386|9.35786|Vehrenkamp|Mo-Fr 06:00-17:00; Sa 06:30-17:00
+B|52.45388|9.35871|Bäckerei Vatter|Mo-Sa 07:00-20:00; Su,PH 07:00-13:00
+B|52.45577|9.39931|Bäckerei Hanisch|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su 07:30-10:30
+B|52.45678|9.36079|Bäckerei Pesalla|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-11:00
+B|52.46951|9.22516|Bäckerei Bertermann|Mo-Sa 06:00-19:00; Su 08:00-11:00
+B|52.47094|9.22625|Bäckerei Wulf|Tu-Sa 06:00-13:00; Su 07:30-10:30
+B|52.47351|9.22723|Edeka Backshop|
+B|52.48941|9.29283|Hofbackstube|07:30-16:00; Mo,We off
+B|52.48953|9.28931|Kuchenmanufaktur|Th-Fr 11:00-17:00; Sa 11:00-16:00
+C|52.40371|9.31363|Blumen-Cafe|Tu-Fr 13:30-18:00, Sa 09:30-14:00, Su[1] 09:30-18:00
+C|52.43406|9.32770|Eiscafé Classico|
+C|52.43605|9.20721|Waldkrone|
+C|52.43957|9.34654|Hofcafe Zum Bullenstall|We-Su 09:00-18:00
+C|52.44133|9.25764|Café und Rösterei Koboldt|We-Su,PH 14:00-18:00; Mo-Tu off
+C|52.44704|9.26048|Biobäckerei mit Cafegarten, Norbert Honeck|Sa 06:30-14:00; May-Sep We 12:00-17:00 "Holzbackofen Tag"
+C|52.45233|9.35334|Oma Lisas Teestübchen|Mo off; Tu-Su 09:00-17:00; PH 09:30-17:00
+C|52.45235|9.35403|Café Mels|09:00-19:00
+C|52.45243|9.35074|Park-Cafe|
+C|52.45408|9.35314|Bruders|
+C|52.45414|9.35263|Aurelios|Tu-Su,PH 10:00-19:00
+C|52.45423|9.35175|Cafe Dornbusch|Tu-Su 11:00+
+C|52.45430|9.35305|Buon Giorno|
+C|52.45436|9.35116|Eiscafé Winkel Gasse|Mar-Oct 11:00-17:00
+C|52.45464|9.35091|Garziano Eiszeit|
+C|52.45467|9.35084|Bootshaus|
+C|52.45471|9.35073||
+C|52.45500|9.35135|Eiscafe am Meer|
+C|52.45509|9.35580|Nanis|Mo-Su 17:00-20:30,08:00-10:30 "Frühstücksbuffet mit Anmeldung"
+C|52.45539|9.35271|Enghus|Tu-Su 09:00-17:00
+C|52.45562|9.35340|Cafe und Restaurant Hafenblick|
+C|52.45823|9.36495|Café in der Leinenfabrik|Tu-Su,PH 10:00-18:00
+C|52.48679|9.30588|Café "La mer"|
+C|52.48869|9.31330|del Mar, Bistro|Th-Mo12:00-17:00
+C|52.48904|9.31591|Birgit's Cafe|09:00-19:00
+C|52.48909|9.28882|Flying Barista|Mo-Su 09:00-17:00
+C|52.48931|9.31503|Birgit's Café|
+C|52.49044|9.32308|Schilfhütte|Th-Su 09:00-17:00; Mo 09:00-17:00 "(wetterbedingt)"; Tu-We off
+F|52.41256|9.26062||
+F|52.41347|9.35275|Friedhof Mesmerode|
+F|52.42124|9.37644|Friedhof Bokeloh|
+F|52.42564|9.25503||
+F|52.43455|9.33249|Friedhof Hagenburg|
+F|52.43653|9.21765||
+F|52.44018|9.38364|Jüdischer Friedhof|
+F|52.44721|9.25929||
+F|52.45521|9.36153|Friedhof Steinhude|
+F|52.45543|9.39243|Friedhof Großenheidorn|
+F|52.45568|9.39259|Friedhof Großenheidorn|
+F|52.48206|9.22758||
+F|52.48237|9.23048|Friedhof Rehburg|
+F|52.48940|9.28628||
+M|52.41729|9.37686|Dorfladen Bokeloh|Mo-Fr 07:00-18:00; Sa 07:00-14:00
+M|52.42026|9.23598|Kleiner Laden|Mo,Tu,Th,Fr 07:00-12:00, 16:00-18:00; We,Sa 07:00-12:00
+M|52.43448|9.32332|EDEKA|Mo-Sa 07:00-20:00
+M|52.43544|9.35584|Aldi|Mo-Sa 07:00-20:00
+M|52.45383|9.35894|Combi|Mo-Sa 07:00-21:00; Su,PH 08:30-16:00
+M|52.45462|9.35974|Lidl|Mo-Sa 07:00-21:00; Su,PH 09:00-16:00
+M|52.45588|9.39935|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|52.46933|9.22484|REWE|Mo-Sa 07:00-22:00
+M|52.47345|9.22695|EDEKA|Mo-Sa 07:00-21:00
+M|52.47821|9.22996|PENNY|Mo-Sa 07:00-21:00
+M|52.48964|9.29214|nah & frisch|Mo-Sa 07:30-13:00,15:00-18:30
+T|52.42584|9.32648||
+T|52.44201|9.20124||
+T|52.44244|9.31994||
+T|52.44864|9.34207||Apr-Sep: Mo-Su 06:00-20:00; Oct-Mar: Fr-Su 09:00-18:00
+T|52.44881|9.35484||
+T|52.45209|9.35236|Toilettenanlage Parkplatz Bruchdamm|Apr-Sep 06:00-20:00; Oct-Mar 09:00-18:00
+T|52.45234|9.35430||
+T|52.45272|9.34994||
+T|52.45477|9.35173|Öffentliche Toilettenanlage - Neuer Winkel|Apr-Sep: Mo-Su 07:00-21:00; Oct-Mar: Mo-Fr,Su 09:00-18:00; Sa 07:30-18:00
+T|52.46024|9.30695||
+T|52.46266|9.36074||
+T|52.46357|9.35914||
+T|52.48844|9.31240||
+T|52.48886|9.28941|Behinderten WC|
+T|52.48918|9.28868|Öffentliches WC|
+T|52.48983|9.29412||
+T|52.49325|9.33269||
+T|52.49967|9.35755||
+W|52.41224|9.26104||
+W|52.44056|9.38616||
+W|52.45284|9.35144||
+W|52.45567|9.39269||
+W|52.47410|9.23341||

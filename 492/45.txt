@@ -1,0 +1,126 @@
+B|49.20021|9.14701|Beck|
+B|49.20454|9.00006|Bäckerei Förch|Mo-Sa 07:00-21:00; Su 08:00-11:00
+B|49.21034|9.05952|Bäckerei Feil|Mo-Fr 05:00-18:30, Sa 05:00-13:00, Su 08:00-11:00
+B|49.21083|9.06510|Beck|
+B|49.21400|9.09249|Bäckerei Betz|
+B|49.22741|9.16246|Weck Eck|
+B|49.22912|9.18976|Stadtbäckerei Frick|Mo-Fr 08:00-22:00; Sa 08:00-23:00
+B|49.22913|9.18957|Frick|Mo-Sa 08:00-24:00
+B|49.22920|9.15614|Markt-Bäckerei|
+B|49.22951|9.16253|Eibauer|Mo-Fr 06:30-18:00; Sa 06:00-17:00; Su 08:00-17:00
+B|49.22997|9.15721|Eibauer|Mo-Fr 06:00-18:30; Sa 06:00-13:00
+B|49.23320|9.19591|Bäckerei Hirth|
+B|49.23538|9.09386|Stadtbäckerei Frick|Mo-Sa 07:00-20:00; Su 08:00-11:00
+B|49.23599|9.19380|Bäckerei Hirth|Mo-Su 08:00-21:00
+B|49.23618|9.09847|Bäckerei Förch|Mo-Sa 07:00-21:00; Su 08:00-11:00
+B|49.23820|9.16688|Bäckereicafé Härdtner|Mo-Fr 06:00-18:30; Sa 07:00-17:00; Su 08:00-18:00
+B|49.23830|9.10208|Café am Carré|Mo-Fr 06:30-19:00; Sa 06:30-18:00; Su 08:00-18:00
+B|49.23999|9.10015|Bäckerei Härdtner|
+B|49.24332|9.13546|Konditorei Fahrbach|
+B|49.24411|9.16384|Bäckerei Gaschler|Mo-Fr 05:00-17:30; Sa 05:00-12:00; Su 07:00-10:00
+B|49.24559|9.16417|Bäckerei Hirth|Mo-Sa 06:30-19:00
+B|49.24992|9.19499||
+B|49.25093|9.19670|Duttenberger Backhaus|Tu,Th 06:30-14:00
+B|49.25589|9.04255|Bäckerei Blum|
+B|49.26225|9.14811|Bäckerei Hofmann|Mo-Sa 06:00-12:00, Tu,Th,Fr 14:00-18:00
+B|49.28089|9.16532|Marktbäckerei|Mo-Sa 07:00-21:00
+B|49.28428|9.15938|Bäckerei Café Denzer|Mo-Fr 06:00-18:30; Sa 06:00-13:00; Su 08:00-11:00
+B|49.29067|9.08209|Bäckerei Fürll|Mo-Fr 06:00-12:00,14:30-17:30; Sa 06:30-12:00
+C|49.21081|9.06981|Café 24|
+C|49.22946|9.16236|Altstadt Café|
+C|49.22977|9.16121|Altstadt Café|
+C|49.22981|9.16179|Café Anna Blume|Su 10:00-18:00; Mo,Th-Sa 09:00-18:00
+C|49.22983|9.16137|Königsblau Café|PH,Su 10:00-18:00
+C|49.23015|9.16054|Café Konditorei Feyerabend|We-Sa 10:00-17:30; Su,PH 11:00-17:00; Mo-Tu off
+C|49.23020|9.16186|La Piazza|Mo-Su 12:00-19:00
+C|49.23898|9.10306|boutique Bäckerei und Cafe|
+C|49.23902|9.11450|Café Marly|We-Su 10:00-18:00;Mo-Tu off
+C|49.23933|9.10823|Eiscafe Pando|
+C|49.23956|9.10776|Luna Bar|
+C|49.23970|9.10272||
+C|49.24128|9.11175|Park Café|
+C|49.24202|9.10009|Juelline Schmuckcafe|Tu-Fr 10:00-19:00; Sa 10:00-18:00; Su 14:00-19:00
+C|49.24397|9.09190|Vis a Vis|Mo-Fr 09:00-18:00; Sa,Su 14:30-18:00
+C|49.25107|9.11911|Cafe Bistro Römersee|Mo,Th-Su 14:00-23:00 // "nach Vereinbarung"
+C|49.26831|9.09035|Betz|Mo-Fr 06:00-18:00; Sa 06:00-12:30; Su 08:00-17:00; PH off
+C|49.27098|9.08740|Michel's Cafe-Bistro-Biergarten|We-Sa 17:00-24:00; Su 15:00-24:00
+C|49.28589|9.15829|Schell Schokoladenmanufaktur|
+C|49.28985|9.16966|Hofgut Hohschön|Fr-Sa 15:00+; Su 14:00+; PH 14:00+
+C|49.29142|9.15241|Eisautomat Bauernhofeis|
+F|49.20645|9.05720|Friedhof Fürfeld|
+F|49.21549|9.09301|Friedhof Bonfeld|
+F|49.22316|9.05830|Friedhof Treschklingen|
+F|49.22883|9.15334|Friedhof Bad Wimpfen|
+F|49.22976|9.18536||
+F|49.23727|9.19034|Friedhof Bad Friedrichshall-Jagstfeld|
+F|49.23886|9.15440|Jüdischer Friedhof|
+F|49.24296|9.13183|Friedhof Hohenstadt|
+F|49.24328|9.09824|Friedhof Bad Rappenau|
+F|49.24548|9.06128|Friedhof Babstadt|
+F|49.24608|9.09866|Jüdischer Friedhof|
+F|49.24697|9.16687|Friedhof Offenau|
+F|49.25218|9.11491||
+F|49.25258|9.19825|Friedhof Duttenberg|
+F|49.25658|9.04417|Friedhof Obergimpern|
+F|49.26393|9.14749|Friedhof Heinsheim|
+F|49.26521|9.12376|Jüdischer Friedhof Heinsheim|
+F|49.26909|9.01013|Friedhof Untergimpern|
+F|49.26948|9.09380|Friedhof Siegelsbach|
+F|49.26949|9.09283|Friedhof Siegelsbach "Unter Bäumen"|
+F|49.27670|9.19441|Friedhof Bachenau|
+F|49.27974|9.15786|Friedhof Gundelsheim|
+F|49.28070|9.13347|Friedhof Burgkapelle Guttenberg|
+F|49.28513|9.13244|Friedhof Neckarmühlbach|
+F|49.28923|9.08330|Friedhof Hüffenhardt|
+F|49.29015|9.03898|Friedhof Wollenberg|
+F|49.29153|9.15372|Friedhof Michaelsberg|
+F|49.29963|9.14324|Friedhof Haßmersheim|
+M|49.20019|9.14717|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|49.21018|9.05913|Siam Asiatische Lebensmittel|
+M|49.21093|9.06515|Penny|Mo-Sa 07:30-22:00;Su,PH off
+M|49.21398|9.09415|Landmarkt Bonfeld|Mo-Su 05:00-23:00
+M|49.22922|9.15622|EDEKA Dannenberg|Mo-Fr 08:00-20:00; Sa 07:30-20:00; Su,PH off
+M|49.22929|9.18932|Rewe|Mo-Sa 08:00-24:00; PH off
+M|49.22979|9.16117|Mamu shop|Tu-Fr 10:00-18:00; Sa 10:00-16:00
+M|49.23144|9.18136|Semi Markt|
+M|49.23151|9.13749||
+M|49.23515|9.09396|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|49.23551|9.09257|Happy Shopping|Mo-Fr 08:00-18:30; Sa 08:00-16:00; Su off
+M|49.23584|9.19391|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.23591|9.09647|Kaufland|Mo-Sa 07:00-22:00
+M|49.23607|9.09847|REWE|Mo-Sa 08:00-22:00
+M|49.23686|9.10001|Lidl|Mo-Sa 07:00-22:00
+M|49.23745|9.09608|DankBar|Tu, Th 16:00 - 18:00
+M|49.23869|9.09466|Aldi Süd|Mo-Sa 08:00-20:00; Su off
+M|49.23900|9.10234|Naturata|Mo-Fr 08:30-18:30;Sa 08:30-14:00;Su,PH off
+M|49.23917|9.16789|Lidl|Mo-Sa 07:00-22:00
+M|49.23983|9.10229|Weltladen|Mo-Sa 09:00-12:00; Mo,Tu,Th, Fr 15:00-18:00; PH off
+M|49.24024|9.10110|Iris|Mo-Fr 10:00-14:00, 15:00-19:00; Sa 09:00-15:00
+M|49.24472|9.16339|Service Point Winter & Pfahl|
+M|49.24885|9.12263|NORMA|Mo-Sa 07:00-21:00; Su,PH off
+M|49.25529|9.04134|Landmarkt Obergimpern|Mo-Su 05:00-23:00
+M|49.26544|9.08866|Penny|Mo-Sa 07:30-21:00; Su,PH off
+M|49.28094|9.16518|Edeka|Mo-Sa 07:00-21:00
+M|49.28146|9.16134|Lidl|Mo-Sa 07:00-21:00
+M|49.28269|9.15861|Ständle|
+M|49.28983|9.16958|Hofgut Hohschön|Mo-Fr 08:00-12:00, 14:00-18:00; Sa 08:00-12:00
+T|49.20829|9.17007||
+T|49.21081|9.06999||
+T|49.22629|9.16033||
+T|49.22960|9.16747||
+T|49.22993|9.16552||
+T|49.23047|9.16263||
+T|49.23104|9.17798||
+T|49.23122|9.15943||
+T|49.23740|9.11734||
+T|49.23761|9.10156||Mo-Su 05:00-23:00
+T|49.24324|9.16818||
+T|49.24605|9.15980||
+T|49.26181|9.14937||
+T|49.28001|9.13497||
+T|49.28528|9.16009||
+W|49.23598|9.14652|Hessenbrünnle|
+W|49.23644|9.14588||
+W|49.24361|9.15040||
+W|49.25516|9.08275||
+W|49.26404|9.14756||

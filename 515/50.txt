@@ -1,0 +1,38 @@
+B|51.51600|10.18551|Bäckerei Peter Mentzel|
+B|51.54230|10.16142|Habenicht|Mo-Fr 06:30-17:00; Sa 06:30-12:00; PH off
+B|51.55350|10.05769|Bäckerbus|We,Fr 10:00-10:15; PH off
+B|51.55659|10.05629|Bäckerbus|We,Fr 09:45-10:00; PH off
+B|51.56613|10.13563|Der Göttinger Feuerbäcker|Sa 07:00-12:00; PH off
+B|51.57212|10.11704|Bäckerei Küster|
+B|51.57230|10.11622|Wüstefeld|
+C|51.50379|10.18192|Tierpension Hanke|
+C|51.54176|10.13375|Zur Seulinger Warte|Sa 14:00+; Su,PH 11:00+
+C|51.56022|10.00400|Roringer Bergcafé|Mo-Fr 08:00-12:00,16:00-18:00; Sa 07:30-12:00; Su,PH off; Jun 1-Dec 31 Mo-Th 09:00-12:00,15:30-18:00; Jun 1-Dec 31 Fr 09:00-12:00,15:30-22:00; Jun 1-Dec 31 Sa 07:30-12:00,14:30-17:00; PH off
+C|51.56855|10.10023|Auszeit – das Café mit Herz|Tu-Su,PH 09:00-17:30
+F|51.50238|10.09913|Friedhof Sattenhausen|
+F|51.50868|10.03775|Friedhof Groß Lengden|Apr 01-Oct 31 Mo-Su,PH 07:00-22:00; Nov 01-Mar 31 Mo-Su,PH 08:00-17:00
+F|51.51670|10.19070||
+F|51.51928|10.09458|Friedhof Falkenhagen|
+F|51.52378|10.18212|Friedhof Desingerode|
+F|51.52852|10.06522|Friedhof Mackenrode|
+F|51.53235|10.19860|Friedhof Esplingerode|
+F|51.53642|10.11493|Friedhof Landolfshausen|
+F|51.54166|10.16836|Friedhof Seulingen|
+F|51.55709|10.06077|Friedhof Waake|
+F|51.56018|10.00465|Friedhof Roringen|
+F|51.56154|10.18997||
+F|51.56603|10.15149|Friedhof Seeburg|
+F|51.56874|10.17732|Friedhof Bernshausen|
+F|51.57389|10.11548|Friedhof Ebergötzen|
+F|51.58584|10.15514|Friedhof|
+F|51.58916|10.12351|Friedhof Krebeck|
+F|51.59806|10.07143|Friedhof Holzerode|
+F|51.59940|10.01999|Friedhof Billingshausen|
+M|51.52960|10.06375|Linde Natur|Mo-We 09:00-18:00; Fr 09:00-18:00, Sa 08:00-12:00
+M|51.55548|10.05580|Brothofladen|Mo-Fr 08:30-18:00; Sa 08:30-13:00; PH off
+M|51.56030|10.00400|Unser Laden|Mo-Fr 08:00-12:00, Sa 07:30-12:00, Tu 15:00-18:00, Mo,We,Th 16:00-18:00, Fr 16:00-22:00, Su 14:30-17:00
+M|51.57228|10.11611|EDEKA|Mo-Sa 07:00-20:00; PH off
+T|51.56327|10.15823||
+T|51.56937|10.10538||
+T|51.59959|10.15476||
+W|51.51205|10.06947||

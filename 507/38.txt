@@ -1,0 +1,83 @@
+B|50.74226|7.71443|Hehl's BackStop|Mo-Fr 05:30-18:30; Sa 06:00-17:30; Su 08:00-17:30
+B|50.76572|7.67381|Bäckerei Schneider|
+B|50.76729|7.67607|Scheffel Backwaren|Mo-Sa 07:00-21:00; Su 08:00-11:00
+B|50.77749|7.72831|Bäckerei Schneider|
+C|50.72376|7.73393|Alte Mühle|Su, PH 14:00-18:00
+C|50.73803|7.67568|Hofcafé|Th,Fr,Sa 18:00+, Su 10:00+ // "Nach Vereinbarung"
+C|50.73820|7.65217|Café-Pension Wirths|
+C|50.76576|7.67410|Eiscafé Riviera|Mo-Su,PH 11:00-20:00
+C|50.77350|7.65606|Café "Die Station"|Oct 29-Nov 01,Nov 05-08,Nov 12-15,Nov 19-22,Nov 26-29 11:00-18:00
+C|50.77999|7.74588|Der Garten|
+C|50.78173|7.73580|Backhaus Pieroth|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su,PH 07:30-17:00
+C|50.78270|7.73891|El Palacio|11:30-22:00
+C|50.78271|7.73445|La Giù Eismanufaktur|Mo-Su 11:00-19:00
+C|50.79682|7.61034|Bella Sarrisa|
+C|50.79740|7.64114|Martinas Landcafé|Sa 17:00-20:30; Su 13:00-18:00
+C|50.79887|7.60796|Gilgen's|
+F|50.70289|7.71452|Friedhof Giesenhausen|
+F|50.70568|7.67145|Friedhof Mammelzen|
+F|50.70675|7.62975|Friedhof Kettenhausen|
+F|50.70804|7.64809|Friedhof Dieperzen|
+F|50.71216|7.75324|Friedhof Heimborn|
+F|50.71261|7.66240|Friedhof Niedererbach|
+F|50.71268|7.64112|Friedhof Bachenberg|
+F|50.71570|7.63681|Friedhof Busenhausen|
+F|50.71840|7.68114|Friedhof Volkerzen|
+F|50.71917|7.78755||
+F|50.71966|7.76218|Friedhof Mörsbach|
+F|50.71981|7.72597|Friedhof Idelberg|
+F|50.72075|7.69501|Friedhof Eichelhardt|
+F|50.72102|7.61637|Friedhof Heupelzen|
+F|50.72294|7.78767|Friedhof Mörsbach|
+F|50.72403|7.73824|Friedhof Stein-Wingert|
+F|50.72707|7.70097|Friedhof Isert|
+F|50.72722|7.70088||
+F|50.73173|7.74897||
+F|50.73318|7.63089||
+F|50.73330|7.69383|Friedhof Racksen|
+F|50.73474|7.65851|Friedhof Hilgenroth|
+F|50.73657|7.67089|Friedhof Marienthal|
+F|50.73800|7.60921|Friedhof Ölsen|
+F|50.74160|7.77200|Friedhof Fensdorf|
+F|50.74192|7.73544|Friedhof Helmeroth|
+F|50.74195|7.62168|Friedhof Birkenbeul|
+F|50.74446|7.70808|Friedhof Bruchertseifen|
+F|50.74988|7.77290|Friedhof Selbach|
+F|50.75076|7.66515|Friedhof Breitscheidt|
+F|50.75551|7.65316|Friedhof Unterschützen|
+F|50.76051|7.67434|Jüdischer Friedhof Hamm|
+F|50.76388|7.65237|Friedhof Pracht|
+F|50.76633|7.66702|Evangelischer Friedhof|
+F|50.76822|7.70728|Friedhof Oettershagen|
+F|50.77000|7.67480|Katholischer Friedhof|
+F|50.77092|7.67304|Kommunaler Friedhof|
+F|50.77293|7.75124|Friedhof Schönstein|
+F|50.77376|7.64247||
+F|50.77554|7.62309||
+F|50.77896|7.72503|Friedhof Wissen|
+F|50.77925|7.69623||
+F|50.77940|7.69590|Friedhof Etzbach|
+F|50.77969|7.67359|Friedhof Fürthen|
+F|50.78741|7.71640|Kommunalfriedhof|
+F|50.78749|7.79444||
+F|50.78771|7.68814|Friedhof Bitzen|
+F|50.79345|7.64406||
+F|50.79518|7.62090||
+F|50.79611|7.66667||
+M|50.76180|7.68764|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|50.76203|7.68479|Penny|
+M|50.76744|7.67622|REWE am besten PETZ|
+M|50.77329|7.65621|Wäller24|24/7
+M|50.77519|7.72573|Lidl|Mo-Sa 07:00-21:00
+M|50.77734|7.72840|Rewe am Besten Petz|Mo-Sa 07:00-21:00
+M|50.78078|7.73316|Ege|
+M|50.78098|7.74158|Rewe|Mo-Sa 07:00-22:00
+M|50.78195|7.73843|Norma|Mo-Sa 07:00-20:00
+M|50.78199|7.73792|Schmandmarie Bioladen|We-Fr 08:00-12:30,14:30-18:00; Sa 07:30-14:00
+M|50.78279|7.73077|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.79888|7.60756|REWE:XL|Mo-Sa 07:00-21:00; PH off
+T|50.77983|7.79811||
+T|50.78067|7.73769||Mo-Su 09:00-19:00
+T|50.78082|7.73486||
+T|50.78275|7.73909||
+T|50.78305|7.73844||

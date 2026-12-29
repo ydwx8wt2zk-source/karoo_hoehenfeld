@@ -1,0 +1,26 @@
+B|51.63590|4.36996|Bakhuys|
+B|51.69021|4.21314|Bakkerij Koese|Mo-Sa 07:30-17:30
+C|51.63831|4.37363|Havenzicht|
+C|51.69875|4.26501|Receptie Camping De Lage Werf|
+F|51.60278|4.27288||
+F|51.62921|4.36226|Begraafplaats Molenkreek|
+F|51.63484|4.37027|Begraafplaats "Rustpunt in Beweging"|
+F|51.63541|4.37448|R.K. Begraafplaats|
+F|51.68375|4.34949||
+F|51.68381|4.34954||
+F|51.68725|4.34757||
+F|51.68725|4.34759|Nieuwe Algemene Begraafplaats|
+F|51.68737|4.28186||
+F|51.68840|4.21487|Begraafplaats Watersnoodramp 1953|
+F|51.69193|4.21231||
+F|51.69210|4.20392|RK begraafplaats|
+F|51.69239|4.20128|Algemene Begraafplaats|
+M|51.63605|4.37019|Albert Heijn|
+M|51.68231|4.34689|PLUS|Mo-Sa 08:00-20:00
+M|51.68955|4.21289|ALDI|
+M|51.68960|4.21316|Albert Heijn|Mo-Sa 08:00-21:00
+M|51.69675|4.22809|Shell Shop|24/7
+T|51.61151|4.27529||
+T|51.61295|4.27731||
+T|51.69884|4.26495||
+W|51.63763|4.37326||

@@ -1,0 +1,176 @@
+B|52.00836|8.69817|Kriemelmann|
+B|52.01104|8.70236|Hensel|
+B|52.01170|8.70106|Hensel|Mo-Sa 07:00-19:00
+B|52.02002|8.60131|Wester|
+B|52.02040|8.76399|Brinkmann’s Backstube|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-11:00,14:00-17:00
+B|52.02836|8.60307|Hosselmann|Mo-Sa 07:00-18:00; Su 08:00-17:00
+B|52.03043|8.60532|Bäckerei Kriemelmann|
+B|52.03127|8.60436|Bäckerei Schmidt|Mo-Fr 06:30-18:00, Sa 06:30-13:30, Su 07:30-16:30
+B|52.03288|8.60874|Bäckerei Schmidt|Mo-Sa 07:00-20:00
+B|52.03324|8.61095|Rolf|Mo-Fr 06:00-20:00; Sa 07:00-18:00; Su 08:00-11:00
+B|52.03503|8.75704|Cord Arning|
+B|52.03970|8.60084|Lamm|Mo-Sa 07:30-19:00
+B|52.04791|8.63659|Olsson|
+B|52.05991|8.61831|Bürenkemper|
+B|52.06111|8.73418|Bäckerei Hensel|Mo-Fr 06:00-18:30, Sa 05:00-13:00, Su 08:00-11:00
+B|52.06247|8.73733|Schmidt|
+B|52.06308|8.68248|Bäckerei Lockhausen|Mo-Fr 06:00-16:00; Sa-Su 07:00-12:00; PH 08:00-12:00
+B|52.06877|8.75371|Hensel|
+B|52.07026|8.60271|Pollmeier|
+B|52.07030|8.60137|Bäckerei Karlchen's Backstube|Mo-Sa 07:00-20:00; Su 08:00-11:00
+B|52.07061|8.60235|Rolf|
+B|52.07185|8.76032|Wiebusch|Mo-Fr 05:00-17:00; We 05:00-12:30; Sa 05:00-12:00; Su 07:30-15:00
+B|52.07411|8.75859|Hensel|
+B|52.07628|8.75680|Gölbasi|07:00-19:00
+B|52.07667|8.75343|Brotzeit|
+B|52.07755|8.65128|Karlchen's Backstube|Mo-Sa 07:00-20:00, Su 08:00-11:00; PH 08:00-11:00
+B|52.08233|8.74894|Beni Bäckerei|
+B|52.08346|8.76282|Brotkörbchen|
+B|52.08439|8.74536|Schmidt|
+B|52.08604|8.74578|Karlchens Backstube|Mo-Fr 07:30-18:00; Sa 07:30-13:30; Su 09:00-17:00
+B|52.08661|8.74534|Meffert|Mo-Fr 08:00-18:00; Sa 07:30-13:00
+B|52.08840|8.74003|Karlchen's Backstube|Mo-Fr 06:00-14:30; Sa 06:00-13:00; Su 08:00-11:00
+B|52.08864|8.73146|Bäckerei Hensel|
+B|52.08896|8.75671|Bäckerei Missing|
+B|52.08948|8.75893|Bäckerei Hensel|
+B|52.09007|8.73834|Bäckerei Bulla|
+C|52.00729|8.64343|Landcafé Meerkotten|Fr 09:30-18:00; Sa 09:30-14:00; Su 14:00-18:00; Mo-Tu off // "Kaffeetrinken für Trauerfeiern sind auch montags und dienstags möglich. Bitte sprechen Sie uns an."; We-Th off // "für Gruppen ab 10 Personen auf Anfrage"
+C|52.01169|8.69972|Cafe im Eck|
+C|52.01194|8.60564|La Crema|
+C|52.01231|8.69876|Café 104|Th-Fr 10:00-18:00; Sa 14:00-18:00; Su 11:30-18:00
+C|52.01264|8.70022|Eiscafe Cortina|
+C|52.01798|8.63522|Segafredo|
+C|52.02005|8.60051|Cerdo Breakfast Club|Mo-Fr 07:00-17:00; Sa,Su,PH 08:00-17:00
+C|52.02452|8.77805|Zieglerstuben|We-Su,PH 11:00-17:00
+C|52.02714|8.62814|manna / MÜHLENCAFÉ|
+C|52.03194|8.60468|Monte Pelmo est. 1973|10:00-22:00
+C|52.03291|8.75715|Eiscafe Rimini|Mo-Su,PH 11:00-21:00
+C|52.05687|8.72228|Eiscafe Cortina|
+C|52.05867|8.72830|Italienisches Eis-Café Lerose|
+C|52.05916|8.73023|Schmidt|
+C|52.05966|8.74963|Mühlencafe|
+C|52.06943|8.60656|Eiscafe Cortini|
+C|52.07044|8.75491|Sport Cafe Izmit|
+C|52.07113|8.75737|Eiscafe Roma|
+C|52.07169|8.75823|Cafe am Kirchplatz|Th,Fr 13:30-17:30
+C|52.07175|8.66398|Segafredo|
+C|52.07328|8.75777|Eiscafe Sisina|
+C|52.07750|8.75050|Backhaus Hensel|
+C|52.07917|8.65255|Cafe Hensel|
+C|52.08031|8.66236|Eiscafé Amigelato|
+C|52.08304|8.74715|Senioren Internet-Café|
+C|52.08318|8.74674|Ambiente & Cafe|
+C|52.08329|8.74689|Eiscafe Herzhaft|Mo,Tu,Th,Fr 11:00-18:00; Sa 10:00-18:00; PH,Su 11:00-18:00
+C|52.08330|8.74759|Klartext|
+C|52.08392|8.74559|Eisstübchen am Salzhof|
+C|52.08392|8.74710|Jugendcafé Kiwi|
+C|52.08452|8.74559|Eiscafe Dolomiti|07:30-21:00
+C|52.08457|8.74694|Klein Grünauer|
+C|52.08466|8.74552|Mary's Softeis & mehr|
+C|52.08539|8.74531|Sweety Crêpes & More|Mo-Su 12:00-22:00
+C|52.08539|8.74539|Esquina|
+C|52.08539|8.74619|Café Rosenbogen|Mo,PH off; Tu 14:00-18:00; We-Fr 09:30-18:00; Sa 09:30-17:00; Su 14:00-17:00
+C|52.08628|8.74574|Café Milano|Mo-Su 10:00-22:00
+C|52.08635|8.74546|Dolomiti|
+C|52.08666|8.74672|Eiscafe Therme|
+C|52.08686|8.74731|Park Café|
+C|52.08701|8.74776|Salinen Cafe|
+C|52.08725|8.74606|Rosengarten|
+C|52.08785|8.75185|Salz & Seele|Tu-Fr 11:00-17:00; Sa-Su 10:00-18:00
+C|52.08819|8.74803|Kurpark Hotel Cafe|
+C|52.08906|8.74921|Café Villa Luise|Mo-Su 10:00-18:00; Tu off; We off
+C|52.09029|8.75480|Cafe Extrablatt|Mo-Sa 08:30-24:00; Su 09:00-24:00
+C|52.09112|8.75505|Salzufler Strandhaus|
+C|52.09230|8.74765|Villa Dürkopp|
+C|52.09952|8.72743|Cafe Witthus|
+F|52.00644|8.74573|Friedhof Pottenhausen|
+F|52.00902|8.66531||
+F|52.01441|8.69797|Ev. Friedhof Leopoldshöhe|
+F|52.01525|8.76571|Friedhof Waddenhausen|
+F|52.01541|8.79414|Friedhof Hagen|
+F|52.01762|8.68412|Friedhof Schuckenbaum|
+F|52.02807|8.69310|Erbbegräbnis|
+F|52.02856|8.65436|Waldbegräbnis Gut Eckendorf|
+F|52.03412|8.74996||
+F|52.03724|8.77927||
+F|52.03893|8.69825||
+F|52.04767|8.79901|Friedhof Retzen|
+F|52.04955|8.73714||
+F|52.05402|8.62814|Friedhof Altenhagen|
+F|52.06248|8.68505|Friedhof Lockhausen|
+F|52.06615|8.76474|Funeke-Friedhof|
+F|52.06702|8.75002|Jüdischer Friedhof|
+F|52.06767|8.75060|Werre-Friedhof|
+F|52.06820|8.73375|Friedhof Aspe|
+F|52.07180|8.62851|Erbbegräbnis Familie Pahmeyer|
+F|52.07630|8.66872|Friedhof Büxten|
+F|52.07851|8.61967|Friedhof Stedefreund|
+F|52.08025|8.75003|Friedhof Hoffmannspark|
+F|52.08200|8.64272|Friedhof Elverdissen|
+F|52.08466|8.74109|Jüdischer Friedhof|
+F|52.08702|8.74044|Friedhof Herforder Straße|
+F|52.08952|8.69164|Friedhof Ahmsen|
+F|52.09611|8.73544|Waldfriedhof Obernberg|
+M|52.01108|8.70035|Aldi|Mo-Sa 07:00-20:00
+M|52.01156|8.70319|Lidl|Mo-Sa 07:00-21:00
+M|52.01187|8.70115|REWE|Mo-Sa 07:00-21:00
+M|52.01269|8.69601|EDEKA|Mo-Fr 07:30-20:00; Sa 07:00-20:00
+M|52.02112|8.60623|King's|
+M|52.02143|8.60671|Combi|Mo-Sa 08:00-20:00
+M|52.02785|8.60365||
+M|52.03240|8.60928|Aldi|Mo-Sa 08:00-20:00
+M|52.03299|8.60920|Combi|Mo-Sa 08:00-21:00
+M|52.03314|8.61086|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|52.03553|8.75674|Markant|Mo-Sa 07:00-21:00
+M|52.03982|8.60995|Handelshof Kanne GmbH & Co. KG|Mo-Fr 06:00-18:00; Sa 07:00-18:00
+M|52.04687|8.63702|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su off
+M|52.05986|8.61823|Combi|Mo-Sa 07:00-21:00
+M|52.06075|8.73396|EDEKA Dräger|Mo-Sa 07:00-20:00
+M|52.06251|8.73702|Penny|Mo-Sa 07:00-21:00; Su off
+M|52.06260|8.74768|Spar|
+M|52.06336|8.69211|Aldi|Mo-Sa 07:00-20:00; PH off
+M|52.06591|8.76687|Edeka Siekmann|Mo-Sa 07:00-20:00
+M|52.06781|8.74929|Raiffeisen-Markt BAD SALZUFLEN-SCHÖTMAR|Mo-Fr 09:00-18:30; Sa 09:00-16:00
+M|52.06862|8.75290|Aldi|Mo-Sa 07:00-20:00; PH off
+M|52.06939|8.60682|Nano Markt|
+M|52.06957|8.60751|Aldi|Mo-Sa 08:00-20:00
+M|52.06964|8.60223|Edeka|Mo-Sa 08:00-21:00
+M|52.07019|8.60271|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.07021|8.75678|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|52.07041|8.60141|Combi|
+M|52.07405|8.75898|HIT|Mo-Sa 08:00-22:00
+M|52.07599|8.75350|MARKTKAUF|Mo-Sa 08:00-22:00
+M|52.07641|8.75693|Ünlü Market|Mo-Sa 08:00-20:00
+M|52.07707|8.75309|Lidl|
+M|52.07736|8.75287|Teddy Toys|
+M|52.07773|8.65122|Edeka Dräger|Mo-Fr 08:00-21:00, Sa 07:00-21:00; PH off
+M|52.07787|8.75044|Gardinenland|
+M|52.07797|8.75109|Denns BioMarkt|Mo-Sa 08:00-20:00; Su, PH off
+M|52.08231|8.74813|Rewe|
+M|52.08333|8.76337|Löschdepot|
+M|52.08346|8.74603|Eine-Welt-Laden|
+M|52.08424|8.74681|Bio am Markt|
+M|52.08514|8.74798|Teeladen|Tu-Su 09:00-18:00
+M|52.09069|8.72863|Lidl|
+M|52.09830|8.67382|ALDI Nord|Mo-Sa 07:00-21:00; PH off
+T|52.01124|8.62292|Bistro "Zu Tisch"|
+T|52.01228|8.69871||
+T|52.01776|8.63534||
+T|52.01944|8.63301||
+T|52.02586|8.77926|LWL-Industriemuseum Ziegelei Lage|
+T|52.03969|8.60058|Kundentoilette OBI|
+T|52.06423|8.68467||
+T|52.06626|8.76407||Mo-Fr 08:00-16:00
+T|52.06990|8.75482||
+T|52.07099|8.75976||
+T|52.07207|8.66396||
+T|52.07330|8.66611||
+T|52.08148|8.74143||
+T|52.08185|8.74888||
+T|52.08342|8.74606||
+T|52.08546|8.74488||
+T|52.08687|8.74822||
+T|52.08708|8.75112||
+T|52.08718|8.74953||
+W|52.03181|8.60539||
+W|52.08734|8.75140|Trinkbrunnen-Ausschank|Mo-Su,PH 09:45-12:00,14:45-17:00

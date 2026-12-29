@@ -1,0 +1,29 @@
+B|50.21627|5.91360|A Bon Vi Pan|Tu-Fr 07:30-18:30; Sa 07:30-17:00; Su 07:30-12:30
+B|50.28009|5.91156|Au Pré Fleuri|Tu-Sa 07:30-17:00
+B|50.28643|5.91542|Boulangerie Fonk|
+C|50.21449|5.91361|Brasserie Lupulus|
+C|50.23801|5.80456|Le Bistrot|
+C|50.26578|5.90518||
+C|50.28419|5.97013|Mi Chemin|
+C|50.28657|5.91539|Brasserie Faustine|Mo-Su 18:00-22:00
+F|50.20879|5.91753|Cimetière de Courtil|
+F|50.22065|5.99740||
+F|50.22476|5.91829||
+F|50.22782|5.83914||
+F|50.23837|5.80530|Cimetière de Bihain|
+F|50.24268|5.94386|Cimetière de Rogery|
+F|50.24980|5.83659||
+F|50.25210|5.89650||
+F|50.25604|5.81379|Cimetière d'Hébronval|
+F|50.26621|5.90803|Cimetière de Salmchâteau|
+F|50.26961|5.84387||
+F|50.28315|5.92121|Cimetière de Vielsalm|24/7
+F|50.28396|5.80068||
+F|50.28780|5.86152|Cimetière de Goronne|
+F|50.29151|5.93277|Cimetière de Ville-du-Bois|
+F|50.29627|5.83530||
+M|50.26620|5.90582|Le Petit bénéfice|
+M|50.28339|5.91884|Carrefour Market|Mo-Sa 08:00-18:30; Su 09:00-12:00
+M|50.28631|5.92146|Aldi|Mo-Sa 08:30-19:00; Su,PH off
+M|50.28935|5.91667|Spar|Mo-Sa 08:00-19:00; Fr 08:00-19:30; Su 08:00-12:00
+W|50.26168|5.92093||

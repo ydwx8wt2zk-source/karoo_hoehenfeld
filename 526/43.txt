@@ -1,0 +1,16 @@
+B|52.65613|8.74410|Gratzke|Mo-Sa 05:30-12:00; We off
+B|52.65636|8.74387|Bäckerei Gratzke|
+B|52.68025|8.79493|Bäckerei Voss-Döring|Mo-Fr 05:30-18:00; Sa 05:30-12:30; Su 07:00-11:00
+C|52.67687|8.79429|Cafe Am Stadtsee|
+F|52.62078|8.73308||
+F|52.62922|8.77840|Jüdischer Friedhof Barenburg|
+F|52.66108|8.73121||
+F|52.68591|8.79124|Jüdischer Friedhof|
+M|52.61717|8.79927|Tante Enso Barenburg|
+M|52.62145|8.73051|Varreler Dorfmarkt|Mo-Fr 06:00-12:00,14:00-18:00; Sa 06:00-12:00
+M|52.62282|8.65260|frischmarkt|
+M|52.63094|8.69094|nah und gut|Mo-Fr 08:00-12:30,14:00-18:00; Th 08:00-12:30,14:15-18:00; Sa 08:00-13:00
+M|52.68150|8.79848|CLASSIC|Mo-Fr 06:00-22:00; Sa 07:00-22:00; Su 08:00-22:00
+M|52.68184|8.79828|A & F International Market|Mo-Sa 09:00-18:00
+M|52.68280|8.79529|Netto Marken-Discount|Mo-Sa 07:00-22:00
+T|52.62631|8.65197||

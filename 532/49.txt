@@ -1,0 +1,28 @@
+B|53.24026|9.80098|Bäckerei Weiss|
+B|53.28277|9.87142|Bäckerei Café Kühn|Mo-Th 07:00-13:00; Fr 07:00-18:30; Sa, Su 07:00-12:00
+B|53.28658|9.87078|Bäckerei Grimm|Mo-Fr 07:00-18:00; Sa 07:00-17:00
+B|53.28678|9.87140|Bäckerei Knaack|Mo-Sa 06:30-18:00; Su 07:00-17:00
+C|53.23918|9.85782|Cassenshof|Th-Su 09:00-17:00
+C|53.24023|9.80110|Bäckerei Weiss|
+C|53.27482|9.89644|Waldperle T33|Th-Su 13:13-19:19
+C|53.28212|9.94155||
+C|53.28490|9.87152|Café Klein und Köstlich|Tu 09:00-18:00; We 14:00-18:00; Th-Su 09:00-18:00
+C|53.28635|9.87095|Carmellini Eiscafe|Tu-Su 12:00-19:00; Mo off
+C|53.28658|9.87089|Cafe Bäckerei Grimm|Mo-Fr 07:00-18:00; Sa 07:00-17:00
+C|53.28814|9.91395|Dorfkrug am Mühlenteich|
+C|53.29059|9.97983|Hofladen Bauerndiele|
+C|53.29555|9.97261|Kaffeetied|Fr-Mo 13:00-18:00
+F|53.23214|9.80323||
+F|53.23363|9.90784|Friedhof Wesel|
+F|53.24706|9.82494|Garten der Sternenkinder|
+F|53.24723|9.82498|Friedhof Handeloh|
+F|53.26608|9.89843|Friedhof Schierhorn|
+F|53.29419|9.98355|Friedhof Asendorf|
+M|53.23927|9.85796|Cassenshof|Mo-Su 08:00-18:00
+M|53.24444|9.84435|Edeka Kröger Handeloh|Mo-Sa 07:00-20:00; Su 09:00-12:00
+M|53.28535|9.87224|Penny|Mo-Sa 08:00-21:00
+M|53.28639|9.87068|REWE Familie Geter|Mo-Sa 07:00-22:00; PH off
+T|53.24170|9.84447||Mo-Fr 08:30-12:30,14:30-17:30; We 08:30-12:30
+T|53.24421|9.84377||Mo 14:00-18:00; Tu 09:00-12:00; Th 09:00-12:00; Th 14:00-18:00
+T|53.28249|9.94142||
+T|53.29986|9.87635||

@@ -1,0 +1,16 @@
+C|52.53286|9.33298|Pferdestall|
+C|52.55126|9.21634|Bickbeernhof|Apr-May Sa,Su 10:00-18:00, Jun-Sep Mo-Su 10:00-18:00, Oct Sa,Su 10:00-18:00
+C|52.59057|9.25837|Landeplatz|
+C|52.59243|9.30592|Lindenläubchen|
+F|52.53236|9.32445|Friedhof|
+F|52.54862|9.21629||
+F|52.55766|9.29791|Friedhof Husum|
+F|52.56918|9.25081|Friedhof Husum|
+F|52.58341|9.39819|Friedhof Borstel|
+F|52.59235|9.24786|Friedhof Schessinghausen|
+F|52.59493|9.30435|Friedhof Linsburg|
+M|52.56487|9.25235|Tante Enso|Mo-Su,PH 00:00-00:00
+M|52.59246|9.30590|Nahkauf Linsburger Dorfladen|Mo-Fr 06:30-19:00; Sa 07:00-14:00; Su 08:00-11:00; PH off
+T|52.53770|9.20974||
+T|52.59963|9.38409||
+T|52.59998|9.38257||

@@ -1,0 +1,115 @@
+B|52.80556|8.11853|Bäckerei Heitmann|Mo-Fr 05:00-18:30; Sa 05:00-18:00; Su 07:00-11:00
+B|52.81086|8.11445|Knappe|Mo-Fr 05:30-12:00; Sa 05:30-12:00; Su 07:30-10:30
+B|52.81417|8.05876|Bäckerei Heitmann|Mo 05:00-18:30; Tu 05:00-18:30; We 05:00-18:30; Fr 05:00-18:30; Sa 05:00-13:00; Su 07:30-17:00
+B|52.83053|8.03156|Stadtbäckerei Frerker|Mo-Sa 06:00-18:00; Su 07:30-11:00
+B|52.83216|8.14942|Stadtbäckerei Frerker|Mo-Sa 06:00-19:00; Su 07:30-11:00
+B|52.83231|8.04640|Stadtbäckerei Frerker|Mo-Fr 06:00-18:30; Sa 06:00-16:00; Su 07:30-11:00
+B|52.83298|8.14975|Große Wietfeld|Mo-Fr 09:00-13:00
+B|52.83324|8.16086|Knappe|Mo-Fr 05:30-18:00; Sa 05:30-13:00; Su 07:30-12:00
+B|52.83845|8.08239|Bäckerei Knappe|Mo-Fr 05:30-18:00; Sa 05:30-13:00; Su 07:30-11:30
+B|52.83871|8.06696|Stadtbäckerei Frerker|Mo-Sa 09:00-15:00; Su,PH off
+B|52.84363|8.03691|Stadtbäckerei Frerker|Mo-Fr 05:30-17:30; Sa 05:30-17:00; Su 06:30-17:30
+B|52.84551|8.04129|Stadtcafé Frerker|Mo-Sa 08:00-18:00; PH,Su off
+B|52.84555|8.04575|Café Heinrich (Frerker)|Mo-Fr 06:30-17:00; Sa 06:30-14:00; Su 07:45-11:00
+B|52.84596|8.04832|Le Café|Mo-Fr 06:30-17:00; Sa 07:00-13:00; Su 07:00-17:00
+B|52.84616|8.04275|Landbäckerei Diekhaus|Mo-Fr 07:00-18:00; Sa 07:00-16:30; Su,PH 07:30-11:30
+B|52.84768|8.05046|Backhaus Quatmannshof|Mar-Oct: 10:00-18:00
+B|52.84893|8.04011|Le Café Snack|Mo-Fr 05:30-17:00; Sa 06:00-13:00; Su 07:00-16:00
+B|52.84925|8.05775|Backhaus|
+B|52.85055|8.04159|Middendorf|Mo-Sa 06:00-13:00; Su,PH off
+B|52.85464|8.03313|Stadbäckerei Frerker|Mo-Fr 06:15-19:00; Sa 06:15-18:30; Su 07:00-11:30
+B|52.86398|8.06188|Cafe Bahlmann|
+C|52.82671|8.04116|Vogelgarten-Café|Sa,Su 14:00+; PH off; easter,easter +1 day,easter +39 days,easter +49 days,easter +50 days,Oct 03,31 14:00+; May 01,Jan 01,easter -2 days,Dec 24,25,26,31 off
+C|52.83610|8.02457|Behrens-Meyer|Mo-Fr 06:30-19:00; Sa 07:00-19:00; Su 07:45-11:00
+C|52.83678|8.15468|Bäcker Burrichter|Mo-Fr 06:00-18:00; Sa 06:00-16:00; Su 07:30-16:30
+C|52.84151|8.06123|Stadtbäckerei Frerker|Mo-Sa 05:00-13:00; Su 07:00-13:00
+C|52.84171|8.05295|Stadtbäckerei Frerker|Mo-Sa 08:00-19:00; Su, PH off
+C|52.84205|8.03399|Frerker|Mo-Fr 05:45-11:45; Sa 06:00-11:45; Su 07:00-12:00
+C|52.84304|8.05489|GS Café|Mo-Sa 06:00-22:00; Su 07:00-22:00; Dec 24 07:00-16:00; Dec 25,26,31,Jan 01 07:00-18:00; easter -2 days 07:00-20:00; easter 07:00-18:00; easter +1 day 07:00-18:00
+C|52.84435|8.03699|Venezia II|
+C|52.84447|8.04663|Bruno|Mo-Sa 07:30-19:00; Su off
+C|52.84512|8.07847|Cafe Petra Siemer|Mo-Fr 05:45-13:30; Sa 06:45-11:30; PH,Su off
+C|52.84564|8.04427|Der Tortenprinz - Konditorei|Mo,Su off; Tu-Sa 08:00-17:00
+C|52.84565|8.04279|Eiscafe Venezia|10:00-20:00
+C|52.84624|8.06156|Café - Der Tortenprinz|Sa-Su 14:00-18:00
+C|52.84718|8.04215|Genuss Café|Mo-Th 09:00-17:00; Fr-Sa 09:00-14:30; Su,PH off
+C|52.84923|8.04176|City Cafe|
+C|52.85038|8.03792|Café Holmström|Tu,Th 15:00-17:00; SH off
+C|52.85164|8.05229|Bruno|Mo-Fr 06:00-17:00; Sa 07:00-13:00; Su 07:00-17:00
+C|52.86335|8.06148|Cottage Garden|
+F|52.80933|8.06245|St. Marien Friedhof|
+F|52.81266|8.11577||
+F|52.83226|8.15535|Friedhof St. Margaretha|
+F|52.83710|8.16083|Friedhof St. Laurentius|
+F|52.84079|8.03003|Friedhof St. Andreas (alter Teil)|
+F|52.84080|8.02556|Friedhof St. Andreas (neuer Teil)|
+F|52.84732|8.03907|Jüdischer Friedhof|
+F|52.84787|8.03927||
+F|52.84877|8.03107|Evangelischer Friedhof|
+F|52.84925|8.05164||
+F|52.85486|8.04818|Friedhof St. Josef Cloppenburg|
+F|52.85729|8.15336||
+F|52.86178|8.12454||
+F|52.86341|8.05742|Friedhof Bethen|
+F|52.87866|8.02439|FriedWald Cloppenburg|
+F|52.89238|8.00317||
+F|52.89956|8.09211|Friedhof Hoheging Kellerhöhe Bürgermoor|
+M|52.80547|8.11872|Netto Marken-Discount|Mo-Sa 07:00-22:00; Su,PH off
+M|52.81174|8.10829|Combi|Mo-Sa 07:00-20:00; Su,PH Off
+M|52.82739|8.00009|TotalEnergies|24/7
+M|52.83029|8.03149|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|52.83221|8.04628|Nah und Gut Kühling|Mo-Fr 08:00-18:30; Sa 08:00-18:00; Su,PH off
+M|52.83223|8.14936|Netto Marken-Discount|Mo-Sa 07:00-22:00; Su,PH off
+M|52.83390|8.16345|Aldi|Mo-Sa 07:00-20:00; Su,PH off
+M|52.83411|8.16260|EDEKA Gemoll|Mo-Sa 07:30-20:00; Su,PH off
+M|52.83476|8.02603|Aldi|Mo-Sa 07:00-20:00; Su,PH off
+M|52.83533|8.02412|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|52.83621|8.02419|Combi|Mo-Sa 07:00-21:00; PH,Su off
+M|52.83704|8.15357|Lidl|Mo-Sa 07:00-21:00; Su, PH off
+M|52.83839|8.08249|nah & gut Schäufler|Mo-Sa 07:00-20:00; Su,PH off
+M|52.84005|8.03595|Jabal Maklub Markt|Mo-Sa 09:00-21:00; Sa,Su,PH off
+M|52.84009|8.02644|nah und gut Konofol|Mo,We-Fr 06:30-12:30,14:30-18:00; Tu 06:30-12:30; Sa 06:30-12:00; Su 08:00-11:00
+M|52.84039|8.03886|K+K|Mo-Sa 07:00-24:00; Su,PH off
+M|52.84060|8.04026|Asia Shop "Thanh Cao"|
+M|52.84176|8.05389|famila|Mo-Fr 08:00-21:00; Sa 08:00-20:00; Su,PH off
+M|52.84286|8.05116|Denker's Supermarkt|Mo-Sa 08:00-20:00; Su,PH off
+M|52.84305|8.05494|GS energie|Mo-Sa 06:00-22:00; Su,PH 07:00-22:00
+M|52.84324|8.05084|Aldi|Mo-Sa 07:00-20:00; Su,PH off
+M|52.84344|8.05771|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|52.84397|8.04998|Asia Markt 68|Mo-Sa 09:00-19:00; Su,PH off
+M|52.84419|8.04897|Gustul de Acasa|Mo-Sa 09:00-19:00; Su 12:00-14:00
+M|52.84445|8.04631|Edeka|Mo-Sa 07:30-21:00; Su,PH off
+M|52.84481|8.04841|Sabri Lebensmittel|Mo-Sa 08:30-21:00; PH,Su 12:00-20:00
+M|52.84507|8.03798|Rezon|Mo-Fr 09:00-18:00; Sa 09:00-13:00; PH,Su off
+M|52.84521|8.03582|Kaufland|Mo-Sa 08:00-21:00; Su,PH off
+M|52.84533|8.04114|Ebken|Mo-Fr 09:30-18:00; Sa 09:30-16:00
+M|52.84645|8.03613|Planeta|Mo-Fr 08:00-19:00; Sa 08:00-17:00; Su,PH off
+M|52.84845|8.03653|Kauver|Mo-Sa 08:00-20:00; Su,PH off
+M|52.85039|8.05114|Albers|Mo-Th 06:00-23:00; Fr 06:00-24:00; Su 08:00-23:00
+M|52.85062|8.05208|Netto Marken-Discount|Mo-Sa 07:00-22:00; Su,PH off
+M|52.85136|8.05492|Tante-Frieda-Laden|13:00-17:00
+M|52.85383|8.03367|Thomas Deeken|Mo-Fr 06:00-13:00,14:30-18:30; Sa 06:00-14:00; Su,PH off
+M|52.85483|8.03297|Netto Marken-Discount|Mo-Sa 07:00-22:00; Su,PH off
+M|52.86250|8.11072|Naturkostladen Ginkgo|Fr 09:00-18:00; Sa 09:00-13:00
+T|52.81201|8.11403||
+T|52.81396|8.05817||24/7
+T|52.81398|8.19368||24/7
+T|52.82978|8.15249||
+T|52.83370|8.15507||"nur während Kirchenöffnung"
+T|52.84309|8.05488||Mo-Sa 06:00-22:00; Su 07:00-22:00; Dec 24 07:00-16:00; Dec 25,26,31,Jan 01 07:00-18:00; easter -2 days 07:00-20:00; easter 07:00-18:00; easter +1 day 07:00-18:00
+T|52.84360|8.03688|Stadtbäckerei Frerker|Mo-Fr 05:30-17:30; Sa 05:30-17:00; Su 06:30-17:30
+T|52.84399|8.05544||
+T|52.84436|8.03702|Venezia II|
+T|52.84458|8.03834||Tu-Su 11:00-22:00; Mo off
+T|52.84460|8.04225||Mo-We 08:00-16:00; Th 08:00-17:00; Fr 08:00-12:30
+T|52.84539|8.04467||Mo-Tu,Th-Sa 11:00-22:00; We off; Su 12:00-22:00
+T|52.84549|8.04680||Mo,We-Th 12:00-20:00; Fr-Su 12:00-21:00; Tu off
+T|52.84557|8.04631||
+T|52.84560|8.04577|Café Heinrich (Frerker)|Mo-Fr 06:30-17:00; Sa 06:30-14:00; Su 07:45-11:00
+T|52.84626|8.04265||Mo-Fr 10:00-18:00; Sa 10:00-16:00; Su,PH off
+T|52.84691|8.04325||
+T|52.84717|8.04233||Mo-Th 09:00-17:00; Fr,Sa 09:00-14:30; Su,PH off
+T|52.84928|8.05304||
+T|52.85051|8.05375||
+T|52.85158|8.05430||
+T|52.85170|8.03776||

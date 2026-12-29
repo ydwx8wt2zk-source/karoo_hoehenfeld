@@ -1,0 +1,21 @@
+B|47.59600|16.39194|Cafe-Konditorei-Bäckerei Kern|
+C|47.50199|16.29603|Koll|
+C|47.50355|16.29809|Winhofer|
+F|47.50377|16.29234||
+F|47.50531|16.34971|Friedhof Karl|
+F|47.51522|16.36271|Friedhof Weingraben|
+F|47.53872|16.39133|Friedhof Kaisersdorf|
+F|47.55541|16.32891|Friedhof Landsee|
+F|47.55938|16.38669||
+F|47.56247|16.34632|Schloßfriedhof|
+F|47.59134|16.26161||
+F|47.59359|16.39061|Ortsfriedhof|
+F|47.59544|16.38520|Jüdischer Friedhof Kobersdorf|
+M|47.50146|16.29229|Spar|Mo-Fr 07:00-19:00; Sa 07:00-18:00
+M|47.53622|16.39361|KastlGreissler|Mo-Th 07:00-19:00; Fr 07:00-20:00; Sa 07:00-18:00
+M|47.58974|16.25941|ADEG|
+T|47.50035|16.29592||
+T|47.50360|16.29661||
+T|47.58975|16.26071|öffentliches WC|
+W|47.53662|16.39340||
+W|47.59569|16.39427|Heilquelle|

@@ -1,0 +1,150 @@
+B|49.91345|7.01898|Bäckerei Ruf|Mo-Sa 06:00-20:00; Su 06:30-12:00
+B|49.91556|7.07639|Ruf|
+B|49.91569|7.07572|Die Lohner's|Mo-Fr 07:00-16:00; Sa 10:00-17:00; Su 08:00-17:00
+B|49.91582|7.07557|Kleine Genussmomente|Mo 10:00-15:00; Tu-We off; Th-Su 10:00-17:00
+B|49.91604|7.06934|Die Lohner's|Mo-Sa 07:00-20:00, Su 08:00-11:00
+B|49.91722|7.02243|Bäckerei Mertes|Mo-Fr 06:30-15:00; We,Sa 06:30-12:30
+B|49.95146|7.12209|Die Lohner's|Mo-Sa 07:00-20:00; Su 08:00-11:00
+B|49.95165|7.11399|Bäckerei Pull - Bääka Paul|
+B|49.95281|7.01950|Bäckerei Kunsmann|
+B|49.95410|7.01197|Bäckerei Kunsmann|
+B|49.95721|7.12467|Bäckerei Wildbadmühle|Mo-Sa 05:00-14:00
+B|49.97308|7.05438||
+B|49.97409|7.07689|Ruf|
+B|49.98181|7.12512|Backhaus Obczernitzki|Mo-Sa 06:00-18:00; Su,PH 07:30-10:30,14:00-18:00
+C|49.91037|7.06438|Hotel-Restaurant-Café Rosi|Mo-Su 12:00-14:00,18:00-21:00; Tu off
+C|49.91103|7.06583|Cafe K|Mo-Fr off; Sa-Su 10:00-18:00
+C|49.91187|7.01343|Héritage - Nostalgie-Genusscafé|
+C|49.91374|7.07067|Moselauen Lounge|
+C|49.91422|7.06788|zuruf|Mo-Fr,Su 06:00-18:00; Sa 06:00-13:30
+C|49.91469|7.07758|St. Sebastian|
+C|49.91482|7.07754|Alter Klosterhof|
+C|49.91531|7.07772|Bistro bissje anners|
+C|49.91537|7.07571|Cafe Hansen|Tu-Su 10:00-18:00
+C|49.91539|7.07509|Eisbar Roma|
+C|49.91568|7.07592|Bressanone|
+C|49.91605|7.07020|Eisdiele Venezia|Mo-Sa 10:00-19:00; We off; Su,PH 12:00-19:00
+C|49.91616|7.07628|Da Marco|
+C|49.91643|7.07535|Dolomiti|
+C|49.91654|7.07537|Melcher's|
+C|49.91663|7.06953|Jessy's Cafe Bar Ambiente|Mo off; Tu-Th,Su 14:00-01:00; Fr 14:00-02:00; Sa 12:00-02:00
+C|49.91730|7.07459|Café im Stadtpalais|
+C|49.92177|7.04775|Hotel-Café Ernst|We-Su 12:00-18:00; Mo,Tu off
+C|49.94814|7.11457|drei & fünf|Sa-Su 12:00-18:00
+C|49.94830|7.11182|Ital. Eiscafé Simonetti|
+C|49.94835|7.11384|Cafe Aroma & Viet Cuisine|Tu-Su 09:30-18:00
+C|49.94838|7.11230|Snack Atelier|Th-Su 11:00-17:00
+C|49.94840|7.11346|Eiscafé Mohr|
+C|49.94870|7.11230|Wein-Café am Stadtturm|
+C|49.95005|7.11821|Café Balles|
+C|49.95030|7.11646|Simonetti|
+C|49.95036|7.11625|Die Eismanufaktur Traben|Mo,Tu,Th,Fr 12:00-18:00; Sa-Su 11:00-18:00; We off
+C|49.95089|7.11397|Weinstube & Cafe Aacher Hof|11:00+
+C|49.95147|7.11822|Café Mayer|
+C|49.95196|7.11436|Winzercafé Ehses|We-Sa 12:00-19:00
+C|49.95217|7.11490|Kaffeehaus Alte Ratsschänke|Fr-Su 09:00-18:00
+C|49.95282|7.01535|Café Hansen|
+C|49.95352|7.11428|Vinothek Royal|Th-Sa 12:00-18:00+; Su 16:00-18:00+
+C|49.95452|7.00181|Weinbistro Kloster Machern|
+C|49.95889|7.10546|Vinothek Peifer|
+C|49.97194|7.04970|Gartencafé "Marita's Oase"|
+C|49.97315|7.10380|Cafébar Léon|
+C|49.97374|7.05239|Café Bonaparte|
+C|49.97460|7.00743|Kaffeemühle|Apr-Oct Mo-Su,PH 11:30-21:00
+C|49.97961|7.08669|Marcellos Eiseck|Mo-Su 12:00-18:00; Tu off
+C|49.97974|7.08982|Kleines Café|Mo-Su,PH 11:00+
+C|49.97991|7.02138|Campingplatz Erden|
+C|49.97996|7.08477|Die Bergstube|
+C|49.98056|7.08880|Bistro Royal|
+C|49.98079|7.08902|Winkelwerkstatt|
+C|49.98290|7.12734|Weingut Nonnenhof|Mo-Su 14:00+; Tu off
+C|49.98601|7.10991|Café-Bistro "Woods"|
+F|49.90345|7.17424||
+F|49.90846|7.04411|Friedhof Andel|
+F|49.90861|7.12979||
+F|49.90989|7.12893|ehemaliger evangelischer Friedhof|
+F|49.91248|7.07860|Friedhof Bernkastel|
+F|49.91256|7.06125||
+F|49.91270|7.00704||
+F|49.91311|7.06089|Friedhof Kues|
+F|49.91820|7.02253||
+F|49.91860|7.07000|Alter Friedhof St. Nikolaus Hospital|
+F|49.91994|7.06412||
+F|49.92016|7.01606|Jüdischer Friedhof|
+F|49.92166|7.18867||
+F|49.92384|7.04027|RuheForst Mittelmosel-Lieser|(sunrise+01:00)-(sunset-01:00)
+F|49.92621|7.00070||
+F|49.92756|7.02131||
+F|49.92774|7.07697|Jüdischer Friedhof|
+F|49.93012|7.14238|Ruhewald-Hödeshof|
+F|49.93589|7.06361||
+F|49.94084|7.04081|Friedhof Wehlen|
+F|49.94468|7.11083||
+F|49.94514|7.11050||
+F|49.95298|7.02215||
+F|49.95349|7.11764|Friedhof Traben-Trarbach|
+F|49.95434|7.14264||
+F|49.95439|7.02548|Alter Jüdischer Friedhof|
+F|49.95872|7.02401|Neuer Jüdischer Friedhof|
+F|49.96167|7.00404||
+F|49.96620|7.04521|Jüdischer Friedhof|
+F|49.97229|7.05865||
+F|49.97492|7.03963||
+F|49.97770|7.12139||
+F|49.97883|7.10030||
+F|49.97884|7.02735||
+F|49.98038|7.00730||
+F|49.98161|7.08879||
+F|49.98175|7.12984||
+F|49.98207|7.08821||
+F|49.98238|7.07998|Jüdischer Friedhof|
+M|49.90876|7.05669||08:00-20:00
+M|49.91335|7.01920|Netto Marken-Discount|Mo-Sa 07:00-22:00; PH off
+M|49.91573|7.07654|Mosel Shop|
+M|49.91605|7.06921|EDEKA Petereit|Mo-Sa 08:00-20:00
+M|49.91823|7.06961|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.91976|7.04878|Kurgastzentrum|
+M|49.92091|7.06570|Lidl|Mo-Sa 07:00-21:00
+M|49.92659|7.06045|NORMA|Mo-Sa 07:00-20:00
+M|49.92773|7.05804|REWE Center|Mo-Sa 08:00-22:00
+M|49.95151|7.12151|EDEKA|Mo-Sa 08:00-21:00
+M|49.95154|7.11894|Weltladen Traben-Trarbach|Mo 10:00-13:00; Tu-Th 10:00-18:00; Fr 10:00-13:00, 14:00-18:00; Sa 10:00-14:00; Su off
+M|49.95243|7.12440|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.95699|7.12461|Lidl|Mo-Sa 07:00-21:00
+M|49.96280|7.00171|Dorfladen Gansen|
+M|49.97419|7.07691|Norma|Mo-Sa 08:00-20:00
+M|49.97627|7.08689|nah und gut Groß|Mo-Fr 07:30-19:30,Sa 07:30-18:00
+M|49.97975|7.00652|Lebensmittel Schaaf|
+M|49.98315|7.12419|Bioladen|Tu-Fr 09:00-12:00,14:00-18:00; Sa 09:00-12:00
+M|49.98605|7.11010|Landal Parkshop|Mo-Su,PH 08:00-20:00
+T|49.91115|7.07467||
+T|49.91322|7.06130||
+T|49.91447|7.07443||
+T|49.91537|7.06907||24/7
+T|49.91585|7.07119||
+T|49.91619|7.07530||
+T|49.91703|7.07428||
+T|49.91858|7.05079||
+T|49.91994|7.04887||
+T|49.92178|7.18845||
+T|49.94892|7.11230||08:00-21:00 open "Sommer"
+T|49.95134|7.11414||Mo-Su 08:00-00:00
+T|49.95153|7.12010||24/7
+T|49.95386|7.01193||
+T|49.95467|7.00131||
+T|49.95876|7.10423||
+T|49.96186|7.01608||
+T|49.96408|7.05577||
+T|49.97433|7.11358||
+T|49.97769|7.10530||
+T|49.97910|7.08962||
+T|49.98447|7.12211||Apr-Oct Mo-Fr 07:00-20:00; Apr-Oct Sa,Su,PH 08:00-20:00
+T|49.98946|7.07680||
+W|49.92771|7.11649|Quell-Trinkwasser Bad Wildstein|
+W|49.93306|7.03865|Jodocus Brunnen|
+W|49.94509|7.11038||
+W|49.94713|7.11167||
+W|49.95120|7.11842||
+W|49.95401|7.12828||
+W|49.98841|7.08966|Hähnchensborn|
+W|49.99230|7.07590||

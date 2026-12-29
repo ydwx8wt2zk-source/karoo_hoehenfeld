@@ -1,0 +1,34 @@
+B|54.10006|9.97679|Dallmeyers Backhus|Mo-We 08:00-20:00; Th-Sa 08:00-21:00
+B|54.12759|9.99326|Efi´s|Mo-Fr 05:30-15:00;Sa 05:30-12:00; Su 08:00 -12:00
+B|54.12859|9.98576|von Allwörden|Mo-Sa 07:00-20:00, Su 08:00-11:00
+B|54.16111|9.85385|Rönnau|Mo-Fr 05:30-18:00; Sa 06:00-14:00; Su 07:00-12:00
+B|54.16833|9.85552|Bäckerei Tackmann|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su off
+B|54.17084|9.85217|Dallmeyers Backhus|Mo-Sa 07:00-20:00; PH off
+C|54.12807|9.99210|Rühmann's Eiscontainer|
+C|54.14835|9.95286|Looper Antik und Cafe|
+C|54.16416|9.87943|Cafe Möllhagen|
+C|54.16869|9.85581|Sonja's Kuchenstübchen|We-Sa 09:00-17:00; Su 10:00-17:00
+C|54.16911|9.85122|Edith´s Eisstübchen|
+F|54.12558|9.99306|Friedhof Einfeld|
+F|54.13191|9.92559|Friedhof Krogaspe|
+F|54.13311|9.81820||
+F|54.13745|9.89792||
+F|54.14008|9.86667|Norddeutscher Haustierfriedhof|
+F|54.16821|9.85835|Alter Friedhof Nortorf|
+F|54.17138|9.85726|Neuer Friedhof Nortorf|
+M|54.10215|9.98902|Penny|
+M|54.12852|9.98542|Edeka Grümmer|Mo-Sa 07:00-20:00; PH off
+M|54.13268|9.82572|Tante Emma|Mo-Sa 05:30-12:00
+M|54.16278|9.85666|famila|Mo-Sa 07:00-20:00; Su,PH off
+M|54.16525|9.85816|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|54.16646|9.85823|PENNY|Mo-Sa 07:00-21:00; PH off
+M|54.16784|9.85576|1000 Körner Markt|Mo-Fr 10:00-18:00; Sa 10:00-16:00
+M|54.16816|9.84336|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|54.16847|9.85546|Erdkorn|Mo-Fr 08:00-18:00; Sa 08:00-14:00; PH,Su off
+M|54.17101|9.85153|EDEKA|Mo-Sa 07:00-20:00; PH off
+M|54.17143|9.85207|Aldi Nord|Mo-Sa 07:00-20:00; PH off
+T|54.13175|9.99421||
+T|54.16687|9.85260||
+T|54.16890|9.85621||Mo-Su 08:00-20:00
+T|54.18871|9.93216||
+W|54.13122|9.98842||

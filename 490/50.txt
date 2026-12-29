@@ -1,0 +1,27 @@
+B|49.01774|10.02623|Stöcker's Beck|
+B|49.02086|10.02476|Schenk|
+B|49.03066|10.09552|Bäckerei Wilhelm Sorg|
+B|49.03197|10.09842|Virngrund Bäcker|
+B|49.06166|10.09250|Landbäckerei Glück|Mo-Fr 06:00-18:00; Sa 06:30-12:00; Su 08:00-10:00
+B|49.06850|10.03598|Bäckerei Sanwald|
+C|49.02049|10.02466|Greiner|
+F|49.00250|10.04099||
+F|49.01878|10.03225|Friedhof Rosenberg|
+F|49.03409|10.09767|Friedhof Jagstzell|
+F|49.04051|10.03084|Friedhof Hummelsweiler|
+F|49.05317|10.14910|Friedhof Rechenberg|
+F|49.06468|10.09341|Friedhof Stimpfach|
+F|49.07222|10.03650|Friedhof Honhardt|
+F|49.08437|10.12079|Friedhof Weipertshofen|
+F|49.08958|10.06327|Friedhof Jagstheim|
+F|49.09174|10.17234||
+M|49.02090|10.02010|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.03384|10.09589|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|49.05777|10.08174|Penny|
+M|49.07090|10.03752|ORTkauf Honhardt|24/7
+T|49.00074|10.04694||
+T|49.00248|10.04135||
+T|49.01986|10.03015||
+T|49.02896|10.09859||
+W|49.00264|10.04064||
+W|49.00818|10.07690||

@@ -1,0 +1,47 @@
+B|51.10718|9.96875|Bäcker im Dorfladen|
+B|51.10870|9.97073|Dilchert|
+B|51.12741|9.97544|Landbäckerei Bechthold · Stange|Tu, Th-Fr 07:00-13:00, 15:00-18:00; Mo, We, Sa 07:00-13:00
+B|51.14311|9.87518|Wilhelm|
+B|51.14763|9.88032|Bäckerei Wilhelm|
+B|51.14997|9.99727|Guter Gerlach|Mo-Sa 07:00-20:00; PH closed
+B|51.15256|9.99760|Kirsch Bäckerei|
+B|51.18054|9.98915|BackSTOP|Mo-Sa 05:00-18:00; Su 07:30-18:00
+B|51.19487|9.90433|Dorfladen|Mo 07:00-13:00; Tu-Fr 07:00-13:00,14:30-18:00; Sa 07:00-13:00; Su 08:00-10:30
+C|51.12793|9.97163|Sommergarten|
+C|51.14307|9.87650|Kaffeestübchen|Tu-Fr 06:00-13:00; Sa 06:00-12:00; Su 07:30-11:00
+C|51.14352|9.87457|Il Nuraghe|
+F|51.10547|9.97018|Friedhof Wichmanshausen|
+F|51.10775|9.92614|Friedhof Mitterode|
+F|51.11203|9.81523|Friedhof Schemmern|
+F|51.11805|9.87477|Friedhof Rechtebach|
+F|51.11809|9.90973|Friedhof Kirchhosbach|
+F|51.11836|9.83180|Friedhof Burghofen|
+F|51.12344|9.84900|Friedhof Friemen|
+F|51.12846|9.96817|Friedhof Hoheneiche|
+F|51.12978|9.95249|Jüdischer Friedhof Bischhausen|
+F|51.13032|9.83898|Friedhof Mäckelsdorf|
+F|51.13429|9.81145|Friedhof Hetzerode|
+F|51.13935|9.97158|Friedhof Oetmannshausen|
+F|51.13982|9.94117|Friedhof Bischhausen|
+F|51.14567|9.86891|Friedhof Waldkappel|
+F|51.15077|9.99985|Friedhof Reichensachsen|
+F|51.16137|9.97575|von Eschwege|
+F|51.16216|9.97902||
+F|51.16286|9.86606|Alter jüdischer Friedhof "Auf dem Rauschenberg"|
+F|51.16354|9.85964|Friedhof Harmuthsachsen|
+F|51.16466|9.85567|Neuer jüdischer Friedhof Harmuthsachsen|
+F|51.16548|9.94704|Friedhof Vierbach|
+F|51.16922|9.82699|Friedhof Hasselbach|
+F|51.17744|9.87341|Friedhof Rodebach|
+F|51.17966|9.98553|Friedhof Niddawitzhausen|
+F|51.17976|9.81572|Friedhof Küchen|
+F|51.18139|9.94122|Friedhof Alberode|
+F|51.18782|9.98913|Friedhof Eltmannshausen|
+F|51.19305|9.90117|Friedhof Germerode|
+M|51.10724|9.96880|Dorfladen|
+M|51.12741|9.97544|Unser Dorfladen|Mo-Sa 07:00-13:00; Tu,Th,Fr 07:00-13:00,15:00-18:00
+M|51.14753|9.88054|REWE Markt Schmidt oHG|Mo-Sa 07:00-21:00
+M|51.14984|9.99750|EDEKA|Mo-Sa 07:00-20:00; PH closed
+M|51.15795|9.99902|Aldi|Mo-Sa 07:00-20:00; PH off
+T|51.14350|9.87403||
+W|51.13967|9.94129||

@@ -1,0 +1,27 @@
+B|53.12897|10.21515|Kruse - Der Lecker Bäcker|Mo-Fr 06:00-18:00; Sa 06:00-16:00
+B|53.13568|10.37259|Kruse - Der Lecker Bäcker|Mo-Fr 08:00-17:00
+B|53.17927|10.34952|Kruse - Der Lecker Bäcker|Mo-Sa 05:45-19:00; Su 07:30-10:30
+C|53.12553|10.21430|Eis-Café Elena|
+C|53.12969|10.21761|Bäckerei Müller|Mo-Fr 05:00-18:30; Sa 06:00-17:00; Su 07:30-17:00
+C|53.12991|10.23007|Seestübchen|We-Fr 13:30-18:00; Sa-Su 11:30-18:00
+C|53.15773|10.21386|Bäckerei Christian Müller|Mo,Th 05:00-12:00; Tu-We,Fr 05:00-12:30,14:00-18:00; Sa 05:00-12:00; Su 08:00-11:00
+C|53.17897|10.34889|Von Herzen - Embsen - Frühstück & Café|We-Su 09:00-17:00; PH off
+F|53.11938|10.22379|Friedhof Amelinghausen|
+F|53.12521|10.20905|Alter Friedhof|
+F|53.13709|10.31639||
+F|53.14242|10.36528|Friedhof Barnstedt|
+F|53.15226|10.20559||
+F|53.15904|10.39272|Friedhof Kolkhagen|
+F|53.17336|10.24510||
+F|53.17428|10.34821||
+F|53.17737|10.34389||
+F|53.18306|10.32013|Friedhof Oerzen|
+F|53.19344|10.21050|Waldfriedhof Putensen|
+M|53.12903|10.21502|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|53.13017|10.21509|Aldi|Mo-Sa 08:00-20:00; PH off
+M|53.13020|10.21726|team|
+M|53.13022|10.21466|EDEKA Lüchow|Mo-Sa 07:00-20:00; PH off
+M|53.13054|10.21867|Penny Am Lopausee|Mo-Sa 07:00-22:00; PH off
+M|53.17923|10.34973|Netto Marken-Discount|Mo-Sa 07:00-22:00
+T|53.13403|10.23088||
+W|53.12404|10.23019||

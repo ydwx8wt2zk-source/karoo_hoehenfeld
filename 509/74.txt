@@ -1,0 +1,34 @@
+B|50.90112|14.81857|Bäckerei Geißler|Mo-Fr 06:30-18:00; Sa 06:30-13:00; PH off
+B|50.90133|14.81503|Bernhardt|Tu-Sa ; Tu-Fr 05:00-12:00; Sa 05:00-10:00
+B|50.90141|14.81213|St. Nikolausbäckerei|We,Th 06:30-17:30; Fr 06:30-18:00; Sa 06:30-11:00
+B|50.90223|14.81426|Bernhardt Feinbäckerei|Mo-Fr 07:00-18:00; Sa 07:00-12:00
+B|50.90718|14.80508|Zabel|
+B|50.92118|14.80288|Zabel|Tu-Fr 07:00-13:00; Sa 06:30-10:00
+B|50.94189|14.80590|Landbäckerei Kolbe|
+B|50.94327|14.88564|Bäckerei Neugebauer|Mo-Fr 06:30-17:00; Sa 06:30-12:00; Su,PH off
+B|50.94387|14.88490|Bäckerei & Konditorei Rönsch|Mo 05:00-08:30; Tu-Fr 05:00-17:00; Sa 05:00-10:00; Su,PH off
+B|50.94778|14.88851|Riedel Bäck|
+B|50.94894|14.88790|Bäckerei Geißler|Mo-Fr 07:00-18:30; Sa 07:00-16:00; Su,PH off
+B|50.98238|14.86629|Original Oberlausitzer Baumkuchen GmbH & Co. KG Werksverkauf|Jan 01-Sep 30 Mo-Fr 06:00-13:00; Oct 01-Mar 31 Mo-Fr 06:00-15:00
+C|50.90121|14.80583|Der GenussSchmuggler|Mo-Th 10:30-15:00; Fr 10:30-14:00
+C|50.90396|14.81299|Schwerdtner|Mo-Fr 05:00-18:30; Sa 07:00-18:00; Su 07:30-18:00
+F|50.90481|14.82905|Urnenhain|
+F|50.90623|14.83491|Jüdischer Friedhof|
+F|50.94209|14.83729||
+F|50.94683|14.88694||
+F|50.95464|14.87420|Friedhof Dittelsdorf|
+F|50.98001|14.87383||
+F|50.99769|14.92644|Klosterfriedhof|
+M|50.90080|14.81836|Aldi|Mo-Sa 07:00-20:00; PH off
+M|50.90230|14.82155|Norma|Mo-Sa 08:00-20:00; PH off
+M|50.90236|14.81407|PENNY. An der alten Molkerei|Mo-Sa 07:00-20:00; PH off
+M|50.90878|14.80422|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|50.94300|14.91776|Delikatesy Centrum|Mo-Sa 06:00-21:00; Su 09:00-19:00 "tylko niedziele handlowe"
+M|50.94323|14.91611|Spożywczy / Prasa|
+M|50.95028|14.88761|diska|Mo-Sa 07:00-20:00; PH off
+M|50.95259|14.87272|Lebensmittel Posselt|
+M|50.99727|14.92467|Klostermarkt|May-Oct: Mo,Tu 09:00-11:30,13:00-16:30; May-Oct: We-Sa 09:00-16:30; May-Oct: Su,PH 13:00-16:00
+T|50.90414|14.80570||Mo-Su 06:30-19:00
+T|50.90453|14.82734||
+T|50.99764|14.92361||
+W|50.94272|14.80464||

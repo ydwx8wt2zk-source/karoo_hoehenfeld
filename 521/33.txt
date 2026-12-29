@@ -1,0 +1,61 @@
+B|52.10083|6.64536|Oude Hilbert|
+B|52.10184|6.65072|Bakkerij Tonnie Knippenborg|Mo 09:30-17:30; Tu-Fr 08:30-17:30; Sa 08:00-16:00
+B|52.10191|6.65013|Bakker Bart|Mo-Sa 08:00-17:00; Su 08:00-15:00
+B|52.10243|6.64982|PUUR Pattisserie|
+B|52.10265|6.64523|Bakkerij Schreuder|
+B|52.13518|6.60907|Stroet|
+B|52.16374|6.75652|Broodbode|Tu-Su 10:00-15:00
+B|52.19895|6.64301|Nollen|
+C|52.10186|6.65100|Harry's Snackcounter|We 15:30-20:00; Th-Su 11:30-20:00
+C|52.10252|6.64619|De Stier|
+C|52.10278|6.64659|Wuestman Ambachtelijk IJspunt|
+C|52.10289|6.64611||
+C|52.10335|6.64454|'t Heukske Snackbar|
+C|52.10491|6.66227||
+C|52.10514|6.66381|Het Muldershuis|
+C|52.13952|6.72489|Theeschenkerij Jordaan|
+C|52.14066|6.66316||
+C|52.14294|6.77434|Bezoekerscentrum|
+C|52.14721|6.72448|Rustpunt de Wilder|
+C|52.14781|6.69759|Rustpunt Op zien Ottink's|
+C|52.14838|6.62024|Rustpunt Den Tuut'n|
+C|52.15616|6.74189|De IJssalon|
+C|52.16587|6.69724|Rustpunt Erve Witbreuk|
+C|52.17706|6.69998||
+C|52.17720|6.65660|Land van San|
+C|52.18833|6.77656|Rustpunt Stichting de Beuk|
+C|52.18958|6.68918|Rustpunt Zorgboerderij Erve Meyerinkbroek|
+C|52.19885|6.64353||
+F|52.10427|6.63837||
+F|52.10636|6.65470|Joodse Begraafplaats|
+F|52.10781|6.73672||
+F|52.11347|6.65214|Algemene begraafplaats|
+F|52.11929|6.67593|Dierenbegraafplaats Eibergen|
+F|52.13433|6.61969|Oude begraafplaats|
+F|52.13983|6.66283||
+F|52.14028|6.60940|RK Begraafplaats|
+F|52.14041|6.66148||
+F|52.15391|6.76812|'t Waarveld|
+F|52.15410|6.76421|Hervormde begraafplaats|
+F|52.15643|6.74532||
+F|52.15672|6.73964||
+F|52.16045|6.73370|Israelitische Begraafplaats|
+F|52.16503|6.75570||
+F|52.17750|6.70164|Rooms-katholieke Begraafplaats|
+M|52.10150|6.64855|Jumbo|Mo-We,Sa 08:00-20:00; Th-Fr 08:00-21:00; Su 09:00-18:00
+M|52.10178|6.65150|PLUS Koenders|
+M|52.10231|6.65098|Lidl|Mo-Sa 08:00-21:00; Su 10:00-18:00
+M|52.10257|6.64945|Goldmarket|
+M|52.10266|6.64444|Albert Heijn|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00; Su 09:00-18:00
+M|52.13338|6.61088|Jumbo Leussink|Mo-Sa 08:00-21:00; Su 10:00-19:00
+M|52.13387|6.61277|Lidl|Mo-Sa 08:00-21:00; Su 10:00-18:00
+M|52.13476|6.61019|Albert Heijn|Mo-Sa 08:00-20:00; Fr 08:00-21:00; Su 13:00-17:00
+M|52.13495|6.60969|ETOS|
+M|52.13793|6.62460|SPAR express|Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 08:00-21:00
+M|52.15382|6.74432|ALDI|
+M|52.15648|6.74077|Albert Heijn|Mo-Fr 07:00-21:00; Sa 08:00-21:00; Su 08:00-18:00
+M|52.15737|6.73776|Jumbo Leussink|Mo-Sa 08:00-21:00; Su 08:00-18:00
+M|52.16432|6.75510|PLUS Leusink|Mo-Sa 08:00-20:00; Fr 08:00-21:00; Su 10:00-18:00
+M|52.19935|6.63855|Gewoon Coop Compact|Mo-Fr 08:00-20:00; Sa 08:00-18:00; Su 10:00-17:00
+T|52.15438|6.76636||
+T|52.16352|6.60183||

@@ -1,0 +1,40 @@
+B|49.00257|9.91890|Siller|
+B|49.00437|9.91943|Bäckerei Haas|
+B|49.03947|9.91326|Schirle|
+B|49.04055|9.90940|Schirle|
+B|49.04088|9.90846|Mack|
+B|49.04390|9.86431||
+B|49.05451|9.89132|Schirle|
+B|49.08300|9.97855|Lebsanft|
+B|49.08698|9.87281|Schirle|
+C|49.05725|9.89792|Cremoso|
+C|49.08603|9.87992|Café Temperament|
+C|49.08662|9.88115|Eiscafé Rialto|
+C|49.08751|9.88159|Fachwerk|We-Su 10:00-17:00
+F|49.00079|9.91907|Friedhof Bühlerzell|
+F|49.01040|9.89361|Friedhof Geifertshofen|
+F|49.01694|9.90843||
+F|49.01907|9.81439|Friedhof Gaildorf-Winzenweiler|
+F|49.03633|9.95503|Friedhof Fronrot|
+F|49.03955|9.85782|Friedhof Mittelfischach|
+F|49.04034|9.90529|Friedhof Bühlertann|
+F|49.05492|9.89746|Friedhof Obersontheim|
+F|49.05804|9.82884|Friedhof Oberfischach|
+F|49.06545|9.88887|Friedhof Untersontheim|
+F|49.08261|9.97701|Friedhof Gründelhardt|
+F|49.08957|9.88085|Friedhof Vellberg|
+M|49.00434|9.91954|Spar|Tu-Fr 06:30-12:30,13:30-18:00; Sa 06:30-12:30; Mo off
+M|49.03239|9.95318|klausbua.de|
+M|49.03964|9.91314|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su off
+M|49.04143|9.90405|Rewe|
+M|49.05372|9.88400|NORMA|
+M|49.05380|9.89189|PENNY|
+M|49.05439|9.89166|EDEKA Möller|Mo-Sa 08:00-22:00
+M|49.07862|9.98028|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su, PH off
+M|49.07922|9.97993|Hassel-Markt Gründelhardt|
+M|49.08700|9.87263|EDEKA Möller|Mo-Sa 08:00-20:00
+M|49.08735|9.87226|Setzer 24/7 Shop|24/7
+T|49.00719|9.91937||
+T|49.04119|9.90923||
+T|49.08695|9.88091||
+T|49.08776|9.88309||

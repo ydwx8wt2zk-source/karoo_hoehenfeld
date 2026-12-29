@@ -1,0 +1,37 @@
+B|49.10043|9.83869||
+B|49.12312|9.90158|Glück|Mo-Fr 06:00-12:30,15:00-18:00, Sa 07:00-12:00, Su 08:00- 10:00
+B|49.16939|9.93459|LBV|Mo-Fr 06:30-19:00; Sa 07:00-19:00; Su off
+B|49.16951|9.85972|Bäckerei Kretzschmar|Mo-Sa 06:00-19:00; Su 08:00-11:30,13:30-17:00
+B|49.16960|9.91964|Bäckerei Kretzschmar|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Oct-Mar Su 08:00-11:00,13:30-17:00; Apr-Sep Su 08:00-11:00,13:30-18:00
+B|49.19989|9.98124|LBV Bäckerei in Bauernhand|Mo-Fr 06:00-18:00, Sa 06:30-13:00, Su 08:00-16:00
+C|49.16626|9.83598|Sonntags-Café|Su
+C|49.17125|9.96197|Segafredo|
+F|49.10571|9.98135|Friedhof Oberspeltach|
+F|49.10574|9.83740|Friedhof Sulzdorf|
+F|49.12069|9.90335|Friedhof Großaltdorf|
+F|49.12439|9.81586|Friedhof Tüngental|
+F|49.13064|9.93491|Friedhof Lorenzenzimmern|
+F|49.14670|9.90083|Friedhof Oberaspach|
+F|49.15175|9.85384|Friedhof Reinsberg|
+F|49.15381|9.93343|Friedhof Eckartshausen|
+F|49.16225|9.82515|Friedhof Cröffelbach|
+F|49.16709|9.92148|Friedhof Ilshofen|
+F|49.16933|9.99226|Friedhof Triensbach|
+F|49.17238|9.94067|Friedhof Großallmerspann|
+F|49.19282|9.90968|Friedhof Ruppertshofen|
+F|49.19920|9.97705|Friedhof Kirchberg a.d.J.|
+M|49.10040|9.83868|Edeka|
+M|49.12237|9.81444|ORTkauf Tüngental|Mo-Su 05:00-23:00
+M|49.16838|9.93515|Lidl|Mo-Sa 07:00-21:00; PH off
+M|49.16926|9.93445|Edeka LBV|Mo-Sa 07:00-20:00
+M|49.16930|9.85977|Bäuerliche Erzeugergemeinschaft Schwäbisch Hall|Mo-Sa 07:00-20:00; Su,PH 08:00-20:00
+M|49.17035|9.92477|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.19932|9.97971|Rewe|
+T|49.15896|9.97252||
+T|49.15964|9.97275||
+T|49.15973|9.97130||
+T|49.15992|9.97167||
+T|49.16700|9.92082||
+T|49.16952|9.85998||
+T|49.17300|9.99539||
+T|49.17441|9.99571||

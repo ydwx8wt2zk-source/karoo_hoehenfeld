@@ -1,0 +1,79 @@
+B|51.80808|8.84200|Nowosad|Tu-Fr 06:00-13:00, 15:00-18:00; Sa 06:00-13:00
+B|51.81007|8.84483|Austerschmidt|Mo-Sa 07:00-19:00
+B|51.81017|8.84417|Wester's Backfuchs|Mo-Sa 06:00-18:00; Su 08:00-11:00
+B|51.81187|8.84423|Barhawi Sweets and Ice Cream|Mo-Sa 09:00-15:00
+B|51.82115|8.98858|Seidensticker|Tu-We, Fr-Sa 05:30-12:30
+B|51.84058|8.97246|Landbäckerei Hansen|Mo, Sa 06:00-12:00; Tu, Th, Fr 06:00-12:30, 15:00-18:00; We 06:00-12:30
+B|51.87052|8.93770|Krome's Backstube|Mo-Fr 06:00-19:00; Sa 06:00-19:00; Su 07:00-11:00
+B|51.87181|8.94187|Mellies|Mo-Fr 06:30-13:00,14:30-18:00; Sa 06:30-13:00; Su off
+B|51.87296|8.94576|Bäckerei Seidensticker|Mo off; Tu 06:00-17:30; We 06:00-13:30; Th,Fr 06:00-17:30; Sa 06:00-12:30; Su off
+B|51.87477|8.94886|Goeken backen|Mo-Sa 07:00-18:00; Su 08:00-16:00
+B|51.87677|8.95455|Engel|Mo-Sa 07:00-19:00; Su 07:30-11:00
+B|51.87805|8.94456|Lange|Mo-Sa 07:00-19:00
+B|51.89550|8.97393|Goeken backen|Mo-Sa 07:00-20:00; Su,PH 08:00-17:00
+C|51.80892|8.84362|Goeken backen|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:00-17:30
+C|51.81094|8.84214|Eis Molin|Mo-Su 13:00-19:00
+C|51.83698|8.97674|Landhaus Pension Café Blumengarten|Th-Su 14:00-18:00
+C|51.83846|8.94923|Café im Grünen|Sa-Su 12:00-18:00
+C|51.87180|8.94181|Mellies|Mo-Fr 06:30-13:00,14:30-18:00; Sa 06:30-13:00; Su off
+C|51.87263|8.94530|Mybet|
+C|51.87322|8.94729||
+C|51.87324|8.94727|Bistro Gelateria Michelangelo|Mo-Fr 10:30-20:00; Sa 11:00-20:00; Su 12:00-20:00
+C|51.87885|8.95302|Green Garden|Mo-Th 09:00-17:00; Fr-Su 09:00-22:30
+C|51.89091|8.87329|Berg-Cafe|off
+C|51.89428|8.98019|Mellies Café-Konditorei|Mo-Fr 06:30-13:00,14:30-18:00; Sa 06:30-13:00; Su 08:00-11:00
+C|51.89555|8.98113|Eiscafe Am Kurpark|Tu-Su,PH 11:00-22:00
+C|51.89590|8.97946|Eiscafe Mona & Lisa|Mo-Su 08:00-22:00
+C|51.89634|8.99966|Schauinsland|Mo-Su,PH 11:00-18:00 open "Mittag 11:30-13:30, Kaffe und Kuchen 11:00-18:00, Abendessen für Hotelgäste ab 17:30"
+C|51.89702|8.98663|Café am See|We-Mo 09:00-18:00
+C|51.89956|8.99287|Café Maya|
+C|51.89961|8.85675|Cafeterasse Vogelpark|
+F|51.80276|8.83559|Friedhof Schlangen|
+F|51.80426|8.83927|Alter Friedhof Schlangen|
+F|51.80460|8.84086|Friedhof Schlangen|
+F|51.81504|8.84565||
+F|51.82107|8.99335||
+F|51.82304|8.94161|Kempenfeldrom|
+F|51.82695|8.93631|Friedhof Veldrom|
+F|51.82995|8.86596||
+F|51.83669|8.99769||
+F|51.83886|8.83540||
+F|51.84708|8.96464|Friedhof Leopoldstal|
+F|51.85781|8.97194|Erbbegräbnis|
+F|51.85905|8.98762|Friedhof Heesten|
+F|51.86618|8.90661|Urnenwald Holzhausen|
+F|51.86720|8.90642|Friedhof Holzhausen-Externsteine|
+F|51.86989|8.93459|Jüdischer Friedhof|
+F|51.87378|8.95288|Alter Friedhof Steinheimer Straße|
+F|51.88252|8.99049|Friedhof Vahlhausen|
+F|51.88538|8.96501|Friedhof Am Kreuzenstein|
+F|51.89413|8.91679|Friedhof Fromhausen|
+F|51.89657|8.93603|Friedhof Schmedissen|
+F|51.89766|8.87416|Friedhof Berlebeck|
+F|51.89859|8.97790|Friedhof Am Müllerberg|
+M|51.81017|8.84410|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|51.81022|8.84507|Rewe|Mo-Sa 07:00-22:00
+M|51.83485|8.83793|Nahkauf|Mo-Sa 07:00-20:00
+M|51.87045|8.93736|Netto Marken-Discount|Mo-Sa 07:00-21:30; Su,PH off
+M|51.87105|8.93992|Markant-Tankstelle|
+M|51.87298|8.94681|Bakkal Abi|Mo-Sa 09:00-19:00
+M|51.87495|8.94850|Lidl|Mo-Sa 07:00-21:00
+M|51.87551|8.94906|Aldi|Mo-Sa 07:00-21:00
+M|51.87661|8.95485|Combi|Mo-Sa 07:00-21:00
+M|51.87832|8.94487|Marktkauf|Mo-Sa 07:00-21:00
+M|51.89510|8.97916|Natur Pur|Mo,Tu,Th,Fr 09:00-12:30,15:00-18:00; Sa 09:00-12:30
+M|51.89523|8.97386|Edeka Wiele|Mo-Sa 07:00-20:00
+T|51.80280|8.83562||Mo-Fr 08:00-16:00
+T|51.80358|8.94217||
+T|51.81447|8.90464||
+T|51.81450|8.90461||
+T|51.86973|8.92478||Apr-Oct 10:00-18:00; Nov-Mar Tu, Th-Su, PH 10:00-16:00; Dec-Feb off
+T|51.87100|8.93943||
+T|51.87207|8.94310||
+T|51.88956|8.87371||
+T|51.89326|8.98050||
+T|51.89329|8.98057||
+T|51.89470|8.97651||
+T|51.89576|8.98380||
+W|51.86516|8.93645||
+W|51.89468|8.97658||

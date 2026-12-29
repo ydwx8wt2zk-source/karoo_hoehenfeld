@@ -1,0 +1,36 @@
+B|51.60598|10.13363|Bäckerei Riepenhausen|
+B|51.63222|10.15914|Bäckerei Debbeler|off
+B|51.65390|10.12400|Kopp's Berghof Bäckerei|
+B|51.66075|10.17599|Bäckerei Waßmann|Mo-Fr 04:30-17:00
+B|51.68107|10.10964|Bäckerei Hermann|
+B|51.68225|10.10141|Bäckerei Kopp|
+B|51.68331|10.09958|Biel‘s Café|
+B|51.69711|10.14719|Norbert Bruchmann|
+B|51.69999|10.00202|Tuchtfeldts|Mo-Fr 07:00-18:00; Sa 07:00-13:00; PH off
+C|51.62750|10.15987|Bäckerei Kopp|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:30-12:00,14:00-17:30
+C|51.63261|10.15972|Rhume-Mühlencafé|Fr-Su,PH 14:00-18:00
+C|51.69972|10.00138|mannamia|Mo-Sa 07:00-22:00; Su,PH 08:00-12:00
+F|51.60238|10.13034|Friedhof Bodensee|
+F|51.60285|10.09945|Friedhof Renshausen|
+F|51.60342|10.01672||
+F|51.60979|10.04437|Friedhof Spanbeck|
+F|51.63033|10.09363|Friedhof Gillersheim|
+F|51.63090|10.02729|Friedhof Sudershausen|
+F|51.63308|10.16409|Friedhof Bilshausen|
+F|51.65445|10.12811|Friedhof Lindau|
+F|51.66289|10.09363|Friedhof Wachenhausen|
+F|51.66528|10.17619|Friedhof / Wulften am Harz|
+F|51.67225|10.06724|Friedhof Suterode|
+F|51.68077|10.09784||
+F|51.68507|10.11437||
+F|51.69064|10.02674|Ruhewald Bürgerholz|
+F|51.69421|10.04884|Friedhof Hammenstedt|
+M|51.63113|10.16046|Tante Enso Bilshausen|
+M|51.65023|10.13294|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su, PH off
+M|51.66066|10.17690|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|51.68092|10.10938|REWE|Mo-Sa 07:00-22:00
+M|51.68120|10.11007|Aldi|Mo-Sa 07:00-20:00
+M|51.68292|10.10046|PENNY|Mo-Sa 07:00-21:00
+M|51.69947|10.00126|EDEKA|Mo-Sa 07:00-22:00
+T|51.63280|10.16713||
+T|51.66157|10.01329||

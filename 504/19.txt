@@ -1,0 +1,263 @@
+B|50.40269|3.89659|G&M Diakourakis|
+B|50.40485|3.89079|Godefroid|
+B|50.42243|3.94539|Boulangerie Patisserie|
+B|50.42433|3.94771|Maurine Géron|
+B|50.42710|3.94816|Boulangerie Louise Hyon|
+B|50.43223|3.80204|La mie d'enfance Boussu|Mo 07:00-17:00; We 07:00-13:00; Th-Sa 07:00-17:00; Su 07:00-13:00
+B|50.43346|3.94707|Le Croquembouche|
+B|50.43696|3.92290|La Ronde des Pains|
+B|50.43730|3.92662|Godefroid|Mo-We, Fr 07:00-18:00, 09:00-18:00; Sa 07:00-16:00; Su 07:00-14:00
+B|50.43850|3.94674|Au Millefeuille|
+B|50.43908|3.84059|Louise|
+B|50.44083|3.86602|Godefroid|
+B|50.44125|3.85264|Atelier by... Sonia|Mo-Sa 07:30-17:30; Su 07:30-13:00
+B|50.44339|3.86529|Aux délices de Douvrain|
+B|50.44341|3.81883|Saey|
+B|50.44526|3.95495|Godefroid|Mo-Fr 06:30-17:30; Sa 07:00-14:00; Su off
+B|50.44535|3.86426||
+B|50.44677|3.81989|Patisserie Simon|
+B|50.44721|3.82012|Theodor|
+B|50.44741|3.86013||
+B|50.44742|3.81989|Homberger|Mo-Sa 07:00-18:30; Su 07:00-16:00
+B|50.44748|3.94894|Godefroid|
+B|50.44779|3.94885|Aux Plaisirs du Palais|
+B|50.44815|3.88753|Patachou|
+B|50.44878|3.93598|Boulangerie Renoirte|Tu-Sa 06:30-18:00; Su 06:30-15:00
+B|50.44911|3.98903|Saey|
+B|50.44962|3.94936|Les Pâtisseries d'Émotion|
+B|50.45006|3.94935|Thirion|
+B|50.45045|3.95344|Au Millefeuille|
+B|50.45067|3.98424|La Gourmandise|
+B|50.45215|3.95086|Mel Oh Cake|
+B|50.45249|3.94416|Boulangerie Sari|
+B|50.45283|3.95226|Hill's Donuts MONS|Tu-Th 10:30-17:00, Fr-Sa 10:00-18:00, Su 11:00-16:00
+B|50.45285|3.95312|Le Blé doré|
+B|50.45288|3.95196|MyliPat|
+B|50.45351|3.95217|Matouroux|We-Fr 11:30-17:30; Sa 11:30-16:30; Su 09:00-12:00
+B|50.45365|3.95512|Le P'tit Garin|
+B|50.45628|3.95472|Chez Marine - Boulangerie Montoise|Tu-We 07:00-15:00; Fr-Sa 07:00-15:00; Su 07:00-12:30
+B|50.45660|3.97382|Schamp Mons|
+B|50.45666|3.97732|Boulangerie Louise|Mo-Sa 07:30-19:00; Su 07:30-12:00
+B|50.45766|3.98606|Au Four et au Moulin|
+B|50.45822|3.99373|Le Millefeuille|
+B|50.46720|3.80592|Godefroid|
+B|50.46748|3.81262|Saey|
+B|50.46848|3.92281|Saey|
+B|50.46886|3.84278||
+B|50.47190|3.91295|Au petit fournil|
+B|50.47402|3.91353|Godefroid|
+B|50.47584|3.90274|Le Palais Sucré|
+B|50.47760|3.95186|Godefroid Nimy|
+B|50.47871|3.83105|Le Petit Fournil|
+B|50.48256|3.83323|Au petit fournil|
+C|50.40558|3.89606|Maison du Peuple de Frameries|Mo-Su 10:00-21:00; We off
+C|50.40567|3.89585|Café du Peuple|Mo-Su 10:00-12:00,14:00-21:00;Tu off
+C|50.40996|3.89320|Taverne des VIII|
+C|50.41012|3.80118|Maison du Peuple|
+C|50.41096|3.85497|Café de la Poste|
+C|50.42742|3.87474||
+C|50.43209|3.80487|Le Rembrandt|
+C|50.43445|3.88859||10:00 - 22:00
+C|50.43673|3.90690|Manège Domaine du Levant|
+C|50.43759|3.91996|Craquotte|
+C|50.43773|3.83921|Don Quichotte|
+C|50.44075|3.84782|L'Estaminet des Postillons|
+C|50.44289|3.81945|Buffet de la gare|
+C|50.44824|3.88888|Le Belvédère|
+C|50.44843|3.88893|Le Rondeau|
+C|50.45006|3.95057|Le Paddington|We-Sa 10:00-17:00; Su 10:00-14:00
+C|50.45050|3.94928|Le Bureau|
+C|50.45091|3.94760|Sacrée Simone|
+C|50.45140|3.80520|Starbucks|
+C|50.45288|3.80537|Starbucks|Mo-Su 08:00-16:30
+C|50.45291|3.95109|Texas Coffee House|
+C|50.45292|3.98617|K'Fet|
+C|50.45319|3.95205|MoMA Coffee|
+C|50.45330|3.95142|The Monkey's Café|
+C|50.45348|3.95266|Tin Coffee|We-Mo 10:00-19:00
+C|50.45358|3.94390|O’Quai|
+C|50.45380|3.95299|Le Pain Quotidien|
+C|50.45387|3.94275|Starbucks|Mo-Fr 06:00-19:30; Sa 07:00-20:00; Su 08:00-19:00
+C|50.45392|3.95182|Five Senses|
+C|50.45574|3.93219|Café & Délices|
+C|50.45597|3.93201|Australian|
+C|50.45606|3.93088|Gong Cha|
+C|50.45615|3.95243|La Guinguette|
+C|50.48791|3.96549|Café de l'Union|
+F|50.40131|3.95443||
+F|50.40381|3.92923||
+F|50.40410|3.92968|Cimetière de Noirchain|
+F|50.40424|3.86472|Cimetière de Pâturages|
+F|50.41242|3.87912||
+F|50.41290|3.90533|Frameries Communal Cemetery, Commonwealth Plot|
+F|50.41355|3.94328|Cimetière de Ciply|
+F|50.41366|3.90597|Cimetière de Frameries|
+F|50.41487|3.96608|Cimetière de Nouvelles|
+F|50.42110|3.84975|Cimetière de Wasmes|
+F|50.42210|3.84815|Cimetière de Wasmes|
+F|50.42345|3.96162|Cimetière de Mesvin|
+F|50.42373|3.98161||
+F|50.43061|3.81672|Cimetière d'Hornu|
+F|50.43237|3.85456||
+F|50.43481|3.91988|Cimetière de Cuesmes|
+F|50.43568|3.95836|Cimetière d'Hyon|Nov 16-Feb 29 09:00-17:00; Mar 1-Nov 15: 08:00-18:30
+F|50.44029|3.88509|Cimetière de Flénu|
+F|50.44103|3.86106||
+F|50.44383|3.84909||
+F|50.44399|3.89426|Cimetière de Jemappes|
+F|50.44510|3.81177|Ancien cimetière de Saint-Ghislain|
+F|50.45048|3.80259|Nouveau cimetière de Saint-Ghislain|
+F|50.45070|3.80316|Aire de dispersion|
+F|50.46067|3.97631|Cimetière de Mons|
+F|50.46154|3.97677|Mons (Bergen) Communal Cemetery, Commonwealth Plot|
+F|50.46830|3.81154||
+F|50.46868|3.80979||
+F|50.47470|3.84479|Cimetière de Douvrain|
+F|50.47501|3.96503||
+F|50.47868|3.89804|Cimetière de Ghlin|
+F|50.48456|3.83978|Cimetière de Baudour|
+F|50.49090|3.96889||
+M|50.40179|3.85522|Delhaize|
+M|50.40458|3.90723|Capelle/Pierre|
+M|50.40597|3.89408|AD Delhaize|
+M|50.40614|3.89546|h24 shop|24/7
+M|50.40732|3.88778|Aldi|
+M|50.40854|3.88933|Lidl|
+M|50.40910|3.88392|Carrefour Market|Mo 13:00-19:00; Tu-Sa 09:00-19:00; Su 09:00-12:30
+M|50.40920|3.89415|Rustique|
+M|50.40940|3.84436|Spar|Mo-Sa 09:00-12:30,14:00-18:30
+M|50.40946|3.89424|Magnus Alimentation Generale|
+M|50.41030|3.87286|Neretti|
+M|50.41051|3.87187|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|50.41074|3.85772|AD Delhaize|
+M|50.41610|3.87453|Extra|Mo-Sa 09:30-18:30; Su 09:00-13:00
+M|50.41749|3.87494|Intermarché Super|
+M|50.41993|3.80180|Intermarché Super|
+M|50.42279|3.95433|Ferme de Blanche Pierre|We-Sa 09:00-18:00
+M|50.42302|3.84299|Night Shop|
+M|50.42394|3.83702|Shop 24|
+M|50.42555|3.84545|Carrefour Market|
+M|50.42764|3.94669|Spar|
+M|50.42816|3.94587|ALDI|
+M|50.43140|3.91869|Chez Kim Océ|
+M|50.43274|3.80452|Lidl|
+M|50.43417|3.81726|Esso Shop|Mo-Fr 07:00-19:00; Sa 09:00-17:00
+M|50.43592|3.92363|Nightshop|
+M|50.43596|3.92641|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.43739|3.83875|Delhaize|Mo-Sa 08:00-20:00; Su,PH 09:00-13:00; Jan 01, May 01, Dec 25 off
+M|50.43744|3.85726|Alimentation Marcel|
+M|50.43759|3.83820|Randy American Market|
+M|50.43785|3.87040|Eurospar|
+M|50.43822|3.89486|Maison Barbaro|
+M|50.43835|3.84376|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.43905|3.92332|MB Supermarché|
+M|50.43942|3.94679|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00
+M|50.43972|3.94568|Nightshop|
+M|50.44001|3.96024|Au Lumeçon|Mo-Sa 07:30-18:00; Su 08:00-13:00
+M|50.44057|3.83746|Adesso Si|
+M|50.44076|3.85220|ALDI|Mo-Sa 08:30-19:00
+M|50.44087|3.84568|Lidl|
+M|50.44167|3.86516|City Shop|
+M|50.44188|3.86514|Chez Ali|
+M|50.44267|3.85704|La Grande Route|
+M|50.44385|3.88619|Magasin du Coin|
+M|50.44488|3.81339|T.O.vrac|
+M|50.44641|3.95469|Maison Teugels|
+M|50.44790|3.90624|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.44802|3.92508|Costa & fils|
+M|50.44837|3.96176|Au Rond-Point|Mo-Su 07:30-20:00
+M|50.44845|3.81923|Delhaize|Mo 13:00-19:00; Tu-Sa 08:30-19:00; Su 08:30-12:30
+M|50.44885|3.98969|Louis Delhaize|Mo-Fr 07:00-20:00; Sa,Su 08:00-20:00
+M|50.44904|3.86517|Ramaut|
+M|50.44919|3.86562|Greenothèque|
+M|50.44922|3.95503|Delhaize Shop&Go|Mo-Su 07:00-20:00
+M|50.44927|3.96006|La Grande Épicerie de Mons|Mo-Fr 13:00-20:00; Sa 13:30-20:00; Su off
+M|50.44930|3.94920|Épicerie de Messines|
+M|50.44955|3.86651|Pino Zaccaria|
+M|50.44961|3.90151|ALDI|Mo-Sa 08:30-19:00
+M|50.44970|3.86361|Les Halles de l'Asie|
+M|50.45002|3.94935|Top African Food|
+M|50.45020|3.90825|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00; Su off
+M|50.45043|3.94955|Comarché|Mo-Sa 08:00-19:30; Su 08:30-13:00
+M|50.45047|3.95353|Crazy Shop|
+M|50.45053|3.95434|Capri Market|
+M|50.45060|3.95382|Nightshop|
+M|50.45063|3.94954|Minimarket|
+M|50.45074|3.94953|Comptoir 53|
+M|50.45096|3.94861|Mayta|
+M|50.45098|3.94677||
+M|50.45107|3.94690|Le Grand Marché Mboppi|
+M|50.45110|3.94625|Sana|
+M|50.45111|3.94664|Épicerie des Capucins|
+M|50.45204|3.94460||
+M|50.45237|3.94345|Paradiso|
+M|50.45254|3.97085|Esso|
+M|50.45259|3.97747|Collect&Go|
+M|50.45260|3.94358|El Shaddai|
+M|50.45263|3.95063|Hema|
+M|50.45267|3.96989|Go|
+M|50.45279|3.94339||
+M|50.45288|3.94329|HB express|
+M|50.45290|3.97713|Colruyt|Mo-Sa 08:00-20:00; Fr 08:00-21:00
+M|50.45299|3.94362||
+M|50.45311|3.97822|ALDI|
+M|50.45330|3.92765|Circle K|
+M|50.45342|3.95270|Tobacco Shop|
+M|50.45376|3.95326|Carrefour Express|
+M|50.45386|3.95727|Hai Hai|Mo, Tu 10:30-17:00; We-Sa 10:30-18:00
+M|50.45391|3.95310|Oxfam|Jul-Aug We-Sa 10:00-18:00
+M|50.45410|3.96005|Joli Shop|Mo-Fr 08:30-17:30
+M|50.45441|3.94140|Monop'|Mo-Fr 06:00-19:30; Sa 07:00-20:00; Su 08:00-18:30
+M|50.45481|3.98412|Delhaize|Mo-Sa 08:00-20:00; Su 09:00-13:00
+M|50.45532|3.93264|Carrefour|
+M|50.45536|3.95318|Grand Place Shop|
+M|50.45602|3.97439|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00
+M|50.45617|3.81305|Carrefour Market|
+M|50.45627|3.89452|Chez Val|Tu-Fr 10:30-18:00; Sa 10:00-18:00; Su 10:00-14:00
+M|50.45635|3.97548|Bio-Planet|Mo-Sa 09:00-19:00
+M|50.45656|3.82186|Esso Snack & Shop|Mo-Fr 05:00-23:00; Sa-Su 07:00-23:00
+M|50.45698|3.95526||
+M|50.45827|3.99398|O'Pass Par Là|
+M|50.45829|3.97660|Intermarché|Mo 12:00-20:00; Tu-Su 08:00-20:00
+M|50.45872|3.95490|Delhaize|Mo-Th 08:00-18:00; Fr 08:00-19:30; Sa 08:00-19:00; Su 08:00-13:00; PH 09:00-13:00
+M|50.45899|3.81356|ALDI|Mo-Sa 08:30-19:00
+M|50.45905|3.95574|Vidéo Box|
+M|50.46192|3.81122||Mo-Fr 05:30-21:30; Sa-Su 09:00-18:00
+M|50.46265|3.81007||
+M|50.46277|3.94163|ALDI|
+M|50.46343|3.80919|Lidl|Tu-Fr 08:30-20:00; Sa 08:30-19:00
+M|50.46941|3.81621|Colruyt|Mo-Sa 08:00-20:00; Fr 08:00-21:00; Su off
+M|50.46957|3.84906|De la Terre au Palais|
+M|50.47000|3.84319|Chez Béa|
+M|50.47033|3.91943|Bonjour|
+M|50.47068|3.91911|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00; PH off
+M|50.47490|3.89991|Intermarché|
+M|50.47515|3.90932|AD Delhaize|
+M|50.47644|3.89655|Grégory/Dupont Marie-Pierre|
+M|50.47715|3.95353|Proxy Delhaize Nimy|
+M|50.48034|3.94898|Bonjour|
+M|50.48077|3.91067|Ets Jacqmotte|
+M|50.48147|3.95126|Proxi-Services|24/7
+M|50.48174|3.95187|Bonjour|
+M|50.48183|3.95250|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.48400|3.83588|Louis Delhaize|
+M|50.48600|3.94457|BB Comptoir|Tu-Sa 09:30-18:00
+M|50.49139|3.96963|Intermarché|08:00-20:00
+T|50.45263|3.95255||
+T|50.45281|3.94950||
+T|50.45287|3.80580||24/7
+T|50.45355|3.94722||
+T|50.45414|3.94134||Mo-Su,PH 04:00-01:00
+T|50.45422|3.94916||
+T|50.45499|3.95172||
+T|50.45572|3.95131||
+T|50.45577|3.93130||
+T|50.47737|3.95199||
+W|50.40410|3.93008||
+W|50.41239|3.87791||
+W|50.41392|3.94292||
+W|50.42306|3.96079||
+W|50.43608|3.95791||
+W|50.44880|3.95083||
+W|50.45356|3.95760||
+W|50.47792|3.89939||

@@ -1,0 +1,20 @@
+B|53.03953|4.84762|Bakkerij Timmer|Mo-Fr 08:00-18:00; Sa 08:00-17:00; Su 09:00-17:00
+B|53.05329|4.80091|Texels Bakkershuus|We,Sa 08:00-16:00
+C|53.03914|4.84814|Kaap Skil|Mar-Oct Mo-Su 10:00-17:00; Nov-Feb Tu-Su 10:00-17:00; Dec 25,Jan 1 off
+C|53.09141|4.82118||
+F|53.04047|4.81358|Georgische Oorlogsbegraafplaats|
+F|53.04108|4.81442|Begraafplaats Oudeschild|
+F|53.07265|4.82062|Begraafplaats De Waal|
+F|53.08270|4.87942||
+F|53.08413|4.87329||
+M|53.04051|4.84799|SPAR|Mo-Sa 08:00-18:00
+M|53.04372|4.85637|de Bevoorrading|
+M|53.08445|4.87361|De Supermarkt|Mo-Fr 08:00-19:00; Sa 08:00-18:00
+T|53.04048|4.85009||Apr Mo-Fr 08:00-16:00; Apr Sa-Su 10:00-13:00; May-Sep Mo-Fr 08:00-17:00; May-Sep Sa-Su 09:00-16:00; Oct Mo-Fr 08:00-16:00; Oct Sa-Su 10:00-13:00; Nov-Mar off
+T|53.04333|4.85635||Mo-Su,PH 07:00-22:00
+T|53.04478|4.85696||
+T|53.09322|4.80808||
+W|53.03932|4.84787||
+W|53.07201|4.82509||24/7
+W|53.07283|4.82036||
+W|53.08337|4.87305||

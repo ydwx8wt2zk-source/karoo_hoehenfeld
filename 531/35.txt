@@ -1,0 +1,57 @@
+B|53.10070|7.00305|Bakkerij Brans & Westers|Mo-Fr 08:30-18:00; We 08:30-13:00; Sa 08:30-16:00
+B|53.10303|7.00718|Bakker Prins|Tu-Fr 08:30-17:00; Sa 08:30-16:00; PH off
+B|53.14251|7.03729|Limburgia|Mo-Sa 08:30-17:00; Su[1] 12:00-17:00
+B|53.14255|7.03907|Bakker Prins|Tu-Fr 08:00-14:00; Sa 07:30-16:00; PH off
+B|53.14273|7.03678|Bakker Bart|Mo-Fr 09:00-18:00; Sa 09:00-17:00; Su off
+B|53.14532|7.03509|Le Passage croissanterie|
+B|53.14543|7.02998|Bakker Prins|Tu-Fr 08:00-14:00; Sa 07:30-16:00; PH off
+B|53.19489|7.01275|Broodboetiek & Zorgbakkerij De Wit|Th-Sa 08:00-17:00
+C|53.12255|7.16808|Rustpunt b.s.o. de Witte Tovertuin|
+C|53.12895|7.04925|Theetuin Tusschenwegen|Mar-Sep
+C|53.14413|7.03682|Toscana|
+C|53.17316|7.09869|Rustpunt 't Speulparadies|
+C|53.17758|7.04489|Rustpunt Meerland|
+C|53.19647|7.01771|Eetcafé De Kolk|
+F|53.10010|7.00734|Joodse Begraafplaats|
+F|53.10159|7.01267||
+F|53.11036|7.08673|Algemene Begraafplaats Blijham|
+F|53.11861|7.17222||
+F|53.11930|7.17004|Joodse Begraafplaats|
+F|53.12018|7.16656||
+F|53.13772|7.03148|Rooms Katholieke Begraafplaats|
+F|53.13836|7.14319|Doodenbastion|
+F|53.14353|7.02391|Oude Joodse Begraafplaats|
+F|53.14397|7.02491|Oude Begraafplaats|
+F|53.14896|7.01224||
+F|53.14957|7.01479||
+F|53.15975|7.06595|Natuurbegraafplaats Reiderwolde|
+F|53.17591|7.09476||
+F|53.18701|7.16427||
+F|53.18895|7.16205||
+F|53.19303|7.01004||
+F|53.19384|7.01036||
+F|53.19669|7.10321||
+M|53.10113|7.14511|PLUS|
+M|53.10338|7.00734|Jumbo|Mo,Tu,We,Th,Fr,Sa 08:00-20:00; Su 12:00-17:00
+M|53.10702|7.07447|SPAR Kort|
+M|53.10719|7.01383|Koning's Versmarkt|
+M|53.13585|7.03193|SPAR Nicolai|Mo-We 07:00-20:00; Th-Sa 07:00-21:00; Su 10:00-18:00
+M|53.14155|7.03801|TM-markt|
+M|53.14178|7.03807|Ekoplaza|Mo-Th 09:00-18:00; Fr 09:00-19:00; Sa 09:00-17:00; Su off
+M|53.14184|7.03808|Groningen Natuurlijk!|
+M|53.14285|7.03692|La Vita Market|
+M|53.14300|7.03616|Lidl|Tu-Sa 07:30-21:00; Su 10:00-18:00
+M|53.14415|7.04565|Albert Heijn|Mo,Tu,We,Th,Fr,Sa 08:00-22:00; Su 10:00-20:00
+M|53.14426|7.03461|Budget Food|Mo-Th,Sa 09:00-18:00; Fr 09:00-20:00; Su 12:00-17:00
+M|53.14727|7.03491|Jumbo|Mo,Tu,We,Th,Fr,Sa 07:00-21:00; Su 10:00-20:00
+M|53.14762|7.03538|ALDI|Mo,Tu,We,Sa 08:00-20:00; Th,Fr 08:00-21:00; Su 10:00-18:00
+M|53.14786|7.02773|OK Shop|Mo-Fr 06:30-21:00; Sa 08:00-21:00; Su 09:00-21:00
+M|53.15674|7.03252|PLUS|
+M|53.17333|7.09635|Poiesz|Mo-Sa 08:00-20:00; Su 10:00-18:00
+M|53.19521|7.01341|Dagwinkel|Th,Fr 08:00-17:30; Sa 08:00-15:00
+M|53.19802|7.08361|SPAR|
+T|53.14240|7.04023||
+T|53.14362|7.04750||
+T|53.16474|7.03868||Apr-Oct 10:00-17:00
+T|53.17246|7.09761||
+W|53.13933|7.03547|Watertappunt OV Hub Winschoten|

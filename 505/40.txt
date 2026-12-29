@@ -1,0 +1,74 @@
+B|50.50785|8.06482|Bäckerei Simon|Mo-Sa 07:00-18:00; Su 08:00-18:00
+B|50.50791|8.09238|Simon|
+B|50.50845|8.06289|herdering|Mo-Sa 07:00-20:00; Su,PH 08:00-13:00
+B|50.50929|8.12731|Krekel|
+B|50.51226|8.03259|Die Mühlenbäcker|Mo-Fr 06:00-19:00; Sa-Su 07:00-18:00
+B|50.52188|8.11967|Bäckerei Wagner|
+B|50.52560|8.09592|Bäckerei Krekel|Tu-Sa 06:00-10:30
+B|50.53940|8.04599|Bäckerei Schäfer|
+B|50.56119|8.15667|Bäckerei Simon|
+B|50.56187|8.15688|Schäfer's|
+B|50.58831|8.09862|Backes Westernohe|
+B|50.59847|8.06207||
+C|50.50434|8.02818|San Marino Eiscafe & Pizzeria|
+C|50.50472|8.00056|Scheunencafe|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su 08:00-18:00; PH off
+C|50.51889|8.11043|Die Mühlenbäcker|
+C|50.52421|8.09396|GenussMiddle|
+C|50.56789|8.03863|Hofcafé Dapprich|May-Oct: We-Su 14:00-18:00; Nov-Apr: We, Th, Sa, Su 14:00-18:00
+C|50.58794|8.09806|Café Elsternest|
+F|50.50307|8.06141|Friedhof Elbtal Dorchheim|
+F|50.50825|8.09542|Friedhof Ellar|
+F|50.50848|8.12457|Friedhof Lahr|
+F|50.51121|8.18321|Friedhof Merenberg|
+F|50.51165|8.05900|Friedhof Elbgrund|
+F|50.52041|8.09678|Friedhof Hausen|
+F|50.52101|8.12652|Friedhof Fussingen|
+F|50.52160|8.03598|Jüdischer Friedhof|
+F|50.52663|8.01754|Friedhof Wilsenroth|
+F|50.52708|8.18077|Friedhof Reichenborn|
+F|50.53852|8.14734|Friedhof Waldernbach|
+F|50.53865|8.04128|Friedhof Langendernbach|
+F|50.53933|8.16133|Friedhof Rückershausen|
+F|50.54018|8.00198|Friedhof Berzhahn|
+F|50.54393|8.10022|Friedhof Neunkirchen|
+F|50.54574|8.17730|Friedhof Winkels|
+F|50.54615|8.19770|Friedhof Probbach|
+F|50.55531|8.05800|Friedhof Irmtraut|
+F|50.55621|8.01867|Friedhof Gemünden|
+F|50.56086|8.08715|Friedhof Hüblingen|
+F|50.56401|8.01469|Jüdischer Friedhof|
+F|50.56486|8.15194|Friedhof Mengerskirchen|
+F|50.56533|8.03655|Familien-Friedhof der Familie Schneider|
+F|50.56703|8.15325|Jüdischer Friedhof|
+F|50.56893|8.10091||
+F|50.56932|8.01180|Friedhof Winnen|
+F|50.57337|8.04910|Friedhof Seck|
+F|50.57348|8.11892|Friedhof Elsoff|
+F|50.57673|8.04600||
+F|50.58246|8.06515|Friedhof Waldmühlen|
+F|50.58267|8.12947|Friedhof Oberrod|
+F|50.58855|8.18298|Friedhof Arborn|
+F|50.59030|8.09556|Friedhof Westernohe|
+F|50.59562|8.00508|Friedhof Pottum|
+M|50.50576|8.03121|Rewe|Mo-Sa 07:00-22:00
+M|50.50837|8.06288|Edeka|Mo-Sa 07:00-20:00
+M|50.51153|8.03281|Lidl|Mo-Sa 07:00-21:00
+M|50.51892|8.11076|REWE|Mo-Sa 07:00-22:00
+M|50.51934|8.11000|Lidl|Mo-Sa 07:00-21:00
+M|50.53609|8.14371|Gutkauf|
+M|50.54048|8.14349|Bio logisch|Fr 10:00-18:00; Sa 10:00-13:00
+M|50.54568|8.10303|Dorfladen|
+M|50.56131|8.15664|Rewe|Mo-Sa 07:00-21:00;Su,PH off
+M|50.56193|8.15648|Norma|Mo-Sa 07:00-20:00
+M|50.57722|8.04726||
+M|50.58699|8.03486||
+M|50.58864|8.09749|Unser Dorfladen Westernohe|Mo, Tu 07:00-12:00; We-Fr 07:00-12:00, 15:00-17:00
+M|50.59868|8.06186|REWE XL Hundertmark|
+M|50.59988|8.06417|Penny|Mo-Sa 07:00-21:00
+T|50.50853|8.18942||
+T|50.58343|8.03312|Sanitärgebäude|
+T|50.58499|8.03262|Sanitärgebäude|
+T|50.58697|8.03457|sanitärgebäude|
+T|50.58754|8.03610|Sanitärgebäude|
+T|50.59433|8.11337|Waschhaus III|24/7
+T|50.59491|8.11386||

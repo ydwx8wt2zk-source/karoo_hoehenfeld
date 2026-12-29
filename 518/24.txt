@@ -1,0 +1,134 @@
+B|51.81044|4.99853|Bakker Breggen|
+B|51.81281|4.94555|Bakkerij Verba|
+B|51.81363|4.89192|Van Ballegooijen, De Echte Bakker|
+B|51.81415|4.89454|Bakkerij Verba|
+B|51.82342|4.88594||
+B|51.82553|4.83267|Bakkerij Soeteman|
+B|51.82650|4.83275|Bakker Klootwijk|
+B|51.83010|4.97607|MultiVlaai|Mo-Tu 07:30-14:00; We-Sa 07:30-17:00
+B|51.83090|4.87998|Go Fresh Bakery|
+B|51.83145|4.97556|Van der Grijn|Mo-Fr 07:30-17:30; Sa 07:00-17:00
+B|51.83687|4.99318|Bakkerij Margriet|
+B|51.83730|4.96054|Bakkerij Van der Grijn|
+B|51.83735|4.96215|Bakker Bas|Mo-Fr 08:00-18:00; Sa 08:00-17:00
+B|51.85224|4.88653|Van der Grijn|Mo-Fr 07:30-17:30; Sa 07:00-16:00
+B|51.86379|4.99296|Bakker de Jager|Tu-Fr 08:00-18:00; Sa 08:00-17:00
+B|51.88308|4.84868|Verschwinkel Hoogendoorn|
+B|51.89213|4.87453|Desembakkerij Schalkwijk|
+C|51.80787|4.88038|Havenzicht|
+C|51.81374|4.89151|Eetsalon De Hoogstraat|
+C|51.81403|4.89454|SIS lunchboutique|Tu-Fr 08:00-17:00; Sa 09:00-16:00
+C|51.81417|4.89532|IJssalon Icy|
+C|51.82109|4.88698|Restaria Liba|
+C|51.82512|4.83703|Cafetaria Wielwijk|
+C|51.82600|4.83293|Cafetaria De Weide|Mo 14:00-20:00; Tu-Sa 11:00-20:00; Fr 11:00-21:00
+C|51.82830|4.97579|La Blique|We-Fr 10:00-17:00; Sa,Su 11:00-17:00
+C|51.82836|4.97569|Broodkapje|Mo-Fr 10:00-14:30
+C|51.82962|4.97612|Sweet Ima|Mo-Sa 07:00-16:30; Su[-1] 10:00-16:30
+C|51.82989|4.97510|De Broodplank|Mo-Sa 08:30-17:00; Su off
+C|51.82996|4.97469|Venezia di Agnoli|Mo-Fr 13:00-21:00; Sa 11:00-21:00; Su 12:00-21:00
+C|51.82998|4.97460|Espressobar Hugo|Mo-Fr 09:00-16:30; Sa-Su 10:00-17:00
+C|51.83056|4.97523|De IJsfee|
+C|51.83168|4.97532|Bagels & Beans|Mo-Fr 08:29-17:31; Sa-Su 10:01-17:02
+C|51.83371|4.85238|Rustpunt van Dijkstraatje|
+C|51.83680|4.95612|Kent Kiraathapesi|
+C|51.83941|4.95374||
+C|51.84336|4.86616|Olt Ghiessen|
+C|51.84493|4.82781|Theetuin Groene Broek|
+C|51.84648|4.91958|Rustpunt Kweetal|
+C|51.85321|4.88482|Lunchroom de Zoete Hoeffe|We-Th 10:00-15:00
+C|51.86076|4.81125|Rustpunt Melkveebedrijf Brouwers Bankje|
+C|51.86104|4.93973||
+C|51.86748|4.90797|IJsboerderij Den Boer|Mo-Sa 13:00-18:00
+C|51.86797|4.98972|Lunchroom Kade 51|
+C|51.87090|4.91489|Theetuin HannesHoeve|Sa-Su 12:00-17:00
+C|51.87802|4.82291|Eetcafé Prima Fleur|
+C|51.88319|4.84842|IJsboerderij Middelbroeck|Mo-Sa 12:00-17:30
+C|51.88798|4.85231|theetuin|
+C|51.88924|4.81110|Klein & Dorst|
+C|51.89202|4.82060|Rustpunt Riekjeshoeve|
+C|51.89997|4.98259|Starbucks|PH,Mo-Su 08:00-21:00
+F|51.80310|4.90754||
+F|51.80726|4.90435|Joodse Begraafplaats|
+F|51.81254|4.89675||
+F|51.81434|4.99953||
+F|51.82247|4.87167|Gem. Begraafplaats te Boven-Hardinxveld|
+F|51.82339|4.93423||
+F|51.82356|4.93309||
+F|51.82361|4.93372||
+F|51.82365|4.93493||
+F|51.82741|4.99449|Begraafplaats|
+F|51.82762|4.88720|Gem. Begraafplaats te Boven-Hardinxveld|
+F|51.82801|4.83712|Algemene Begraafplaats Neder Hardinxveld|
+F|51.83658|4.97840|Joodse Begraafplaats|
+F|51.83832|4.97791||
+F|51.84030|4.98336||
+F|51.84198|4.89441|Begraafplaats Giessenburg|
+F|51.84222|4.92519|Begraafplaats Ned. Herv. Kerk|
+F|51.84523|4.86566|Begraafplaats Giessenburg|
+F|51.84660|4.93527|Begraafplaats Nolweg|
+F|51.84972|4.97685|De Haarhof|
+F|51.85113|4.99186|Algemene Begraafplaats Arkel|
+F|51.85143|4.88876||
+F|51.87364|4.97760|Algemene begraafplaats|
+F|51.87519|4.81803||
+F|51.88020|4.82153|Algemene Begraafplaats Brandwijk en Molenaarsgraaf|
+F|51.88051|4.94715||
+F|51.88987|4.81367|Kerkhof NH-Kerk Brandwijk|
+F|51.89319|4.87348||
+M|51.80073|4.90448|ALDI|Mo-Sa 08:00-20:00
+M|51.80334|4.88867|Lukoil Shop|Mo-Fr 07:00-18:00; Sa 08:00-18:00
+M|51.80668|4.90309||Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su off
+M|51.80830|4.99691|Lukoil Shop|Mo-Fr 06:00-20:00; Sa 07:30-19:30; Su 09:30-17:00
+M|51.80927|4.99952|Lidl|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00
+M|51.80942|4.89082|Albert Heijn|
+M|51.81046|4.99827|Boon's Markt|Mo-Sa 08:00-20:00; Su off
+M|51.81262|4.94551|Albert Heijn|
+M|51.81469|4.89616|Boon's Markt|Mo-Sa 08:00-20:00; Su off
+M|51.82236|4.81063|Lukoil Shop|Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 08:00-21:00
+M|51.82377|4.87934|Hoogvliet|Mo-We 08:00-20:00; Th-Fr 08:00-21:00; Sa 07:00-20:00
+M|51.82392|4.82717|ALDI|
+M|51.82565|4.83291|Albert Heijn|Mo-Sa 08:00-21:00
+M|51.82635|4.83294|Dirk|Mo-Fr 08:00-21:00; Sa 07:00-20:00; Su off
+M|51.83005|4.83497|Tony's Coffee & More|Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 09:00-21:00
+M|51.83063|4.97119|PLUS Tim Walg|Mo-Sa 07:00-21:00; Su 12:00-17:00
+M|51.83064|4.97154|Hammouti|
+M|51.83088|4.88014|SPAR express|24/7
+M|51.83113|4.97533|SPAR city|Mo-Fr 08:00-20:00; Sa 08:00-19:00; Su 12:00-17:00
+M|51.83251|4.88299|Tony's Street Food|24/7
+M|51.83681|4.99264|PLUS Elbert van den Doel|Mo-Sa 07:30-21:00; Su 09:00-18:00
+M|51.83687|4.99346|ALDI|
+M|51.83698|4.96265|Avantage|
+M|51.83706|4.96184|Albert Heijn|Mo-Sa 08:00-22:00; Su 12:00-17:00
+M|51.83721|4.96150|Jumbo|Mo-Sa,Sa 08:00-20:00; Th,Fr 08:00-21:00
+M|51.83738|4.95003|ALDI|Mo-Fr 09:30-20:00; Sa 09:30-18:00
+M|51.83922|4.98301|Nettorama|
+M|51.84065|4.96531|Lidl|Mo-Fr 08:00-21:00; Sa 08:00-20:00; Su 12:00-17:00
+M|51.84081|4.96607|Can|
+M|51.84233|4.91759|Lukoil Shop|Mo-Fr 06:00-20:00; Sa 08:00-18:00; Su 10:00-18:00
+M|51.84241|4.95295||
+M|51.85198|4.88689|Albert Heijn|
+M|51.86410|4.99274|PLUS|Mo-Sa 08:00-20:00; Su off
+M|51.87184|4.96349|Scheiwijk voor Fijnproevers|Mo-Fr 05:00-23:00; Sa-Su 06:00-23:00
+M|51.87560|4.82002|Jumbo|Mo-We 08:00-20:00; Th-Fr 08:00-21:00; Sa 08:00-20:00
+M|51.87867|4.94796|PLUS|Mo-We 08:00-19:00; Th-Sa 08:00-20:00
+M|51.89857|4.98213|PerSzè|Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 08:00-19:00
+T|51.83200|4.95000||
+T|51.83366|4.96759||
+T|51.87055|4.91396||
+T|51.88199|4.93789||
+W|51.81393|4.89309||
+W|51.82079|4.88656|Drinkwatertappunt Oasen|
+W|51.82657|4.97465||
+W|51.82939|4.81553||
+W|51.82947|4.97445|Join The Pipe|
+W|51.83028|4.83555||
+W|51.83349|4.96757||
+W|51.85293|4.88785||
+W|51.87417|4.97434||
+W|51.87855|4.94825||
+W|51.88143|4.94347||
+W|51.88194|4.94337||
+W|51.88199|4.93790||
+W|51.88214|4.94241||
+W|51.89033|4.86004||

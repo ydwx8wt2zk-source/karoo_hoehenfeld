@@ -1,0 +1,46 @@
+B|49.20245|9.96546|Wild Bio-Bäckerei|Mo off; Tu-Fr 06:30-12:30, 16:00-18:00; Sa 06:30-12:00
+B|49.20281|9.98107|Kirchberger Pizza & Kebap|
+B|49.20523|9.86606|Kretzschmar Bäckerei Lebensmittel|Mo-Sa 06:30-12:30, Tu-Fr 15:00-18:00
+B|49.24737|9.92113|LBV Die Bäckerei in Bauernhand|Mo-Sa 06:30-20:00
+B|49.25369|9.85281|Back Ofen Sive|Di, Fr und Sa ab 7 Uhr
+B|49.29711|9.97428|Sohns|Mo, We-Fr 05:30-18:00; Tu, Sa 05:30-13:00; Su 13:00-17:30
+B|49.29793|9.97136|Illig|
+C|49.20335|9.98108|it's me – vegane Auszeit|
+C|49.20389|9.98148|Café Zum Goldenen Pudel|
+C|49.20607|9.98303|Schlosscafé und Bar|Mo-Fr 07:00-22:00; Sa,Su,PH 08:00-23:00
+C|49.22489|9.87802|Jagsttalranch|
+C|49.25020|9.92277|Eiscafe Venezia|
+C|49.25270|9.84574|Schlosscafé im Rosengarten|Mo-Tu off; We-Su 11:00-17:00
+C|49.25289|9.84629|Wibelehäusle|
+C|49.25317|9.84819|Café Bauer|Sa-Su 12:30-17:00, PH 12:30-17:00
+C|49.29763|9.97407|Café Sohns|
+F|49.20150|9.98101|Alter Friedhof|
+F|49.20344|9.96737|Friedhof Lendsiedel|
+F|49.20844|9.86228|Friedhof Obersteinach|
+F|49.20942|9.99631||
+F|49.21113|9.81518|Friedhof Orlach|
+F|49.21360|9.88616|Friedhof Dünsbach|
+F|49.21516|9.89677|Jüdischer Friedhof Dünsbach|
+F|49.22702|9.84249|Friedhof Nesselbach|
+F|49.24340|9.96727|Friedhof Beimbach|
+F|49.24561|9.89449|Friedhof Michelbach an der Heide|
+F|49.24667|9.85257|Friedhof Bächlingen|
+F|49.24802|9.91651|Friedhof Gerabronn|
+F|49.25167|9.85927|Friedhof Langenburg|
+F|49.26531|9.96429|Friedhof Amlishagen|
+F|49.27622|9.83302|Friedhof Unterregenbach|
+F|49.28699|9.80017||
+F|49.29835|9.97613|Friedhof Blaufelden|
+M|49.20305|9.96522|Um's Eck|
+M|49.20559|9.83163|LAREWO - Einfach. Gut. Essen.|Mo-Th 09:00-16:30, Fr-Sa 09:00-12:30
+M|49.24672|9.92170|PENNY|Mo-Fr 08:30-20:00
+M|49.24757|9.92116|EDEKA|Mo-Sa 07:00-20:00
+M|49.24948|9.92326|Kim's Biomarkt|Mo,Th,Fr 09:00-18:00; Tu,We,Sa 09:00-13:30; PH off
+M|49.25448|9.85556|Ums Eck|Mo-Tu, Th-Fr 08:00-12:30, 14:00-18:00; We, Sa 08:00-12:30
+M|49.29879|9.82917||
+T|49.20456|9.98109||
+T|49.20864|9.91678||
+T|49.24941|9.92012||
+T|49.25336|9.84492||
+T|49.26559|9.96413||
+W|49.26548|9.96423||

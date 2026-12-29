@@ -1,0 +1,52 @@
+B|48.11947|10.45355|Bäckerei & Café Schmid|
+B|48.12155|10.53974|Bäckerei Schmid|
+B|48.13433|10.40228|Dorfladen|
+B|48.13746|10.40231|Bäckerei Fiener|Mo-Fr 06:00-12:00, 14:00-18:00; Sa 06:00-12:00
+B|48.17222|10.47969|Bäckerei Bosch|Mo-Fr 06:00-19:00
+B|48.17277|10.47409||
+B|48.17294|10.47419|Staudenbäck|
+C|48.13422|10.40160|Cafe und Bistro "Kunterbunt"|
+C|48.18935|10.58461|Landlüftle|Sa,Su,PH 13:30-19:00
+F|48.10721|10.48523|Friedhof Hausen|
+F|48.10968|10.43087|Friedhof Unterrieden|
+F|48.11807|10.54225||
+F|48.12166|10.45488|Friedhof Pfaffenhausen|
+F|48.13017|10.47729|Friedhof Salgen|
+F|48.13532|10.58139|Friedhof Markt Wald|
+F|48.13617|10.40250|Friedhof Breitenbrunn|
+F|48.14160|10.43478|Friedhof Schöneberg|
+F|48.15007|10.50329|Friedhof Mörgen|
+F|48.15529|10.58790|Friedhof Oberneufnach|
+F|48.16736|10.56369|Friedhof Immelstetten|
+F|48.16757|10.52071|Friedhof Eppishausen|
+F|48.17108|10.47964|Friedhof Kirchheim|
+F|48.17464|10.59646||
+F|48.18134|10.47256|Friedhof Derndorf|
+F|48.18261|10.42287|Friedhof Hasberg|
+F|48.18795|10.57115|Friedhof Könghausen|
+F|48.19822|10.48086|Friedhof Tiefenried|
+F|48.19827|10.59399||
+M|48.12070|10.44889|EDEKA|Mo-Sa 08:00-20:00
+M|48.12098|10.46027|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|48.13577|10.57830|Käse-Stube|
+M|48.13655|10.40353|Raiffeisenmarkt|
+M|48.13903|10.58360|Soffies kleiner Supermarkt|
+M|48.17142|10.48407|V-MARKT|Mo-Fr 08:00-19:00; Sa 07:00-19:00
+M|48.17536|10.59779|Mühle|Fr 14:00-17:00; Sa 08:00-12:00
+M|48.17724|10.59510|Dorfladen Mittelneufnach|
+M|48.18131|10.59618|PENNY|Mo-Sa 07:30-20:00; Su off
+M|48.18276|10.42182||
+M|48.18278|10.42179|Lebensmittelgeschäft|
+T|48.10848|10.43022||
+T|48.14602|10.57649||
+T|48.17240|10.47607||
+W|48.10189|10.56149||
+W|48.12105|10.54038|Kirchbrunnen|
+W|48.12301|10.53957|Brunnentrog|
+W|48.12530|10.53266|Rastplatz Kapelle|
+W|48.14149|10.57960|Jakobs-Brunnen|
+W|48.14554|10.57543||
+W|48.15545|10.59001||
+W|48.17131|10.50247|Trinkwasserbrunnen|
+W|48.17264|10.47485||
+W|48.17683|10.50094|Trinkwasserbrunnen|

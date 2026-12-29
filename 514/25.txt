@@ -1,0 +1,41 @@
+B|51.40517|5.14935|Bakkerij P. v.d. Voort Lage Mierde|Mo-Tu 08:30-13:00; We-Fr 08:30-18:00
+B|51.41138|5.00464|Dilen|
+B|51.41448|5.01551|Van Gils|
+B|51.44640|5.04010|Het Gouden Brood|
+B|51.44699|5.04180|Bakkerij Aernouts|Mo-Th 07:00-18:00; Tu off; Fr 07:00-17:00; Sa 07:00-16:00; Su 07:00-13:00
+B|51.48375|5.13847|Bakkerij Floor van Lieshout|
+B|51.48432|5.13942|Willemse luxe brood en banket|
+B|51.48793|5.14376|Pulskens Worstenbrood|
+B|51.49017|5.13416|Jan Swaanen De Echte Bakker|Mo-Fr 07:30-17:30; Sa 07:30-16:00
+C|51.42964|5.03046|'t Hegse Stalleke|
+C|51.43290|5.16171|In den Bockenreyder|Mo-Th 09:00-19:00; Fr-Sa 09:00-24:00; Su 09:00-20:00; PH open
+C|51.44331|5.14819|Boshuys klein Utrecht|
+C|51.44673|5.04080|Bax|
+C|51.44702|5.04201|'t Moontje|
+C|51.44706|5.04080|De Nieuwe Burcht|
+C|51.45261|5.04898|De Biertuin|
+C|51.46224|5.13899|Café Schuttershof|Mo-Su 10:30+
+C|51.47764|5.01978|Aarle IJs|
+C|51.48447|5.14073|Biljart & Poolcentrum Hilvarenbeek|
+C|51.48538|5.13505|La Bella Vita|
+F|51.40607|5.14962||
+F|51.41161|5.01015|Begraafplaats Parochie Sint-Jan Weelde|
+F|51.42820|5.13348|Natuurbegraafplaats Landgoed De Utrecht|
+F|51.44637|5.03785|Begraafplaats Poppel|
+F|51.46250|5.13802||
+F|51.47030|5.14085|Godesakker|
+F|51.47506|5.17561|RK Kerkhof H. Norbertus|
+F|51.48883|5.13641||
+M|51.41174|5.01458|Nachtwinkel|
+M|51.44622|5.03977|Nachtwinkel Poppel|Tu 18:00-24:00; We-Fr 00:00-01:00,18:00-24:00; Sa,Su 00:00-02:00,18:00-24:00; PH off
+M|51.44756|5.04303|Carrefour Market|Mo-Su 08:00-20:00
+M|51.47787|5.17986|Peut Plasmans|Mo-Fr 07:00-19:00; Sa 08:30-17:00; Su 11:00-17:00
+M|51.47830|5.17886|PLUS Plasmans|Mo-Fr 08:00-20:00; Sa 08:00-18:00; Su 10:00-18:00
+M|51.48267|5.13815|Albert Heijn|
+M|51.48335|5.13895|Jumbo|Mo-Sa 08:00-21:00; Su 09:00-19:00
+M|51.48545|5.14182|ALDI|
+M|51.49243|5.13600|OK Shop|Mo-Fr 07:00-21:00; Sa 07:30-21:00; Su 08:00-21:00
+T|51.41159|5.01680||
+T|51.45381|5.01173||
+T|51.46678|5.06782||
+W|51.44693|5.04290||Mar 15-Oct 15 00:00-24:00

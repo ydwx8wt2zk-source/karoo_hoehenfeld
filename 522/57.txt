@@ -1,0 +1,56 @@
+B|52.20981|11.56343|Bäckerei Möhring|Tu 08:00-16:00; We 08:00-13:00; Th,Fr 08:00-17:00; Sa 07:00-10:00; Mo,Su,PH off
+B|52.23470|11.52089|Bäckerei Schmengler|
+B|52.26288|11.42249|Steinecke|
+B|52.26900|11.42179||
+B|52.28252|11.41718|Ihr Landbäcker|Mo-Fr 06:00-16:00, Sa 07:00-11:00, Su 08:00-10:00
+B|52.28330|11.43198|Bäckerei Pfeiffer|
+B|52.28345|11.43186|Steinecke Brotmeisterei|
+B|52.28582|11.40058|Nisar|Mo off, Tu-Fr 06:00-17:30, Sa 06:00-11:00, Su off
+B|52.28811|11.40821|Backstube Hagenpassage|Mo-Sa 07:00-19:00, Su off; PH off
+B|52.28978|11.40908|Lippmann|Mo off, Tu-Fr 06:00-18:00, Sa 06:00-12:00, Su off
+B|52.29203|11.41256|Bäckerei Lange|Mo off, Tu-Fr 07:00-17:00, Sa 06:30-11:30, Su off
+C|52.21231|11.55912|Cafe "Eiszeit"|
+C|52.28550|11.40738|Eiscafé & Imbiss|Mo-Fr 12:00-16:00
+C|52.28977|11.40875|Eis Dolomiti HopHop|Mo 11:00-19:00; Tu-Fr 10:00-19:00; Sa,Su,PH 11:00-19:00
+C|52.29005|11.40911|SunnyBoba|Mar Su[-1] - Oct Su[-1] - 1 day Mo-Sa 10:00-19:00, Su 11:30-19:00 open "Sommerzeit", Oct Su[-1] - Mar Su[-1] - 1 day Mo-Sa 10:30-18:00, Su 12:00-18:00 open "Winterzeit"
+C|52.29017|11.40974|Eiscafé am Postplatz|Mo-Fr 11:00-18:00; Sa,Su 13:00-18:00
+C|52.29045|11.41104|CVJM Jugendcafe "Senfkorn"|Mo-Th 14:00-19:00;Fr 15:00-19:00
+C|52.29087|11.41047|Bäckerei & Konditorei Pfeiffer|Mo-Fr 07:00-18:00; Sa 07:00-10:30; Su 08:00-12:00
+F|52.20200|11.42116|Klein Santersleber Friedhof|
+F|52.21459|11.55810|Friedhof Meitzendorf|
+F|52.21702|11.52305||
+F|52.22261|11.44023||
+F|52.22588|11.44243||
+F|52.22686|11.48995|Friedhof Gutenswegen|
+F|52.23000|11.51848|Friedhof|
+F|52.24084|11.57961||
+F|52.25733|11.54843||
+F|52.25833|11.49933||
+F|52.26391|11.56975|Friedhof Samswegen|sunrise-sunset
+F|52.26618|11.41823||
+F|52.26954|11.41798||
+F|52.27631|11.46762||
+F|52.27632|11.52831||
+F|52.27940|11.48352||
+F|52.28330|11.42461||
+F|52.28509|11.47553||
+M|52.25988|11.56721|Nah&Gut - Müller|Mo-Sa 07:00-20:00
+M|52.26268|11.42258|PENNY Oll'ner|Mo-Sa 07:00-20:00
+M|52.28005|11.42788|nah und gut|Mo-Sa 08:00-20:00; Su, PH off
+M|52.28366|11.43178|Kaufland|Mo-Fr 07:00-22:00; Sa 07:00-20:00; PH off
+M|52.28680|11.42018|Aldi|
+M|52.28784|11.40785|Lidl|Mo-Fr 07:00-21:00; Sa 07:00-20:00
+M|52.28826|11.40822|Edeka Hoffmann|Mo-Sa 07:00-19:00
+M|52.29113|11.41149|Derik Markt|
+M|52.29430|11.41451|EDEKA Center Haldensleben|Mo-Sa 07:00-20:00
+T|52.23673|11.58537||
+T|52.23686|11.58170||
+T|52.24984|11.40057||
+T|52.28493|11.42374||
+T|52.28507|11.40649||
+T|52.29006|11.40807||
+T|52.29156|11.41248||
+T|52.29427|11.41402||
+W|52.23743|11.58304||
+W|52.23760|11.58341||
+W|52.29015|11.40998|Euro-Trinkbrunnen|

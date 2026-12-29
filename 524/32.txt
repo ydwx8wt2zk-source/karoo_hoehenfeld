@@ -1,0 +1,53 @@
+B|52.45812|6.56470|van der Goot|
+B|52.46548|6.50116|Kuiper|
+B|52.46824|6.50107|Bakkerij Jansen|
+C|52.40533|6.41777|Rustpunt Natuurhuus Krönnenzommer|
+C|52.41374|6.56549|Rustpunt Roenerveen|
+C|52.41996|6.41967|Rustpunt Boerderij Onder de Eik|
+C|52.43403|6.43856|IJssalon|
+C|52.43521|6.46001|Rustpunt Boerderij De Brummel|Apr 15 - Oct 31 Mo-Sa
+C|52.43764|6.58186|Rustpunt 't Doarlseveld|
+C|52.44287|6.41053|Rustpunt 't Glint|
+C|52.45235|6.41575|Eetcafé De Driesprong|Sa-Su 11:00-20:00; We 16:00-20:00; Th 16:00-00:00; Fr 11:00-01:00
+C|52.45761|6.45906|Rustpunt Boerderijcamping De Reggevallei|
+C|52.45993|6.51909|Rustpunt De Middenhof|
+C|52.46418|6.49542|Herberg Swaen ijssallon|Tu-Su 11:00-20:00
+C|52.46676|6.42535|Boscafé de Lemeler Esch|Mo-Su 10:00-17:00
+C|52.47203|6.44727|Rustpunt 't Witte Huussie|
+C|52.47360|6.51699|Rustpunt De Soete Inval|
+C|52.47863|6.47267|Rustpunt IJsboerderij De Meulenhorst|
+C|52.47878|6.47269|De Meulenhorst|
+C|52.48840|6.40844|Rustpunt de Archemerberg|
+C|52.49046|6.51018|Rustpunt de Vosseboer|
+C|52.49709|6.42315|Rustpunt Bezoekerscentrum Ommen|
+F|52.42960|6.53423|Bijzondere Begraafplaats Daarle|
+F|52.45232|6.42200||
+F|52.45259|6.42110||
+F|52.45317|6.42248|Natuurbegraafplaats|
+F|52.46126|6.50805|Nieuwe Joodse Begraafplaats|
+F|52.46131|6.50496|Begraafplaats "Den Ham"|
+F|52.46184|6.52856|Begraafplaats Dennenhof|
+F|52.46185|6.56807||
+F|52.46616|6.50975|Oude Joodse Begraafplaats|
+F|52.47847|6.57162|R.K. Begraafplaats Geerdijk|
+M|52.43230|6.53828|Dagwinkel|Mo-We 08:00-18:00; Th-Fr 08:00-20:00; Sa 08:00-17:00; Su off
+M|52.45613|6.56696|Lidl|Mo-Sa 08:00-20:00; Su 12:00-17:00
+M|52.45652|6.56680|Jumbo|
+M|52.45997|6.57087|ALDI|
+M|52.46095|6.57004|PLUS|
+M|52.46490|6.49466|Jumbo|Mo-Sa 08:00-20:00; Th 08:00-21:00; Su 12:00-17:00
+T|52.40728|6.46942||
+T|52.43009|6.53351||
+T|52.45954|6.42146||
+T|52.46005|6.52715||
+T|52.46610|6.42359||
+T|52.46691|6.42512||
+T|52.49883|6.44298||
+W|52.47976|6.41217||
+W|52.48930|6.44084||
+W|52.48948|6.43931||
+W|52.48956|6.44046||
+W|52.49002|6.43883||
+W|52.49026|6.43847||
+W|52.49060|6.43888||
+W|52.49077|6.44002||

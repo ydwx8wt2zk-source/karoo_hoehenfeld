@@ -1,0 +1,112 @@
+B|50.90938|4.88446|Au Flan Breton (Tielt-winge)|
+B|50.91798|4.90603|Bakkerij De Ploeg|Tu-Fr 06:30-18:00; Sa 07:00-15:00; Su 07:00-12:00; Mo off
+B|50.91990|4.99195||
+B|50.92185|4.96670|Bakkerij Aerts|
+B|50.92575|4.80413|Brood & Banket|
+B|50.93643|4.94557|Bakkerij Den Bakoven|
+B|50.93841|4.90700|Bakkerij Rubbens|
+B|50.94485|4.97488|Gielis|
+B|50.97446|4.89821|Pain Fraiche|
+B|50.97449|4.89430|Chocolat's Bakkerij (Rillaar)|
+B|50.97568|4.90951|Lilita's gebakjes|
+B|50.98004|4.97619|Vangrootloon|Mo-Sa 07:00-18:00
+B|50.98049|4.97510|De Broodgalerij|
+B|50.98354|4.83154|Bakkerij Dons Aarschot|
+B|50.98409|4.83671|Bakkerij Vangrootloon (Aarschot)|Mo-Sa 07:00-18:00
+B|50.98547|4.95404|Bakkerij Gielis|
+B|50.99057|4.84054|Patisserie Deleu|
+B|50.99398|4.86988|'t Hof Langdorp|
+B|50.99994|4.98538|Bakkerij Gellens-Wouters|
+C|50.90665|4.87108|Centro|
+C|50.90724|4.87111|Huize Barista|
+C|50.90735|4.87471|Rafaelo|
+C|50.90752|4.87746|BeanScene|
+C|50.91476|4.95057|Brasserie '99|
+C|50.92261|4.95610|Hoeve de Peinwinning|We-Su 13:00-21:00
+C|50.92657|4.91672|HeideAtelier - Vlooyberg|May-Sep Sa,Su,PH 10:00-18:00, Jul-Aug Mo-Fr 13:00-18:00
+C|50.93238|4.90791|Amber ijs|
+C|50.93852|4.95140|Oudbequevoort|
+C|50.96353|4.80261|The 5 Senses|Su 12:00-18:00
+C|50.98007|4.97643|De Koffieklets|We-Su 09:00-19:00
+C|50.98117|4.97526|Het Molenhuis|
+C|50.98384|4.83665|Think Food & Lounge|
+C|50.98390|4.83107|'t Gouden Leeuwke|
+C|50.98411|4.84019|Inkom & cafetaria|Mo 16:00-24:00; Tu-Fr 12:00-24:00; Sa 10:00-24:00
+C|50.98449|4.83694|Koffiebar La-P|
+C|50.98471|4.81801|4 Flavours lunchbar|
+C|50.98544|4.82790|’t Begijnhof|
+C|50.98663|4.84241|Bekaf|
+C|50.98719|4.83914|Koffiebar Pauze|
+C|50.98813|4.83943|Cafetaria CC Het Gasthuis|
+C|50.98958|4.84091|BARBAGET|
+C|50.99188|4.93771|Taverne 't Pannedak|
+F|50.91965|4.94200||
+F|50.92276|4.97465||
+F|50.92372|4.96747||
+F|50.92540|4.80719||
+F|50.92976|4.90696||
+F|50.93146|4.81261|Begraafplaats Sint-Pieters-Rode|
+F|50.93271|4.82051||
+F|50.93446|4.86080|Begraafplaats Houwaart Kerk|
+F|50.93561|4.85986|Begraafplaats Houwaart Molenstraat|
+F|50.94084|4.90919|Begraafplaats Tielt|
+F|50.94091|4.90247|Oude Begraafplaats|
+F|50.94283|4.97460|Oude Begraafplaats Bekkevoort|
+F|50.94550|4.98279|Begraafplaats Bekkevoort|
+F|50.95053|4.83221||
+F|50.96350|4.94751|Begraafplaats Schoonderbuken|
+F|50.96541|4.81761|Begraafplaats Gelrode Kloesebos|
+F|50.96596|4.80305|Begraafplaats Gelrode Dorp|
+F|50.97556|4.90077|Begraafplaats Rilaar|
+F|50.98314|4.97596|Begraafplaats Scherpenheuvel|
+F|50.98378|4.95599|Begraafplaats Keiberg|
+F|50.99331|4.87047||
+F|50.99452|4.92730|Begraafplaats Messelbroek|
+F|50.99952|4.97652|Begraafplaats Zichem|
+M|50.90363|4.87128|H Foods Gouden|Tu-Sa 09:00-18:30; Su 10:00-18:00
+M|50.90494|4.87085|ALDI|
+M|50.90563|4.86662|Proxy Delhaize|Mo 12:00-20:00; Tu-Fr 08:00-20:00; Sa 08:00-19:00; Su 07:00-13:00
+M|50.90628|4.86959|Carrefour Market|
+M|50.92253|4.91519|Bassi|
+M|50.92811|4.81085|Mini-Market|
+M|50.93839|4.90611|Spar|Mo-Sa 08:00-20:00; Su 08:00-17:00
+M|50.94110|4.96303|Proxy Delhaize|
+M|50.94347|4.96890|Billa Bekkevoort|
+M|50.95084|4.83595|Carrefour Express|
+M|50.96457|4.94361|Spar|
+M|50.97409|4.89734|Carrefour Express|
+M|50.97427|4.97186|Colruyt|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00
+M|50.97616|4.87832|Pitstop|
+M|50.97621|4.81084|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.97686|4.93516||
+M|50.97821|4.95882|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00
+M|50.97826|4.95646|ALDI|Mo-Sa 08:30-19:00
+M|50.97845|4.98636||
+M|50.97870|4.94789|Delhaize|Mo 12:00-20:00; Tu-Sa 08:00-20:00; Su 07:30-17:00
+M|50.97872|4.97953|Blue Moon|
+M|50.97958|4.97526|Louis Delhaize Scherpenheuvel|Mo-Sa 06:30-12:15, 13:15-18:00
+M|50.98020|4.82101||
+M|50.98065|4.82177|Carrefour Market|Mo-Sa 08:00-20:00
+M|50.98265|4.82858|Preet nachtwinkel|Fr-We 18:00-01:00
+M|50.98405|4.83705|Delhaize|Mo-Sa 08:00-20:00
+M|50.98748|4.84076|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.98859|4.84209|ALDI|Mo-Sa 08:30-19:00
+M|50.98890|4.84058|Combas|Mo,We-Su 10:00-19:00
+M|50.99219|4.81874|Lukoil Shop|
+M|50.99390|4.83815||
+M|50.99998|4.83185|Carrefour Market|Mo 08:00-13:00; Tu 13:00-20:00; We-Fr 08:00-20:00; Sa-Su 08:00-19:00
+T|50.91501|4.84697||
+T|50.93245|4.90814||
+T|50.94559|4.97628||
+T|50.95972|4.84103||
+T|50.96509|4.81794||
+T|50.98078|4.97751||
+T|50.98157|4.85564||
+T|50.98423|4.82384||
+T|50.98451|4.83214||
+T|50.98809|4.83842||
+T|50.98821|4.83959||
+T|50.99679|4.81497||
+W|50.94007|4.91121||
+W|50.96503|4.81795||
+W|50.98473|4.82432|Drinkwaterfontein|

@@ -1,0 +1,103 @@
+B|49.21205|8.52705|Globus Meisterbäcker|
+B|49.21307|8.52918|Hofmeister|
+B|49.22258|8.51636|Maag|
+B|49.22641|8.51835|Köhler's Landbäckerei|Mo-Fr 06:00-20:00; Sa 06:00-18:00; Su 08:00-18:00
+B|49.22681|8.51805|Bäcker Görtz|Mo-Fr 05:30-18:30; Sa 06:00-17:00; Su 07:30-17:00
+B|49.23292|8.40951|Bäckerei Pagel|
+B|49.23762|8.45276|Köhler's Landbäckerei|
+B|49.24305|8.54528|Bäcker Görtz|
+B|49.24631|8.53499|Bäckerei Konditorei Café Rutz|Mo-Sa 07:00-22:00; Su 08:00-11:00
+B|49.24830|8.50208|Grimminger|Mo-Fr 05:00-19:00;Sa 06:00-17:00; Su 08:00-17:00
+B|49.25933|8.48592|Bäckerei Böllinger|
+B|49.26012|8.48358|Bäckerei Fell|
+B|49.26668|8.47750|Markt-Bäckerei Garcia|Mo-Sa 07:00-19:00; Su 07:00-11:00
+B|49.26675|8.59480|Bäckerei Schmitz|Fr, Sa 06:30-12:00
+B|49.26712|8.59943|Bäckerei Knoch|Mo-Sa 06:00-18:00; Su off
+B|49.26753|8.59210|Götzmann|Mo,Tu 06:30-12:30,15:00-17:00; We off; Th,Fr 06:00-12:30; Sa 06:00-12:00; Su off
+B|49.26780|8.59819|Laib & Leben|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 08:00-17:00
+B|49.28116|8.47316|Martin Ebner|Fr 06:30-13:00; Sa 06:30-11:00; Mo-Th,Su,PH off
+B|49.28833|8.40036|Wilhelmi's Brotkorb|Mo-Fr 06:00-18:30; Sa 06:00-12:30; Su 08:00-11:00
+B|49.29151|8.52840|Bäcker Görtz|Mo-Sa 07:00-22:00; Su,PH 08:00-12:00
+B|49.29312|8.56999|Görtz|Mo-Sa 06:00-20:00; Su 07:30-12:00
+B|49.29314|8.56743|Kreuzbäcker|
+B|49.29369|8.52033|Bauer|Mo-Fr 06:00-18:30; Sa 06:00-13:00; Su,PH off
+B|49.29465|8.40998|Debold|
+B|49.29545|8.51081|Bäcker Görtz|
+C|49.21310|8.52907|BaumarktBistro|
+C|49.23138|8.46162|Bäcker Görtz|Mo-Fr 05:30-18:00; Sa 06:00-15:00; Su 07:30-12:00
+C|49.23276|8.40912|Puro Gusto Eiskiosk|
+C|49.23377|8.45554|BacKhaus|07:00-19:00; Mo closed
+C|49.23435|8.45708|Eiskiosk Puro Gusto|
+C|49.23658|8.45454|Café am Markt|Mo-Su 11:00-19:00
+C|49.23682|8.45461|Eiscafé|
+C|49.23997|8.54420|Café Bistro Alte Scheuer|Mo,We-Fr 17:00-18:00+; Sa 19:00-18:00+
+C|49.24214|8.54905|Cafe am Kreuz|
+C|49.24247|8.54747|Sciurus Eiscafé|Mo-Su 10:00-22:00
+C|49.24933|8.51767|Brezelschmiede|
+C|49.25609|8.49124|Bent|
+C|49.25979|8.48298|Eiscafé Dutzi|
+C|49.27918|8.47299|Uli's Eisparadies|Mo-Sa 13:00-21:00; Su,PH 12:30-21:00
+C|49.28329|8.47316|Heidi's Rhoiheisel|Mo-We off; Th-Sa 16:00-22:00; Su 16:00-20:00
+C|49.29293|8.56697|Bistro PS Billard Lounge|
+C|49.29326|8.52484|Eiscafé Venezia|
+C|49.29380|8.56921|Caféhaus Reilingen|
+C|49.29431|8.41002||
+C|49.29450|8.51675|café bonjour|Mo-Fr 06:00-22:00; Sa 07:00-22:00; Su 08:00-22:00
+C|49.29468|8.57425|Lumen|
+F|49.20511|8.46635|Friedhof Huttenheim|
+F|49.22894|8.51117|Friedhof Wiesental|
+F|49.22995|8.45478|Friedhof Philippsburg|
+F|49.23535|8.42014|Friedhof Rheinsheim|
+F|49.24751|8.55226|Friedhof Kirrlach|
+F|49.25455|8.50954|Friedhof Waghäusel|
+F|49.26486|8.48050|Friedhof Oberhausen|
+F|49.26842|8.40447|Friedhof Mechtersheim|
+F|49.26938|8.47723|Friedhof Rheinhausen|
+F|49.27060|8.59677|Friedhof St. Leon|
+F|49.29175|8.53338|Friedhof Neulußheim|
+F|49.29591|8.58212|Friedhof Reilingen|
+F|49.29620|8.49641|Friedhof Altlußheim|
+F|49.29702|8.41085|Friedhof Berghausen|
+M|49.21192|8.52781|Globus|Mo-We 08:00-20:00; Th-Sa 08:00-22:00; Su,PH off
+M|49.21556|8.51441|Spargel und Beerenhof Schreiber|Mo-Sa 08:00-19:00; Su 08:00-17:00
+M|49.23145|8.46080|ALDI Süd|Mo-Sa 07:00-20:00; Su,PH off
+M|49.23173|8.46253|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|49.23304|8.40941|BürgerhausLöwen Dorfladen|Mo,Tu,Th,Fr 08:30-13:00,15:00-18:30; We,Sa 08:30-13:00; Su,PH off
+M|49.23937|8.55677|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.24013|8.46061|Lidl|Mo-Sa 08:00-20:00; Su,PH off
+M|49.24051|8.46116|PENNY|Mo-Fr 08:00-22:00; Sa 07:00-22:00; Su,PH off
+M|49.24076|8.46198|REWE|Mo-Sa 07:00-22:00; Su,PH off
+M|49.24124|8.53771|Lidl|
+M|49.24176|8.54234|Nica's Pinoy Store|Mo-Fr 10:00-12:00, 15:00-18:30; Sa 10:00-16:00
+M|49.24273|8.54580|DHL Paketshop|
+M|49.24622|8.53566|PENNY|Mo-Sa 07:30-21:30
+M|49.24646|8.50348|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.24651|8.53497|REWE|Mo-Sa 07:00-22:00
+M|49.24749|8.50127|Aldi Süd|Mo-Sa 08:00-20:00;Su,PH off
+M|49.25056|8.50084|Rewe To Go|
+M|49.25141|8.51672|GlutenfreiSHOP|Mo-Sa 09:00-13:00;Su,PH off
+M|49.26055|8.48183|Weltladen Oberhausen e.V.|We 08:00-09:00; Th 17:00-18:00
+M|49.26547|8.47866|Penny Weiherweg|Mo-Sa 07:30-21:00; Su,PH off
+M|49.26671|8.47709|EDEKA Garcia|Mo-Sa 07:00-21:00; Su,PH off
+M|49.26676|8.47802|Norma|Mo-Sa 07:00-21:00;Su,PH off
+M|49.26713|8.59935|EDEKA Knoch|Mo-Sa 08:30-20:00; Su,PH off
+M|49.27881|8.40569|EDEKA|Mo-Sa 07:00-21:00; Su,PH off
+M|49.28464|8.58734|Camping-Markt|
+M|49.28737|8.40683|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|49.29131|8.52863|REWE Anbari|Mo-Sa 07:00-22:00; Su,PH off
+M|49.29295|8.56991|REWE Trautwein|Mo-Sa 07:00-22:00; Su,PH off
+M|49.29330|8.52941|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|49.29563|8.51068|Edeka Embach|Mo-Th 08:00-20:00; Fr-Sa 08:00-21:00; Su,PH off
+M|49.29606|8.56075|PENNY|
+M|49.29607|8.50957|Lidl|
+T|49.24814|8.50885||24/7
+T|49.25051|8.50079||
+T|49.25209|8.50865||24/7
+T|49.26936|8.47792||
+T|49.28328|8.47314||
+T|49.28730|8.50103||
+T|49.29057|8.50274||
+T|49.29216|8.52970||24/7
+T|49.29389|8.50438||
+T|49.29578|8.58242||
+W|49.22585|8.51830||

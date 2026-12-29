@@ -1,0 +1,99 @@
+B|52.30084|13.25956|KONRAD|Tu-Fr 06:30-17:30; Sa-Su 07:00-12:00
+B|52.30577|13.25232|Dreißig|Mo-Fr 07:00-18:00; Sa-Su 07:00-18:00
+B|52.30856|13.24216|KONRAD|Tu-Fr 06:30-17:30; Sa-Su 07:00-12:00
+B|52.30863|13.24780|Bäckerei Wahl|
+B|52.31637|13.22157|Steinecke|
+B|52.32041|13.29016|Steinecke|Mo-Fr 07:00-20:00, Sa 08:00-20:00
+B|52.33091|13.39627|Bäckerei Wahl|Mo-Fr 07:00-18:00; Sa 07:00-16:00
+B|52.33187|13.39512|Backstube|
+B|52.33447|13.39645|Dorfbäcker|Tu-Fr 06:30-18:00; Sa 06:30-12:00; Su 08:00-12:00
+B|52.35411|13.30689|KONRAD|
+B|52.36644|13.31426|Wahl|Mo-Fr 07:00-18:00; Sa 07:00-13:00; Sa 07:00-11:00
+B|52.38688|13.26302|Steinecke|Mo-Sa 07:00-22:00; Su 07:00-11:00
+B|52.38688|13.39947|Junge|Mo-Su 07:00-18:00
+B|52.39204|13.21956|Konditorei|
+B|52.39300|13.27143|Georg's Manufaktur|Mo-Tu, Th, Sa 08:30-12:00; Fr 08:30-17:00
+B|52.39620|13.27621|Bäcker Steinecke|Mo-Sa 07:00-18:00; Su 07:00-11:00
+B|52.39633|13.24116|Bäcker Wiedemann|Mo-Sa 07:00-19:00
+B|52.39855|13.24758|Bäckerei und Konditorei Fahland|Mo-Fr 06:00-17:30; Sa,Su 07:00-12:00
+C|52.30316|13.26109|Eiscafe da Claudio|
+C|52.30561|13.25152|Schubis Eisblock|Mo-Su 13:00-18:00
+C|52.31268|13.31601|Dampfmaschinenhaus|
+C|52.31573|13.22123|Homebase Café|Mo-Su 09:00-18:00
+C|52.33897|13.35345|Bäckerei Café|
+C|52.36243|13.31213|Eiscafe Delizia|
+C|52.37657|13.39669|Cafe Rosengarten|12:00+; Mo,Tu off
+C|52.38652|13.39958|Eiscafé Moin Moin to go|May-Sep: Mo-Su,PH 11:00-19:00; Oct-Apr: Mo-Sa 12:00-18:00; Dec-Jan off
+C|52.38682|13.39567|Prinzessinnen-Pub|
+C|52.38783|13.39752|Malzcafé Alte Mälzerei|Mo-Fr 09:00-17:00
+C|52.39111|13.22554|Cafe im Garten|
+C|52.39208|13.22153|Eiscafé Castagno|Mo-Su 11:00-21:00
+C|52.39253|13.21516|Aux Delices Normands|Mo-Su 07:00-17:00
+C|52.39260|13.27089|Cafe am Mühlendorf-See|Mo-Th 10:00-20:00; Fr,Sa 10:00-22:00; Su 10:00-18:00
+C|52.39312|13.27063|Dolci Eis-Lounge|May-Aug Tu-Fr 14:00-19:00; May-Aug Sa 13:00-19:00; May-Aug PH,Su 12:00-19:00; Feb-Apr Tu-Fr 15:00-18:00; Feb-Apr Sa 13:00-18:00; Feb-Apr PH,Su 12:00-18:00; Sep-Nov Tu-Fr 15:00-18:00; Sep-Nov Sa 14:00-18:00; Sep-Nov PH,Su 13:00-18:00
+C|52.39361|13.20925|Marktplatz Waldschänke|Th-Su 10:00-18:00
+C|52.39428|13.28346|Philantow Familienzentrum|Tu-Th 15:00-18:00
+C|52.39981|13.25068|San & Bettina|Mo-Fr 07:30-16:00
+F|52.30520|13.38536||
+F|52.31375|13.31624||
+F|52.34110|13.39706|Evangelischer Waldfriedhof Blankenfelde|
+F|52.34178|13.35669|Friedhof Diedersdorf|
+F|52.35550|13.30271|Gemeindefriedhof Großbeeren|
+F|52.35612|13.30760|Alter Friedhof Großbeeren|
+F|52.35659|13.30342|Arbeitserziehungs- und Gestapodurchgangslager Großbeeren|
+F|52.36126|13.32495|Friedhof Kleinbeeren|
+F|52.36257|13.39076|Friedhof Mahlow|
+F|52.36621|13.20312||
+F|52.36909|13.27093|ehemaliger Gutsfriedhof|
+F|52.37055|13.25534|Städtischer Friedhof Teltow|
+F|52.37465|13.26798||
+F|52.38592|13.39817||
+F|52.38696|13.21997|Ev. Friedhof Sputendorfer Straße|
+F|52.38725|13.32763||
+F|52.39179|13.21611||
+F|52.39511|13.22380||
+F|52.39808|13.26540|Tierfriedhof|
+M|52.30061|13.26199|Norma|Mo-Sa 07:00-20:00
+M|52.30300|13.25719|Edeka Center Specht|Mo-Sa 06:30-21:00
+M|52.30320|13.25530|Kaufland|Mo-Sa 07:00-22:00
+M|52.30563|13.25336|Penny|Mo-Sa 07:00-20:00
+M|52.30878|13.24815|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|52.30900|13.24726|Netto|Mo-Sa 08:00-20:00
+M|52.31014|13.24217|Jet|24/7
+M|52.31103|13.24399|Aldi|
+M|52.31638|13.22132|REWE|Mo-Sa 06:30-21:45
+M|52.33085|13.39607|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|52.33179|13.39542|Edeka|Mo-Sa 07:00-20:00
+M|52.33285|13.39374|Aldi|Mo-Sa 07:00-21:00; PH off
+M|52.33957|13.35315|Diedersdorfer Laden|Sa,Su,PH "open"
+M|52.34841|13.35206|Spargelgut Diedersdorf|
+M|52.35239|13.30598|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su, PH off
+M|52.35277|13.30596|EDEKA Mahnke|Mo-Sa 07:00-20:00; Su, PH off
+M|52.36617|13.31349|Netto|Mo-Sa 07:00-20:00; PH 07:00-20:00 off
+M|52.36659|13.31398|Penny|Mo-Sa 07:00-21:00
+M|52.37975|13.21022|Netto|Mo-Sa 07:00-20:00
+M|52.38201|13.21209|Edeka|Mo-Sa 07:00-20:00
+M|52.38687|13.39900||
+M|52.38688|13.39913|Supermarkt|
+M|52.38705|13.26280|REWE|Mo-Sa 07:00-22:00
+M|52.38812|13.39800|Grünschnabel Bio Frischemarkt|Mo-Fr 08:00-19:00; Sa 08:00-18:00; PH off
+M|52.39113|13.29142|Aldi|Mo-Sa 07:00-21:00; Su, PH off
+M|52.39292|13.21097|Lidl|Mo-Sa 07:00-21:00
+M|52.39586|13.23689|Aldi|Mo-Sa 07:00-21:00; PH off
+M|52.39624|13.27591|Netto|Mo-Sa 07:00-20:00; Su,PH off
+M|52.39665|13.28071|REWE|Mo-Sa 07:00-22:00
+M|52.39667|13.24070|Kaufland|Mo-Sa 07:00-22:00
+M|52.39674|13.28644|Weltladen Teltow|Mo,Th 14:00-18:00; Fr 11:00-16:00
+M|52.39778|13.39134|Lidl|Mo-Sa 07:00-21:00
+M|52.39825|13.39114|EDEKA Gayermann|Mo-Sa 07:00-21:00; Su,PH off
+M|52.39894|13.26888|NORMA|Mo-Sa 07:00-20:00
+T|52.30856|13.37006||24/7
+T|52.33862|13.35186||
+T|52.36257|13.39103||
+T|52.36630|13.37700||
+T|52.38655|13.39845|City Toilette|24/7
+T|52.39615|13.24068||Mo-Sa 07:00-22:00
+T|52.39689|13.39620||
+T|52.39717|13.27570||
+W|52.38783|13.39776||
+W|52.39715|13.24426|EURO-Trinkbrunnen Teltow|

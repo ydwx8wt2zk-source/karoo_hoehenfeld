@@ -1,0 +1,53 @@
+B|53.20574|8.51937|Starke Bäcker|Mo-Fr 06:30-18:00; Sa 06:30-14:00; Su 07:00-11:00; PH "Bitte Website prüfen"
+B|53.20587|8.52216|Beckmann’s Bäckerland|Mo-Sa 07:00-17:00; Su 07:30-17:00; PH "Bitte Website prüfen"
+B|53.22367|8.59564|Starke Bäcker|Mo-Fr 06:00-19:00; Sa 06:00-18:00; Su 07:30-18:00
+B|53.22896|8.59453||
+B|53.23391|8.45599|Haferkamp|Mo-Sa 06:00-19:00, Su 08:00-17:00
+B|53.23400|8.45460|Der Weserbäcker|Mo-Sa 06:00-19:30; Su 07:00-10:30
+B|53.23548|8.51912|Starke Bäcker|Mo-Sa 06:00-16:00, Mo-Fr 16:00-19:00; Su 07:30-10:30; PH off; Dec 24, Dec 31 "Bitte Website prüfen!"
+B|53.23702|8.46066|Der Weserbäcker|Mo-Sa 07:00-20:00 (summer)/Mo-Sa 07:00-19:30 (winter); Su 07:00-11:00
+C|53.20237|8.57516|Eiscafe Bellissima|Mo-Su 09:00-22:00
+C|53.20533|8.51913|Vivis Kuchenzauber|Fr-Mo 13:00-18:00
+C|53.20592|8.52218||
+C|53.21817|8.47475|Melkhus Berne|
+C|53.22151|8.59104|Hinte|closed "Derzeit bis auf weiteres geschlossen (laut Aushang an der Tür)"
+C|53.22282|8.59387|Beckmann's - Das Café|Mo-Sa 07:00-17:00; Su 07:30-17:00
+C|53.22319|8.59542|Eiscafe Bellissima|Mo-Su 09:00-22:00
+C|53.23498|8.46025|Eiscafé La Veneziana|
+C|53.23587|8.46223|HOTSPOT Café & Bar|
+C|53.23599|8.46258|Bistro Fun|
+C|53.28186|8.52439|Mühlencafe|May-Sep: Su 13:00-17:00
+F|53.20168|8.56338|Katholischer Friedhof Blumenthal|
+F|53.20447|8.56321|Waldfriedhof Blumenthal|
+F|53.22724|8.51291|Friedhof Rekum|
+F|53.23337|8.45700|Neuer Friedhof|
+F|53.23466|8.45761|Alter Friedhof|
+F|53.23476|8.51439||
+F|53.23497|8.59684||
+F|53.24341|8.59096||
+F|53.24392|8.59624|Friedhof am Spreeken|
+F|53.25439|8.56849|Friedhof|
+F|53.27209|8.59456|Friedhof|
+F|53.28526|8.55040||
+F|53.29716|8.40235||
+M|53.20291|8.52492|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|53.20584|8.52245|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|53.20591|8.51985|Edeka Schwientek-Heidelberg|Mo-Sa 07:00-21:00; PH,Su off
+M|53.21270|8.58321|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|53.22251|8.59493|Lüssumer Eisenwarenhandel|
+M|53.22399|8.59601|Combi|Mo-Sa 07:00-21:00; PH off
+M|53.22473|8.59490|Lidl|Mo-Sa 07:00-21:00
+M|53.22731|8.59919|Edeka Braasch|Mo-Sa 07:00-22:00
+M|53.22759|8.59798|Aldi|Mo-Sa 07:00-21:00
+M|53.23058|8.59571|Penny|Mo-Sa 07:00-21:00; Su,PH off
+M|53.23374|8.45375|Aldi|Mo-Sa 07:00-20:00
+M|53.23383|8.45633|REWE|Mo-Sa 06:00-19:00; Su 08:00-17:00
+M|53.23413|8.45415|Lidl|Mo-Sa 08:00-21:00
+M|53.23558|8.51901|nah & gut Tritschler|Mo-Sa 07:00-21:00; Su, PH off
+M|53.23721|8.46033|EDEKA Lagerin|Mo-Sa 07:30-20:00; Su off
+M|53.27138|8.59853|Der Laden|
+M|53.27634|8.59673|Bioland-Hof Meyenburg|Tu,Fr 09:00-12:00,14:00-18:00; Sa 09:00-13:00
+T|53.20343|8.52384||Tu-Sa 17:00-24:00; Su 10:00-14:00,17:00-24:00
+T|53.21812|8.47452||
+T|53.22355|8.59622||
+T|53.22557|8.59383||

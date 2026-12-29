@@ -1,0 +1,24 @@
+B|51.71051|10.51812|Café Bäckerei Konditorei Kunze|Mo-Sa 07:00-18:00; Su 07:30-10:00,13:00-17:00
+B|51.79893|10.44490|Peter Moock|Mo-Sa 07:00-10:45; Su,PH 08:00-10:45
+C|51.71146|10.52173|Spritzenhaus Bistro und Regionalladen|We-Mo 08:00-18:00
+C|51.71436|10.52308|Unik Café|
+C|51.79789|10.46345|Waldgaststätte am Okerteich|
+F|51.71022|10.54120|Friedhof für Kriegsgefallene im Park der Rehberg-Klinik|
+F|51.71141|10.52257||
+F|51.71177|10.52316|Gefallenenfriedhof|
+F|51.71196|10.52344||
+F|51.78381|10.55475|Kriegsgräberstätte|
+F|51.79469|10.44737|Ruhestätte der Zwangsarbeiter|
+F|51.79514|10.44764||
+F|51.79544|10.44744|Kriegsgräberstätte|
+M|51.71335|10.52373|REWE-Nahkauf|Mo-Sa 08:00-20:00
+T|51.70733|10.52098||
+T|51.71028|10.51910||
+T|51.71158|10.51583||
+T|51.71289|10.51445||
+T|51.71444|10.52019||
+T|51.74239|10.50509||
+T|51.74632|10.57537||
+T|51.79956|10.41673||
+W|51.79768|10.44300||
+W|51.79851|10.44773||

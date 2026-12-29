@@ -1,0 +1,31 @@
+B|52.62577|5.66587|Go Fresh Bakery|
+B|52.66133|5.69073|Go Fresh Bakery|
+B|52.66247|5.60807|Patisserie Jan de Bakker|
+B|52.66291|5.62566|Bakker Bart|
+B|52.66309|5.62388|Bakkerij Brouwer|
+C|52.65276|5.77610|Hof van Schokland|
+C|52.66111|5.60171|Iiskâld|
+C|52.66114|5.60031|Café De Zolder|
+F|52.64603|5.72063|Algemene begraafplaats|
+F|52.65576|5.77952|Begraafplaats Emmeloord|
+F|52.66638|5.60630|Begraafplaats Holkenkamp|
+F|52.67147|5.60797|Begraafplaats De Vormt|
+F|52.67946|5.66932|Algemene Begraafplaats|
+M|52.62578|5.66596|SPAR express|24/7
+M|52.64421|5.72313|SPAR van Slooten|Mo-Th 08:00-19:00; Fr 08:00-20:00; Sa 08:00-18:00
+M|52.65501|5.61437|Shell Select|Mo-Tu 06:00-20:00; Fr 06:00-21:00; Sa 07:00-20:00; Su off
+M|52.65549|5.60807|Fieten Olie Urk|Mo-Sa 07:00-20:00; Su 08:00-20:00
+M|52.65810|5.61052|Gulf Store|Mo-Fr 07:00-20:00; Sa 08:00-20:00; Su off
+M|52.66123|5.60019|Nettorama|Mo-Tu 08:00-20:00; We-Fr 08:00-21:00; Sa 08:00-20:00
+M|52.66133|5.69062|SPAR express|Mo-Fr 05:00-23:00; Sa 07:00-23:00; Su 08:00-23:00
+M|52.66239|5.60778|'t Vershuys Urk|
+M|52.66265|5.62323|ALDI|
+M|52.66288|5.62404|Albert Heijn|
+M|52.66302|5.62521|Jumbo|Mo-Sa 08:00-21:00
+M|52.67731|5.67881|Van Slooten|Mo-Fr 08:00-12:30,13:30-18:30, Sa 08:00-16:00; PH off
+M|52.69808|5.74808|Jitha's Deli|
+M|52.69922|5.72945|Klaasens|Mo-Fr 07:00-21:00; Sa 08:00-21:00; Su 09:00-21:00
+T|52.61275|5.74360||
+T|52.67921|5.60857||
+W|52.61273|5.74365||
+W|52.66415|5.60269||

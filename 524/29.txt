@@ -1,0 +1,77 @@
+B|52.41491|5.88498|Bakkerij Grootkarzijn|
+B|52.41955|5.88027|Supervlaai|
+B|52.44698|5.89799|Jonker|
+B|52.44719|5.89742|Bakkerij Schuld|Mo-Fr 08:00-18:00; Sa 07:45-17:00
+B|52.44860|5.83430|H. Docter|Mo-Th 07:30-18:00; Fr 07:30-20:00; Sa 06:30-17:00
+B|52.46018|5.93963|Bakkerij Jonker|
+B|52.46095|5.99962|Jonker|
+B|52.46187|5.99909|Bakkerij Schuld|Mo-Fr 08:00-18:00; Sa 08:00-17:00
+B|52.46412|5.89727|Bakkerij Schuld|Mo-Fr 08:00-18:00; Sa 08:00-15:00
+C|52.40690|5.85792|Rustpunt Dierenknooppunt De Oase|
+C|52.41470|5.88303|The Parrot Lounge|
+C|52.41908|5.81892|Halfweg|
+C|52.42519|5.86097|Rustpunt Bloemenboerderij Aperloo|
+C|52.43227|5.87196|Rustpunt Bezoekerscentrum A. Vogel Tuinen|
+C|52.43418|5.83574|Rustpunt Elburg|
+C|52.43424|5.87958||
+C|52.44282|5.85572|Schulderij|
+C|52.44443|5.91613|Rustpunt De Feithenhof|
+C|52.44706|5.89820|IJssalon Strijkert|
+C|52.44745|5.89863|Zalencentrum De Brink|
+C|52.44751|5.89882|Zuiderzeecafe|
+C|52.44916|5.83201|Casa Piccola|Mo 13:00-20:30; Tu-Th 11:00-20:30; Fr-Su 11:00-21:00
+C|52.44987|5.83090|Casa Piccola|
+C|52.45175|5.90942|Cafe 't Wissel|
+C|52.46015|5.93963|Rustpunt Bakkerij Jonker|
+C|52.46309|5.87446|Rustpunt TuINN|
+C|52.47295|5.84721|Rustpunt pop-up Pluktuin|
+C|52.47603|5.92365|Rustpunt An de Grachte|
+C|52.48774|5.89304|Rustpunt Natuurkr8|
+C|52.49389|5.99093|Rustpunt Geitenboerderij Twiegweerd|
+F|52.40908|5.85760|Begraafplaats Bovenweg|
+F|52.42830|5.82945|Begraafplaats Zuiderzeestraatweg-West|
+F|52.44162|5.83245||
+F|52.44300|5.88916|Gemeente-Erf|
+F|52.44611|5.91609|Begraafplaats De Eekelenburg|
+F|52.44760|5.91460||
+F|52.44857|5.91354||
+F|52.44863|5.83789|Joodse begraafplaats|
+F|52.45029|5.86707|Oostelijke Rondweg|
+F|52.45269|5.97010|Begraafplaats Bovenheigraaf|
+F|52.45852|5.99962|Begraafplaats Stationsweg|
+F|52.46069|5.88440|Begraafplaats Oosterwolde|
+F|52.46615|5.97846|Begraafplaats landgoed IJsselvliedt|
+F|52.47747|5.92756||
+F|52.49895|5.91479|Begraafplaats de Dompe|
+M|52.40936|5.89140||
+M|52.41493|5.88345|Nettorama|Mo-We,Sa 08:00-20:00; Th-Fr 08:00-21:00
+M|52.41523|5.88227|Albert Heijn|
+M|52.41842|5.81942|SPAR van Putten|Mo-Sa 08:00-20:00
+M|52.43913|5.95364|Parkshop|Mo-Su 08:00-20:00
+M|52.44060|5.83156||Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 09:00-21:00
+M|52.44678|5.89757|Marzenka|
+M|52.44681|5.89862|PLUS|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00
+M|52.44743|5.83771|Jumbo Gerrit Roeke|Mo-Sa 08:00-21:00
+M|52.44781|5.84647|ALDI|
+M|52.44862|5.89937|Nettorama|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|52.45076|5.82785||
+M|52.45098|5.97727|Tony's Street Food|Mo-Fr 06:00-23:00; Sa-Su 07:00-23:00
+M|52.45113|5.85389|PLUS|Mo-Sa 08:00-21:00
+M|52.45162|5.85435|Nettorama|Mo-Sa 08:00-21:00
+M|52.45186|5.97658|Tony's Street Food|Mo-Fr 06:00-23:00; Sa-Su 07:00-23:00
+M|52.46076|5.99554|Shell Select|
+M|52.46179|5.99830|Lidl|Mo-Sa 07:30-21:00
+M|52.46494|5.99582|ALDI|
+M|52.46564|5.99649|Nettorama|
+T|52.40691|5.85810||
+T|52.44643|5.80269||
+T|52.44688|5.83742||
+T|52.45016|5.82970||
+T|52.45209|5.82929||
+T|52.45234|5.82769||
+T|52.45553|5.82320||
+T|52.46833|5.82756||
+W|52.41531|5.88373||
+W|52.44749|5.83617||
+W|52.44794|5.83503||
+W|52.45014|5.82976||

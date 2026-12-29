@@ -1,0 +1,61 @@
+B|52.82754|13.84616|Märkisch Edel|
+B|52.82957|13.83093|Märkisch Edel|
+B|52.83358|13.81721|Privatbäckerei Wiese|Mo-Fr 05:00-18:30; Sa-Su 05:00-18:00
+B|52.83460|13.82084|Märkisch Edel Farmcafe|
+B|52.83773|13.80937|Märkisch Edel|Mo-Fr 06:00-19:00; Sa 07:00-14:00
+B|52.85187|13.82677|Märkisch Edel|
+C|52.81453|13.92964|Café zum Liebenstein|Mar-Oct We-Su 12:00-18:00; Nov-Dec,Feb Fr-Su 12:00-18:00; Jan off
+C|52.83169|13.81730|Smilla Vanilla|Mo-Fr 10:30-18:00
+C|52.83236|13.81602|Café & Restaurant am Weidendamm|Su,Mo,PH 11:30-21:00, Tu-Th 10:30-21:00, Fr 10:30-23:00, Sa 11:30-24:00
+C|52.83313|13.82057|Gustav Kaffeehaus & Brotkultur|Mo-Su 07:00-18:00
+C|52.83314|13.82098|Café Venezia|Mo-Sa 10:00-18:00; PH,Su 14:00-18:00
+C|52.83352|13.82011|Tchibo|Mo-Fr 09:00-18:00; Sa 09:30-13:00
+C|52.83361|13.81613|Eberswalder Eismanufaktur|Mo-Su 12:00-18:30 off
+C|52.83362|13.80955|Firstcrack Coffee & Cake|Mo-Tu,Th-Su 11:00-18:00
+C|52.83378|13.80202|AWO Café Brücke|Tu-Th 14:00-20:00; Fr 13:00-19:00
+C|52.83385|13.82012|Märkisch Edel|Mo-Fr 06:00-18:00; Sa 07:00-13:00; Su 08:00-17:00; PH off
+C|52.83431|13.81533|Waldstadt-Rösterei|We-Fr 12:00-18:00; Sa 10:00-17:00
+C|52.83433|13.81540|Chocolaterie Handgeschöpf|Th 15:00-18:00; PH Mo,Tu,We,Fr,Sa,Su off
+C|52.83479|13.81695|Patisserie-Cafe Dietert|Tu-Su 09:00-17:30; Mo off
+C|52.83848|13.80934|Venezia|Sep-Apr: Mo-Su 08:30-18:30; May-Aug: Mo-Su,PH 08:30-19:00
+C|52.84089|13.90073|Triangel Camping|Mo-Su,PH 10:00-08:00,14:00-20:30
+C|52.84127|13.82193|Cafe Liesbeth|Th-Su 14:00-18:00
+C|52.84826|13.94164|Coffee Fellows|Mo-Fr 10:00-18:00; Sa,Su 09:30-18:00
+C|52.89206|13.88397|Kloster Café|Mo-Su 11:00-16:00
+F|52.80535|13.95218|Bergfriedhof|
+F|52.80817|13.92400||
+F|52.80917|13.94900||
+F|52.81781|13.89166||
+F|52.81857|13.94166|Friedhof Amalienhof|
+F|52.82628|13.83473|Waldfriedhof Eberswalde|
+F|52.83546|13.92970||
+F|52.86288|13.84706|RuheForst Eberswalde|
+F|52.86636|13.85291||
+F|52.87765|13.82350|Friedhof Britz|
+F|52.88618|13.87939||
+F|52.88795|13.81150||
+F|52.89359|13.88333|Alter Klosterfriedhof|
+F|52.89777|13.86818||
+M|52.80524|13.95769|Lebensmittel & Imbiss|
+M|52.82767|13.84616|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.82785|13.83788|Netto|Mo-Sa 08:00-21:00; PH off
+M|52.82976|13.83088|Lidl|
+M|52.83211|13.82091|Weltladen Maria Magdalena|Tu 15:00-18:00
+M|52.83320|13.80742|Edeka|Mo-Sa 07:00-21:00
+M|52.83360|13.81649|Valentinas Vitaminchen|Mo-Fr 08:00-18:00
+M|52.83360|13.81660|Damian's|Mo-Fr 09:00-17:00; Sa 09:00-13:00
+M|52.83360|13.81676|Asien Supermarkt / Änderungsschneiderei|Mo-Fr 08:30-18:00; Sa 08:30-14:00
+M|52.83418|13.81775|Globus Naturkost|Mo-Fr 08:30-18:30; Sa 09:00-14:00
+M|52.83487|13.82074|EDEKA|Mo-Fr 08:00-19:30; Sa 08:00-18:30; PH off
+M|52.83553|13.81587|Aldi|Mo-Sa 07:00-20:00
+M|52.83764|13.80917|Norma|Mo-Sa 07:00-21:00
+M|52.83820|13.81345|nah und gut|Mo-Sa 07:00-20:00; Su, PH off
+M|52.83876|13.82062|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.85218|13.82690|Netto|Mo-Sa 07:00-21:00
+M|52.88469|13.81418|NORMA|Mo-Sa 07:00-20:00; Su,PH off
+T|52.82745|13.83210||
+T|52.83103|13.81394||24/7
+T|52.83375|13.82081||24/7
+T|52.83871|13.83216||
+T|52.84786|13.94080||
+T|52.84839|13.94277||

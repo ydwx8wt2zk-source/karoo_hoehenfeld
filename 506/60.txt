@@ -1,0 +1,54 @@
+B|50.60755|12.16862||Tu-Fr 06:00-18:00; Sa 06:00-11:00
+B|50.61280|12.16871|Bäckerei Brand|Tu-Fr 06:00-12:00; Sa 06:00-10:00
+B|50.64938|12.19328|Bäckerei Forbriger|Mo-Fr 07:00-19:00; Sa 07:00-16:00; Su,PH off
+B|50.65115|12.19826|Bäckerei Hofmann|Tu-Fr 06:30-16:00; Sa 06:30-11:00
+B|50.65520|12.19780|Konditorei & Bäckerei Börner|Mo-Th 07:00-17:00; Fr 07:00-15:00; Sa,Su,PH off
+B|50.65612|12.19921|Schneider|Tu-Fr 06:15-17:00; Sa 06:15-11:00; Su 14:00-17:00
+B|50.65629|12.19832|Bäckerei Forbriger|Mo-Fr 07:00-17:00; Sa,Su,PH off
+B|50.65658|12.19994|Bäckerei Schulze|Mo-Fr 07:00-17:30; Sa 07:00-11:00; Su,PH off
+B|50.65728|12.19948|Bäckerei & Konditorei Hofmann|
+B|50.65824|12.15489|Bäckerei & Konditorei Schneider|
+B|50.67641|12.09748|Landbäckerei Treibmann|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su,PH off
+B|50.67771|12.09548|Bäckerei & Konditorei|
+B|50.68329|12.08929|Kaufmann|Tu-Th 06:00-18:00; Fr 06:00-17:00; Sa 06:00-11:00; PH,Su off
+B|50.68430|12.01959|Bäckerei Schneider|
+B|50.68797|12.02240|Scherf|Mo-Sa 07:00-20:00; PH,Su off
+B|50.68847|12.02500|Schleizer Landbäckerei|Mo-Sa 07:00-20:00; PH,Su off
+C|50.60778|12.19089|Eis- und Snackbar Piccolo|
+C|50.60809|12.16863|Eiscafé Moccaccino|
+C|50.65446|12.19812|Leonardo´s Musikcafé|
+C|50.65617|12.10130|Halterei|Tu,Th 14:00-20:00; Sa 10:00-18:00; Mo,We,Fr,Su,PH off
+C|50.65680|12.19959|Eiscafé Doimo|Mo,Tu,Th,Fr 13:00-18:00; Sa,Su off; Sa,Su 10:00-18:00
+C|50.65788|12.19159|Café im Küchenhaus|We-Su 13:00-17:00; Mo,Tu off
+C|50.66480|12.02449|Turmschule Café|Su 14:00-17:00
+C|50.68768|12.02309|Eiscafé Catania|
+F|50.61080|12.17879|Friedhof Elsterberg|
+F|50.61577|12.13139|Friedhof Hohndorf|
+F|50.62645|12.04201||
+F|50.63411|12.16904|Friedhof Caselwitz|
+F|50.63492|12.16866|Neuer Friedhof Caselwitz|
+F|50.65664|12.09893|Friedhof Naitschau|
+F|50.66016|12.15625|Friedhof Kurtschau|
+F|50.66239|12.19635|Alter Friedhof|
+F|50.67134|12.16671|Friedhof Gommla|
+F|50.67946|12.09263||
+F|50.67994|12.01642||
+F|50.68150|12.09601|Friedhof Langenwetzendorf|
+F|50.69698|12.14909|Nitschareuth|
+M|50.61123|12.17388|diska|Mo-Sa 07:00-20:00; Su, PH off
+M|50.61151|12.16908|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.64687|12.19482|Eni Shop|04:00-23:30
+M|50.64919|12.19326|PENNY|Mo-Sa 07:00-20:00; Su,PH off
+M|50.65307|12.19632|Bioladen Lebensquell|Mo-We 09:30-17:00; Th 09:30-18:00; Fr 09:30-15:00; Sa,Su,PH off
+M|50.65537|12.17551|Elan|Mo-Fr 05:00-22:30; Sa,Su,PH 06:00-22:30
+M|50.65795|12.19807|nah & gut|
+M|50.67637|12.09764|PENNY|Mo-Sa 07:00-20:00
+M|50.68819|12.02234|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH,Su off
+M|50.68858|12.02518|diska|Mo-Sa 07:00-20:00; PH,Su off
+T|50.60717|12.16848||
+T|50.65231|12.19456||24/7
+T|50.65555|12.19763||
+T|50.65727|12.19829||
+T|50.67768|12.09580||
+W|50.62162|12.17025|Mühlberg-Quelle|
+W|50.67553|12.06558||

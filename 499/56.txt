@@ -1,0 +1,33 @@
+B|49.91881|11.38446|Bäckerei - Konditorei Weber|Mo-Fr 07:00-12:30, Tu-Fr 14:00-16:00, Sa 06:00-12:00
+B|49.92029|11.38359|Bäckerei Eisenhuth|
+B|49.93185|11.29724|Schleicher’s Backhaus|
+B|49.93658|11.29107|Bäckerei Konditorei Weber|
+B|49.93713|11.29112|Bäckerei Spreuer|Mo-Fr 06:00-15:00; Sa 06:00-12:30; Su 07:30-10:30
+B|49.97582|11.29992|Schleichers Backstube|
+B|49.97588|11.30050|Backerei Dörfler|
+C|49.93509|11.28878|Kinocafe|
+C|49.98102|11.31949||
+C|49.98301|11.31767|Schlosscafe Sanspareil (Küchenbau)|Tu-Su 09:00-18:00; Nov-Mar off
+F|49.90524|11.37709||
+F|49.90620|11.22365||
+F|49.90626|11.38190||
+F|49.92169|11.38545||
+F|49.92799|11.22465|Friedhof Drosendorf a.d. Aufseß|
+F|49.93391|11.35469||
+F|49.93402|11.29386|Friedhof Hollfeld|
+F|49.94939|11.37513||
+F|49.96220|11.25595|Friedhof Freienfels|
+F|49.97579|11.27539|Friedhof Krögelstein|
+F|49.97629|11.29812||
+M|49.91374|11.37837|Dorfladenbox|24/7
+M|49.92914|11.30099|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.93059|11.29818|Elfi's Shop|Mo-Fr 06:30-20:00; Sa 07:30-19:00; PH,Su 09:00-19:00
+M|49.93194|11.29722|Edeka Müller|Mo-Sa 07:00-20:00
+M|49.93403|11.29511|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|49.94150|11.28416|NORMA|Mo-Sa 08:00-20:00
+M|49.94188|11.28521|REWE|Mo-Sa 07:00-20:00; PH off
+T|49.93838|11.29273|WC|
+T|49.98127|11.31963||
+T|49.98337|11.31652||
+W|49.92033|11.38466||
+W|49.97470|11.27272||

@@ -1,0 +1,54 @@
+B|51.01283|7.35354|Backhaus|
+B|51.01995|7.24581|Landbäckerei Bauer|
+B|51.02782|7.26465||
+B|51.03511|7.21029|Bäckerei Lob|
+B|51.03998|7.20976|Landbäckerei Bauer|Mo-Fr 06:00-18:30; Sa 06:00-17:00; Su 07:00-18:00
+B|51.05364|7.26871|Kürtener Landbäckerei|Mo,Tu,Th,Fr 06:30-18:30; We,Sa 06:30-13:00; Su 07:30-10:30, 14:00-16:00
+B|51.05385|7.26348|Kleine Backstube|Mo 06:00-13:00; Tu 06:00-18:00; We 06:00-13:00; Th-Fr 06:00-18:00; Sa 06:00-12:00; Su 07:30-11:00
+C|51.01809|7.37316|lecker kaffee lindlar|We-Su 09:00-18:00; Mo,Tu off
+C|51.01846|7.37328|Kamps|Mo-Fr 06:00-18:30; Sa 06:00-13:30; Su 07:30-17:00
+C|51.01871|7.37628|Schneiders Bäckerei|Mo-Fr 07:00-18:00; Su 08:00-18:00; Sa 07:00-17:00
+C|51.01920|7.37585|JESSIS - Der Ort zum Wohlfühlen|We,Th 09:00-18:00; Fr,Sa 09:00-22:00; Su 10:00-18:00; Mo,Tu off
+C|51.01940|7.37712|Et Matt|
+C|51.01959|7.37580|Klückseis|
+C|51.01996|7.37651|Schmidt‘s Backstübchen|Mo-Fr 07:00-18:00, Sa-Su 07:00-14:00
+C|51.02002|7.37682|Mille Voglie|
+C|51.03947|7.20987|Il Gelato Due|
+C|51.03994|7.20976|Café Bauer|Mo-Fr 06:00-18:30; Sa 06:00-17:00; Su 07:00-18:00
+C|51.05224|7.26610|Landbäckerei Bauer|
+C|51.05369|7.27102|Aristorat Café|Tu-Th 09:00-22:00; Fr-Sa 09:00-24:00; Su 09:00-22:00
+C|51.05391|7.26371|Eiscafé Venezia|Mo-Su 10:30-21:30
+C|51.08049|7.37032||"wie der Dorfladen"
+C|51.09423|7.21882|KaffeeKlatsch|
+F|51.01081|7.21495|Dürscheid|
+F|51.02092|7.24602|Friedhof Biesfeld|
+F|51.02113|7.37950|Friedhof Lindlar|
+F|51.02257|7.32273||
+F|51.03972|7.21229||
+F|51.04375|7.28704||
+F|51.04670|7.30596||
+F|51.04904|7.33433|Klosterfriedhof|
+F|51.04935|7.37966||
+F|51.05425|7.26503|Friedhof an der Kirche|
+F|51.05824|7.25962|Waldfriedhof Kürten|
+F|51.08007|7.37035|Kat. Friedhof Thier|
+F|51.08958|7.32430|Friedhof Wipperfeld|
+F|51.09653|7.21770|Kath. Friedhof Grunewald|
+M|51.01350|7.22487|Edeka|Mo-Sa 07:00-21:00
+M|51.01879|7.37440|Edeka|
+M|51.01917|7.37855|Rewe am besten PETZ|Mo-Sa 07:00-22:00; PH off
+M|51.01987|7.24571|Penny|
+M|51.02006|7.37698|Norma|Mo-Sa 07:00-20:00;Su,PH off
+M|51.02156|7.39027|Lidl|
+M|51.02642|7.36373|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|51.02768|7.26461|REWE|Mo-Sa 07:00-22:00
+M|51.03495|7.21024|REWE|Mo-Sa 07:00-22:00
+M|51.04007|7.21131|Aldi Süd|Mo-Sa 08:00-21:00
+M|51.05394|7.27221|REWE|Mo-Sa 07:00-22:00
+M|51.05454|7.27207|Aldi Süd|Mo-Sa 08:00-21:00
+M|51.08055|7.37037|Dorfladen Thier|Mo,Tu,We,Th,Fr 06:30-13:00,15:00-18:00; Sa 07:00-12:30; Su 08:00-09:30 "nur Backwaren auf Vorbestellung"
+T|51.00972|7.35093||
+T|51.01317|7.35008||
+T|51.02054|7.37879||
+T|51.06691|7.38010||
+T|51.06835|7.38142||

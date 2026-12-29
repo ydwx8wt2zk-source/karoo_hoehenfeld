@@ -1,0 +1,84 @@
+B|50.50331|4.23472|Jean-Pierre Dekeyser|
+B|50.50369|4.23648|Les Tentations d'Adam|
+B|50.50582|4.37420|Boulangerie Christophe|
+B|50.50888|4.39256|La Campagne|
+B|50.50910|4.39289|Les douceurs de Lisa|Mo-Fr 07:00-17:30; Th off; Sa,Su 07:00-15:00
+B|50.53150|4.25589|F. Meysman|
+B|50.53542|4.36516|La mie d'Obaix|We-Mo 07:00-14:00
+B|50.56383|4.25131|Boulangerie Renoirte|
+B|50.59655|4.32203|Home Patisserie|
+B|50.59697|4.32504|Aux Délices Chez Maggy|
+B|50.59703|4.32404|Maison Demaret|Mo-Sa 07:00-18:00; Su, PH 07:00-14:00
+B|50.59736|4.32110|Fantastic Biscuits|We-Sa 08:00-18:00
+B|50.59747|4.32243|Lonbois|Mo-Fr 07:00-18:00; Th off; Sa 07:00-14:00; Su 07:00-16:00
+B|50.59846|4.32641|Le Chant du Pain|Mo-Sa 06:00-19:00
+B|50.59896|4.32310|Jacquet|Tu-Fr 06:30-18:30; Sa 06:00-18:00; Su 06:00-17:00
+B|50.59930|4.32745|L'Epi Crousti|
+B|50.59976|4.32656|Mie Nimaliste|Tu-Fr 10:30-18:30; Sa 08:00-16:00
+C|50.50262|4.23511|Hôtel de Ville|
+C|50.50325|4.23593|Brasserie des Arts|
+C|50.50347|4.23576|L'Improbable|
+C|50.50500|4.23554|Le Landrecies|
+C|50.50513|4.23522|Taverne de l'Amitié|
+C|50.50878|4.39545|La Chope|
+C|50.50910|4.35990|Buvette club de Football Pont-à-Celles|
+C|50.52986|4.25833|Le Relais de la Samme|
+C|50.56215|4.25066|Taverne des Arts|
+C|50.59074|4.31024|Australian|
+C|50.59804|4.32527|Capoue|
+C|50.59807|4.32532|Le Pain Quotidien|Mo-Sa 07:30-18:30; Su 08:00-17:00
+C|50.59844|4.32668|La Sandwicherie Valéria|Mo-Fr 09:00-15:30; We 09:00-15:00; Sa 09:00-16:00; PH off
+C|50.59866|4.32565|Café-librairie Matato|Tu-Sa 10:00-18:00
+C|50.59912|4.32689|POPPY Café d'artistes|
+F|50.50143|4.22915||
+F|50.50690|4.20211|Cimetière de Besonrieux|
+F|50.51615|4.36336|Cimetière de Pont-à-Celles|
+F|50.52679|4.36635|Cimetière d'Obaix|
+F|50.52853|4.30507||
+F|50.53703|4.32041|Cimetière de Rosseignies|
+F|50.53780|4.25366||
+F|50.54750|4.35614|Cimetière de Buzet|
+F|50.55403|4.31331||
+F|50.56808|4.25051||
+F|50.56921|4.27018||
+F|50.59184|4.33054|Cimetière de Nivelles|Mo-Tu,Th-Su 09:00-17:00; Mar-Sep Mo-Tu,Th-Su 09:00-18:00; Oct Mo-Su 09:00-17:00
+F|50.59791|4.28912|Cimetière de Monstreux|Mo-Tu,Th-Su 09:00-17:00; Mar-Sep Mo-Tu,Th-Su 09:00-18:00; Oct Mo-Su 09:00-17:00
+M|50.50145|4.23525|Carrefour Market|Mo-Su 08:00-20:00
+M|50.50217|4.23458|Esso Snack & Shop|Mo-Su 04:30-24:00
+M|50.50330|4.23600|Supermarché Bouvy|
+M|50.50351|4.23582|Chez Murat Güngör|
+M|50.50407|4.23677|Night Shop|
+M|50.50607|4.39198|Intermarché Luttre|
+M|50.50654|4.23746|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00
+M|50.51269|4.36102|Louis Delhaize|
+M|50.51407|4.24484|Delhaize Shop & Go|Mo-Su 06:00-22:00
+M|50.52355|4.20757|Chez Mia|
+M|50.52658|4.36223|Pinou Market|
+M|50.53008|4.25604|Mini-Market|
+M|50.53100|4.25981|MC-Viet Food|
+M|50.53156|4.26026|Intermarché|Mo-Su 08:00-20:00
+M|50.56185|4.26170|Louis Delhaize|
+M|50.56823|4.27491|Carrefour Express|Mo-Su 08:00-20:00
+M|50.58931|4.30961|Delhaize|
+M|50.58958|4.31030|A la ferme|
+M|50.59414|4.33755|Intermarché|
+M|50.59434|4.33652|Shop & Go|Mo-Fr 06:30-22:00; Sa-Su 07:30-22:00
+M|50.59458|4.33905|Aldi|
+M|50.59559|4.33746|Lidl|
+M|50.59668|4.32522|L'entre-pot de Lilo|
+M|50.59681|4.32320|Carrefour Express|Mo-Su 07:30-19:30
+M|50.59700|4.32478|AsiaSun|
+M|50.59728|4.36051|Färm|Mo-Sa 09:00-19:00; Su 09:00-17:00
+M|50.59826|4.35608|Bio-Planet|Mo-Th,Sa 09:00-19:30; Fr 09:00-20:00
+M|50.59829|4.35587|Deli Traiteur|PH,Mo-Su 07:00-22:00
+M|50.59885|4.34790|La Romana|
+M|50.59893|4.32918|Proxy Delhaize|Mo-Sa 08:00-20:00; Tu off; Su 07:30-19:00
+M|50.59917|4.32108|Carrefour Market|Mo-Su 07:00-20:00
+M|50.59926|4.32707|Le Petit Chalet|
+M|50.59933|4.33433|Euro Shop 2000|
+M|50.59962|4.33142||
+M|50.59996|4.33425|Nivelles Express|
+T|50.58990|4.31028||
+T|50.59740|4.22014||
+W|50.51556|4.36368||
+W|50.56867|4.27003||

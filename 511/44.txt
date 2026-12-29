@@ -1,0 +1,38 @@
+C|51.11589|8.98296|Hofcafé am Nationalpark|May-Oct Th-Mo 13:00+; Nov-Apr Sa,Su 13:00+
+C|51.12969|8.91701|Hof Nagel|Fr-Su 13:30-19:00
+C|51.18251|8.95419|Eis Dolomiti|May-Sep
+F|51.10093|8.82600|Friedhof Viermünden|
+F|51.10807|8.98399|Friedhof Frebershausen|
+F|51.12724|8.86401|Friedhof Ederbringhausen|
+F|51.13134|8.86305||
+F|51.13294|8.91235|Friedhof Altenlotheim|
+F|51.13460|8.84567|Friedhof Oberorke|
+F|51.14114|8.84162|Friedhof Niederorke|
+F|51.15057|8.90096|Friedhof Schmittlotheim|
+F|51.16147|8.87720|Friedhof Buchenberg|
+F|51.16796|8.83010|Friedhof Fürstenberg|
+F|51.17090|8.89757|Friedhof Kirchlotheim|
+F|51.17383|8.99613|Friedhof Bringhausen|
+F|51.18499|8.90235|Friedhof Herzhausen|
+F|51.18514|8.92022|Friedhof Harbshausen|
+F|51.18877|8.94692|Friedhof Alt-Asel|
+F|51.19176|8.95062||
+F|51.19986|8.83578||
+M|51.15253|8.90170|Onkel Hermann Laden|Mo-Fr 07:00-18:00, Sa 07:00-13:00; PH off
+M|51.17490|8.88925|Minimarkt|Mo-Sa 08:00-12:00, Mo-Sa 16:00-18:00, Su 08:00-12:00, Mo-Su,PH 12:00-21:00
+M|51.18178|8.95532|MiniMarkt|Fr-Su 09:00-11:00
+T|51.11744|8.95730||
+T|51.15023|8.90994||
+T|51.17089|8.89844||
+T|51.17228|8.89212||
+T|51.17298|8.88846||
+T|51.17522|8.99652||
+T|51.17561|8.88801||
+T|51.17593|8.88725||
+T|51.18396|8.97883||
+T|51.18780|8.98406||
+W|51.12719|8.86391||
+W|51.13363|8.89096|Gustav-Herbold-Quelle|
+W|51.14121|8.84183||
+W|51.15015|8.90899||
+W|51.18412|8.97915||

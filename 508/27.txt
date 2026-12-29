@@ -1,0 +1,112 @@
+B|50.80768|5.57286|Bakkerij Machiels|
+B|50.81038|5.59235|Vangrootloon|
+B|50.83350|5.40318|Tisserie|Th,Fr 07:30-17:00; Sa 07:30-16:00; Su 07:30-15:00
+B|50.83441|5.59084|Traiteur - Bakkerij Bollen|
+B|50.83873|5.55224|Bakkerij Sint-Martinus|
+B|50.84008|5.42993|Brood en Banket Albert|We-Fr 08:00-12:30,13:00-17:00; Sa 07:30-16:00; Su 07:30-12:00; Mo,Tu off
+B|50.86107|5.58201|Bakkerij Sint-Martinus|
+B|50.86416|5.57621|Bakker Meyers|
+B|50.86559|5.52269|Vangronsveld|Tu-Fr 08:00-18:00; Sa 07:30-15:00; Su 07:30-13:00
+B|50.86795|5.42525||
+B|50.87063|5.51554|'t Croissanterietje|
+B|50.87068|5.51541|Bakkerij Vangrootloon|
+B|50.87521|5.57539||
+B|50.88292|5.57273||
+B|50.89585|5.52499|Bakkerij Dello|
+B|50.89669|5.52463|Bakkerij Briers|
+C|50.80198|5.57643|IJs Lysens|
+C|50.80598|5.42367|Cafetaria Shindotuinen|
+C|50.81824|5.46377|Café In d'Oude Gewoonte|
+C|50.82537|5.45040||
+C|50.83769|5.40556|IJssalon Fragola|
+C|50.84101|5.51880|Takoda|
+C|50.84537|5.48629|Melone|
+C|50.86114|5.58278|IJs De Schepping|
+C|50.86993|5.51727|Jazz Coffee|
+C|50.87003|5.51606|BaristabarBilzen|
+C|50.89077|5.47407|Heide Atelier|
+C|50.89764|5.52472|Onsijshuys|
+F|50.80100|5.53502||
+F|50.80588|5.46186||
+F|50.80747|5.49687|Begraafplaats 's Herenelderen|
+F|50.80749|5.57404|Begraafplaats Herderen|
+F|50.80817|5.43194|Begraafplaats Neerrepen|
+F|50.80822|5.43100|Kerkhof Overrepen|
+F|50.80921|5.53571|Begraafplaats Genoelselderen-Membruggen|
+F|50.81225|5.44470||
+F|50.81232|5.44447|Begraafplaats Neerrepen|
+F|50.81385|5.40623||
+F|50.81738|5.53411||
+F|50.82670|5.45456|Begraafplaats Sint-Huibrechts-Hern|
+F|50.82715|5.45156||
+F|50.82720|5.45122||
+F|50.82746|5.49251|Begraafplaats Alt-Hoeselt|
+F|50.83161|5.59829|Begraafplaats Vlijtingen / Lafelt|
+F|50.83259|5.48075|Begraafplaats Werm|
+F|50.83314|5.48027||
+F|50.83400|5.58874||
+F|50.83555|5.55143|Begraafplaats Grote-Spouwen|
+F|50.83751|5.44912|Kerkhof|
+F|50.83798|5.52402|Begraafplaats Rijkhoven|
+F|50.83810|5.54649|Begraafplaats Kleine-Spouwen|
+F|50.83991|5.40676|Begraafplaats Guigoven|
+F|50.84043|5.42951||
+F|50.84048|5.42331|Begraafplaats Vliermaal|
+F|50.84606|5.57457||
+F|50.84824|5.48718|Begraafplaats Hoeselt|
+F|50.84907|5.57984||
+F|50.85089|5.41931||
+F|50.85254|5.53579|Begraafplaats Martenslinde|
+F|50.85600|5.46153|Kerkhof Romershoven|
+F|50.86318|5.57344|Begraafplaats Mopertingen|
+F|50.86427|5.42447|Begraafplaats Vliermaalroot|
+F|50.86501|5.54531|Begraafplaats Waltwilder|
+F|50.86750|5.41815|Begraafplaats Vliermaalroot|
+F|50.87316|5.55988|Begraafplaats Hoelbeek|
+F|50.87479|5.50703|Begraafplaats Bilzen Gansbeek|
+F|50.87731|5.57200|Begraafplaats Eigenbilzen|
+F|50.88514|5.53178|Begraafplaats Munsterbilzen|
+F|50.88673|5.47452|Begraafplaats Beverst|
+F|50.89052|5.47294|Oude Begraafplaats Beverst|
+M|50.81244|5.59623|Nachtwinkel Palak|
+M|50.81304|5.59751|Nachtwinkel RS|
+M|50.83323|5.58239|AD Delhaize|Mo 12:30-19:00; Tu-Fr 08:00-19:00; Sa 08:00-18:00; Su 08:00-12:00
+M|50.83780|5.55343|Spar|
+M|50.83841|5.40037|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|50.84442|5.48617|Wel'come|Mo-Fr 06:30-19:00; Sa 08:00-18:00
+M|50.84653|5.48659|Thewissen|
+M|50.84772|5.47998||
+M|50.84963|5.48177|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|50.85109|5.49377|Aldi|Mo-Sa 08:30-19:00
+M|50.85182|5.49223|Carrefour Market|
+M|50.85624|5.49797|Лукойл|Mo-Fr 05:00-20:00, Sa 08:00-19:00, Su 09:00-18:00
+M|50.85689|5.49763|Delhaize|Mo-Fr 06:00-22:00, Sa 07:00-22:00, Su 08:00-22:00
+M|50.85902|5.48084|Spar Express|
+M|50.86223|5.50174|Carrefour|Mo-Sa 08:00-20:00,Fr 08:00-21:00
+M|50.86355|5.42450|Spar Express|Mo,Tu,Th,Fr 08:00-18:30; We 08:00-12:30; Sa 08:00-18:00, Su 08:00-12:00
+M|50.86418|5.50509|ALDI|Mo-Sa 08:30-19:00
+M|50.86464|5.50636|Lidl|
+M|50.86560|5.52580|Colruyt|Mo-Sa 08:00-20:00; Fr 08:00-21:00
+M|50.86568|5.50742|Jumbo|Mo 13:00-20:00; Tu-Sa 08:00-20:00; Su 08:30-12:00
+M|50.87227|5.52122|Carrefour Market|Mo-Fr 08:00-20:00, Sa 08:00-19:00
+M|50.87324|5.50801|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|50.87502|5.57512|Voeding Diane|
+M|50.88910|5.47732|Superette Briers|
+M|50.89064|5.52606|Delhaize|
+T|50.80584|5.54891|Bivakzone Grootbos outhouse|
+T|50.84063|5.52916||
+T|50.84229|5.52186||
+T|50.84325|5.47189||
+T|50.86600|5.51191||
+T|50.88877|5.57384||
+T|50.89166|5.59780||
+T|50.89479|5.40245||
+T|50.89479|5.40252||
+T|50.89644|5.40216||
+W|50.80799|5.43187||
+W|50.83148|5.59847||
+W|50.83245|5.48089||
+W|50.83570|5.55209||24/7
+W|50.85624|5.46143||
+W|50.86507|5.51313||24/7
+W|50.87435|5.50777||

@@ -1,0 +1,68 @@
+B|51.91339|9.15360|Bäckerei Engel|Mo-Sa 06:00-18:00, Su 07:30-17:00
+B|51.91419|9.15020|Krome's Backstube|Mo-Sa 06:00-19:00
+B|51.91476|9.14735|Westers Backfuchs|
+B|51.93835|9.09794|Wester's Backfuchs|
+B|51.93959|9.08801|Karlchens Backstube|
+B|51.94879|9.10052|Bäckerei Engel|
+B|51.94998|9.05154|Körber|
+B|51.98650|9.13400|Bäckerei Engel|
+B|51.99080|9.11341|Bäckerei Fröbrich|
+B|51.99462|9.11851|Bäckerei Dreimann|
+C|51.91365|9.15562|Eiscafe Venezia|PH,Mo-Su 11:00-20:00
+C|51.94120|9.09666|Zoom|
+C|51.94345|9.09193|Café am Markt|Mo-Fr 07:00-18:00; Sa 07:00-13:00
+C|51.94349|9.09317|Eiscafé Italia Uno|
+C|51.94377|9.09114|Eiscafé Italia Due|
+C|51.99048|9.11218|Cafe|
+C|51.99070|9.11324|Eis und Fantasy|
+F|51.90047|9.10315|Friedhof Wöbbel|
+F|51.90898|9.03142|Jüdischer Friedhof|
+F|51.91000|9.00873|Waldfriedhof Wehren|
+F|51.91184|9.15891||
+F|51.91431|9.02914||
+F|51.91750|9.06288|Friedhof Tintrup|
+F|51.91878|9.02623|Friedhofsanlage Reelkirchen/Herrentrup|
+F|51.92530|9.19869|Friedhof Harzberg|
+F|51.92788|9.01894|Friedhof Höntrup|
+F|51.92998|9.15134|Friedhof Siekholz|
+F|51.93517|9.02540|Friedhof Wellentrup|
+F|51.93741|9.17569|Friedhof Glashütte|
+F|51.94304|9.09913||
+F|51.94446|9.10157|Jüdischer Friedhof|
+F|51.95191|9.05454|Friedhof Istrup|
+F|51.95867|9.00410||
+F|51.96075|9.00202|Jüdischer Friedhof|
+F|51.96114|9.17039|Friedhof Eschenbruch|
+F|51.97226|9.19715|Tierfriedhof Am Meintetal|
+F|51.97809|9.18740|Friedhof Hagen|
+F|51.98245|9.10258|Waldfriedhof|
+F|51.98308|9.07985|Friedhof Selbeck|
+F|51.98364|9.10248|Waldfriedhof|
+F|51.99222|9.11559|Jüdischer Friedhof|
+M|51.91396|9.02994|Diekmann|
+M|51.91423|9.15568|Schrot u. Korn Naturkostfachgeschäft|Mo-Th 09:00-13:00,15:00-18:00; Fr 09:00-18:00; Sa 08:00-13:00
+M|51.91426|9.14992|REWE|
+M|51.91495|9.14746|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.93816|9.10191|Marktkauf|Mo-Sa 08:00-21:00; PH off
+M|51.93858|9.09949|ALDI Nord|Mo-Sa 07:00-20:00; PH off
+M|51.93942|9.09100|REWE To Go|Mo-Fr 06:00-22:30; Sa 06:00-23:00; Su 06:00-22:00
+M|51.93961|9.09123|Aral|Mo-Fr 06:00-22:30; Sa 06:00-23:00; Su 06:00-22:00
+M|51.94455|9.09719|Lidl|Mo-Sa 08:00-21:00; Su,PH off
+M|51.94649|9.09073|Mix Markt|Mo-Fr 09:00-19:00, Sa 09:00-17:00
+M|51.94890|9.10070|Nahkauf|Mo-Sa 07:00-22:00; PH off
+M|51.98635|9.13445|Marktkauf Wiele|Mo-Sa 08:00-21:00; PH off
+M|51.98906|9.13678|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.99580|9.11919|Aldi|Mo-Sa 07:00-21:00
+M|51.99686|9.12146|Lidl|Mo-Sa 07:00-21:00; PH,Su off
+T|51.92021|9.16401||24/7
+T|51.92156|9.15546||
+T|51.93654|9.19013||
+T|51.94214|9.09121||
+T|51.94345|9.09187||
+T|51.94372|9.09079||
+T|51.95106|9.09759||
+T|51.97904|9.19716||
+T|51.99083|9.11294||
+T|51.99243|9.11887||
+W|51.90695|9.06047|Hochbehälter|
+W|51.94306|9.08877||

@@ -1,0 +1,33 @@
+B|47.30534|16.44045|Cafe Bäckerei Gabriel|Mo-Sa 05:45-12:00
+B|47.32337|16.49026|Kerekes Cukrászda|
+B|47.38891|16.54318|Várkör Cukrászda|Tu-Su 10:00-18:00
+B|47.39004|16.53770|Várpark Cukrászda & Café|
+C|47.30287|16.44225|Škoda Cafè|
+C|47.30292|16.44221|Club Cafe|
+C|47.30466|16.44164|Lotto-Cafe Rechnitz|
+C|47.30468|16.44063|Señorita|Mo-Su 08:30-20:00
+C|47.30476|16.44161|Cafe Gabi|
+C|47.30523|16.44051|Cafe Dieter Freingruber|Mo-Su 09:00-21:00
+C|47.30565|16.44093|Cafe und Konditorei Erdödi Tatjana|Mo 08:00-19:00; We-Su 08:00-19:00
+C|47.38980|16.53998|Pausetta|
+F|47.30326|16.43467|Jüdischer Friedhof Rechnitz|
+F|47.30612|16.43237|Evangelischer Friedhof|
+F|47.30639|16.45075|Katholischer Friedhof|
+F|47.39230|16.56343|Tömegsírok|
+M|47.30482|16.44038|Nahversorger Angela|Mo-Sa 06:30-12:30
+M|47.32339|16.48987|Kerekes Üzletház|Mo-Th 07:30-20:00; Fr-Sa 07:30-21:00; Su 09:00-21:00
+M|47.38963|16.54293|Coop|Mo-Sa 06:00-19:00
+M|47.38963|16.54369|3 sz Forrás Coop Abc|
+M|47.39019|16.54457||
+M|47.39200|16.53908|128 sz Kőszegi Forrás Coop Szupermarket|
+T|47.30315|16.44143||
+T|47.31873|16.43728||
+T|47.35269|16.43348||
+T|47.38228|16.51082||
+T|47.39039|16.53862||
+W|47.30461|16.44106||
+W|47.32012|16.48726||
+W|47.38905|16.54080|Városkút|
+W|47.39127|16.54620||
+W|47.39244|16.53926||
+W|47.39252|16.53729||

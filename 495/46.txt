@@ -1,0 +1,77 @@
+B|49.50987|9.31265|Kiliansbäck|
+B|49.51865|9.36785|Theo Slepkowitz Bäckerei|
+B|49.52041|9.31264|Bakers World|
+B|49.52122|9.31376|Schmitt|Mo-Fr 06:30-18:00; Sa 06:30-13:00
+B|49.52148|9.32499|Webers|Mo-Fr 07:00-18:00; Sa 07:00-13:00
+B|49.52198|9.32591|Landbäckerei Peter Schlär|Mo-Fr 06:30-18:00; Sa 06:00-12:30
+B|49.53058|9.20404|Schlär's Backshop|
+B|49.53330|9.20641|Burkhardt|
+B|49.53387|9.20644|Bäckerei Schlär|Mo-Fr 05:00-18:00; Sa 05:00-12:30
+B|49.53916|9.33055|Zuckerbeck|
+B|49.57470|9.36837|Rösner Bäcker & Familie|
+B|49.57598|9.35968|Leiblein|Mo-Fr 06:30-18:00; Sa 06:00-13:00
+B|49.58265|9.36728|Backstube Müssig|
+B|49.58363|9.36559|Bäckerei, Konditorei und Café Günter|
+C|49.52079|9.32461|Cafe + Konditorei Wittemann|Mo, We-Th 06:00-18:00; Sa 06:30-13:00; Su 07:00-18:00
+C|49.52178|9.32299|Riviera|
+C|49.52198|9.32259|Venezia|
+C|49.52229|9.32572|Brunnencafe|Mo-Fr 09:00-21:00,Sa-Su 08:00-21:00
+C|49.52867|9.20683|Cafe Waldfrieden|
+C|49.52968|9.33379|Kiliansbäck|
+C|49.53050|9.33353|Center Eis|Mar-Oct Mo-Su,PH 11:00-21:00; Nov-Feb Mo-Su,PH 11:00-18:00
+C|49.53330|9.20633|Bäckerei Burkardt|Mo-Fr 06:30-18:00; Sa 06:00-12:30
+C|49.53418|9.20253|Leos Café|
+C|49.53917|9.33044|Zuckerbeck|
+C|49.55451|9.20965|Raststation Ünglert|
+C|49.58325|9.36763|Linde|Mo 12:00-18:00; Tu-Su 09:00-18:00
+C|49.58357|9.36896|Eiscafé "Boutique"|
+C|49.58409|9.36687|Eiscafé Azzuro|Su-Fr 12:30-20:00; Sa 10:00-20:00
+F|49.50284|9.26841|Friedhof Oberneudorf|
+F|49.51306|9.20463|Friedhof Langenelz|
+F|49.51361|9.39365|Friedhof Rinschheim|
+F|49.51364|9.37368|Kriegerhain|
+F|49.51500|9.29567|Waldfriedhof|
+F|49.51804|9.28289|Friedhof Hollerbach|
+F|49.51943|9.36852|Friedhof Hettingen|
+F|49.52553|9.32018|Friedhof Buchen|
+F|49.53236|9.20356|Friedhof Mudau|
+F|49.54100|9.33322|Friedhof Hainstadt|
+F|49.54623|9.24300|Friedhof Steinbach|
+F|49.55372|9.26942|Friedhof Stürzenhardt|
+F|49.57951|9.26505|Friedhof Hettigenbeuern|
+F|49.58897|9.36170|Friedhof Walldürn|
+F|49.59238|9.28735|Friedhof Hornbach|
+F|49.59923|9.22991|Friedhof Beuchen|
+M|49.50968|9.31217|Edeka Hölzer|Mo-Sa 07:00-21:00
+M|49.51827|9.32427|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.51882|9.32434|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|49.52114|9.32505|Snackhub|
+M|49.52122|9.32056|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.52135|9.31403|Extra-Markt|
+M|49.52187|9.32638|Beeren-Bauer|Mo-Fr 09:00-19:00; Sa 09:00-14:00
+M|49.52201|9.32993|Adam Market|
+M|49.52249|9.33631|PENNY|Mo-Sa 07:30-21:00
+M|49.52271|9.32613|Weltladen|
+M|49.52306|9.33279|Raiffeisen|
+M|49.52677|9.20592|PENNY|Mo-Sa 07:30-20:30
+M|49.53002|9.33406|Kaufland|Mo-Sa 07:00-22:00
+M|49.53026|9.33339|Butterfly|
+M|49.53031|9.20405|EDEKA|07:00-20:00; Su,PH off
+M|49.53918|9.33060|EDEKA|
+M|49.57445|9.36836|Rewe|Mo-Sa 07:00-21:00
+M|49.57484|9.36679|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.57495|9.36538|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.57606|9.36862|Lidl|Mo-Sa 07:00-22:00
+M|49.57724|9.37106|Edeka Tischer|Mo-Sa 07:00-20:00
+M|49.57870|9.36407|Norma|Mo-Sa 07:00-21:00
+M|49.58190|9.36826|Rehberg Markt|
+T|49.50850|9.35519||
+T|49.52299|9.32573||
+T|49.52995|9.33357||
+T|49.58242|9.36970||24/7
+T|49.58333|9.36723||
+T|49.59982|9.22973||
+W|49.52187|9.32525||
+W|49.52212|9.32044||
+W|49.54084|9.33320||
+W|49.54108|9.33367||

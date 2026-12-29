@@ -1,0 +1,37 @@
+B|49.86430|11.95126|Bäckerei Reichenberger|
+B|49.86707|11.87682|Stadtbäckerei Schaller|Mo-Sa 07:00-20:00; Su,PH off
+B|49.86808|11.88266|Brunner Bäcker|Mo-Sa 07:00-20:00; Su off; PH off
+B|49.86896|11.88009|Backhaus Kutzer|
+B|49.86930|11.88248|Backhaus Kutzer|
+B|49.87083|11.88964|Bäcker-Adl|Mo-Fr 04:00-18:00; Sa 05:30-12:00
+B|49.87095|11.89199|Bäckerei Heitzer|Mo-Fr 05:00-18:00; Sa 05:00-12:00
+B|49.89293|11.89848|Holzofenbäckerei Schmid|
+C|49.87033|11.88771|Cafe-Konditorei Lehner|Tu-Sa 08:00-18:00; Su 09:00-18:00; Mo,PH off
+C|49.87046|11.88885|Eiscafé Cristallo|Mo-Sa 11:00-19:00; Su 12:00-19:00
+C|49.87050|11.88723|Creazioni di Gelato|
+C|49.87084|11.88974|Mein Lieblingsplatz|Mo-Fr 07:00-20:00; Sa 07:00-14:00; Su,PH off
+F|49.82508|11.83147|Friedhof Neustadt am Kulm|
+F|49.83088|11.88521||
+F|49.83092|11.89859||
+F|49.83457|11.82956||
+F|49.85993|11.95085|Alter Friedhof Waldeck|
+F|49.86180|11.95368|Friedhof|
+F|49.86641|11.86794||
+F|49.87019|11.88277||
+F|49.87073|11.83616||
+F|49.88553|11.82471||
+F|49.88753|11.97500|Friedhof|
+F|49.88994|11.89646|Friedhof Kulmain|
+M|49.86605|11.87672|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.86706|11.87659|REWE|Mo-Sa 07:00-20:00; Su,PH off
+M|49.86715|11.88191|Norma|Mo-Sa 07:00-20:00
+M|49.86807|11.88286|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su off; PH off
+M|49.86916|11.87973|Edeka|Mo-Sa 07:00-20:00
+M|49.86955|11.88230|Lidl|Mo-Sa 07:00-20:00
+M|49.87037|11.88810|Bio Kiste|Tu-Sa 08:30-12:30, Tu-Fr 14:30-18:00; Mo,Su,PH off
+T|49.85820|11.94713|März - Oktober|
+T|49.87011|11.88677||
+T|49.87205|11.88809||
+W|49.80974|11.93302|Prälatenbrunnen|
+W|49.86208|11.95343||
+W|49.87186|11.88765||

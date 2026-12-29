@@ -1,0 +1,67 @@
+B|52.34209|6.10808|de Bökkers Mölle|Tu 11:00-17:00; We-Fr 09:00-18:00; Sa 09:00-17:00
+B|52.38686|6.04017|Limburgia|Mo-Sa 08:30-17:30; Su 10:00-16:00
+B|52.38691|6.04037|Bakkerij Jonker|Mo-Fr 08:00-17:00; We 08:00-13:00; Sa 08:00-14:00
+B|52.38738|6.04171|Banketbakkerij Kamphorst|Mo-Th 08:00-18:00; Fr 08:00-21:00; Sa 08:00-16:00
+B|52.38881|6.03927|Echte Bakker Rebel|
+B|52.38919|6.13520|Jolink|
+C|52.30290|6.15507|Rustpunt Plek31@|Mo-Fr 09:00-16:30
+C|52.30774|6.19354|Koffieschenkerij Nieuw Sion|
+C|52.31421|6.08625|Rustpunt Beeldentuin Welsum|
+C|52.32582|6.10696|Rustpunt Fruitteeltbedrijf de Diek|
+C|52.32682|6.03815|Rustpunt Boerderijwinkel Goudbeek|
+C|52.33096|6.13030|Horecahuis|
+C|52.33774|6.11017|De Olsterhof|Tu-Fr 10:00-17:30; Sa 10:00-17:00
+C|52.34277|6.09238|Rustpunt Wijngaard de Druiverij|
+C|52.35218|6.06596|Rustpunt De Boerderij|
+C|52.35221|6.06574|'t Koffiehuys|
+C|52.35752|6.12274|Het Klaverblad Cafe|
+C|52.36246|6.19986|Café van de Vondervoort|
+C|52.37459|6.02430|Rustpunt De Kukelbende|
+C|52.38644|6.11108|De Schellenberg|Mo-Su 10:00-20:00
+C|52.38756|6.04198|Bas IJs & Zo|Mo-Th 08:30-18:00; Fr 08:30-21:00; Sa 08:30-17:00
+C|52.38817|6.13561|Koffie bij Schulten|
+C|52.39008|6.03920|Café 't Station|
+C|52.39346|6.12265|Rustpunt het Veerhuis|
+C|52.39355|6.19919|Rustpunt B&B De Blauwe Bloem|
+C|52.39473|6.00726|Rustpunt Leef Buiten|
+C|52.39803|6.01213|Paviljoen Bij 't Strand|
+F|52.32546|6.08118||
+F|52.33186|6.12991|Rooms-katholieke Begraafplaats|
+F|52.33793|6.10703||
+F|52.34227|6.11623||
+F|52.34782|6.04143|Begraafplaats Oene|
+F|52.35715|6.11141||
+F|52.35909|6.11229|Joodse Begraafplaats|
+F|52.37474|6.15206|Rooms-katholieke Begraafplaats|
+F|52.37804|6.08726||
+F|52.38737|6.00749||
+F|52.39060|6.03390|Oorlogsgraven van het Gemenebest|
+F|52.39168|6.03495|Nederlandse Oorlogsgraven|
+F|52.39414|6.14413|RK Begraafplaats|
+F|52.39949|6.10623||
+M|52.33701|6.11237|PLUS|Mo-Th 08:00-21:00; Fr-Sa 07:30-21:00; Su 12:00-18:00
+M|52.33853|6.10871|ALDI|
+M|52.34389|6.04666|SPAR Tessemaker|
+M|52.34830|6.11292|OK Shop|Mo-Fr 07:30-20:00; Sa 08:00-19:00; Su 10:00-18:00
+M|52.36304|6.19863|Bakkerij en buurtwinkel Broekland|Mo 13:00-16:30; Tu-Fr 09:00-16:30; Sa 09:30-13:00
+M|52.37598|6.09308|Koek & ei|Tu-Sa 09:00-16:00
+M|52.38619|6.13605|Nettorama|Mo-Th, Sa 08:00-20:00; Fr 08:00-21:00; Su 12:00-18:00
+M|52.38625|6.03724|PLUS|Mo-Sa 07:30-21:00
+M|52.38706|6.04084|Odin|Mo-Th 08:30-18:00; Fr 08:30-20:00; Sa 08:30-17:30
+M|52.38909|6.03974|ALDI|Mo-Sa 08:00-21:00
+M|52.38967|6.13559|Albert Heijn|Mo-Th, Sa 08:00-20:00; Fr 08:00-21:00; Su 12:00-18:00
+M|52.38988|6.03860|Jumbo|Mo-Sa 07:30-21:00
+M|52.39005|6.01569|Circle K|Mo-Fr 06:00-23:00; Sa-Su 07:00-23:00
+M|52.39015|6.04382|Nettorama|Mo-Sa 08:00-21:00
+M|52.39618|6.01422|Tony's|
+M|52.39958|6.04842|Lukoil Shop|Mo-Fr 07:00-20:00; Sa 08:00-20:00; Su 09:00-20:00
+T|52.30011|6.09897||
+T|52.31742|6.14776||
+T|52.37452|6.02438||
+T|52.37508|6.09177||
+T|52.37539|6.01416||
+T|52.37742|6.00914||
+T|52.37802|6.00465||
+W|52.37548|6.01424||
+W|52.38666|6.03814||
+W|52.39512|6.04088||

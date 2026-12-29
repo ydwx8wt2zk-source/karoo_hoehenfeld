@@ -1,0 +1,24 @@
+B|51.84549|7.68454|Bäckerei Röwekamp|
+B|51.84573|7.67664|Bäckerei Hosselmann|
+B|51.86851|7.73311|Essmann|Mo-Sa 06:00-20:00;Su 08:00-12:00
+B|51.87761|7.60903|Essmann|
+B|51.88276|7.60560|Schrunz|Mo-Fr 06:30-18:00; Sa 06:00-13:00; Su 08:00-16:00
+B|51.89855|7.62764|Frede|Mo-Fr 06:00-13:00; Sa 06:00-13:00; Su 08:00-12:00
+C|51.80010|7.73413|Franke|We-Su 08:00-16:30
+C|51.84592|7.68411|Montmartre|
+C|51.86785|7.73293|Eiscafé Etna|
+C|51.88375|7.60548|Lieblingscafe Amelsbüren|Mo-Su 11:00-20:00
+C|51.89070|7.61299|Biedermeier's|
+F|51.84327|7.68600||
+F|51.86997|7.73247||
+F|51.88084|7.60952|Friedhof Amelsbüren|
+F|51.89604|7.66693|Waldfriedhof Hohe Ward|
+F|51.89643|7.66376|Jüdischer Friedhof|
+M|51.84591|7.67689|K+K|Mo-Sa 08:00-22:00
+M|51.86866|7.73312|nah und gut|Mo-Sa 06:00-22:00
+M|51.87770|7.60888|K+K|
+M|51.88268|7.60630|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|51.89957|7.64005|Aldi Münster - Westfalenstr.|Mo-Sa 07:00-20:00
+T|51.88918|7.65730||
+T|51.89587|7.66622||
+W|51.88097|7.68068||

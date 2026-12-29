@@ -1,0 +1,90 @@
+B|50.70204|8.34090|Bäckerei Gabriel|Mo,We-Fr 06:00-12:30,14:00-18:00; Tu 06:00-12:30; Sa 06:00-12:00
+B|50.72210|8.30762|Mampe|
+B|50.72464|8.28925|Schneider's Bäckerei|Mo-Sa 07:00-20:00
+B|50.72765|8.29039|Bäckerei Eckstein|
+B|50.73375|8.29328|Schäfers Backstuben|Mo-Sa 06:30-20:00; Su,PH 07:30-11:00
+B|50.73901|8.28765|Bäckerei Wilhelm Stoll|Mo-Fr 08:00-17:00
+B|50.73961|8.28566|Mampe|
+B|50.74068|8.20761|Rothe|
+B|50.74240|8.20680|Schäfers Backstuben|Mo-Sa 08:00-21:00; PH off
+B|50.74424|8.20980|Schäfers Backstuben|Mo-Sa 07:00-18:00; PH off
+B|50.74514|8.32547|Bäckerei Waltersbacher|
+B|50.76659|8.28806|Schäfers Backstuben|Mo-Fr 07:00-22:00; Sa 07:00-22:00
+B|50.77504|8.30428|Schäfers Backstuben|Mo-Fr 05:00-14:00; Sa 05:00-13:00; Su 07:00-11:00
+B|50.77678|8.30591|Bäckerei Eckhardt|Mo-Sa 07:00-20:00; Su 07:30-11:00
+B|50.78907|8.32443|Bäckerei Eckhardt|Mo-Fr 05:30-18:00, Sa 05:30-13:00, Su 07:00-11:00, 13:30-17:30; PH off "Vor Besuch anrufen, da wegen Personalmangel meist geschlossen"
+B|50.79153|8.20494|Bäckerei Paul|Tu,We,Fr 07:00-12:00,14:00-18:00; Mo,Th,Sa 07:00-12:00; Su,PH off
+C|50.70085|8.26677|Erdmännchen Café|
+C|50.73809|8.28911|Eiscafé Opera Prima|Mo-Sa 09:30-20:30; Su 11:00-20:30
+C|50.73863|8.28911|Schwarzer Adler|
+C|50.73867|8.28807|Café Toscana|Mo-Su,PH 10:00-19:00
+C|50.73927|8.28654|Café Weiße Rose|Tu-Fr 09:00-17:00, Sa 09:00-13:00; Su,Mo,PH off
+C|50.73951|8.28616|Eiscafe Amalfi|Mo-Su 08:45-18:30
+C|50.74095|8.20699|Brustolon|
+C|50.74231|8.20424|San Marco|
+C|50.74244|8.20398|Lebenswert|Mo-Th 10:00-18:00
+C|50.74316|8.36225|Bistro Waldschwimmbad|
+C|50.74638|8.28547|Cafe Medicus|
+C|50.77459|8.30280|Eiscafé La G..|
+C|50.77771|8.30775|Eiscafé Dorentina|Mo-Su 10:00-22:00
+C|50.79262|8.20591|Dorfcafé|We,Th,Su 14:30-17:00
+F|50.70131|8.23145|Alter Friedhof|
+F|50.70208|8.23672|Neuer Friedhof|
+F|50.70670|8.35476|Friedhof Seelbach|
+F|50.71659|8.30932|Kriegsgräberstätte (2. Weltkrieg)|
+F|50.71662|8.30957|Friedhof Niederscheld|
+F|50.71727|8.23865|Friedhof Donsbach|
+F|50.72639|8.28740|Friedhof Dillenburg|
+F|50.72985|8.34364|Friedhof Oberscheld|
+F|50.73325|8.22171|Bestattungswald Haiger|
+F|50.73591|8.20582|Friedhof Haiger|
+F|50.74698|8.32806|Friedhof Eibach|
+F|50.75265|8.25433|Friedhof Sechshelden|
+F|50.76738|8.20742|Friedhof Rodenbach|
+F|50.76925|8.27152|Friedhof Manderbach|
+F|50.76959|8.29640||
+F|50.77013|8.29677|Friedhof Frohnhausen|
+F|50.77479|8.33703|Friedhof Nanzenbach|
+F|50.79043|8.22549|Friedhof Niederroßbach|
+F|50.79058|8.23972|Friedhof Oberroßbach|
+F|50.79177|8.32652||
+F|50.79502|8.31655|Friedhof Wissenbach|
+F|50.79683|8.20221|Alter Friedhof|
+M|50.71943|8.30566|Edeka|
+M|50.72370|8.23606|Gutkauf|Mo,Sa 07:00-12:00; Tu-Fr 07:00-12:00,13:00-18:00
+M|50.72428|8.28891|Aldi|Mo-Sa 07:00-20:00; PH off
+M|50.72453|8.28871|Edeka Mitsch|Mo-Sa 07:00-21:00
+M|50.73387|8.29327|Lidl|Mo-Sa 07:00-21:00; PH off
+M|50.73502|8.29056|Shell|24/7
+M|50.73626|8.34735|Alt Edeka-Markt|Mo-Sa 08:30-12:30, Mo-Fr 14:30-18:00; Su,PH off
+M|50.74040|8.20771||Mo-Fr 07:00-20:00, Sa 13:00-20:00; PH Su off
+M|50.74150|8.22591|Edeka|Mo-Sa 07:00-21:00; PH off
+M|50.74156|8.20500|Der Bioladen|
+M|50.74162|8.27537|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|50.74214|8.28215|REWE am besten PETZ|Mo-Sa 07:00-22:00; Su,PH off
+M|50.74258|8.20673|HERKULES Ecenter|Mo-Sa 08:00-21:00
+M|50.74286|8.21649|Lidl|Mo-Sa 07:00-21:00; PH off
+M|50.74347|8.20946|Aldi|Mo-Sa 07:00-21:00
+M|50.75007|8.27684|REWE To Go|Mo-Fr 04:30-23:00; Sa-Su 05:00-23:00
+M|50.75161|8.27784|Aldi|Mo-Sa 07:00-21:00
+M|50.76643|8.28796|REWE|Mo-Sa 07:00-22:00; PH off
+M|50.77212|8.20805|Edeka|Mo,Tu,We,Fr 07:00-12:00,14:00-18:00; Th 07:00-12:00; Sa 06:30-12:00; Su,PH off
+M|50.77328|8.33430|Nahkauf|Mo,Sa 06:30-12:00; Tu-We,Fr 06:30-17:00; Th 06:30-16:00; PH off
+M|50.77379|8.30005|Edeka Hain|Mo-We,Fr 08:00-12:00,14:00-18:00, Th 08:00-12:00,14:15-18:00, Sa 08:00-13:00; Su,PH off
+M|50.77674|8.30565|Penny|Mo-Sa 08:00-20:00; PH off
+M|50.78790|8.32070|Lidl|Mo-Sa 07:00-20:00
+T|50.71714|8.31860||
+T|50.72982|8.34424||
+T|50.73793|8.28614||
+T|50.73922|8.28987||
+T|50.74151|8.20358||
+T|50.74336|8.20468||
+T|50.74452|8.23462||
+T|50.74635|8.23337||
+T|50.74747|8.25557||
+T|50.79096|8.32453||"Nur bei Veranstaltungen"
+W|50.73663|8.20789||
+W|50.73757|8.28475||
+W|50.73805|8.28898||
+W|50.74204|8.31551||
+W|50.79083|8.32482||

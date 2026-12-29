@@ -1,0 +1,52 @@
+B|49.61753|9.17593|Der Bäcker Bundschuh|Mo,We-Fr 06:30-12:30, 14:00-18:00; Sa 06:30-12:00; Tu closed
+B|49.65366|9.00174|Bäckerei Kraft-Friedrich|Mo-Fr 06:30-18:00; Sa 06:30-12:30; Su,PH off
+B|49.66873|9.00060|Bäckerei Heilmann|Mo-Fr 06:00-18:00; Sa 06:00-12:00; Su 08:00-10:00
+B|49.67523|9.00514|Becker|
+B|49.68178|9.00227|Kraft-Friedrich|Mo-Fr 06:00-18:00
+C|49.61355|9.05599|Cafe Best|Fr 15:00-20:00; Sa-Su 11:00-20:00
+C|49.64864|9.08110|Odenwälder Caféstube|We-Su 13:00-17:00
+C|49.67788|9.00565|Café Siefert|Tu-Fr 13:00-17:30; Sa,Su 10:00-17:30
+C|49.67812|9.00562|Eiscafé Dolce Vita|
+C|49.67854|9.00535|die träumerei|Mo-Su 08:00-18:00
+C|49.67856|9.00521|Café & Bistro Elefantenhaus|Tu-Su 09:00-18:00
+C|49.67876|9.00412|Café Leyhausen|Mo-Sa 09:00-18:00; Su 10:00-18:00
+C|49.67899|9.00308|Midde Noi|Mo-Fr 08:30-17:00; Sa 09:00-15:00; Su 09:00-17:00
+C|49.67975|9.00444|Café Atelier|
+C|49.68071|9.00334|Eismanufaktur Dolomiti|
+F|49.61015|9.05017|Friedhof Bullau|
+F|49.61439|9.16378||
+F|49.61783|9.10439|Friedhof Breitenbuch|
+F|49.62726|9.13423|Friedhof Watterbach|
+F|49.64307|9.00132|Friedhof Lauerbach|
+F|49.64780|9.02002|RuheForst Erbach|
+F|49.65167|9.06460|Friedhof Würzberg|
+F|49.66341|9.11687|Friedhof Boxbrunn|
+F|49.66550|9.10331||
+F|49.67101|9.01726|Ehrengräber|
+F|49.67136|9.01680|Friedhof Michelstadt|
+F|49.67158|9.01728|Kriegsgräber|
+F|49.67499|9.18048|Friedhof Weckbach|
+F|49.67983|9.07345|Grabstelle|
+F|49.67985|9.07351||
+F|49.68596|9.01898|Jüdischer Friedhof Michelstadt|
+F|49.69204|9.18881|Friedhof Mainbullau|
+M|49.61778|9.17771|Mein Markt 24 - Die Krämerei|24/7 open "self service" // Mo,We-Fr 08:30-12:30, 15:00-18:00; Tu 08:30-12:30; Sa 08:30-12:00 open "with staff"
+M|49.61808|9.17675|Garagenlädle|Mo-Su 06:30-20:00
+M|49.66488|9.00904|INTERKOST|Mo-Sa 09:00-19:00
+M|49.66496|9.00741|PENNY|Mo-Sa 07:30-20:30
+M|49.67040|9.00165|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.67530|9.00186|Asia Le|
+M|49.67621|9.00136|Kaufland|Mo-Sa 07:00-22:00
+M|49.67898|9.00086|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.68010|9.00465|Casa Romaneasca Dorina|
+M|49.68360|9.00065|Narin Market|
+M|49.69194|9.00281|REWE Center|Mo-Sa 07:00-22:00
+T|49.67818|9.00437||
+T|49.67898|9.00402||
+T|49.67924|9.00150||
+T|49.68329|9.07538||
+T|49.68457|9.00145||
+T|49.68580|9.01794||
+T|49.69107|9.14813||
+W|49.62733|9.05538||
+W|49.67914|9.00245||

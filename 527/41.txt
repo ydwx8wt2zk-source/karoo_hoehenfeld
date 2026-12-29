@@ -1,0 +1,75 @@
+B|52.71704|8.28771|Bäckerei Wolke|Mo-Sa 06:00-19:00; Su 07:30-11:00
+B|52.72132|8.29168|Landbäckerei Diekhaus|Mo-Fr 06:00-18:00; Sa 06:00-12:00; Su 07:30-12:00, 14:00-16:30
+B|52.72683|8.28441|Behrens Meyer|Mo-Fr 06:30-14:30; Sa-Su 07:00-12:00; PH unknown
+B|52.72752|8.27295|Linda ... mein Bäcker|Mo-Fr 05:30-16:00; Sa 07:00-14:00; Su 07:00-12:00
+B|52.73107|8.26687|Wolke|Mo-Sa 08:00-19:00; PH off
+B|52.73170|8.26321|Diekhaus|Mo-Fr 05:30-18:00; Sa 05:30-13:00; Su 07:30-12:00
+B|52.73292|8.29300|Bäckerei Behrens-Meyer|Mo-Fr 06:00-19:00; Sa 06:00-18:30; Su 07:30-11:00
+B|52.73318|8.28765|Wolke|Mo-Sa 06:00-19:00; Su 07:30-11:00
+B|52.73484|8.28039|Familienbäckerei Musswessels|Mo-Sa 07:00-19:00; Su,PH off
+B|52.73786|8.28441|Weymann|Mo-Fr 06:30-17:00; Sa 06:30-14:00; Su 07:30-17:00; PH unknown
+B|52.73851|8.30531|Stadtbäckerei Frerker|Mo-Fr 06:00-19:00; Sa 06:00-18:00; Su 08:00-11:00
+B|52.73895|8.30992|Bäckerei Oevermeyer|
+B|52.73972|8.31011|Weymann|Mo-Fr 07:00-20:00; Sa 07:00-19:00; Su,PH off
+B|52.73991|8.28345|Bäckerei Overmeyer|
+B|52.78236|8.25860|Behrens-Meyer|Mo-Fr 07:00-19:00; Sa 07:00-18:00; Su 07:00-11:00
+B|52.78437|8.25320|Diekhaus Landbäckerei|Mo-Fr 06:00-13:00, 15:00-18:00; Sa 06:00-12:00; Su 07:30-11:00
+C|52.72239|8.29311|Campus Café & Bistro|
+C|52.72582|8.28700|Cafe Bistro/Cafe|Mo-Fr 08:00-17:30; Sa-Su 11:00-17:00; PH unknown
+C|52.72728|8.28471|Manufaktur|
+C|52.72783|8.28434|The Charivari Drinkery|
+C|52.72784|8.39077|Naturschutzzentrum «Haus im Moor»|Dec-Feb closed; Mar Su 13:00-18:00; Nov Su 13:00-18:00; Apr-Oct Sa 13:00-18:00; Apr-Oct Su 11:00-18:00; Jul-Aug Mo-Fr 14:00-18:00
+C|52.72812|8.28581|Eiscafe Dolce Vita|Oct-Feb Mo-Su 09:30-22:00; Mar-Sep Mo-Su 09:30-22:30
+C|52.72830|8.28585|wolke|Mo-Sa 05:30-18:00; Su 07:30-17:30
+C|52.72841|8.28541|Eis Cafe Cortina|
+C|52.72844|8.31213|Cafe Gut Füchtel|We-Su 12:00+
+C|52.72971|8.28814|Gelato|Tu-Su 11:00-20:00
+C|52.72996|8.28803|Landbäckerei Diekhaus|Mo-Fr 06:30-18:00; Sa 06:30-17:00; Su 07:30-12:00
+C|52.73052|8.28907|Theo & Till|Tu-Su 09:00-19:00; PH unknown
+C|52.73086|8.28998|Burrichter|Mo-Fr 06:00-13:15, 14:30-18:30; Sa 06:00-13:15
+C|52.73166|8.28660|Sola Cafe|
+C|52.73848|8.28409|WAM! Spielecafé|Mo 10:00-19:00; Tu-Th 10:00-23:00; Fr-Sa 10:00-01:00; Su 15:00-23:00; PH unknown
+C|52.74133|8.35883|Café Birkenhof|Sa-Su 14:00+
+C|52.74779|8.28540|Hof Gisela - Café & Hofladen|
+C|52.76344|8.26209|Bäckerei u. Konditorei Kossen|
+C|52.76856|8.24992|Mühlencafé & Restaurant Borgerding|Th-Fr 14:00-18:00, Sa-Su 13:00-18:00, "Montag-Mittwoch nach Vereinbarung"
+C|52.78151|8.26105|GS Café|Mo-Sa 05:00-22:00; Su 07:00-22:00
+C|52.78471|8.25413|Eiscafe Dolce Sorriso|Mo-Su 10:30-21:00
+F|52.71680|8.29576||
+F|52.72535|8.27969|Friedhof St. Georg|
+F|52.72617|8.28995||
+F|52.74028|8.31301||
+F|52.74095|8.31272||
+F|52.74594|8.28775|Jüdischer Friedhof|
+F|52.76171|8.34551||
+F|52.78527|8.25510|Friedhof Pfarrgemeinde St. Laurentius Langförden|
+F|52.78694|8.25591||
+M|52.70504|8.30723|Eine-Welt-Laden|Mo,We,Th,Fr 08:30-12:30
+M|52.71478|8.28628|Denkers Supermarkt|Mo-Sa 08:00-20:00
+M|52.71702|8.28790|Aldi|Mo-Sa 07:00-21:00; PH off
+M|52.71713|8.28766|Combi|Mo-Sa 08:00-22:00
+M|52.71893|8.28649|Pinar & Can Türkischer|Mo-Fr 07:00-19:00; Sa 07:00-19:00
+M|52.71901|8.28731|REWE To Go|24/7
+M|52.72168|8.28667|Asia-Markt Hieu Nga|
+M|52.72547|8.28428|Automatenshop 24-7|
+M|52.72883|8.28649|Reformhaus Ebken|Mo-Fr 09:00-13:00, 14:00-18:00; Sa 09:00-14:00; Su,PH off
+M|52.72894|8.28668|Orient Markt|
+M|52.73087|8.26704|famila|Mo-Fr 08:00-21:00; Sa 08:00-20:00; PH closed
+M|52.73167|8.28648|SoLa Bioladen|Mo-Fr 08:00-18:30; Sa 08:00-14:00; PH off
+M|52.73179|8.26425|FELTA Am Familia Center|Mo-Fr 05:00-23:00; Sa 06:00-23:00; Su 07:00-23:00
+M|52.73197|8.28709|Shell|
+M|52.73303|8.29262|EDEKA|Mo-Sa 07:30-20:00; Su,PH off
+M|52.73331|8.28736|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|52.73481|8.28044|REWE|Mo-Sa 07:00-22:00; Su,PH off
+M|52.73503|8.28060|Aldi|Mo-Sa 07:00-21:00
+M|52.73536|8.28046|Exotik|Mo-Fr 07:30-18:00; PH off; Sa 07:00-15:00
+M|52.73865|8.30540|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|52.73985|8.30998|REWE|Mo-Sa 07:00-22:00; Su,PH off
+M|52.76360|8.34230|Combi|Mo-Sa 07:00-20:00; PH off
+M|52.78160|8.26100|GS energie|Mo-Sa 05:00-22:00; Su 07:00-22:00
+M|52.78255|8.25830|Combi|
+T|52.72792|8.39081||
+T|52.72897|8.28077||
+T|52.73073|8.26643||
+T|52.77979|8.20101||
+T|52.78157|8.26106||Mo-Sa 05:00-22:00; Su 07:00-22:00

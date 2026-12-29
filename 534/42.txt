@@ -1,0 +1,50 @@
+B|53.40043|8.45313|Landbäckerei zur Horst|Mo-Fr 05:30-18:00; Sa 06:00-12:00,14:00-17:00; Su 07:00-10:30,14:00-17:00
+B|53.40218|8.45017|Wieting|Mo-Tu,Th-Fr 05:30-13:00,14:30-18:00; We 05:30-13:00; Sa 05:30-12:30; Su 07:30-11:00
+B|53.47762|8.45213|Stadtbäckerei|
+B|53.48267|8.47313|Ullas Backstube|
+B|53.48500|8.48279|Das Gute von Gestern Engelbrecht|Mo,Su,PH off; Tu-Sa 08:00-13:00
+B|53.48562|8.48611|Bäckermeister Haferkamp|Mo-Sa 06:00-19:00; Su,PH 07:30-11:30
+B|53.48567|8.48362|Der Weserbäcker|Mo-Fr 07:00-17:30; Sa 07:00-13:00; Su,PH off
+B|53.48584|8.43449|Jantzen|
+B|53.48617|8.48332|Willhaus|Mo-Fr 06:00-17:00; Sa,Su,PH off
+B|53.48787|8.59489|Stadtbäckerei Engelbrecht|Mo-Sa 06:00-18:00; Su 08:00-17:00
+B|53.49226|8.47196|Landbäckerei zur Horst|Mo-Fr 05:30-18:00; Sa 06:00-12:00; Su,PH 07:30-10:30
+B|53.49873|8.47805|Engelbrecht|Mo-We 06:30-18:30; Th-Sa 06:30-19:00; Su 08:00-16:30
+C|53.40420|8.41823|Hahnenknooper Mühle|
+C|53.42289|8.51260|Melkhus Hof Meier-Oetjen|
+C|53.48274|8.44139||
+C|53.48425|8.48631|Hotel Café Lohmann|Tu-Fr 09:00-18:00; Sa,Su 09:00-17:00
+C|53.48531|8.48307|Vincenzo Pennacchioli|
+C|53.48555|8.48355|Mira|Mo,Th 17:00-22:00; Tu 09:00-22:00; We off; Fr 09:00-24:00; Sa 12:00-24:00; Su 12:00-22:00
+C|53.48595|8.48463|Stadtcafé Nordenham|Mo 09:00-18:00; Tu 08:00-18:00; We-Th 09:00-18:00; Fr 08:00-18:00; Sa 09:00-13:00; Su off
+C|53.48617|8.48315|Eiscafé Teo|
+C|53.48622|8.48515|Vy Tea|Mo,We-Su 11:00-18:00; Tu off
+C|53.49022|8.42737|Moorseer Mühlencafé|Apr-Oct: Tu-We 11:00-17:00, Th-Su 12:30-17:00
+C|53.49462|8.48334|Landbäckerei zur Horst|
+F|53.40073|8.45105||
+F|53.40122|8.45175||
+F|53.41567|8.57540|Friedhof Schwegen|
+F|53.42733|8.54306||
+F|53.44605|8.50325|Friedhof|
+F|53.44745|8.59535||
+F|53.44938|8.44005||
+F|53.48380|8.43548|Friedhof Abbehausen|
+F|53.49604|8.47246|Friedhof Atens|
+M|53.47735|8.47109|Aldi|Mo-Sa 07:00-21:00; PH off
+M|53.47999|8.44742|Markant|Mo-Fr 07:30-20:00; Sa 07:00-20:00
+M|53.48486|8.43752|Historisches Kaufhaus H.J.Büsing Sohn|Fr 09:00-13:00, 15:00-18:00; Sa 09:00-13:00
+M|53.48535|8.48292|Adana Market|Mo-Sa 09:00-19:00; Su,PH off
+M|53.48560|8.48680|Penny|
+M|53.48582|8.48616|REWE|Mo-Sa 07:00-22:00; Su,PH off
+M|53.48687|8.48554|Jaffa Markt|
+M|53.49215|8.59606|Aldi|Mo-Sa 07:00-20:00
+M|53.49233|8.59840|Lidl|Mo-Sa 07:00-21:00; PH off
+M|53.49842|8.47782|Lidl|Mo-Sa 07:00-21:00
+T|53.43397|8.58735||
+T|53.44431|8.49943||
+T|53.44676|8.52121|Behinderten-WC|
+T|53.46506|8.47894|Nordenhamer Sportboothafen|
+T|53.47441|8.48196||
+T|53.48412|8.48715||Mo-Su 05:30-21:00
+T|53.48629|8.48328||
+T|53.48998|8.47873|Rathaus Nordenham|

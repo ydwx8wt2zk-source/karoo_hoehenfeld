@@ -1,0 +1,126 @@
+B|50.60075|8.38406||
+B|50.60210|8.38170|Schäfers Backstuben|Mo-Fr 05:30-18:00; Sa 06:00-17:00; Su 07:00-17:00; PH 07:00-13:00
+B|50.60246|8.38050||
+B|50.60257|8.38051|Bäckerei Künkel|Mo-Fr 05:30-18:00, Sa-Su 06:30-17:00; PH off
+B|50.64543|8.30993|Café Landbäckerei Hartmann & Luckenbach|Mo-Fr 05:30-12:30; Sa 06:00-11:30
+B|50.65254|8.32980|Bäckerei Milch|
+B|50.65314|8.32768|Bäckerei Künkel|Mo-Fr 06:00-18:00; Sa-Su 07:00-17:00
+B|50.65847|8.29708|Bäckerei Gabriel|Mo-We 07:00-12:00; Th-Fr 07:00-12:00,14:00-18:00; Sa 07:00-12:30
+B|50.67125|8.30628|Schäfers Backstuben|Mo-Sa 07:00-22:00; Su,PH 07:30-10:30
+B|50.68091|8.30548|Schäfers Backstuben|Mo-Fr 08:00-19:00; Sa 08:00-16:00; Su,PH off
+B|50.68250|8.30414|Brot + Feinbäckerei Gabriel|Mo-We 08:00-16:00; Th,Fr 07:00-18:00; Sa 07:00-13:00
+B|50.68416|8.30705|Café Zarnitz|Mo off; Tu-Fr 09:30-12:00,14:00-17:00; Sa 09:00-12:00; Su 13:00-17:00
+B|50.68641|8.30241|Hartmann und Luckenbach|Mo-Fr 07:00-18:00; Sa 07:00-14:00
+B|50.68830|8.30471|Schäfers Backstuben|Mo-Sa 08:00-21:00; PH off
+B|50.69215|8.30213|Bäckerei Hampe|Mo-Fr 07:00-19:00; Sa 07:00-18:00; Su 07:30-11:00
+B|50.69510|8.30467|Brotwerk|Mo-Fr 05:30-16:00, Sa 07:00-16:00; Su,PH off
+B|50.69750|8.30606|Bäckerei Weber|Tu,We,Fr 11:00-19:00; PH off
+C|50.60039|8.38405|Eiscafé Dolomiti|
+C|50.61787|8.34907|Bäckerei & Konditorei Volkmann|
+C|50.61805|8.34916|Bäckerei Kraus|
+C|50.62066|8.36238|Coffee Fellows|
+C|50.62267|8.29315|Terrasse Burg Bäckerei|
+C|50.62281|8.29299|Bäckerei & Café Greifenstein|PH,Tu-Su 14:00-18:00, Sa 06:00-12:00
+C|50.64636|8.33131|Schäfer Dein Bäcker|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 08:00-17:00
+C|50.65179|8.32830|Eiscafe Venezia|10:00-21:00
+C|50.65330|8.32809|Arena Sportsbar|
+C|50.65475|8.32736|Sinner Cafe|We,Th,Su,Mo 19:00-22:00; Fr,Sa 16:00-23:00
+C|50.66721|8.27236|Bäckerei Hartmann und Luckenbach|Mo-Fr 05:30-18:00; Sa 06:00-12:30
+C|50.67028|8.30812|Backhaus Moos|Mo-Fr 07:00-19:00; Sa 07:00-18:00; Su 08:00-17:00
+C|50.67255|8.30369|Miteinander|We 10:00-14:00; PH off
+C|50.68209|8.30415|Zeitlos|Tu-Fr 09:00-18:00; Sa 09:00-14:00, Su 14:00-18:00; Mo,PH off
+C|50.68214|8.30346|Cafe Bistro Am Kornmarkt|Fr-Th 09:00-18:00; Th 09:00-13:00
+C|50.68244|8.30391|Café Künkel|Mo-Fr 07:00-18:00; Sa 07:00-17:00; Su 08:00-18:00
+C|50.68275|8.30368|Eiscafé Rialto|We,Th,Sa-Mo 10:00-18:00; Fr 09:00-18:00; Tu off
+C|50.68293|8.30326|Marktcafé|Tu,We,Fr-Su 09:00-18:00; Th 09:00-13:00; Mo off
+C|50.68323|8.30363|Maxim’s|Tu,Th,Su 13:00-17:00, Fr,Sa 12:00-19:00
+C|50.68340|8.30317|Inside 35|We-Sa 10:00-18:00; PH off
+C|50.68441|8.30262|Eiscafé De Luca|Tu-Su 09:00-20:00
+C|50.69773|8.26815|Werksverkauf|Mo-Su,PH 07:00-22:00
+F|50.60545|8.29415|Kriegsgräberstätte und Ruhestätte der Familie Liebe|
+F|50.60635|8.37301|Friedhof Dillheim|
+F|50.60700|8.34032|Friedhof Daubhausen|
+F|50.60792|8.32544|Friedhof Greifenthal|
+F|50.61152|8.25098|Friedhof Beilstein|
+F|50.61453|8.23116|Friedhof Haiern|
+F|50.61906|8.35358|Friedhof Katzenfurt|
+F|50.62066|8.35421|Jüdischer Friedhof|
+F|50.62296|8.22335|Friedhof Rodenberg|
+F|50.62298|8.29512||
+F|50.62486|8.20228||
+F|50.63055|8.32271|Friedhof Edingen|
+F|50.63654|8.39649|Friedhof Kölschhausen|
+F|50.64196|8.21770||
+F|50.64399|8.31632|Friedhof Fleisbach|
+F|50.64930|8.26986|Friedhof Hirschberg|
+F|50.65078|8.39159|Friedhof Dreisbach|
+F|50.65106|8.24412|Friedhof Guntersdorf|
+F|50.65349|8.33232|Alter Friedhof|
+F|50.65449|8.22701|Friedhof Roth|
+F|50.65614|8.29559|Friedhof Merkenbach|
+F|50.65752|8.34028|Neuer Friedhof|
+F|50.65819|8.28006|FriedWald Herborn|
+F|50.66369|8.27377|Alter Friedhof|
+F|50.66595|8.22443|Friedhof Schönbach|
+F|50.67030|8.30294|Friedhof der Vitos-Klinik|
+F|50.67037|8.30370|Jüdischer Friedhof|
+F|50.67100|8.30481|Ehemaliger Friedhof Stadt Herborn|
+F|50.67177|8.27404|Friedhof Hörbach|
+F|50.67858|8.29088|Kriegsgräberstätte (1. Weltkrieg)|
+F|50.67874|8.29118|Sternenkinder|
+F|50.67978|8.29103|Hauptfriedhof|
+F|50.68027|8.28982|Kriegsgräberstätte (2. Weltkrieg)|
+F|50.68093|8.29273|Muslimisches Gräberfeld|
+F|50.68103|8.36529|Friedhof Ballersbach|
+F|50.68379|8.25336|Friedhof Amdorf|
+F|50.68787|8.21436|Friedhof Erdbach|
+F|50.69402|8.38581||
+F|50.69420|8.38515||
+F|50.69549|8.26258|Friedhof Uckersdorf|
+F|50.69999|8.30506|Friedhof Burg|
+M|50.60281|8.38188|Shell|Mo-Su 05:00-23:00
+M|50.60475|8.37433|Penny|Mo-Sa 07:30-20:00; PH off
+M|50.60524|8.38289|REWE|Mo-Sa 07:00-22:00
+M|50.62118|8.36200|Shell|24/7
+M|50.62128|8.34349|Lidl|Mo-Sa 07:00-21:00;Su, PH off
+M|50.62180|8.34258|Netto Marken-Discount|Mo-Sa 07:00-22:00; PH off
+M|50.65249|8.32592|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.65312|8.33002||
+M|50.65772|8.32408|Edeka Kaiser|Mo-Sa 07:00-21:00; Su,PH off
+M|50.66873|8.30776|Lidl|Mo-Sa 07:00-21:00; PH off
+M|50.67150|8.30613|Rewe Center|Mo-Sa 07:00-22:00; Su,PH off
+M|50.67175|8.30828|Aldi|Mo-Sa 08:00-20:00; PH off
+M|50.67542|8.30669||Mo-Fr 06:00-22:00; Sa 07:00-22:00; Su 08:00-22:00
+M|50.67788|8.29997|natur pur|Mo-Fr 09:00-18:30; Sa 08:30-13:00
+M|50.67851|8.30123|REWE To Go|
+M|50.67974|8.30362|Minimarkt|
+M|50.68027|8.30151|Harman Yeri|Mo-Fr 08:30-19:00, Sa 08:30-17:00
+M|50.68027|8.30172|Russmarkt|
+M|50.68161|8.30478||
+M|50.68639|8.30260|Norma|Mo-Sa 07:00-20:00; Su,PH off
+M|50.68857|8.30525|HERKULES Ecenter|Mo-Sa 08:00-21:00; PH off
+M|50.68922|8.21804|DorfLadenCafé|Sa 07:30-10:00 "Abholung Bestellungen"; May-Oct Su[2,4] 14:00-16:00 "Cafe geöffnet"
+M|50.69225|8.30209|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+M|50.69498|8.30455|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.69776|8.26611|EDEKA|
+M|50.69907|8.34336|REWE|Mo-Sa 07:00-22:00
+T|50.62111|8.36231||
+T|50.62531|8.34951||
+T|50.65123|8.25525||
+T|50.65206|8.39590||
+T|50.65671|8.22160||
+T|50.65672|8.28014||
+T|50.66041|8.21914||
+T|50.67941|8.29106||
+T|50.67993|8.30654||08:00-18:00
+T|50.68286|8.30259||24/7
+T|50.68361|8.30447||"nur bei Veranstaltungen"
+T|50.68377|8.30294||
+T|50.68394|8.30505||08:00-18:00
+T|50.68426|8.30796||Mo-Fr 06:00-18:30, Sa 07:30-14:30; Su,PH off
+T|50.68629|8.28883||
+T|50.68760|8.29429||
+T|50.69019|8.34227||
+W|50.66909|8.22438||
+W|50.67676|8.30812||
+W|50.68325|8.30310||

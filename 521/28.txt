@@ -1,0 +1,47 @@
+B|52.10064|5.77121|Waal|
+B|52.11442|5.71892|Waal|
+B|52.12794|5.75476|Bakkerij Waal|
+B|52.15157|5.66307|Waal|
+B|52.18716|5.60843|De Soete Suikerbol|
+C|52.10222|5.77229|'t Smulhuis|Mo off; Tu-Th 10:30-21:30; Fr-Su 10:30-22:00
+C|52.10400|5.76111|Rustpunt de Veluwse Wijnhoeve|
+C|52.11882|5.68526|Rustpunt De Ganzenhof|
+C|52.11888|5.68557|t Schuurtje|
+C|52.12360|5.63988|Rustpunt Boerderijwinkel 't Veldhuiz|
+C|52.12783|5.75487|'t Centrum|
+C|52.12816|5.60300|Ons Bedrijf|
+C|52.13321|5.71781|Rustpunt De Groenerie|
+C|52.13426|5.60413|Cafetaria Barnaby|Mo-Sa 11:30-20:00
+C|52.14132|5.63459|Rustpunt Kakelvers Veluwe|
+C|52.14986|5.70916|Rustpunt Zorgboerderij Klein Essen|
+C|52.17213|5.69966|Rustpunt Hoeve Kootwijk|
+C|52.17504|5.62881|Rustpunt Costa del Zeumeren|
+C|52.18740|5.60848|IJstijd|
+C|52.18782|5.66325|Eetcafé De Meidoorn|Th 17:00-00:00; Fr-Sa 12:00-00:00; Su 11:00-00:00
+C|52.18999|5.68627|Rustpunt De Paddenpoel|
+F|52.10269|5.77697|Begraafplaats Otterlo|
+F|52.15394|5.66904||
+F|52.18080|5.77297||
+F|52.19414|5.60538|Algemene Begraafplaats "Diepenbosch"|
+M|52.10130|5.77247|SPAR|Mo-Sa 08:00-20:00
+M|52.10180|5.72722||
+M|52.11424|5.71878|Albert Heijn|Mo-Sa 07:30-20:00
+M|52.12877|5.75438|PLUS|Mo-Sa 07:30-21:00
+M|52.13378|5.74990||Mo-Fr 06:00-20:00; Sa 07:00-20:00; Su off
+M|52.13449|5.60400|PLUS|Mo-Sa 08:00-21:00; Su off
+M|52.14626|5.60705|Gulf Store|Mo-Sa 07:00-20:00; Su off
+M|52.15109|5.65935|PLUS Pater|Mo-Sa 07:30-21:00
+M|52.18485|5.67225|SPAR express|Mo-Sa 06:00-23:00; Su 08:00-23:00
+M|52.18619|5.69260|SPAR|Mo-Sa 08:00-20:00; Su off
+M|52.18646|5.60876|Albert Heijn|Mo-Sa 08:00-21:00
+M|52.18697|5.60406|Jumbo|Mo-Sa 08:00-21:00
+M|52.18807|5.60775|ALDI|
+M|52.18952|5.79407||
+T|52.15068|5.74150||
+T|52.15119|5.74400||
+T|52.15218|5.74650||
+T|52.17449|5.61686||
+T|52.18149|5.64391||
+T|52.18428|5.62443||
+T|52.18603|5.60802||
+W|52.10303|5.77203||

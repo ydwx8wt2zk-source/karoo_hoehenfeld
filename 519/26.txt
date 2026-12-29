@@ -1,0 +1,84 @@
+B|51.94883|5.20590|Bakkerij J. van der Meijs|
+B|51.94976|5.22062|Gebaksjuwelier|We-Fr 10:00-17:00; Sa 10:00-15:00
+B|51.95182|5.28058|Bakker Immink BV|
+B|51.95244|5.23991|Van der Meijs|Mo-Fr 08:30-18:00; Sa 08:00-16:00
+B|51.95806|5.22506|Bakker Bart|Mo-Th 08:00-17:30, Fr 08:00-18:00, Sa 07:30-17:00, Su 10:00-16:00
+B|51.95813|5.22498|Culemborgs Bakhuis|Tu-Fr 08:30-18:00, Mo 09:30-18:00, Sa 08:00-17:00
+B|51.95897|5.22402|Verhallen|
+B|51.97302|5.34563|Bakkerij Lakerveld|Mo-Fr 08:30-17:30; Sa 08:00-16:00; Su,PH off
+B|51.97371|5.32701|Bakkerij Lakerveld|Mo-Fr 08:30-17:30; Sa 08:00-16:00; Su off
+B|51.99852|5.31146|Doeleman|Mo,Tu,Th,Fr 08:30-12:30,13:30-17:30; Sa 08:00-15:00
+C|51.91134|5.33340|De Heerlijkheid|Fr-Su 13:00-17:00, 18:30-20:30
+C|51.92026|5.28853|Wilco Ambachtelijk IJs|Mo-Su 12:00-20:00
+C|51.95193|5.23777|Bibi's café|Mo-We 14:00-00:00, Tu 14:00-01:00, Fr-Sa 14:00-02:00, Su 12:00-22:00
+C|51.95564|5.22636|Knus|Su,Mo off; Tu,We 09:00-14:00; Th 08:30-12:30; Fr,Sa 10:00-16:00
+C|51.95727|5.22515|De Mart|
+C|51.95770|5.22485|Brasserie Streek|
+C|51.95797|5.22466|IJssalon LIC|Tu-Su 10:00-20:00
+C|51.95822|5.22343|Sjamaan|
+C|51.97089|5.34880|Het Terras Eten en Drinken|
+C|51.98101|5.30071|Rustpunt 't Zuivelhuysje|
+C|51.98964|5.32529|Schenkerij De Kersenhut|Tu-Fr 09:00-17:30; Sa 09:00-16:00
+C|51.99499|5.25252|Theetuin "De Winkel"|
+C|51.99688|5.29812|Rustpunt Zorgboerderij De Bossewaard|Mo-Sa 09:30-17:00
+C|51.99891|5.27199|Rustpunt Kaasboerderij De Ossenwaard|
+C|51.99893|5.31146|Eetcafé Ons Huis|Mo-Th 10:00-22:00; Tu off; Fr-Sa 10:00-24:00; Su 10:00-22:00
+C|51.99948|5.22536|Bij Ons in 't Goy|
+F|51.90054|5.34994|Kerkhof Protestantse Sint-Joriskerk|
+F|51.90262|5.35866||
+F|51.90588|5.38881|Algemene Begraafplaats Zoelen en Kerk-Avezaath|
+F|51.90907|5.32153||
+F|51.91104|5.33970|Begraafplaats Blatensedijk|
+F|51.91250|5.33028|Oude Algemene Begraafplaats|
+F|51.91276|5.32964|Joodse Begraafplaats|
+F|51.91455|5.33997|Oude Joodse Begraafplaats|
+F|51.93134|5.31036||
+F|51.94285|5.31125||
+F|51.94703|5.32025||
+F|51.94800|5.29551|Algemene Begraafplaats|
+F|51.95156|5.36938||
+F|51.95323|5.32966||
+F|51.95840|5.35593||
+F|51.96260|5.23229|Joodse Begraafplaats|
+F|51.96288|5.23163|Oude NH Begraafplaats|
+F|51.96289|5.23261|Oud Katholieke Begraafplaats|
+F|51.96302|5.23286|Islamitische Begraafplaats|
+F|51.96321|5.23185|RK Begraafplaats|
+F|51.96338|5.23222|Oude Algemene Begraafplaats|
+F|51.96360|5.23268|Nieuwe NH Begraafplaats|
+F|51.96409|5.23358|Nieuwe Algemene Begraafplaats Plantagehof|
+F|51.97098|5.34290|Joodse Begraafplaats|
+F|51.97536|5.34335|Algemene begraafplaats|
+F|51.97552|5.33926|RK Begraafplaats|
+F|51.97568|5.34332|Joodse Begraafplaats|
+F|51.99058|5.32145|Begraafplaats Groenewoud|
+F|51.99444|5.31719|Nederlands Hervormde Begraafplaats|
+F|51.99894|5.30709|RK Begraafplaats|
+M|51.90862|5.33291|Boon's Markt|Mo-Sa 08:00-20:00; Su off
+M|51.93193|5.31291||Mo-Fr 06:00-21:00; Sa 08:00-21:00; Su 09:00-20:00
+M|51.94908|5.20556|PLUS|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00; Su 08:00-19:00
+M|51.94923|5.29121|PLUS|
+M|51.94932|5.20586|Lidl|Mo-Fr 07:00-21:00; Sa 07:30-21:00; Su 09:00-19:00
+M|51.95067|5.23067|ALDI|
+M|51.95224|5.23837|PLUS|Mo-Sa 08:00-20:00, Su 10:00-20:00
+M|51.95232|5.23767|Royal Markt|Mo-Th 11:00-19:00, Fr 11:00-13:30,14:30-19:00, Sa 11:00-19:00
+M|51.95304|5.22199|Jumbo|Mo 08:00-19:00; Tu-Sa 08:00-21:00; Su 10:00-20:00
+M|51.95451|5.22600|Albert Heijn|Mo-Sa 08:00-22:00; Su 09:00-21:00
+M|51.95456|5.22526|Elmas Supermarket|
+M|51.95504|5.22617|BijBio Naturijn|
+M|51.95530|5.22645|Aleksandra|
+M|51.97352|5.32698|Albert Heijn|Mo-Sa 08:00-22:00; Su 12:30-18:00
+M|51.97461|5.34345|Albert Heijn|Mo-Sa 08:00-22:00; Su 10:00-18:00
+M|51.97474|5.34619|Lidl|Mo-Sa 08:00-21:00; Su 12:30-18:00
+M|51.98348|5.34111|Jumbo|Mo-Sa 08:00-21:00; Su 12:30-18:00
+M|51.98973|5.32542|Landwinkel De Kersenhut|Tu-Fr 09:00-17:30; Sa 09:00-16:00
+M|51.99753|5.31181|Buurtsuper Van Straaten|
+T|51.91439|5.23967||
+T|51.95341|5.22288|Urinoir|
+T|51.97074|5.38737||
+T|51.99717|5.30840||
+W|51.91181|5.33144||
+W|51.94734|5.22682||
+W|51.94890|5.29207||
+W|51.97029|5.34430||
+W|51.99562|5.31034||

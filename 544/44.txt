@@ -1,0 +1,21 @@
+B|54.47810|8.87138|Knusperbäcker|Mo-Fr 07:00-18:00; Sa 07:00-13:00; Su 07:30-10:30
+B|54.48740|8.85961|Bäckerei Café Nissen|We-Sa 06:30-11:30; Su 07:00-10:30
+C|54.47021|8.91078|EngelMühle Nordstrands Gourmet-Café|Tu-Su 09:00-17:00
+C|54.48417|8.84940|Nordstrander Teestuv|Mo-Su 10:00-18:00
+C|54.49952|8.88416|Pharisäerhof|We-Mo,PH 07:30-22:00, Tu 07:30-18:00
+F|54.41679|8.92055||
+F|54.43468|8.97270||
+F|54.48369|8.85391|Friedhof Sankt Knud|
+F|54.48512|8.85502|Sankt Theresia|
+F|54.48996|8.84935|Odenbüller Friedhof|
+M|54.45526|8.97251||Mo-Su 08:00-18:00; PH open
+M|54.47798|8.87152|Nahkauf|Mo-Fr 07:00-18:30; Sa 07:00-13:00; Su off; PH off
+M|54.48537|8.85641|Frischemarkt Thomsen EDEKA|Mo-Fr 07:30-18:00, Sa 07:30-13:00
+T|54.45521|8.97430||
+T|54.46260|8.84454|Öffentliche Toilette Trendermarschweg|
+T|54.46928|8.91011||
+T|54.47051|8.91479||
+T|54.47127|8.80844||
+T|54.48554|8.82067|Öffentliche Toilette|
+T|54.49654|8.80978||
+W|54.45513|8.97203||

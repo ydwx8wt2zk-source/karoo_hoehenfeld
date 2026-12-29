@@ -1,0 +1,108 @@
+B|50.81223|3.49436|Paul|Mo-Fr 06:30-19:00
+B|50.83292|3.40507|Bonnique|
+B|50.83605|3.40411|Bakker Dewaele|Tu-Su 06:00-17:00+
+B|50.83758|3.40115|Eline & Olivier|Mo-Tu,Fr 07:00-13:00; Sa 07:00-15:00; Su 06:30-12:30
+B|50.84984|3.59762|Burez|
+B|50.88030|3.44531|bakker Filip|Mo,Tu,Th,Fr 07:30-18:30; Sa,Su 07:00-13:00
+B|50.88151|3.43895|Thomas Bracke|
+B|50.88203|3.41850|Bakkerij Molly|
+B|50.88237|3.42051|Delecta|
+B|50.88620|3.43029|Bakkerij Vervaeck|Tu-Sa 07:30-18:30
+B|50.88639|3.43182|Bakkerietje|
+B|50.88644|3.41794|Loquet|Mo,Tu,Th 07:45-18:30; Fr 07:30-18:30; Sa 07:15-15:30; We,Su off
+B|50.88786|3.43120|De Verfijning|
+B|50.89034|3.43793|Brood & Banket Platteau|Mo,Tu,Th,Fr,Sa 07:30-12:30,13:30-18:30; Su 07:00-17:00
+B|50.89141|3.42485|Bakkerij Özkul|Mo,We-Su 05:00-20:00; Tu off
+C|50.80188|3.59217|Den Os|We 17:00-23:00; Th 17:00-23:00; Fr 11:00-23:00; Sa 17:00-23:00; Su 11:00-23:00
+C|50.80729|3.49217|'t Schuttershof|
+C|50.81478|3.53244|Keyserhof|
+C|50.81831|3.43139|In d'halve Maan|Th 14:00-22:00; Fr-Sa 11:30-22:00; Su 11:30-18:00; Mo 14:00-22:00
+C|50.82819|3.41022||
+C|50.84169|3.58545||
+C|50.84852|3.40747|Bonvanille|
+C|50.85455|3.51424|Het Herdershuysje|Sa-Su 13:00-18:00
+C|50.86923|3.40399||
+C|50.88107|3.40959|De Toekomst|
+C|50.88203|3.41957|'t koffiehuizeke|
+C|50.88250|3.42170|De Vlasboot|
+C|50.88317|3.51283|Handelshuis|
+C|50.88395|3.42549|Jay's Spot|
+C|50.88459|3.42978|Sportcafé De Treffer|
+C|50.88564|3.43250|Taverne 't Peerdeke|
+C|50.88586|3.43203|Cappuccino 1|
+C|50.88592|3.42990|Loo'latthé|
+C|50.88708|3.41897|Cafe Salam|
+C|50.88718|3.43139|IJssalon Azzurro|
+C|50.88735|3.43157|De Sopraan|
+C|50.88852|3.43175|Baron Casier (bar-bistro)|
+C|50.88883|3.43043|Brasserie Sava|
+C|50.89855|3.40190|Salut Les Copains Tearoom|
+F|50.80069|3.51446||
+F|50.80626|3.42380|Begraafplaats Otegem|
+F|50.80788|3.47713|Begraafplaats Tiegem|
+F|50.81433|3.49647||
+F|50.81578|3.56539|Begraafplaats Melden|
+F|50.81603|3.56512||
+F|50.81931|3.43497|Ingoyghem Military Cemetery|
+F|50.81982|3.43396|Begraafplaats Ingooigem|
+F|50.82391|3.53727||
+F|50.82422|3.53711|Begraafplaats Elsegem|
+F|50.82820|3.50541|Gijzelbrechtegem Churchyard|
+F|50.82820|3.50567||
+F|50.83246|3.48322||
+F|50.83254|3.48315|Begraafplaats gesneuvelden|
+F|50.83262|3.48355|Anzegem Communal Cemetery|
+F|50.83286|3.40756|Begraafplaats Vichte St. Stefanus|
+F|50.83288|3.48388|Begraafplaats Anzegem|
+F|50.83326|3.55689|Begraafplaats Petegem-aan-de-Schelde|
+F|50.83690|3.43624||
+F|50.84616|3.44866||
+F|50.85029|3.56230||
+F|50.85249|3.50703|Begraafplaats Wortegem|
+F|50.87077|3.55160||
+F|50.87220|3.41298|Begraafplaats Waregem De Barakke|sunrise-sunset
+F|50.87382|3.45380|Amerikaanse militaire begraafplaats en gedenkteken Flanders Field Waregem|09:00-17:00; Dec 25 off; Jan 01 off
+F|50.88510|3.51479|Begraafplaats Nokere|
+F|50.88850|3.42606|Begraafplaats Waregem Den Olm|
+F|50.88958|3.57565||
+F|50.89010|3.55119|Begraafplaats Wannegem|
+F|50.89920|3.59040||
+M|50.80810|3.44960|Gulf Store|
+M|50.80881|3.47532|Prima Dirk & Hilde|Tu-Fr 06:30-13:00,15:00-20:00; Su 07:30-13:00; PH off
+M|50.81929|3.42858|PMO Shop|
+M|50.83639|3.47735|AD Delhaize|
+M|50.83646|3.40931|AD Delhaize|Mo 12:00-20:00; Tu-Sa 08:00-20:00; Su 08:00-12:00; PH 08:00-12:00
+M|50.83724|3.40461|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|50.84321|3.59866|Delhaize|
+M|50.84690|3.59945|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.85111|3.59561|De Bever|
+M|50.85125|3.59992|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00
+M|50.85240|3.59842|Jumbo|Mo 13:00-20:00; Tu-Sa 08:00-20:00; Su 08:30-12:00
+M|50.85409|3.59341|Q8 Shop|
+M|50.85435|3.59297|Roodstop|Mo-Fr 07:00-18:00; Sa 08:00-12:00
+M|50.87790|3.43932|Power Shop|Mo-Fr 07:00-19:00, Sa 09:00-12:00
+M|50.88119|3.42503|Ekoplaza|
+M|50.88304|3.43898|Spar|
+M|50.88510|3.43506|Expreess Market|Mo-Th 18:00-03:00, Fr-Su 18:00-04:00
+M|50.88545|3.43185|Albert Heijn|
+M|50.88769|3.44215|Carrefour Market|
+M|50.88788|3.41535|'t Hoekske|Mo 05:30-18:00; We 05:30-18:00; Th 05:30-12:30; Fr 05:30-16:00; Sa-Su 07:00-16:00; PH off
+M|50.88890|3.43006|Hakimi Supermarkt|
+M|50.88980|3.42341|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.89099|3.42527|ALDI|Mo-Sa 08:30-19:00
+M|50.89466|3.42931|Lidl|
+M|50.89801|3.40173|Carrefour|Mo-Th,Sa 08:30-20:00; Fr 08:30-21:00
+M|50.89884|3.40405|Swipe&Shop|Mo-We 18:00-01:00; Th off; Fr-Sa 18:00-02:00; Su 18:00-24:00
+M|50.89950|3.58973|'t Pleintje|
+T|50.81339|3.53687||
+T|50.84369|3.46396||24/7
+T|50.85439|3.50521||
+T|50.87190|3.41294||sunrise-sunset
+T|50.88306|3.43147||06:00-22:00
+T|50.88463|3.42965||
+T|50.88893|3.43175||"Tijdens openingsuren Gallerij Koetshuis"
+W|50.81943|3.43452||
+W|50.82825|3.50593||
+W|50.88890|3.43204||Apr-Oct 08:00-22:00; Nov-Mar 08:00-19:00
+W|50.89154|3.42427||
+W|50.89567|3.58734||

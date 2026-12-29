@@ -1,0 +1,7 @@
+F|54.63100|8.71577|Friedhof Gröde|
+F|54.64109|8.61699|Friedhof Langeneß|
+F|54.67429|8.68644||
+T|54.63159|8.71746||Mar-Oct sunrise-sunset
+T|54.64891|8.64008||
+T|54.67445|8.68677||Mar-Oct sunrise-sunset
+T|54.68135|8.75659||

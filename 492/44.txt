@@ -1,0 +1,108 @@
+B|49.20444|8.99017|Bäckerei Hockenberger|
+B|49.20945|8.80566|Karins Backladen|Mo-Fr 05:30-13:30; Sa 07:00-13:00; PH off
+B|49.21722|8.91871|Frick|Mo-Fr 06:00-19:00; Sa 06:00-14:00; Su 08:00-11:00
+B|49.22903|8.99914|Bäckerei Bender|
+B|49.24006|8.90858|Seppels Backstube|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Sa, Su 08:00-17:00
+B|49.24137|8.90773||
+B|49.24250|8.83516||
+B|49.24681|8.88062|Manuel's Kaffee & Bretzel|Mo-Sa 08:00-19:00
+B|49.24700|8.87836|Frick|Mo-Sa 07:00-20:30
+B|49.24815|8.88112|Härdtner|
+B|49.25125|8.86881|Bäcker Görtz|Mo-Fr 05:30-18:30; Sa 06:00-17:00; Su,PH 07:30-17:00
+B|49.25167|8.87193|Frick|Mo-Sa 07:00-19:00
+B|49.25217|8.87621|Rutz|Mo-Fr 06:30-19:00; Sa 06:30-16:00
+B|49.25261|8.87698|Seppls Backstube|Mo-Fr 06:30-17:30; Sa 06:30-13:00
+B|49.25266|8.87903|Luina's Burek House|
+B|49.25277|8.87841|Frick|Mo-Fr 07:00-18:00; Sa 07:00-13:00
+B|49.25403|8.87329|Rutz|
+B|49.25497|8.86382|Frick|
+B|49.27161|8.84065|Seppels Backstube|Mo-Sa 06:00-20:00; Su 08:00-11:00
+B|49.27242|8.84149|Manuel‘s Backshop|Tu-Sa 06:00-14:00, Su 08:00-11:00
+B|49.27242|8.84298|Konditorei Tortenhimmel|
+B|49.29383|8.96065|Melanie Ernst|
+C|49.20625|8.99164|Eiscafe Madeira|
+C|49.20749|8.99451|Joe D's Cafe Bistro|
+C|49.23998|8.90864|Balducci‘s|
+C|49.24112|8.87859|Segafredo|
+C|49.24188|8.89345|Schwarzwald Lounge|24/7
+C|49.24420|8.88014|Coffee Fellows|
+C|49.24491|8.88383|Roma2Go Eisboutique|Mo-Su 10:00-20:00
+C|49.24550|8.88428|Bäckerei Grimminger|Mo-Fr 06:00-18:00; Sa 07:00-17:00; Su 08:00-17:00
+C|49.25185|8.87591|Muße|We,Th,Su 09:30-17:00; Fr,Sa 09:30-18:00; Mo,Tu off
+C|49.25194|8.87592|Eiscafé Roma|
+C|49.25203|8.87805|Rock-Café|
+C|49.25224|8.88057|Park Café|Mo-Fr 09:00-18:00; Sa-Su 09:30-18:00
+C|49.25225|8.87627|QUINTS - Café / Restaurant / Lounge|Su-Mo off; Tu-Th 10:00-21:00; Fr-Sa 10:00-22:00
+C|49.25231|8.88995|Cafe Siller|
+C|49.25233|8.87775|Eiscafe Roma 2 go|Mo-Tu,Th-Su,PH 10:00-20:00; We off
+C|49.25258|8.87436|SAM Café|Tu-Fr 16:00-20:00; We,Sa 08:00-13:00; PH closed
+C|49.25265|8.87875|Emamore|
+C|49.25317|8.87725|Excellent Confiserie|Tu-Su 09:00-18:00; Mo off
+C|49.25446|8.89417|Kiss|Mo,Tu,Th,Fr 07:00-19:00; Sa,Su 08:00-19:00; We off
+C|49.29203|8.96036|Gelatone GO Balducci|
+C|49.29346|8.82804|Mühlenbäcker GmbH|Tu-Fr 07:30-18:00, Sa 06:30-13:00
+C|49.29904|8.92016|Eiscafe Milano|
+F|49.20540|8.96367|Friedhof Bockschaft|
+F|49.20654|8.98947|Friedhof Kirchardt|
+F|49.20706|8.87315|Friedhof Weiler|
+F|49.21060|8.80433|Friedhof Waldangelloch|
+F|49.22054|8.91967|Friedhof Reihen|
+F|49.22811|8.99436|Friedhof Grombach|
+F|49.23468|8.91370|Friedhof Steinsfurt|
+F|49.24544|8.97958|Friedhof Ehrstädt|
+F|49.24661|8.83490|Friedhof Dühren|
+F|49.25306|8.90651|Friedhof Rohrbach|
+F|49.26004|8.98566|Friedhof Hasselbach|
+F|49.26053|8.87736|Friedhof Sinsheim|
+F|49.26217|8.87571||
+F|49.26347|8.95692|Friedhof Adersbach|
+F|49.27263|8.84732|Friedhof Hoffenheim|
+F|49.28264|8.99913|Friedhof Helmhof|
+F|49.29156|8.87928|Friedhof Daisbach|
+F|49.29650|8.91720|Friedhof Waibstadt|
+F|49.29663|8.96854|Friedhof Neckarbischofsheim|
+F|49.29777|8.93581|Jüdischer Friedhof Waibstadt|
+M|49.20455|8.99987|Rewe|Mo-Sa 07:00-22:00
+M|49.20839|8.98697|Penny|Mo-Sa 07:30-21:00
+M|49.21730|8.91848|Bräunling EDEKA Markt|
+M|49.24098|8.90583|Lidl|Mo-Sa 08:00-20:00; Su off
+M|49.24125|8.90803|EDEKA Dittrich|Mo-Sa 08:00-21:00
+M|49.24348|8.88161|Shell|
+M|49.24660|8.88157|Serpa Markt|Mo-Sa 08:00-20:00
+M|49.24669|8.87816|REWE|Mo-Sa 07:00-24:00; Su off
+M|49.24674|8.88042|Mix Markt|Mo-Sa 09:00-20:00
+M|49.24714|8.87685|Lidl|Mo-Sa 08:00-21:00
+M|49.24805|8.88180|Kaufland|Mo-Sa 07:00-22:00, PH off
+M|49.24916|8.87809||Mo-Sa 06:30-19:00, Su 09:00-19:00
+M|49.25073|8.87546|Baban Markt|
+M|49.25110|8.86786|Shell|Mo-Su 05:00-23:00
+M|49.25174|8.87168|REWE Rüttinger|Mo-Sa 07:00-22:00
+M|49.25180|8.86880|Aldi Süd|Mo-Sa 08:00-20:00; Su off
+M|49.25197|8.87889|Bagdad Markt|
+M|49.25199|8.86800|Cool Discounter - Hügelländer|Mo-Fr 09:00-18:00; Sa 09:00-16:00
+M|49.25352|8.87746|TNGolden|
+M|49.27149|8.84071|Nahkauf|Mo-Sa 07:00-21:00
+M|49.29272|8.87642||
+M|49.29491|8.96534|Netto Marken-Discount|Mo-Sa 07:00-21:00;Su,PH off
+M|49.29532|8.96470|Naturkost- und Weltladen Löwenzahn|Mo,Tu,Th,Fr 08:00-13:00,15:00-18:00; We,Sa 09:00-13:00; Su,PH off
+M|49.29797|8.82144|Yobsti|06:00-22:00
+T|49.22151|8.97135||
+T|49.22239|8.97557||
+T|49.24089|8.87835||24/7
+T|49.24158|8.88206||
+T|49.24168|8.90633||
+T|49.24207|8.87962||
+T|49.24352|8.88134||06:00-22:00
+T|49.24416|8.88760|Messe - Halle 6|
+T|49.24459|8.88800|Messe - Halle 6|
+T|49.25092|8.87882||Tu-We 10:00-17:00; Th 14:00-19:00; Fr 10:00-17:00; Sa 09:00-13:00; PH off
+T|49.25145|8.88240||
+T|49.25152|8.87815||24/7
+T|49.25254|8.87877||
+T|49.25296|8.87689||Mo-Fr 10:00-17:00; Sa 10:00-13:00
+T|49.25390|8.87956||Mo-Tu 08:00-16:00; Th 08:00-16:00; Fr 08:00-12:00
+T|49.27267|8.84749||
+W|49.25190|8.88084||
+W|49.28146|8.83911||
+W|49.29748|8.92032||
+W|49.29784|8.93400||

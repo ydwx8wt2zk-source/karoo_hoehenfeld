@@ -1,0 +1,34 @@
+B|50.51769|9.81680|Markus Vogel|Mo-Tu 06:00-12:00; We-Fr 06:00-12:00, 14:30-18:00; Sa 06:00-13:00; Su 07:00-10:00
+B|50.57230|9.83661|Vogel|
+B|50.57341|9.99732|Bäckerei Happ|Mo-Sa 07:00-22:00; Su 07:00-12:00
+B|50.57394|9.99808|Pappert|Mo-Sa 07:00-19:00
+B|50.58594|9.83654|Papperts|Mo-Fr 06:00-18:00; Sa 06:00-14:00; Su 07:00-17:00
+B|50.59181|9.83625|Pappert|Mo-Sa 08:00-20:00
+C|50.52831|9.88754|Jausenhof Eselsbrunn|Sa-Su 14:00-18:00
+C|50.55220|9.87643|Kunststation Kleinsassen|Apr 01-Oct 31 Tu-Su,PH 13:00-18:00; Nov 01-Mar 31 Th-Su,PH 13:00-17:00
+C|50.55945|9.91046|Milseburgbahnhof|We-Su 13:00-16:00
+C|50.57660|9.99865|Manu's Eckcafe|Th-We 09:00-18:00
+C|50.58736|9.83737|Eiscafe Anna|Mo,Th-Fr,Su 12:00-20:30, We,Sa 14:00-20:30;Tu off
+C|50.59505|9.81517|Bauernhof-Café Böhm|
+F|50.50748|9.91441|Friedhof Abtsroda|
+F|50.52162|9.96804|Friedhof Reulbach|
+F|50.52279|9.82888|Friedhof Friesenausen|
+F|50.52923|9.93309|Friedhof Dietges|
+F|50.53308|9.95456|Friedhof Brand|
+F|50.53913|9.85905|Friedhof Wolferts|
+F|50.54119|9.99065|Friedhof Wickers|
+F|50.55306|9.87545|Friedhof Kleinsassen|
+F|50.56588|9.94885|Friedhof Liebhards|
+F|50.57361|9.95636|Friedhof Eckweisbach|
+F|50.57665|9.83914|Friedhof Langenbieber|
+F|50.58174|9.88047|Friedhof Elters|
+F|50.58200|9.80706|Friedhof Niederbieber|
+F|50.58982|9.83553||
+F|50.59361|9.90477|Friedhof Langenberg|
+M|50.57263|9.99775|Lidl|Mo-Sa 07:00-20:00; Su,PH off
+M|50.57353|9.99713|REWE Oliver Jahn|Mo-Sa 07:00-21:00
+M|50.57399|9.99844|EDEKA|Mo-Fr 08:00-19:00, Sa 08:00-18:00
+M|50.59178|9.83606|Edeka Fleck|Mo-Sa 08:00-20:00
+T|50.54610|9.88087||
+W|50.50271|9.93393||
+W|50.57332|9.95627||

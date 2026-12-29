@@ -1,0 +1,44 @@
+B|50.12822|5.34261|Pierrard C. l'artisan boulanger|Mo,Th,Fr 07:00-12:00,13:00-18:00; Sa 07:00-18:00; Su,PH 07:00-16:00; Tu,We off
+B|50.15739|5.22296|Hennau|
+B|50.15871|5.22322|Lefevre|
+B|50.16255|5.26565|Boulangerie Pihart-Pierlot|Tu-Sa 07:30-12:30, 14:00-18:00; Su 07:30-14:00; Mo off
+B|50.17014|5.28067|Boulangerie Delhaye|
+C|50.16011|5.26734|La Brocanterie tiers-lieu|Fr 10:00-02:00
+F|50.10574|5.20360|Cimetière de Belvaux|
+F|50.11210|5.28421||
+F|50.11228|5.31243|Cimetière de Masbourg|
+F|50.11726|5.24273||
+F|50.13175|5.33760|Cimetière de Nassogne|
+F|50.13225|5.27795|Cimetière de Forrières|
+F|50.14037|5.31254|Cimetière d'Ambly|
+F|50.15658|5.38189||
+F|50.15665|5.25652|Cimetière de Jemelle|
+F|50.16894|5.21030|Cimetière de Rochefort|
+F|50.17194|5.29136|Ancien cimetière de On|
+F|50.17214|5.29214|Nouveau cimetière de On|
+F|50.17635|5.21994||
+F|50.18165|5.30465||
+F|50.18293|5.38171||
+M|50.12873|5.34245|Graines de quartier|Tu 12:00-18:00; We 09:00-14:00; Th 12:00-18:30; Fr 09:00-18:00; Sa 09:00-14:00
+M|50.13130|5.34078|Spar|Tu-Sa 08:30-19:00; Su 08:00-12:00; Mo 12:00-19:00
+M|50.13368|5.27971|Au P'tit Fenesse|
+M|50.15741|5.22168|Au Panier Bio|
+M|50.15789|5.24209|Delhaize|
+M|50.16082|5.21826|SPAR|
+M|50.16101|5.22328|Vrac et Vous - Epicerie éco-responsable|Mo,We,Fr 09:00-18:30, Sa 09:00-17:00; PH
+M|50.16259|5.26557|Night Shop|
+M|50.16424|5.21929|RELAIS Coopérative|week 01 Tu-Sa 10:00-18:00; week 01 Fr 10:00-19:00
+M|50.16425|5.21364|ALDI|Mo-Sa 08:30-19:00
+M|50.16508|5.21122|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.16663|5.27234|Carrefour Market|
+M|50.16712|5.21081|Lidl|
+M|50.18464|5.31181|Champ de la berge|Fr 15:00-19:00; Sa 09:00-13:00
+T|50.11498|5.20036||
+T|50.11765|5.20185||
+T|50.16430|5.21953||week 01 Tu-Sa 10:00-18:00; week 01 Fr 10:00-19:00
+T|50.18041|5.32193||
+W|50.11204|5.28383|Robinet du cimetière de Lesterny|
+W|50.11230|5.31267|Robinet du cimetière de Masboug|
+W|50.13190|5.33720|Robinet du cimetière de Nassogne|
+W|50.13216|5.27750|Robinet du cimetière de Forrières|
+W|50.19986|5.32119||

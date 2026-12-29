@@ -1,0 +1,43 @@
+B|52.83352|7.14512||
+B|52.83496|7.10127|Hoyng Stadtbäckerei|
+B|52.84047|7.10091|Bäckerei Uhlen|
+B|52.84118|7.10143|Bäckerei Hoyng & Büter|
+B|52.86773|7.17952|Bäckerei Uhlen|
+B|52.87399|7.06411|Kim's Bakkerij|Mo-We 08:30-18:00; Th 08:30-20:00; Sa 08:30-18:00
+B|52.87568|7.04972|Bos|
+C|52.80297|7.16274||
+C|52.80813|7.01565|De Woonboot, Nelis en Leentje|
+C|52.81081|7.04623|Old Pub|
+C|52.87138|7.00133|MiniCamping Drentse Monden (kleine kaart)|
+C|52.88015|7.05326|Rustpunt Cosis, Theehuis Het Viaduct|
+C|52.88015|7.05326|theehuis Het Viaduct|
+C|52.89195|7.09935|Rustpunt Roelage|
+C|52.89428|7.04541|Rustpunt Achterdiep|
+F|52.81349|7.03804||
+F|52.81688|7.13616|Friedhof Altenberge|
+F|52.81702|7.05991||
+F|52.82995|7.14150|Friedhof Erika|
+F|52.83196|7.04480|Oude Joodse Begraafplaats|
+F|52.83849|7.09949|Friedhof Rütenbrock|
+F|52.84073|7.04807||
+F|52.86504|7.17685|Friedhof Niederlangen-Siedlung|
+F|52.87178|7.07701|Joodse Begraafplaats|
+F|52.87504|7.05654||
+F|52.87650|7.08135|Poortweg|
+F|52.87670|7.05678||
+M|52.81170|7.04343|Nettorama|Mo-Sa 08:00-21:00; Su 10:00-18:00
+M|52.81287|7.04814|ALDI|
+M|52.83364|7.14506|Edeka|
+M|52.83489|7.10118|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.83818|7.10143|Max Büter|
+M|52.84221|7.10749|Freie Tankstelle|Mo-Fr 07:30-19:00; Sa 07:30-18:00; Su 09:30-18:00
+M|52.85073|7.08302||
+M|52.86779|7.17985|Nah und gut Uhlen|
+M|52.87431|7.06267|PLUS|Mo-Sa 07:00-20:00
+M|52.87435|7.05790|ALDI|Mo,Tu,We,Th,Fr,Sa 08:00-20:00; Su 12:00-17:00
+M|52.87458|7.05953|Lidl|Mo-Sa 08:00-20:00; Su 12:00-18:00
+M|52.87489|7.05952|Jumbo|Mo-Sa 08:00-20:00; Su 10:00-18:00
+M|52.88967|7.04403|OK Shop|Mo-Fr 06:30-20:00; Sa 08:00-20:00; Su 09:00-20:00
+T|52.83871|7.09961||Mo-Su 08:00-19:30
+T|52.85770|7.12279||
+T|52.87569|7.05908||

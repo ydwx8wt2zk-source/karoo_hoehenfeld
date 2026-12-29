@@ -1,0 +1,109 @@
+B|52.31142|9.35671|Bäckerei Hünerberg|
+B|52.31180|9.35593|19hundert - café novecento|
+B|52.31490|9.35463|Karlchen's Backstube|Mo-Fr 06:00-18:00; Sa 06:00-14:00; Su 08:00-11:00
+B|52.31776|9.35882|Holzofenbäckerei Otto|Tu-Fr 05:00-18:00; Sa 06:00-13:00
+B|52.32340|9.20224|Bäckerei Bertermann|Mo-Sa 09:00-18:00 off
+B|52.32367|9.20493|Bäckerei Bertermann|Mo-Fr 07:00-18:00; Sa 07:00-16:00; Su 12:00-18:00
+B|52.32732|9.21559|Café do Brasil|
+B|52.32982|9.21753|Karlchen's Backstube|Mo-Sa 07:00-19:00
+B|52.33055|9.23334|Bäckerei Otto|Mo-Fr 08:00-18:00; Sa 08:00-17:00
+B|52.33833|9.38740|Bäckerei Frenzel|Mo-Fr 06:00-18:00; Sa 06:00-13:00
+B|52.34321|9.31276|Beckedorfer Backstube|Mo-Fr 05:00-18:00; Sa 05:00-13:00
+B|52.35727|9.28425|Bäckerei Pesalla|Mo-Fr 06:30-18:00; Sa 06:30-12:00; Su 08:00-11:00
+B|52.35959|9.28456|Bäckerei Bertermann|Mo-Fr 07:00-18:00; Sa 07:00-17:00; Su 08:00-11:00
+B|52.37401|9.38440|Bäcker Hanisch|Mo-Fr 06:00-18:00; Sa 07:00-16:00; Su 07:30-10:30
+B|52.37771|9.38820|Bäckerei Frenzel|Mo-Fr 06:00-18:00; Sa 06:00-13:00
+B|52.39353|9.26805|Bäckerei Bertermann|Mo-Fr 06:30-18:00, Sa 06:30-13:00, Su 08:00-11:00
+B|52.39578|9.26467|Bäckerei Brösche|
+C|52.30099|9.32142|Cafe Anno 1869|
+C|52.31166|9.35374|Eiscafé Dolomiti - Gelateria Resera|
+C|52.32171|9.20513|Eiscafe Venezia|
+C|52.32270|9.20559|Die Milchbar|
+C|52.32332|9.20477|Georgi's|Mo-Fr 08:00-17:00; Sa 08:00-14:00
+C|52.32361|9.20364|La Casa del Caffè Amalfi|Mo-Sa 09:00-18:00+; Su 10:00-18:00+
+C|52.32455|9.20423|Gelateria Capri|"variiert nach Wetterbedingugen"
+C|52.32548|9.20434|Samy‘s Breakfast|Sa,Su 09:00-15:00; Tu-Fr 08:00-14:00
+C|52.32877|9.37933|Café Ma Mère|
+C|52.32929|9.26941|Gutsküche Rittergut Remeringhausen|Su, PH 11:00-18:00 // "Veranstaltungen nach Absrache"
+C|52.33197|9.21796|Bistro Al Pari|
+C|52.33420|9.37536|Gelaterie Dolce Siccorio|
+C|52.33522|9.37711|Café Hünerberg|Mo-Sa 07:00-18:00; Su 08:30-17:30
+C|52.33581|9.37749|Esscobar|
+C|52.33593|9.37881|Eiscafé Casagrande|Tu-Su,PH 10:00-18:00
+C|52.33619|9.37298|Konditorei Frenkel|Fr-Sa 09:00-17:00; Su 10:00-17:00
+C|52.33662|9.37654|Andria|Tu-Su 10:00-20:00
+C|52.33678|9.38009|Eiscafe Bontempo|
+C|52.33707|9.37338|Eis Café Gallo|
+C|52.33786|9.37517|Lieblingsplatz|We-Su 09:30-17:00; PH off
+C|52.35618|9.28526|Classico|
+C|52.35719|9.28426|Gelateria Positano|Mo-Fr 10:00-20:00; Sa,Su 10:30-20:00
+C|52.35905|9.28441|Hof-Café „Zum Pferdestall“|Th-Su 09:00-18:00
+C|52.37963|9.38971|Damascus Garden|Mo-Sa 09:00-22:00; Su 09:00-21:00; PH off
+C|52.39627|9.34128|Kaffeestube Idensen|Tu,We 14:00-18:00; Sa,Su 13:00-18:00
+C|52.39633|9.26523|Da' Rosa|Tu-Su 11:00-18:00
+F|52.30607|9.32124||
+F|52.30734|9.31076||
+F|52.31401|9.35117||
+F|52.31460|9.34882|Jüdischer Friedhof Rodenberg|
+F|52.31813|9.22075|Friedhof Kleine Eichen|
+F|52.32256|9.21368|Friedhof russischer und polnischer Zwangsarbeiter|
+F|52.32291|9.21203|St. Martini Friedhof|
+F|52.32421|9.20118|Friedhof vor dem Westerntore|
+F|52.32867|9.28074||
+F|52.33547|9.38757||
+F|52.33587|9.38724||
+F|52.34053|9.36039||
+F|52.34143|9.23741|Friedhof Probsthagen|
+F|52.34260|9.31924|Friedhof Beckedorf|
+F|52.35292|9.39018|Friedhof Kreuzriehe|
+F|52.35416|9.21225|Friedhof Lauenhagen|
+F|52.35723|9.35226||
+F|52.35815|9.25481||
+F|52.36212|9.28661|Friedhof Lindhorst|
+F|52.37170|9.31174||
+F|52.37281|9.38905|Friedhof Haste|
+F|52.37289|9.38998|Friedhof Haste|
+F|52.37338|9.36801||
+F|52.37758|9.34487||
+F|52.38969|9.27187|Jüdischer Friedhof Sachsenhagen|
+F|52.39651|9.26352||
+F|52.39795|9.35573|Friedhof Idensen|
+F|52.39913|9.29187|Friedhof Auhagen|
+M|52.31177|9.35560|WEZ Rodenberg|Mo-Sa 07:00-20:00
+M|52.31462|9.35401|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|52.32375|9.20599|nah & gut Böhne|Mo-Sa 07:30-21:00
+M|52.32470|9.20466|Akmar|Mo-Fr 08:00-18:30; Sa 08:00-17:00
+M|52.32531|9.20616|Naturkost Stadthagen|PH off; Mo 09:00-13:00,14:00-18:00; Tu-Fr 09:00-18:00; Sa 09:00-13:00
+M|52.32630|9.20523|DAMASKO|
+M|52.32952|9.37026|Naturkost Gänseblümchen|Mo-Fr 08:30-18:30; Sa 08:30-14:00; Su,PH off
+M|52.32969|9.21699|Kaufland|Mo-Sa 07:00-22:00
+M|52.33010|9.36963|WEZ Verbrauchermarkt|Mo-Sa 07:00-21:00
+M|52.33656|9.37918|PENNY|Mo-Sa 07:00-21:00
+M|52.33691|9.37702|REWE|Mo-Sa 07:00-22:00; Su 10:00-17:00
+M|52.34307|9.38375|Lidl|Mo-Sa 07:00-20:00
+M|52.35366|9.28969|Aldi Nord|Mo-Sa 07:00-20:00
+M|52.35386|9.29087|Edeka|Mo-Sa 08:00-21:00
+M|52.35725|9.20761|Lütjer Dörpladen|Mo-Th 06:30-13:00, Fr 06:30-17:00, Sa 06:30-12:00; PH off
+M|52.35780|9.27168|Brunkhorst|
+M|52.35799|9.28445|Lindhorster Orient Markt|
+M|52.35968|9.28422||Mo-Fr 07:00-20:00; Sa 07:00-18:00
+M|52.36869|9.37294|Hofladen mit Herz|Mo,We,Th,Fr 09:00-13:00,15:00-18:00; Sa 09:00-13:00; PH off
+M|52.37413|9.38453|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.38222|9.39328|nah & gut Böhne|Mo-Sa 07:00-21:00
+M|52.39342|9.26777|Penny|Mo-Sa 08:00-21:00
+T|52.32392|9.20608||
+T|52.32488|9.20283||
+T|52.32922|9.26953||
+T|52.33136|9.38875||
+T|52.33310|9.37879||
+T|52.33447|9.37733||
+T|52.33471|9.38784||
+T|52.33523|9.37605||
+T|52.33557|9.37557||Mo-Fr 09:00-18:00; Sa,Su 12:00-18:00
+T|52.33643|9.38163||
+T|52.34320|9.37556||
+T|52.34343|9.31844||
+T|52.38296|9.39405||Mo-Fr 05:00-21:00; Sa,Su 06:00-21:00
+T|52.39514|9.26370||
+W|52.33530|9.37655|Heilwasser Trinkquelle (Schwefelquelle)|Nov-Apr: Mo-Tu 09:00-18:00, Tu 09:00-14:00, Th-Fr 09:00-18:00; May-Oct: Mo-Tu 09:00-18:00, Tu 09:00-14:00, Th-Fr 09:00-18:00, Sa-Su 14:00-18:00
+W|52.33533|9.37671||

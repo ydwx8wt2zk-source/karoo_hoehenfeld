@@ -1,0 +1,115 @@
+B|50.43705|7.67119|Bäckerei Comak|Mo-Fr 05:00-19:00; Sa 06:00-14:00; Su 07:00-11:00
+B|50.44236|7.66255|Geisen|Mo-Fr 06:00-19:00; Sa 06:00-18:00; Su 07:30-12:00
+B|50.45635|7.79118|Nink's Backstube|Mo-Fr 06:00-18:00; Sa 06:00-12:00; Su 07:30-10:30
+B|50.45659|7.72101|Meurer|Mo-Sa 05:30-13:00; PH off
+B|50.46410|7.72491|Bäckerei Cafe Grund|
+B|50.46600|7.62556|Nauorts Mitte|
+B|50.46669|7.72942|Michael Thier Konditorei & Bäckerei|
+B|50.47092|7.73605||
+B|50.47187|7.79474|Die Mühlenbäcker|Mo-Fr 06:00-18:00; Sa 07:00-18:00; Su 07:00-17:00
+B|50.47292|7.79991||
+B|50.47631|7.78972|Nink's Backstube|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-11:00
+B|50.47778|7.78889|Die Lohner's|
+B|50.48416|7.77959|Nink's Backstube|Mo-Sa 06:00-18:00
+B|50.48845|7.75302|Bäckereifiliale Grund|
+B|50.49304|7.76009|Selbachs|
+B|50.49306|7.76014|Selbach|
+B|50.49382|7.75792|Selbach|
+C|50.40037|7.61565|Cafe Steinebach|
+C|50.40081|7.60948|Bäckerei Geisen|Mo-Fr 06:00-18:30; Sa 06:00-18:00; Su 07:30-11:00
+C|50.41678|7.77270|Café b-05|Apr-Oct: Fr 17:00+; Apr-Oct: Sa 14:00+; Apr-Oct: Su 11:00+
+C|50.43282|7.67186|La Ceramica|10:00-22:00; Tu off
+C|50.43322|7.67144|kulinaricaplus|Tu-Sa 11:00-17:30; Su 14:00-18:00
+C|50.43394|7.66854|Meurer's Stadtcafé|We 06:30-17:00; Sa 06:30-13:00; Su,PH 08:00-17:00; Dec 25-Dec 26,Jan 01 off
+C|50.43873|7.64700|Coffee Fellows|
+C|50.43911|7.65570|Café Libre|
+C|50.43944|7.65651|Weiler Fleischerei Bistro|Tu-Fr 09:00-17:00; Sa 09:00-12:00; Su-Mo off; PH off; 24/7 off "Bis auf Weiteres geschlossen"
+C|50.44288|7.65647|Museumscafé Creativ|Tu-Sa 10:00-17:00; Su,PH 10:00-17:30
+C|50.45657|7.78448|Konditorei Café Görg|Tu-Sa 07:00-18:00; Su 11:00-18:00
+C|50.46477|7.72638|Eiscafé Da Marco|Mo-Su 08:00-20:00
+C|50.46535|7.72718|Back- und Caféhaus Meurer|Nov-Feb: Mo-Fr 06:30-18:00; Sa 06:30-17:00; Su,PH 08:00-17:00; Mar-Oct: Mo-Fr 06:30-18:30; Sa 06:30-18:00; Su,PH 08:00-18:00; Dec 25-26,Jan 01 off
+C|50.47015|7.79253|Italienisches Eis-Café Dolce Vita|
+C|50.47199|7.79450|eGeLoSIa|Apr-Oct: Mo-We 10:00-19:00; Apr-Oct: Th 11:00-18:00; Apr-Oct: Fr-Sa 10:00-19:00; Apr-Oct: Su 11:00-19:00
+C|50.47227|7.79679|Italienisches Eis-Café Vincenzo|
+F|50.40185|7.69722|Friedhof Hillscheid|
+F|50.40205|7.69636||
+F|50.40271|7.60863||
+F|50.40326|7.61305||
+F|50.40357|7.60863||
+F|50.40388|7.61105||
+F|50.40765|7.62459||
+F|50.40857|7.60837||
+F|50.42363|7.79833|Friedhof Horressen|
+F|50.42750|7.66446|Südfriedhof Höhr-Grenzhausen|
+F|50.43482|7.65562|Westfriedhof Höhr-Grenzhausen|
+F|50.43899|7.78972|Friedhof Elgendorf|
+F|50.44746|7.64984|Jüdischer Friedhof (Grenzhausen)|
+F|50.45178|7.65680|Friedhof Grenzau|
+F|50.45330|7.79080|Friedhof Dernbach|
+F|50.45341|7.71425|Friedhof Baumbach|
+F|50.45443|7.79127|Schwesternfriedhof|
+F|50.45763|7.67655|Friedhof Kammerforst|
+F|50.45810|7.68372|Friedhof Hilgert|
+F|50.46369|7.66297|Friedhof Alsbach|
+F|50.46614|7.61848|Neuer Friedhof|
+F|50.46736|7.79627|Friedhof Wirges|
+F|50.46760|7.62036|Alter Friedhof|
+F|50.46903|7.70964|Friedhof Hundsdorf|
+F|50.47106|7.72444|Friedhof Ransbach|
+F|50.47150|7.76392|Friedhof Ebernhahn|
+F|50.47313|7.79664||
+F|50.47616|7.65516|Friedhof Sessenbach-Wirscheid|
+F|50.47971|7.78071|Friedhof Siershahn|
+F|50.49609|7.75980|Friedhof Mogendorf|
+F|50.49676|7.69129|Friedhof Breitenau / Wittgert|
+M|50.40079|7.60888|Lidl|Mo-Sa 07:00-21:00
+M|50.40966|7.69455|CAP-Markt|Mo-Fr 08:00-20:00; Sa 08:00-18:00
+M|50.43112|7.66815|Farbenhaus Meurer|
+M|50.43245|7.66920|P.A.u.L.e.V. OASE|
+M|50.43278|7.67308|Kinderkleiderlädchen|Mo-Fr 09:00-12:00, Tu,Th 15:00-18:00
+M|50.43786|7.67033|REWE|Mo-Sa 07:00-22:00
+M|50.43891|7.65675|Kornecke Naturkostladen|Mo-Fr 09:00-13:00,15:00-18:00; Sa 09:00-13:00
+M|50.43944|7.66848|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|50.44163|7.66620|REWE To Go|
+M|50.44287|7.65663|Shop Keramikmuseum|
+M|50.44317|7.66265|Lidl|
+M|50.44343|7.66075|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|50.46009|7.72448|Lidl|Mo-Sa 07:00-21:00; PH off
+M|50.46334|7.72463|Penny|Mo-Sa 07:00-21:00
+M|50.46421|7.72498|EDEKA Fellenzer|Mo-Sa 07:00-21:00
+M|50.46422|7.72436|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|50.46473|7.72455|Al-Tat-Koc|Mo-Sa 08:30-19:00
+M|50.46521|7.62773|nah und gut|Mo-Fr 08:00-18:00; Sa 07:30-12:00
+M|50.46544|7.72682|Asia Shop Manila|
+M|50.46565|7.72375|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|50.46600|7.72609|REWE|
+M|50.46845|7.72848|Ay-Tat|
+M|50.46964|7.79752|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.47215|7.79431|PENNY|Mo-Sa 07:00-21:45
+M|50.47232|7.78928|REWE|Mo-Sa 08:00-22:00
+M|50.47240|7.79626|W&J Mini-Markt|
+M|50.47451|7.79923|Metternich Lebensmittel|
+M|50.47569|7.78851|REWE To Go|
+M|50.47630|7.78953|Jazzera|Mo-Sa 09:00-20:00
+M|50.47636|7.79006|Norma|Mo-Sa 08:00-20:00
+M|50.47723|7.78772|Aldi Süd|Mo-Sa 07:30-20:00; PH off
+M|50.47783|7.78881|Lidl|Mo-Sa 08:00-20:00
+M|50.48030|7.74604|Supermercator Italiano Fratelli Esposito|
+M|50.48410|7.77954|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|50.49185|7.75985|AHGS|
+M|50.49311|7.76010|Ihre Kette|
+M|50.49493|7.76189|Töpferei Markus Höwer|
+T|50.40216|7.62709||
+T|50.41601|7.68929||
+T|50.41681|7.77417||
+T|50.42550|7.78512||
+T|50.43868|7.64701||
+T|50.45204|7.77640||
+T|50.46852|7.79648||
+T|50.48948|7.75368||
+W|50.40244|7.61308||
+W|50.44837|7.79242|Heilborn|
+W|50.46330|7.65997||
+W|50.46607|7.70287||
+W|50.47299|7.61283||
+W|50.47610|7.65533||

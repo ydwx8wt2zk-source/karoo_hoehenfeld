@@ -1,0 +1,135 @@
+B|50.90940|10.90777|Bäckerei Helbing|Mo-Fr 07:00-20:00; Sa 07:00-18:00
+B|50.92045|10.93620|Bäckerei & Konditorei Meyer|Mo-Fr 06:00-18:00; Sa 06:00-11:30; Su,PH off
+B|50.97145|10.96634|Bäckerei Triebel|Mo-Sa 06:00-20:00
+B|50.97229|10.97430|Landbäckerei Thieme|Mo-Fr 07:00-18:00; Sa 07:00-11:30; Su,PH off
+B|50.97506|10.96093|Backshop Flughafen|
+B|50.98788|10.93113|Bäckerei Thor|Tu-Fr 06:00-18:00; Sa 06:00-11:00
+B|50.99397|10.98366|Landbäckerei Thieme|Mo-Fr 06:00-18:00; Sa 06:00-12:00; Su 07:00-10:00
+C|50.90057|10.87939|Crazy Cup Eiskonzept|Fr-Su 12:00-19:00
+C|50.90058|10.96130|Park Café Molsdorf|Mo-Tu off; We-Su 10:00-17:00
+C|50.91234|10.91333|Kulturcafe Zwölf|Th-Su 11:00-18:00
+C|50.92585|10.83253|Scheune|
+C|50.96499|10.99951|Eismanufaktur Konfetti|Tu-Su 11:00-18:00
+C|50.99540|10.98753|Café Christopherus|
+F|50.90054|10.88734|Friedhof Apfelstädt|
+F|50.90099|10.91567|Friedhof Kornhochheim|
+F|50.90812|10.91728|Friedhof Neudietendorf|
+F|50.91063|10.95833|Friedhof Molsdorf|
+F|50.91153|10.91044|Herrnhuter Gottesacker|
+F|50.91940|10.80337||
+F|50.92082|10.93509||
+F|50.92088|10.93415|Friedhof Ingersleben|
+F|50.92391|10.86104|Friedhof Großrettbach|
+F|50.92402|10.83499|Friedhof Cobstädt|
+F|50.92664|10.99135|Friedhof Möbisburg|
+F|50.92689|10.99274||
+F|50.92834|10.98159|historischer Friedhof Stedten|
+F|50.93376|10.88507|Friedhof Kleinrettbach|
+F|50.93514|10.98995|Friedhof Bischleben|
+F|50.93653|10.83679||
+F|50.95107|10.88259||
+F|50.95540|10.99360|Friedhof Hochheim|
+F|50.95608|10.91260|Friedhof Frienstedt|
+F|50.95714|10.97278|Friedhof Schmira|
+F|50.96443|10.84344||
+F|50.96696|10.98400|Grabfeld 54 Baumgräber|
+F|50.96767|10.98328|Grabfeld 49|
+F|50.96788|10.99076|Gräber für Muslime|
+F|50.96792|10.98429|Grabfeld 50|
+F|50.96821|10.98395|Grabfeld 43|
+F|50.96822|10.98528|Ehrenhain III (Memento)|
+F|50.96833|10.99057|Urnengräber 28|
+F|50.96838|10.98831|Grabfeld 30|
+F|50.96852|10.98275|Grabfeld 48|
+F|50.96862|10.98490|Grabfeld 36|
+F|50.96864|10.99530|Grabfeld 15|
+F|50.96865|10.99369|Grabfeld 16|
+F|50.96866|10.88572|Friedhof Ermstedt|
+F|50.96873|10.98755|Kindergräber|
+F|50.96874|10.98360|Grabfeld 42|
+F|50.96891|10.98240|Grabfeld 47|
+F|50.96897|10.99662|Urnengräber 14|
+F|50.96900|10.98664|Urnengräber 29|
+F|50.96902|10.98978|Urnengräber 27|
+F|50.96908|10.98459|Grabfeld 35|
+F|50.96917|10.98321|Grabfeld 41|
+F|50.96919|10.99169|Grabfeld 17|
+F|50.96926|10.99530|Urnengraber 15|
+F|50.96927|10.98631|Urnengemeinschaftsgrab|
+F|50.96928|10.98207|Urnengräber 46|
+F|50.96935|10.98813|26|
+F|50.96935|10.99356|Grabfeld 11|
+F|50.96942|10.98812|Hauptfriedhof Erfurt|
+F|50.96951|10.98423|Grabfeld 34|
+F|50.96952|10.91131|Friedhof Gottstedt|
+F|50.96953|10.98289|Grabfeld 40|
+F|50.96958|10.98951|Ehrenhain Verfolgter des Naziregimes|
+F|50.96959|10.99647|Grabfeld 14|
+F|50.96974|10.99437|Grabfeld 10|
+F|50.96977|10.98587|Grabfeld 24|
+F|50.96988|10.98390|Grabfeld 33|
+F|50.96988|10.99502|Grabfeld 9|
+F|50.96991|10.98885|Urnengemeinschaftsanlage 25|
+F|50.96996|10.98252|Urnengräber 39|
+F|50.96997|10.98146|Urnengräber 45|
+F|50.97001|10.99276|Urnengräber 7|
+F|50.97014|10.99033|Urnengräber 18|
+F|50.97020|10.82264||
+F|50.97020|10.99505|Grabfeld 8|
+F|50.97021|10.99131|Hamburger Block|
+F|50.97025|10.98731|Grabfeld 21|
+F|50.97027|10.99617|Grabfeld 13|
+F|50.97030|10.98352|Grabfeld 32|
+F|50.97031|10.99378|Grabfeld 6|
+F|50.97040|10.98856|Urnengräber 19|
+F|50.97047|10.98203|Urnengemeinschaftsgrab 38|
+F|50.97052|10.99227|Ehrenhain Opfer des Faschismus|
+F|50.97054|10.98522|Grabfeld 23|
+F|50.97056|10.99486|Grabfeld 5|
+F|50.97065|10.99094|Anonymes Kindergrabfeld|
+F|50.97073|10.99570|Grabfeld 12|
+F|50.97073|10.99575|Urnengräber|
+F|50.97076|10.98308|Urnengemeinschaftsgrab 31|
+F|50.97077|10.99348|Grabfeld 4|
+F|50.97080|10.98851|Grabfeld 19|
+F|50.97091|10.98660|Urnengräber|
+F|50.97094|10.98169|Urnengräber 37|
+F|50.97094|10.98469|Urnengräber 23|
+F|50.97113|10.99453|Grabfeld 3|
+F|50.97114|10.99457|Urnengräber|
+F|50.97128|10.98799|Grabfeld 20|
+F|50.97135|10.99297|Urnengräber|
+F|50.97137|10.99389|Grabfeld 2|
+F|50.97143|10.98919|Urnengemeinschaftsanlage|
+F|50.97148|10.98660|Urnengräber 22|
+F|50.97155|10.95368|Friedhof Bindersleben|
+F|50.97156|10.98774|Urnengräber 20|
+F|50.97159|10.99463|Urnengräber 1|
+F|50.97164|10.99145|Ehrenhain II|
+F|50.98755|10.93348|Friedhof Alach|
+F|50.98968|10.87097||
+F|50.99167|10.81869||
+F|50.99275|10.97852|Friedhof Marbach|
+F|50.99297|10.97921||
+F|50.99903|10.94778|Friedhof Salomonsborn|
+M|50.90919|10.90766|EDEKA|Mo-Fr 07:00-20:00; Sa 07:00-18:00
+M|50.91371|10.91428|Nahkauf|Mo-Sa 06:00-20:00
+M|50.92318|10.83539|Cobschter Brotkiste|Tu,Th 07:30-09:30, Tu 15:00-16:30, Sa 08:00-09:30; Mo,We,Fr off
+M|50.93791|10.98607|LaWaBi|Mo-Fr 07:00-19:00; Sa 07:00-13:00
+M|50.97135|10.96646|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.97457|10.95494|NORMA|Mo-Sa 08:00-20:00; Su,PH off
+M|50.99519|10.98745|Lädchen Marbach|Mo-Fr 07:30-18:00; Sa 07:30-13:00; Su,PH off
+T|50.90079|10.96095||
+T|50.91449|10.91161||Mo-Su 08:00-17:00
+T|50.93911|10.95381||
+T|50.93964|10.95562||
+T|50.95612|10.98410||24/7
+T|50.96031|10.99169||
+T|50.96558|10.99992||
+T|50.97114|10.99043||Mo-Su 07:00-20:00
+T|50.97213|10.97519||
+T|50.97218|10.99261||Mo-Su 07:00-20:00
+T|50.97529|10.96100||
+W|50.95301|10.97023||
+W|50.95309|10.97154||
+W|50.96602|10.84469||

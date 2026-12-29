@@ -1,0 +1,6 @@
+B|52.30242|11.59392|Bäckerei Düsedau|
+F|52.30106|11.41767|Jüdische Friedhof Haldensleben|
+F|52.30393|11.59490|Friedhof Lindhorst|
+F|52.30447|11.46457||
+F|52.37202|11.46418|Friedhof Born|
+W|52.31887|11.56999||

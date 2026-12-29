@@ -1,0 +1,77 @@
+B|51.32485|5.59196|Go Fresh Bakery|
+B|51.34472|5.45729|'t Broodhuysje|
+B|51.34815|5.55140|Godfried de Vocht De Echte Bakker|Mo-Fr 08:00-17:30; Sa 08:00-17:00
+B|51.35127|5.46179|Godfried de Vocht De Echte Bakker|Mo-Fr 08:00-17:30; Sa 08:00-17:00
+B|51.35202|5.55724|Bakkerij van Weert|Mo-Fr 07:30-17:30; Sa 07:00-16:00
+B|51.35312|5.45924|Bakkerij van Heeswijk|Mo-Fr 08:00-18:00; Sa 08:00-17:00; Su, PH off
+B|51.35606|5.43192|Bakkerij van Heeswijk|Mo-Fr 08:00-18:00; Sa 08:00-17:00; Su, PH off
+B|51.38163|5.58018|'t Bakkertje|Mo-Th 07:30-17:30; Fr 07:00-17:30; Sa 07:00-16:30; Su off
+B|51.38617|5.57670|Bakkerij Vedder, De Echte Bakker|
+B|51.38690|5.44578|De Bakkerij Waalre|
+B|51.39486|5.47554|Godfried de Vocht De Echte Bakker|Mo-Fr 08:00-17:30; Sa 08:00-17:00
+C|51.32243|5.59383|Café Bonjour|
+C|51.32705|5.42426|Watersport Cafe|
+C|51.32763|5.41954|Grand Café|
+C|51.33265|5.54180|De Hospes|
+C|51.33716|5.44183|stenen brug hoeve ijs|We-Mo 10:00-18:00
+C|51.34398|5.42693|Wilma's terras|
+C|51.34796|5.54199|Grand Cafe De Molenberg|Tu-Fr 12:00-00:00; Sa, Su 10:00-00:00
+C|51.34972|5.43484|De Dommelstroom|
+C|51.35015|5.45930|CafeCasa|Mo off, Tu-Fr 09:30-17:00, Sa 10:00-18:00, Su 11:00-18:00
+C|51.35292|5.45882|Dots|Mo,Su 12:00-18:00; Tu-Sa 09:00-18:00; Fr 09:00-22:00
+C|51.35584|5.43106|Cafetaria de Dommel|
+C|51.35598|5.44988|'t Pumpke|
+C|51.37688|5.57798|Bellissimo|Mo-Su 13:00-22:00
+C|51.38100|5.42340|De Volmolen|Tu-Sa 10:00-24:00, Sa 10:00-22:00
+C|51.39061|5.50510|Hut van Mie Pils|May-Sep We-Sa 10:00-21:30; May-Sep Su 10:00-22:15; Oct-Apr We-Th 10:00-18:00; Oct-Apr Fr-Sa 10:00-20:00; Oct-Apr Su 09:00-20:00
+C|51.39582|5.47648|Cafe Daan|
+C|51.39596|5.47670|IJssalon Fresco|
+F|51.30267|5.57463||
+F|51.31215|5.42540|Valkenswaard War Cemetery|
+F|51.33727|5.46674|Eikenhof|
+F|51.34865|5.45783||
+F|51.34956|5.43601|Parochiebegraafplaats Sint Martinus|
+F|51.34997|5.55085|Begraafplaats Leende|
+F|51.35388|5.45349|Oude Begraafplaats|
+F|51.36919|5.55671|Protestantse begraafplaats|
+F|51.36988|5.55951||
+F|51.37826|5.57600|Begraafplaats Heeze|
+F|51.38719|5.44228||
+F|51.38783|5.43829||
+F|51.39796|5.47061|Gemeentelijke Begraafplaats|
+M|51.32237|5.59382|Café Bonjour|
+M|51.32492|5.59203|SPAR express|24/7
+M|51.32778|5.41903|Daily Foodstore|Mo-Su 08:00-20:00
+M|51.33183|5.54147|Coop Sint Jan|Mo-Fr 08:30-18:00; Sa 08:30-16:00
+M|51.34053|5.46323|AVIA|Mo-Fr 06:30-21:00; Sa 08:00-21:00; Su 10:00-19:00
+M|51.34801|5.55127|PLUS Smetsers|Mo-Sa 08:00-20:00; Su 10:00-18:00
+M|51.34813|5.55046|ALDI|
+M|51.34855|5.44615|ALDI|
+M|51.35190|5.46878|Jumbo|
+M|51.35254|5.46267|Lidl|Mo-Sa 08:00-21:00; Su 09:00-18:00
+M|51.35255|5.45087|Nettorama|Sa-We 09:00-20:00; Th,Fr 09:00-21:00
+M|51.35320|5.45818|Albert Heijn|
+M|51.35601|5.43145|PLUS Korner|Mo-Sa 08:00-20:00; Su 10:00-18:00
+M|51.36047|5.44784|Jumbo|
+M|51.36438|5.46449|SPAR express|Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 08:00-21:00
+M|51.38167|5.58072|Albert Heijn|Mo-Fr 08:00-20:00; Sa 08:00-18:00
+M|51.38278|5.56760|PLUS|Mo-Sa 08:00-20:00; Su 09:00-19:00
+M|51.38694|5.44576|Albert Heijn|Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 08:00-20:00
+M|51.38701|5.44637|Lidl|Mo-Sa 08:00-20:00; Su 10:00-18:00
+M|51.38925|5.56989|Lukoil Shop|Mo-Fr 06:30-21:00; Sa 07:30-21:00 ; Su 08:30-21:00
+M|51.39548|5.47468|Albert Heijn|Mo-Sa 08:00-21:00; Su 10:00-20:00
+M|51.39987|5.46966|Jumbo|Mo-Sa 08:00-20:00; Su 10:00-20:00
+T|51.32231|5.59381|One Hundred Restrooms|24/7
+T|51.32737|5.41959||
+T|51.32763|5.41990||
+T|51.34821|5.52133||
+T|51.36879|5.47693||
+T|51.38081|5.42337||
+W|51.34820|5.52126||
+W|51.34953|5.45789||
+W|51.35106|5.51608||
+W|51.35654|5.43177||
+W|51.36908|5.47710||
+W|51.36991|5.47645||
+W|51.38640|5.44356||
+W|51.38837|5.53222||

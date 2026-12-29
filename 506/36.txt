@@ -1,0 +1,102 @@
+B|50.60387|7.33162|Scheffels Backstuben|
+B|50.61624|7.34336|Bäckerei & Konditorei Zum Brotkörbchen|Tu-Sa 05:00-12:00
+B|50.61805|7.20609|Die Lohner's|Mo-Sa 07:00-20:00; Su 08:00-11:00
+B|50.62709|7.22946|Die Lohner's|Mo-Fr 07:00-19:00; Sa 07:00-18:00; Su 08:00-11:00
+B|50.62995|7.22782|Bäckerei Welsch|Mo-Sa 07:00-21:00
+B|50.63134|7.22599|Kamps|
+B|50.63841|7.23319|Bäckerei Becker|Mo-Th 06:00-13:00; Fr 06:00-13:00, 14:30-18:00; Sa 06:00-12:00; Su 07:00-11:00
+B|50.64309|7.35274|Landbäckerei Oelpenich|
+B|50.64476|7.22692|Gilgen's|Mo-Fr 06:30-18:30; Sa 06:30-18:00; Su 08:00-18:00
+B|50.64564|7.22576|Bäckerei Welsch|
+B|50.64589|7.31070|Oelpenich|
+B|50.65425|7.21518|Gilgen's|Mo-Su 07:00-16:00
+B|50.65847|7.21173|Gilgen's|Mo-Fr 06:30-18:00; Sa 06:30-17:00; Su 08:00-17:00
+B|50.66259|7.29953|Cafe Wolf|We-Su 12:00-18:00
+B|50.67923|7.27100|StadtBROTBäcker|Mo-Sa 07:00-20:00; Su 08:00-12:00
+B|50.67995|7.26707|Gilgen's|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:00-17:00
+B|50.68036|7.26837|Backstube 1873|PH,Mo,Tu off; We-Fr 06:30-18:00; Sa 06:30-13:00; Su 08:00-15:00
+C|50.61604|7.20707|Cafe am Markt|
+C|50.61864|7.34039|Eiscafé Ciao Ciao|
+C|50.64280|7.35212|4 Winden|
+C|50.64337|7.21740|Eis Engel|Mo-Su 13:00-19:00
+C|50.64421|7.22813|Brunnencafe|Mo,Tu,Th,Fr 10:00-19:00; Su 14:00-20:00; Sa 10:00-18:00
+C|50.64461|7.22733|Eiscafé Belluno|Tu-Su 09:30-19:30
+C|50.64496|7.22720|Karlottas Kaffee & Lieblingskram|Tu-Fr 09:00-18:00; Sa, Su 10:00-18:00
+C|50.64529|7.22640|Bistro facettenreich|Mo-Fr 11:00-19:00
+C|50.64657|7.22485|Café Nottebrock|Mo-Su 10:00-18:00; We off
+C|50.64682|7.31317|Backmanufaktur Nelles|Mo-Fr 05:30-17:30; Sa 06:00-17:00; Su 08:00-17:00
+C|50.65674|7.21336|Eiscafé Alessandro|PH,Tu-Su 11:00-21:00
+C|50.65922|7.21297|Profittlich|Tu-Sa 07:00-18:00; Su 08:00-18:00
+C|50.66273|7.30242|Cafe Schlimbach|
+C|50.66435|7.21052|Drachenfels|"variiert nach Wetter und Saison"
+C|50.68059|7.26843|Eis und mehr|We-Mo 13:00-19:00
+C|50.69605|7.23268|Wild Child Familiencafé|
+C|50.69645|7.23063|Haus Schlesien - Rübezahlstube|Mo-Tu closed "Ruhetage (auch für Hausgäste)", Sa-Su,PH closed "", We-Fr 15:00-21:00 open "Kaffee/Kuchen"
+C|50.69658|7.23220|EisMehr|Mo-Su 13:00-18:00
+F|50.61424|7.20468|Friedhof Oberwinter|
+F|50.61464|7.24041|Waldfriedhof|
+F|50.61593|7.35263|Friedhof Im Langenfeld|
+F|50.61708|7.35042|Friedhof Vettelschoß|
+F|50.63206|7.22928|Neuer Friedhof|
+F|50.63999|7.24432|Jüdischer Friedhof|
+F|50.64095|7.22587|Alter Friedhof|
+F|50.64109|7.20908||
+F|50.64333|7.35498|Friedhof Windhagen|
+F|50.66200|7.29793||
+F|50.66224|7.30070||
+F|50.66380|7.21881|Waldfriedhof|
+F|50.67815|7.27872|Soldatenfriedhof|
+F|50.68226|7.26913|Friedhof Ittenbach|
+F|50.68586|7.34471|Friedhof Eudenbach|
+F|50.68988|7.39557|Friedhof Buchholz|
+F|50.68993|7.39464||
+F|50.69406|7.21453|Friedhof der Cellitinnen|
+F|50.69506|7.22815||
+F|50.69534|7.21447|Friedhof der Lohnpächter|
+F|50.69694|7.20088|Waldfriedhof|
+M|50.60325|7.33195|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|50.60391|7.33127|Rewe Florian Weller|Mo-Sa 07:00-22:00; Su off
+M|50.60720|7.32783|Penny Markt|
+M|50.61808|7.20591|EDEKA|Mo-Sa 08:00-20:00
+M|50.61883|7.23000|Unser Dorfladen|Mo-Fr 06:30-19:00; Sa 07:00-14:00
+M|50.62677|7.22800|Lidl|Mo-Sa 07:00-21:00; Su, PH off
+M|50.62791|7.20859|Little Hungary|Mo, We, Th, Fr 12:00-18:00; Sa 10:00-18:00
+M|50.62992|7.22813|Netto Marken-Discount|Mo-Sa 07:00-22:00; Su,PH off
+M|50.63171|7.22489|Aldi Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|50.63191|7.22586|HIT|Mo-Fr 08:00-19:00; Sa 08:00-16:00
+M|50.63915|7.23563|Ihr frischmarkt Adams|Mo-Fr 08:00-18:30; Sa 08:00-13:00; Su,PH off
+M|50.64287|7.22292|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|50.64312|7.35276|Edeka Nah und Gut Hecken|Mo-Fr 07:00-19:00; Sa 07:00-13:00; PH Su off
+M|50.64403|7.22870|Ali Baba|
+M|50.64438|7.22742|Kodi|Mo-Fr 09:00-19:00; Sa 09:00-16:00
+M|50.64550|7.31242|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.64613|7.31362|Norma|Mo-Sa 07:00-20:00;Su,PH off
+M|50.64655|7.31522|Lidl|Mo-Sa 07:00-21:00; PH,Su off
+M|50.65104|7.30214|Edeka Klein|Mo-Sa 08:00-20:00; Su,PH off
+M|50.66382|7.30027|Penny|Mo-Sa 07:00-22:00
+M|50.67917|7.27083|REWE|Mo-Sa 07:00-21:30
+M|50.67950|7.27031|Aldi Süd|Mo-Sa 08:00-20:00
+M|50.68693|7.39533|REWE Mockenhaupt|Mo-Sa 07:00-21:30
+T|50.60051|7.21471||
+T|50.61586|7.31273||
+T|50.63119|7.20716||
+T|50.64022|7.20393||
+T|50.64248|7.21426||
+T|50.64476|7.22916||
+T|50.64983|7.29910||
+T|50.65018|7.30133||
+T|50.65136|7.30024||
+T|50.66482|7.21047||
+T|50.67394|7.29621||
+T|50.67525|7.29635||
+T|50.67875|7.27852||
+T|50.68645|7.20683||
+T|50.69514|7.23238||
+T|50.69523|7.21239||
+W|50.61373|7.21000||
+W|50.64204|7.21460||
+W|50.64499|7.22669||
+W|50.64511|7.22644||
+W|50.65943|7.21296|Drachenfelsquelle|
+W|50.66089|7.34034||
+W|50.66160|7.34811||

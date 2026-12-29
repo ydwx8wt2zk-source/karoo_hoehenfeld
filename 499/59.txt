@@ -1,0 +1,35 @@
+B|49.92513|11.97091|Brunner Bäcker im Netto Neusorg|Mo-Sa 07:00-20:00
+B|49.93039|11.99794||
+B|49.97254|11.85775|Bäckerei Höss|Mo-Sa 07:00-12:30
+B|49.97904|11.91878|Walter König Bäckerei|
+B|49.98255|11.94350|Bäckerei Zemsch|
+B|49.99936|11.85183|Back- und Kaffeehaus Rappl|Tu-Fr 07:00-18:00; Sa 06:00-18:00; Su 07:30-18:00
+C|49.99937|11.85172|Back- und Kaffeehaus Rappl|
+F|49.90607|11.86101||
+F|49.93272|11.99964||
+F|49.93454|11.96427||
+F|49.95100|11.93665|Friedhof Ebnath|
+F|49.96056|11.91189||
+F|49.97751|11.92380|Friedhof Nagel|
+F|49.97835|11.85414||
+M|49.90580|11.86995|Bauer EDEKA|
+M|49.92504|11.97110|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|49.93045|11.99814|Edeka Philipp|
+M|49.93484|11.98432|REWE|Mo-Sa 07:00-20:00
+M|49.96424|11.90704|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|49.97679|11.86751|Naturkostladen an Hammer|
+M|49.97824|11.91992|Fritz Hilpert e. K.|
+M|49.98170|11.84867|Getränkemarkt Kastl|
+T|49.93061|11.99767||
+T|49.93081|11.99632||
+T|49.95130|11.80744||
+T|49.96350|11.84129||
+T|49.96917|11.84775||
+T|49.97986|11.92174||
+W|49.90915|11.93529||
+W|49.93010|11.99689||
+W|49.95121|11.87886|Zinnerbrunnen|
+W|49.95520|11.95945||
+W|49.96583|11.93525|Trinkbrunnen bei Wartehäuschen|
+W|49.98613|11.98920|Förster-Kraus-Brunnen|
+W|49.99467|11.83366|Moosknockbrunnen|

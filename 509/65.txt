@@ -1,0 +1,64 @@
+B|50.90118|13.03425|Bäckerei Kirsten|Mo-Th 06:30-14:00; Fr 06:30-17:00; Sa 06:30-10:30
+B|50.90446|13.04818|Frankenberger Backwaren|Mo-Sa 07:00-20:00; PH off
+B|50.90761|13.05239|Bäckerei Meseg|Tu-Fr 05:22-18:00; Sa 05:22-12:00; Su 05:22-11:00; Mo,PH off
+B|50.90855|13.02740|Frankenberger Backwaren|Mo-Sa 07:00-20:00; PH off
+B|50.91029|13.03996|Göpfert Bäckerei|Mo-Fr 07:00-18:00; Sa 07:00-13:00
+B|50.91129|13.04108|Frankenberger Backwaren|Mo-Fr 05:30-18:00; Sa 05:30-11:00; PH off
+B|50.91238|13.03216|Bäckerei Möbius|Mo-Fr 07:00-18:00; Sa 07:00-12:00; PH,Su 13:00-17:00
+B|50.91277|13.03215|Bäckerei Meseg|Tu-Fr 05:32-17:00; Sa,Su 05:32-11:00; Mo off
+B|50.91410|13.02962|Frankenberger Backwaren|Mo-Sa 07:00-21:00; PH off
+B|50.93114|13.06428|Bäckerei Meseg|Tu-Fr 06:00-18:00; Sa 06:00-10:30; Mo,Su,PH off
+B|50.94401|13.04050|Bäckerei Flade|
+B|50.96582|13.12256|Bäckerei Kirsten|Mo-Fr 05:30-17:00; Sa 05:30-11:00; Su,PH off
+B|50.96614|13.13070|Bäckerei Groschupf|Mo-Sa 07:00-20:00; Su,PH off
+B|50.96999|13.11761|Frankenberger Backwaren|Mo-Sa 06:00-20:00; Su,PH off
+B|50.97062|13.11873|Bäckerei Groschupf|Mo-Sa 07:00-20:00; Su 07:00-11:00
+B|50.97286|13.12303|Bäckerei Illgen|Mo-Fr 07:00-18:30; Sa 07:00-14:00; Su,PH off
+B|50.98249|13.10828|Groschupf|Su,PH off; Mo-Fr 06:00-18:00; Sa 07:30-12:00
+B|50.98352|13.11361|Groschupf Bäckerei & Konditorei|Mo-Fr 06:00-13:00; Sa 07:00-12:00
+B|50.98836|13.17578|Konditorei Kaiser|Tu,Th,Fr 05:30-17:00; We 05:30-13:00; Sa 05:30-10:00; Mo,Su,PH off
+B|50.99321|13.08093|Rendler|
+C|50.90828|13.02486|Café Zeit|
+C|50.90999|13.03048|Eiscafe Schulze|Mo,Tu,Fr,Sa,Su 14:00-22:00; We, Th off
+C|50.91231|13.03292|Mike‘s Eiscafe|Mo-Su 13:00-18:00
+C|50.91336|13.03281|’n Eis zapfen|
+C|50.97315|13.12267|'nEis-Café|Tu-Fr 13:00-18:00; Sa,Su 13:00-17:00; Mo off
+C|50.99019|13.18192|Schubertmühle|
+F|50.90058|13.03187||08:00-20:00
+F|50.90108|13.05424|Friedhof Mühlbach|
+F|50.90722|13.00102|Friedhof Niederlichtenau|
+F|50.90807|13.11958|Friedhof Langenstriegis|
+F|50.92724|13.16081||
+F|50.92901|13.07314|Friedhof Dittersbach|
+F|50.94078|13.03856||
+F|50.94078|13.06873||
+F|50.94079|13.03733||
+F|50.95397|13.08343||
+F|50.96986|13.13072|Friedhof Hainichen|
+F|50.97089|13.12744|Alter Friedhof|
+F|50.97254|13.03596|Friedhof Rossau|
+F|50.98866|13.18284||
+M|50.90437|13.04797|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.90777|13.05238|Norma|Mo-Sa 07:00-20:00; Su,PH off
+M|50.90841|13.02741|Lidl|Mo-Sa 07:00-20:00
+M|50.91046|13.04014|PENNY. Am alten Kino|Mo-Sa 07:00-20:00; PH off
+M|50.91287|13.04422|Aldi|Mo-Sa 07:00-20:00; PH off
+M|50.91366|13.02943|Kaufland|Mo-Sa 07:00-22:00; PH off
+M|50.96597|13.13091|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|50.96713|13.12027|Lidl|Mo-Sa 07:00-20:00; Su,PH off
+M|50.97013|13.11773|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|50.97067|13.11889|EDEKA|Mo-Sa 07:00-20:00; Su,PH off
+M|50.97112|13.11990|Aldi|Mo-Sa 08:00-20:00; Su,PH off
+M|50.98866|13.07911|NORMA|
+T|50.90841|13.02450||
+T|50.91188|13.03458||
+T|50.91191|13.03327||
+T|50.91397|13.02988||
+T|50.92744|13.16186||
+T|50.96111|13.07246||24/7
+T|50.96526|13.07917||
+T|50.96775|13.11918||
+T|50.96835|13.12769||
+T|50.97151|13.12269||
+T|50.98765|13.03706||
+W|50.92744|13.16182||

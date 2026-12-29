@@ -1,0 +1,70 @@
+B|52.60100|7.26774|Bäckerei Köbbe|
+B|52.62189|7.23079|Coppenrath Keks-Outlet|Fr 08:00-17:00
+B|52.62403|7.23429|Biener Landbäckerei Wintering|Mo-Sa 05:30-19:00; Su 07:30-10:30
+B|52.62702|7.23063|Bäckerei-Konditorei Heidkamp|
+B|52.66846|7.30175|Stadtbäckerei Hoyng - Snack In|
+B|52.67059|7.30966|Meyer|Mo-Fr 06:00-13:00; Sa 06:00-11:00; Su 08:00-11:00
+B|52.67453|7.29626|Meyer|
+B|52.68093|7.31332|Stadtbäckerei Hoyng|
+B|52.68155|7.29893|Ganseforth|Mo-Fr 07:00-19:00; Sa 07:00-18:00; Su 08:00-11:00
+B|52.69060|7.29103|Stadtbäckerei Hoyng|Mo-Fr 07:00-18:00; Sa 07:00-13:00
+B|52.69137|7.29185|Ganseforth|Mo-Fr 07:00-18:00; Sa 07:00-17:00; PH off
+B|52.69141|7.30002|Meyer|
+B|52.69166|7.27493||
+B|52.69247|7.29129|Schäfer's Brotstuben|Mo-Fr 07:00-18:00; Sa 07:00-16:00
+B|52.69292|7.29112|Wintering Biener Landbäckerei|Mo-Fr 07:00-18:00; Sa 07:00-17:00; Su 07:00-17:00
+B|52.69518|7.29822|Krüßel|Mo-Fr 06:30-13:00, 14:30-18:00; Sa 06:30-13:00
+B|52.69582|7.26727|Ganseforth|Mo-Fr 06:00-18:00; Sa 06:00-16:00; Su 08:00-11:00
+B|52.69640|7.26535|Bäckerei Anneken|
+B|52.69749|7.30283||
+B|52.69882|7.30136|Ganseforth|Mo-Fr 06:00-17:00; Sa 06:00-12:00; Su 08:00-11:00
+C|52.60862|7.37269|Hofcafé Kräuterhof|
+C|52.62445|7.23505|Coppenraths Knusperlädchen|Mo-Sa 09:00-12:00, 14:00-18:00; Su 14:00-18:00
+C|52.67617|7.29390|Bauerncafé|
+C|52.68701|7.30550|Cafe Koppelschleuse|We, Sa-Su 09:30-17:30; Tu, Th-Fr 11:30-17:30
+C|52.69032|7.29087|Lido|Mo-Su 11:00-21:00
+C|52.69105|7.29187|Historisches Rathaus - Resto-Bar|
+C|52.69143|7.29061|Mundwerk|
+C|52.69214|7.27380|Eiscafe Venezia|
+C|52.69313|7.28963|Satchmo|
+F|52.60030|7.27077||
+F|52.62331|7.23607|Friedhof Groß Hesepe|
+F|52.65637|7.34453||
+F|52.67106|7.39593||
+F|52.67326|7.25249|Friedhof Rühle|
+F|52.68566|7.28969|Friedhof Markstiege|
+F|52.69188|7.29494||
+F|52.69235|7.30158|Jüdischer Friedhof|
+F|52.69262|7.25738|Friedhof Esterfeld|
+F|52.69441|7.29941|Evangelischer Friedhof|
+F|52.69607|7.22963||
+F|52.69692|7.34664|Friedhof Bokeloh|
+M|52.60236|7.31446|Dorfladen Kemper|
+M|52.62415|7.23417|nah & gut Finke|Mo-Sa 07:00-20:00; Su, PH off
+M|52.67026|7.25285|Rühler Milch- und Eierhütte|24/7
+M|52.67118|7.29888|Marktkauf Meppen|Mo-Sa 08:00-21:00
+M|52.67381|7.39749|Kiosk|
+M|52.67920|7.30194|Lidl|
+M|52.68175|7.29901|Combi|Mo-Sa 08:00-21:00; PH off
+M|52.68197|7.29847|Aldi|Mo-Sa 07:00-20:00; PH off
+M|52.68304|7.23890|Koiter's Eierhütte|24/7
+M|52.69141|7.28970|Pistole Hardcore Food|Tu-Fr 10:00-13:00,14:00-18:00; Sa 10:00-13:00
+M|52.69176|7.30047|Aldi|Mo-Sa 07:00-20:00; PH off
+M|52.69187|7.29017|Krämerei|
+M|52.69213|7.28869|Kaufland|Mo-Sa 07:00-22:00
+M|52.69250|7.27352|K+K|
+M|52.69263|7.27204|Aldi|Mo-Sa 07:00-20:00; PH off
+M|52.69588|7.29649|Akan Market|Mo-Fr 08:30-19:00; Sa 08:30-18:00; Su off
+M|52.69657|7.26701|Lidl|07:00 - 21:00
+M|52.69908|7.30167|Oriental Markt|
+T|52.67618|7.38775||
+T|52.68987|7.29284||Mo-Sa 07:00-22:00
+T|52.69144|7.28915||
+T|52.69365|7.37432|Sanitärhaus vom Hase-Natur-Camping|
+T|52.69473|7.29443||
+T|52.69514|7.29570||
+T|52.69525|7.34824||
+T|52.69613|7.29727||
+W|52.69170|7.29160||24/7
+W|52.69326|7.29143||24/7
+W|52.69553|7.29846||24/7

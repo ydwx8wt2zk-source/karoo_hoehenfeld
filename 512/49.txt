@@ -1,0 +1,63 @@
+B|51.26661|9.97088|Helbing|Mo-Sa 07:00-20:00; PH off
+B|51.27260|9.97643|Meder's Backparadies|Mo-Fr 06:00-13:00, 15:00-18:00; Sa 06:00-13:00; Su 07:30-10:30
+C|51.22216|9.91290|Wanderpause|24/7
+C|51.24826|9.99264|Radler- und Kanurast Kleinvach|
+C|51.26843|9.96570|Feldmann|
+C|51.26892|9.96516|Ravera Eis Venezia|
+C|51.26895|9.96266|Eis Capriccio|Tu-Su 11:00-18:00
+C|51.26903|9.96403|Café Deichmann|Mo-We 12:00-20:00; Fr-Su 12:00-20:00
+C|51.26906|9.96333|Cheers Bistro|Fr-We 11:30-24:00
+C|51.26970|9.97603|Café Himmelspforte|May-Sep: We-Su 14:00-19:00
+C|51.26989|9.98083|Jettes Brunnencafe|
+C|51.27111|9.97388|Ahle Schinn|Mo-Th 12:00-20:00; Fr-Su 11:30-21:00
+C|51.27180|9.97466|Laden 41|Th,Fr 15:00-18:00; Sa 10:00-13:00
+C|51.27227|9.97839|Café Leichtsinn|
+C|51.27289|9.97478|Grunewalds Backcafe|Nov-Mar: Mo-Fr 06:45-18:00; Nov-Mar: Sa 06:45-13:00; Apr-Oct: Mo-Fr 06:45-18:00; Apr-Oct: Sa 06:45-17:00
+C|51.27316|9.97251|Café Clown|Th-Su 12:00-18:00
+C|51.27370|9.95737|Meine Sonne...Sole Mio|
+C|51.29099|9.97776|Pias Radlerrast|
+F|51.20216|9.97424|Friedhof Weidenhausen|
+F|51.20649|9.82567|Friedhof Hausen|
+F|51.20701|9.93162||
+F|51.20749|9.87210|Friedhof Schwalbenthal|
+F|51.20750|9.90138|Friedhof Vockerode|
+F|51.21057|9.94276|Neuer Friedhof|
+F|51.21155|9.94263|Alter Friedhof|
+F|51.21668|9.96010|Friedhof Wellingerode|
+F|51.22273|9.91308|Friedhof Wolfterode|
+F|51.23084|9.99642|Friedhof Albungen|
+F|51.23344|9.81443|Friedhof Laudenbach|
+F|51.23809|9.92264|Friedhof Frankershausen|
+F|51.23866|9.96017|Friedhof Hitzerode|
+F|51.23867|9.98526|Friedhof von kleivach|
+F|51.24301|9.89452|Friedhof Frankenhain|
+F|51.24920|9.82868|Friedhof Uengsterode|
+F|51.25221|9.99868|Friedhof Kleinvach|
+F|51.25436|9.84728|Friedhof Weißenbach|
+F|51.25766|9.87160|Friedhof Dudenrode|
+F|51.25865|9.93925|Friedhof Orferode|
+F|51.26777|9.91268|Friedhof Kammerbach|
+F|51.26988|9.97775|Friedhof Allendorf|
+F|51.27035|9.89125|Friedhof Hilgershausen|
+F|51.27128|9.83842||
+F|51.27131|9.83897|Friedhof Trubenhausen|
+F|51.27529|9.95888|Friedhof Bad Sooden|
+F|51.28287|9.95213|Erbbegräbnis Ahrenberg|
+F|51.29196|9.84556|Friedhof Hundelshausen|
+F|51.29608|9.98131|Friedhof Wahlhausen|
+F|51.29953|9.96335|Friedhof Ellershausen|
+M|51.26081|9.98166|Shell|
+M|51.26402|9.97317|Aldi|Mo-Sa 07:00-20:00; PH off
+M|51.26446|9.97366|Edeka|Mo-Sa 07:00-21:00; PH off
+M|51.26553|9.97242|Lidl|Mo-Sa 07:00-20:00
+M|51.26657|9.97120|REWE|Mo-Sa 07:00-22:00; PH off
+M|51.27323|9.97390|Nahkauf|Mo-Sa 07:00-20:00
+T|51.20843|9.88062||
+T|51.26813|9.96326||
+T|51.26869|9.96507||
+T|51.27219|9.97088||
+T|51.27393|9.97605||
+T|51.28849|9.97651||
+T|51.29316|9.97709||
+T|51.29432|9.85367||
+W|51.20872|9.88099||

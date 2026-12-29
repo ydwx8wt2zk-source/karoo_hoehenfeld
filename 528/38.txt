@@ -1,0 +1,28 @@
+B|52.84447|7.78220|Stadtbäckerei Frerker|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 08:00-17:00
+B|52.84887|7.66369|Familienbäckerei Musswessels|Mo-Sa 07:00-19:00; Su 08:00-11:00
+B|52.85437|7.67899|Stadtbäckerei Frerker|Mo-Fr 06:00-18:30; Sa 06:00-17:00; Su 08:00-17:00
+C|52.84113|7.72922|Osterblumen Café Auen-Holthaus|"nach Vereinbarung"
+C|52.85117|7.67808|Eiscafe Venezia|
+C|52.85376|7.68033|Zum Mühlenhof|
+F|52.80938|7.66437||
+F|52.81984|7.61866||
+F|52.84254|7.66929|Waldfriedhof (Neuer Friedhof)|
+F|52.84375|7.78131||
+F|52.84992|7.68003|Alter Friedhof|
+F|52.86853|7.60109|St. Johannes der Täufer|
+F|52.88716|7.76536|Friedhof Vrees|
+M|52.84515|7.77852|nah & gut Gesen|Mo-Sa 07:00-21:00; Su, PH off
+M|52.84562|7.78636|Combi|Mo-Sa 08:00-21:00; Su,PH off
+M|52.84805|7.66502|Netto Marken-Discount|Mo-Fr 07:00-22:00; Sa 07:00-20:00
+M|52.84879|7.66375|Rewe|Mo-Fr 07:00-24:00; Sa 07:00-23:30; Su,PH off
+M|52.84907|7.65913|Combi|Mo-Sa 08:00-20:00
+M|52.85207|7.68428|Lidl|
+M|52.85251|7.67510|K+K|Mo-Sa 07:00-21:00; PH,Su off
+M|52.85346|7.67349|Aljonuschka|Mo-Fr 09:00-19:00; Sa 08:30-14:00; PH,Su off
+M|52.85378|7.67256|Aldi|Mo-Sa 07:00-20:00; Su,PH off
+M|52.88395|7.77216|Rodes Dörpladen|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su,PH off
+T|52.84013|7.62136||Apr-Oct: Mo-Fr 09:00-17:00; Apr-Oct: Sa,Su,PH 09:00-18:00; Nov-Mar: Mo-Fr 10:00-16:00; Nov-Mar: Sa,Su,PH 09:00-17:00
+T|52.85024|7.67786||
+T|52.86743|7.71728|Toilettenhäuschen auf dem Schützenplatz|
+T|52.88242|7.77100||
+T|52.88996|7.77468||

@@ -1,0 +1,83 @@
+B|48.20118|8.59057|Stemke|Mo-Fr 06:45-19:00; Sa 06:30-15:00
+B|48.20785|8.51375|Marktbäckerei|
+B|48.20900|8.58863|Bäckerei Krachenfels|
+B|48.21191|8.50471|Müller|
+B|48.21204|8.50719|Brantner Bäck|
+B|48.21238|8.50545|Bäckerei Storz|Mo-Fr 06:00-18:00; Sa 06:30-13:00; Su 07:30-12:30,14:00-17:00
+B|48.22517|8.57898|Bäckerei Müller|
+B|48.23029|8.42240|Brantner Bäck|
+B|48.23703|8.56291|Sehne|
+B|48.23947|8.55629|Geiger|Mo-Fr 06:30-12:30,14:30-18:30
+B|48.23998|8.55253|Gitte's Holzofenbrot|
+B|48.24843|8.49118|Bäckerei Flaig|
+B|48.24849|8.59808|Bäckerei Stickel|
+B|48.25848|8.44742|Bäckerei|
+B|48.26826|8.48447|Brantner Bäck|
+B|48.28541|8.49253|'s Backkörble|Mo-Fr 06:00-18:00; Sa 06:00-12:00; Su 07:30-10:30
+B|48.29080|8.49468|Vesperkult|Mo-Sa 08:00-20:00
+B|48.29116|8.57004|Stemke Cafe Bäckerei|
+B|48.29264|8.57453|Bäckerei Stemke|
+B|48.29293|8.55391|Sehne|
+B|48.29489|8.55022|Stemke|
+B|48.29690|8.57631|Sehne|
+C|48.21242|8.50668|Eiscafe Calimero Bistro|
+C|48.21932|8.41445|Drei Könige|
+C|48.22534|8.42083|Sulgen Mitte|Mo-Fr 06:30-18:00; Sa 06:30-12:45; Su 07:30-10:30
+C|48.23059|8.42089|Kalle's Cafe|Mo-Fr 09:00-19:00; Su 10:00-19:00
+C|48.24308|8.49144|Bäckerei Backkörble|
+C|48.24799|8.59710|Café und Laden Heimatliebe|
+C|48.29048|8.56886|Eiscafe Venezia|Mo-Sa 10:00-19:00, Sa 11:00-19:00
+C|48.29071|8.57063|Café Curioso|
+C|48.29105|8.56985|Cafe Pfanner|
+C|48.29139|8.57038|Cortina|
+C|48.29231|8.57478|La Piazza|
+F|48.20269|8.59292|Friedhof Villingendorf|
+F|48.21516|8.50410|Friedhof Dunningen|
+F|48.21793|8.42781||
+F|48.22076|8.41986||
+F|48.22284|8.58193|Friedhof Herrenzimmern|
+F|48.22463|8.59703|Friedhof Talhausen|
+F|48.22468|8.42460||
+F|48.23916|8.56325|Friedhof Bösingen|
+F|48.24907|8.59742||
+F|48.25181|8.48908|Friedhof Seedorf|
+F|48.25547|8.44990||
+F|48.25677|8.44726||
+F|48.26722|8.40273|Friedhof Aichhalden|
+F|48.26825|8.48830||
+F|48.27151|8.59735||
+F|48.28207|8.54056|Friedhof Beffendorf|
+F|48.28288|8.48933||
+F|48.29372|8.57869||
+F|48.29708|8.48020|Friedhof Fluorn|
+F|48.29991|8.59862|Friedhof|
+M|48.20779|8.51394|EDEKA-Berger|Mo-Sa 07:00-20:00
+M|48.20918|8.58871|Netto Marken-Discount|Mo-Sa 07:00-21:00, Su off
+M|48.22784|8.42151|EDEKA Lustig|
+M|48.22831|8.42226|Norma|
+M|48.22989|8.41604|Aldi Süd|
+M|48.23017|8.42245|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|48.23721|8.56287|Norma|Mo-Sa 07:00-21:00
+M|48.24096|8.55803|Biomarkt Boos|
+M|48.24788|8.48996|s´Lädele|Fr
+M|48.25106|8.49080|Netto Marken-Discount|Mo-Sa 07:00-22:00
+M|48.26100|8.40971|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|48.28211|8.58747|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|48.29074|8.56927|Yassir Markt|
+M|48.29076|8.49486|EDEKA|Mo-Sa 08:00-20:00
+M|48.29078|8.57033|Eine-Welt-Laden|
+M|48.29257|8.57716|Aldi Süd|Mo-Sa 08:00-20:00
+M|48.29365|8.55539|Bio-B|
+M|48.29502|8.55294|Aldi Süd|Mo-Sa 08:00-20:00
+M|48.29638|8.55177|E center VGC Oberndorf|Mo-Sa 07:00-21:00
+M|48.29704|8.57638|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|48.29706|8.55303|Norma|
+M|48.29742|8.57608|REWE|Mo-Sa 07:00-22:00; PH off
+M|48.29927|8.57606|Lidl|
+T|48.22796|8.42052||
+T|48.26869|8.48541||
+T|48.27208|8.49142||
+T|48.29180|8.57168||
+T|48.29208|8.57466||
+T|48.29543|8.57530||24/7
+T|48.29621|8.55119||Mo-Sa 07:00-21:00

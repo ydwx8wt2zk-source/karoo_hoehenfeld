@@ -1,0 +1,11 @@
+C|52.72828|9.60804|Die Mehlkammer|Mo,Tu off; We-Fr 14:00-21:00; Sa,Su 12:00-21:00
+C|52.77487|9.72215|Kleiner Onkel Nickel|
+F|52.70477|9.66106|Soldatenfriedhof Essel|
+F|52.71842|9.62766|Friedhof Hademstorf|
+F|52.73247|9.60897|Friedhof Eickeloh|
+F|52.77218|9.71855|Friedhof Ostenholz|
+T|52.74606|9.62178||
+T|52.75005|9.62053||
+T|52.75127|9.62373||
+T|52.75209|9.62545||
+T|52.79659|9.65264||24/7

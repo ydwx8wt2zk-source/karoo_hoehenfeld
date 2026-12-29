@@ -1,0 +1,84 @@
+B|51.00337|5.01593|Bakkerij Geerts|
+B|51.02976|5.04326|De Broodzaak|
+B|51.03948|5.09607|Christophe|
+B|51.04012|5.17525|Bakkerij Guedenshuys|
+B|51.04032|5.17722|Bakkerij Kathleen|
+B|51.04210|5.16941|Bakkerij Jacobs-Schepers|
+B|51.05731|5.08877|Bakkerij Mariën|
+B|51.05900|5.08947|Bakkerij Peetermans|Su-Tu 07:00-18:00; Sa 07:00-13:00
+B|51.06735|5.08908|'t Boterkoekje|
+B|51.06797|5.08744|Bakkerij Borgmans|
+B|51.06912|5.12417|Bakkerij Seyen|
+B|51.06939|5.12889|Bakkerij Bereket|
+B|51.07068|5.12341|Patisserie Vogels|
+B|51.07956|5.02092|Bakkerij Petit Pain|
+B|51.07977|5.03870|Alex & Inge|
+B|51.08796|5.06963|Bakker Toon|
+C|51.00039|5.08242|Het Excuus|Fr-We 11:00-21:30
+C|51.00155|5.14622|'T Venne ijsje|
+C|51.02435|5.04020|De Goorhoeve|
+C|51.03095|5.01357|Den Oks|
+C|51.03869|5.17105|Il Mondo|
+C|51.03906|5.17271|Bar wies|
+C|51.04841|5.16018|Hoeveijs Wintershoeve|
+C|51.05422|5.03780|Riksken Tip|
+C|51.05599|5.15932|Fietscafe Surplas|10:00-20:00; Tu off
+C|51.05646|5.02748|De Peerdenposterij|
+C|51.06725|5.09042|Tomatto|Mo-Th 08:30-20:00; Fr-Sa 08:30-21:30
+C|51.06733|5.08851|Cafee 't Anker|
+C|51.06751|5.09169|Cavalicious|
+C|51.06774|5.08739|Bistrobar Koninckshof|
+C|51.06851|5.11456|Ijsatelier|
+C|51.06920|5.08805|Suzy's Place|
+C|51.07679|5.09404||
+C|51.07869|5.01999|dorpshuis De Pimpernel|Mo-Fr 10:00-16:00
+C|51.09139|5.08857|Kasteel Meerlaer IJs|
+F|51.00037|5.13931|Begraafplaats Meldert|
+F|51.00203|5.02376||
+F|51.00544|5.07097|Detmold - 26 VI 1963|
+F|51.02162|5.11972||
+F|51.02350|5.01879|Begraafplaats Okselaar|
+F|51.03253|5.04415|Begraafplaats Engsbergen|
+F|51.03630|5.09011|Begraafplaats Deurne|
+F|51.03805|5.17836||
+F|51.06025|5.19948|Tervant|
+F|51.06533|5.12929|Begraafplaats Hulst|
+F|51.06719|5.11482|Begraafplaats Tessenderlo Hulst Hoogveld|
+F|51.06733|5.11588||
+F|51.06817|5.08221|Begraafplaats Tessenderlo Centrum|
+F|51.06944|5.03553|Schoot|
+F|51.07680|5.02072||
+F|51.07686|5.02200|Begraafplaats Vorst|
+F|51.08310|5.07020|Begraafplaats Vorst Meerlaar|
+F|51.08330|5.10836|Kerkhof Genendijk|
+F|51.08422|5.07623|Begraafplaats Vorst-Meerlaar De Heuvels|
+M|51.03010|5.05408|Proxy Delhaize|Mo 12:30-19:00; Tu-Fr 08:30-19:00; Sa 08:30-18:00; Su 08:30-12:30
+M|51.03507|5.16555|Carrefour Market|
+M|51.03690|5.16688|Lidl|
+M|51.03938|5.09623|Althwal|
+M|51.03972|5.17440|Spar|Mo-Sa 08:30-18:00
+M|51.04086|5.17703|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|51.05118|5.08717|Shop & Go|
+M|51.05588|5.08949|Lidl|
+M|51.05637|5.08820|Colruyt|Mo-Th, Sa 08:00-20:00; Fr 08:00-21:00
+M|51.05761|5.08960|Jumbo Tessenderlo|
+M|51.06305|5.08831|Aldi|
+M|51.06677|5.09007|Alvo|
+M|51.06711|5.08939|Carrefour Market|
+M|51.06909|5.08706|AD Delhaize|
+M|51.07042|5.13466|Spar|Mo 13:00-20:00; Tu-Fr 07:30-20:00; Sa 07:30-19:00; Su 07:30-12:30
+M|51.07990|5.03256|Raj-Shop|
+M|51.08049|5.03216|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|51.08689|5.11885||Mo-Su 06:00-23:00
+M|51.08695|5.06953|Carrefour Market|Mo-Sa 08:00-20:00
+M|51.08929|5.12454||
+T|51.05292|5.03578||24/7
+T|51.05448|5.16674||
+T|51.05607|5.15998||Mo-Su 06:00-22:00
+T|51.06658|5.11399||
+T|51.07130|5.08746||
+T|51.07715|5.02202||Oct-Mar 08:00-18:00; Apr-Sep 08:00-21:00
+T|51.08734|5.12620||Mo-Fr 09:00-18:30; Tu off; PH,Sa,Su 09:00-18:00
+W|51.02327|5.01931||
+W|51.05280|5.03591||24/7
+W|51.09830|5.15190||24/7

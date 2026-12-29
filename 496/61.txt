@@ -1,0 +1,32 @@
+B|49.61836|12.22870|Kutzer|
+B|49.61958|12.34853|Stadtbäckerei Schaller|
+B|49.62374|12.34114|Bäckerei Pinter|
+B|49.62377|12.34181|Bäckerei Meier|
+B|49.62783|12.33726|Brunner Bäcker|Mo-Sa 07:00-18:00
+B|49.62810|12.33863|Backhaus Kutzer|Mo-Fr 06:00-19:00; Sa 06:00-16:00; Su 07:30-10:30
+B|49.62891|12.33811|Brunner Bäcker|Mo-Sa 07:00-20:00; Su 07:00-11:00
+B|49.67223|12.32998|Bäckerei Gollwitzer|
+C|49.62334|12.34132|Rathauscafé|Mo,Th,Fr 09:00-22:00; Tu,We 09:00-18:00; Sa 09:00-13:00; Su 13:00-18:00
+C|49.62427|12.34089|Eiscafé Alex|Tu-Su 10:00-22:00;Mo off
+C|49.64604|12.21384|Loco Lounge|Tu-Fr 09:00-14:00; Sa-Su 09:00-15:00
+F|49.60692|12.31889||
+F|49.61002|12.24001||
+F|49.62581|12.34427|Friedhof Vohenstrauß|
+F|49.63343|12.32707|Friedhof Altenstadt bei Vohenstrauß|
+F|49.63614|12.31064|Friedhof|
+F|49.64106|12.26304|Friedhof|
+F|49.67340|12.33149|Friedhof|
+F|49.67556|12.32111|Friedhof|
+F|49.67623|12.24368|Friedhof|
+M|49.61877|12.22858|NORMA|Mo-Sa 08:00-20:00; PH off
+M|49.61878|12.34643|Aldi|Mo-Sa 08:00-20:00
+M|49.61975|12.34848|REWE Anja Schaller|Mo-Sa 06:00-20:00
+M|49.62276|12.34226|Hofladen Vohenstrauß|
+M|49.62483|12.22311|Ums Eck|
+M|49.62773|12.33702|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH,Su off
+M|49.62807|12.33913|NORMA|Mo-Sa 07:00-20:00; PH,Su Off
+M|49.62910|12.33820|EDEKA Center Schiml|Mo-Sa 07:00-20:00
+M|49.67268|12.33113|Gänsbürgerladen|Mo-Fr 06:30-18:00; Sa 06:30-13:00; PH off
+M|49.69298|12.38566|Getränkemarkt Lang|
+T|49.61964|12.34840||
+T|49.62329|12.34036||24/7

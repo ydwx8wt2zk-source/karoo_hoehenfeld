@@ -1,0 +1,55 @@
+B|52.23211|11.81529|Bäckerei Müller|
+B|52.25882|11.84652|Steinecke|
+B|52.25954|11.84585|Cafe Clausewitz|Mo-Fr 07:00-21:00; Sa 07:00-20:00; Su,PH off
+B|52.26513|11.84784|Bäckerei Sprung|Mo-Fr 05:30-18:00; Sa 05:30-13:00; Su,PH off
+B|52.26566|11.85859|Steinecke|Mo-Fr 06:00-22:00; Sa 06:00-20:00; Su,PH off
+B|52.26892|11.84313|Bäckerei-Konditorei Franke|We-Fr 05:30-16:30; Sa 05:30-10:30; Su,PH off
+B|52.26980|11.85551|Bäckerei Delorme|Tu-Fr 06:00-18:00; Sa 06:00-12:00; Su,PH off
+B|52.27073|11.84726|Steinecke|Mo-Sa 07:00-19:00
+B|52.27106|11.85213|Schäfer's|Mo-Fr 07:00-17:00; Sa 07:00-12:00
+B|52.27205|11.84052|Sprung - Filiale Netto II|Mo-Fr 05:30-18:00,05:30-13:00
+B|52.27639|11.85474|Steinecke|Mo-Sa 07:00-20:00; Su,PH off
+B|52.27667|11.85186|Sprung - Filiale Fruchtstraße|Mo-Fr 06:00-19:00; Sa 06:00-19:00; Su,PH off
+C|52.21081|11.98779|Krugels LadenCafé|Su, Tu-Fr 13:30-17:30
+C|52.26710|11.86005|Kontaktcafé "Kleiner Muck"|
+C|52.27039|11.85762|Café Sprung|Mo-Sa 05:30-17:00; Su,PH 06:00-17:00
+C|52.27053|11.85671|Venezia|
+C|52.27081|11.85278|Rotfuchs|Mo-Th 09:00-17:00; Fr 09:00-14:00
+C|52.27107|11.83155|Ete & Elsa Kaffee|
+C|52.27129|11.85128|Eiscafe Venezia|Tu-Sa 09:00-20:00; Su,PH 11:00-20:00
+C|52.27972|11.85998|Café "Am Brunnenfeld"|Tu-Fr 10:00-17:00
+F|52.21144|11.85116||
+F|52.21365|11.99117|Friedhof Friedensau|
+F|52.22830|11.82133||
+F|52.24545|11.97589|Friedhof Grabow|
+F|52.24836|11.81228||
+F|52.26737|11.90628|Dorffriedhof Gütter|
+F|52.26874|11.85104||
+F|52.27342|11.86224||
+F|52.27353|11.84626|Haseloffscher Privatfriedhof|
+F|52.27425|11.84930|Reformierter Friedhof|
+F|52.27494|11.86576|Jüdischer Friedhof|
+F|52.27530|11.84367|Westfriedhof|
+F|52.27718|11.89354|Ostfriedhof Burg|
+F|52.28268|11.93865||
+M|52.25916|11.84429|Aldi|Mo-Sa 07:00-20:00
+M|52.25976|11.84613|Marktkauf|Mo-Fr 07:00-21:00; Sa 07:00-20:00; Su,PH off
+M|52.26422|11.84515|nah&gut|Mo-Sa 07:00-20:00; Su,PH off
+M|52.26556|11.88764|nah und gut|Mo-Sa 07:00-20:00; Su,PH off
+M|52.26584|11.85862|REWE Daniel Bunzeck|Mo-Fr 06:00-22:00; Sa 06:00-20:00; Su,PH off
+M|52.26730|11.90843|Zänkers Mühlenladen|Mo-Tu 09:00-18:00; Th-Fr 09:00-18:00; Sa 09:00-12:00
+M|52.27052|11.85689|nah&gut|Mo-Sa 07:00-20:00
+M|52.27059|11.84764|Edeka Lüning|Mo-Sa 07:00-20:00
+M|52.27119|11.85164|Mimeh Lebensmittel|Mo-Sa 08:30-19:00
+M|52.27137|11.85152|M&D Minimarkt Dania|
+M|52.27144|11.85080|Al salam Senter|Mo-Sa 08:30-20:00
+M|52.27200|11.84027|Netto|Mo-Sa 07:00-20:00
+M|52.27655|11.85492|EDEKA Lüning Burg Nordpassage|Mo-Sa 07:00-20:00
+M|52.27676|11.85215|Rewe|Mo-Fr 06:00-22:00; Sa 06:00-20:00; Su,PH off
+T|52.23480|11.96752||Mo-Su,PH 00:00-00:00
+T|52.23642|11.98568||
+T|52.25990|11.84510||
+T|52.26960|11.86377||
+T|52.27083|11.85392||24/7
+T|52.27432|11.84161||24/7
+W|52.27443|11.84268||

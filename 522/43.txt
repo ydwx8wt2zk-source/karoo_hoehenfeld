@@ -1,0 +1,135 @@
+B|52.20016|8.75192|Bäckerei Schmidt|Mo-Fr 05:30-18:00; Sa 06:00-14:00; Su 07:30-12:00
+B|52.20029|8.71506|Karlchen's Backstube|Mo-Fr 06:00-17:00; Sa 06:30-13:00
+B|52.20034|8.75681|Bäckerei Hensel|Mo-Fr 07:00-19:30; Sa 07:00-16:30; Su 08:00-11:00
+B|52.20076|8.71292|Heidenreich|
+B|52.20079|8.78591|Bäckerei Karlchen's Backstube|Mo-Fr 06:00-18:00; Sa,Su 06:00-17:00
+B|52.20154|8.64151|Bäckerei Berg|
+B|52.20209|8.64104|Bäcker Schuster|
+B|52.20470|8.79730|Brante FeinBäcker|Mo-Fr 07:00-18:00, Sa-Su 08:00-18:00
+B|52.20649|8.71945|Bäckerei Cafe zur 5-Pfennigs-Brücke|Mo-Sa 08:00-20:00
+B|52.20745|8.63819|Bäckerei Schmidt|Mo-Fr 07:00-20:00; Sa 07:00-16:00
+B|52.20756|8.65157|Bäckerei Schäfer's|Mo-Sa 07:00-19:00
+B|52.21426|8.73479|Bäckerei Schmidt|Mo-Fr 07:00-19:00; Sa 07:00-18:00
+B|52.21503|8.62784|Froböse Bäckerei|Mo-Fr 05:30-15:00; Sa 05:30-12:00; Su 07:30-11:30
+B|52.21503|8.73603|Bäckerei Karlchens Backstube|Mo-Fr 06:00-18:00, Sa 06:00-13:00, Su 06:00-17:00
+B|52.21513|8.77903|Bäckerei Karlchen's Backstube|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:00-17:00
+B|52.22001|8.70791|Schmidt|Mo-Fr 06:00-17:00; Sa 07:00-13:00; Su 07:30-15:00
+B|52.22027|8.76230|Bäckerei Althoff|
+B|52.22059|8.70587|Schäfer's leckere Backwaren|
+B|52.22098|8.66240|Bäckerei Brante|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 08:00-11:00
+B|52.22252|8.72618|Bäckerei Sieveking|Mo-Fr 05:30-18:00; Sa 05:30-13:00; Su 08:00-12:00
+B|52.22407|8.79615|Bäckerei Bertermann|Mo-Fr 06:00-18:00; Sa 06:00-15:00; Su 08:00-17:00
+B|52.23882|8.70381|Bäckerei Schmidt|Mo-Fr 05:30-18:00; Sa 06:30-13:00; Su 07:30-12:00
+B|52.23917|8.61960|Bäckerei Schmidt|Mo-Fr 07:00-18:00, Sa 06:30-13:00
+B|52.24050|8.62625|Bäckerei Schmidt|
+B|52.24124|8.62734|Bäckerei Karlchen's Backstube|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-12:00
+B|52.25319|8.78142|Bäckerei Bertermann|Mo-Fr 06:00-16:00; Sa 06:00-13:00; Su 07:30-11:00
+B|52.25569|8.77913|Karlchen`s Backstube|
+B|52.26590|8.67724|Bäckerei Schmidt|Mo-Fr 07:00-19:00; Sa 07:00-16:30
+B|52.27193|8.67208|Bäckerei Schmidt|Sa 06:00-16:00; Su 07:00-17:00; Mo-Fr 05:30-18:00
+B|52.27307|8.71057|Karlchen's Backstube|Sa 06:00-13:00; Su 07:00-11:00; Mo-Fr 06:00-17:00
+B|52.27427|8.78918|Bäckerei Kiliç|
+B|52.27447|8.66824|Carsten Holzmeyer Bäckerei und Lebensmittel|Tu,We 06:00-14:00; Th,Fr 06:00-15:00; Sa 06:00-12:00; Su 07:00-11:00
+B|52.27453|8.66853|Lehrmann|Th-Mo 07:00-18:00
+B|52.27488|8.66962|Karlchen's Backstube|Mo-Fr 06:00-18:00; Sa 06:00-14:00; Su 07:00-17:00
+B|52.28008|8.66809|Bäckerei Cafe Novecento|
+B|52.28066|8.79996|Bäckerei & Lebensmittel Kleine|Mo-Fr 06:00-13:00, 15:00-18:00, Sa 06:00-13:00
+B|52.28725|8.79754|Bäckerei Schmidt|
+B|52.29975|8.70529|Bäckerei Schmidt|Mo-Fr 07:00-19:00; Sa 06:30-17:00; Su 07:30-12:00
+C|52.20000|8.64137|Eiscafé Farieri|
+C|52.20229|8.79845|Café Herzstück|Tu-Sa 10:00-18:00; Su 14:00-18:00
+C|52.20232|8.79015|KIZ Cafè SoLero|
+C|52.20311|8.79223|Eiscafé Piccoli|
+C|52.20335|8.79725|Einfach so|
+C|52.20336|8.79289|Cafe Ellinghaus|
+C|52.20336|8.79575|Verkehrshaus|
+C|52.20370|8.79748|Cafe Finselbach|Mo 09:00-18:00, We-Sa 09:00-18:00, Su 10:00-18:00; PH off
+C|52.20376|8.79745|Achtender|
+C|52.20383|8.79596|Villa Q|
+C|52.20416|8.79729|Samaria|Mo-Su 08:00-12:00
+C|52.20417|8.79494|Eiscafé Cordella|
+C|52.20749|8.79102||
+C|52.21456|8.73343|Café EisZeit|
+C|52.21766|8.60491|Café im Feld|We 09:30-18:00, Fr,Sa 14:00-18:00, Su 10:00-18:30
+C|52.22187|8.79856|Eiscafé Cortina|Tu-Su 11:00-20:00
+C|52.23534|8.60450|Café Quellental|
+C|52.25308|8.65791|Café Vielfalt|Sa 09:30-12:30; Su,PH 09:30-12:30,14:30-18:00
+C|52.28314|8.79025|Die Kaffeeküche|Fr-Su 12:00-18:00
+C|52.28799|8.70906|Cafe Waldkristall|We-Fr 09:30-18:00, Sa,Su 10:00-18:00
+C|52.29992|8.70467|Eiscafé Momo|Mo-Su 10:00-22:00
+F|52.20467|8.69049|Evangelischer Friedhof Obernbeck|
+F|52.21395|8.79723|Friedhof Bad Oeynhausen-Altstadt Schwarzer Weg|
+F|52.21501|8.60552|Friedhof Spradow|
+F|52.21697|8.71236||
+F|52.21846|8.73454||
+F|52.21854|8.71114||
+F|52.22025|8.79545|Friedhof Eidinghausen -Leingarten|
+F|52.22125|8.78743|Friedhof Werste|
+F|52.22226|8.79711|Alter Friedhof Eidinghausen|
+F|52.23071|8.66693||
+F|52.23077|8.65013|Friedhof Hagedorn & Friedhof Häver|
+F|52.23517|8.63876|Friedhof Quernheim|
+F|52.24072|8.62916||
+F|52.24073|8.68638|Erbbegräbnis|
+F|52.24241|8.68752|Erbbegräbnis|
+F|52.24334|8.63097|Friedhof Stift Quernheim|
+F|52.25263|8.70179|Friedhof Tengern|
+F|52.25312|8.78480||
+F|52.25646|8.65595|Friedhof Büttendorf|
+F|52.25835|8.78893|Friedhof Diakonische Stiftung Wittekindshof von 1890|
+F|52.25868|8.78622|Friedhof Diakonische Stiftung Wittekindshof von 1917|
+F|52.26224|8.76710|Friedhof Bergkirchen-Pfarrkamp|
+F|52.26290|8.60814|Friedhof Oberbauerschaft|
+F|52.26335|8.73139|Bröderhausener Friedhof|
+F|52.26800|8.77589|Friedhof Bergkirchen-Bergstadt|
+F|52.26821|8.77436||
+F|52.27239|8.63277|Friedhof Niedringhausen|
+F|52.27242|8.66929|Friedhof Hüllhorst|
+F|52.27374|8.70959|Friedhof Schnathorst|
+F|52.28226|8.75663|Oberlübbe|
+F|52.28233|8.69212||
+F|52.28522|8.79525|Friedhof Rothenuffeln|
+F|52.29114|8.60017||
+F|52.29672|8.77130|Friedhof Unterlübbe|
+M|52.20050|8.75687|PENNY|Mo-Sa 07:00-22:00; Su, PH off
+M|52.20051|8.72820|ALDI Nord|Mo-Sa 08:00-20:00
+M|52.20397|8.79690|Asia Markt|Mar-Sep Mo-Fr 10:00-19:00, Mar-Sep Sa 10:00-18:00, Oct-Feb Mo-Fr 10:30-13:00, Oct-Feb Sa 10:30-17:00; PH off
+M|52.20412|8.63995||
+M|52.20604|8.78626|JET|24/7
+M|52.20695|8.71984|Marktkauf Löhne|Mo-Sa 08:00-22:00
+M|52.20734|8.63796|Lidl|Mo-Sa 08:00-20:00
+M|52.20736|8.65283|Aldi|Mo-Sa 08:00-20:00
+M|52.20767|8.65158|EDEKA|Mo-Sa 07:00-21:00
+M|52.21418|8.73472|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.21518|8.69390|Bioladen Ulenburg|Mo-Fr 07:30-19:30, Sa 07:30-14:00
+M|52.21611|8.78301|WEZ Lebensmittelmarkt|Mo-Sa 07:00-22:00
+M|52.21925|8.70792|Akbas Markt|
+M|52.21996|8.70555|Aldi|
+M|52.22070|8.70543|Edeka Brinkmann|Mo-Sa 07:00-21:00
+M|52.22259|8.79888|WEZ Eidinghausen|Mo-Sa 07:00-21:00
+M|52.24057|8.62610|Edeka neukauf Ramöller|Mo-Fr 07:00-21:00; Sa 07:00-21:00
+M|52.25474|8.74869|Nah und Gut|Mo-Sa 07:00-20:00
+M|52.25585|8.77895|Combi|Mo-Sa 08:00-21:00
+M|52.26584|8.67717|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.27233|8.67099|Penny|Mo-Sa 08:00-21:00
+M|52.27282|8.61768|Kottmeier|Mo-Fr 06:00-17:00
+M|52.27445|8.70541|nah & gut|Mo-Sa 07:00-20:00
+M|52.28006|8.66842|WEZ Hüllhorst|Mo-Sa 07:00-21:00
+M|52.28057|8.79977|Edeka Kleine|Mo-Fr 06:00-13:00,15:00-18:00, Sa 06:00-13:00
+M|52.29095|8.79496|nah & gut|
+M|52.29959|8.70536|Netto Marken-Discount|Mo-Sa 07:00-20:00
+T|52.20013|8.79261||
+T|52.20027|8.79937||Mo-Tu 08:00-16:00; We 08:00-12:30; Th 07:00-18:00; Fr 08:00-14:00
+T|52.20188|8.79383||Mo-Sa 10:00-17:00; Su 11:00-17:00
+T|52.20343|8.79570||
+T|52.20349|8.78852||Summer Sa 07:00-13:00; Winter Sa 08:00-13:00
+T|52.20516|8.79652||
+T|52.20529|8.79891||Mo-Su 06:00-20:00
+T|52.20820|8.79168||Mo-Su 09:00-19:00
+T|52.22288|8.79518||
+T|52.24084|8.62911||
+T|52.24147|8.63048||
+T|52.24402|8.63015||
+T|52.26783|8.77451||
+T|52.29892|8.69292||
+W|52.20479|8.79691||

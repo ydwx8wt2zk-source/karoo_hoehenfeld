@@ -1,0 +1,48 @@
+B|49.14127|6.80827|Marie Blachère|Mo-Sa 06:30-19:30
+B|49.14713|6.85663|Metzinger|Tu-Su 07:00-12:00
+B|49.14787|6.81858|Patisserie Heitz|Mo-Fr 07:00-18:00; Sa 07:00-13:00; Su 07:00-12:30
+B|49.14795|6.81157|Metzinger Boulangerie Patisserie Salon de Thé|Mo-Su 06:30-18:00
+B|49.14819|6.82677|Boulangerie Cacopardo|Mo, Tu, Th-Sa 05:30-18:00; We 05:30-12:30; Su 07:00-13:30
+B|49.14826|6.81258|Boulangerie Patisserie Riehl|Th-Tu 07:00-18:00
+B|49.14826|6.81299|Aygül Boulangerie Patisserie Salon de Thé|Mo-Su 06:00-19:00
+B|49.17958|6.99779|La Baguette d'Alsting|
+B|49.18885|6.81571|Adolphs Brotladen|Mo-Fr 06:00-18:00; Sa 06:00-12:00; Su,PH 06:00-11:00
+B|49.18952|6.81603|Bäckerei|
+B|49.19059|6.96798|La Bouchée de Pain|Tu-Sa 04:45-13:00; Su 06:00-12:00
+B|49.19754|6.87489||
+C|49.17433|6.81129|Biergarten im Jagdschloss Karlsbrunn|Mo-Th off; Fr 15:00-19:00; Sa,Su,PH 12:00-19:00
+C|49.19994|6.92793|Francesco Gelateria Pasticceria|Mo-Sa 07:00-20:00; Su off
+F|49.13332|6.83774||
+F|49.14921|6.86058||
+F|49.15416|6.81900||
+F|49.15518|6.81954|Cimetière du quartier de Merlebach|
+F|49.15551|6.80260||
+F|49.15597|6.83664||
+F|49.16068|6.85226||
+F|49.16595|6.86826||
+F|49.16898|6.83261||
+F|49.17257|6.81025|Historischer Friedhof Karlsbrunn|
+F|49.17911|6.85449||
+F|49.17970|6.81784|Friedhof Karlsbrunn|
+F|49.18376|6.85800|Ehrenfriedhof|
+F|49.18549|6.86941||
+F|49.18580|6.81437||
+F|49.19002|6.88809|Cimetière de Forbach|
+F|49.19180|6.97288|Cimetière communal de Spicheren|
+F|49.19413|6.88694|Cimetière juif de Forbach|
+F|49.19960|6.92278||
+M|49.14246|6.81039|Lidl|Mo-Sa 08:00-20:00
+M|49.14324|6.81089|ALDI|Mo-Sa 08:00-20:00; PH off
+M|49.14361|6.80292|Carrefour Contact|Mo-Sa 08:00-20:00; Su closed
+M|49.14396|6.81470|NORMA|
+M|49.14823|6.80889|Auchan Supermarché|Mo-Sa 08:00-19:30
+M|49.14861|6.82062|Market Joud|
+M|49.15663|6.84386|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|49.17326|6.87979|ANKA Supermarché & Boucherie|Mo-Sa 08:00-19:30
+M|49.17615|6.87660|Lidl|Mo-Sa 08:00-20:00; PH,Su closed
+M|49.17731|6.87977|Prodor|
+M|49.19106|6.96522|Carrefour Express|Mo-Sa 08:00-20:00; Su 09:00-12:00
+T|49.17291|6.81367||
+W|49.17166|6.82237||
+W|49.18140|6.84625|Brunnen|
+W|49.19122|6.82029||

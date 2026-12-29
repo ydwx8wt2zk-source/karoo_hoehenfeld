@@ -1,0 +1,18 @@
+B|49.54098|9.08026|Brotkorb|Mo-Fr 06:15-10:15; Sa 06:30-10:30; PH off
+B|49.56059|9.19243|Schell Backshop|Tu, Th, Sa 06:00-11:00
+F|49.50360|9.13061|Friedhof Reisenbach|
+F|49.50668|9.15400|Friedhof Scheidental|
+F|49.51003|9.00514|Friedhof Hebstahl|
+F|49.52514|9.06242|Friedhof Friedrichsdorf|
+F|49.53096|9.07320|Friedhof Kailbach|
+F|49.54069|9.15805|Friedhof Schloßau|
+F|49.56029|9.19734|Friedhof Donebach|
+F|49.56709|9.07255|Friedhof Schöllenbach|
+F|49.57399|9.09165|Friedhof Hesselbach|
+F|49.59129|9.18077|Friedhof Preunschen|
+F|49.59612|9.16107|Friedhof Ottorfszell|
+M|49.58686|9.18471||Mo, Th, Fr 09:00-12:00, 16:00-18:00; We 09:00-12:00; Sa 09:00-13:00
+T|49.50370|9.13009||
+T|49.50691|9.15424||Mo-Su 07:00-20:00
+W|49.50359|9.13028||
+W|49.50689|9.15407||

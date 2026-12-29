@@ -1,0 +1,14 @@
+B|54.21968|9.27827|Mien Bäcker|Mo-Fr 05:30-18:00; Sa 05:30-13:00; Su,PH off
+B|54.22007|9.28214|Mühlen Bäcker|Mo-Fr 06:00-18:30; Sa 06:00-16:00; PH closed
+B|54.26661|9.29579|Eiderland Bäckerei|
+B|54.26676|9.29652|Eiderland Bäckerei|
+C|54.21994|9.28084|Snövit|
+F|54.21591|9.39523|Friedhof Wrohm|
+F|54.21737|9.27286|Friedhof Tellingstedt|
+F|54.23090|9.37482||
+F|54.26157|9.29212||
+M|54.21447|9.37823|Ihr kaufmann Wrohm|Mo-Tu,Th-Fr 06:00-12:00,14:00-17:45; We,Sa 06:00-12:00; PH unknown
+M|54.22013|9.27791|Aldi|Mo-Sa 07:00-20:00; PH off
+M|54.22021|9.27872|Rewe|Mo-Sa 07:00-22:00; PH off
+M|54.23673|9.36967|Ihr Kaufmann|Mo-Tu,Th-Fr 06:00-12:00,15:00-18:00;We 06:00-12:00;PH closed
+M|54.29653|9.24373|Markttreff|

@@ -1,0 +1,26 @@
+B|52.90518|8.57849|Weymann|Mo-Fr 07:00-20:00; Sa 07:00-19:00; Su 07:30-17:00
+B|52.90723|8.58246|Bäcker Meyer Mönchhof|Mo-Sa 06:30-18:00
+B|52.90936|8.58747|Bäckermeister Haferkamp|
+B|52.90973|8.59887|Behrens-Meyer|Mo-Fr 06:00-18:00; Sa 06:00-16:00; Su 08:00-11:00
+C|52.90143|8.44701|Landbäckerei Tönjes|Mo-Fr 05:30-18:00; Sa 05:30-17:00; Su 07:00-17:00
+C|52.90809|8.58711|Eiscafé Venezia|Mo-We 11:00-21:30; Th-Su 10:00-21:30
+C|52.91371|8.42690|Lavazza|
+C|52.91515|8.42248|Lavazza|
+C|52.96663|8.44996|Café|Mo-Tu 14:00-18:00; We-Fr off; Sa-Su 14:00-18:00
+C|52.97401|8.57279|WaldCafé|Su 14:00-18:00
+F|52.90151|8.44378|Jüdischer Friedhof|
+M|52.90132|8.44887|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|52.90159|8.44982|Aldi Nord|Mo-Sa 08:00-21:00; Su,PH off
+M|52.90524|8.57793|Aldi|Mo-Sa 07:00-20:00; Su,PH off
+M|52.90534|8.57890|inkoop|Mo-Sa 07:00-21:00; Su,PH off
+M|52.90681|8.58033|Jantzon|Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 08:00-21:00
+M|52.90705|8.58248|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|52.90732|8.58436|Cord Nienber|
+M|52.90785|8.58710|der kleine Weinladen|
+M|52.90967|8.59845|Lidl|Mo-Sa 07:00-21:00; Su,PH off
+T|52.90495|8.44199||
+T|52.91389|8.42405||
+T|52.91494|8.42563||
+T|52.91509|8.42251|Öffentliches WC|
+T|52.94760|8.53595||24/7
+T|52.95442|8.55413||24/7

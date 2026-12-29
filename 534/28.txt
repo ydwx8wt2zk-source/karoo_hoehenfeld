@@ -1,0 +1,28 @@
+B|53.44085|5.63849|P.J. de Boer|Mo-Fr 08:00-17:30; Sa 08:00-17:00
+B|53.44524|5.77224|Bakkerij de Jong|Mo-Fr 07:30-17:00; Sa 07:30-16:45
+B|53.44559|5.77328|Bakkerij Rijpstra|
+C|53.44114|5.63712|Kaasboerderij Ameland|Mo-Sa 09:00-17:00; Su off
+C|53.44350|5.63476|Ensing en Toon|Th-Su 10:00-17:00
+C|53.44351|5.63477|Ensing en Toon|Tu-Su 10:00-21:00
+C|53.44520|5.77208|Konditorei de Jong|Mo-Sa 09:30-17:00
+C|53.44544|5.77292|Puur|
+C|53.44564|5.77302|Van Heeckeren Grandcafé|
+C|53.45048|5.63718|Duvelshoek|
+C|53.45952|5.75564|Ameland Adventure|
+F|53.43527|5.62532||
+F|53.43568|5.64150||
+F|53.44157|5.68884||
+F|53.44676|5.76738||
+F|53.44711|5.77894||
+F|53.44834|5.78227|Algemene begraafplaats Ameland|
+M|53.44129|5.63660|PLUS|Mo-Th,Sa 08:00-18:00; Fr 08:00-20:00; Su 08:00-13:00
+M|53.44242|5.77488|Jumbo|Mo-Fr 08:30-18:00; Sa 08:30-17:00
+M|53.44518|5.68658|SPAR Manje|Mo-Fr 08:30-18:00; Sa 08:30-17:00
+M|53.44627|5.77098|SPAR van der Veen|Mo-Th 08:30-17:30; Fr 08:30-18:00; Sa 08:30-17:00; Su off
+M|53.45060|5.63751|Minimarkt Boomhiemke|Mo 08:30-19:00; Tu-Th 08:30-19:30; Fr 08:00-19:00; Sa-Su 08:00-16:30
+M|53.45765|5.77296|Supermarket Strandcamping Duinoord|
+T|53.44508|5.77031||
+T|53.44818|5.77975||
+T|53.44923|5.62574|Vuurtoren|
+T|53.45211|5.77962||
+T|53.45778|5.77329||

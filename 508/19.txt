@@ -1,0 +1,114 @@
+B|50.82176|3.89371|Patisserie Etienne|
+B|50.85683|3.89441|Café-klesj|
+B|50.86674|3.81295|Bakkerij Sint-Anna|
+B|50.86807|3.80908|Bakkerij Ignace|
+B|50.86913|3.81362||
+B|50.86928|3.81309||
+B|50.86955|3.81021|Bakkerij François|
+B|50.87122|3.80964|Bakkerij Marysse|
+B|50.87224|3.81626|Bakkerij Serbruyns|
+B|50.87408|3.91336|Bakkerij Wim & Myriam|Mo-Sa 07:00-19:00; We off
+B|50.88376|3.88847|Van Hecke|Mo-Sa 06:00-19:00; Su,PH 06:00-18:00
+B|50.88638|3.98174|Bakkerij Lauwereys|
+B|50.88947|3.99030|François|Mo-Fr 07:00-18:30; Sa 07:30-18:30; Su 07:30-14:00
+B|50.89295|3.80092|Bakkerij Bolleke|
+B|50.89533|3.85397|Van Hecke|Mo-Su 06:00-19:00; PH 06:00-18:00
+B|50.89670|3.88229||
+B|50.89903|3.82760|Aernoudt|Mo-Fr 06:00-18:30; Sa-Su 06:00-18:00
+B|50.89909|3.82757||
+C|50.80205|3.92149|Sportief|
+C|50.80408|3.96392|D'Overkant|We-Su 10:00-18:00
+C|50.80447|3.82254|De Kartuizer|
+C|50.80693|3.85898|'t Karrewiel|
+C|50.80723|3.85676|Sint-Jan|
+C|50.80761|3.85803|Click-Track Drinks and Bites|Mo-Sa 10:00-20:00
+C|50.81719|3.99478|Kristoffel Sport|
+C|50.81748|3.82233|'t Kelderke|
+C|50.84664|3.97518|Pri•sterhof|
+C|50.85508|3.81455|'t Kibbelhof|
+C|50.85525|3.81363|Café 't Kelderke|
+C|50.85797|3.96007|Madelon|
+C|50.86389|3.98157||
+C|50.86917|3.81170|Judy's Bakeaway|
+C|50.87219|3.91135|'t Wijnantshof|
+C|50.88276|3.89078|NR.20 Koffiebar|
+C|50.88390|3.89196|Koffiebar Coffee & Ride|We 08:30-17:30; Th 13:00-17:30; Fr-Su 10:00-17:30
+C|50.88435|3.89346|Brasserie 14|
+C|50.88786|3.83019|Ontmoetingscentrum|
+C|50.88954|3.97016|Koffiehuisje Het Boontje|We-Su 11:00-18:00
+C|50.88964|3.80863|Brasserie Elene|
+C|50.89200|3.94919|Groot Geluk voor de Heilige en de Zondaar|
+C|50.89204|3.94957|Hoeve Van Den Bossche|
+C|50.89849|3.94055|'t Hoefijzer|
+F|50.80340|3.96739|Begraafplaats Zandbergen|
+F|50.80404|3.82228|Begraafplaats Sint-Martens-Lierde|
+F|50.80532|3.93140|Begraafplaats Idegem|
+F|50.80760|3.85699||
+F|50.81297|3.91758||
+F|50.81641|3.99681||
+F|50.81681|3.92809||
+F|50.81740|3.96180|Begraafplaats Appelterre-Eichem|
+F|50.82176|3.84456|Begraafplaats Sint-Maria-Lierde|
+F|50.82180|3.89525||
+F|50.82310|3.95026||
+F|50.82581|3.89516|Begraafplaats Ophasselt|
+F|50.82636|3.99028||
+F|50.83786|3.95427|Begraafplaats Aspelare|
+F|50.83832|3.99510|Begraafplaats Outer|
+F|50.83983|3.88826||
+F|50.84314|3.88111|Begraafplaats Steenhuize-Wijnhuize|
+F|50.84504|3.96813|Begraafplaats Nederhasselt|
+F|50.84916|3.92458||
+F|50.85574|3.89103|Begraafplaats Sint-Lievens-Esse|
+F|50.85589|3.81498|Begraafplaats Erwetegem|
+F|50.85873|3.81800|Begraafplaats Godveerdegem|
+F|50.85936|3.82071||
+F|50.86330|3.81504|Begraafplaats Zottegem|
+F|50.87242|3.91537|Begraafplaats Woubrechtegem|
+F|50.87257|3.91578||
+F|50.87327|3.82595|Begraafplaats Grotenberge|
+F|50.88160|3.95477||
+F|50.88480|3.95267|Begraafplaats Heldergem|
+F|50.88775|3.88983|Begraafplaats Herzele|
+F|50.88815|3.82979||
+F|50.88880|3.94268|Begraafplaats Aaigem|
+F|50.88895|3.80964|Begraafplaats Elene|
+F|50.89100|3.91173|Begraafplaats Ressegem|
+F|50.89119|3.99485|Begraafplaats Kerksken|
+F|50.89567|3.85368||
+F|50.89750|3.84539|Begraafplaats Hillegem|
+F|50.89895|3.83755||
+M|50.82025|3.88692|Delhaize|
+M|50.83508|3.99477|Jumbo|Mo 13:00-20:00; Tu-Sa 08:00-20:00; Su 08:30-12:00
+M|50.83514|3.99535|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00
+M|50.86213|3.84005|AD Delhaize|Mo 13:00-20:00; Tu-Fr 07:30-20:00; Sa 07:30-19:00; Su,PH 07:30-12:00; Dec 25 off; Jan 1 off
+M|50.86555|3.81346|Slagerij en Voeding Mons|
+M|50.86816|3.80792|Louis Delhaize|Mo-Su 08:00-19:00; Th off
+M|50.86937|3.81197|Voedingswinkel Zottegem|
+M|50.87045|3.81046|Carrefour Market|Mo-Sa 08:00-19:00
+M|50.87053|3.81102|Carrefour Market|
+M|50.87082|3.81052|Tsjakamaka original|
+M|50.87122|3.81038|Tsjakamaka|
+M|50.87159|3.81020|Nachtwinkel Sharma|
+M|50.87697|3.81574|Bio-Planet|Mo-Th,Sa 09:00-19:30; Fr 09:00-20:00
+M|50.87827|3.81707|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00
+M|50.87857|3.81840|Shell Shop|
+M|50.87908|3.81791|ALDI|Mo-Sa 08:30-19:00
+M|50.87915|3.82853|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.88330|3.88850|Discount Sonck|
+M|50.88358|3.83019|Albert Heijn|Mo 12:00-20:00; Tu-Sa 08:00-20:00; Su 09:00-11:45
+M|50.88648|3.89252|Carrefour|
+M|50.88911|3.93674|Prima|
+M|50.89041|3.99186|Dozi Avondwinkel|
+M|50.89749|3.88042||
+M|50.89815|3.87150|Lidl|
+M|50.89894|3.82814|Wel'come|Mo-Fr 05:00-20:00; Sa-Su 06:00-19:00
+M|50.89912|3.87740|ALDI|Mo-Sa 08:30-19:00
+T|50.86386|3.98151||
+T|50.88719|3.88958||
+T|50.89718|3.88001||
+W|50.80377|3.82294||
+W|50.81249|3.82465||
+W|50.82633|3.99013||
+W|50.83074|3.83940||
+W|50.89095|3.91149||

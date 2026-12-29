@@ -1,0 +1,46 @@
+B|52.50062|9.11887|Bäckerei Schwerdtfeger|Mo-Fr 06:00-18:00; Sa 06:00-12:00; Su 07:00-10:00
+B|52.50572|9.11417|Bäckerei Simon|
+B|52.51058|9.07753|Landbäckerei Niemeyer|Mo-Fr 06:30-17:00; Sa 06:30-13:00; Su 08:00-11:00,14:00-17:00
+B|52.51069|9.07548|Bertermann|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 06:00-17:00
+B|52.51285|9.07792|Bertermann|Mo-Sa 06:00-19:00
+B|52.56396|9.02724|Landbäckerei Niemeyer|Mo-Fr 07:00-18:00; Sa 07:00-16:00
+B|52.56542|9.12818|Bäckerei Deicke|Mo-Fr 07:00-18:30; Sa 07:00-18:00; Su 07:30-10:30
+B|52.56766|9.02717||
+B|52.56841|9.03088|Landbäckerei Niemeyer|Mo-Fr 06:00-12:30; Sa 06:00-12:00; Su 07:30-11:00
+C|52.50946|9.03965|Früchtehof Graue|Sa,Su 14:00-18:00
+C|52.51085|9.07682|Eiscafé Martino|
+C|52.51144|9.07388|Eiscafé Venezia|Mo-Su,PH 10:00-20:00
+C|52.55751|9.11921|Hofcafé Backhaus|Su 14:00-18:00 "Während der Heidelbeerernte"
+C|52.58619|9.02335|Lebensgarten Steyerberg|
+C|52.58843|9.14040|Garbes Storchennest|We-Su 09:00-12:00,14:30-18:00
+F|52.50232|9.10923|Friedhof Leese|
+F|52.50351|9.11297||
+F|52.51312|9.07121|Friedhof Stolzenau|
+F|52.51522|9.11619|alter jüdischer Friedhof Leese|
+F|52.51786|9.06336|Friedhof Holzhausen|
+F|52.52869|9.07742|Jüdischer Friedhof|
+F|52.53523|9.07094|Neuer Friedhof|
+F|52.53540|9.07715|Alter Friedhof|
+F|52.55799|9.12422||
+F|52.56989|9.03693||
+F|52.57645|9.07420|Friedhof Wellie|
+F|52.58710|9.14840||
+F|52.59108|9.09366||
+F|52.59628|9.15652|Friedhof Leeseringen|
+F|52.59667|9.08694||
+M|52.50604|9.11430|Leeser Dorfladen|Mo-Fr 08:00-13:00,15:00-18:00; Sa 08:00-14:00
+M|52.51117|9.06151|EDEKA Center Kirchhoff|Mo-Sa 07:00-21:00
+M|52.51278|9.07821|REWE|Mo-Sa 06:00-21:30
+M|52.51925|9.06664|R Markt|
+M|52.52274|9.07762|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|52.52323|9.07501|Lidl|Mo-Sa 07:00-21:00
+M|52.56087|9.12262|Jendo Markt|
+M|52.56383|9.02723|Nahkauf|Mo-Sa 07:30-20:00
+M|52.56531|9.12844|Netto Marken-Discount|Mo-Sa 07:00-22:00; PH off
+M|52.56765|9.02735|Edeka|Mo-Sa 07:00-21:00
+T|52.56302|9.09127||
+T|52.59991|9.10024||
+W|52.51023|9.07739||
+W|52.51024|9.08073||
+W|52.51125|9.08026||
+W|52.56739|9.02562||

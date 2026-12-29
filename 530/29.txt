@@ -1,0 +1,42 @@
+B|53.04916|5.83626|Bakkerij Marten Boonstra|
+B|53.09629|5.84001|Bakkerij Boonstra|
+C|53.03092|5.83530|Theeschenkerij Nije Skou|Apr 1-Oct 15 Mo-Su 10:00-20:00
+C|53.03829|5.91245|Rustpunt Camperplak en Rustpunt it Fjûrlân|
+C|53.04269|5.94283||
+C|53.04675|5.89337|Rustpunt Diniekookt|
+C|53.04832|5.82574|De Koken|May-Sep: Fr 16:00-21:30; May-Sep: Sa,Su 08:30-20:00; week 29-32 Mo-Su 08:30-20:00
+C|53.04900|5.99860|Café Rolbrêge|
+C|53.05008|5.83349|Kromme Knilles|
+C|53.05309|5.80700|IJsboerderij Boereiis|Mo-Su 10:00-20:00
+C|53.06978|5.86883|Koe en theehuis|
+C|53.09084|5.90553|Rustpunt It Lege Midden|
+C|53.09315|5.84490|Zeilcentrum|
+C|53.09595|5.83933|Bierhalle|
+C|53.09696|5.83958|Scoop|Mo-Su 12:00-20:00
+F|53.00488|5.96784||
+F|53.00594|5.86668||
+F|53.02894|5.99534||
+F|53.04730|5.89444||
+F|53.04947|5.89314|Gemeentelijke Begraafplaats Oldeboarn|
+F|53.05076|5.84541|Gemeentelijke Begraafplaats Akkrum|
+F|53.05364|5.85403|Begraafplaats Nes|
+F|53.09396|5.83591|Gemeentelijke Begraafplaats|
+F|53.09895|5.80023||
+M|53.03815|5.84877|Tamoil De Smarpot|Mo-Fr 06:00-22:00; Sa 07:00-22:00; Su 08:00-22:00
+M|53.04776|5.89491|By de Toer|Mo-Fr 08:00-18:00; Sa 08:00-17:00
+M|53.04803|5.83709|Poiesz|Mo-Sa 08:00-21:00; Su 09:00-20:00
+M|53.09431|5.83073|Jumbo|Mo-Sa 08:30-20:00; Th,Fr 08:30-21:00; Su 12:00-18:00
+M|53.09450|5.83206|Lidl|Mo-Sa 08:00-21:00; Su 10:00-18:00
+M|53.09508|5.83999|Poiesz|Mo-Th 08:00-20:00; Fr,Sa 08:00-21:00; Su 10:00-18:00
+T|53.04889|5.82570||
+T|53.04910|5.89654||
+T|53.05085|5.83217||
+T|53.06539|5.85091||
+T|53.06964|5.99785||
+T|53.08202|5.88501||
+T|53.09554|5.84418||
+T|53.09652|5.83940||
+T|53.09765|5.84177||
+W|53.04897|5.82443||
+W|53.08329|5.88485||
+W|53.09014|5.82237||

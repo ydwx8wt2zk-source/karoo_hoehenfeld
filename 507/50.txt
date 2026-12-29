@@ -1,0 +1,42 @@
+B|50.71397|10.12430|Pappert|Mo-Sa 07:00-20:00; Su 07:00-17:00
+B|50.71531|10.12101|Bäckerei Hilz|Mo-Fr 06:00-17:30; Sa 06:00-12:00
+B|50.71621|10.11782|Zobel's Bäckerei|Mo-Fr 06:00-17:00, Sa 06:00-11:00; Su,PH off
+B|50.71807|10.11602|Hilz|
+B|50.72200|10.11045|Bäckerei Hilz|Mo-Fr 06:30-17:00; Sa 06:00-12:00; Su,PH off
+B|50.74624|10.06257|Bächerei Schlotzhauer|
+B|50.76318|10.15584|Bäckerei Wilhelm|
+B|50.78333|10.12765|Schlotzhauers Backstube|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su,PH off
+B|50.79762|10.04720|Landbäckerei Rüger|
+B|50.79935|10.04568|Bäckerei Wahnschaffe|
+C|50.70004|10.01688|Café Im Kohlbachtal|Sa,Su,PH 12:00-18:00
+C|50.71259|10.12673|Café Rhem|Su-Th 12:00-20:00, Fr-Sa 12:00-23:00
+C|50.71500|10.11731|Bauernhof-Eis Pfaff|
+F|50.70163|10.16916|Friedhof Wiesenthal|
+F|50.71717|10.12374|Gemeindefriedhof|
+F|50.71791|10.11539||
+F|50.72292|10.11209|Gemeindefriedhof|
+F|50.72479|10.00231||
+F|50.72730|10.19690|Gemeindefriedhof Bernshausen|
+F|50.73249|10.17479||
+F|50.74027|10.02235||
+F|50.74038|10.02269|Gemeindefriedhof|
+F|50.74449|10.06775|Gemeindefriedhof|
+F|50.75597|10.08627|Alter Jüdischer Friedhof|
+F|50.75739|10.07436|Gemeindefriedhof|
+F|50.76120|10.15826|Gemeindefriedhof|
+F|50.76640|10.05496||
+F|50.77768|10.12827|Jüdischer Friedhof|
+F|50.78348|10.13181||
+F|50.78838|10.00089||
+F|50.79772|10.04903||
+M|50.71380|10.12429|EDEKA|Mo-Sa 07:00-20:00; Su,PH off
+M|50.71476|10.12392|ALDI Nord|Mo-Sa 07:00-20:00; Su,PH off
+M|50.71879|10.11660|Nahkauf|Mo-Fr 08:00-19:00; Sa 07:00-17:00; Su,PH off
+M|50.72500|10.00346|Bremen|
+M|50.78045|10.13202|EDEKA|Mo-Sa 08:00-20:00
+M|50.78322|10.12774|Nahkauf|Mo-Fr 08:00-19:00; Sa 07:00-17:00; Su,PH off
+M|50.79756|10.04721||
+T|50.70338|10.03209||24/7
+T|50.71240|10.12231||
+T|50.76941|10.05440||
+W|50.70202|10.09800|Hirtentränke|

@@ -1,0 +1,8 @@
+B|53.00328|10.09306|Rogosch|
+B|53.07120|10.00578|Le Petit Moulin|Mo-Su 07:30-18:00
+C|53.06996|10.01109|Heide-Wald-Haus-Café Iserhatsche|Mo-Su 10:00-18:00
+F|53.00911|10.09073|Friedhof Breloh|
+F|53.02168|10.01103|Friedhof Munster|
+M|53.00121|10.09022|Netto|Mo-Sa 07:00-20:00
+M|53.07135|10.00594|nahkauf|Mo,Fr 08:00-20:00; Tu-Th 08:00-18:30; Sa 08:00-19:00; Su 08:00-18:00
+T|53.09771|10.12788||

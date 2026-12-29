@@ -1,0 +1,44 @@
+B|49.40116|9.37944|Knast-Lädle|Fr 10:30-14:00; PH off
+B|49.40342|9.39067|Webers|
+B|49.40667|9.27734|Kiliansbäck|
+B|49.41558|9.28141|Bäckerei Englert|
+B|49.44294|9.33557|Backshop Klug|
+B|49.44427|9.28798|Fritzebäck `s Backstube|
+B|49.47802|9.36642|Bäckerei Eberle|
+C|49.40420|9.38951|Eiscafé Buon Gelato|Mo-Su 11:00-19:00
+C|49.44214|9.35494|Irenes Frühstückscafé|Mo,Tu,We,Fr,Sa 08:00-12:00; Th,Su,PH off
+C|49.46084|9.21113|Linus Schmitt|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:30-11:30,13:30-17:30
+C|49.46712|9.25796|Kaffee am Dorfbrunnen|
+C|49.47534|9.36489|Café & Bistro Auszeit|Tu,We 09:00-19:00, Th-Su 09:00-22:00, Mo off
+F|49.40021|9.22792|Friedhof Auerbach|
+F|49.40478|9.38618|Friedhof Adelsheim|
+F|49.40491|9.38928||
+F|49.40655|9.27238|Friedhof Mittelschefflenz|
+F|49.42097|9.27904|Friedhof Oberschefflenz|
+F|49.42554|9.22699|Friedhof Rittersbach|
+F|49.42670|9.20844|Friedhof Muckental|
+F|49.42858|9.29730|Friedhof Kleineicholzheim|
+F|49.43038|9.36822|Friedhof Zimmern|
+F|49.44131|9.34066|Friedhof Seckach|
+F|49.44202|9.35169||
+F|49.44942|9.28199|Friedhof Großeicholzheim|
+F|49.45191|9.36530|Friedhof Schlierstadt|
+F|49.45248|9.36707||
+F|49.45294|9.25180|Friedhof Heidersbach|
+F|49.46290|9.21557|Friedhof Limbach|
+F|49.46574|9.26273|Friedhof Waldhausen|
+F|49.46870|9.24130|Friedhof Scheringen|
+F|49.47766|9.36531|Friedhof Eberstadt|
+F|49.47883|9.21814|Friedhof Laudenberg|
+F|49.47923|9.31342|Familie Rüdt von Collenberg|
+F|49.47934|9.31363|Friedhof Bödigheim|
+F|49.48006|9.31039|Jüdischer Friedhof Bödigheim|
+F|49.48601|9.24393|Friedhof Einbach|
+F|49.49579|9.39330|Friedhof Götzingen|
+M|49.40660|9.27717|EDEKA Vogt|Mo-Sa 07:00-20:00
+M|49.44219|9.33591|Nahkauf|Mo-Fr 07:00-18:30; Sa 07:00-14:00
+M|49.45684|9.21344|diska|Mo-Sa 07:00-20:00
+M|49.49842|9.39226|Dorfladen Rinschbachtal|Mo-Su,PH 05:00-23:00
+T|49.40289|9.39033||24/7
+W|49.40227|9.39143||
+W|49.46864|9.24138||

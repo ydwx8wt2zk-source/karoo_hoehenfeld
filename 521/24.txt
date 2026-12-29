@@ -1,0 +1,53 @@
+B|52.11098|4.84277|Bakkerij de Leeuw|Mo-Fr 08:00-18:00; Sa 08:00-16:00
+B|52.11183|4.89400||
+B|52.16474|4.82944|Bakker de Kruijf|Mo,We-Fr 08:00-18:00; Tu 08:00-14:00; Sa 08:00-16:00
+B|52.19537|4.90394|Tersteeg|
+C|52.10831|4.97467|De Ooievaar|Mo-Fr 09:00-21:00
+C|52.11962|4.98332|Restaurant Laverie|Mo-Su 10:30-17:00
+C|52.12244|4.98552|Tuynhuis Gabrielle|Mo-Su 11:30-17:00
+C|52.13677|4.85890|Rustpunt de Oude Meije|
+C|52.14176|4.82481|De Meijetuin|
+C|52.14844|4.94741|Lunchcafe Abrona Kunst en Koffie|
+C|52.16444|4.82680|Theetuin Lekker knus Noorden|
+C|52.17640|4.90302|Eiland van Hein|
+C|52.17688|4.99593|Restaurant "De Meander"|
+C|52.18003|4.91884|Rustpunt B&B het Theepotje|
+C|52.18283|4.84171||
+C|52.18364|4.98822|Starbucks|Mo-Fr 06:00-20:00; Sa-Su 07:00-20:00
+C|52.19382|4.80861|Rustpunt Bos Veehouderij|
+F|52.10056|4.97331|Het Spijck|
+F|52.11135|4.84333||
+F|52.11171|4.89544||
+F|52.11674|4.89564||
+F|52.12558|4.89342||
+F|52.14503|4.95034||
+F|52.15029|4.94701|Algemene Begraafplaats Dreef|
+F|52.16321|4.82585||
+F|52.16854|4.83763||
+F|52.17194|4.99923|Oude Algemene Begraafplaats|
+F|52.17584|4.83016|Dierenbegraafplaats Zevenhoven|
+F|52.18852|4.97393||
+F|52.19179|4.97881|Oude begraafplaats NH Kerk|
+F|52.19652|4.90497||
+F|52.19692|4.92112||
+M|52.10868|4.98932|Landwinkel De Groene Ham|
+M|52.11161|4.89364|PLUS Romijn|Mo-Fr 08:00-20:00; Sa 08:00-18:00
+M|52.11544|4.83645|Gewoon Coop Compact|Mo-Sa 07:00-20:00; Su 10:00-17:00
+M|52.12146|4.99849|Fiets- en Tandemverhuur Verhoef|Tu-Fr 09:00-18:00; Sa 09:00-17:00
+M|52.14880|4.94902|PLUS|Mo-Fr 08:00-20:00; Sa 08:00-19:00
+M|52.16474|4.82967|Coop|Mo-Sa 08:00-20:00; Su 09:00-18:00
+M|52.18079|4.99904|Jumbo Peter Bogers|
+M|52.18366|4.98810|Shell Café|
+M|52.19004|4.98047|'t Winkeltje van Ter Aa|
+T|52.10533|4.88540||
+T|52.10604|4.88463||
+T|52.11976|4.98427||
+T|52.11983|4.98325||
+T|52.14489|4.83218||
+T|52.15127|4.82351||
+T|52.17043|4.99110||
+T|52.17606|4.86343||
+T|52.18265|4.95379||
+T|52.18369|4.98798|2theloo|
+T|52.18702|4.95315||
+W|52.11293|4.83376||

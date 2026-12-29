@@ -1,0 +1,73 @@
+B|50.80466|8.41005|Leinweber|
+B|50.81376|8.52740|Bäckerei Leinweber|
+B|50.81997|8.47999|Bäckerei Pitzer|Mo-Fr 06:30-12:30,14:00-18:00; Sa 06:30-12:30; Su 08:00-11:30
+B|50.82462|8.45017|Bäckerei Pitzer (geschlossen)|
+B|50.83999|8.47257|Schäfers Backstuben|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:30-17:30; PH 07:30-13:00
+B|50.84081|8.46890|Pitzer|
+B|50.84082|8.54103|Bäckerei Schmitt|
+B|50.85362|8.55125|Schäfers Backstuben|Mo-Fr 05:30-18:00; Sa 06:00-18:00; Su 06:00-17:00; PH 06:00-13:00
+B|50.85465|8.54666|Bäckerei Eckhardt|Oct-Apr Mo-Su 07:00-19:00; May-Sep Mo-Su 07:00-20:00
+B|50.85718|8.41526||
+B|50.85856|8.54895|Schwälmer Brotladen|Mo-Sa 07:00-21:00; Su 07:30-12:00; PH off
+B|50.87228|8.59570|Schäfers Backstuben|Mo-Fr 05:30-18:00; Sa 06:00-13:00; Su 07:30-10:30
+B|50.87249|8.59537|Bäckerei Leinweber|Mo-Fr 05:30-18:00; Sa-Su 06:00-10:30
+B|50.88380|8.54559||
+B|50.88383|8.54713||
+B|50.88710|8.45444|Schäfers Backstuben|Mo-Fr 05:30-18:00; Sa 05:30-18:00; Su 07:00-18:00
+C|50.85471|8.54669|Genussraum|Oct-Apr Mo-Su 07:00-19:00; May-Sep Mo-Su 07:00-20:00
+C|50.85628|8.54788|Eiszeit|
+C|50.86962|8.44119|Cafe-Q|
+F|50.80021|8.40909|Neuer Friedhof|
+F|50.80046|8.47944|Reihenpflegegräber|
+F|50.80065|8.47962|Friedhof Bottenhorn|
+F|50.80567|8.43687|Friedhof Frechenhausen|
+F|50.80651|8.41014|Alter Friedhof|
+F|50.81236|8.52156|Friedhof Holzhausen|
+F|50.82316|8.47825|Friedhof Steinperf|
+F|50.82764|8.55702|Friedhof Herzhausen|
+F|50.82802|8.44961|Friedhof Gönnern|
+F|50.83378|8.48468|Friedhof Obereisenhausen|
+F|50.83468|8.42429|Friedhof Oberhörlen|
+F|50.83849|8.44325|Friedhof Niederhörlen|
+F|50.83989|8.47766|Friedhof Niedereisenhausen|
+F|50.84381|8.53989|Friedhof Mornshausen|
+F|50.84427|8.52147|Friedhof Hommertshausen|
+F|50.84431|8.52169||
+F|50.84873|8.55834|Friedhof Friedensdorf|
+F|50.85210|8.58671|Friedhof Allendorf|
+F|50.85353|8.47311|Friedhof Quotshausen|
+F|50.85457|8.40969|Friedhof Oberdieten|
+F|50.85777|8.50147|Friedhof Silberg|
+F|50.86009|8.54325|Friedhof Dautphe|
+F|50.86828|8.47593|Friedhof Wolzhausen|
+F|50.86876|8.44471|Friedhof Niederdieten|
+F|50.87323|8.54192|Friedhof Wolfgruben|
+F|50.87859|8.55548|Friedhof Kombach|
+F|50.88300|8.45948|alter Friedhof|
+F|50.88300|8.55000|Friedhof Eckelshausen|
+F|50.88339|8.46597|Alter jüdischer Friedhof|
+F|50.88473|8.44681|Friedhof Breidenbach|
+F|50.88489|8.42853|Friedhof Kleingladenbach|
+F|50.89714|8.57511||
+M|50.81286|8.52640|Edeka Kuhl|
+M|50.83921|8.46723|Rewe|
+M|50.84008|8.46741|Aldi|Mo-Sa 08:00-20:00; PH off
+M|50.85391|8.54717|Lidl|Mo-Sa 07:00-21:00; PH off
+M|50.85406|8.55076|Raiffeisen|Mo-Fr 06:00-22:00; Sa 07:00-22:00; Su 07:00-22:00
+M|50.85527|8.54712|Aldi|Mo-Sa 07:00-21:00; PH off
+M|50.85880|8.54924|REWE|
+M|50.87228|8.59612|Nettes Lädchen|
+M|50.87228|8.59756|Knies+Lagotka Tankstelle Buchenau|Mo-Fr 05:30-21:00; Sa-Su 08:00-21:00
+M|50.88928|8.45270|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|50.89011|8.45328|Aral|Mo-Fr 06:00-21:30; Sa 08:00-20:00; Su,PH 09:00-20:00
+M|50.89190|8.45167|Aldi|Mo-Sa 08:00-20:00; PH off
+M|50.89208|8.45251|REWE|
+T|50.81265|8.52087||
+T|50.81760|8.48046||
+T|50.84845|8.55829||
+W|50.80021|8.40882||
+W|50.80625|8.41007||
+W|50.80650|8.41050||
+W|50.84836|8.55881||
+W|50.84851|8.55840||
+W|50.88026|8.42748||

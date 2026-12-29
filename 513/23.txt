@@ -1,0 +1,70 @@
+B|51.30152|4.74020|Bakkerij Boeckx|
+B|51.30153|4.74053|Verboven|
+B|51.33108|4.77364|Bakkerij Adriaensen - Adams|
+B|51.34220|4.65416|Cools|
+B|51.34222|4.60358|Jo|
+B|51.34398|4.75724|Bakker Gert|
+B|51.34586|4.75705|Verbraken|
+B|51.34656|4.67902|Van Opstal - Van Boxel|Tu-Fr 06:00-18:00, Sa 06:00-17:00, Su 06:00-13:00
+B|51.34706|4.64308|Atelier Co-Pains|
+B|51.34772|4.68203|Tiny|
+B|51.34774|4.76228|Jef Meeuwesen|
+B|51.34853|4.76049|Atelier Co pain|
+B|51.35100|4.64270||
+C|51.30037|4.73316|Central|
+C|51.30063|4.72833|Kasteelcafé 't Binnenhof|Apr-Sep Mo,Su 13:00-18:00; Nov-Mar Mo,Su 13:00-17:00; Jul-Aug We 14:00-17:00
+C|51.30088|4.73112|het alfabet|
+C|51.31854|4.60079|Merelhuisje|
+C|51.32929|4.63533|Cafe Trapke op|
+C|51.33022|4.77329|Café Sport|
+C|51.33024|4.77301|'t Zaaltje|
+C|51.33811|4.65767|'t Sentiment|Mo-Tu 09:00-18:00; Fr-Sa 09:00-18:00; Su 09:00-16:00
+C|51.34718|4.67885|De Klok|Tu,We,Sa,Su 10:00-18:00+; Th 08:00-18:00+
+C|51.34761|4.68144|Willem Tell|
+C|51.34787|4.76156|feestzaal Den Bakker|
+C|51.34853|4.76001|'t Centrum|
+C|51.35091|4.64311|Carré Confituur|Tu-Sa 08:30-17:00
+C|51.35112|4.64421|Den Doortrapper|Th-Su 14:00-01:00
+C|51.38134|4.67409|'t Boerenijsje|
+C|51.39329|4.76230||
+C|51.39819|4.64356|In De Kievit|
+C|51.39826|4.79490|De Guld|
+F|51.30117|4.69181|Begraafplaats Westmalle Sint-Martinus|
+F|51.30371|4.72712|Begraafplaats Oostmalle|
+F|51.30548|4.68747|Begraafplaats Westmalle Oude Molenstraat|
+F|51.32993|4.78168|Begraafplaats Sint-Jozef|
+F|51.34208|4.60587||
+F|51.34733|4.68032||
+F|51.34995|4.75274|Begraafplaats Rijkevorsel Centrum|
+F|51.35032|4.68768|Begraafplaats Sint-Lenaarts|
+F|51.35044|4.65063|Begraafplaats Brecht-centrum|
+F|51.39374|4.64286|Begraafplaats Loenhout|
+F|51.39844|4.79382||
+F|51.39982|4.76726|Begraafplaats Hoogstraten|
+M|51.30072|4.73385|Bali nachtwinkel|
+M|51.30193|4.77969||
+M|51.30219|4.73347|Spar|
+M|51.30338|4.73459|Delhaize|
+M|51.34267|4.60701||
+M|51.34437|4.75831|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|51.34667|4.76772|Lidl|
+M|51.34821|4.66639|Delhaize|Tu-Sa 08:00-20:00; Mo 13:00-20:00; Su,PH 08:00-13:00
+M|51.34902|4.75963|Carrefour|
+M|51.35299|4.63385|Aldi|
+M|51.35677|4.64037|Okay|Mo-Sa 08:00-19:30
+M|51.35772|4.64038|Carrefour|
+M|51.39099|4.75164|Colruyt|Mo-Sa 08:00-20:00; Fr 08:00-21:00
+M|51.39806|4.76043|Delhaize|
+M|51.39907|4.64300|Den Huffel|
+M|51.39978|4.75735|Carrefour|
+T|51.30047|4.72811||
+T|51.30193|4.77966||
+T|51.30225|4.74450||
+T|51.30253|4.74127||Mo,We-Th 09:00-12:00,13:00-15:30; Tu 09:00-12:00,17:30-20:00; Fr 09:00-12:00
+T|51.32809|4.60583||
+T|51.32940|4.78206||
+T|51.34246|4.74874||
+T|51.34703|4.67932||24/7
+T|51.35035|4.75847||
+T|51.39852|4.64322||
+W|51.32912|4.63520||

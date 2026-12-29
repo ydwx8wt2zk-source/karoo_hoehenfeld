@@ -1,0 +1,41 @@
+B|53.44865|8.60099|Stoteler Backstübchen|
+B|53.47442|8.65132|Starke Bäcker|Mo-Sa 07:00-18:30; Su 08:00-11:00
+B|53.47454|8.65255|Stadtbäckerei Engelbrecht|Mo-Sa 06:30-19:00; Su 07:30-13:30
+B|53.48367|8.68478|Landbäckerei zur Horst|Mo-Fr 06:30-18:00; Sa 06:30-17:00; Su 07:30-10:30
+B|53.49088|8.60026|Haferkamp|Mo-Sa 07:00-20:00; PH off
+C|53.44680|8.60157|Café International – Stotel|Mo 17:00+
+C|53.47276|8.65109|Café Willkommen - Loxstedt|
+C|53.47288|8.72389|Genuss Tanke|
+C|53.48548|8.60914|Erdbeer-Café Elisabeth|
+C|53.48623|8.60973|PipiKaka Eis|
+F|53.40808|8.78836||
+F|53.41352|8.63740||
+F|53.42038|8.77642|Friedhof Elfershude|
+F|53.42506|8.71308||
+F|53.42839|8.74683|Friedhof Lunestedt-Freschluneberg|
+F|53.43985|8.75109|Friedhof Lunestedt-Westerbeverstedt|
+F|53.44127|8.60334|Jewish Cemetery|
+F|53.46249|8.76561|Friedhof|
+F|53.46663|8.64527|Friedhof Loxstedt|
+F|53.47006|8.64764||
+F|53.47233|8.70200||
+F|53.47737|8.67221||
+F|53.49038|8.69598|Friedhof Bexhövede|
+F|53.49455|8.70840|Friedhof Donnern|
+M|53.44002|8.73369|nah und gut|PH off
+M|53.44775|8.60347|nah & gut Lachowicz|Mo-Sa 07:30-21:00; Su off
+M|53.46600|8.64029|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|53.47007|8.64514|Bremerhavener Tafel Ausgabestelle Loxstedt|
+M|53.47456|8.65305|E center Schomacker|Mo-Sa 08:00-21:00; PH off
+M|53.47473|8.65139|Lidl|Mo-Sa 08:00-21:00
+M|53.47483|8.65257|Aldi Nord|Mo-Sa 07:00-21:00; PH off
+M|53.48255|8.68691|RAISA eG|24/7
+M|53.48360|8.68509|nah & gut Schomacker|Mo-Sa 08:00-20:00; Su off
+M|53.49117|8.60112|Kaufland|Mo-Sa 07:00-22:00; PH off
+T|53.47180|8.65062||
+T|53.47756|8.61746||
+T|53.47761|8.61569||
+T|53.48507|8.60941||
+T|53.48642|8.60923||
+W|53.46607|8.64546||
+W|53.46739|8.64521||

@@ -1,0 +1,46 @@
+B|50.31593|9.06832|Hecke Bäcker|Mo-Sa 06:00-12:00; Su 07:30-11:00; PH off
+B|50.32564|9.04919|Hilß|
+B|50.32606|9.04826|Leiß|
+B|50.32859|9.04796|Bäckerei Frech|
+B|50.35392|9.05089|Naumann|Mo-Sa 06:00-19:00; Su 07:00-11:00
+B|50.35454|9.05304|Bäckerei Frech|
+B|50.39277|9.13550|Bäckerei Pappert|Mo-Fr 08:00-20:00; Sa 08:00-20:00; Su,PH 07:00-11:00
+C|50.30634|9.00739|Bistro im Museumsbau|Tu-Su 10:00-18:00
+C|50.35333|9.05042|Eiscafe Cortina|Mo-Fr 10:00-22:00; Su 11:00-20:45
+C|50.39189|9.13296||
+F|50.30612|9.08782|Friedhof Wolf|
+F|50.31194|9.04746|Friedhof Rohrbach|
+F|50.31433|9.18831|Friedhof Rinderbügen|
+F|50.31473|9.00168|Friedhof Glauberg|
+F|50.31719|9.06522|Friedhof Aulendiebach|
+F|50.31737|9.06482||
+F|50.32136|9.12161||
+F|50.32160|9.10769|Friedhof Dudenrod|
+F|50.32650|9.01762|Friedhof Stockheim|
+F|50.32721|9.05148|Friedhof Bleichenbach|
+F|50.32805|9.17570|Friedhof Michelau|
+F|50.33990|9.03591|Friedhof Selters|
+F|50.34361|9.00751|Friedhof Effolderbach|
+F|50.34361|9.09064|Friedhof Bergheim|
+F|50.35431|9.16662|Friedhof Bindsachsen|
+F|50.35631|9.03904|Friedhof Wippenbach|
+F|50.35792|9.05989|Friedhof Ortenberg|
+F|50.36403|9.11656|Friedhof Usenborn|
+F|50.36487|9.01544|Friedhof Bellmuth|
+F|50.36524|9.14977|Friedhof Gelnhaar|
+F|50.37322|9.06704|Friedhof Eckartsborn|
+F|50.37332|9.03843|Friedhof Bobenhausen|
+F|50.37794|9.08964|Friedhof Lißberg|
+F|50.38694|9.19480|Friedhof Wenings|
+F|50.38898|9.13334|Friedhof Hirzenhain|
+F|50.39427|9.07295|Friedhof Schwickartshausen|
+F|50.39482|9.01740|Friedhof Wallernhausen|
+M|50.32153|9.01169|NORMA|Mo-Sa 08:00-20:00; PH off
+M|50.32791|9.00700|Rewe|Mo-Fr 07:00-20:00; Sa 07:00-20:00
+M|50.32965|9.19301|Hofstüberl Wolferborn, Frischeprodukte, Bio-Lebensmittel|Tu-Fr 11:00-13:00,16:00-19:00; Sa 08:30-13:00
+M|50.35314|9.04922|PENNY Ortenberg|Mo-Sa 07:00-20:30
+M|50.35417|9.05083|EDEKA Olbrich|Mo-Sa 07:00-20:00
+M|50.39267|9.13535|EDEKA Ignatenko|Mo-Sa 08:00-20:00
+T|50.30635|9.00723||
+T|50.37461|9.08352||
+W|50.35712|9.05537||

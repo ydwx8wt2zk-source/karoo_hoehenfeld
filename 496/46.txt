@@ -1,0 +1,52 @@
+B|49.64468|9.21774|Stadtbäckerei Sternheimer|
+B|49.64471|9.21959|Bäckerei Schlär|Mo-Fr 05:30-18:00; Sa 05:30-12:00; PH off
+B|49.66783|9.21568|Bäckerei Stich|Mo-We 06:30-13:00;Th,Fr 06:30-18:00;Sa 06:00-12:00;PH off
+B|49.69951|9.25116|Mayer's Bäck|Mo-Fr 07:00-17:00; Sa 07:00-13:00
+C|49.64264|9.21929|Café Schloßmühle|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 13:00-17:00
+C|49.64461|9.21795|Cafe Bilz|Mo 09:00-13:00; We-Su 09:00-18:00
+C|49.64466|9.21948|Eiscafe Dolomiti|Mo-Su 12:00-18:00
+C|49.64830|9.21954|Der Brotmacher|Mo-Sa 06:00-20:00; Su 07:00-15:00
+C|49.66483|9.21831|Anita's Cafelädchen|
+C|49.69931|9.25246|Eiscafe Cortina|
+C|49.69940|9.25276|Cafe Sell|Mo,Th,Fr 09:00-18:00; Sa 08:00-18:00; Su,PH 09:30-18:00
+C|49.69949|9.25325|Luvi|Tu-Su 11:00-19:00
+C|49.69951|9.25425|Onkel's Kaffeehaus|Mo-Fr 11:30-17:00; Sa,Su,PH 10:00-17:00
+C|49.69956|9.25214|Café Mocha|Mo-Tu,Su off; We-Fr 10:30-17:00; Sa 10:00-17:00
+C|49.69967|9.24986|Café Ginkgo|We-Su 10:00-22:00
+C|49.69998|9.25512|Eis Azzurra|PH,Mo-Su 11:00-22:00
+F|49.60070|9.25077|Friedhof Zittenfelden|
+F|49.61433|9.20020|Friedhof Buch|
+F|49.62121|9.29680|Friedhof Rippberg|
+F|49.62288|9.26533|Friedhof Hambrunn|
+F|49.62466|9.32360|Friedhof Gerolzahn|
+F|49.62734|9.37270|Friedhof Glashofen|
+F|49.63270|9.38952|Friedhof Wettersdorf|
+F|49.63595|9.31494|Friedhof Gottersdorf|
+F|49.63740|9.24677|Friedhof Schneeberg|
+F|49.64055|9.34774|Friedhof Reinhardsachsen|
+F|49.64152|9.23108|Friedhof Amorbach|
+F|49.65722|9.39121|Friedhof Guggenberg|
+F|49.65835|9.28043|Friedhof Reichartshausen|
+F|49.66302|9.35320|Friedhof Heppdiel|
+F|49.66643|9.21767|Friedhof Weilbach|
+F|49.66780|9.31483|Friedhof Schippach|
+F|49.67019|9.39094|Friedhof Riedern|
+F|49.67844|9.28883|Friedhof Wenschdorf|
+F|49.69078|9.37112|Friedhof Umpfenbach|
+F|49.69258|9.22152|Friedhof Breitendiel|
+F|49.69289|9.39512|Friedhof Richelbach|
+F|49.69988|9.25728|Alter Jüdischer Friedhof|
+M|49.63987|9.24727|nah & gut|
+M|49.64442|9.21858|Löwen Markt|Mo-Fr 09:00-13:00,15:00-19:00; Sa 09:00-13:00; PH off
+M|49.64732|9.21962|Lidl|Mo-Sa 08:00-20:00
+M|49.64831|9.21913|Edeka|Mo-Sa 08:00-20:00
+M|49.66773|9.21568|Weilbacher Regionalmarkt|Mo-We 06:30-13:00; Th, Fr 06:30-18:00; Sa 06:00-12:00
+T|49.61375|9.33904||
+T|49.63727|9.31204||
+T|49.63836|9.31265||
+T|49.63950|9.24658||08:00-20:00
+T|49.64313|9.21901||
+T|49.64712|9.22171||
+T|49.69869|9.25043||
+T|49.69987|9.24848||
+W|49.62223|9.28986||

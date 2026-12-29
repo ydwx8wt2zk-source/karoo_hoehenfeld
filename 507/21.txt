@@ -1,0 +1,227 @@
+B|50.71282|4.38243|Le Bon Pain|
+B|50.71456|4.39903|Maison Dandoy|Mo-Sa 10:30-13:30,14:00-18:30
+B|50.71599|4.38873|Grain de Vie a.s.b.l.|Mo-Fr 10:00-17:00
+B|50.71622|4.39896|The Donut Factory|Tu-Sa 10:00-18:00; PH off
+B|50.71785|4.39620|Ducobu|Tu-Sa 07:00-18:30; Su 07:00-16:00
+B|50.71875|4.39759|Lilicup - Waterloo|Tu-Sa 11:00-12:30,13:00-18:30; Su 11:00-17:00
+B|50.71937|4.21642|Bakkerij Pierret|
+B|50.72003|4.26195|Brock|We 06:30-18:00; Th-Fr 06:30-17:00; Sa 06:00-15:00; Su 06:00-13:00
+B|50.72062|4.39759|Les Tartes de Françoise|
+B|50.72858|4.24250|Bakkerij Terrijn|Mo-Su 07:00-18:00; We off
+B|50.73051|4.29781|Bakkerij Patisserie Deneyer|We-Fr 06:30-18:00; Sa 07:00-16:00; Su 07:00-14:00
+B|50.73415|4.24200|Au Croquant|Tu-Fr 06:30-18:00; Sa 07:00-16:00; Su 07:00-14:00
+B|50.73458|4.23025|L'Atelier|06:00-18:00
+B|50.73614|4.23585|Josse Locus|Mo-Sa 07:00-18:00
+B|50.73657|4.23758|Zucchero|We-Sa 08:00-18:00; Su 08:00-16:00
+B|50.73692|4.23705|Patisseriem|Th 09:00-17:00; Fr-Sa 08:00-17:00; Su 08:00-12:00
+B|50.74143|4.33764|Andy|
+B|50.74407|4.34607||
+B|50.74532|4.26814|Josse Locus|Mo-Sa 07:00-18:00
+B|50.74589|4.27597|'t Boterkoekje|Mo-Sa 07:00-18:30; Su 07:00-17:00
+B|50.75677|4.38171|Boulangerie Du Parvis|
+B|50.75754|4.38081|La Ferme du Hameau de Roy|Tu-Su 07:00-19:00
+B|50.76187|4.27669|Bakkerij Roobaert|
+B|50.76624|4.27445|La Martine|
+B|50.76665|4.27495||
+B|50.77328|4.33552||
+B|50.77806|4.24569|Josse Locus|Mo-Sa 07:00-18:00
+B|50.77857|4.24379|'t Boterkoekje|Mo-Sa 06:30-18:30; Su 06:30-16:00
+B|50.77978|4.32522|La Boulangerie Française|Tu-Fr 07:00-18:30; Sa 07:30-18:30; Su 07:30-15:00
+B|50.78401|4.29282|Gilberto & Martine|
+B|50.78436|4.37822|Le Saint-Aulaye Fort Jaco|
+B|50.78710|4.27048|Het Lindeke|
+B|50.78916|4.37478|Wittamer|Mo-Fr 08:00-17:30; Sa 08:00-17:00; Su 08:00-16:00
+B|50.79039|4.29667|Gilberto's|Mo,We-Su 06:00-20:00
+B|50.79449|4.36545|Deneubourg|
+B|50.79452|4.36559|Barat|
+B|50.79460|4.37346|Les Tartes de Françoise|Mo-Sa 09:00-19:00; Su 09:00-14:00
+B|50.79471|4.36653|Maison Dandoy|Mo-Sa 10:30-13:30,14:00-18:30
+B|50.79472|4.37382|Forcado Pastelaria|Tu-Sa 10:30-18:30; Su 10:30-14:30
+B|50.79590|4.34668|Daddy'Son|
+B|50.79632|4.32107|Au Cook Cœur|
+C|50.70882|4.24631|IJssalon 't Maesdal|
+C|50.71374|4.22286|HeideAtelier Lembeek|We-Su 14:00-18:00
+C|50.71512|4.39875|Maison Carette|
+C|50.71868|4.21716|HeideAtelier Lembeek|
+C|50.71889|4.39800|Le Pain Quotidien|Mo-Sa 08:00-18:00
+C|50.71988|4.22015|De Karenberg|Mo-Tu 14:30-23:00; We 12:00-23:00; Th-Fr 14:30-23:00; Sa 10:00-18:00
+C|50.72973|4.29990|Heide Atelier|We 15:00-18:00; Fr 15:00-18:00; Sa-Su 14:00-18:00
+C|50.72998|4.39876|Brasserie RN Waterloo|
+C|50.73326|4.23288|My Generation|Sa 10:00-18:00; We-Fr 11:00-18:00
+C|50.73454|4.23581|Liu' Tea|Mo-Sa 12:00-22:00
+C|50.73507|4.23734||closed
+C|50.73538|4.23508|Pax Bar|
+C|50.73567|4.23761|Neemomee|Tu-Sa 11:00-18:00; Su 14:00-18:00
+C|50.73572|4.23738|Den Dragée|Su 14:00-18:00; Tu-Sa 09:00-18:00
+C|50.73591|4.23668|Tes Tien en Tander|Mo-Sa 08:00-18:00
+C|50.73595|4.23721|Bistro Servais|Tu-We 11:00-18:00; Th 09:00-18:00; Fr 11:00-18:00; Sa 09:00-18:00
+C|50.73596|4.23643|Den Assureur|
+C|50.73610|4.23683|Blondies|Tu-Th 08:00-17:00; Fr-Sa 08:00-22:00
+C|50.73610|4.23714|Café De Fazant|Fr 00:00-01:00, 10:00-00:00; Sa 00:00-03:00, 08:30-00:00; Su 00:00-03:00, 10:00-18:00; Th 00:00-01:00, 08:30-00:00; Tu 10:00-00:00; We 00:00-01:00, 10:00-00:00
+C|50.73628|4.23620|Mokkadis|Tu-Sa 08:30-18:00
+C|50.73646|4.23602|Scoop Café|Tu-Fr 11:00-18:00; Sa 09:00-18:00; PH off; Apr-Sep Su 14:00-18:00
+C|50.73649|4.23601|Scoop & Go|Tu-We 12:00-18:00; Fr-Sa 12:00-20:00; Apr-Sep Su 14:00-20:00
+C|50.73651|4.23697|De Gulden Hoorn|We 16:00-22:00; Th 10:00-22:00; Fr 16:00-00:00; Sa 10:00-00:00; Su[3] 09:00-13:00
+C|50.73664|4.23767|Esmola|Sa 08:00-17:00;Su 08:00-12:00;We-Fr 09:00-17:00
+C|50.73684|4.23696|Vonk|We-Fr 08:30-17:30; Sa 09:00-17:30
+C|50.73694|4.23711|Falco|Mo,Tu off; We,Fr 10:00-19:00; Th 10:00-15:00; Sa 09:00-18:00; Su 11:00-15:00
+C|50.74023|4.34678|Krijmerie Kwadeplas|
+C|50.74127|4.33863|Cocorico Alsemberg|Mo 14:00-19:00; We-Su 14:00-19:00
+C|50.75376|4.27559|IJs- en bierterras Eylenbosch|We, Sa, Su 14:00-19:00
+C|50.76342|4.22823|Den Trap in de Boter|Fr 15:00-20:00; Sa 10:00-20:00; Su 10:00-19:00
+C|50.76517|4.34791|The Post Local Bar|We-Mo 10:30-22:00; Tu off
+C|50.77319|4.33510|Eetcafe De Moelie|
+C|50.77675|4.24039|Il Gusto della passione|We-Su 14:00-18:30
+C|50.78341|4.33077|Café Le Silence|Mo-Sa 08:15-18:15
+C|50.78394|4.29223|The new bar|
+C|50.78641|4.26747|La lanterne|Mo-Su 07:30-01:00
+C|50.78742|4.32981|Pacitti Al|
+C|50.78770|4.33151|Délifrance|Mo-Fr 07:00-20:00; Sa 08:00-20:00; Su 09:30-18:30
+C|50.78969|4.37462|Calum|Mo-Fr 08:30-17:00; Sa 10:00-17:00; PH off
+C|50.79033|4.37508|Alphonse|Mo-Fr 08:00-17:00; Sa 10:00-17:00; PH off
+C|50.79045|4.29489|Stationneke|
+C|50.79463|4.36501|Miska|
+F|50.70182|4.35535|Cimetière de l'Ermite|Mo-Su 08:00-16:00; Apr 01-Nov 15 08:00-19:00
+F|50.72040|4.22053|Begraafplaats Lembeek|
+F|50.72140|4.26403|Kerkhof Essenbeek|
+F|50.72180|4.39391|Cimetière du centre|Mo-Su 08:30-16:00; Apr 01-Nov 2 08:30-19:00
+F|50.72602|4.30065||
+F|50.72621|4.30112|Begraafplaats Dworp|
+F|50.73232|4.25550|Kerkhof van Buizingen|
+F|50.74059|4.34459|Begraafplaats Sint-Genesius-Rode - Cimetière Rhode-Saint-Genèse|
+F|50.74581|4.23054|Begraafplaats Halle|
+F|50.74892|4.33669|Begraafplaats Alsemberg|
+F|50.75095|4.28002||
+F|50.75519|4.33953|Gemeentelijke begraafplaats van Vorst - Cimetière communal de Forest|
+F|50.75979|4.29070|Begraafplaats van Lot|
+F|50.76384|4.34580|Kerkhof van Linkebeek|
+F|50.76477|4.31265|Begraafplaats Beersel|
+F|50.77886|4.24334|Erepark WO I & WO II|
+F|50.77914|4.24344||
+F|50.78166|4.32974|Cimetière de Saint-Gilles - Begraafplaats van Sint-Gillis|
+F|50.78424|4.26382|Begraafplaats Sint-Pieters-Leeuw|
+F|50.78556|4.34899|Cimetière de Verrewinkel - Begraafplaats Verrewinkel|
+F|50.78690|4.31452|Begraafplaats Drogenbos|
+F|50.79016|4.28852|Begraafplaats Sint-Pieters-Leeuw - Ruisbroek|
+F|50.79470|4.34738|Cimetière du Dieweg - Begraafplaats van Dieweg|Mo-Fr 08:30-16:00; Sa, Su 09:30-16:30
+F|50.79784|4.23858||
+M|50.70420|4.20995|ALDI|
+M|50.70591|4.35833|Louis Delhaize|
+M|50.70648|4.38826|Carrefour Express|Mo-Th 07:00-20:00; Fr 07:00-21:00; Sa-Su 08:00-20:00
+M|50.71026|4.39828|Delhaize|
+M|50.71301|4.38249|Caspienne|
+M|50.71324|4.38064|Express Carrefour|
+M|50.71542|4.22131|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|50.71548|4.35098|Épicerie De Croock|Mo-Sa 08:00-19:00; Su 08:00-14:00
+M|50.71571|4.25552|Proxy Delhaize|Mo-Fr 08:00-19:00; Sa 08:00-18:00; Su 08:00-12:00
+M|50.71600|4.39765|Proxy Delhaize|
+M|50.71618|4.39865|Exki|Mo-Sa 08:00-18:00
+M|50.71650|4.39669|Waterloo Express|
+M|50.71672|4.22138|Avond Mania|
+M|50.71941|4.39822|Monoprix|Mo-Su 08:30-20:30
+M|50.71958|4.22431||
+M|50.71969|4.38562|WooCoop|
+M|50.72008|4.39752|White Night|
+M|50.72142|4.39264|Foodie's Market|
+M|50.72170|4.22618|Circle K|
+M|50.72482|4.39883|Bio & Natural Market|
+M|50.72535|4.39875|Carrefour express|Mo-We,Fr 07:00-20:00; Sa-Su 08:00-20:00
+M|50.72590|4.24505|Spar|Mo-Fr 08:00-20:00; Sa 08:00-19:00; Su 08:00-12:30
+M|50.72608|4.39895|Färm Waterloo Belle-vue|
+M|50.72692|4.21600|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.72774|4.39812|Deli Traiteur|PH,Mo-Su 07:00-22:00
+M|50.72930|4.22746|ALDI|Mo-Sa 08:30-19:00
+M|50.72945|4.24085|Carrefour Express|07:00-20:00
+M|50.72994|4.24091|Nachtwinkel Halle|
+M|50.73186|4.23233|Bio-Planet|Mo-Sa 09:00-19:00
+M|50.73188|4.23513|Delhaize|Mo-Sa 08:00-20:00; Su 08:00-13:00
+M|50.73246|4.23975||
+M|50.73317|4.24067|ATAL AF Supermarket|Mo-Fr 06:00-21:30; Su 06:00-21:30
+M|50.73352|4.23642|Halle Voeding|Mo-Th, Sa 07:30-20:00; Fr 07:30-21:00
+M|50.73361|4.23587|Okay City|Mo-Sa 07:00-19:30; Su 08:00-12:00; PH 08:00-12:00
+M|50.73363|4.23292|Mandala Mini Market|Mo-We 10:00-20:00; Fr 10:00-21:00; Sa-Su 10:00-20:00
+M|50.73389|4.23511|Bladi|Mo 09:00-19:00;We-Su 09:00-19:00
+M|50.73440|4.23349|Halle Express Mini Market|Fr-Sa 09:00-22:00; Mo 09:00-21:00; Su 10:00-20:00; We-Th 09:00-21:00
+M|50.73496|4.32700|Spar|08:00-20:00
+M|50.73567|4.23847|JK Express|Mo-Tu 08:00-20:00; Th 08:00-20:00; Fr 08:00-21:00; Sa-Su 10:00-20:00
+M|50.73594|4.23525|Al Amir Market|Tu-Su 09:30-20:00
+M|50.73650|4.23574|Oxfam Wereldwinkel|We-Sa 09:30-17:30; PH off
+M|50.73733|4.23348|Carrefour Market|Mo-Fr 08:00-20:00; Sa-Su 08:00-19:00; PH 08:00-19:00
+M|50.73764|4.33128|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00
+M|50.73810|4.23395|Nachtwinkel|
+M|50.73833|4.23361|Kiosk|Mo-We 07:00-22:00; Th-Fr 08:00-18:00; Sa 07:00-22:00; Su 08:00-18:00
+M|50.73927|4.33505|Aldi|Mo-Sa 08:30-19:00
+M|50.73977|4.33896|Delhaize|Mo-Sa 08:00-20:00; Su 08:30-18:00
+M|50.73985|4.23182|'t Prinske|
+M|50.74016|4.23834|D&S Market|Mo-Sa 12:00-20:00; Su 13:00-20:00
+M|50.74060|4.33664|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.74419|4.34564|Proxy Delhaize|
+M|50.74512|4.39526|Stonemanor|Mo-Sa 10:00-19:00
+M|50.74554|4.26691|Proxy Delhaize|Mo 12:00-19:00; Tu-Fr 08:00-19:00; Sa 08:00-18:00; Su 08:00-12:00; PH 08:00-12:30
+M|50.74676|4.26435|ALDI|Mo-Sa 08:30-19:00
+M|50.74695|4.33289|Deli|07:00-22:00
+M|50.74839|4.26191|Nachtwinkel|
+M|50.75237|4.26724|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|50.75702|4.37917|Proxy Delhaize|
+M|50.76238|4.31364|Carrefour Express|Mo 07:00-14:00; Tu-Su 07:00-20:00
+M|50.76470|4.27545|Market Express|
+M|50.76612|4.27431|Belga Shop|
+M|50.76613|4.30953||
+M|50.77234|4.33583|Delhaize|
+M|50.77530|4.32587|Delhaize|
+M|50.77617|4.32637|Lokale|Mo 13:00 - 19:00; Tu-Sa 09:00 - 19:00; Su 09:00 - 13:00
+M|50.77782|4.30168|TotalEnergies|
+M|50.77795|4.24580|Carrefour Express|Mo-Th 07:00-20:00; Sa-Su 07:00-20:00
+M|50.77936|4.29974|TotalEnergies|
+M|50.78072|4.38086|Louis Delhaize|
+M|50.78329|4.27771|Jumbo|Mo-Su 08:00-20:00
+M|50.78378|4.29208|Zarine|
+M|50.78378|4.37851|Delitraiteur|Mo-Su 07:00-22:00
+M|50.78642|4.32951|Carrefour|Tu-Fr 07:00-20:00; Sa,Su,PH 08:00-20:00
+M|50.78776|4.33144|mini louis delhaize|
+M|50.78787|4.37493|Delhaize|Mo-Su 08:00-20:00
+M|50.78791|4.31380|ALDI|Mo-Sa 08:30-19:00
+M|50.78794|4.33295|Delhaize Beersel (temporary store)|
+M|50.78934|4.27972|Mini Shop|
+M|50.78973|4.27604|Sepista|
+M|50.79043|4.29510|Carrefour Express|Tu-Fr 07:00-20:00; Sa-Su 08:00-20:00
+M|50.79049|4.30021|Q8|
+M|50.79118|4.33198|Tidane|
+M|50.79136|4.37410|La Grande Épicerie|
+M|50.79142|4.31846|La Réserve Quotidienne|
+M|50.79166|4.33277|Miette épicerie|
+M|50.79202|4.33132|Carrefour Express|Mo-We 07:00-20:00,Th 07:00-13:00,Fr 13:00-20:00,Sa 07:00-20:00,Su 07:00-20:00
+M|50.79289|4.35931|Färm|Mo-Sa 09:00-19:30; Su 09:00-13:00
+M|50.79313|4.32965|Bio-Planet|Mo-Th,Sa 09:00-19:30; Fr 09:00-20:00
+M|50.79339|4.37446|Färm|Mo-Sa 09:00-19:30; Su 09:00-13:00
+M|50.79389|4.36448|Proxy Delhaize|PH,Sa-Th 07:30-20:00; Fr 07:30-21:00
+M|50.79415|4.36456|vrac&compagnie|
+M|50.79428|4.28286|Lidl|Mo-Th 09:00-18:30; Fr 09:00-19:00; Sa 09:00-18:00
+M|50.79469|4.30905|Carrefour|
+M|50.79609|4.34708|Carrefour Express|Mo-Fr 07:00-20:00; Sa 08:00-19:00; Su 09:00-19:00
+M|50.79631|4.28714|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.79669|4.32298|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|50.79734|4.39647|Louis Delhaize|Mo-Su 08:00-19:45
+M|50.79764|4.30758|Italia Autentica|
+M|50.79938|4.31911|Ria|
+M|50.79991|4.33722|Proxy Delhaize|07:30-20:30
+T|50.71641|4.38391||
+T|50.74041|4.28190||
+T|50.74071|4.28120||
+T|50.74250|4.28028||
+T|50.74318|4.28123||
+T|50.76641|4.30003||
+T|50.77893|4.24613||Tu-Fr 10:00-18:00; Sa-Su 09:30-12:30
+T|50.78454|4.31882||
+T|50.78657|4.31540||
+T|50.79060|4.29011||
+T|50.79607|4.39461||
+T|50.79644|4.34835||
+W|50.72398|4.23890||
+W|50.73778|4.24230||24/7
+W|50.74117|4.33367||
+W|50.78086|4.35468||
+W|50.78092|4.35428||
+W|50.78466|4.38458||
+W|50.79731|4.39528||
+W|50.79790|4.35602||

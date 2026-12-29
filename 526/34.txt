@@ -1,0 +1,36 @@
+B|52.60701|6.85392|Bäckerei und Konditorei Musswessels|
+B|52.60759|6.85719|Klemp|
+B|52.60976|6.85320|Biener Landbäckerei Wintering|Mo-Fr 07:00-19:00; Sa 07:00-16:00; Su 07:00-17:00
+B|52.61230|6.97049|Klemp|
+B|52.66234|6.88232|Sieben, De Echte Bakker|Mo-Fr 08:00-18:00; Sa 08:00-17:00
+C|52.60567|6.85181|Pinoccio|
+C|52.61445|6.84743|Cafe Mittendrin|
+C|52.64662|6.98572|Rustpunt Woonzorgcentrum De Zwarte Racker|
+C|52.65647|6.90769|Terras de Boomgaard|
+C|52.65952|6.83333|Rustpunt theetuin Vlieghuus|
+C|52.67074|6.99994|Herberg Bargerveen|We-Su 10:30-18:00
+C|52.67193|6.99726||Mo-Tu
+C|52.67225|6.97484|The Old Pub|
+C|52.67892|6.83828|Theeschenkerij Aquamarijn|
+C|52.69878|6.80794|Boerhoorn|
+C|52.69891|6.86726|IJsfabriek de Noordpool|
+F|52.60322|6.84990||
+F|52.61218|6.98286|Gottesacker der Herrnhuter Brüdergemeinde|
+F|52.61528|6.97981||
+F|52.64717|6.98821|R.K. Begraafplaats|
+F|52.66021|6.88265|Algemene Begraafplaats Schoonebeek|
+F|52.66159|6.88425|Van Gogh beleeftuin|
+F|52.66168|6.96299|Algemene begraafplaats Weiteveen|
+F|52.67626|6.99680|Kerkhof O.L.V. Koningin van de Vrede|
+F|52.69133|6.91828||
+M|52.60677|6.85493|Markant|Mo-Fr 05:00-22:00; Sa-Su 06:00-22:00
+M|52.60743|6.83904|Aral|
+M|52.60783|6.85480|Lidl|Mo-Sa 07:00-21:00; PH off
+M|52.60924|6.85144|K+K|
+M|52.60969|6.85205|ALDI Nord|Mo-Sa 07:00-20:00; PH off
+M|52.61566|6.85301|Netto Marken-Discount|Mo-Sa 07:00-20:00; PH off
+M|52.66299|6.88055|PLUS Johan Jongman|Mo-Sa 07:00-20:00; Su 09:00-18:00
+T|52.61829|6.85728||
+T|52.66274|6.88074||
+W|52.60268|6.84899||
+W|52.66342|6.88442||

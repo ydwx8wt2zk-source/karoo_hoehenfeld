@@ -1,0 +1,210 @@
+B|52.40012|4.63283|Theo Bijman|
+B|52.40393|4.64812|Goemans|Mo-Sa 08:00-17:00
+B|52.40429|4.62000|Van Vessem|
+B|52.40438|4.62010|Oscar Desemcafe|
+B|52.40449|4.62063|Leek|
+B|52.40466|4.62083|Vink|
+B|52.40598|4.64569|Soeteman&Co|
+B|52.40823|4.63839|De Haarlemse Bakker|
+B|52.41006|4.76126|Al Hoceima Bakkerij|
+B|52.41684|4.64800|Goemans Versbakkerij|Mo-Sa 07:30-18:00
+B|52.42957|4.78991|Banketbakkerij Landsaat|
+B|52.43095|4.64272|Brood en banketbakkerij Ben Vreeman|Mo-Fr 08:00-18:00; Sa 08:00-16:00
+B|52.43155|4.64457|Banketbakkerij Wesseling|
+B|52.43308|4.64427|Echte Bakker Kijzers|
+B|52.43407|4.65870|Banketbakkerij van Ewijk|
+B|52.43445|4.65918|Bakker van Vessem|
+B|52.44857|4.63732|Banketbakkerij Schmidt|
+B|52.45629|4.60340|Bakkerij Baraka|
+B|52.45839|4.61693|De Haarlemse Bakker|Mo-Sa 07:00-17:00
+B|52.45890|4.61990|Bakkerij Goemans|Mo-Fr 08:00-17:30; Sa 08:00-17:00
+B|52.46032|4.62028|Beeksma Banket|
+B|52.47675|4.79992|Kiss Bakery|Fr-Sa 08:00-18:00
+B|52.47975|4.65520|Patisserie Leek|Mo-We,Fr 07:00-18:00; Sa 07:00-17:00; Th 07:00-21:00
+B|52.48010|4.65521|Magnolia Delicious Bakkerij|
+B|52.48046|4.65642|Patisserie Rolet|
+B|52.48206|4.65760|Bakkerij de Petjes|
+B|52.48228|4.66013|De Haarlemse Bakker|
+B|52.48241|4.65989|MultiVlaai|Mo-Fr 08:00-17:30; Sa 08:00-17:00; Su 09:00-17:30
+B|52.48243|4.66023|Bakker Bart|
+B|52.48335|4.65486|Klees|
+B|52.48390|4.66635|Bakkerij Goemans|
+B|52.48539|4.66362|Bakkerij Schoone|
+B|52.48824|4.75221|Piet Kerssens, De Echte Bakker|Mo-Fr 08:00-18:00; Sa 08:00-17:00
+B|52.48860|4.75255|Limburgia|Mo-Sa 08:30-17:00
+B|52.48930|4.65050|Goemans|
+B|52.49034|4.79301|Buter Patisserie|
+B|52.49442|4.67788|Goemans|Mo-Fr 08:00-18:00; Sa 08:00-17:00
+B|52.49463|4.78738|Brakenhoff|
+B|52.49464|4.78742|Piet Kerssens, De Echte Bakker|
+B|52.49667|4.66413|Goemans|
+B|52.49863|4.76832|Piet Kerssens, De Echte Bakker|
+B|52.49981|4.70139|Go Fresh Bakery|
+C|52.40395|4.61974|Monte Pelmo|
+C|52.40445|4.64792|Van Wort|Tu-Fr 08:00-16:00; Sa 09:00-16:00
+C|52.40608|4.64547|Nes71|Mo-Fr 08:00-12:00; Su 10:00-16:00
+C|52.40954|4.64554|Sportcafé de Bruijnerie|Mo-Th 09:00-24:00; Fr-Sa 09:00-01:00; Su 09:00-22:00
+C|52.41129|4.60575||
+C|52.41140|4.67228|Fort-Zuid|
+C|52.42248|4.73058||
+C|52.42729|4.73647|Houtrijk|
+C|52.43079|4.78221|Rustpunt Netjesleven|
+C|52.43188|4.64454|Bartje|
+C|52.43254|4.64494|Wildeman|
+C|52.43263|4.64438|Koppes Snacks|
+C|52.43404|4.64442|Bierbrasserie Koster|Su-Th 15:00-23:00; Fr-Sa 15:00-01:00
+C|52.43462|4.63170||Mo 14:00-24:00; Tu 10:00-12:30,15:30-24:00; We-Fr 10:00-24:00; Sa-Su 08:30-18:00
+C|52.43497|4.72478|De Koffiepost|Mo-Fr 07:00-18:00; Sa-Su 11:00-18:00
+C|52.44190|4.77815|Rustpunt Westzaanse Zuivelboerderij|
+C|52.44515|4.63168|Petit Café Westerveld|
+C|52.44887|4.63796|IJspaleis Driehuis|
+C|52.44935|4.67878|Restaurant Sneeblick|
+C|52.45827|4.61585|IJscuypje|Mo-Su 12:00-21:00
+C|52.45855|4.61833|Bunch ijsje|Mo-Su 12:00-20:00
+C|52.46033|4.70083|Rustpunt Het Buitenland|
+C|52.46375|4.77178|Cafe De Reef|
+C|52.46815|4.65608|'t Praathuis|
+C|52.47259|4.62379|Rustpunt Hoogovens Museum|
+C|52.47663|4.65824|Podiumcafé TOOS|We-Su 12:00-22:00
+C|52.47933|4.66196|Toffe Jongens|
+C|52.47979|4.65527|IJsfabrique|
+C|52.48003|4.65576|Saigon House|
+C|52.48022|4.65538|The Reload|
+C|52.48183|4.66017|Lunchroom Ligterink|
+C|52.48253|4.65886|Lunchroom Anders|
+C|52.48281|4.65218|Marx O'Larry's|
+C|52.48480|4.70910|Rustpunt Bezoekboerderij White Ranch|
+C|52.48521|4.66288|Café Efe's|
+C|52.48524|4.66291|Cafe Baran|
+C|52.48545|4.66369|Millennium Internet Cafe|
+C|52.49034|4.79319|De Koffiezaak|
+C|52.49122|4.79119|Hemels|Mo-Su 09:00-16:00
+C|52.49144|4.66574|Sportcafe de Walvis|
+C|52.49179|4.79837|Batavia 1894|
+C|52.49263|4.79124|Bakkie Leut aan de Zaan|
+C|52.49448|4.78755|IJscuypje|Mo-Su 12:00 - 21:30
+C|52.49456|4.76220|De Remise|Mo-Th,Su 10:00-22:00; Fr-Sa 10:00-01:00
+C|52.49987|4.76922|Atlantic|We-Su 11:00-24:00
+F|52.40669|4.62298||
+F|52.41188|4.62291|RK begraafplaats Sint Adelbertushof|
+F|52.41230|4.64969||
+F|52.41333|4.62362|begraafplaats Euphrasia|
+F|52.41447|4.67666||
+F|52.41523|4.60889||
+F|52.41563|4.61093|Algemene Begraafplaats Bloemendaal|
+F|52.41591|4.60964||
+F|52.41603|4.61165||
+F|52.41606|4.61085||
+F|52.41812|4.61605|Kleine Joodse Begraafplaats|
+F|52.42334|4.66297|RK Begraafplaats Sint Jozef|
+F|52.42376|4.65887|Begraafplaats Akendam|
+F|52.43199|4.79943|Joodse begraafplaats Zaandam|
+F|52.44052|4.64634|De Biezen|
+F|52.44683|4.62924|Begraafplaats & Crematorium Westerveld|
+F|52.44695|4.62388|Begraafplaats Duinhof|
+F|52.45503|4.78361|Begraafplaats Westzaan|
+F|52.45515|4.78463|Begraafplaats Westzaan|
+F|52.45954|4.60109|Westerbegraafplaats|
+F|52.46124|4.64733||
+F|52.46649|4.73920|Begraafplaats Hervormde Kerk|
+F|52.46872|4.64316||
+F|52.47526|4.74515||
+F|52.48593|4.65869||
+F|52.48869|4.65647||
+F|52.49170|4.63461|Duinrust|
+F|52.49373|4.78551|Begraafplaats West|
+F|52.49861|4.78050|Begraafplaats Noord|
+M|52.40163|4.64576|DekaMarkt|
+M|52.40277|4.64622|Familie Supermarkt|
+M|52.40411|4.61977|Albert Heijn|Mo-Su 08:00-22:00
+M|52.40529|4.62126|Odin|closed
+M|52.40830|4.63799|DekaMarkt|
+M|52.40900|4.65009|DekaMarkt|Mo-Sa 08:00-22:00; Su 10:00-20:00
+M|52.40909|4.64924|SPAR express|Mo-Su 06:00-21:00
+M|52.41118|4.68440|Albert Heijn|Mo-Sa 07:00-21:00,Su 08:00-20:00
+M|52.41595|4.65268|DekaMarkt|
+M|52.41669|4.64874|Haarlemse versmarkt|
+M|52.41702|4.64842|PLUS|Mo-Sa 07:00-22:00; Su 09:00-20:00
+M|52.41705|4.64707|Albert Heijn|Mo-Sa 07:00-22:00; Su 12:00-18:00
+M|52.41802|4.62963|DekaMarkt|
+M|52.43149|4.70841||
+M|52.43357|4.64468|DekaMarkt|
+M|52.43386|4.66030|DekaMarkt|
+M|52.43472|4.65926|Vomar|Mo-Sa 07:30-21:30; Su 08:00-21:30
+M|52.43742|4.78033|DekaMarkt|
+M|52.43880|4.65493||Mo-Fr 06:00-23:00, Sa 07:30-23:00, Su 08:30-23:00
+M|52.45603|4.60197|DekaMarkt|
+M|52.45608|4.60215|Remsa Markt|
+M|52.45779|4.61652|Vomar|Mo-Sa 07:30-22:00; Su 08:00-22:00
+M|52.45874|4.61527|DekaMarkt|Mo-Sa 07:30-20:00; Su 10:00-18:00
+M|52.45885|4.61962|Yusuf Market|
+M|52.45895|4.61550|Avrasya supermarkt|
+M|52.45910|4.61649|Food plus|Mo 12:00-20:00; Tu-Sa 10:00-20:00; Su 12:00-18:00
+M|52.46012|4.60648|Vomar|Mo-Sa 07:30-22:00; Su 08:00-22:00
+M|52.46089|4.62293|Albert Heijn|Mo-Sa 08:00-21:00; Su 10:00-20:00
+M|52.46174|4.79700||Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 09:00-21:00
+M|52.46324|4.61433|Café Bonjour|Mo-Fr 06:00-20:00, Sa 07:00-20:00, Su 08:00-20:00
+M|52.46620|4.74074|DekaMarkt|
+M|52.46732|4.74048|Vomar|Mo-Sa 07:30-22:00; Su 08:00-21:00
+M|52.47203|4.64544|DekaMarkt|Mo-Sa 08:00-20:00; Su 10:00-18:00
+M|52.47438|4.74786|Albert Heijn|
+M|52.47566|4.65749|Circle K|
+M|52.47660|4.79992|Albert Heijn|Mo-Sa 08:00-21:00; Su,PH 09:00-20:00
+M|52.47776|4.67501|Amazing Oriental|Mo 12:00-19:00; Tu-Th,Sa-Su 10:00-19:00; Fr 10:00-21:00; PH off
+M|52.47815|4.74927|AVIA Assendelft|Mo-Fr 07:30-17:30 ; Sa 08:00-16:00; Su off
+M|52.48007|4.65583|Rodzina supermarkt|
+M|52.48129|4.65688|Rakash Supermarkt|
+M|52.48197|4.65275|Stokrotka Sklep|
+M|52.48203|4.75338|ALDI|
+M|52.48211|4.65426|Avondwinkel Papillon|
+M|52.48253|4.66067|Albert Heijn|Mo-Sa 08:00-21:00; Su,PH 10:00-20:00
+M|52.48283|4.66033|Vomar|Mo-Sa 07:30-21:00; Su 08:00-21:00
+M|52.48312|4.65686|Russische Telega|
+M|52.48313|4.65984|Toko Murni|
+M|52.48446|4.66552|Lidl|Mo-Sa 07:30-21:00; Su 09:00-20:00
+M|52.48466|4.66653|DekaMarkt|Mo-Sa 08:00-21:00; Su 10:00-19:00
+M|52.48519|4.66796|ALDI|Mo-Sa 08:00-20:00; Su 10:00-18:00
+M|52.48548|4.66376|Star Supermarkt|
+M|52.48836|4.75253|Klavertje Vier|
+M|52.48839|4.75214|Albert Heijn|Mo-Su 08:00-22:00
+M|52.48895|4.65100|Vomar|Mo-Sa 07:30-22:00; Su 08:00-22:00
+M|52.48899|4.75147|Vomar|Mo-Sa 07:30-22:00; Su 08:00-22:00
+M|52.49011|4.79331|Avondwinkel|
+M|52.49020|4.79958|Gran Tangi's Foods & More|
+M|52.49041|4.79470|Heerlijk|Mo-Fr 09:00-18:30; Sa 09:00-17:00
+M|52.49250|4.69234|Vomar|Mo-Sa 07:30-22:00; Su 10:00-20:00
+M|52.49257|4.66205|Vomar|Mo-Sa 07:30-21:00; Su 08:00-21:00
+M|52.49386|4.65761|DekaMarkt|Mo-Sa 08:00-20:00; Th,Fr 08:00-21:00; Su 10:00-18:00
+M|52.49437|4.76779|SPAR express|Mo-Su 05:00-21:00
+M|52.49440|4.67823|Albert Heijn|
+M|52.49458|4.78563|Albert Heijn|
+M|52.49465|4.67745|Lidl|Mo-Sa 08:00-21:00; Su 10:00-18:00
+M|52.49471|4.67735|Primera|
+M|52.49486|4.78659|Vomar|Mo-Sa 07:30-22:00; Su 08:00-21:00
+M|52.49578|4.66455|ALDI|Mo-Sa 08:00-20:00; Su 12:00-18:00
+M|52.49615|4.66493|Budget Food|Mo-Fr 09:00-18:00; Sa 09:00-17:00; Su 12:00-17:00
+M|52.49695|4.66202||Mo-Fr 07:00-21:00; Sa 08:00-21:00; Su 09:00-21:00
+M|52.49696|4.66364|Albert Heijn|Mo-Su,PH 08:00-22:00
+M|52.49878|4.69964||24/7
+M|52.49956|4.79019|Lidl|Mo-Th 08:00-21:00; Fr 07:30-21:00; Sa 07:30-20:00; Su 10:00-19:00
+M|52.49984|4.70150|SPAR express|24/7
+T|52.40229|4.63867||
+T|52.40328|4.66225||
+T|52.42289|4.69311||
+T|52.43454|4.63178||
+T|52.43915|4.67518||
+T|52.44847|4.67380||
+T|52.46824|4.65616||
+W|52.40440|4.62713||
+W|52.41097|4.64117||
+W|52.41729|4.61389||
+W|52.41908|4.63101||
+W|52.42961|4.68528||
+W|52.43346|4.63275||
+W|52.43359|4.61245||
+W|52.45977|4.62452||
+W|52.46241|4.63332||
+W|52.47838|4.65475||
+W|52.48935|4.79331||
+W|52.49035|4.65525||
+W|52.49476|4.75516||

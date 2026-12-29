@@ -1,0 +1,59 @@
+B|54.43271|12.68252|Museumsbäckerei Müller's Backstube|Tu-Su 07:00-17:00
+B|54.43400|12.68834|Landbäckerei Dabels|Tu-Fr 06:30-13:00; Sa 06:30-11:00; Mo off
+B|54.43494|12.68837|Mein Backhus|Mo-Sa 08:00-20:00; Su 08:00-18:00
+B|54.43542|12.70219|Mein Backhus|Mo-Sa 07:00-20:00; Su 07:00-18:00
+B|54.43591|12.68450|Stadtbäckerei Kühl|Mo-Su 07:00-18:00
+B|54.43688|12.68300|Junge|Mo-Su 07:00-18:00
+B|54.44033|12.72608|Naturdüne Camping Resort Zingst|
+C|54.40360|12.67926|Pension & Eiscafé Schumann|Th-Tu 12:00-18:00; Nov off; Dec off; Jan off; Feb off; Mar off
+C|54.43187|12.68996|Minis|
+C|54.43419|12.68298|Café Rosengarten|Tu-Sa 12:00-17:30
+C|54.43477|12.68725|Leoanardi Eis & More|Mo-Su 11:00-20:00
+C|54.43490|12.68297|Monsieur Albert|Sa-Mo 10:00-17:30; Tu,Fr 14:00-20:00
+C|54.43578|12.68852|Bäckerei und Cafe Holz|Su 07:00-10:00,13:30-17:00; Mo-Sa 06:30-17:00; PH 07:00-10:00
+C|54.43605|12.68483|Kaffeehaus Wiener Melange|Mo-Sa 13:00-17:00
+C|54.43623|12.68441|Moo's Eiscafé Pizza, Snacks & Mehr|
+C|54.43659|12.68323|Cafe Scubo|Mo-Su 09:00-22:00
+C|54.43703|12.68429|LeckBar|
+C|54.43779|12.68293|Alles Quark|Tu-Su 12:00-18:00
+C|54.43903|12.68204|Mateo|
+C|54.43940|12.68230|JOHO Eis|Fr-We 12:00-19:00
+C|54.43940|12.68278|Eiscafe Tiziano|
+C|54.43945|12.68272|Jeans&Beans|
+C|54.43977|12.68257|Restaurant Café Bar Hirsch|Mo-Su 11:30-22:00
+C|54.44041|12.67812|Janny's Eis|Mo-Fr 11:00-22:00; Sa-Su 12:00-22:00; PH open
+C|54.44091|12.68181|Zuckerhut|
+F|54.40000|12.68329||
+F|54.43782|12.68888|Peter-Pauls-Friedhof|
+F|54.43868|12.68875|Peter-Pauls-Friedhof|
+M|54.42776|12.67400|Netto|Mo-Sa 07:00-20:00; Su 12:00-18:00
+M|54.43513|12.68858|EDEKA Schlicht|May-Sep Mo-Fr 08:00-20:00; May-Sep Sa 08:00-20:00; May-Sep Su 12:00-18:00; May-Sep PH off; Oct-Apr Mo-Fr 08:00-19:00; Oct-Apr Sa 08:00-18:00
+M|54.43526|12.70233|EDEKA Schlicht|May-Oct Mo-Sa 08:00-20:00 open "Beginn und Ende von Hauptsaison kann variieren"; May-Oct Su 12:00-20:00 open "Beginn und Ende von Hauptsaison kann variieren"; Nov-Apr Mo-Sa 08:00-19:00 open "Beginn und Ende von Nebensaison kann variieren"; PH closed
+M|54.44039|12.66080|Campingshop|Tu-Su 17:00-21:00
+T|54.40415|12.67836||
+T|54.42414|12.72983||
+T|54.43183|12.69027||24/7
+T|54.43278|12.68224||
+T|54.43678|12.68397||
+T|54.43713|12.69660||
+T|54.43752|12.70877||
+T|54.43903|12.66079|Sanitär 2|
+T|54.43917|12.70786||
+T|54.43978|12.68258||
+T|54.44008|12.66282|Sanitär 3|
+T|54.44010|12.66132|Sanitär 1|
+T|54.44033|12.72599||
+T|54.44084|12.67911||24/7
+T|54.44091|12.73344||
+T|54.44100|12.68233||
+T|54.44110|12.68133||
+T|54.44127|12.68957||
+T|54.44129|12.67073||
+T|54.44152|12.69919||
+T|54.44168|12.70641||
+T|54.44209|12.66008||
+T|54.44275|12.65462||
+T|54.44490|12.64030||
+T|54.44640|12.63250||
+T|54.44931|12.61300||
+T|54.44984|12.60547||

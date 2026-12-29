@@ -1,0 +1,83 @@
+B|50.50551|7.92608|Mühlenbäcker|
+B|50.51304|7.81523|Selbachs Backstube|Mo-Sa 05:00-12:00; Su off
+B|50.51688|7.83656||
+B|50.52047|7.96979||Mo-Fr 08:00-12:00
+B|50.55773|7.98054|Die Mühlenbäcker|
+B|50.55833|7.83469|Fachgeschäft Borchert|
+B|50.56095|7.96987|Die Mühlenbäcker|
+B|50.56117|7.96903|Bäckerei Konditorei Garcia|Mo-Su 05:00-18:00
+B|50.56390|7.97521||
+B|50.56720|7.97274|Schäfer|
+B|50.58476|7.91803|Bäckerei Grund|Mo-Fr 05:00-18:00; Sa 05:00-12:00; Su 05:00-11:00
+B|50.59745|7.99610|Bäckerei & Konditorei Brandl|
+C|50.56208|7.96904|Café WällerLand|
+C|50.56315|7.97059|Venezia|
+C|50.56361|7.82517|Cafe & Bistro Am Postweiher|Fr 16:00-21:00, Sa 11:00-22:00, Su 11:00-21:00
+C|50.58189|7.97306|Elsa's Café|
+C|50.58245|7.99221|Cafe Seewies|Mo-Sa 12:30-20:00; Su 10:00-20:00
+C|50.58494|7.91716|Hehl's Knusperhäuschen|Mo-Fr 05:30-18:00; Sa 05:30-17:30; Su 08:00-17:30
+C|50.58635|7.91755|Live Back Strüder|Tu-Fr 05:00-18:00; Sa 05:00-13:00; Su 08:00-12:00,14:00-17:00; Mo off
+F|50.50478|7.93579|Friedhof Herschbach|
+F|50.50646|7.99733||
+F|50.51171|7.95639|Friedhof Salz|
+F|50.51439|7.84844|Friedhof Sainerholz|
+F|50.51556|7.81716|Friedhof Helferskirchen|
+F|50.51783|7.96796|Friedhof Girkenroth|
+F|50.52031|7.92179|Friedhof Mähren|
+F|50.52377|7.89052||
+F|50.52381|7.95824|Friedhof Weltersburg|
+F|50.52533|7.94200|Friedhof Guckheim|
+F|50.52667|7.89691|Friedhof Hahn am See|
+F|50.52669|7.90629|Friedhof Elbingen|
+F|50.52714|7.84125|Friedhof Blaumhöfen|
+F|50.53251|7.86367|Friedhof Kuhnhöfen|
+F|50.53836|7.97896|Friedhof Willmenrod|
+F|50.54105|7.83528|Friedhof Weidenhahn|
+F|50.54446|7.93475|Friedhof Kölbingen|
+F|50.54455|7.91258|Friedhof Kaden|
+F|50.54867|7.87284||
+F|50.54965|7.99405|Friedhof Wengenroth|
+F|50.55361|7.95419||
+F|50.55430|7.82204|Friedhof Zürbach|
+F|50.55540|7.92104|Friedhof Brandscheid|
+F|50.56191|7.83773|Friedhof Freilingen|
+F|50.56196|7.90446|Friedhof Rothenbach|
+F|50.56753|7.84738|Friedhof Wölferlingen|
+F|50.57052|7.97031|Friedhof Stadt Westerburg|
+F|50.57145|7.81428|Friedhof Steinen|
+F|50.57262|7.83851|Abschiedswald Freilingen|
+F|50.58139|7.97995|Friedhof Hergenroth|
+F|50.58206|7.92282|Friedhof Langenhahn|
+F|50.58401|7.99909||
+F|50.58606|7.96514|Friedhof Halbs|
+F|50.58814|7.98522|Friedhof Stahlhofen am Wiesensee|
+F|50.59147|7.83475|Friedhof Dreifelden|
+F|50.59363|7.84035||
+F|50.59545|7.81541|Friedhof Seeburg|
+F|50.59797|7.93780||
+F|50.59812|7.93727|Friedhof Ailertchen|
+F|50.59870|7.88695|Friedhof Rotenhain|
+F|50.59936|7.85233|Friedhof Linden|
+M|50.50341|7.92786|T|24/7
+M|50.50480|7.92659|Ihre Kette|
+M|50.52176|7.97013|markt|07:00-12:00,13:00-18:00
+M|50.55485|7.97331|Kaufland|Mo-Sa 07:00-22:00
+M|50.55677|7.98418|Aldi Süd|Mo-Sa 08:00-20:00; Su off
+M|50.56090|7.97008|REWE|Mo-Sa 07:00-21:00
+M|50.56095|7.96912|bioladen|Mo-Fr 09:00-18:00; Sa 09:00-13:00
+M|50.56106|7.98063|Mein Laden - Internationale Spezialitäten|Mo-Fr 09:00-19:00; Sa 09:00-16:00
+M|50.56459|7.81297|Hoflädchen|
+M|50.56846|7.97326|Lidl|
+M|50.57476|7.80977|Aral|Mo-Sa 06:00-22:00; Su 07:00-22:00
+M|50.58582|7.91811|Norma|Mo-Sa 07:00-20:00
+M|50.59845|7.94175|Dorfladen|
+T|50.52600|7.92151||
+T|50.56156|7.96889||
+T|50.56398|7.97635|Westerburg, Gemündener Tor|Mo-Su 07:00-20:00
+T|50.57690|7.95402||
+T|50.58220|7.98283||
+T|50.58256|7.98677||
+T|50.59547|7.99822||
+T|50.59816|7.81547||
+W|50.55416|7.82191||
+W|50.58383|7.92790||

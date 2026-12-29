@@ -1,0 +1,29 @@
+B|53.80179|10.00378|Dallmeyers Backhus|Mo-Sa 07:00-20:00; Su 08:00-11:00
+B|53.80789|10.15800|Landbäckerei Matthiessen, Filiale Itzstedt|Mo-Sa 06:00-17:00; Su 07:00-17:00
+B|53.81142|10.00879|Landbäckerei Matthiessen|
+B|53.84825|10.11640|Dallmeyers Backhus|
+B|53.85163|10.11913|Michely|Mo-Sa 05:30-12:00; Su 07:00-11:00
+B|53.89604|10.17961|Ritscher´s Backhus|
+C|53.80847|10.00802|Kisdorfer Eiskafee|
+C|53.80977|10.00856|KisWunderland|
+C|53.83740|10.09714|Hofcafé Himmel auf Erden|
+C|53.84077|10.05330||
+C|53.88365|10.11636|Storchen-Café|Su 14:00-18:00
+C|53.89736|10.06948|Hofcafé Büge|Tu-Sa 09:00-17:30
+F|53.80621|10.08005|FriedWald Kisdorf|
+F|53.80667|10.01369||
+F|53.83130|10.14405||
+F|53.83841|10.10979|Friedhof Sievershütten|
+F|53.85245|10.17252||
+F|53.89409|10.08270|Friedhof Hartenholm|
+F|53.89565|10.18052||
+M|53.80157|10.00362|EDEKA Domke|Mo-Sa 07:00-20:00
+M|53.80256|10.00368|Aldi-Gebäude in Bau|Mo-Sa 07:00-20:00; PH off
+M|53.80861|10.15887|Nordoel|Mo-Fr 04:00-22:00; Sa,Su,PH 05:00-22:00
+M|53.81158|10.16361|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|53.84556|10.17449|Tante Enso|
+M|53.84843|10.11608|EDEKA Tim-Tobias Kramp|Mo-Sa 07:00-20:00
+M|53.89278|10.17617|Ihr Kaufmann|
+M|53.89822|10.06596|Frischemarkt Pohlmann|
+T|53.81178|10.07444||
+T|53.84025|10.07387||

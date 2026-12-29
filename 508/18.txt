@@ -1,0 +1,112 @@
+B|50.80508|3.76177|Koen & Nathalie|
+B|50.81142|3.62477|Vermeire|
+B|50.82967|3.73972|Brood en Banket Roovers|
+B|50.83250|3.79947|De Potter|Th,Fr 07:30-17:00; Sa 07:30-16:00; Su 07:00-12:30
+B|50.83277|3.60049|Panda|Mo-Tu,Th-Fr 07:00-18:30; Sa 07:00-18:00; Su 07:00-17:00
+B|50.83356|3.79523|Waegeman|
+B|50.83722|3.68676|Bakkerij Philip|
+B|50.84036|3.61416|Rogge|Mo-Sa 07:00-19:00; Th off; Su 07:00-18:00
+B|50.84271|3.60473|Rogge|
+B|50.84291|3.60859|Gijselinck|Tu-Sa 07:30-18:30; Su 07:00-13:00
+B|50.84302|3.60630|Brood & Banket Luc Uyttenhoven|We-Su 07:00-19:00
+B|50.84473|3.60281|Panda|Mo-Sa 07:00-18:30; We off; Su 07:00-14:00
+B|50.86402|3.61262|Taerwe|
+B|50.86722|3.63384|Panda|Mo-Tu,Th-Fr 07:00-18:30; Sa 07:00-18:00; Su 07:00-17:00
+B|50.87787|3.73295|Panda|Mo-We,Fr 06:30-18:00; Sa 07:00-18:00; Su 07:00-13:00
+B|50.89306|3.73878|Aernoudt|Mo-Fr 06:00-18:30; Sa-Su 06:00-18:00
+C|50.80341|3.76497|'t Konsèr|
+C|50.80410|3.76518|Liberty|
+C|50.80488|3.66685|Hof Wijmenier|
+C|50.80703|3.62283|''t hof Vanys|We, Fr-Su 14:30-17:30
+C|50.81207|3.62598|In Den Arend|
+C|50.82985|3.73181|'t Hoekske|
+C|50.83290|3.76332|Bar Berendries|
+C|50.83463|3.62312|Sint-Martinus|
+C|50.83679|3.78128|Crème O Beurre|Apr 01-Sep 30 Su 13:00-18:00
+C|50.83889|3.60768|Estaminee Ter Paemele|
+C|50.84293|3.60587|Anita's Place|
+C|50.84334|3.60668|Tijd Voor Koffie|
+C|50.84357|3.60457|L'étage|
+C|50.84364|3.60454|Goldy|
+C|50.84454|3.60337|Anemoon|
+C|50.84484|3.60318|Koffie- en ijsbar Peter Verlinden|
+C|50.84508|3.61401|Clubhuis Rhinos Rugby|
+C|50.85265|3.78582|Huys te Oudenhove|
+C|50.85582|3.63149|Thee-Huis Beaucarne|
+C|50.86656|3.63533|Café Paviljoen|
+C|50.87528|3.73392|Zoet Zout|
+C|50.87566|3.73296|De Stoasie|
+C|50.87802|3.65577|LOMI CHILL&PLAY|
+C|50.88281|3.78229|Tea-Room Marysse|
+C|50.89567|3.78898|Hoeve 't Alkeveld|
+F|50.80633|3.67553|Begraafplaats Schorisse|
+F|50.80841|3.76203|Begraafplaats Nederbrakel|
+F|50.81257|3.62727|Begraafplaats Etikhove|
+F|50.81283|3.62691||
+F|50.81624|3.65370||
+F|50.82012|3.71720|Begraafplaats Zegelsem|
+F|50.82815|3.73555|Begraafplaats Elst|
+F|50.83065|3.60464|Begraafplaats Leupegem|
+F|50.83315|3.76481|Begraafplaats Michelbeke|
+F|50.83389|3.62243|Begraafplaats Edelare|
+F|50.83443|3.62272||
+F|50.83514|3.69743||
+F|50.83515|3.79600|Begraafplaats Sint-Maria-Oudenhove|
+F|50.83778|3.68776||
+F|50.83901|3.64426||
+F|50.84324|3.66215|Begraafplaats Mater|
+F|50.84933|3.60888|Begraafplaats Oudenaarde|
+F|50.84959|3.75235||
+F|50.85159|3.71989||
+F|50.85226|3.69400||
+F|50.85270|3.78628||
+F|50.85357|3.63176|Begraafplaats Ename|
+F|50.85486|3.63197||
+F|50.85725|3.74941|Begraafplaats Roborst|
+F|50.86484|3.60795|Begraafplaats Eine|
+F|50.86565|3.71163||
+F|50.86626|3.75322||
+F|50.86659|3.63288|Begraafplaats Nederename|
+F|50.86809|3.78754||
+F|50.86820|3.62203||
+F|50.86916|3.76827|Begraafplaats Strijpen|
+F|50.86956|3.78654|Begraafplaats Strijpen|
+F|50.87828|3.65616||
+F|50.87909|3.73273|Begraafplaats Munkzwalm|
+F|50.88291|3.62816||
+F|50.88410|3.78485|Begraafplaats Velzeke|
+F|50.88714|3.75606||
+F|50.89014|3.70646||
+F|50.89034|3.70585|Begraafplaats Sint-Maria-Latem|
+F|50.89047|3.68488|Nederzwalm Schoolstraat|
+F|50.89634|3.71545||
+F|50.89635|3.60321||
+M|50.80125|3.76352|AD Delhaize|
+M|50.80548|3.76941|Lidl|
+M|50.83349|3.79593|Louis Delhaize|
+M|50.83481|3.69632|Blauw Kasteel|
+M|50.83558|3.60692|Carrefour Express|Mo-Fr 07:30-19:30; Sa 08:00-19:30; PH off
+M|50.83963|3.60949|Aldi|Mo-Sa 08:30-19:00
+M|50.84193|3.60959|La Vita E Bella|
+M|50.84641|3.60445|Bio-Planet|Mo-Th 09:00-19:30; Fr 09:00-20:00; Sa 09:00-19:30
+M|50.84676|3.62052|Spar|Mo 13:00-19:00; Tu-Sa 08:00-19:00; Su 08:00-12:30
+M|50.84874|3.60272|Carrefour Market|Tu-Sa 07:30-19:30; Su 08:00-18:00
+M|50.86437|3.64046|AD Delhaize|
+M|50.86689|3.64779|Q8 Shop|
+M|50.86694|3.63406|De krantenhoek|
+M|50.87006|3.62152|Eine Nachtwinkel|
+M|50.87188|3.61067|Albert Heijn|Mo 13:00-20:00; Tu-Sa 08:00-20:00; Su 08:00-13:00
+M|50.87407|3.61211|ALDI|Mo-Sa 08:30-19:00
+M|50.87876|3.61606|Delhaize Shop & Go|Mo-Fr 05:00-19:00; Sa 07:00-17:00; Su 10:00-17:00
+M|50.88162|3.73216||
+M|50.88604|3.78146|Spar|Tu-Fr 08:30-19:00; Sa 08:30-18:00; Su 08:30-12:00
+M|50.88861|3.75405|OHNE|Tu-We 10:00-19:00; Th-Sa 10:00-18:00
+M|50.89180|3.74574|ALDI|Mo-Sa 08:30-19:00
+T|50.80447|3.75825||
+T|50.84262|3.60246||
+T|50.84684|3.61008||closed
+T|50.85114|3.60169||
+W|50.81611|3.65359||
+W|50.84898|3.60931||
+W|50.85174|3.61564||
+W|50.87595|3.73157||

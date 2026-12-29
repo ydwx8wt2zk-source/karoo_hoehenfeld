@@ -1,0 +1,39 @@
+B|53.02538|11.46345|Dat Backhus|Tu-Sa 06:30-12:00; Su 08:00-11:00
+B|53.09193|11.47319|Bäckerei Grüneberg|Sa 07:00-11:00; Tu-Fr 07:00-13:00
+B|53.09334|11.48107|Bäckerei & Konditorei Ulf Grünberg|Mo-Fr 08:00-18:00; Sa 08:00-12:00
+C|53.02569|11.46152|Der Eismacher|Mar-Oct Mo-Su, PH 12:00-19:00
+C|53.02812|11.46566|Bootsterasse am See|
+C|53.03806|11.58693|Cafè Jaap|Th-Mo,PH 14:00-19:00;Tu-We off
+C|53.07238|11.43687|Kaffeegarten Schwedenschanze|
+C|53.07943|11.40900|Elbeglück|May-Oct We-Mo 11:00-20:00
+C|53.07965|11.46286|Café Eisvogel|Mo, We-Su 11:00-18:00
+C|53.09160|11.47451|Café & Bistro Stadtgraben|Th-Su 12:00-17:00; PH
+C|53.09808|11.48134||
+F|53.00254|11.48561||
+F|53.00604|11.48854||
+F|53.01611|11.45535|Kriegsgräberstätte "Alter Friedhof"|
+F|53.01998|11.52911||
+F|53.02307|11.45135|Friedhof Gartow|
+F|53.03243|11.51019||
+F|53.04007|11.47067|RuheForst Elbtalaue|
+F|53.04166|11.42759||
+F|53.04172|11.42744||
+F|53.04200|11.55112||
+F|53.05333|11.43972||
+F|53.06581|11.40011|Friedhof Vietze|
+F|53.06833|11.55534|Friedhof Wustrow|
+F|53.07747|11.51567||
+F|53.07900|11.40745|Friedhof Mödlich|
+F|53.09794|11.47284|Friedhof Lenzen|
+F|53.09858|11.56671|Friedhof Ferbitz|
+F|53.09911|11.47233|Ehemaliger jüdischer Friedhof Lenzen|
+M|53.02493|11.46460|Gartows Bioladen & Cafe|Tu, Th-Fr 08:30-18:00; Sa 08:30-12:30
+M|53.02634|11.45732|EDEKA Hildebrandt|Mo-Sa 07:30-20:00; PH off
+M|53.02691|11.44322|Campingplatz|
+M|53.02694|11.45531|Penny|Mo-Sa 07:30-20:00
+M|53.09274|11.48131|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|53.09768|11.46881|Norma|Mo-Sa 08:00-20:00
+T|53.02713|11.46764||
+T|53.02721|11.44302||
+T|53.09011|11.47626||
+W|53.02493|11.45970|Trinkwasseranschluss|

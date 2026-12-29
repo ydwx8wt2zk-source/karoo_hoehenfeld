@@ -1,0 +1,102 @@
+B|49.01034|8.61220|Bäckerei Friebolin|Mo 06:00-12:30,14:30-18:30; Tu,Th,Fr 06:00-12:30,14:30-18:00; Sa 06:00-13:00; We,Su,PH off
+B|49.01292|8.60828|Bäckerei Konditorei Thollembeek|Mo-Fr 05:30-18:00; Sa 06:00-12:30; Su 08:00-11:00
+B|49.01887|8.74955|Bäckerei Gerst|
+B|49.02359|8.75688|Gerst|
+B|49.02546|8.75875|Laibwächter|Mo-Fr 05:30-11:30; Sa 05:30-12:30
+B|49.02754|8.71391|Gerweck|Mo-Fr 06:30-12:30,14:30-18:00; Sa 06:30-12:30
+B|49.03200|8.70440|Thollembeek Bäckerei & Konditorei|Mo-Sa 07:00-22:00; Su 08:00-11:00
+B|49.03296|8.71823||Mo-Fr 07:00-08:30
+B|49.03328|8.70250|Brotbotschaft|Tu-Sa 07:30-18:00; Su 08:30-16:00
+B|49.03523|8.71359|Gerweck|
+B|49.03563|8.70115|Thollembeek|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-18:00
+B|49.03567|8.70689|Leonhardt|Mo 10:00-14:00; Tu-We 07:00-14:00; Th 07:00-18:00; Fr 07:00-17:00; Sa 07:00-13:00; Su 08:00-12:00
+B|49.03714|8.70611|Thollembeek|Mo-Fr 06:30-18:00; Sa 06:30-13:00
+B|49.03777|8.70116|Bäckerei & Tagescafé Weigel|Mo-Fr 06:00-17:00; Sa 07:00-12:00; Su 08:00-12:00
+B|49.03793|8.72037|Prinz Bäckerei & Café|Mo-Fr 06:00-13:00,14:30-18:00; Sa 06:00-12:30; Su 08:00-11:00
+B|49.04026|8.70266|Bäcker Stiefel|Mo-Sa 06:15-13:00
+B|49.04034|8.68988|Thollembeek Bäckerei & Konditorei|Mo-Sa 06:00-20:00; Su 08:00-11:00
+B|49.04100|8.67784|Stiefel|Mo-Fr 06:00-18:00; Sa 06:00-13:00
+B|49.04134|8.69153|Thollembeek Bäckerei & Konditorei|Mo-Sa 07:00-20:00
+B|49.06031|8.65709|Thollembeek Bäckerei & Konditorei|Mo-Fr 06:00-18:00; Sa 06:00-13:00; Su 07:00-17:00; PH off
+B|49.07064|8.68473|Thollembeek Bäckerei & Konditorei|Mo-Fr 06:00-18:00; Sa 06:00-13:00; PH off; Su 08:00-11:00
+B|49.08218|8.77785|Thollembeek|Mo-Sa 06:00-22:00; Su 08:00-11:00; PH off
+B|49.08555|8.77824|Thollembeek|Mo-Fr 05:30-18:00; Sa 05:30-12:30; Su 07:30-11:00; PH off
+B|49.08720|8.64708|Thollembeek Bäckerei & Konditorei|Mo-Fr 06:00-19:00; Sa 06:00-18:00; Su 07:00-18:00
+B|49.08731|8.77969|Bäckerei Schäfer|Mo-Sa 05:30-12:30,14:30-18:00
+C|49.01193|8.60903|Café Panama|Th-Sa 11:00-19:00
+C|49.01462|8.60296|Europa Eiscafe|Mo-Su 12:30-21:00
+C|49.02403|8.76071|Thollembeek|Mo-Fr 06:00-18:00; Sa 06:00+; Su 07:30-18:00
+C|49.02421|8.75995|Da Pio|Mo-Su 12:00-21:00
+C|49.02489|8.75723|Cafe am Roten Meer|We-Sa 09:00-12:30, 14:00-18:00
+C|49.02557|8.75947|Reinhardt's Alte Feuerwache|Mo-Fr 07:00-18:00; Sa 07:00-12:30; Su 07:00-17:00
+C|49.03391|8.70630|Dost Cafe Bar|
+C|49.03395|8.71717|Gelateria Spatuzzi|
+C|49.03397|8.69578|Ambiente|
+C|49.03483|8.70640|Carpe Diem|
+C|49.03663|8.70787|Melanchthoncafé|Mo,Tu,Th,Fr 09:00-17:00; We,Su 08:00-17:00; Sa 08:00+
+C|49.03709|8.70662|Eiscafé Pierod|Tu-Sa 10:00-19:00; Su,PH 11:00-19:00; Mo off
+C|49.03712|8.70723|Kiosk am Markt|Mo-Sa 07:30-13:00, Mo-Fr 15:00-18:30
+C|49.03733|8.70572|Nerone|Tu-Sa 09:00-17:00; Su,Mo off
+C|49.03739|8.70417|Café Hesselbacher|Th,Fr 11:00-14:00,17:00-21:30; Sa 11:00-21:30; Su 11:00-17:00
+C|49.03741|8.70391|Eis Capri|
+C|49.04683|8.77044|Waldensercafé Thollembeek|Mo-Sa 06:00-18:00; Su 08:00-18:00
+C|49.05232|8.66178|Thollembeek Bäckerei & Konditorei|Mo-Sa 06:00-20:00; Su 08:00-11:00
+C|49.08841|8.77927|Eiscafé am Schloss|
+C|49.08962|8.76943|Stück vom Glück|We 14:00-17:30; Th-Su 09:30-12:30,14:00-17:30
+F|49.00173|8.79430|Waldfriedhof Maulbronn|
+F|49.00589|8.68220|Friedhof Sprantal|
+F|49.00667|8.72302|Friedhof Ruit|
+F|49.01248|8.61175|Friedhof Wössingen|
+F|49.02155|8.64351|Friedhof Dürrenbüchig|
+F|49.02773|8.76039||
+F|49.03132|8.70814|Ehemaliger Jüdischer Friedhof|
+F|49.03526|8.67933|Friedhof Rinklingen|
+F|49.04025|8.71034|Friedhof Bretten|
+F|49.04070|8.67985|Alter Friedhof|
+F|49.04377|8.76979|Friedhof Großvillars|
+F|49.04668|8.68162|Friedhof Diedelsheim|
+F|49.04761|8.72015|Friedhof Gölshausen|
+F|49.05719|8.65802|Friedhof Gondelsheim|
+F|49.06929|8.68025|Friedhof Neibsheim|
+F|49.07193|8.71003|Friedhof Büchig|
+F|49.07801|8.74168|Friedhof Bauerbach|
+F|49.08354|8.63857|Friedhof Helmsheim|
+F|49.08609|8.78857|Friedhof Sickingen|
+F|49.09023|8.77818|Friedhof Flehingen|
+F|49.09557|8.75902|Jüdischer Friedhof Flehingen|
+M|49.01583|8.76691|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.02069|8.74913|EDEKA|Mo-Sa 07:00-20:00
+M|49.02101|8.75118|Lidl|Mo-Sa 07:00-20:00
+M|49.02469|8.76353|ik Alles für Essen & Trinken|
+M|49.03001|8.71705||Mo 09:00-18:00; Tu 06:45-18:45; We-Fr 00:00-24:00
+M|49.03187|8.70468|PENNY|Mo-Sa 07:30-21:30; Su,PH off
+M|49.03207|8.70441|Rewe|Mo-Sa 08:00-22:00
+M|49.03216|8.70683|NORMA|Mo-Sa 07:00-21:00
+M|49.03346|8.70562|For "U"|Mo-Fr 09:00-19:00; Sa 09:00-18:00
+M|49.03381|8.71686|bft|
+M|49.03529|8.71376|Tafelladen|Mo-Fr 13:00-15:00
+M|49.03544|8.70146|Serpa Markt|Mo-Sa 08:00-20:00
+M|49.03658|8.69960|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.03664|8.70880|Denns BioMarkt|Mo-Sa 08:00-19:00
+M|49.03687|8.70790|Nahkauf|Mo-Fr 08:00-19:00; Sa 08:00-18:00
+M|49.03755|8.70433|Späti am Zentrum|Mo-Th 10:00-23:30; Fr,Sa 10:00-01:00; Su,PH off
+M|49.03843|8.69650|Lidl|Mo-Sa 07:00-21:00
+M|49.03983|8.69015|Kaufland|Mo-Sa 07:00-22:00
+M|49.04127|8.67867|Sandra's Crazy Planet|24/7
+M|49.05236|8.66154|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|49.05877|8.79531|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|49.07313|8.79219|Lidl|Mo-Sa 08:00-21:00
+M|49.08197|8.77780|CAP-Markt|Mo-Sa 08:00-21:00; Su,PH off
+M|49.08296|8.77471|Aldi Süd|Mo-Sa 08:00-20:00, Su,PH off
+M|49.08876|8.64266|ALDI Süd|Mo-Sa 08:00-20:00; Su,PH off
+M|49.09080|8.64439|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+T|49.01062|8.61086||
+T|49.02768|8.67570||Mo-Su 08:00-20:00
+T|49.03672|8.70714||07:00-22:00
+T|49.03720|8.69376||07:00-21:00
+T|49.03727|8.70786||Mo-Su,PH 07:00-22:00
+T|49.08332|8.63835||
+W|49.02726|8.76032||
+W|49.03501|8.70662||
+W|49.03702|8.70734||
+W|49.05918|8.79642||

@@ -1,0 +1,91 @@
+B|49.40819|8.83892|Bäckerei Steigleder|Mo-Fr 06:00-12:30,14:00-18:00; Sa 06:30-13:00; Su 14:00-17:00
+B|49.43261|8.80998||
+B|49.43691|8.80906|Legron|Mo, Tu, Th, Fr 05:00-18:00; We, Sa 05:00-13:00
+B|49.44883|8.89520|Bäckerei Legron|Mo-Sa 08:00-20:00; Su off
+B|49.45154|8.95237|Ralf's Backstube|
+B|49.45626|8.80772|Karl Bernauer|Mo,Tu,Th,Fr 06:15-13:00, Mo-Fr 15:00-18:00, We,Sa 06:15-13:00
+B|49.46175|8.98437|Hausbäcker|Mo-Fr 05:00-18:00; Sa 05:00-13:00
+B|49.46216|8.98577|bäckerei Karl Beisel|
+B|49.46282|8.98731|Aslan's Back|
+B|49.46343|8.98506|Konditorei Müller|Mo-Fr 07:00-18:00; Sa 07:00-17:00
+B|49.46577|8.98487|Kamps|Mo-Sa 07:00-20:00; Su off
+C|49.40374|8.82503|Vierburgeneck|14:00+; Mo,Tu off
+C|49.40815|8.83902|Café Steigleder|Mo-Fr 08:00-12:30,14:00-18:00; Su 14:00-17:00
+C|49.40838|8.83894|La Piccola Eiscafé|Mo-Su 11:00-17:00
+C|49.41752|8.88373|Café Edelmann|
+C|49.44626|8.89714|Kaffeemanufaktur Hirschhorn|Th-Mo 09:00-17:30; Tu,We off
+C|49.44671|8.89731|Dieters Gelateria|
+C|49.44672|8.89789|A Modo Mio Da Vincenzo|
+C|49.45150|8.95237|Cafe Lutzki|Tu-Fr 06:30-12:30, 14:00-18:00; Sa 06:30-17:00; Su 08:00-17:00
+C|49.46178|8.98432||
+C|49.46248|8.98766|Café Rose|Th-Mo,PH 09:00-17:00; Tu-We off
+C|49.46255|8.98708|Eiscafe Venezia|Mo-Sa 10:00-18:00; Su 10:30-18:00
+C|49.46302|8.98610|Zur Bohne|
+C|49.46303|8.98421|Cafe Viktoriahaus|Mo-Su 08:00-18:00
+C|49.46336|8.98517|Eis Café Venezia II|
+C|49.46451|8.98447|Cafe Reichspost|
+F|49.40002|8.83684|Friedhof Dilsberg|
+F|49.40086|8.97637|Friedhof Schwanheim|
+F|49.40610|8.84190|Friedhof Neckarsteinach|
+F|49.40848|8.83699||
+F|49.41249|8.92644|Friedhof Schönbrunn|
+F|49.41255|8.87640|Friedhof Neckarhäuser Hof|
+F|49.41702|8.85456|Friedhof Darsberg|
+F|49.41807|8.88194|Friedhof Neckarhausen|
+F|49.42581|8.92929|Alter Friedhof Moosbrunn|
+F|49.42644|8.95867|Friedhof Allemühl|
+F|49.42959|8.93049|Friedhof Moosbrunn|
+F|49.43355|8.80771|Friedhof Schönau|
+F|49.43922|8.84380|Friedhof Grein|
+F|49.44432|8.99566|Friedhof Rockenau|
+F|49.44915|8.89657|Friedhof Hirschhorn|
+F|49.45209|8.89700|Jüdischer Friedhof Hirschhorn|
+F|49.45234|8.90989|Friedhof Ersheim|
+F|49.45481|8.95614|Friedhof Pleutersbach|
+F|49.46699|8.80060|Friedhof Altneudorf|
+F|49.46830|8.99024|Friedhof Eberbach|
+F|49.46851|8.98909|Jüdischer Friedhof Eberbach|
+F|49.47243|8.84956|Friedhof Langenthal|
+F|49.47679|8.82949||
+F|49.49197|8.86553|Friedhof Brombach|
+F|49.49921|8.91434|Friedhof Rothenberg|sunrise-sunset
+M|49.42591|8.80932|PENNY|Mo-Sa 07:30-21:00
+M|49.42820|8.81037|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.43661|8.81208|EDEKA Arlt|Mo-Sa 08:00-20:00
+M|49.44887|8.89496|EDEKA Arlt|Mo-Sa 08:00-20:00
+M|49.45664|8.97822|Dreamfarm|
+M|49.46597|8.98457|Rewe|Mo-Sa 08:00-22:00
+M|49.47037|8.99402|PENNY|Mo-Sa 07:30-20:00
+M|49.47195|8.98539|Lidl|Mo-Sa 07:00-21:00
+M|49.47208|8.99396|NORMA|Mo-Sa 07:00-20:00
+M|49.47362|8.98585|Aldi Süd|Mo-Sa 08:00-20:00; Su off
+M|49.47396|8.98732|Kaufland|Mo-Sa 07:00-22:00
+T|49.40758|8.83692||Fr-Su 09:00-20:00
+T|49.43027|8.81110||
+T|49.43456|8.85185||
+T|49.44600|8.89668||
+T|49.44832|8.89984||
+T|49.44886|8.90329||
+T|49.45224|8.90897||
+T|49.46300|8.98356|Tiefgarage Leopoldsplatz|
+T|49.46507|8.98470||
+T|49.46792|8.98981||
+W|49.40423|8.89233|Schnepfenlochbrunnen|
+W|49.40999|8.86249|Braun-Quelle|
+W|49.41496|8.83307|OWK-Brunnen Eichelberg|
+W|49.42583|8.82194||
+W|49.42783|8.86617||
+W|49.43853|8.84540||
+W|49.44615|8.82840||
+W|49.45055|8.99535|Sichelsbrunnen|
+W|49.45153|8.81944|Mönch-Brunnen|
+W|49.45219|8.90913||
+W|49.45337|8.95286||
+W|49.45419|8.95209||
+W|49.45552|8.80826||
+W|49.46783|8.98986||
+W|49.46927|8.84548||
+W|49.48056|8.83014||
+W|49.48750|8.90277||
+W|49.48889|8.83463|Schmitte Brunnen|
+W|49.49570|8.82166|Hirschquelle|

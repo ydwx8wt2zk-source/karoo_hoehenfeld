@@ -1,0 +1,33 @@
+B|50.01026|4.70633|La Pétrie|Tu-Su 07:30-19:00
+B|50.02429|4.63914|Passion & Gourmandise|Tu-Su 07:30-14:00
+B|50.07283|4.60713|Chez Antoine|Mo-Su 07:00-17:30; Tu off; We off
+B|50.07410|4.60644|Boulangerie|We-Su 07:00-18:00
+B|50.08415|4.72770|Pâte à choux|Mo-Sa 06:00-19:00
+B|50.08533|4.72755|Boulangerie|
+C|50.00915|4.70521|The Julien's Pub|
+C|50.09294|4.66643|Chez Toine|
+F|50.00622|4.70689|Ancien Cimetière|
+F|50.00688|4.70851|Nouveau Cimetière|
+F|50.02301|4.63540||
+F|50.03022|4.67276||
+F|50.07480|4.61021|Cimetière d'Olloy|
+F|50.07963|4.63470|Mémorial des Seigneurs de Vierves|
+F|50.08119|4.71962||
+F|50.08386|4.73277||
+F|50.08434|4.63550|Cimetière de Vierves|
+F|50.08996|4.70962||
+F|50.08999|4.67143||
+F|50.09652|4.69434||
+F|50.09772|4.69494||
+M|50.02390|4.63926|Épicerie des Ardoisières|
+M|50.06526|4.61343|Les Jardins des Hérutis|We 14:00-17:30; Fr 09:00-12:00,15:00-18:00; Sa 09:00-14:00
+M|50.07073|4.60770|Les Paniers Délices - louis delhaize|
+M|50.07391|4.60674|Épicerie du Viroin|Tu-Sa 09:00-18:00, Su 09:00-16:00
+M|50.08593|4.72802|Proxi Super|
+M|50.08596|4.72831|CocciMarket|Mo-Sa 08:30-12:30,14:30-19:30; Su,PH 09:00-12:30
+M|50.09255|4.67060|Battard|
+M|50.09309|4.67120|louis delhaize|Tu-Sa 07:00-18:30; Su 08:00-13:00
+T|50.00896|4.70573||
+T|50.01052|4.70685||
+W|50.02280|4.63574||
+W|50.09016|4.67087||

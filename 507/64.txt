@@ -1,0 +1,126 @@
+B|50.70049|12.94532|Bäckerei & Konditorei Seidel|Tu-Fr 07:00-17:00; Sa 06:00-10:00; Su 14:00-17:00; Mo,PH off
+B|50.70051|12.84904|Bäckerei & Konditorei Rudolph|Mo 06:15-16:00; Tu-Fr 06:15-18:00; Sa 06:00-11:00; Su,PH off
+B|50.70095|12.83969|Bäckerei & Konditorei Jähn|Tu-Fr 06:30 -12:30; Sa 06:30-10:30; Mo,Su,PH off
+B|50.70502|12.85768|Bäckerei und Konditorei Jähn|Tu-Fr 06:30-12:30; Sa 06:30-10:30; Mo,Su,PH off
+B|50.70557|12.84120|Bäckerei & Konditorei Schmidt|Mo-Sa 07:00-20:00; Su,PH off
+B|50.70895|12.86368|Bäckerei Tauscher|Mo-Sa 07:00-22:00; Su,PH off
+B|50.71098|12.98674|Bäckerei Steinmühle|Tu-Fr 05:00-18:00, Sa 04:00-12:00
+B|50.71118|12.99609|Bäckerei Otto|
+B|50.71132|12.99505|Bäckerei Maneck|Tu-Fr 06:00-16:30; Sa 06:00-10:30; Mo,Su,PH off
+B|50.71389|12.98466|Bäckerei & Konditorei Roscher|Mo-Fr 06:30-19:30; Sa 06:00-18:30; Su,PH off
+B|50.73423|12.93142|Bäckerei Fiedler|Mo-Sa 07:00-20:00
+B|50.73451|12.92101|Bäckerei Brückner|Mo-Fr 06:30-17:00; Sa 06:30-11:00
+B|50.73478|12.92200|Landbäckerei Drehbach|
+B|50.75338|12.86154|Bäckerei & Konditorei Seifert|Tu-Fr 06:00-12:00,14:00-17:00; Sa 06:00-10:30
+B|50.75354|12.82196|Landbäckerei Stach|Mo-Fr 06:00-18:00; Sa 06:30-11:00; Su,PH off
+B|50.75493|12.87675|Bäckerei Viertel|
+B|50.76110|12.87520|Annaberger Backwaren|Mo-Fr 07:00-18:00; Sa 07:00-13:00; Su,PH off
+B|50.76338|12.90926|Bäckerei und Konditorei Seifert|Tu-Fr 07:00-17:00; Sa 07:00-10:30; Mo,Su,PH off
+B|50.76381|12.94341|Bäckerei Worf|Fr 07:00-11:00,15:30-18:00; Sa 07:00-11:00
+B|50.76607|12.90608||
+B|50.77005|12.97382|Erzgebirgische Landbäckerei Drebach|
+B|50.77136|12.88410|Weise Bäcker|
+B|50.77236|12.80981|Bäckerei Seifert|
+B|50.77397|12.97183|Brückner|
+B|50.77612|12.97092|Konditorei Fiedler|
+B|50.77725|12.92668|Bäckerei Groschupf|Mo-Fr 06:30-17:00, Sa 07:00-11:30
+B|50.77764|12.87675|Langrzik Jürgen|
+B|50.77806|12.87053|Bäckerei Weise|Mo-Fr 06:00-17:00; Sa 06:00-11:00
+B|50.77870|12.87021|Bäckerei und Konditorei Walter|Mo-Sa 07:00-19:00; Su 07:30-10:00
+B|50.77878|12.86528|Bäckerei Barth|
+B|50.78019|12.86440|Viertel|Mo-Fr 06:30-17:00, 09:00-18:00; Sa 06:00-10:00
+B|50.78306|12.87698|Voigt|Mo-Fr 06:00-14:00; Sa 07:00-12:00; PH off
+B|50.78345|12.89568|Schäfer's|Mo-Sa 07:00-20:00
+B|50.78532|12.95626|Landbäckerei Drebach|
+B|50.78581|12.95143|Voigt Bäcker|
+B|50.78655|12.90268|Bäckerei Göpfert GmbH & Co. KG|Mo-Sa 07:00-20:00
+B|50.78788|12.92667|Erzgebirgische Landbäckerei Drebach|Mo-Fr 07:00-19:00, Sa 07:00-18:00
+B|50.79271|12.88529|Göpfert|Mo-Sa 07:00-20:00; PH off
+B|50.79561|12.89855|Mühlenbäckerei Einert|Mo-Fr 07:00-20:00; Sa 07:00-16:00
+B|50.79568|12.88973|Bäckerei Voigt|
+B|50.79573|12.92291|Schäfers Backstube|
+B|50.79587|12.92255|Sternenbäck|Mo-Sa 07:00-20:00; PH,Su off
+B|50.79611|12.92046|Schäfers Backstube|
+B|50.79665|12.88113|Schäfer's|
+B|50.79992|12.80026|Bäckerei Kargus|
+C|50.70284|12.85132|Kiosk am Rathaus|Mo-Fr 08:00-17:00
+C|50.70368|12.85213|Eisdiele Marschner|
+C|50.70782|12.86060|Uhlmanns Eisdiele|
+C|50.71036|12.86913|Café Wiesenmühle|Sa,Su,PH 14:00-17:00; Mo-Fr off
+C|50.72621|12.90464|Roessler Hof|Su,Mo off; Tu-Th 10:00-18:00; Fr 10:00-19:00; Sa 09:00-18:00
+C|50.74760|12.83071|Arnold's|Sa, Su 10:00-18:00
+C|50.74768|12.85600|Töpfercafé|Mo-Su 11:00-18:00
+C|50.76248|12.83714||
+C|50.76639|12.89260|Café Reiterhof|
+C|50.76901|12.89014|Schloßcafé|Mo-Su 14:00-18:00
+C|50.77496|12.85738|Saneto - Die Eismanufaktur|Sa,Su,PH 14:00-17:00
+C|50.78016|12.86798|Café am Stern|Mo-Su,PH 13:00-18:00
+C|50.78777|12.95063|Kaffeehaus Voigt|Mo-Sa 06:00-18:00; Su 13:00-18:00
+C|50.79535|12.92188|Eiscafé Bellini|Mo-Fr 10:00-19:00; Sa 10:00-18:00; Su,PH off
+C|50.79800|12.91144|Susi's Eisgarten|Fr-Su 14:00-17:30
+F|50.70437|12.85283||
+F|50.70547|12.85379||
+F|50.70714|12.88090||
+F|50.71073|12.97947||
+F|50.73635|12.92019|Friedhof Burkhardtsdorf|
+F|50.73692|12.95966|Friedhof Kemtau|
+F|50.73787|12.84938||
+F|50.75141|12.94948||
+F|50.75184|12.87548|Friedhof Adorf|
+F|50.75247|12.99853||
+F|50.76446|12.90450||
+F|50.76600|12.94390||
+F|50.76877|12.82064||
+F|50.77168|12.97220|Friedhof Einsiedel|
+F|50.77207|12.85434|Tierfriedhof Neukirchen|
+F|50.77939|12.87621||
+F|50.78032|12.92817|Friedhof Harthau|
+F|50.79916|12.95560|Friedhof Reichenhain|
+M|50.70072|12.94071|Norma|Mo-Sa 07:00-20:00; Su,PH off
+M|50.70167|12.88354|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su off
+M|50.70216|12.85031|Sonnenblume|Mo,Tu 10:00-18:00; We off; Th,Fr 09:00-18:00; Sa off
+M|50.70541|12.84652|EDEKA|Mo-Fr 08:00-19:00; Sa 07:00-14:00; Su,PH off
+M|50.70570|12.84135|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|50.70898|12.86398|REWE|Mo-Sa 07:00-22:00; Su,PH off
+M|50.71030|12.86638|ARAL|
+M|50.71388|12.98486|Edeka|Mo-Sa 07:00-20:00; Su,PH off
+M|50.71860|12.88453|Aldi|Mo-Sa 08:00-20:00
+M|50.73440|12.93171|EDEKA Pröger|Mo-Sa 07:00-20:00
+M|50.73831|12.99967|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.73989|12.84985|Nahkauf|Mo-Fr 08:00-19:00; Sa 08:00-15:00
+M|50.76102|12.87495|PENNY|Mo-Sa 07:00-20:00; Su,PH off
+M|50.77014|12.97398|Nahkauf|Mo-Sa 07:00-20:00
+M|50.77413|12.97168|Edeka Weber|Mo-Sa 07:00-20:00
+M|50.77865|12.87049|Netto Marken-Discount|Mo-Sa 07:00-21:00; Su,PH off
+M|50.77885|12.92500|NORMA|
+M|50.78318|12.87837|PENNY|Mo-Sa 07:00-20:00
+M|50.78366|12.89519|Kaufland|Mo-Sa 07:00-22:00
+M|50.78518|12.95636|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.78658|12.90280|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.78798|12.92688|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.79200|12.89245|Moskau|Mo-Fr 09:00-19:00; Sa 09:00-16:00
+M|50.79202|12.89291|Mix Markt|Mo-Fr 09:00-19:00; Sa 09:00-18:00
+M|50.79278|12.88538|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|50.79570|12.89917|Edeka Flößner|
+M|50.79571|12.88805|REWE|Mo-Sa 07:00-21:00; PH off
+M|50.79579|12.88919|Aldi|Mo-Sa 07:00-20:00;Su,PH off
+M|50.79605|12.92062|Aldi|Mo-Sa 08:00-20:00
+M|50.79615|12.92236|REWE|Mo-Sa 07:00-22:00; Su,PH off
+M|50.79667|12.88087|PENNY|Mo-Sa 07:00-20:00
+T|50.70231|12.85189||24/7
+T|50.70383|12.84253||
+T|50.70445|12.85271||
+T|50.71322|12.98239||Mo-Fr 07:00-18:00
+T|50.75390|12.99244||
+T|50.76782|12.88817||
+T|50.77780|12.86975||Mo,We,Fr 07:00-15:00; Tu,Th 07:00-18:00
+T|50.78069|12.85334||
+T|50.78083|12.82593|Am Neukirchener Wald|24/7
+T|50.78138|12.82396|Am Neukirchener Wald|24/7
+T|50.78202|12.89837||
+T|50.79539|12.92251||
+T|50.79581|12.89021||
+T|50.79901|12.92983||
+W|50.74737|12.97886||
+W|50.75237|12.97860|Bärenbrunnen|
+W|50.77454|12.97778||

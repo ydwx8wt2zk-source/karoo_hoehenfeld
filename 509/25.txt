@@ -1,0 +1,114 @@
+B|50.90928|5.05867|Bakkerij Vanderlinden|
+B|50.94084|5.16737|Philtjes|
+B|50.94228|5.16800|Vangrootloon (Herk-de-Stad)|
+B|50.94810|5.11197|Holiviers|
+B|50.94819|5.11542|Bakkerij Bij Bruynke|
+B|50.95668|5.17708|Bakkerij Bart|
+B|50.97231|5.03809|Schepers-Cels Diest|
+B|50.97274|5.07049|Mariën Diest-Webbekom|Mo 07:00-18:00; We-Fr 07:00-18:00; Sa-Su 07:00-13:00
+B|50.97779|5.12165|Schepers-Cels Zelem|
+B|50.97965|5.02357|Bakkerij Yldris|
+B|50.98271|5.05248|Vangrootloon Diest|Mo-Fr 07:00-18:00; Sa 06:30-18:00
+B|50.98495|5.05020|Stuckens|
+B|50.98597|5.19206|Vanhamme|
+B|50.98602|5.05292|De Kozak|
+B|50.98687|5.05453|Bakkerij Borgmans Diest|Mo-Tu 07:00-18:00; Th-Fr 07:00-18:00; Sa 07:30-14:00; Su 07:30-13:00
+B|50.98831|5.19882|Bakkerij Coenen|
+B|50.99547|5.06970|Met passie|We-Th, Sa 07:30-17:00; Su, Fr 07:00-13:00
+B|50.99924|5.08378|Schepers-Cels|
+C|50.90918|5.05994|Café-IJssalon Luna|
+C|50.93928|5.16302|Cafetaria|
+C|50.94031|5.16665||
+C|50.94051|5.16602|De gulden Mortier|
+C|50.94090|5.16602|Megusto|
+C|50.94783|5.11012|Brasserie Koffiepotje|
+C|50.94827|5.12264|IJskafee Herk-de-Stad|
+C|50.95782|5.17096|Koffiehuis|Fr-Su 10:00-18:00
+C|50.98211|5.05330|Brasserie De Komediant|
+C|50.98319|5.06298|De Badmeester|
+C|50.98341|5.04362|Kaffix|
+C|50.98397|5.05187|De Ampersand|
+C|50.98418|5.05079|Den Apero|
+C|50.98418|5.05202|BUTAN|
+C|50.98423|5.05004|The Ballroom|
+C|50.98427|5.05068|Schmedz|
+C|50.98438|5.05220|Koffiebar Het Dambord|
+C|50.98453|5.05185|Nooi|
+C|50.98471|5.05268|'t Wafelhuisje|
+C|50.98508|5.05296|Bij de Griek|
+C|50.98526|5.05222|Bokes & Kaffe|
+C|50.98526|5.05323|IJskafee Diest|
+C|50.98659|5.19670|Vica|
+C|50.98663|5.19256|In 't Groene Goud|
+C|50.98831|5.06121|De Kapel|We-Su 11:00-23:00
+C|50.99255|5.05049|La Bas|We 10:00-16:00; Th-Fr 10:00-18:00; Sa 10:00-16:00; Su 10:00-12:00
+F|50.91013|5.06462|Begraafplaats Kortenaken|
+F|50.91576|5.19679|Begraafplaats O.-L.-V. Onbevlekt Ontvangen|
+F|50.91646|5.00435||
+F|50.91675|5.01052|Begraafplaats Waanrode|
+F|50.93481|5.07062|Begraafplaats Loksbergen|
+F|50.93712|5.09898|Belgisch Militair Kerkhof|
+F|50.93775|5.09798|Begraafplaats Velpen|
+F|50.93958|5.13493|Begraafplaats Donk OLV Geboorte|
+F|50.94401|5.16820|Begraafplaats Herk-de-Stad|
+F|50.95031|5.10580|Begraafplaats Halen|
+F|50.95097|5.01208|Begraafplaats Assent|
+F|50.95178|5.01448||
+F|50.95572|5.17598|Begraafplaats Schulen|
+F|50.96085|5.09063||
+F|50.96677|5.13554|Begraafplaats Linkhout|
+F|50.97284|5.07261|Begraafplaats Webbekom|
+F|50.97294|5.07211||
+F|50.97456|5.01966||
+F|50.97957|5.06172|Begraafplaats Diest|
+F|50.98037|5.10406|Begraafplaats Zelem|
+F|50.99144|5.18400|Begraafplaats Lummen|
+F|50.99359|5.18526|Begraafplaats van de Broeders|
+F|50.99765|5.08442|Begraafplaats Schaffen|
+M|50.90042|5.17546|ALDI|
+M|50.90716|5.19942|Spar|Mo-Fr 08:00-18:30; Sa 08:00-18:00
+M|50.90998|5.05847|Carrefour Market|
+M|50.91481|5.00457|Spar Express|Tu-Fr 08:00-12:00,13:00-18:00; Sa 08:00-12:00,13:00-17:00; Su 08:00-12:00
+M|50.93406|5.06882|Supra Claeskens|
+M|50.94085|5.16394|Carrefour Express|Mo-Sa 07:00-20:00, Su 08:00-20:00
+M|50.94302|5.15309|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|50.94401|5.14309|Carrefour Market|
+M|50.94736|5.03303|De Patatjeshoeve|Tu-Fr 13:00-18:00; Sa 10:00-16:00
+M|50.94761|5.19806|Spar|Tu-Fr 08:00-18:30; Sa 08:00-18:00; Su 08:00-13:00
+M|50.94834|5.10829|Spar|Mo 12:30-19:00; Tu-Sa 08:00-19:00
+M|50.94870|5.11837|ALDI|
+M|50.96267|5.08228|Circle K|
+M|50.96624|5.14306|Spar Express|Mo-We 07:30-18:30; Fr 07:30-18:30; Sa 08:00-17:00; Su 08:00-12:30
+M|50.96824|5.07625|Shop & Go|Mo-Su 05:00-23:00
+M|50.96881|5.07444|Lukoil Shop|
+M|50.96961|5.03383||
+M|50.97393|5.04332|Carrefour|
+M|50.97493|5.04367|Albert Heijn|
+M|50.97569|5.04046|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00; Su,PH off
+M|50.97598|5.04618|Aldi|Mo-Sa 08:30-19:00
+M|50.97700|5.04554|Colruyt|Mo-Sa 08:00-20:00; Fr 08:00-21:00
+M|50.97965|5.04734|Bima supermarkt|
+M|50.98214|5.05407|Delhaize|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00; PH off
+M|50.98462|5.19281|Carrefour Market|Mo-Tu 08:00-19:00; Fr 08:00-19:30; Sa 08:00-19:00
+M|50.98566|5.05576|Boeren & Buren|
+M|50.98732|5.19796|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00
+M|50.98870|5.05532|Spar|Mo 12:30-20:00; Tu-Sa 08:00-20:00; Su 08:00-12:30
+M|50.98945|5.05111|Jas supermarket|
+M|50.99412|5.19637|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|50.99909|5.08144|Dagwinkel Kirpa|Mo-Fr 09:00-13:30, 14:30-20:00; Sa 10:00-20:00
+M|50.99940|5.14278|Spar Express|Mo-Fr 08:00-19:00; Sa 08:00-18:00; Su 08:00-16:00; Tu off
+T|50.93422|5.16640||
+T|50.93525|5.16632||
+T|50.93736|5.09829||
+T|50.94614|5.11479||
+T|50.94765|5.11448||
+T|50.97325|5.12249||
+T|50.97994|5.10335||08:00-20:00
+T|50.98223|5.06454||
+T|50.98273|5.06365||
+T|50.98385|5.06664||
+T|50.98413|5.06503||
+T|50.98484|5.04987||
+T|50.98595|5.19472||
+T|50.98642|5.06506||
+W|50.98670|5.19309||24/7

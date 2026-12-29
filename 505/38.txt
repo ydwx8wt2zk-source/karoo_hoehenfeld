@@ -1,0 +1,75 @@
+B|50.50281|7.63579||
+B|50.50553|7.63395|Bäckerei Scheffels|Mo-Fr 09:00-18:00; Sa 09:00-14:00; Su 08:00-12:00
+B|50.53152|7.75510|Bäcker Karl|
+B|50.53195|7.75687|Scheffels|
+B|50.53568|7.75935|Bäckerei Schäfer|Mo-Fr 06:00-19:00; Sa 06:00-18:00; Su,PH 08:00-17:00
+B|50.54564|7.63525|Schäfer|Mo-Fr 07:00-19:00; Sa 07:00-18:00; Su 08:00-17:00
+B|50.54698|7.65873|Bäcker Karls Süße Ecke|Mo-Fr 06:00-18:15; Sa 06:00-13:00; Su 07:30-11:00
+B|50.54766|7.64137|Scheffel|Mo-Sa 07:00-21:00
+B|50.54784|7.65625|Stadtcafe Rosenow|Mo-Fr 06:00-18:00; We off; Sa 06:00-14:00; Su,PH 08:00-18:00
+B|50.56916|7.73684|Bäckerei Schäfer|
+B|50.57099|7.73708|Bäckerei Grund|Mo-Fr 06:00-18:00, Sa 06:00-14:00, Su 07:00-11:30
+B|50.57293|7.62502|Scheffel's Filiale Raubach|
+B|50.57328|7.73644|Bäcker Karl|
+B|50.57494|7.62451|Mühlenbäcker|
+B|50.59343|7.60961|Mühlenbäcker|Mo-Fr 07:00-19:00; Sa 07:00-14:00; Su 08:00-11:00
+B|50.59811|7.60991|Scheffels Frischbackstube|Mo-Fr 06:00-19:00; Sa 06:00-17:00; Su 08:00-17:00
+C|50.50525|7.63577|En dä ahl Schmidd|Th,Fr 16:00+; Sa 15:00+; Su 10:00-13:00,17:00+
+C|50.52132|7.69475|Coffee Fellows|
+C|50.52290|7.67430|Coffee Fellows|
+C|50.52983|7.75563|Eiscafé Die 2|Tu-Su 10:00-22:00; Mo 12:00-22:00
+C|50.52985|7.75486|Café Rockenfeller|
+C|50.54783|7.65630|Stadtcafé Rosenow|Mo-Fr 06:00-18:00; We off; Sa 06:00-14:00; Su,PH 08:00-18:00
+C|50.54785|7.65621|Stadtcafe Rosenow|Mo-Fr 06:00-18:00; We off; Sa 06:00-14:00; Su,PH 08:00-18:00
+F|50.50394|7.77238|Friedhof Vielbach|
+F|50.50477|7.63198|Friedhof Großmaischeid|
+F|50.50778|7.71577|Friedhof Oberhaid|
+F|50.51522|7.75089|Friedhof Nordhofen|
+F|50.51582|7.61614|Friedhof Kleinmaischeid|
+F|50.51787|7.72254|Friedhof Ellenhausen|
+F|50.52267|7.79433|Friedhof Quirnbach|
+F|50.52364|7.75187|Jüdischer Friedhof|
+F|50.53008|7.76135|Friedhof Selters|
+F|50.53231|7.71406|Friedhof Sessenhausen|
+F|50.53962|7.67949||
+F|50.54192|7.66278|Jüdischer Friedhof|
+F|50.54359|7.78823|Friedhof Maxsain|
+F|50.54702|7.79501||
+F|50.54920|7.66407||
+F|50.54959|7.66319|Friedhof Dierdorf|
+F|50.54978|7.74697|Friedhof Goddert|
+F|50.55379|7.71170|Friedhof Marienrachdorf|
+F|50.55978|7.73931|Friedhof Rückeroth|
+F|50.56701|7.68862|Friedhof Marienhausen|
+F|50.57362|7.78859|Jüdischer Friedhof|
+F|50.57462|7.78558|Friedhof Hartenfels|
+F|50.57519|7.66130||
+F|50.57766|7.62519|Friedhof Raubach|
+F|50.57821|7.77551|Friedhof Schenkelberg|
+F|50.58353|7.75089|Friedhof Herschbach|
+F|50.58564|7.71400|Friedhof Freirachdorf|
+F|50.59719|7.60447|Friedhof Puderbach|
+M|50.50527|7.63386|Nah super|Mo-Su 05:00-23:00
+M|50.53217|7.75723|REWE Petz|Mo-Sa 07:00-21:00
+M|50.53635|7.76010|Aldi Süd|Mo-Sa 08:00-20:00; PH off
+M|50.53763|7.76099|Lidl|
+M|50.54427|7.65277|NORMA|Mo-Sa 08:00-20:00
+M|50.54501|7.63463|ALDI Süd|Mo-Sa 08:00-20:00; PH off
+M|50.54723|7.65710|Leko Markt|Mo-Fr 09:00-18:00; Sa-Su 09:00-14:00
+M|50.54733|7.63952|Netto Marken-Discount|Mo-Sa 07:00-21:00; PH off
+M|50.54760|7.64759|REWE To Go|24/7
+M|50.54767|7.64110|REWE Hundertmark|Mo-Sa 07:00-22:00
+M|50.54785|7.64271|Lidl|Mo-Sa 07:00-21:00
+M|50.56891|7.73580|PENNY|Mo-Sa 07:00-21:00; Su, PH off
+M|50.59150|7.60781|EDEKA|
+M|50.59218|7.60864|Lidl|Mo-Sa 08:00-21:00
+M|50.59353|7.60947|NORMA|Mo-Sa 08:00-20:00
+M|50.59369|7.60771|EDEKA Markt Fellenzer|Mo-Sa 08:00-21:00
+T|50.52141|7.69473||
+T|50.52286|7.67425||
+T|50.54691|7.76029||
+T|50.54870|7.75972||
+T|50.58185|7.68925||
+T|50.58480|7.62476||
+T|50.58619|7.62211||
+W|50.52928|7.75474||

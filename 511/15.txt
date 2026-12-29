@@ -1,0 +1,109 @@
+B|51.10451|3.15972|Lieven|
+B|51.10569|3.15781|Bakkerij Pascal|We-Fr 07:00-18:30; Sa 07:00-18:00; Su 07:00-12:30
+B|51.11892|3.09024|Bakkerij Kris&Katja|Tu-Fr 06:45-18:30; Sa 07:00-18:00; Su 06:30-15:00
+B|51.12129|3.09131|Bakkerij De Muer|Tu-Sa 06:30-18:30; Fr off; Su 06:30-15:00; Mo off
+B|51.12539|3.16466|Nancy Frank|We-Fr 06:30-12:30, 13:30-17:00; Sa 06:30-14:30
+B|51.12621|3.15646|Brood & Banket Desanghere|Mo 07:00-12:30, 13:30-18:30; We-Sa 07:00-12:30, 13:30-18:30; Su 07:00-13:30
+B|51.13028|3.15478|Gerdy|
+B|51.14175|3.13704|Steve & Sandra|
+B|51.14304|3.13540|Lieven & Brenda|Mo,Fr 06:30-18:00; Sa,Su 07:00-13:00
+B|51.14354|3.13565|Van de Beek|We-Fr 06:30-12:30, 13:30-18:00; Sa 06:30-18:00; Su 06:30-14:00
+B|51.15518|3.18853|Vlaeminck|
+B|51.15571|3.19097|Bakkerij Misseeuw|
+B|51.16720|3.06723|Waty|Mo 07:00-12:00,13:30-18:30; Th-Fr 07:00-12:00,13:30-18:30; Sa-Su 07:00-13:00
+B|51.16788|3.11960|Kris & Sandy|
+B|51.17807|3.03339|Maene|
+B|51.18212|3.09061|Sanders|
+B|51.18296|3.09325|Bakkerij Ryckeboer|We-Sa 06:30-17:00; Su,PH 06:30-13:00
+B|51.18329|3.00648|Bakkerij De Fruyt|
+B|51.18449|3.00495|Bakkerij Vanhooren|
+B|51.18568|3.18454|Vandewalle / Stefaan|
+B|51.18849|3.14951|Delcour|
+B|51.18959|3.14255|Laurens|
+B|51.19277|3.19667|Dufoor|Mo-Fr 06:00-13:00,14:00-18:00; Sa 06:00-13:00
+B|51.19634|3.17563|Bakkerij BAKK®|
+B|51.19733|3.18232|Denolf|
+C|51.10408|3.16090|D'Elise|
+C|51.10750|3.03956|Madame Jeanne ijssalon|
+C|51.11906|3.09052|Baguette|Tu-Fr 06:30-14:00; Sa 08:00-14:00
+C|51.12994|3.15639|La Brasserie|
+C|51.14503|3.13619|De Mote|
+C|51.15893|3.19807||
+C|51.16647|3.06963|Les Tzars|
+C|51.17675|3.15372|'t Koetsenhuis|
+C|51.17955|3.03010||
+C|51.18259|3.00481|'t Scharnier (jeugd- en ontmoetingscentrum)|Fr-Sa 20:00-04:00
+C|51.18440|3.10422|Happy Days|Mo,Th,Fr 10:00-23:00; We 13:00-23:00; Sa 10:00-24:00
+C|51.18605|3.19861|Missault Cash & Carry|We-Fr 09:30-17:00; Sa 09:00-13:00; Su-Tu,PH off; Dec 24,31 09:00-17:00
+C|51.19966|3.19616|La Muse de Marcel|
+F|51.12195|3.09012|Begraafplaats Aartrijke|
+F|51.12515|3.16041|Begraafplaats Zuidwege Zedelgem|
+F|51.13076|3.03967|Begraafplaats Eernegem|
+F|51.13100|3.02410|Begraafplaats Eernegem|
+F|51.13108|3.02485|Eernegem Communal Cemetery|
+F|51.14316|3.13597||
+F|51.14322|3.13564|Zedelgem Churchyard|
+F|51.14459|3.14464|Begraafplaats Zedelgem|
+F|51.15411|3.19579|Begraafplaats Loppem|
+F|51.15811|3.16441|Militaire begraafplaats|
+F|51.15875|3.01890|Begraafplaats Westkerke|
+F|51.15988|3.16006||
+F|51.15989|3.04596||
+F|51.16043|3.04570|Begraafplaats Bekegem|
+F|51.16364|3.12840|Begraafplaats Snellegem|
+F|51.16510|3.01488|Westkerke Plot of Honour|
+F|51.16610|3.07013||
+F|51.16949|3.12257||
+F|51.17034|3.08539|Begraafplaats Jabbeke|
+F|51.17154|3.02694|Begraafplaats Roksem|
+F|51.17914|3.02855||
+F|51.17916|3.02870|Kerkhof Ettelgem|
+F|51.18248|3.09355||
+F|51.18530|3.01921|Begraafplaats Oudenburg|
+F|51.18775|3.13422||
+F|51.18910|3.14282||
+F|51.19574|3.18014|Begraafplaats Sint-Andries|
+M|51.11327|3.09097|Proxy Delhaize|Mo 10:00-19:00; Tu-Sa 07:30-19:00; Su 07:30-12:30
+M|51.11345|3.14436|Lidl|
+M|51.12318|3.03074|Fresh-Spegelaere|
+M|51.12333|3.15118|Jumbo|Mo 12:00-20:00; Tu-Sa 08:00-20:00; Su 08:00-12:00
+M|51.12350|3.14561|Drankencentrale Rotsaert|
+M|51.12411|3.03221|Aldi|Mo-Sa 08:30-19:00
+M|51.12521|3.03039|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|51.12674|3.15294|Lidl|
+M|51.12796|3.15636|Carrefour|
+M|51.12896|3.15493|AD Delhaize|
+M|51.12991|3.15189|ALDI|
+M|51.14184|3.13696|VERSwinkel Ip Zilleghem Platse|Tu-Fr 08:00-12:30,13:30-18:30; Sa 08:00-18:00; Su 08:00-12:00
+M|51.14209|3.13713|Nachtwinkel|
+M|51.14319|3.13372|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|51.15479|3.18721|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|51.15747|3.18869|Carrefour|
+M|51.17977|3.11282|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|51.18072|3.09242|Aldi|Mo-Sa 08:30-19:00
+M|51.18104|3.09242|Spegelaere Supermarkt|
+M|51.18255|3.01757|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|51.18358|3.00407|Fresh Spegelaere|Mo 12:00-19:30; Tu-Sa 08:30-19:30; Su,PH 08:30-12:00
+M|51.18493|3.09311|Albert Heijn|
+M|51.18609|3.19998|Delhaize|Mo-Sa 08:00-20:00; Su 07:30-18:00
+M|51.19129|3.15218|AD Delhaize|
+M|51.19760|3.18362|Stacks|
+M|51.19788|3.18850|Colruyt|Mo-Sa 08:00-20:00; Fr 08:00-21:00; PH off
+M|51.19878|3.19811|Oxfam Wereldwinkel|Mo-Fr 10:00-18:00; Sa 10:00-13:00
+T|51.12905|3.17672||
+T|51.15011|3.08625||24/7
+T|51.15971|3.16067||
+T|51.17684|3.15310||Mo-Th 14:00-17:00; Su 14:00-18:00
+T|51.17952|3.19351||
+T|51.18442|3.17936||
+T|51.18785|3.10623||
+T|51.18891|3.14244||24/7
+T|51.19400|3.18275||
+W|51.12909|3.17675||
+W|51.12991|3.17761||
+W|51.14295|3.11775||
+W|51.17685|3.15316||24/7
+W|51.18093|3.00904||
+W|51.18213|3.00865||
+W|51.18489|3.01930||
+W|51.18752|3.13378||

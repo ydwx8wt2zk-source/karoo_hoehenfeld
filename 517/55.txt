@@ -1,0 +1,136 @@
+B|51.72637|11.14306|Backstube Mayer|Mo-Sa 07:00-18:30
+B|51.72734|11.13543|Steinecke|Mo-Fr 07:00-19:00,Sa 07:00-18:00
+B|51.72736|11.11953|Schneider|
+B|51.73531|11.16748|Schneider|Tu-Fr 06:30-18:00, Sa 06:00-11:00
+B|51.73532|11.16749|Johanne-Marie Walzer Bäckerei - Konditorei|
+B|51.74885|11.05108|Bäckerei Pfeiffer|Mo off; Tu-Fr 06:00-18:00; Sa 07:00-18:00; Su,PH 07:00-10:00
+B|51.74918|11.04034|Bäckerei Pfeiffer|Tu-Fr 06:00-11:00,14:00-18:00; Sa 06:00-11:00; Su 07:00-10:00; Mo off
+B|51.74985|11.03550|Halberstädter Bäcker und Konditoren (HB&K)|Mo-Fr 07:00-18:00; Sa 07:00-17:30
+B|51.75655|11.04176|Steinecke|
+B|51.77133|11.00515|Bäckerei Pfeiffer|Tu-Fr 06:00-11:00, 14:00-17:00; Sa 06:00-10:00; Mo,Su,PH off
+B|51.78215|11.14523|Steinecke|Mo-Sa 06:00-20:00
+B|51.78721|11.14777|Koch|Mo-Fr 06:00-18:00; Sa 06:00-12:00; Su,PH off
+B|51.78726|11.13284|Bäckerei Gelbke|Mo off; Tu-Th 05:00-16:00; Fr 05:00-17:00; Sa 05:00-12:00; Su off
+B|51.78884|11.14116|Schäfer's|Mo-Su 08:00-18:00
+B|51.78897|11.14121|Café - Konditorei Gelbke|Mo-Su 07:00-18:00
+B|51.78939|11.15897|Steinecke|Mo-Sa 08:00-20:00; Su,PH off
+B|51.79581|11.13692|Ihr Landbäcker|
+C|51.72460|11.13722|Der Froschkönig|Tu-Sa 13:30-17:30
+C|51.72472|11.13422|Historisches Eiscafé Wagner|Fr-Tu 14:00-17:00
+C|51.72761|11.11819||
+C|51.73262|11.02658|Hexenhaus|
+C|51.73283|11.02594|Lumaz im Hexendorf|
+C|51.73288|11.02576|Eishölle|
+C|51.73993|11.01997|Berghotel Rosstrappe|
+C|51.73999|11.02009|Terrassencafé Panoramablick|
+C|51.74264|11.03065|Eisvilla|We-Su 12:00-18:00
+C|51.74468|11.02572|Eis-Alm|Fr-Tu 12:00-18:00
+C|51.74513|11.03309|Genusswerkstatt - zur Wohlfühloase|Mo,We-Su 09:00-19:00; Tu,PH off
+C|51.74801|11.03456|Café Bergblick|
+C|51.74995|11.03573|Stadtcafé|Mo-Su 10:00-18:00
+C|51.75044|11.03784|Asgard Café|Mo,We-Fr 11:00-18:00; PH,Sa,Su 13:00-18:00
+C|51.75071|11.04011|Steinecke|Mo-Sa 06:00-20:00
+C|51.75130|11.03331|Milchbar|
+C|51.75465|11.08914|Marienhof Café|Mo-Fr 09:00-17:00; Sa, Su 12:00-17:00
+C|51.75606|11.04945|Museumscafe|
+C|51.78188|11.13968|Hofcafe Mathildengarten|Apr 18-Oct 06 Th-Su 12:00-18:00; PH off
+C|51.78200|11.14431|enniQ|
+C|51.78507|11.15209|Bahnhofsstübchen|Mo-Fr 08:00-14:00; Sa,Su,PH off
+C|51.78629|11.13815|Schlossmaulwurf|Fr-Su 13:00-18:00; PH off
+C|51.78687|11.13654|Café & Restaurant Am Finkenherd|Mo,Tu,Fr 12:00-17:00; Sa,Su 11:30-17:00
+C|51.78694|11.13624|Vincent - Café & Käsekuchenbäckerei|Mo-Su,PH 09:00-20:00
+C|51.78743|11.13715|Café Kaiser - Pfannkuchencafé & Restaurant|Th-Mo,PH 11:00-18:00
+C|51.78762|11.13748|Manufaktur Keks-Art|Fr-Tu 11:00-18:00; We,Th off
+C|51.78766|11.13734|Fairista (ehemals Samocca)|Tu-Sa 09:00-18:00
+C|51.78797|11.14693|Tortenlust - Kreative Backideen|We-Su 11:00-17:00
+C|51.78808|11.14659|Cafe zum Freimaurer|
+C|51.78824|11.13793|Original Harzer Hexenstrietzel|Sa,Su,PH 12:00-16:00
+C|51.78844|11.14063|Quedlinburger Stiftsgarten|
+C|51.78871|11.13871|Quedlinburger Eismanufaktur|Mo-Su 11:00-18:00
+C|51.78876|11.14113|Baumkuchenmanufaktur Quedlinburg|Mo-Su,PH 09:30-18:00
+C|51.78885|11.14160|Marktcafé|Mo,Tu,Fr 10:00-18:00; We,Sa 09:00-18:00; Th off
+C|51.78967|11.14158|Boulevard Café|Mo,Tu 11:00-18:00; We-Su 10:00-18:00
+C|51.78972|11.14138|Quedlinburger Eiswölkchen Eiscafé|
+C|51.78991|11.14265|Café Zum Roland|11:00-19:00
+C|51.79036|11.14378|Café & Bistro Wirbelwind|Mo-Fr off; Sa-Su 09:30-13:00
+C|51.79037|11.14794|Eisgenuss|We-Su 14:00-17:00
+C|51.79050|11.14345|Café Nica|Th-Mo 09:00-17:00
+C|51.79064|11.14161|Heilemann's FachwerQ|Th-Mo 11:00-20:30
+C|51.79067|11.14242|Café HarzAlchemie|Tu-Th,Su 11:00-19:00; Fr-Sa 11:00-20:00; PH closed
+C|51.79071|11.14216|Ruinen-Romantik Cafe|Th,Su-Tu 11:00-22:00; Fr,Sa 11:00-23:00
+C|51.79365|11.16256|Café Klinikum|
+F|51.72309|11.13914||
+F|51.72895|11.11087|Friedhof|
+F|51.73188|11.16710||
+F|51.73265|11.09157||
+F|51.73471|11.17121||
+F|51.74115|11.04470|Begräbnisforst Thale|
+F|51.74924|11.09110||
+F|51.75388|11.09720||
+F|51.75994|11.03087|Friedhof Thale|
+F|51.76834|11.07866||
+F|51.77468|11.01001|Friedhof Timmenrode|
+F|51.77498|11.05707||
+F|51.78488|11.12941|Wiperti-Friedhof|May-Sep 08:00-19:00; Oct-Apr 08:00-17:00
+F|51.78539|11.12789|Servatii-Friedhof|May-Sep 08:00-19:00; Oct-Apr 08:00-17:00
+F|51.78731|11.16569|Zentralfriedhof|
+F|51.78930|11.13282|Jüdischer Friedhof|
+F|51.78982|11.13596|Marktfriedhof (ev.)|
+F|51.78987|11.13139|Blasii-Friedhof|
+F|51.79080|11.13683|Mathildenfriedhof (kath.)|Apr-Sep 07:00-19:00; Oct-Mar 07:00-17:00
+F|51.79342|11.14323|Alter Aegidiifriedhof|
+F|51.79720|11.14156|St. Aegidii Friedhof|
+M|51.72615|11.14314|EDEKA|Mo-Sa 07:00-20:00
+M|51.72714|11.13538|Netto|Mo-Sa 07:00-20:00, Su,PH off
+M|51.73622|11.15114|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|51.74813|11.03665|Feinkost Wolf & Sohn|Mo-Fr 08:00-13:00,14:00-17:00; Sa 08:00-12:00; PH,Su off
+M|51.74954|11.04579|Netto Marken-Discount|Mo-Sa 07:00-20:00
+M|51.75028|11.08541|NP|Mo-Sa 07:00-20:00
+M|51.75065|11.03999|REWE|Mo-Fr 06:00-22:00; Sa 06:00-20:00; Su,PH off
+M|51.75068|11.04087|Aldi|Mo-Sa 08:00-20:00
+M|51.75075|11.04457|Lidl|Mo-Sa 07:00-20:00
+M|51.75231|11.06131|Shell Thale|24/7
+M|51.75674|11.04122|Kaufland|Mo-We 07:00-20:00; Th-Fr 07:00-22:00; Sa 07:00-20:00
+M|51.76421|11.08828|Lebensmittelladen EDDI|Mo-Fr 08:00-17:00; Sa 08:00 - 12:00
+M|51.77924|11.14156|E-Center|Mo-Sa 08:00-20:00
+M|51.77979|11.14257|ALDI Nord|Mo-Sa 07:00-20:00
+M|51.78211|11.14177|Netto Marken-Discount|Mo-Sa 07:00-20:00; Su,PH off
+M|51.78215|11.14507|REWE|Mo-Fr 06:00-23:00; Sa 06:00-20:00; PH off
+M|51.78260|11.15220|NP|Mo-Sa 07:00-20:00
+M|51.78739|11.14200|Diakonieladen international|
+M|51.78754|11.14222|Bio-Eck|Mo-Fr 09:00-18:00; Sa 09:00-12:30
+M|51.78804|11.14741|Sonnenkorn UG|Mo-Fr 09:30-18:00; Sa 09:30-12:00
+M|51.78913|11.15904|Kaufland|Mo-Fr 07:00-22:00; Sa 07:00-20:00
+M|51.79004|11.15609|Lidl|Mo-Fr 07:00-21:00; Sa 07:00-20:00; PH off
+M|51.79026|11.14436|Little Finland|Tu-Fr 10:30-17:30; Sa 10:00-14:00; Mo 10:30-13:00
+M|51.79140|11.14739|Alter Kaufladen 1889|
+M|51.79196|11.14441|Nahkauf|Mo-Fr 07:00-21:00; Sa 07:00-20:00; Su,PH off
+M|51.79270|11.15335|NP|
+M|51.79319|11.12763|nah & gut|Mo-Sa 07:00-20:00; Su,PH off
+M|51.79467|11.15412|EDEKA Rentzsch|
+M|51.79590|11.13689|Netto Marken-Discount|Mo-Sa 07:00-20:00
+T|51.71488|11.19901||
+T|51.72856|11.11914||
+T|51.72987|11.14910||
+T|51.73033|11.02418||
+T|51.73063|11.02696||
+T|51.73236|11.02562||
+T|51.73292|11.02472||
+T|51.73642|11.03016||
+T|51.73737|11.02419||24/7
+T|51.74156|11.02615||
+T|51.74185|11.02743||
+T|51.74464|11.02931||Mo-Su 08:00-18:00
+T|51.74568|11.03095||
+T|51.77266|11.18047||
+T|51.77331|11.18080||
+T|51.78634|11.13701||Apr-Sep 09:00-17:00; Oct-Mar 10:00-15:30; Mo off
+T|51.78639|11.15232||
+T|51.78684|11.14143||
+T|51.78734|11.13453||
+T|51.78751|11.13505||
+T|51.78873|11.14069||
+T|51.79126|11.13977||Mo-Su 09:00-12:00,12:30-17:00; PH 10:00-15:00
+T|51.79297|11.14830||
+T|51.79925|11.16297||
+W|51.78751|11.13998||

@@ -1,0 +1,124 @@
+B|49.10151|9.10474|Bäckerei Griesbaum|Mo-Fr 05:45-07:15
+B|49.10614|9.11983|Bäckerei Konditorei Kipp|Mo-Sa 07:00-22:00; Su 08:00-12:00
+B|49.10762|9.13784|Bäckerei Hoffmann|Mo-Fr 05:15-12:30,14:00-18:00; Sa 05:15-13:00
+B|49.10777|9.13393|Förch der Bäcker mit Café|Mo-Fr 05:30-18:00, Sa 06:00-13:00, Su 07:30-11:30
+B|49.10792|9.13032|Balkes Simit Bäckerei Cafe|Mo-Th 05:00-20:00; Fr, Sa 05:00-22:00; Su 07:00-12:00
+B|49.11601|9.17104|Gruner's Backstube|Tu-Fr 06:00-12:30, Mo-Fr 14:30-18:00, Sa 06:00-12:30, Su 07:00-11:30
+B|49.11766|9.15366|Bäckerei Übele|Mo-Sa 06:30-20:00
+B|49.12093|9.19466|Bäckerei Herrmann|
+B|49.13005|9.00639|Bäckerei Schilling|
+B|49.13399|9.19170|Bäckerei Betz|Mo-Fr 05:00-17:00; Sa 06:00-14:00; Su 07:00-13:00
+B|49.13794|9.06493|Bäckerei Mitterer|
+B|49.13889|9.05694|Backstube Hermann Härdtner|
+B|49.14091|9.19216|Mitterer|Mo-Fr 07:00-18:00; Sa 07:00-16:00
+B|49.14122|9.05720|Bäckerei Keppler|Jan-Dec: Mo-Fr 06:00-18:00; Jan-Dec: Sa 06:00-13:00; Jan-Dec: Su 08:00-11:00; Su 14:00-17:30
+B|49.14180|9.05693|Bäckerei Karwath|
+B|49.14361|9.12495|Kipp|
+B|49.14396|9.12756|Eitel|
+B|49.14508|9.18716|Bäckerei Schmidt|
+B|49.14529|9.12240|Bäckerei Förch|Mo-Sa 06:00-18:30; Su 07:30-11:30
+B|49.14717|9.19665|Bäckerei Mitterer|
+B|49.14839|9.11887|Kipp|
+B|49.14840|9.10270|Beck|
+B|49.15025|9.18569|Bäcker Lang|
+B|49.15147|9.19579|Bäckerei Härtner|Mo-Sa 07:00-20:00
+B|49.15389|9.19073|Backstube Hermann Härdtner|Mo-Fr 07:00-18:00; Sa 09:00-17:30; Su 11:00-17:30; PH 11:00-17:30
+B|49.15894|9.17172|Herrmann|
+B|49.16836|9.19838|Bäckerei Förch|
+B|49.17233|9.05144|Beck|
+B|49.17711|9.04510|EGE|
+B|49.18214|9.16853|Bäckereicafé Härdtner|Mo-Fr 05:15-18:00; Sa 05:15-13:00
+B|49.18381|9.10940|Beck|
+B|49.18440|9.11232|Bäckerei Betz|
+B|49.19295|9.14431|Bäckerei Eibauer|
+B|49.19428|9.14182|Bäckerei Kipp|
+C|49.10400|9.04885|Winzercafé Neipperg|Fr-Su 14:00+,14:00-18:00
+C|49.10711|9.13086|Toscana Ice & Coffee|Mo-Sa 14:00+ "Nur im Sommer geöffnet und nur bei gutem Wetter.", Su 13:00+ "Nur im Sommer geöffnet und nur bei gutem Wetter.", PH 13:00+ "Nur im Sommer geöffnet und nur bei gutem Wetter."
+C|49.10892|9.12676|Café & Konditorei Sörös|We-Fr 13:00-18:00; Su, PH 13:00-18:00
+C|49.13636|9.19221|Kocer|Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 07:00-17:00
+C|49.13750|9.19227|Eis-Café Bologna|Mo-Su 14:00-19:30
+C|49.14079|9.05709|Eiscafé Trento|Mo-Su 10:00-20:00
+C|49.14173|9.05698|Eiscafé San Remo|Mo-Su 10:00-22:00
+C|49.14343|9.07929|Bistro Affenstark im Leintalzoo|
+C|49.14357|9.12421|Gambrinus|
+C|49.14359|9.12386|GUTman Eismanufaktur|
+C|49.14360|9.12487|Cafe Kipp|
+C|49.14382|9.12794|Eiscafe Bella Islada|
+C|49.14421|9.11037|Eiscafe Italia|
+C|49.14424|9.05748|Kamizu - Kaffe Milch & Zucker|Tu-We 09:00-18:00; Th-Fr 09:00-23:00; Sa 09:00-17:00
+C|49.15145|9.11741|Lavazza|
+C|49.15238|9.00144|Toscana|
+C|49.16330|9.17708|Jugendcafe Frankenbach|
+C|49.17468|9.05708|Krainbachhof|Tu 09:00-12:00,14:00-20:30; Sa 14:00-17:00; Su 14:00-20:00
+C|49.18427|9.18515|Cafe Bistro Eibauer|Mo-Fr 05:00-18:30; Sa 05:30-13:00
+C|49.19431|9.14183||
+F|49.10277|9.10598|Friedhof Nordhausen|
+F|49.10521|9.04820||
+F|49.10606|9.17251|Tierfriedhof|
+F|49.11111|9.13726|Friedhof Nordheim|
+F|49.11208|9.17969|Jüdischer Friedhof Sontheim|
+F|49.11494|9.17018|Friedhof Horkheim|
+F|49.11956|9.15503||
+F|49.12933|9.16478|Westfriedhof Böckingen|
+F|49.13089|9.01092|Friedhof Stetten|
+F|49.14075|9.12056|Friedhof Leingarten|
+F|49.14379|9.01667|FriedWald Schwaigern|
+F|49.14440|9.05664|Friedhof Schwaigern|
+F|49.14541|9.18891|Friedhof Böckingen|
+F|49.15036|9.10412|Friedhof Schluchtern|
+F|49.15930|9.16733|Friedhof Frankenbach|
+F|49.16461|9.06537|Friedhof Massenbach|
+F|49.17058|9.19932|Nordfriedhof|
+F|49.17491|9.19852|KZ-Friedhof Heilbronn-Neckargartach|
+F|49.17869|9.04610|Friedhof Massenbachhausen|
+F|49.18165|9.11233||
+F|49.19257|9.14471|Alter Friedhof|
+F|49.19926|9.14346|Friedhof Biberach|
+F|49.19951|9.14280|Friedhof Biberach auf Steuobstwiese|
+F|49.19966|9.19683|Friedhof Obereisesheim|
+M|49.10395|9.19955|Lidl|Mo-Sa 07:00-21:00
+M|49.10636|9.11978|REWE|Mo-Sa 07:00-22:00
+M|49.11252|9.13276|Lidl|Mo-Sa 07:00-21:00
+M|49.11585|9.16883|Frank's Frische-Treff|Tu-Fr 08:00-13:00, Tu,We,Fr 14:30-18:30, Sa 08:00-14:00; Mo off
+M|49.11766|9.15392|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.11911|9.19346|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.12688|9.00302|NORMA|Mo-Sa 07:00-21:00
+M|49.13396|9.19220|Penny|Mo-Sa 07:30-21:00
+M|49.13771|9.06521|Kaufland|Mo-Sa 07:00-22:00; PH off
+M|49.13891|9.19123|Bulcharigen Market|
+M|49.13948|9.19137|Yazgülü Supermarkt|Mo-Sa 08:00-20:00
+M|49.14080|9.19210|Lidl|Mo-Sa 07:00-22:00
+M|49.14137|9.05695|Willig|
+M|49.14149|9.19615|REWE To Go|
+M|49.14356|9.12725|Edeka|
+M|49.14510|9.18120|Willig|
+M|49.14530|9.18138|Mix Markt|Mo-Sa 09:00-20:00
+M|49.14683|9.12027|Lidl|Mo-Sa 07:00-22:00
+M|49.14723|9.19665|Penny|Mo-Sa 07:30-21:00
+M|49.14840|9.11996|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.14845|9.11864|Rewe|Mo-Sa 07:00-22:00
+M|49.14850|9.11913|Aldi Süd|Mo-Sa 07:30-20:00
+M|49.15145|9.19612|Kaufland|Mo-Sa 07:00-22:00
+M|49.15653|9.16928|Naturkost Hetke|
+M|49.16409|9.17741|Lidl|Mo-Sa 07:00-22:00
+M|49.16810|9.19829|Penny|Mo-Sa 07:30-20:00
+M|49.16844|9.05845|Aldi Süd|Mo-Sa 08:00-20:00
+M|49.16844|9.19794|Arkadaslar Market|
+M|49.17246|9.05128|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.17688|9.04588|Müller|
+M|49.18221|9.17023|Aldi Süd|
+M|49.18378|9.11046|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|49.19649|9.19966|Weltladen "Oase"|Mo-Sa 09:00-12:00, Fr 15:00-18:00
+T|49.12834|9.16618||
+T|49.13405|9.18116||
+T|49.13771|9.06478||
+T|49.13856|9.05753||
+T|49.14111|9.05789||
+T|49.14309|9.12428||
+T|49.14539|9.18818||
+T|49.14650|9.01424||
+T|49.15973|9.16767||
+T|49.19326|9.10614||
+T|49.19706|9.09994||
+T|49.19986|9.19704||
+W|49.14086|9.12146||

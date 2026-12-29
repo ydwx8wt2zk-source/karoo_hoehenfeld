@@ -1,0 +1,57 @@
+B|50.22964|5.00760|Boulangerie Gerlache|We-Fr 07:15-18:00; Sa-Su 07:30-18:00
+B|50.25269|5.19249|Boulangerie Englebert|
+B|50.25961|5.12911|Le Pain Perdu|
+B|50.29140|5.09372|Grégory Hennau|
+B|50.29348|5.09820|Gerlache|
+B|50.29537|5.10475||
+B|50.29540|5.09988|Vander cammen|Mo,Tu,We,Fr,Sa 07:30-18:00; Th,Su off
+C|50.24847|5.17564|Au Bon Accueil|
+C|50.28870|5.09206|Pronto|
+C|50.29134|5.09213|Guy Brasserie|
+C|50.29413|5.09868||
+C|50.29592|5.09933|Chupitos|
+C|50.29615|5.09902|Le Condruze|
+C|50.29617|5.10017||
+F|50.20870|5.04745|Cimetière de Custinne|
+F|50.21114|5.12153|Cimetière de Mont-Gauthier|
+F|50.22439|5.10396||
+F|50.22551|5.11596|Cimetière de Chevetogne|
+F|50.22585|5.17649||
+F|50.23284|5.00135|Cimetière de Celles|
+F|50.23686|5.06177|Cimetière de Conjoux|
+F|50.24642|5.05949||
+F|50.24939|5.19969|Cimetière d'Haversin|
+F|50.25059|5.12276||
+F|50.25849|5.10033||
+F|50.26279|5.13195|Cimetière de Chapois|
+F|50.26615|5.04366|Nouveau cimetière d'Achêne|
+F|50.26634|5.04481|Ancien cimetière d'Achêne|
+F|50.27013|5.11006|Ancien cimetière de Leignon|
+F|50.27014|5.11119|Nouveau cimetière de Leignon|
+F|50.28374|5.07952||
+F|50.28567|5.17109|Cimetière de Pessoux|
+F|50.29604|5.03539||
+M|50.23219|5.00367|TotalEnergies|
+M|50.24891|5.19554|Louis Delhaize Haversin|Mo 12:00-18:45; Tu-Sa 08:00-18:45; Su 08:00-13:00
+M|50.26655|5.10923|Supra|Tu-Sa 07:30-13:00,15:00-18:30; Su 08:30-13:00
+M|50.28885|5.09078|AD Delhaize|
+M|50.29195|5.09586|T'emballe pas|Mo-Sa 09:30-18:00
+M|50.29196|5.09770|Intermarché|Mo-Sa 08:30-19:00; Fr 08:30-20:00
+M|50.29204|5.11068|Lidl|
+M|50.29404|5.09846|Carrefour Market|
+M|50.29713|5.10211|Tôt ou Tard|
+M|50.29740|5.10282|Cocori Coop|Tu 12:00-18:00; We-Sa 10:00-18:00
+T|50.21812|5.14598||
+T|50.22528|5.14426||
+T|50.22696|5.14225||
+T|50.22952|5.13844||
+T|50.22982|5.14329||
+T|50.23006|5.12880||
+T|50.23075|5.13086||
+T|50.23253|5.13763||
+T|50.23286|5.13724||
+W|50.22557|5.13898||
+W|50.24279|5.09200||
+W|50.24999|5.12098||
+W|50.25071|5.19696||
+W|50.29570|5.03525||

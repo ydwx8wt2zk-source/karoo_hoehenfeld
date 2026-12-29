@@ -1,0 +1,4 @@
+F|45.98819|8.77899|Cimitero di Biviglione|
+F|45.98935|8.79801|Cimitero di Cremenaga|
+W|45.98820|8.77877||
+W|45.99954|8.79164||

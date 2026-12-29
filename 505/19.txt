@@ -1,0 +1,70 @@
+B|50.50117|3.93349|Chez Antoine|
+B|50.51474|3.92217|Thirion|Mo-Sa 07:30-18:00; Su 07:30-17:00
+B|50.52904|3.85774|Chez Annick|
+B|50.54679|3.90385|Brousmiche|
+B|50.58328|3.85215|Aux Galo'pains|Tu-Fr 06:30-18:00; Sa 06:30-17:00; Su 06:30-15:00
+C|50.50441|3.97225|Rendez-Vous|Mo-Fr 07:16-18:00; Sa 09:00-15:00; PH 09:00-13:00; Su 10:00-13:30
+C|50.52870|3.85692|Ercineo|
+C|50.52890|3.85495|MS17|
+C|50.58253|3.88591|Le Timor|
+C|50.58315|3.88813|Le Gazebo Bateau|
+C|50.58362|3.88306|La Roulotte|
+C|50.58363|3.88602|L'Eléphant|
+C|50.58414|3.88267|Glaces de la patinoire|
+C|50.58454|3.89055|Maison de Thé|
+C|50.58485|3.89255|Le Gazebo Temple|
+C|50.58486|3.88970|Pavillon des Douceurs|
+C|50.58579|3.89110||
+C|50.59530|3.85242|XIII|
+C|50.59570|3.85270|Café de l'Union|
+F|50.51661|3.89455|Cimetière d'Erbisoeul|
+F|50.52492|3.94943|Cimetière de Masnuy-Saint-Jean|
+F|50.53163|3.86036|Cimetière d'Herchies|
+F|50.53318|3.88436||
+F|50.53726|3.91431||
+F|50.53842|3.95513||
+F|50.55355|3.80768|Cimetière de Vaudignies|
+F|50.56215|3.89344|Cimetière de Lens|
+F|50.56372|3.94295||
+F|50.56382|3.94258|Ancien cimetière de Montigniez-lez-Lens|
+F|50.56733|3.94447|Nouveau cimetière de Montigniez-lez-Lens|
+F|50.56929|3.85672|Cimetière de Bauffe|
+F|50.56966|3.99820|cimetière de Neufvilles|
+F|50.58071|3.91420||
+F|50.58555|3.87731|Cimetière de Cambron-Casteau|
+F|50.58559|3.98781||
+F|50.58897|3.81588|Commonwealth War Graves|
+F|50.58897|3.81594||
+F|50.58915|3.81598|Soldats polonais|
+F|50.58954|3.81568|Cimetière de Chièvres|
+F|50.59489|3.99536||
+F|50.59664|3.94483||
+F|50.59694|3.84702|Aire de dispersion|
+F|50.59705|3.84681|Jardin du souvenir|
+F|50.59737|3.84745|Cimetière de Brugelette|
+M|50.50417|3.97264|Carrefour|Mo-Fr 07:30-19:00, Sa 07:30-17:30, Su 09:00-13:00
+M|50.50569|3.93017|Deli Traiteur|
+M|50.51397|3.92373|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00
+M|50.51503|3.92162|Intermarché|Mo 12:00-19:00; Tu-Sa 08:30-19:00; Su 08:30-12:00
+M|50.52798|3.91371|Delhaize|
+M|50.54728|3.90446|Proxi & Beer Shop Lens|
+M|50.55158|3.80372||
+M|50.55221|3.90235|ALDI|
+M|50.58466|3.84541|Commissarry|
+M|50.58614|3.84768|Okay|Mo-Sa 08:00-19:30; Su 08:00-12:30
+M|50.58828|3.81730|Intermarché|
+T|50.58291|3.88528||
+T|50.58292|3.89022||
+T|50.58437|3.89079||
+T|50.58519|3.88973||
+T|50.58531|3.88801||
+T|50.58549|3.89235||
+T|50.58592|3.88484||
+T|50.58656|3.89073||
+T|50.58673|3.88758||
+T|50.58704|3.89302||
+T|50.58718|3.88629||
+W|50.51660|3.89518||
+W|50.52459|3.94891||
+W|50.53191|3.85960||
+W|50.58649|3.88527||

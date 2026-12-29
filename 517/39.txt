@@ -1,0 +1,79 @@
+B|51.70183|7.80009|Hosselmann|
+B|51.70209|7.81799|Sondermann-Brot|
+B|51.70392|7.84449|Ridder|Mo-Fr 06:00-13:00,14:30-18:00; Sa 05:30-13:00; Su 07:30-12:00
+B|51.70845|7.83377|Hosselmann|
+B|51.70869|7.92160|Bäckerei Lippling|Mo-Fr 06:00-12:30,14:30-18:00; Sa 06:00-12:30; Su 07:30-10:30; PH off
+B|51.70939|7.82622|Bäckerei Ridder|Mo-Fr 06:00-12:30,15:00-17:00; Sa 06:00-13:00; Su 07:00-11:00
+B|51.70945|7.82598|Middelberg|Mo-Fr 05:30-17:00; Sa 06:00-13:00; Su,PH 07:00-13:00
+B|51.71676|7.81963|Hosselmann|
+B|51.74953|7.88667|Zimmermeier|
+B|51.75506|7.89755|Niehaves|
+B|51.75568|7.91407|Bäckerei Zeche|
+B|51.76066|7.90754|Essmann's Backstube|Mo-Sa 07:00-21:00; Su 07:00-17:00
+B|51.76107|7.88075|Niehaves Westfalenbäckerei|Mo-Fr 05:30-18:00; Sa 05:30-13:00; Su 07:30-14:00
+B|51.76261|7.89833|Hosselmann|Mo-Sa 07:00-20:00; Su 08:00-12:00
+B|51.76308|7.89714|Niehaves|Mo-Fr 07:00-17:00; Sa 07:00-14:00; Su,PH 08:00-12:00
+B|51.76322|7.91151|Niehaves|Mo-Fr 07:00-17:00; Sa 07:00-14:00; Su 08:00-15:00; PH 08:00-15:00
+B|51.76323|7.89301|Middelberg|Mo-Fr 07:00-18:30; Sa 07:00-16:00
+B|51.76491|7.87908|Holzofenbäckerei Zimmermeier|Mo-Sa 05:30-18:00, Su 08:00-18:00
+B|51.76611|7.92110|Holzofenbäcker Zimmermeier|Mo-Fr 05:30-18:00; Sa 05:30-12:30; Su 08:00-11:00
+B|51.76839|7.89126|Zimmermeier|Mo-Fr 06:30-18:00; Sa 06:30-13:00; Su 08:00-11:00
+B|51.77453|7.88138|Zimmermeier|Mo-Fr 05:30-18:00; Sa 05:30-12:30; Su 07:30-11:00
+C|51.70077|7.95478|Tante Malchen|We-Su 09:00-18:00; Mo, Tu off
+C|51.70361|7.88908|Schlosscafé Oberwerries|Apr-Oct: Mo-Su 11:00-18:00
+C|51.70550|7.83390|Brasserie Gelateria Di Vinti|Tu-Fr 10:30-21:00; Sa 10:00-21:00; Su 12:00-21:00
+C|51.70730|7.82647|Eiscafe Venezia|
+C|51.74902|7.88672|Eiscafe Capri|Mo-Su 09:30-21:00; " bei Regen, 21:55 bei Sonnenschein"
+C|51.75521|7.91049|Cafe & Kiosk am Glückaufplatz|
+C|51.75560|7.91409|Cafe-Pusu|
+C|51.76301|7.89403|La Luna Eis Shop|Mo-Sa 10:00-20:00; Su 12:00-20:00
+C|51.76306|7.88971|Eiscafe Gamba|
+C|51.76307|7.88892|Café Favela|Mo,We,Th 09:00-18:00; Su 10:00-16:00; Fr 09:00-18:00; Sa 09:00-16:00; Tu off
+C|51.76314|7.89462|Eisdiele Gamba|
+C|51.76322|7.89551|Eiscafe San Remo|
+C|51.76362|7.89472|Filou Baguetterie Bistro Cafe|Mo-Sa 08:30-21:00; Su,PH off
+C|51.76369|7.89419|Café Canapé|Mo-Th 18:00-22:00; Fr,Sa 18:00-01:00; Su off
+C|51.79756|7.84602|Schulze Rötering|We-Fr 14:00-18:00; Sa 12:00-18:00; Su 09:00-18:00
+F|51.70401|7.84512||
+F|51.70837|7.92741||
+F|51.71184|7.84483|Sundernfriedhof|
+F|51.71404|7.80572|Kommunaler Friedhof Dasbeck|
+F|51.72622|7.90793|RuheForst Ahringhoff/Ahlen|
+F|51.74940|7.88398|Südfriedhof|
+F|51.75677|7.92221|Ostfriedhof|
+F|51.77018|7.88636|Westfriedhof|
+F|51.77940|7.99713|Parkfriedhof|
+M|51.70402|7.82976|Lidl|Mo-Sa 07:00-21:00
+M|51.70699|7.83352|ALDI Nord|Mo-Sa 07:00-21:00; PH closed
+M|51.70847|7.83399|REWE|Mo-Sa 07:00-21:00; Su,PH off
+M|51.70925|7.82936|Penny Heessen|Mo-Sa 07:00-22:00
+M|51.70989|7.92213|REWE Schürbüscher|Mo-Sa 06:00-22:00
+M|51.71667|7.81982|dasmarkt|Mo-Fr 07:00-19:00; Sa 07:00-18:00; Su,PH off
+M|51.71684|7.82667|Yoo-Markt|
+M|51.71874|7.85222|Hofladen Möller's Hühnerhotel|
+M|51.73881|7.88070|ALDI Nord|Mo-Sa 08:00-20:00; Su,PH off
+M|51.73928|7.87755|Kaufland|Mo-Sa 07:00-22:00
+M|51.74847|7.89064|Penny Ahlen|Mo-Sa 07:00-22:00
+M|51.75886|7.90819|Vatan Markt|
+M|51.75961|7.90664|Arican Supermarkt|Mo-Sa 08:00-20:00
+M|51.75989|7.90861|ALDI Nord|Mo-Sa 07:00-21:00
+M|51.76022|7.89725|Daria Russische Spezialitäten|Mo-Fr 09:00-19:00; Sa 09:00-16:00
+M|51.76027|7.90520|Netto Marken-Discount|Mo-Sa 07:00-21:00
+M|51.76087|7.90797|EDEKA|Mo-Sa 07:00-21:00
+M|51.76168|7.88002|Lidl|Mo-Fr 07:00-21:00; Sa 07:00-21:00
+M|51.76246|7.89846|Edeka|
+M|51.76259|7.88004|Rewe Gilke|Mo-Sa 07:00-21:00
+M|51.76350|7.89503|Weltladen|Jul-Sep: Mo-Sa 10:00-12:30, Jul-Sep: Tu,Th 15:00-18:00
+M|51.76352|7.88314|ACTION|
+M|51.76401|7.89196|Bioladen grasgrün|
+M|51.76437|7.91438|Combi|Mo-Sa 08:00-21:00; Su,PH off
+M|51.77093|7.89481|ALDI Nord|Mo-Sa 07:00-21:00; Su,PH off
+M|51.77106|7.89397|EDEKA|Mo-Sa 07:00-21:00
+M|51.77528|7.89814|Lidl|Mo-Sa 07:00-21:00; PH,Su off
+T|51.70225|7.84730||
+T|51.72363|7.97901|Brunsberg WC|
+T|51.72386|7.98138|Stettin WC|
+T|51.76106|7.89439||
+T|51.76241|7.88879||
+T|51.77851|7.99757||24/7
+W|51.76256|7.88868||

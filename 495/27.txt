@@ -1,0 +1,45 @@
+B|49.52576|5.45686|Boulangerie|
+B|49.55377|5.52562|Le Mageiros|
+B|49.56650|5.52885|Le Foyer Gourmand|Mo-Fr 06:30-17:00; Sa 07:00-17:00
+B|49.57384|5.53602|Bitaine|
+B|49.57954|5.58194|Baillot Frères|Mo-Sa 07:30-19:00
+C|49.56849|5.53237|Le Petit Barista|Mo off; Tu-Fr 08:30-15:30; Sa 08:00-16:00; Su off
+F|49.50334|5.45989||
+F|49.50639|5.47661|Cimetière de Torgny|
+F|49.50820|5.45306||
+F|49.51321|5.57375||
+F|49.52774|5.45316||
+F|49.52956|5.47969|Cimetière de Lamorteau|
+F|49.53862|5.49021|Cimetière de Rouvroy|
+F|49.53964|5.59135|Cimetière de Ruette|
+F|49.54492|5.47387||
+F|49.55326|5.49884||
+F|49.55739|5.57015||
+F|49.55827|5.53515|Cimetière de Saint-Mard|
+F|49.55867|5.49243|Cimetière de Dampicourt|
+F|49.55903|5.52966||
+F|49.56003|5.42156||
+F|49.56133|5.55135|Cimetière de Chenois|
+F|49.56358|5.59023|Cimetière de Gomery|
+F|49.57080|5.53182|Cimetière de Virton|
+F|49.57511|5.48197|Cimetière de Villers-la-Loue|
+F|49.57752|5.44860|Cimetière de Sommethonne|
+F|49.57983|5.50508|Cimetière Militaire Français 1914- 1918|
+F|49.58213|5.57821|Cimetière d'Ethe|
+F|49.58465|5.52240|Cimetière militaire Franco-Allemand 1914-1918|
+F|49.58673|5.59548|Cimetière militaire français (1914 - 1918)|
+F|49.59327|5.50856|Cimetière de Robelmont|
+M|49.50700|5.47529|La Torgnolaise|Fr 18:00-20:00; Su 09:00-11:00
+M|49.54906|5.49461|Total Dampicourt|
+M|49.56167|5.53077|ALDI|Mo-Sa 08:30-19:00
+M|49.56330|5.50655|Bonjour|
+M|49.56621|5.53125|Carrefour Market|Mo-Sa 08:30-19:00; Su 08:30-12:30
+M|49.56660|5.51866|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|49.57110|5.54094|Delhaize|Mo 13:30-19:00; Tu-Th,Sa 08:30-19:00; Fr 08:30-19:30; Su 08:30-12:00
+M|49.57281|5.53793|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00; Su,PH off
+T|49.56697|5.53086||
+T|49.57899|5.54839||
+T|49.58061|5.54879||
+T|49.58070|5.54733||
+W|49.50672|5.47645||
+W|49.56743|5.53209||

@@ -1,0 +1,83 @@
+B|51.01275|2.71169|Bakkerij Koen|
+B|51.01404|2.65532|Devreker Daivy|
+B|51.04156|2.64961|Deconinck|
+B|51.07174|2.66298|Patisserie Dedrie|Tu-Sa 07:30-18:00; Su 07:00-17:00; Mo off
+B|51.07281|2.66537|Bakkerij Werrebrouck|Mo-Tu 06:30-18:30, Fr 06:30-18:30,Sa 07:00-18:30,Su 07:00-18:00
+B|51.07288|2.66454|'t Oventje|
+B|51.07635|2.67254|De Nieuwstad|
+B|51.07678|2.67265|Bachten De Kupe|
+B|51.08292|2.60123|Dubois|
+C|51.01337|2.71352|Rethorica|
+C|51.01461|2.65374|Toetuzend|Jun 28-Sep 15 Fr-Su 10:00-18:00
+C|51.01559|2.65718|Tuur Dies|
+C|51.01596|2.65537|Koetshuis|
+C|51.07005|2.66940|Brasserie Zuidburg|Tu-Sa 11:30-18:00; Su,PH 11:30-17:00
+C|51.07642|2.67221||
+C|51.07714|2.66265|cafe Petit Paris|
+C|51.08877|2.75352|Bij Boer Bart|
+C|51.08891|2.73385|De Landman|Mo-Su 08:00-20:00; Tu off
+C|51.09824|2.68276|'t Korenhof|
+F|51.00908|2.71426|Begraafplaats Alveringem|
+F|51.01206|2.71043||
+F|51.01208|2.60611|Kerkhof van Houtem|
+F|51.01233|2.60535||
+F|51.01237|2.60603|Houtem Churchyard|
+F|51.01523|2.65548|Wulveringem Churchyard|
+F|51.01546|2.65594||
+F|51.01608|2.66225||
+F|51.02409|2.70458|Belgische militaire begraafplaats van Oeren|
+F|51.03276|2.76889||
+F|51.04323|2.65082||
+F|51.04324|2.65123|Bulskamp Churchyard|
+F|51.04352|2.65075||
+F|51.04555|2.79878|Oostkerke Communal Cemetery|
+F|51.04569|2.79847||
+F|51.05020|2.72212||
+F|51.05026|2.72231|Eggewaartskapelle Churchyard|
+F|51.05594|2.79308||
+F|51.05778|2.68906||
+F|51.05812|2.68879|Steenkerke Churchyard|
+F|51.05918|2.69044|Belgische militaire begraafplaats Steenkerke|
+F|51.06560|2.73399|Avekapelle Churchyard|
+F|51.06579|2.73368||
+F|51.07093|2.60249|Adinkerke Military Cemetery|
+F|51.07334|2.79508||
+F|51.07363|2.79522||
+F|51.07381|2.79522|Pervijze Churchyard|
+F|51.07453|2.66541|Begraafplaats Veurne|
+F|51.07487|2.66440|Veurne Communal Cemetery Extension|
+F|51.07494|2.66481|Franse militaire begraafplaats Veurne|
+F|51.07494|2.66500|Veurne Communal Cemetery, Commonwealth Plot|
+F|51.07518|2.60034|Belgische militaire begraafplaats van Adinkerke|
+F|51.07532|2.60028|Adinkerke Churchyard Extension|
+F|51.07542|2.60255||
+F|51.07552|2.60133|Adinkerke Churchyard Extension|
+F|51.08323|2.65611|Nieuwe begraafplaats Veurne|
+F|51.08720|2.60343|Gemeentelijke Begraafplaats De Panne|
+F|51.08768|2.74425|Kerkhof Booitshoeke|
+F|51.08786|2.60220|De Panne Communal Cemetery, Commonwealth Plot|
+F|51.08786|2.60400|Belgische militaire begraafplaats van De Panne|
+M|51.00938|2.71146|Lindsay's Supermarkt|
+M|51.05948|2.66595|Spar|
+M|51.07198|2.67046|Colruyt|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+M|51.07364|2.68821|Lidl|Mo-Fr 08:30-20:00; Sa 08:30-19:00; Su,PH off
+M|51.07380|2.68895|Jumbo|Mo-Su 08:00-20:00
+M|51.07438|2.66865|Aldi|
+M|51.08425|2.64009|Albert Heijn|Tu-Sa 08:00-20:00; Su 08:00-18:00; Mo 10:00-20:00
+M|51.08480|2.60018|AD Delhaize|
+M|51.09972|2.63009|Carrefour|Mo-Th,Sa 08:00-20:00; Fr 08:00-21:00
+T|51.06997|2.66125||
+T|51.07286|2.66174||
+T|51.07376|2.67229||Mo-Su,PH 00:00+
+T|51.07740|2.60271||
+T|51.07910|2.65313||
+T|51.08050|2.60023||
+T|51.08155|2.66064||06:00-23:00
+W|51.05760|2.68906||
+W|51.07114|2.67501||
+W|51.07225|2.65657||
+W|51.07487|2.66406||
+W|51.07600|2.60862||
+W|51.07632|2.60527||
+W|51.07731|2.66842||24/7
+W|51.09276|2.61182||

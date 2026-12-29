@@ -1,0 +1,18 @@
+B|53.22136|9.07552|Bäckerei Grasdorf Barnstorff|
+B|53.22640|9.07957|sam Urban Baker|Mo-Fr 06:00-18:00; Sa 06:30-13:30; Su 08:00-13:00
+C|53.22572|9.07986|Snacki's Eiscafé|
+C|53.26833|9.10335|Silvana's Ummel-Café|We-Fr 14:00-19:00; Sa,Su,PH 11:00-19:00; Mo,Tu off
+F|53.20885|9.15091|Friedhof Bülstedt|
+F|53.23046|9.07399|Friedhof|
+F|53.23528|9.12359|Friedhof|
+F|53.25176|9.15455||
+F|53.25502|9.07697||
+F|53.25954|9.17824|Friedhof Ostertimke|
+F|53.26627|9.09860||
+F|53.28533|9.08976|Friedhof|
+M|53.22119|9.07490|Aldi|Mo-Sa 07:00-21:00
+M|53.22122|9.07581|REWE|Mo-Sa 07:00-22:00
+M|53.22587|9.07855|EDEKA Lohmann|Mo-Fr 08:00-20:00; Sa 07:30-18:00
+M|53.25760|9.07747|LebensmittelPunkt|Mo-Su 08:00-21:00
+M|53.29068|9.08262|Tante Enso Breddorf|
+T|53.23555|9.12368||

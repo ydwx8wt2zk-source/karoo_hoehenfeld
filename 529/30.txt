@@ -1,0 +1,36 @@
+B|52.93821|6.12985|De Bakkers van Verloop|
+C|52.91279|6.07343|Theetuin Nijeholtpade|
+C|52.91284|6.07798|De Schieve Deure|
+C|52.92579|6.17734|Rustpunt de Boekelter|
+C|52.92754|6.00326|Rustpunt De Geele Bosch|
+C|52.95381|6.06416|Smulhûske|
+C|52.96657|6.09119|Rustpunt 't Hummelhûs|
+C|52.98499|6.09395|Rustpunt Alde Singel|
+C|52.99037|6.04886|Rustpunt De Picknickpleats|
+C|52.99641|6.10308|Rustpunt Singel|
+F|52.90142|6.14085|Joodse begraafplaats|
+F|52.90518|6.03680||
+F|52.90569|6.01049||
+F|52.91066|6.07919||
+F|52.93709|6.13179||
+F|52.93886|6.13020||
+F|52.94914|6.01107||
+F|52.94996|6.05570||
+F|52.95016|6.05865||
+F|52.95835|6.05584||
+F|52.95912|6.18266|Begraafplaats Egypte Nijerberkoop|
+F|52.95985|6.05429||
+F|52.96203|6.07631||
+F|52.96267|6.05368|Natuurbegraafplaats Friesland|
+F|52.97297|6.12100||
+F|52.98245|6.06796|Joodse Begraafplaats|
+F|52.98280|6.00315||
+F|52.99010|6.06700||
+F|52.99039|6.06577||
+F|52.99872|6.05703|Algemene Begraafplaats Gorredijk|
+F|52.99872|6.17225||
+M|52.93841|6.13050|Supermarkt Oldeberkoop|Mo-Fr 08:00-12:00,13:00-18:00; Sa 08:00-17:00
+M|52.94985|6.05345|Albert Heijn|Mo-Sa 08:00-20:00; Su 09:00-18:00
+M|52.96683|6.09357|Texaco|24/7
+T|52.94048|6.12606||
+T|52.96240|6.05322||
