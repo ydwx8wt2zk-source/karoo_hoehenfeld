@@ -1,7 +1,7 @@
 /*
  * Datei: Maler.kt
- * Version: 1.6.0
- * Geändert: 29.12.2026 19:39
+ * Version: 1.5.0
+ * Geändert: 29.12.2026 18:48
  */
 package de.fulland.hoehenfeld
 
@@ -36,8 +36,7 @@ object Farbstil {
 	// Trennlinien zwischen den Feldern
 	fun linie(nacht: Boolean): Int = if (nacht) Color.rgb(0x58, 0x58, 0x58) else Color.rgb(0xB4, 0xB4, 0xB4)
 
-	// Nachts dunkelgrau statt schwarz, der Wert lässt sich im kleinen Bildformat exakt darstellen
-	fun grund(nacht: Boolean): Int = if (nacht) Color.rgb(0x21, 0x20, 0x21) else Color.WHITE
+	fun grund(nacht: Boolean): Int = if (nacht) Color.BLACK else Color.WHITE
 
 	fun schrift(nacht: Boolean): Int = if (nacht) Color.WHITE else Color.BLACK
 
@@ -45,7 +44,7 @@ object Farbstil {
 
 	fun leer(nacht: Boolean): Int = if (nacht) Color.rgb(0x38, 0x38, 0x38) else Color.rgb(0xDF, 0xDF, 0xDF)
 
-	fun band(nacht: Boolean): Int = if (nacht) Color.rgb(0x29, 0x28, 0x29) else Color.rgb(0xEF, 0xEF, 0xEF)
+	fun band(nacht: Boolean): Int = if (nacht) Color.rgb(0x18, 0x18, 0x18) else Color.rgb(0xEF, 0xEF, 0xEF)
 
 	// Hintergrund und Tasten der antippbaren Seiten
 	fun dunkel(nacht: Boolean): Int = if (nacht) Color.rgb(0x14, 0x14, 0x14) else Color.rgb(0x1F, 0x29, 0x33)
@@ -130,8 +129,6 @@ class Maler(val context: Context, val nacht: Boolean, private val faktor: Float)
 		color = farbe
 		textSize = groesse
 		typeface = Typeface.create(Typeface.DEFAULT, Typeface.BOLD)
-		// Alle Ziffern gleich breit, damit Zahlen beim Wechsel nicht springen
-		fontFeatureSettings = "tnum"
 		if (!fett) halbfett(this)
 	}
 
@@ -149,13 +146,12 @@ class Maler(val context: Context, val nacht: Boolean, private val faktor: Float)
 		canvas.drawText(text, x, y, stift)
 	}
 
-	// Große Zahl mit kleiner oder heller Nachkommastelle, zurück kommt die Breite
-	fun zahl(canvas: Canvas, text: String, x: Float, y: Float, groesse: Float, farbe: Int, maxBreite: Float = 999f, lage: Paint.Align = Paint.Align.CENTER, klein: Float = 0.55f, hell: Boolean = false): Float {
+	// Große Zahl mit kleiner Nachkommastelle, zurück kommt die Breite
+	fun zahl(canvas: Canvas, text: String, x: Float, y: Float, groesse: Float, farbe: Int, maxBreite: Float = 999f, lage: Paint.Align = Paint.Align.CENTER, klein: Float = 0.55f): Float {
 		val ganz = text.substringBefore('.')
 		val rest = text.removePrefix(ganz)
 		val gross = stift(farbe, groesse, true)
 		val nach = stift(farbe, groesse * klein, true)
-		if (hell) nach.alpha = Color.alpha(farbe) * 0x80 / 0xFF
 		val breite = gross.measureText(ganz) + nach.measureText(rest)
 		val passend = if (breite > maxBreite) maxBreite / breite else 1f
 		gross.textSize *= passend
