@@ -1,7 +1,7 @@
 /*
  * Datei: Maler.kt
- * Version: 1.5.0
- * Geändert: 29.12.2026 18:48
+ * Version: 1.6.0
+ * Geändert: 29.12.2026 20:11
  */
 package de.fulland.hoehenfeld
 
@@ -36,7 +36,8 @@ object Farbstil {
 	// Trennlinien zwischen den Feldern
 	fun linie(nacht: Boolean): Int = if (nacht) Color.rgb(0x58, 0x58, 0x58) else Color.rgb(0xB4, 0xB4, 0xB4)
 
-	fun grund(nacht: Boolean): Int = if (nacht) Color.BLACK else Color.WHITE
+	// Nachts dunkelgrau statt schwarz, der Wert lässt sich im kleinen Bildformat exakt darstellen
+	fun grund(nacht: Boolean): Int = if (nacht) Color.rgb(0x21, 0x20, 0x21) else Color.WHITE
 
 	fun schrift(nacht: Boolean): Int = if (nacht) Color.WHITE else Color.BLACK
 
@@ -44,9 +45,18 @@ object Farbstil {
 
 	fun leer(nacht: Boolean): Int = if (nacht) Color.rgb(0x38, 0x38, 0x38) else Color.rgb(0xDF, 0xDF, 0xDF)
 
-	fun band(nacht: Boolean): Int = if (nacht) Color.rgb(0x18, 0x18, 0x18) else Color.rgb(0xEF, 0xEF, 0xEF)
+	fun band(nacht: Boolean): Int = if (nacht) Color.rgb(0x29, 0x28, 0x29) else Color.rgb(0xEF, 0xEF, 0xEF)
 
 	// Hintergrund und Tasten der antippbaren Seiten
+	// Nachts etwas weniger Farbe, damit kräftige Töne nicht blenden
+	fun gedaempft(farbe: Int, nacht: Boolean): Int {
+		if (!nacht) return farbe
+		val hsv = FloatArray(3)
+		Color.colorToHSV(farbe, hsv)
+		hsv[1] *= 0.75f
+		return Color.HSVToColor(Color.alpha(farbe), hsv)
+	}
+
 	fun dunkel(nacht: Boolean): Int = if (nacht) Color.rgb(0x14, 0x14, 0x14) else Color.rgb(0x1F, 0x29, 0x33)
 
 	fun taste(nacht: Boolean): Int = if (nacht) Color.rgb(0x33, 0x33, 0x33) else Color.rgb(0x3A, 0x46, 0x52)
@@ -93,6 +103,18 @@ object Farbstil {
 	}
 }
 
+// Schmale, fette Schrift für große Zahlen (Roboto Condensed, OFL), einmal geladen
+object Zahlenschrift {
+	@Volatile
+	private var schrift: Typeface? = null
+
+	fun holen(context: Context): Typeface = schrift ?: (try {
+		Typeface.createFromAsset(context.assets, "zahlen_schmal.ttf")
+	} catch (e: Exception) {
+		Typeface.create("sans-serif-condensed", Typeface.BOLD)
+	}).also { schrift = it }
+}
+
 // Zeichenhilfen mit den Maßen der 480 Punkte breiten Vorlage
 class Maler(val context: Context, val nacht: Boolean, private val faktor: Float) {
 	val paint = Paint(Paint.ANTI_ALIAS_FLAG)
@@ -129,6 +151,8 @@ class Maler(val context: Context, val nacht: Boolean, private val faktor: Float)
 		color = farbe
 		textSize = groesse
 		typeface = Typeface.create(Typeface.DEFAULT, Typeface.BOLD)
+		// Alle Ziffern gleich breit, damit Zahlen beim Wechsel nicht springen
+		fontFeatureSettings = "tnum"
 		if (!fett) halbfett(this)
 	}
 
@@ -139,6 +163,14 @@ class Maler(val context: Context, val nacht: Boolean, private val faktor: Float)
 
 	fun breite(text: String, groesse: Float): Float = stift(Color.BLACK, groesse, true).measureText(text)
 
+	// Breite einer Zahl, wie zahl() sie zeichnet
+	fun zahlBreite(text: String, groesse: Float, klein: Float): Float {
+		val ganz = text.substringBefore('.')
+		val stift = stift(Color.BLACK, groesse, true).apply { typeface = Zahlenschrift.holen(context) }
+		val rest = text.removePrefix(ganz)
+		return stift.measureText(ganz) + stift.apply { textSize = groesse * klein }.measureText(rest)
+	}
+
 	fun wort(canvas: Canvas, text: String, x: Float, y: Float, groesse: Float, farbe: Int, fett: Boolean = true, maxBreite: Float = 999f, lage: Paint.Align = Paint.Align.CENTER) {
 		val stift = stift(farbe, groesse, fett)
 		stift.textAlign = lage
@@ -146,12 +178,14 @@ class Maler(val context: Context, val nacht: Boolean, private val faktor: Float)
 		canvas.drawText(text, x, y, stift)
 	}
 
-	// Große Zahl mit kleiner Nachkommastelle, zurück kommt die Breite
+	// Große Zahl in schmaler Schrift mit kleiner Nachkommastelle, zurück kommt die Breite
 	fun zahl(canvas: Canvas, text: String, x: Float, y: Float, groesse: Float, farbe: Int, maxBreite: Float = 999f, lage: Paint.Align = Paint.Align.CENTER, klein: Float = 0.55f): Float {
 		val ganz = text.substringBefore('.')
 		val rest = text.removePrefix(ganz)
 		val gross = stift(farbe, groesse, true)
 		val nach = stift(farbe, groesse * klein, true)
+		gross.typeface = Zahlenschrift.holen(context)
+		nach.typeface = gross.typeface
 		val breite = gross.measureText(ganz) + nach.measureText(rest)
 		val passend = if (breite > maxBreite) maxBreite / breite else 1f
 		gross.textSize *= passend

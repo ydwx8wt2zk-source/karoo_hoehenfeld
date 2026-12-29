@@ -1,7 +1,7 @@
 /*
  * Datei: Fahrtverlauf.kt
- * Version: 1.4.0
- * Geändert: 20.12.2026 17:26
+ * Version: 1.5.0
+ * Geändert: 29.12.2026 20:11
  */
 package de.fulland.hoehenfeld
 
@@ -19,7 +19,8 @@ import kotlin.math.abs
 import kotlin.math.roundToInt
 
 // Höhen von links nach rechts, stelle ist die eigene Position von 0 bis 1
-data class Hoehenbild(val hoehen: List<Int>, val stelle: Float)
+// abstand: Meter zwischen zwei Punkten, wenn bekannt
+data class Hoehenbild(val hoehen: List<Int>, val stelle: Float, val abstand: Double? = null)
 
 // Zählt die Zeit in den Leistungszonen und merkt sich die gefahrenen Höhen, auch wenn die Seite gerade nicht zu sehen ist
 object Fahrtverlauf {
@@ -112,7 +113,7 @@ object Fahrtverlauf {
 
 	// Letzte zehn Kilometer, die eigene Stelle ist der rechte Rand
 	@Synchronized
-	fun hoehenbild(): Hoehenbild? = hoehen.toList().takeIf { it.size >= 4 }?.let { Hoehenbild(it, 1f) }
+	fun hoehenbild(): Hoehenbild? = hoehen.toList().takeIf { it.size >= 4 }?.let { Hoehenbild(it, 1f, ABSTAND) }
 
 	private fun takt() {
 		if (!faehrt) return

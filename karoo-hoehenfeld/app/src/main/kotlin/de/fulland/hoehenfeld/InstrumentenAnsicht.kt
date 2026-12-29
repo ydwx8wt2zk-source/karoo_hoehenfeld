@@ -1,7 +1,7 @@
 /*
  * Datei: InstrumentenAnsicht.kt
- * Version: 1.4.0
- * Geändert: 21.12.2026 09:02
+ * Version: 1.5.0
+ * Geändert: 29.12.2026 20:11
  */
 package de.fulland.hoehenfeld
 
@@ -27,7 +27,7 @@ import kotlin.math.sin
 // verlauf sind die letzten zehn Minuten, regen ist die Stärke von 0 bis 3 für je fünf Minuten
 data class Instrumente(val zonenzeit: List<Int> = emptyList(), val hoehenbild: Hoehenbild? = null, val verlauf: List<Verlaufspunkt> = emptyList(), val regen: List<Int>? = null, val farbig: Boolean = false, val licht: Lichtstufe? = null, val menue: Boolean = false, val verkehr: Verkehr = Verkehr(), val neben: Map<Messfeld, Nebenwert> = emptyMap()) {
 	companion object {
-		val VORSCHAU = Instrumente(listOf(12, 44, 36, 9, 3), Hoehenbild(listOf(120, 124, 131, 128, 135, 146, 142, 148, 155, 168, 160, 152, 157, 149, 140), 0.5f), verlauf(), listOf(0, 0, 0, 0, 0, 0, 1, 2, 3, 2, 1, 0))
+		val VORSCHAU = Instrumente(listOf(12, 44, 36, 9, 3), Hoehenbild(listOf(120, 124, 131, 128, 135, 146, 142, 148, 155, 168, 160, 152, 157, 149, 140), 0.5f, 120.0), verlauf(), listOf(0, 0, 0, 0, 0, 0, 1, 2, 3, 2, 1, 0))
 		private fun verlauf() = listOf(24, 23, 22, 21, 23, 25, 26, 25, 25, 24, 23, 22, 24, 25, 27, 28, 27, 26, 27, 28, 30, 29, 29, 28, 27, 29, 30, 29, 30, 31, 32, 31, 31, 30, 29, 28, 30, 31, 29, 28).mapIndexed { index, kmh -> Verlaufspunkt(kmh, (135 + 14 * sin(index / 5.0) + index * 0.4).roundToInt()) }
 	}
 }

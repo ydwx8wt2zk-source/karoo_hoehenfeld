@@ -1,7 +1,7 @@
 /*
  * Datei: Abbiegen.kt
- * Version: 1.10.0
- * Geändert: 29.12.2026 18:38
+ * Version: 1.11.0
+ * Geändert: 29.12.2026 20:11
  */
 package de.fulland.hoehenfeld
 
@@ -348,7 +348,7 @@ class Abbiegerechner {
 		val von = maxOf(0.0, position - 5_000)
 		val bis = minOf(strecke.laenge, position + 5_000)
 		if (bis - von < 500) return null
-		return Hoehenbild((0..30).map { Profil.hoehe(hoehen, von + (bis - von) * it / 30).roundToInt() }, ((position - von) / (bis - von)).toFloat())
+		return Hoehenbild((0..30).map { Profil.hoehe(hoehen, von + (bis - von) * it / 30).roundToInt() }, ((position - von) / (bis - von)).toFloat(), (bis - von) / 30)
 	}
 
 	private fun laufenderAnstieg(): Pair<Anstieg, Double>? {
