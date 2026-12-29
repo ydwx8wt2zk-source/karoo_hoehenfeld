@@ -1,7 +1,7 @@
 /*
  * Datei: Varia.kt
- * Version: 1.11.0
- * Geändert: 29.12.2026 18:10
+ * Version: 1.12.0
+ * Geändert: 29.12.2026 20:42
  */
 package de.fulland.hoehenfeld
 
@@ -314,13 +314,9 @@ object VariaDirekt {
 			zustand = Variazustand.AUS
 			return
 		}
-		if (radarkanal == null) {
-			radarOeffnen(quelle, app, nummer)
-			// Der Lichtkanal kommt einen Moment später, der Funkdienst braucht dazwischen Zeit
-			haupt.postDelayed({ weiter() }, 1_500)
-			return
-		}
-		if (lichtkanal == null) lichtOeffnen(quelle, app, nummer)
+		// Nur das Radar: Das Licht gehört dem Karoo. Ein eigener Lichtkanal würde das Licht belegen,
+		// wenn das Varia nach dem Karoo eingeschaltet wird, und der Karoo könnte es dann nicht mehr schalten.
+		if (radarkanal == null) radarOeffnen(quelle, app, nummer)
 	}
 
 	// Liefert das Varia seit mindestens 30 Sekunden keine Daten, obwohl es verbunden sein sollte
