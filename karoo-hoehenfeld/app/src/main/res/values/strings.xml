@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: strings.xml
-	Version: 1.54.0
-	Geändert: 29.12.2026 18:38
+	Version: 1.55.0
+	Geändert: 29.12.2026 19:06
 -->
 <resources>
 	<string name="app_name">KarooApp</string>
@@ -268,4 +268,36 @@
 	<string name="wind_weniger">Weniger km/h</string>
 	<string name="wind_mehr">Mehr km/h</string>
 	<string name="wind_standard">Standard (10 · 10 · 15 · 3 km/h)</string>
+	<string name="ka_tempo_name">KA_Tempo &amp; Wind</string>
+	<string name="ka_tempo_description">Tempo auf der Windfarbe, Gegen- oder Rückenwind, Wind und Temperatur, bei Abbiegungen der Hinweis</string>
+	<string name="ka_watt_name">KA_Watt</string>
+	<string name="ka_watt_description">Leistung in Zonenfarbe mit NP oder Max, Antippen schaltet um</string>
+	<string name="ka_puls_name">KA_Puls</string>
+	<string name="ka_puls_description">Puls in Zonenfarbe mit Ø oder Max, Antippen schaltet um</string>
+	<string name="ka_kadenz_name">KA_Kadenz</string>
+	<string name="ka_kadenz_description">Trittfrequenz mit Ø oder Max, Antippen schaltet um</string>
+	<string name="ka_strecke_name">KA_Strecke</string>
+	<string name="ka_strecke_description">Gefahrene km, Rest bis zum Ziel und Fortschrittsbalken</string>
+	<string name="ka_schnitt_name">KA_Ø km/h</string>
+	<string name="ka_schnitt_description">Durchschnitt und Höchsttempo</string>
+	<string name="ka_anstieg_name">KA_Anstieg</string>
+	<string name="ka_anstieg_description">Gefahrene Höhenmeter</string>
+	<string name="ka_hoehe_name">KA_Höhe</string>
+	<string name="ka_hoehe_description">Aktuelle Höhe</string>
+	<string name="ka_steigung_name">KA_Steigung</string>
+	<string name="ka_steigung_description">Steigung in ihrer Farbe</string>
+	<string name="ka_climb_name">KA_Climb-Index</string>
+	<string name="ka_climb_description">Höhenmeter pro Kilometer, farbig</string>
+	<string name="ka_verpflegung_name">KA_Trinken &amp; Essen</string>
+	<string name="ka_verpflegung_description">Nächste Trink- oder Esspause und Kalorien, Antippen bestätigt</string>
+	<string name="ka_gang_name">KA_Gang</string>
+	<string name="ka_gang_description">Aktueller Gang mit Kassette</string>
+	<string name="ka_axs_name">KA_AXS-Akku</string>
+	<string name="ka_axs_description">Schwächster AXS-Akku, warnt bei knappem Akku</string>
+	<string name="ka_radar_name">KA_Radar &amp; Licht</string>
+	<string name="ka_radar_description">Radarakku und Licht, Antippen schaltet das Licht weiter</string>
+	<string name="ka_gipfel_name">KA_Bis zum Gipfel</string>
+	<string name="ka_gipfel_description">Am Berg km, Höhenmeter und Zeit bis oben</string>
+	<string name="ka_profil_name">KA_Höhenprofil</string>
+	<string name="ka_profil_description">Höhenprofil der Route mit Position, am Berg der Anstieg</string>
 </resources>

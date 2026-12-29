@@ -1,7 +1,7 @@
 /*
  * Datei: HoehenfeldExtension.kt
- * Version: 1.72.0
- * Geändert: 29.12.2026 18:48
+ * Version: 1.73.0
+ * Geändert: 29.12.2026 19:06
  */
 package de.fulland.hoehenfeld
 
@@ -19,7 +19,7 @@ import io.hammerhead.karooext.models.PlayBeepPattern
 import io.hammerhead.karooext.models.RideState
 import io.hammerhead.karooext.models.StreamState
 
-class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.76.0") {
+class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.77.0") {
 	private val karooSystem by lazy { KarooSystemService(this) }
 
 	private val akkuwarnung by lazy { Akkuwarnung(karooSystem) }
@@ -31,7 +31,7 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.76.0") {
 	private var faehrt = false
 
 	override val types: List<DataTypeImpl> by lazy {
-		listOf(
+		listOf<DataTypeImpl>(
 			KomplettseiteDataType(karooSystem, extension),
 			KartenDataType(karooSystem, extension),
 			GeraeteDataType(karooSystem, extension),
@@ -40,7 +40,7 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.76.0") {
 			ReifenDataType(extension),
 			MusikDataType(karooSystem, extension),
 			GeistDataType(extension),
-		)
+		) + Einzelfeld.entries.map { EinzelDataType(karooSystem, extension, it) }
 	}
 
 	override fun onCreate() {

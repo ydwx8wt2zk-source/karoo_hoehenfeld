@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: extension_info.xml
-	Version: 1.10.0
-	Geändert: 21.12.2026 08:35
+	Version: 1.11.0
+	Geändert: 29.12.2026 19:06
 -->
 <ExtensionInfo
 	displayName="@string/app_name"
@@ -70,4 +70,100 @@
 	<BonusAction
 		actionId="radarton"
 		displayName="@string/taste_radarton" />
+	<DataType
+		description="@string/ka_tempo_description"
+		displayName="@string/ka_tempo_name"
+		graphical="true"
+		icon="@drawable/ic_gauge"
+		typeId="ka_tempo" />
+	<DataType
+		description="@string/ka_watt_description"
+		displayName="@string/ka_watt_name"
+		graphical="true"
+		icon="@drawable/ic_bolt_filled"
+		typeId="ka_watt" />
+	<DataType
+		description="@string/ka_puls_description"
+		displayName="@string/ka_puls_name"
+		graphical="true"
+		icon="@drawable/ic_heart_filled"
+		typeId="ka_puls" />
+	<DataType
+		description="@string/ka_kadenz_description"
+		displayName="@string/ka_kadenz_name"
+		graphical="true"
+		icon="@drawable/ic_rotate_clockwise"
+		typeId="ka_kadenz" />
+	<DataType
+		description="@string/ka_strecke_description"
+		displayName="@string/ka_strecke_name"
+		graphical="true"
+		icon="@drawable/ic_route"
+		typeId="ka_strecke" />
+	<DataType
+		description="@string/ka_schnitt_description"
+		displayName="@string/ka_schnitt_name"
+		graphical="true"
+		icon="@drawable/ic_gauge"
+		typeId="ka_schnitt" />
+	<DataType
+		description="@string/ka_anstieg_description"
+		displayName="@string/ka_anstieg_name"
+		graphical="true"
+		icon="@drawable/ic_trending_up"
+		typeId="ka_anstieg" />
+	<DataType
+		description="@string/ka_hoehe_description"
+		displayName="@string/ka_hoehe_name"
+		graphical="true"
+		icon="@drawable/ic_mountain"
+		typeId="ka_hoehe" />
+	<DataType
+		description="@string/ka_steigung_description"
+		displayName="@string/ka_steigung_name"
+		graphical="true"
+		icon="@drawable/ic_percentage"
+		typeId="ka_steigung" />
+	<DataType
+		description="@string/ka_climb_description"
+		displayName="@string/ka_climb_name"
+		graphical="true"
+		icon="@drawable/ic_stairs_up"
+		typeId="ka_climb" />
+	<DataType
+		description="@string/ka_verpflegung_description"
+		displayName="@string/ka_verpflegung_name"
+		graphical="true"
+		icon="@drawable/ic_bottle"
+		typeId="ka_verpflegung" />
+	<DataType
+		description="@string/ka_gang_description"
+		displayName="@string/ka_gang_name"
+		graphical="true"
+		icon="@drawable/ic_settings"
+		typeId="ka_gang" />
+	<DataType
+		description="@string/ka_axs_description"
+		displayName="@string/ka_axs_name"
+		graphical="true"
+		icon="@drawable/ic_settings"
+		typeId="ka_axs" />
+	<DataType
+		description="@string/ka_radar_description"
+		displayName="@string/ka_radar_name"
+		graphical="true"
+		icon="@drawable/ic_radar_2"
+		typeId="ka_radar" />
+	<DataType
+		description="@string/ka_gipfel_description"
+		displayName="@string/ka_gipfel_name"
+		graphical="true"
+		icon="@drawable/ic_mountain"
+		typeId="ka_gipfel" />
+	<DataType
+		description="@string/ka_profil_description"
+		displayName="@string/ka_profil_name"
+		graphical="true"
+		icon="@drawable/ic_chart_area_line"
+		typeId="ka_profil" />
 </ExtensionInfo>
