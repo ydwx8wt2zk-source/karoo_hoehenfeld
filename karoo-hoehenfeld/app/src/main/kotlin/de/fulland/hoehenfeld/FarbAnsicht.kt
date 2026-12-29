@@ -1,7 +1,7 @@
 /*
  * Datei: FarbAnsicht.kt
- * Version: 1.9.0
- * Geändert: 29.12.2026 15:45
+ * Version: 1.10.0
+ * Geändert: 29.12.2026 16:10
  */
 package de.fulland.hoehenfeld
 
@@ -474,6 +474,10 @@ object FarbAnsicht {
 		// Nur die Werte, die Straße zeigt der Karoo links selbst
 		setViewVisibility(R.id.f_strasse_bild, View.GONE)
 		maske(R.id.f_strasse_text, maler.maske(480f, 94f) {
+			// Links liegt die Radarleiste des Karoo darüber: Inhalt rechts daneben, etwas kleiner
+			val rest = (480f - Radarbild.KAROO_PUNKTE) / 480f
+			translate(Radarbild.KAROO_PUNKTE, 47f * (1f - rest))
+			scale(rest, rest)
 			if (auto == null) {
 				Radarbild.vorbei(maler, this, VOLL, 47f)
 			} else {

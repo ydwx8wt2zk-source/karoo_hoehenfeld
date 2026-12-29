@@ -1,7 +1,7 @@
 /*
  * Datei: Radarleiste.kt
- * Version: 1.3.0
- * Geändert: 29.12.2026 15:45
+ * Version: 1.4.0
+ * Geändert: 29.12.2026 16:10
  */
 package de.fulland.hoehenfeld
 
@@ -25,6 +25,20 @@ object Radarbild {
 	const val BREITE = 480f
 	const val HOEHE = 94f
 	const val WERTE = 58f
+
+	// Links legt der Karoo seine eigene Radarleiste über den Bildschirm, etwa 5 mm breit. Dort bleibt die Leiste frei.
+	const val KAROO_MM = 5f
+
+	// Dieselbe Freifläche in Punkten der 480 breiten Zeichnung, für Felder ohne eigene Bildschirmmaße
+	const val KAROO_PUNKTE = 60f
+
+	fun karooBreite(context: Context): Int {
+		val m = context.resources.displayMetrics
+		val proMm = m.xdpi / 25.4f
+		// Manche Geräte melden unsinnige Dichten, dann nach Bildschirmbreite schätzen (Karoo 3: rund 42 mm)
+		val px = if (proMm in 4f..30f) KAROO_MM * proMm else m.widthPixels * KAROO_PUNKTE / BREITE
+		return px.roundToInt().coerceIn(0, m.widthPixels / 4)
+	}
 
 	fun farbe(verkehr: Verkehr): Int = when (verkehr.wichtigstes?.schnell) {
 		null -> Farbstil.RADAR_GRUEN
@@ -136,14 +150,16 @@ object Radarleiste {
 		}
 		val fenster = context.getSystemService(Context.WINDOW_SERVICE) as WindowManager
 		val ansicht = Radaransicht(context).apply { this.verkehr = verkehr }
+		// Rechts neben der Karoo-Radarleiste, im selben Seitenverhältnis wie die Zeichnung
+		val breite = context.resources.displayMetrics.widthPixels - Radarbild.karooBreite(context)
 		val lage = WindowManager.LayoutParams(
-			WindowManager.LayoutParams.MATCH_PARENT,
-			(context.resources.displayMetrics.widthPixels * Radarbild.WERTE / Radarbild.BREITE).roundToInt(),
+			breite,
+			(breite * Radarbild.WERTE / Radarbild.BREITE).roundToInt(),
 			UEBERLAGERUNG,
 			WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE or WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE,
 			PixelFormat.OPAQUE,
 		)
-		lage.gravity = Gravity.BOTTOM or Gravity.START
+		lage.gravity = Gravity.BOTTOM or Gravity.END
 		try {
 			fenster.addView(ansicht, lage)
 			leiste = fenster to ansicht
