@@ -1,7 +1,7 @@
 /*
  * Datei: FarbAnsicht.kt
- * Version: 1.12.0
- * Geändert: 29.12.2026 18:22
+ * Version: 1.13.0
+ * Geändert: 29.12.2026 19:17
  */
 package de.fulland.hoehenfeld
 
@@ -210,14 +210,14 @@ object FarbAnsicht {
 
 	// Große Zahl links, der dazugehörige kleinere Wert rechts daneben
 	private fun Maler.wertepaar(canvas: Canvas, x: Float, symbol: Int, einheit: String, wert: String, nebensymbol: Int, nebenwert: String?) {
-		symbol(canvas, symbol, x + 23f, 20f, 27f, NEBEN)
-		wort(canvas, einheit, x + 124f, 28f, 25f, NEBEN)
-		var frei = 220f
+		symbol(canvas, symbol, x + 20f, 18f, 24f, NEBEN)
+		wort(canvas, einheit, x + 124f, 24f, 22f, NEBEN)
+		var frei = 224f
 		if (nebenwert != null) {
-			symbol(canvas, nebensymbol, x + 218f, 20f, 27f, NEBEN)
-			frei -= zahl(canvas, nebenwert, x + 232f, 89f, 37f, VOLL, 92f, Paint.Align.RIGHT, 0.75f) + 12f
+			symbol(canvas, nebensymbol, x + 218f, 18f, 24f, NEBEN)
+			frei -= zahl(canvas, nebenwert, x + 234f, 92f, 44f, VOLL, 96f, Paint.Align.RIGHT, 0.75f) + 10f
 		}
-		zahl(canvas, wert, x + 10f, 89f, 68f, VOLL, frei, Paint.Align.LEFT, 0.7f)
+		zahl(canvas, wert, x + 6f, 92f, 82f, VOLL, frei, Paint.Align.LEFT, 0.7f)
 	}
 
 	// Leer, wenn der kleine Wert ausgeschaltet ist
@@ -243,7 +243,7 @@ object FarbAnsicht {
 				if (index > 0) kasten(this, x - 1f, 2f, 2f, 94f, LINIE)
 				symbol(this, symbol, x + 23f, 21f, 27f, NEBEN)
 				wort(this, einheit, x + 95f, 29f, 24f, NEBEN, maxBreite = 112f)
-				zahl(this, wert, x + 80f, 92f, 64f, VOLL, 148f, klein = 0.7f)
+				zahl(this, wert, x + 80f, 92f, 76f, VOLL, 152f, klein = 0.7f)
 			}
 		}, Color.WHITE)
 		// Der Balken darunter zeigt die Kraftreserve
@@ -343,10 +343,10 @@ object FarbAnsicht {
 					drawLine(90f + 63f * x, mitteY + 63f * y, 90f + 85f * x, mitteY + 85f * y, paint)
 					paint.strokeCap = Paint.Cap.BUTT
 				}
-				wort(this, einheit, 90f, 60f, 24f, neben)
-				// Ohne den kleinen Wert darunter ist Platz für eine größere Zahl
+				wort(this, einheit, 90f, 52f, 22f, neben)
+				// Die Zahl füllt das Innere des Bogens, ohne kleinen Wert darunter noch etwas mehr
 				val allein = zusatz.isEmpty()
-				wort(this, Format.ganz(wert), 90f, if (allein) 120f else 112f, if (allein) 74f else 60f, Farbstil.schrift(nacht), maxBreite = if (allein) 130f else 116f)
+				wort(this, Format.ganz(wert), 90f, if (allein) 128f else 118f, if (allein) 86f else 76f, Farbstil.schrift(nacht), maxBreite = if (allein) 140f else 134f)
 			}
 		})
 		maske(text, maler.maske(180f, 44f) { if (!weg) maler.wort(this, zusatz, 90f, 34f, 40f, VOLL, maxBreite = 176f) else if (getrennt) maler.wort(this, SeitenAnsicht.GETRENNT, 90f, 31f, 30f, VOLL, maxBreite = 176f) }, if (getrennt) SeitenFarben.getrennt(nacht) else Farbstil.schrift(nacht))
@@ -368,7 +368,7 @@ object FarbAnsicht {
 					return@maske
 				}
 				val allein = neben == Nebenwert.AUS
-				wort(this, Format.ganz(w.kadenz), 44f, if (allein) 88f else 84f, if (allein) 60f else 48f, VOLL, maxBreite = 80f)
+				wort(this, Format.ganz(w.kadenz), 44f, if (allein) 92f else 88f, if (allein) 66f else 58f, VOLL, maxBreite = 84f)
 				kasten(this, 38f, 100f, 12f, 48f, Color.argb(0x24, 0, 0, 0), 6f)
 				// Der Balken reicht von 50 bis 120 Umdrehungen, grün ist 80 bis 95
 				w.kadenz?.takeIf { it > 0 }?.let {
@@ -411,8 +411,8 @@ object FarbAnsicht {
 				kasten(this, 0f, 0f, 480f, 2f, LINIE)
 				felder.forEachIndexed { index, (symbol, text) ->
 					if (index > 0) kasten(this, index * 120f - 1f, 2f, 2f, 98f, LINIE)
-					symbol(this, symbol, index * 120f + 24f, 24f, 29f, NEBEN)
-					zahl(this, text, index * 120f + 60f, 96f, 58f, VOLL, 112f, klein = 0.7f)
+					symbol(this, symbol, index * 120f + 20f, 20f, 25f, NEBEN)
+					zahl(this, text, index * 120f + 60f, 96f, 72f, VOLL, 114f, klein = 0.7f)
 				}
 			}
 		}, Farbstil.schrift(nacht))
