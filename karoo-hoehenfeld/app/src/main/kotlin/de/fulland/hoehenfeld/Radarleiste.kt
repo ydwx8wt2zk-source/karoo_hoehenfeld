@@ -1,7 +1,7 @@
 /*
  * Datei: Radarleiste.kt
- * Version: 1.2.0
- * Geändert: 21.12.2026 22:27
+ * Version: 1.3.0
+ * Geändert: 29.12.2026 15:45
  */
 package de.fulland.hoehenfeld
 
@@ -20,7 +20,7 @@ import io.hammerhead.karooext.models.RideState
 import timber.log.Timber
 import kotlin.math.roundToInt
 
-// Die Straße mit den Autos von hinten, 480 Punkte breit: 58 für die Werte und 36 für die Straße
+// Die Werte zum nächsten Auto, 480 Punkte breit. Die Leiste unten ist nur noch die Wertezeile (58), die Straße zeigt der Karoo links selbst.
 object Radarbild {
 	const val BREITE = 480f
 	const val HOEHE = 94f
@@ -32,16 +32,19 @@ object Radarbild {
 		false -> Farbstil.RADAR_GELB
 	}
 
-	fun vorbei(maler: Maler, canvas: Canvas, schrift: Int) {
-		maler.symbol(canvas, R.drawable.ic_circle_check, 120f, 47f, 50f, schrift)
-		maler.wort(canvas, "Auto vorbei", 160f, 60f, 38f, schrift, lage = Paint.Align.LEFT)
+	// mitte ist die senkrechte Mitte der Zeile
+	fun vorbei(maler: Maler, canvas: Canvas, schrift: Int, mitte: Float = 29f) {
+		maler.symbol(canvas, R.drawable.ic_circle_check, 140f, mitte, 40f, schrift)
+		maler.wort(canvas, "Auto vorbei", 172f, mitte + 11f, 32f, schrift, lage = Paint.Align.LEFT)
 	}
 
-	fun werte(maler: Maler, canvas: Canvas, auto: Auto, schrift: Int) {
+	// Entfernung links, in der Mitte Anzahl und Sekunden bis zum Auto, rechts wie viel schneller es ist
+	fun werte(maler: Maler, canvas: Canvas, auto: Auto, anzahl: Int, schrift: Int) {
 		val breite = maler.zahl(canvas, auto.meter.toString(), 14f, 46f, 48f, schrift, 120f, Paint.Align.LEFT)
 		maler.wort(canvas, "m", 20f + breite, 46f, 26f, schrift, lage = Paint.Align.LEFT)
-		auto.sekunden?.let { maler.wort(canvas, "$it s", 226f, 43f, 33f, schrift) }
-		auto.kmh?.let { maler.wort(canvas, "+$it km/h", 468f, 43f, 33f, schrift, maxBreite = 180f, lage = Paint.Align.RIGHT) }
+		val mitte = listOfNotNull(if (anzahl > 1) "$anzahl Autos" else null, auto.sekunden?.let { "$it s" }).joinToString(" · ")
+		if (mitte.isNotEmpty()) maler.wort(canvas, mitte, 232f, 43f, 30f, schrift, maxBreite = 170f)
+		auto.kmh?.let { maler.wort(canvas, "+$it km/h", 468f, 43f, 30f, schrift, maxBreite = 140f, lage = Paint.Align.RIGHT) }
 	}
 
 	// Das Fahrrad ist rechts, die Autos kommen von links. Die Länge entspricht 140 Metern.
@@ -73,24 +76,9 @@ class Radaransicht(context: Context) : View(context) {
 		val auto = verkehr.wichtigstes
 		val farbe = Radarbild.farbe(verkehr)
 		canvas.save()
-		canvas.scale(width / Radarbild.BREITE, height / Radarbild.HOEHE)
-		// Das direkt verbundene Varia meldet sich nicht: grau, ohne Ton
-		if (verkehr.weg && auto == null) {
-			maler.kasten(canvas, 0f, 0f, Radarbild.BREITE, Radarbild.HOEHE, Color.rgb(0x5A, 0x60, 0x68))
-			maler.symbol(canvas, R.drawable.ic_radar_2, 44f, 47f, 44f, Color.WHITE)
-			maler.wort(canvas, "Radar weg · verbindet neu", 80f, 58f, 32f, Color.WHITE, maxBreite = 390f, lage = Paint.Align.LEFT)
-			canvas.restore()
-			return
-		}
-		maler.kasten(canvas, 0f, 0f, Radarbild.BREITE, Radarbild.HOEHE, farbe)
-		if (auto == null) {
-			Radarbild.vorbei(maler, canvas, Farbstil.auf(farbe))
-		} else {
-			Radarbild.werte(maler, canvas, auto, Farbstil.auf(farbe))
-			canvas.translate(0f, Radarbild.WERTE)
-			maler.kasten(canvas, 0f, 0f, Radarbild.BREITE, Radarbild.HOEHE - Radarbild.WERTE, Color.BLACK)
-			Radarbild.strasse(maler, canvas, verkehr.autos)
-		}
+		canvas.scale(width / Radarbild.BREITE, height / Radarbild.WERTE)
+		maler.kasten(canvas, 0f, 0f, Radarbild.BREITE, Radarbild.WERTE, farbe)
+		if (auto == null) Radarbild.vorbei(maler, canvas, Farbstil.auf(farbe)) else Radarbild.werte(maler, canvas, auto, verkehr.autos.size, Farbstil.auf(farbe))
 		canvas.restore()
 	}
 }
@@ -120,7 +108,7 @@ object Radarleiste {
 	}
 
 	fun sichtbar(context: Context, verkehr: Verkehr): Boolean =
-		(verkehr.autos.isNotEmpty() || verkehr.vorbei || verkehr.weg) && !menueOffen && Einstellungen.radarUeberall(context) && Regensperre.erlaubt(context)
+		(verkehr.autos.isNotEmpty() || verkehr.vorbei) && !menueOffen && Einstellungen.radarUeberall(context) && Regensperre.erlaubt(context)
 
 	private fun starten(context: Context) {
 		if (takt != null) return
@@ -128,8 +116,7 @@ object Radarleiste {
 			override fun run() {
 				val jetzt = System.currentTimeMillis()
 				Radarton.takt(context, jetzt)
-				val gemeldet = Radarverkehr.stand(jetzt, Einstellungen.radarGrenze(context))
-				val verkehr = if (gemeldet.autos.isEmpty() && VariaDirekt.weg(jetzt)) gemeldet.copy(weg = true) else gemeldet
+				val verkehr = Radarverkehr.stand(jetzt, Einstellungen.radarGrenze(context))
 				if (sichtbar(context, verkehr)) zeigen(context, verkehr) else entfernen()
 				uhr.postDelayed(this, TAKT_MS)
 			}
@@ -151,7 +138,7 @@ object Radarleiste {
 		val ansicht = Radaransicht(context).apply { this.verkehr = verkehr }
 		val lage = WindowManager.LayoutParams(
 			WindowManager.LayoutParams.MATCH_PARENT,
-			(context.resources.displayMetrics.widthPixels * Radarbild.HOEHE / Radarbild.BREITE).roundToInt(),
+			(context.resources.displayMetrics.widthPixels * Radarbild.WERTE / Radarbild.BREITE).roundToInt(),
 			UEBERLAGERUNG,
 			WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE or WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE,
 			PixelFormat.OPAQUE,
