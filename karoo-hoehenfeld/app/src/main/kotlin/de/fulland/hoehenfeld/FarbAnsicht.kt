@@ -1,7 +1,7 @@
 /*
  * Datei: FarbAnsicht.kt
- * Version: 1.11.0
- * Geändert: 29.12.2026 16:52
+ * Version: 1.12.0
+ * Geändert: 29.12.2026 18:22
  */
 package de.fulland.hoehenfeld
 
@@ -313,10 +313,11 @@ object FarbAnsicht {
 		setInt(flaeche, "setBackgroundColor", grund)
 		val neben = Farbstil.neben(nacht)
 		setImageViewBitmap(bild, with(maler) {
-			bild(196f, 152f, grund) {
+			// Der Bogen rückt etwas nach oben, damit der kleine Wert darunter größer sein kann
+			bild(196f, 146f, grund) {
 				kasten(this, 0f, 0f, 196f, 2f, Farbstil.linie(nacht))
 				symbol(this, symbol, 25f, 25f, 32f, if (laut) farbe(lage!!.zone) else SeitenFarben.grau(nacht))
-				translate(8f, 16f)
+				translate(8f, 6f)
 				if (weg) {
 					symbol(this, R.drawable.ic_access_point_off, 90f, 82f, 62f, if (getrennt) SeitenFarben.getrennt(nacht) else SeitenFarben.grau(nacht))
 					return@bild
@@ -348,7 +349,7 @@ object FarbAnsicht {
 				wort(this, Format.ganz(wert), 90f, if (allein) 120f else 112f, if (allein) 74f else 60f, Farbstil.schrift(nacht), maxBreite = if (allein) 130f else 116f)
 			}
 		})
-		maske(text, maler.maske(180f, 38f) { if (!weg) maler.wort(this, zusatz, 90f, 28f, 32f, VOLL, maxBreite = 172f) else if (getrennt) maler.wort(this, SeitenAnsicht.GETRENNT, 90f, 27f, 28f, VOLL, maxBreite = 172f) }, if (getrennt) SeitenFarben.getrennt(nacht) else Farbstil.schrift(nacht))
+		maske(text, maler.maske(180f, 44f) { if (!weg) maler.wort(this, zusatz, 90f, 34f, 40f, VOLL, maxBreite = 176f) else if (getrennt) maler.wort(this, SeitenAnsicht.GETRENNT, 90f, 31f, 30f, VOLL, maxBreite = 176f) }, if (getrennt) SeitenFarben.getrennt(nacht) else Farbstil.schrift(nacht))
 	}
 
 	private fun RemoteViews.kadenz(maler: Maler, w: SeitenWerte, neben: Nebenwert) {
