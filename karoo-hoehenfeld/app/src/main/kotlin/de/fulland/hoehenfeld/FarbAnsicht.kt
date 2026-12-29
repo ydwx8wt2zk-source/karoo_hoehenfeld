@@ -1,7 +1,7 @@
 /*
  * Datei: FarbAnsicht.kt
  * Version: 1.13.0
- * Geändert: 29.12.2026 19:17
+ * Geändert: 29.12.2026 19:25
  */
 package de.fulland.hoehenfeld
 
@@ -346,7 +346,7 @@ object FarbAnsicht {
 				wort(this, einheit, 90f, 52f, 22f, neben)
 				// Die Zahl füllt das Innere des Bogens, ohne kleinen Wert darunter noch etwas mehr
 				val allein = zusatz.isEmpty()
-				wort(this, Format.ganz(wert), 90f, if (allein) 128f else 118f, if (allein) 86f else 76f, Farbstil.schrift(nacht), maxBreite = if (allein) 140f else 134f)
+				wort(this, Format.ganz(wert), 90f, if (allein) 126f else 116f, if (allein) 82f else 72f, Farbstil.schrift(nacht), maxBreite = if (allein) 128f else 122f)
 			}
 		})
 		maske(text, maler.maske(180f, 44f) { if (!weg) maler.wort(this, zusatz, 90f, 34f, 40f, VOLL, maxBreite = 176f) else if (getrennt) maler.wort(this, SeitenAnsicht.GETRENNT, 90f, 31f, 30f, VOLL, maxBreite = 176f) }, if (getrennt) SeitenFarben.getrennt(nacht) else Farbstil.schrift(nacht))
