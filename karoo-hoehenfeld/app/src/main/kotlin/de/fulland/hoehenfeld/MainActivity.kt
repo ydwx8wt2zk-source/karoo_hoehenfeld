@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.39.0
- * Geändert: 27.12.2026 09:19
+ * Version: 1.40.0
+ * Geändert: 29.12.2026 16:20
  */
 package de.fulland.hoehenfeld
 
@@ -486,6 +486,8 @@ class MainActivity : Activity() {
 			variaAnzeigen()
 		}
 		teile += Triple(getString(R.string.radar_eigen_hinweis), 0, null)
+		// Testzugang zum ANT+-Labor
+		teile += Triple(getString(R.string.labor_oeffnen), -1) { startActivity(android.content.Intent(this, LaborActivity::class.java)) }
 		val zeichen = teile.joinToString("|") { "${it.first}${it.second}${it.third != null}" }
 		if (zeichen == variaZuletzt) return
 		variaZuletzt = zeichen

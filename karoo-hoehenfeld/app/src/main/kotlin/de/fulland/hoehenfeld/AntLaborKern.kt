@@ -1,7 +1,7 @@
 /*
  * Datei: AntLaborKern.kt
- * Version: 1.0.0
- * Geändert: 22.12.2026 14:34
+ * Version: 1.1.0
+ * Geändert: 29.12.2026 16:20
  */
 package de.fulland.hoehenfeld
 
@@ -128,6 +128,21 @@ object Laborvorlagen {
 		34, index.toByte(), ((lichtArt and 0xF) shl 4).toByte(), folge.toByte(), e.controller.toByte(), 0x10,
 		(if (an) (modus and 0x3F) shl 2 else 1).toByte(), 0xFF.toByte(),
 	)
+
+	// Anmeldung wie Laser Fields (Lars Erich): als Hauptlicht 1 ohne Nebenlichter, Kanalart 6 = geteilter Kanal statt 5 = eigener Kanal
+	fun laserAnmelden(e: Laboreinstellung, sendeart: Int) = byteArrayOf(
+		33, 1, 0, e.controller.toByte(), 0x40,
+		(e.nummer and 0xFF).toByte(), ((e.nummer shr 8) and 0xFF).toByte(), ((sendeart and 0xF0) or 6).toByte(),
+	)
+
+	// Licht 1 schalten: an mit der zuletzt gesehenen Dauerlicht-Stufe und normalem Strahl, aus mit Strahl aus
+	fun laserSchalten(e: Laboreinstellung, folge: Int, an: Boolean, dauerStufe: Int) = byteArrayOf(
+		34, 1, 0x20, folge.toByte(), e.controller.toByte(), 0x10,
+		(if (an) ((dauerStufe.coerceIn(1, 5)) shl 2) or 2 else 1).toByte(), 0xFF.toByte(),
+	)
+
+	// Seite 1 anfordern, hält die Verbindung zum Hauptlicht
+	val laserHalten = byteArrayOf(70, 0xFF.toByte(), 0xFF.toByte(), 0xFF.toByte(), 0xFF.toByte(), 1, 1, 1)
 
 	fun abmelden(e: Laboreinstellung, index: Int) = byteArrayOf(32, index.toByte(), e.controller.toByte(), 0xFF.toByte(), 0xFF.toByte(), 0xFF.toByte(), 0xFF.toByte(), 0xFF.toByte())
 

@@ -1,7 +1,7 @@
 /*
  * Datei: AntLaborTest.kt
- * Version: 1.0.0
- * Geändert: 22.12.2026 14:34
+ * Version: 1.1.0
+ * Geändert: 29.12.2026 16:20
  */
 package de.fulland.hoehenfeld
 
@@ -93,5 +93,15 @@ class AntLaborTest {
 		assertTrue(Laborseiten.beschreiben(35, b(0x51, 0xFF, 0x3C, 0x20, 0xB5, 0x0C, 0xA8, 0xC7)).contains("Software 32"))
 		assertTrue(Laborseiten.beschreiben(35, b(0x21, 0x01, 0xFF, 0x4B, 0x40, 0xB5, 0x0C, 0x85)).contains("Hauptlicht 3253/0x85"))
 		assertTrue(Laborseiten.beschreiben(40, b(0x30, 0, 0, 0, 0, 0, 0, 0)).startsWith("Radar Ziele 1–4"))
+	}
+
+	@Test
+	fun laserBefehle() {
+		val e = Laboreinstellung()
+		// Kanalart 6 statt 5: 0x85 wird zu 0x86
+		assertEquals(listOf(33, 1, 0, 0x4B, 0x40, 0xB5, 0x0C, 0x86), liste(Laborvorlagen.laserAnmelden(e, 0x85)))
+		assertEquals(listOf(34, 1, 0x20, 9, 0x4B, 0x10, 1, 0xFF), liste(Laborvorlagen.laserSchalten(e, 9, false, 4)))
+		assertEquals(18, Laborvorlagen.laserSchalten(e, 10, true, 4)[6].toInt())
+		assertEquals(listOf(70, 0xFF, 0xFF, 0xFF, 0xFF, 1, 1, 1), liste(Laborvorlagen.laserHalten))
 	}
 }

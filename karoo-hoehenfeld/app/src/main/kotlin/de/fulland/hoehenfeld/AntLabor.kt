@@ -1,7 +1,7 @@
 /*
  * Datei: AntLabor.kt
- * Version: 1.0.0
- * Geändert: 22.12.2026 14:34
+ * Version: 1.1.0
+ * Geändert: 29.12.2026 16:20
  */
 package de.fulland.hoehenfeld
 
@@ -29,6 +29,9 @@ import com.dsi.ant.message.fromant.ChannelEventMessage
 import com.dsi.ant.message.fromant.DataMessage
 import com.dsi.ant.message.fromant.MessageFromAntType
 import com.dsi.ant.message.ipc.AntMessageParcel
+import io.hammerhead.karooext.KarooSystemService
+import io.hammerhead.karooext.models.ReleaseAnt
+import io.hammerhead.karooext.models.RequestAnt
 import java.io.File
 import java.text.SimpleDateFormat
 import java.util.Date
@@ -58,6 +61,9 @@ object AntLabor {
 
 		@Volatile
 		var idGelesen = false
+
+		@Volatile
+		var sendeart = -1
 		val zuletzt = mutableMapOf<Int, String>()
 		val quittungen = LinkedBlockingQueue<Boolean>()
 	}
@@ -106,6 +112,29 @@ object AntLabor {
 	@Volatile
 	private var folgeNummer = 0
 
+	// Weg wie Laser Fields: ANT beim Karoo anfordern, als Hauptlicht 1 im geteilten Kanal anmelden, dann Licht 1 schalten
+	@Volatile
+	var laser = false
+		private set
+
+	@Volatile
+	private var laserVersuche = 0
+
+	@Volatile
+	private var laserNaechster = 0L
+
+	@Volatile
+	private var laserHaltenAb = 0L
+
+	@Volatile
+	private var dauerStufe = 4
+
+	@Volatile
+	private var letzteAntwort = -1
+
+	private var karoo: KarooSystemService? = null
+	private const val ANT_KENNUNG = "karooapp-labor"
+
 	private val verbindung = object : ServiceConnection {
 		override fun onServiceConnected(name: ComponentName?, dienst: IBinder?) {
 			anbieter = try {
@@ -145,6 +174,7 @@ object AntLabor {
 		schreiben("START ${e.modus.text} · Nummer ${e.nummer} · Sendeart 0x${"%02X".format(e.sendeart)} · Controller 0x${"%02X".format(e.controller)} · ${e.kanaltyp.text} · ${e.frequenz} · Periode ${e.periode} · ${e.reihenfolge.text} · ${e.verzoegerungMs} ms · Auto-Anmeldung ${if (e.autoAnmeldung) "an" else "aus"}")
 		// Exklusiv: die normale Varia-Verbindung gibt ihre Kanäle frei und öffnet keine neuen
 		VariaDirekt.sperren()
+		antAnfordern(app)
 		if (e.modus.bleRadar) {
 			VariaBle.beobachter = { schreiben("BLE $it") }
 			VariaBle.starten(app)
@@ -176,6 +206,16 @@ object AntLabor {
 			VariaBle.beobachter = null
 			VariaBle.beenden()
 		}
+		laser = false
+		karoo?.let {
+			try {
+				it.dispatch(ReleaseAnt(ANT_KENNUNG))
+				it.disconnect()
+			} catch (e: Exception) {
+			}
+			schreiben("ANT beim Karoo freigegeben (ReleaseAnt)")
+		}
+		karoo = null
 		schreiben("STOPP, normale Varia-Verbindung wieder frei")
 		VariaDirekt.freigeben()
 	}
@@ -289,11 +329,72 @@ object AntLabor {
 		try {
 			val id = kanal.requestChannelId().channelId
 			k.echteId = "${id.deviceNumber}/${id.deviceType}/0x${"%02X".format(id.transmissionType)}"
+			k.sendeart = id.transmissionType
 			schreiben("${k.name}: tatsächliche Kanal-ID ${k.echteId}")
 		} catch (e: Exception) {
 			k.echteId = "nicht lesbar"
 			schreiben("${k.name}: Kanal-ID nicht lesbar (${e.javaClass.simpleName})")
 		}
+	}
+
+	// Bittet den Karoo, den ANT-Funk für die App einzuschalten (karoo-ext RequestAnt)
+	private fun antAnfordern(app: Context) {
+		if (karoo != null) return
+		val dienst = KarooSystemService(app)
+		karoo = dienst
+		try {
+			dienst.connect { verbunden ->
+				if (verbunden && karoo === dienst) {
+					dienst.dispatch(RequestAnt(ANT_KENNUNG))
+					schreiben("ANT beim Karoo angefordert (RequestAnt)")
+				}
+			}
+		} catch (e: Exception) {
+			schreiben("FEHLER RequestAnt: ${e.javaClass.simpleName}")
+		}
+	}
+
+	// Startet den Laser-Weg; das Labor muss mit Lichtkanal laufen
+	fun laserStarten() {
+		if (!laeuft || !einstellung.modus.antLicht) {
+			schreiben("FEHLER Laser-Weg: erst das Labor mit Lichtkanal starten")
+			return
+		}
+		laser = true
+		laserVersuche = 0
+		laserNaechster = 0L
+		laserHaltenAb = 0L
+		schreiben("LASER Weg gestartet: Anmeldung als Hauptlicht 1, Kanalart geteilt (…6)")
+	}
+
+	fun laserLicht(an: Boolean) {
+		if (lichtIndex != 1) {
+			schreiben("FEHLER Laser-Licht: noch keine Lichtnummer 1")
+			return
+		}
+		val folge = (maxOf(letzteAntwort, 0) + 1) and 0xFF
+		senden("Licht", Laborvorlagen.laserSchalten(einstellung, folge, an, dauerStufe), true, 1, 0)
+	}
+
+	private fun laserTakt(k: Kanal, index: Int) {
+		val jetzt = System.currentTimeMillis()
+		if (index == 1) {
+			if (laserHaltenAb == 0L) {
+				laserHaltenAb = jetzt + 45_000
+				schreiben("LASER verbunden: Lichtnummer 1")
+			} else if (jetzt >= laserHaltenAb) {
+				laserHaltenAb = jetzt + 45_000
+				senden(k.name, Laborvorlagen.laserHalten, true, 1, 0)
+			}
+			return
+		}
+		laserHaltenAb = 0L
+		if (index != 0 || jetzt < laserNaechster) return
+		laserVersuche++
+		laserNaechster = jetzt + if (laserVersuche < 3) 2_000L else 30_000L
+		val sendeart = if (k.sendeart >= 0) k.sendeart else einstellung.sendeart
+		schreiben("LASER Anmeldung $laserVersuche")
+		senden(k.name, Laborvorlagen.laserAnmelden(einstellung, sendeart), true, 1, 0)
 	}
 
 	private fun lichtAuswerten(k: Kanal, d: ByteArray) {
@@ -305,6 +406,9 @@ object AntLabor {
 				lichtTyp = (d[2].toInt() shr 2) and 7
 				lichtModus = (d[6].toInt() and 0xFF) shr 2
 				letzterBefehl = d[4].toInt() and 0xFF
+				letzteAntwort = letzterBefehl
+				if (lichtModus in 1..5) dauerStufe = lichtModus
+				if (laser) laserTakt(k, index)
 				val jetzt = System.currentTimeMillis()
 				if (einstellung.autoAnmeldung && index == 0 && anmeldungen < 8 && jetzt - anmeldungZuletzt > 2_500) {
 					anmeldungZuletzt = jetzt
@@ -427,6 +531,7 @@ object AntLabor {
 			zeilen += "Lichtnummer ${if (lichtIndex < 0) "–" else lichtIndex} · Lichtmodus ${if (lichtModus < 0) "–" else lichtModus} · letzter Befehl/Controller ${if (letzterBefehl < 0) "–" else letzterBefehl} (wir 0x${"%02X".format(einstellung.controller)} = ${einstellung.controller})"
 			zeilen += seite7
 			if (einstellung.autoAnmeldung) zeilen += "Auto-Anmeldung $anmeldungen/8"
+			if (laser) zeilen += "Laser-Weg: ${if (lichtIndex == 1) "verbunden als Licht 1" else "Anmeldung $laserVersuche"} · Dauerlicht-Stufe $dauerStufe"
 		}
 		if (einstellung.modus.bleRadar) zeilen += VariaBle.bericht.lines().take(3).joinToString(" · ")
 		return zeilen.joinToString("\n")

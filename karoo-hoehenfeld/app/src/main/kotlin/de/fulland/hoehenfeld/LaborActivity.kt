@@ -1,7 +1,7 @@
 /*
  * Datei: LaborActivity.kt
- * Version: 1.0.0
- * Geändert: 22.12.2026 14:34
+ * Version: 1.1.0
+ * Geändert: 29.12.2026 16:20
  */
 package de.fulland.hoehenfeld
 
@@ -64,6 +64,11 @@ class LaborActivity : Activity() {
 		hinweis = text("Solange das Labor läuft, ist die normale Varia-Verbindung gesperrt. Zum Beenden „Stopp“ oder zurück.", 13f)
 		standText = text("", 13f, schrift = Typeface.MONOSPACE)
 		zeile(knopf("Start") { starten() }, knopf("Stopp") { AntLabor.anhalten() })
+
+		ueberschrift("Weg wie Laser Fields")
+		text("Erst „Start“ mit Modus „Nur ANT+-Licht“, dann hier anmelden. Das Varia muss im Karoo entfernt sein.", 13f)
+		zeile(knopf("Anmeldung wie Laser Fields") { AntLabor.laserStarten() })
+		zeile(knopf("Licht aus") { AntLabor.laserLicht(false) }, knopf("Licht an") { AntLabor.laserLicht(true) })
 
 		ueberschrift("Verbindung")
 		wahl({ "Modus: ${modus.text}" }) { modus = Labormodus.values()[(modus.ordinal + 1) % Labormodus.values().size] }
