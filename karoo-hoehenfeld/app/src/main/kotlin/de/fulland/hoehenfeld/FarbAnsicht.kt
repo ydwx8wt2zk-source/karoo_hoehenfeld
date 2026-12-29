@@ -1,7 +1,7 @@
 /*
  * Datei: FarbAnsicht.kt
  * Version: 1.13.0
- * Geändert: 29.12.2026 20:19
+ * Geändert: 29.12.2026 20:24
  */
 package de.fulland.hoehenfeld
 
@@ -184,8 +184,8 @@ object FarbAnsicht {
 				wort(this, Windkopf.windText(w), 16f, 184f, 31f, VOLL, maxBreite = rechts - 22f, lage = Paint.Align.LEFT)
 			}
 		}, Color.WHITE)
-		// Weicher Schatten unter dem Tempo, in halber Auflösung wirkt er von selbst unscharf
-		maske(R.id.f_kopf_schatten, with(Maler(maler.context, maler.nacht, faktor * 0.5f)) {
+		// Weicher Schatten unter dem Tempo, in geringer Auflösung wirkt er von selbst unscharf
+		maske(R.id.f_kopf_schatten, with(Maler(maler.context, maler.nacht, faktor * 0.35f)) {
 			maske(480f, 196f) {
 				val groesse = if (regen == null) 146f else 126f
 				val grundlinie = if (regen == null) 126f else 107f
@@ -457,11 +457,15 @@ object FarbAnsicht {
 				}
 			}
 		})
-		// Der kleine Wert unten, über dem Ziel läuft der orange Rahmen hier weiter
-		setImageViewBitmap(text, maler.bild(196f, 44f, grund) {
-			if (!weg) maler.zahl(this, zusatz, 98f, 36f, 42f, Farbstil.schrift(nacht), 180f, klein = 1f) else if (getrennt) maler.wort(this, SeitenAnsicht.GETRENNT, 98f, 31f, 30f, SeitenFarben.getrennt(nacht), maxBreite = 180f)
-			if (ueber) maler.rahmen(this, 196f, 44f, true)
-		})
+		// Der kleine Wert unten. Nur über dem Ziel als Farbbild, damit der orange Rahmen hier weiterläuft, sonst als sparsame Maske.
+		if (ueber) {
+			setImageViewBitmap(text, maler.bild(196f, 44f, grund) {
+				maler.zahl(this, zusatz, 98f, 36f, 42f, Farbstil.schrift(nacht), 180f, klein = 1f)
+				maler.rahmen(this, 196f, 44f, true)
+			})
+		} else {
+			maske(text, maler.maske(196f, 44f) { if (!weg) maler.zahl(this, zusatz, 98f, 36f, 42f, VOLL, 180f, klein = 1f) else if (getrennt) maler.wort(this, SeitenAnsicht.GETRENNT, 98f, 31f, 30f, VOLL, maxBreite = 180f) }, if (getrennt) SeitenFarben.getrennt(nacht) else Farbstil.schrift(nacht))
+		}
 	}
 
 	// Orange Rahmen um die Wattkachel, wenn die Leistung über der FTP liegt. Oben oder unten offen, je nach Teil.
