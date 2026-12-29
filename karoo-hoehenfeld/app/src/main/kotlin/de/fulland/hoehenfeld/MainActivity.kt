@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.40.0
- * Geändert: 29.12.2026 16:20
+ * Version: 1.41.0
+ * Geändert: 29.12.2026 17:08
  */
 package de.fulland.hoehenfeld
 
@@ -193,6 +193,7 @@ class MainActivity : Activity() {
 		Radarleiste.menueOffen = true
 		Helligkeit.anfordern(this, "menu")
 		Radarverkehr.anzeigen = Einstellungen.eigenesRadar(this)
+		VariaDirekt.starten(this, VariaDirekt.MENU)
 		sensoren.run()
 		zuhauseAnzeigen()
 		val erlaubt = Regensperre.erlaubt(this)
@@ -205,6 +206,7 @@ class MainActivity : Activity() {
 		uhr.removeCallbacks(sensoren)
 		Helligkeit.freigeben("menu")
 		Radarleiste.menueOffen = false
+		VariaDirekt.anhalten(VariaDirekt.MENU)
 		super.onPause()
 	}
 
@@ -478,14 +480,53 @@ class MainActivity : Activity() {
 
 	private fun variaAnzeigen() {
 		val bereich = findViewById<LinearLayout>(R.id.varia_bereich) ?: return
+		val stand = VariaDirekt.stand()
+		val jetzt = System.currentTimeMillis()
 		val teile = mutableListOf<Triple<String, Int, (() -> Unit)?>>()
-		// Das Varia ist im Karoo gekoppelt und der Karoo zeigt das Radar selbst. Die App blendet ihr Radar deshalb aus, bis man es hier einschaltet.
+		// Radaranzeige der App an/aus
 		val an = Einstellungen.eigenesRadar(this)
 		teile += Triple(getString(if (an) R.string.radar_eigen_an else R.string.radar_eigen_aus), if (an) R.color.menu_an else -1) {
 			Einstellungen.eigenesRadarSetzen(this, !an)
 			variaAnzeigen()
 		}
 		teile += Triple(getString(R.string.radar_eigen_hinweis), 0, null)
+		teile += Triple(getString(R.string.varia_test), 0, null)
+		when (stand.zustand) {
+			Variazustand.KEIN_ANT -> teile += Triple(getString(R.string.varia_kein_ant), R.color.hinweis_rot, null)
+			Variazustand.SUCHT -> {
+				val rest = (((stand.suchtBis ?: jetzt) - jetzt) / 1000).toInt().coerceAtLeast(0)
+				teile += Triple(getString(R.string.varia_sucht, rest), -1, null)
+				teile += Triple(getString(R.string.varia_suche_hinweis), 0, null)
+				if (stand.seiten > 0) {
+					val autos = stand.ziele.firstOrNull()?.let { getString(R.string.varia_autos, stand.ziele.size, it.meter.roundToInt(), it.kmh.roundToInt()) } ?: getString(R.string.varia_keine_autos)
+					teile += Triple(getString(R.string.varia_werte, autos, stand.seiten), R.color.menu_an, null)
+				}
+				if (stand.funde.isEmpty()) teile += Triple(getString(R.string.varia_keine), 0, null)
+				for (fund in stand.funde) {
+					val art = getString(if (fund.radar && fund.licht) R.string.varia_radar_licht else if (fund.radar) R.string.varia_nur_radar else R.string.varia_nur_licht)
+					val signal = getString(when {
+						fund.rssi == null -> R.string.varia_mittel
+						fund.rssi > -60 -> R.string.varia_stark
+						fund.rssi > -80 -> R.string.varia_mittel
+						else -> R.string.varia_schwach
+					})
+					teile += Triple(getString(R.string.varia_fund, fund.nummer, art, signal), -1) { VariaDirekt.verbinden(fund.nummer) }
+				}
+			}
+			Variazustand.VERBINDET -> stand.nummer?.let { teile += Triple(getString(R.string.varia_verbindet, it), -1, null) }
+			Variazustand.VERBUNDEN -> {
+				val dauer = ((jetzt - (stand.seit ?: jetzt)) / 1000).toInt()
+				teile += Triple(getString(R.string.varia_verbunden, stand.nummer ?: 0, Tourbild.dauer(dauer)), R.color.menu_an, null)
+				val autos = stand.ziele.firstOrNull()?.let { getString(R.string.varia_autos, stand.ziele.size, it.meter.roundToInt(), it.kmh.roundToInt()) } ?: getString(R.string.varia_keine_autos)
+				teile += Triple(getString(R.string.varia_werte, autos, stand.seiten), -1, null)
+				stand.akku?.let { teile += Triple(getString(R.string.varia_akku, listOf("neu", "gut", "ok", "schwach", "leer")[it - 1]), -1, null) }
+			}
+			Variazustand.AUS -> Unit
+		}
+		if (stand.zustand != Variazustand.SUCHT) teile += Triple(getString(R.string.varia_suchen), R.color.hinweis_trinken, VariaDirekt::suchen)
+		if (stand.nummer != null && stand.zustand != Variazustand.SUCHT) teile += Triple(getString(R.string.varia_vergessen), -1, VariaDirekt::vergessen)
+		if (stand.zustand != Variazustand.AUS) teile += Triple(stand.diagnose, 0, null)
+		if (jetzt - Radarverkehr.vomKaroo < 10_000) teile += Triple(getString(R.string.varia_karoo), R.color.hinweis_rot, null)
 		// Testzugang zum ANT+-Labor
 		teile += Triple(getString(R.string.labor_oeffnen), -1) { startActivity(android.content.Intent(this, LaborActivity::class.java)) }
 		val zeichen = teile.joinToString("|") { "${it.first}${it.second}${it.third != null}" }

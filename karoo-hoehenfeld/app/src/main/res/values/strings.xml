@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: strings.xml
-	Version: 1.51.0
-	Geändert: 29.12.2026 16:52
+	Version: 1.52.0
+	Geändert: 29.12.2026 17:08
 -->
 <resources>
 	<string name="app_name">KarooApp</string>
@@ -167,7 +167,7 @@
 	<string name="essen_energie">Essen nach Energie (Powermeter)</string>
 	<string name="kalorien">%1$d kcal</string>
 	<string name="varia_titel">Varia direkt</string>
-	<string name="varia_test">Die App verbindet sich selbst mit dem Varia, liest das Radar und schaltet das Rücklicht. Dafür das Varia im Karoo unter Apps → Sensoren ausschalten, sonst kommen hier keine Daten an.</string>
+	<string name="varia_test">Die App liest das Radar direkt vom Varia. Das Varia bleibt im Karoo als Sensor gekoppelt, im Karoo-Profil das Radar deaktivieren. Das Licht schaltet die App über den Karoo. Einmal „Varia suchen“ und das gefundene Varia antippen.</string>
 	<string name="varia_suchen">Varia suchen</string>
 	<string name="varia_sucht">Suche läuft … %1$d s</string>
 	<string name="varia_suche_hinweis">Varia einschalten und neben den Karoo halten. Tippen zum Verbinden.</string>
@@ -187,7 +187,7 @@
 	<string name="varia_autos">%1$d Autos, nächstes %2$d m, +%3$d km/h</string>
 	<string name="varia_akku">Akku %1$s</string>
 	<string name="varia_vergessen">Trennen und vergessen</string>
-	<string name="varia_karoo">Der Karoo nutzt das Radar noch selbst. Bitte unter Apps → Sensoren das Varia ausschalten, sonst bekommt die App keine Daten.</string>
+	<string name="varia_karoo">Der Karoo nutzt das Radar noch selbst. Bitte im Karoo-Profil das Radar deaktivieren, sonst bekommt die App keine Daten.</string>
 	<string name="abbiegen_ab_titel">Abbiegehinweis ab</string>
 	<string name="abbiegen_ab_minus">Später zeigen</string>
 	<string name="abbiegen_ab_plus">Früher zeigen</string>
@@ -266,5 +266,5 @@
 	<string name="labor_oeffnen">ANT+-Labor (Diagnose) öffnen</string>
 	<string name="radar_eigen_an">Radaranzeige und Töne der App: An</string>
 	<string name="radar_eigen_aus">Radaranzeige und Töne der App: Aus</string>
-	<string name="radar_eigen_hinweis">Das Varia bleibt im Karoo als Sensor gekoppelt. Damit der Karoo seine eigene Radarleiste und Töne nicht zusätzlich zeigt, im Karoo-Profil das Radar deaktivieren. Das Rücklicht schaltet die App über den Karoo.</string>
+	<string name="radar_eigen_hinweis">Radarleiste mit Straße, Radarfeld und Radartöne der App.</string>
 </resources>
