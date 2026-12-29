@@ -1,7 +1,7 @@
 /*
  * Datei: Varia.kt
- * Version: 1.10.0
- * Geändert: 29.12.2026 17:31
+ * Version: 1.11.0
+ * Geändert: 29.12.2026 18:10
  */
 package de.fulland.hoehenfeld
 
@@ -328,6 +328,19 @@ object VariaDirekt {
 
 	@Volatile
 	private var gestartet = 0L
+
+	// Akku aus Seite 82 (1 neu … 5 kritisch) als Stufe der Anzeige, nur solange das Radar direkt Daten liefert
+	fun akkustufe(jetzt: Long): Akkustufe? {
+		if (!radarAktiv(jetzt)) return null
+		return when (akku) {
+			1 -> Akkustufe.VOLL
+			2 -> Akkustufe.GUT
+			3 -> Akkustufe.OK
+			4 -> Akkustufe.TIEF
+			5 -> Akkustufe.LEER
+			else -> null
+		}
+	}
 
 	// Kommen die Radardaten gerade direkt vom Varia?
 	fun radarAktiv(jetzt: Long): Boolean = jetzt - letzte < 5_000

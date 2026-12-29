@@ -1,7 +1,7 @@
 /*
  * Datei: Verbindungen.kt
- * Version: 1.1.0
- * Geändert: 19.12.2026 13:25
+ * Version: 1.2.0
+ * Geändert: 29.12.2026 18:10
  */
 package de.fulland.hoehenfeld
 
@@ -47,10 +47,11 @@ object Verbindungen {
 
 	fun fahrt(zustand: RideState) = waechter.fahrt(laeuft = zustand is RideState.Recording, ende = zustand is RideState.Idle, jetzt = System.currentTimeMillis())
 
-	fun getrennt(jetzt: Long): Set<Bereich> = waechter.getrennt(jetzt)
+	// Liest die App das Radar direkt vom Varia, gilt es als verbunden, auch wenn der Karoo es nicht nutzt
+	fun getrennt(jetzt: Long): Set<Bereich> = waechter.getrennt(jetzt).let { if (VariaDirekt.radarAktiv(jetzt)) it - Bereich.RADAR_LICHT else it }
 
 	// Bereiche, die in dieser Fahrt noch gar nicht gesendet haben
-	fun aus(jetzt: Long): Set<Bereich> = TYPEN.keys.filter { waechter.aus(it, jetzt) }.toSet()
+	fun aus(jetzt: Long): Set<Bereich> = TYPEN.keys.filter { waechter.aus(it, jetzt) && !(it == Bereich.RADAR_LICHT && VariaDirekt.radarAktiv(jetzt)) }.toSet()
 
 	// Für die Fehlersuche in der App: was der Karoo zuletzt gemeldet hat
 	fun bericht(jetzt: Long): String = TYPEN.keys.joinToString("\n") { bereich ->
@@ -114,6 +115,7 @@ class Verbindungswaechter {
 
 	@Synchronized
 	fun getrennt(jetzt: Long): Set<Bereich> = staende.filter { (bereich, stand) ->
+		if (bereich == Bereich.RADAR_LICHT && VariaDirekt.radarAktiv(jetzt)) return@filter false
 		val seit = wegSeit(bereich, jetzt)
 		stand.jeVerbunden && seit != null && jetzt - seit >= geduld(bereich)
 	}.keys.toSet()

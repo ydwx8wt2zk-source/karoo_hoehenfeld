@@ -1,7 +1,7 @@
 /*
  * Datei: KomplettseiteDataType.kt
- * Version: 1.21.0
- * Geändert: 21.12.2026 09:14
+ * Version: 1.22.0
+ * Geändert: 29.12.2026 18:10
  */
 package de.fulland.hoehenfeld
 
@@ -70,7 +70,7 @@ class KomplettseiteDataType(
 					val jetzt = System.currentTimeMillis()
 					speicher.werte.copy(
 						axsTeile = AkkuTeile.mitSchaltwerk(AkkuTeile.axs(speicher.geraete, jetzt), speicher.schaltwerk),
-						radarAkku = AkkuTeile.radar(speicher.geraete, jetzt),
+						radarAkku = VariaDirekt.akkustufe(jetzt) ?: AkkuTeile.radar(speicher.geraete, jetzt),
 						aus = Verbindungen.aus(jetzt),
 						lichtAn = licht?.an,
 						pulsZonen = Trainingszonen.puls(context, speicher.werte.pulsZonen),
