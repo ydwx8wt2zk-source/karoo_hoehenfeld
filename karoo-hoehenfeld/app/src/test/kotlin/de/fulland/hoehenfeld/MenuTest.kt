@@ -1,7 +1,7 @@
 /*
  * Datei: MenuTest.kt
- * Version: 1.10.0
- * Geändert: 29.12.2026 15:45
+ * Version: 1.11.0
+ * Geändert: 29.12.2026 16:52
  */
 package de.fulland.hoehenfeld
 
@@ -161,8 +161,8 @@ class MenuTest {
 		val auto = Verkehr(listOf(Auto(46, 14), Auto(104, 61, true)))
 		for ((nummer, verkehr) in listOf(auto, Verkehr(listOf(Auto(118, 22))), Verkehr(vorbei = true)).withIndex()) {
 			val ansicht = Radaransicht(context).apply { this.verkehr = verkehr }
-			ansicht.layout(0, 0, 480, 58)
-			val bild = Bitmap.createBitmap(480, 58, Bitmap.Config.ARGB_8888)
+			ansicht.layout(0, 0, 480, 94)
+			val bild = Bitmap.createBitmap(480, 94, Bitmap.Config.ARGB_8888)
 			ansicht.draw(Canvas(bild))
 			File("build/vorschau").mkdirs()
 			File("build/vorschau/f${nummer + 2}.png").outputStream().use { bild.compress(Bitmap.CompressFormat.PNG, 100, it) }

@@ -1,7 +1,7 @@
 /*
  * Datei: Radarverkehr.kt
- * Version: 1.5.0
- * Geändert: 29.12.2026 15:45
+ * Version: 1.6.0
+ * Geändert: 29.12.2026 16:52
  */
 package de.fulland.hoehenfeld
 
@@ -202,17 +202,13 @@ object Radarverkehr {
 	// Werte, die die App selbst vom Varia empfängt
 	fun direkt(stufe: Int, entfernungen: List<Double>, jetzt: Long) = rechner.melden(true, stufe, entfernungen, jetzt)
 
-	// Ohne Werteleiste liefert die Anzeige nichts, gezählt wird trotzdem
+	// Ohne eigene Radaranzeige liefern Anzeige und Ton nichts, gezählt wird trotzdem
 	@Volatile
 	var anzeigen = false
 
 	fun stand(jetzt: Long, grenze: Int): Verkehr = if (anzeigen) rechner.stand(jetzt, grenze) else Verkehr()
 
-	// Der Karoo warnt selbst mit Ton, die App bleibt stumm
-	@Volatile
-	var toene = false
-
-	fun signal(jetzt: Long, grenze: Int): Radarsignal? = if (toene) rechner.signal(jetzt, grenze) else null
+	fun signal(jetzt: Long, grenze: Int): Radarsignal? = if (anzeigen) rechner.signal(jetzt, grenze) else null
 
 	fun zaehlung(): Radarzaehlung = rechner.zaehlung()
 }

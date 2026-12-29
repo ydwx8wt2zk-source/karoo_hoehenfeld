@@ -1,6 +1,6 @@
 # Datei: build.yml
-# Version: 1.67.0
-# Geändert: 29.12.2026 16:20
+# Version: 1.68.0
+# Geändert: 29.12.2026 16:52
 name: APK bauen
 
 on:
@@ -66,4 +66,4 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           cp app/build/outputs/apk/release/app-release.apk KarooApp.apk
-          gh release create "v1.68.${{ github.run_number }}" KarooApp.apk --target "${{ github.sha }}" --title "KarooApp 1.68.${{ github.run_number }}" --notes "Automatisch gebaut" --latest
+          gh release create "v1.69.${{ github.run_number }}" KarooApp.apk --target "${{ github.sha }}" --title "KarooApp 1.69.${{ github.run_number }}" --notes "Automatisch gebaut" --latest

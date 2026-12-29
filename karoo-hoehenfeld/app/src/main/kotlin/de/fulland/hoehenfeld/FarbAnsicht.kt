@@ -1,7 +1,7 @@
 /*
  * Datei: FarbAnsicht.kt
- * Version: 1.10.0
- * Geändert: 29.12.2026 16:10
+ * Version: 1.11.0
+ * Geändert: 29.12.2026 16:52
  */
 package de.fulland.hoehenfeld
 
@@ -471,20 +471,9 @@ object FarbAnsicht {
 		val auto = verkehr.wichtigstes
 		val farbe = Radarbild.farbe(verkehr)
 		setInt(R.id.f_strasse_text, "setBackgroundColor", farbe)
-		// Nur die Werte, die Straße zeigt der Karoo links selbst
-		setViewVisibility(R.id.f_strasse_bild, View.GONE)
-		maske(R.id.f_strasse_text, maler.maske(480f, 94f) {
-			// Links liegt die Radarleiste des Karoo darüber: Inhalt rechts daneben, etwas kleiner
-			val rest = (480f - Radarbild.KAROO_PUNKTE) / 480f
-			translate(Radarbild.KAROO_PUNKTE, 47f * (1f - rest))
-			scale(rest, rest)
-			if (auto == null) {
-				Radarbild.vorbei(maler, this, VOLL, 47f)
-			} else {
-				translate(0f, 18f)
-				Radarbild.werte(maler, this, auto, verkehr.autos.size, VOLL)
-			}
-		}, Farbstil.auf(farbe))
+		setViewVisibility(R.id.f_strasse_bild, if (auto == null) View.GONE else View.VISIBLE)
+		maske(R.id.f_strasse_text, if (auto == null) maler.maske(480f, 94f) { Radarbild.vorbei(maler, this, VOLL) } else maler.maske(480f, 58f) { Radarbild.werte(maler, this, auto, VOLL) }, Farbstil.auf(farbe))
+		if (auto != null) setImageViewBitmap(R.id.f_strasse_bild, maler.bild(480f, 36f, Color.BLACK) { Radarbild.strasse(maler, this, verkehr.autos) })
 	}
 
 	private fun RemoteViews.leiste(maler: Maler, w: SeitenWerte, instrumente: Instrumente, faktor: Float) {

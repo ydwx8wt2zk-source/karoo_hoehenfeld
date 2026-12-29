@@ -1,7 +1,7 @@
 /*
  * Datei: Einstellungen.kt
- * Version: 1.24.0
- * Geändert: 29.12.2026 15:45
+ * Version: 1.25.0
+ * Geändert: 29.12.2026 16:52
  */
 package de.fulland.hoehenfeld
 
@@ -53,7 +53,7 @@ object Einstellungen {
 	private val ERINNERUNGEN = listOf(2, 3, 5, 10, 15, 0)
 	private const val ERINNERUNGSTON = "erinnerung_ton"
 	private const val RADAR_UEBERALL = "radar_ueberall"
-	private const val EIGENES_RADAR = "radar_werteleiste"
+	private const val EIGENES_RADAR = "radar_app"
 	private const val MAX_PULS = "max_puls"
 	private val PULSBEREICH = 100..230
 	private const val FTP = "ftp"
@@ -245,7 +245,7 @@ object Einstellungen {
 		speicher(context).edit().putBoolean(ERINNERUNGSTON, an).apply()
 	}
 
-	// Farbige Werteleiste unten zum nächsten Auto. Die Straße und den Ton übernimmt der Karoo selbst.
+	// Radarleiste, Radarfeld und Radartöne der App. Die Radarleiste des Karoo schaltet man im Karoo-Profil ab.
 	fun eigenesRadar(context: Context): Boolean = speicher(context).getBoolean(EIGENES_RADAR, true)
 
 	fun eigenesRadarSetzen(context: Context, an: Boolean) {
