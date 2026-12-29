@@ -1,7 +1,7 @@
 /*
  * Datei: Radarleiste.kt
- * Version: 1.5.0
- * Geändert: 29.12.2026 16:52
+ * Version: 1.6.0
+ * Geändert: 29.12.2026 17:15
  */
 package de.fulland.hoehenfeld
 
@@ -74,14 +74,6 @@ class Radaransicht(context: Context) : View(context) {
 		val farbe = Radarbild.farbe(verkehr)
 		canvas.save()
 		canvas.scale(width / Radarbild.BREITE, height / Radarbild.HOEHE)
-		// Das direkt verbundene Varia meldet sich nicht: grau, ohne Ton
-		if (verkehr.weg && auto == null) {
-			maler.kasten(canvas, 0f, 0f, Radarbild.BREITE, Radarbild.HOEHE, Color.rgb(0x5A, 0x60, 0x68))
-			maler.symbol(canvas, R.drawable.ic_radar_2, 44f, 47f, 44f, Color.WHITE)
-			maler.wort(canvas, "Radar weg · verbindet neu", 80f, 58f, 32f, Color.WHITE, maxBreite = 390f, lage = Paint.Align.LEFT)
-			canvas.restore()
-			return
-		}
 		maler.kasten(canvas, 0f, 0f, Radarbild.BREITE, Radarbild.HOEHE, farbe)
 		if (auto == null) {
 			Radarbild.vorbei(maler, canvas, Farbstil.auf(farbe))
@@ -120,7 +112,7 @@ object Radarleiste {
 	}
 
 	fun sichtbar(context: Context, verkehr: Verkehr): Boolean =
-		(verkehr.autos.isNotEmpty() || verkehr.vorbei || verkehr.weg) && !menueOffen && Einstellungen.radarUeberall(context) && Regensperre.erlaubt(context)
+		(verkehr.autos.isNotEmpty() || verkehr.vorbei) && !menueOffen && Einstellungen.radarUeberall(context) && Regensperre.erlaubt(context)
 
 	private fun starten(context: Context) {
 		if (takt != null) return
@@ -128,8 +120,7 @@ object Radarleiste {
 			override fun run() {
 				val jetzt = System.currentTimeMillis()
 				Radarton.takt(context, jetzt)
-				val gemeldet = Radarverkehr.stand(jetzt, Einstellungen.radarGrenze(context))
-				val verkehr = if (gemeldet.autos.isEmpty() && VariaDirekt.weg(jetzt)) gemeldet.copy(weg = true) else gemeldet
+				val verkehr = Radarverkehr.stand(jetzt, Einstellungen.radarGrenze(context))
 				if (sichtbar(context, verkehr)) zeigen(context, verkehr) else entfernen()
 				uhr.postDelayed(this, TAKT_MS)
 			}

@@ -1,7 +1,7 @@
 /*
  * Datei: Licht.kt
- * Version: 1.8.0
- * Geändert: 21.12.2026 22:27
+ * Version: 1.9.0
+ * Geändert: 29.12.2026 17:15
  */
 package de.fulland.hoehenfeld
 
@@ -27,9 +27,6 @@ import java.util.concurrent.Executors
 import java.util.concurrent.ScheduledExecutorService
 import java.util.concurrent.ScheduledFuture
 import java.util.concurrent.TimeUnit
-
-// Leuchtart, wenn die App das Varia direkt schaltet: die zuletzt am Licht gewählte
-const val DIREKT_AN = "DIREKT"
 
 enum class Lichtlage {
 	FEHLT,
@@ -164,8 +161,7 @@ object Licht {
 			if (!faehrt || stufe != Lichtstufe.AUTO) return
 			Helligkeit.takt(jetzt)
 			bereithalten(jetzt)
-			val direkt = VariaDirekt.lichtBereit(jetzt)
-			val stand = (if (direkt) lesen(jetzt) else dienst?.staende?.values?.firstOrNull()) ?: return
+			val stand = dienst?.staende?.values?.firstOrNull() ?: return
 			// Von Sonnenuntergang bis Sonnenaufgang bleibt das Licht an, ebenso solange der Standort fehlt
 			val nacht = ort?.let { Sonnenuntergang.istDunkel(jetzt, it.first, it.second) } ?: true
 			// Tagsüber schaltet auch der Helligkeitssensor, zum Beispiel im Tunnel oder Wald
@@ -175,8 +171,7 @@ object Licht {
 			val an = automatik.sollAn(jetzt, dunkel)
 			if (stand.an == an || jetzt - geschaltet in 0..WIEDERHOLEN_MS) return
 			geschaltet = jetzt
-			val modus = if (an) stand.leuchten ?: return else Lichtstand.AUS
-			if (direkt) VariaDirekt.licht(an) else dienst?.schalten(modus)
+			dienst?.schalten(if (an) stand.leuchten ?: return else Lichtstand.AUS)
 		} catch (e: RuntimeException) {
 			Timber.w("Licht: ${e.message}")
 		}
@@ -230,8 +225,6 @@ object Licht {
 	fun stand(jetzt: Long): Lichtstand = lesen(jetzt).copy(stufe = stufe, grund = grund.takeIf { faehrt && stufe == Lichtstufe.AUTO })
 
 	private fun lesen(jetzt: Long): Lichtstand {
-		// Ist das Varia direkt verbunden, steuert die App das Licht selbst
-		if (VariaDirekt.lichtBereit(jetzt)) return Lichtstand(Lichtlage.DA, if (VariaDirekt.lichtAn) DIREKT_AN else Lichtstand.AUS, listOf(DIREKT_AN))
 		val lichter = geraete
 		val gemeldet = dienst?.staende?.values?.firstOrNull()
 		return when {
@@ -248,10 +241,6 @@ object Licht {
 	// Ob es geklappt hat, zeigen die Taste und die Glühbirne, sobald das Licht den neuen Stand meldet
 	@Synchronized
 	private fun schalten(modus: String) {
-		if (VariaDirekt.lichtBereit()) {
-			VariaDirekt.licht(modus != Lichtstand.AUS)
-			return
-		}
 		arbeiter?.execute { dienst?.schalten(modus) }
 	}
 

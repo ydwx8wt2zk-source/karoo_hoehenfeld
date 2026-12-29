@@ -1,7 +1,7 @@
 /*
  * Datei: Radarverkehr.kt
- * Version: 1.6.0
- * Geändert: 29.12.2026 16:52
+ * Version: 1.7.0
+ * Geändert: 29.12.2026 17:15
  */
 package de.fulland.hoehenfeld
 
@@ -20,7 +20,7 @@ data class Auto(val meter: Int, val kmh: Int? = null, val schnell: Boolean = fal
 }
 
 // autos sind nach Entfernung geordnet, das nächste zuerst
-data class Verkehr(val autos: List<Auto> = emptyList(), val vorbei: Boolean = false, val weg: Boolean = false) {
+data class Verkehr(val autos: List<Auto> = emptyList(), val vorbei: Boolean = false) {
 	// Ein schnelles Auto geht vor, auch wenn davor noch ein langsames fährt
 	val wichtigstes: Auto?
 		get() = autos.firstOrNull { it.schnell } ?: autos.firstOrNull()
@@ -180,9 +180,6 @@ object Radarverkehr {
 		karoo = karooSystem
 		abo = karooSystem.addConsumer(OnStreamState.StartStreaming(DataType.Type.RADAR)) { event: OnStreamState ->
 			val werte = (event.state as? StreamState.Streaming)?.dataPoint?.values
-			if (werte != null) vomKaroo = System.currentTimeMillis()
-			// Kommt das Radar direkt vom Varia, zählt nur das
-			if (VariaDirekt.radarAktiv(System.currentTimeMillis())) return@addConsumer
 			rechner.melden(werte != null, werte?.get(DataType.Field.RADAR_THREAT_LEVEL)?.toInt() ?: 0, ZIELE.mapNotNull { werte?.get(it) }, System.currentTimeMillis())
 		}
 	}
@@ -194,21 +191,9 @@ object Radarverkehr {
 		karoo = null
 	}
 
-	// Wann der Karoo zuletzt Radardaten geliefert hat, also selbst noch mit dem Radar verbunden ist
-	@Volatile
-	var vomKaroo = 0L
-		private set
+	fun stand(jetzt: Long, grenze: Int): Verkehr = rechner.stand(jetzt, grenze)
 
-	// Werte, die die App selbst vom Varia empfängt
-	fun direkt(stufe: Int, entfernungen: List<Double>, jetzt: Long) = rechner.melden(true, stufe, entfernungen, jetzt)
-
-	// Ohne eigene Radaranzeige liefern Anzeige und Ton nichts, gezählt wird trotzdem
-	@Volatile
-	var anzeigen = false
-
-	fun stand(jetzt: Long, grenze: Int): Verkehr = if (anzeigen) rechner.stand(jetzt, grenze) else Verkehr()
-
-	fun signal(jetzt: Long, grenze: Int): Radarsignal? = if (anzeigen) rechner.signal(jetzt, grenze) else null
+	fun signal(jetzt: Long, grenze: Int): Radarsignal? = rechner.signal(jetzt, grenze)
 
 	fun zaehlung(): Radarzaehlung = rechner.zaehlung()
 }

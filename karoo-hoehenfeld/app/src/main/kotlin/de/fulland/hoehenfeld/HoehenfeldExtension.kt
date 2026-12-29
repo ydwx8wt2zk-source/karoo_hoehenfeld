@@ -1,13 +1,11 @@
 /*
  * Datei: HoehenfeldExtension.kt
  * Version: 1.67.0
- * Geändert: 29.12.2026 17:08
+ * Geändert: 29.12.2026 17:15
  */
 package de.fulland.hoehenfeld
 
 import io.hammerhead.karooext.KarooSystemService
-import io.hammerhead.karooext.models.ReleaseAnt
-import io.hammerhead.karooext.models.RequestAnt
 import io.hammerhead.karooext.extension.DataTypeImpl
 import io.hammerhead.karooext.extension.KarooExtension
 import io.hammerhead.karooext.internal.Emitter
@@ -19,7 +17,7 @@ import io.hammerhead.karooext.models.PlayBeepPattern
 import io.hammerhead.karooext.models.RideState
 import io.hammerhead.karooext.models.StreamState
 
-class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.70.0") {
+class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.71.0") {
 	private val karooSystem by lazy { KarooSystemService(this) }
 
 	private val akkuwarnung by lazy { Akkuwarnung(karooSystem) }
@@ -45,18 +43,13 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.70.0") {
 
 	override fun onCreate() {
 		super.onCreate()
-		// Das Varia bleibt im Karoo gekoppelt, das Radar ist dort im Profil aus. Die App liest es direkt und bittet den Karoo dafür um den ANT-Funk.
-		karooSystem.connect { verbunden ->
-			if (verbunden && Einstellungen.varia(this) != null) karooSystem.dispatch(RequestAnt(ANT_KENNUNG))
-		}
+		karooSystem.connect()
 		Hinweisfenster.starten(this, karooSystem)
 		Gruppe.starten(this, karooSystem)
 		Licht.starten(this, karooSystem)
 		Geist.starten(this, karooSystem)
 		Kraftreserve.starten(this, karooSystem)
 		Radarverkehr.starten(karooSystem)
-		Radarverkehr.anzeigen = Einstellungen.eigenesRadar(this)
-		VariaDirekt.starten(this, VariaDirekt.DIENST)
 		Radarton.starten(karooSystem)
 		Fahrtverlauf.starten(this, karooSystem)
 		Abbiegen.starten(karooSystem) {
@@ -111,11 +104,6 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.70.0") {
 	}
 
 	override fun onDestroy() {
-		VariaDirekt.anhalten(VariaDirekt.DIENST)
-		try {
-			karooSystem.dispatch(ReleaseAnt(ANT_KENNUNG))
-		} catch (e: Exception) {
-		}
 		akkuwarnung.beenden()
 		bergwarnung.beenden()
 		vorausschau.beenden()
@@ -159,8 +147,6 @@ class HoehenfeldExtension : KarooExtension("hoehenfeld", "1.70.0") {
 	}
 
 	private companion object {
-		const val ANT_KENNUNG = "karooapp-varia"
-
 		// Drei kurze, tiefere Töne
 		val ABBIEGETON = PlayBeepPattern(
 			listOf(

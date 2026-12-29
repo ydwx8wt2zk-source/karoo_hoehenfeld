@@ -1,7 +1,7 @@
 /*
  * Datei: Einstellungen.kt
- * Version: 1.25.0
- * Geändert: 29.12.2026 16:52
+ * Version: 1.26.0
+ * Geändert: 29.12.2026 17:15
  */
 package de.fulland.hoehenfeld
 
@@ -53,7 +53,6 @@ object Einstellungen {
 	private val ERINNERUNGEN = listOf(2, 3, 5, 10, 15, 0)
 	private const val ERINNERUNGSTON = "erinnerung_ton"
 	private const val RADAR_UEBERALL = "radar_ueberall"
-	private const val EIGENES_RADAR = "radar_app"
 	private const val MAX_PULS = "max_puls"
 	private val PULSBEREICH = 100..230
 	private const val FTP = "ftp"
@@ -245,14 +244,6 @@ object Einstellungen {
 		speicher(context).edit().putBoolean(ERINNERUNGSTON, an).apply()
 	}
 
-	// Radarleiste, Radarfeld und Radartöne der App. Die Radarleiste des Karoo schaltet man im Karoo-Profil ab.
-	fun eigenesRadar(context: Context): Boolean = speicher(context).getBoolean(EIGENES_RADAR, true)
-
-	fun eigenesRadarSetzen(context: Context, an: Boolean) {
-		speicher(context).edit().putBoolean(EIGENES_RADAR, an).apply()
-		Radarverkehr.anzeigen = an
-	}
-
 	fun radarUeberall(context: Context): Boolean = speicher(context).getBoolean(RADAR_UEBERALL, true)
 
 	fun radarUeberallSetzen(context: Context, an: Boolean) {
@@ -332,13 +323,6 @@ object Einstellungen {
 	fun wPrime(context: Context): Int = speicher(context).getInt(W_PRIME, 20).takeIf { it in W_PRIME_STUFEN } ?: 20
 
 	fun wPrimeAendern(context: Context, schritt: Int) = stufe(context, W_PRIME, W_PRIME_STUFEN, wPrime(context), schritt)
-
-	// Nummer des direkt verbundenen Varia, leer ohne
-	fun varia(context: Context): Int? = speicher(context).getInt("varia_nummer", 0).takeIf { it > 0 }
-
-	fun variaSetzen(context: Context, nummer: Int?) {
-		speicher(context).edit().putInt("varia_nummer", nummer ?: 0).apply()
-	}
 
 	fun lichtsensor(context: Context): Boolean = speicher(context).getBoolean(LICHTSENSOR, true)
 
