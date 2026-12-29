@@ -1,7 +1,7 @@
 /*
  * Datei: FarbAnsicht.kt
  * Version: 1.13.0
- * Geändert: 29.12.2026 20:14
+ * Geändert: 29.12.2026 20:19
  */
 package de.fulland.hoehenfeld
 
@@ -73,7 +73,7 @@ object FarbAnsicht {
 			kadenz(maler, w, instrumente.neben[Messfeld.KADENZ] ?: Nebenwert.SCHNITT)
 			setViewVisibility(R.id.f_berg, if (anstieg == null) View.GONE else View.VISIBLE)
 			setViewVisibility(R.id.f_gelaende, if (anstieg == null) View.VISIBLE else View.GONE)
-			if (anstieg != null) berg(maler, w, anstieg, faktor) else gelaende(maler, w, instrumente.hoehenbild)
+			if (anstieg != null) berg(maler, w, anstieg, faktor) else gelaende(maler, w, instrumente.hoehenbild, faktor)
 			status(maler, w, instrumente, faktor)
 			menue(context, instrumente, nacht, faktor, lichtKlicks)
 
@@ -518,16 +518,11 @@ object FarbAnsicht {
 		}, Farbstil.schrift(maler.nacht))
 	}
 
-	private fun RemoteViews.gelaende(maler: Maler, w: SeitenWerte, hoehenbild: Hoehenbild?) {
+	private fun RemoteViews.gelaende(maler: Maler, w: SeitenWerte, hoehenbild: Hoehenbild?, faktor: Float) {
 		val nacht = maler.nacht
-		setImageViewBitmap(R.id.f_gelaende_text, with(maler) {
+		// Hintergrund mit dem Steigungsbalken in geringer Auflösung, die Flächen brauchen keine Schärfe
+		setImageViewBitmap(R.id.f_gelaende_grund, Maler(maler.context, nacht, faktor * 0.25f).run {
 			bild(480f, 100f, Farbstil.grund(nacht)) {
-				val felder = listOf(
-					R.drawable.ic_mountain to Format.ganz(w.hoehe),
-					R.drawable.ic_percentage to Format.dezimal(w.steigung?.takeIf { it.isFinite() }),
-					R.drawable.ic_stairs_up to Format.dezimal(w.climbIndex),
-					R.drawable.ic_trending_up to Format.ganz(w.anstieg),
-				)
 				// Die Steigung füllt ihre Kachel von unten als schräge Fläche, voll bei 15 Prozent
 				val steigung = w.steigung?.takeIf { it.isFinite() && it >= 2 }
 				SeitenFarben.steigung(steigung)?.let { farbe ->
@@ -545,14 +540,24 @@ object FarbAnsicht {
 						paint,
 					)
 				}
-				kasten(this, 0f, 0f, 480f, 2f, Farbstil.linie(nacht))
-				felder.forEachIndexed { index, (symbol, text) ->
-					if (index > 0) kasten(this, index * 120f - 1f, 2f, 2f, 98f, Farbstil.linie(nacht))
-					symbol(this, symbol, index * 120f + 20f, 20f, 25f, Farbstil.schrift(nacht))
-					zahl(this, text, index * 120f + 60f, 96f, 78f, Farbstil.schrift(nacht), 114f, klein = 0.6f)
-				}
 			}
 		})
+		maske(R.id.f_gelaende_text, with(maler) {
+			maske(480f, 100f) {
+				val felder = listOf(
+					R.drawable.ic_mountain to Format.ganz(w.hoehe),
+					R.drawable.ic_percentage to Format.dezimal(w.steigung?.takeIf { it.isFinite() }),
+					R.drawable.ic_stairs_up to Format.dezimal(w.climbIndex),
+					R.drawable.ic_trending_up to Format.ganz(w.anstieg),
+				)
+				kasten(this, 0f, 0f, 480f, 2f, LINIE)
+				felder.forEachIndexed { index, (symbol, text) ->
+					if (index > 0) kasten(this, index * 120f - 1f, 2f, 2f, 98f, LINIE)
+					symbol(this, symbol, index * 120f + 20f, 20f, 25f, NEBEN)
+					zahl(this, text, index * 120f + 60f, 96f, 78f, VOLL, 114f, klein = 0.6f)
+				}
+			}
+		}, Farbstil.schrift(nacht))
 		setImageViewBitmap(R.id.f_gelaende_bild, with(maler) {
 			val profil = bild(480f, 36f, Farbstil.grund(nacht)) {
 				val hoehen = hoehenbild?.hoehen.orEmpty()

@@ -2,7 +2,7 @@
 <!--
 	Datei: field_farbe.xml
 	Version: 1.8.0
-	Geändert: 29.12.2026 20:14
+	Geändert: 29.12.2026 20:19
 -->
 <FrameLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -249,13 +249,25 @@
 			android:layout_weight="136"
 			android:orientation="vertical">
 
-			<ImageView
-				android:id="@+id/f_gelaende_text"
+			<FrameLayout
 				android:layout_width="match_parent"
 				android:layout_height="0dp"
-				android:layout_weight="100"
-				android:importantForAccessibility="no"
-				android:scaleType="fitXY" />
+				android:layout_weight="100">
+
+				<ImageView
+					android:id="@+id/f_gelaende_grund"
+					android:layout_width="match_parent"
+					android:layout_height="match_parent"
+					android:importantForAccessibility="no"
+					android:scaleType="fitXY" />
+
+				<ImageView
+					android:id="@+id/f_gelaende_text"
+					android:layout_width="match_parent"
+					android:layout_height="match_parent"
+					android:importantForAccessibility="no"
+					android:scaleType="fitXY" />
+			</FrameLayout>
 
 			<ImageView
 				android:id="@+id/f_gelaende_bild"
