@@ -1,7 +1,7 @@
 /*
  * Datei: FarbAnsicht.kt
  * Version: 1.13.0
- * Geändert: 29.12.2026 20:24
+ * Geändert: 29.12.2026 20:28
  */
 package de.fulland.hoehenfeld
 
@@ -185,7 +185,7 @@ object FarbAnsicht {
 			}
 		}, Color.WHITE)
 		// Weicher Schatten unter dem Tempo, in geringer Auflösung wirkt er von selbst unscharf
-		maske(R.id.f_kopf_schatten, with(Maler(maler.context, maler.nacht, faktor * 0.35f)) {
+		maske(R.id.f_kopf_schatten, with(Maler(maler.context, maler.nacht, faktor * 0.3f)) {
 			maske(480f, 196f) {
 				val groesse = if (regen == null) 146f else 126f
 				val grundlinie = if (regen == null) 126f else 107f
@@ -525,10 +525,12 @@ object FarbAnsicht {
 	private fun RemoteViews.gelaende(maler: Maler, w: SeitenWerte, hoehenbild: Hoehenbild?, faktor: Float) {
 		val nacht = maler.nacht
 		// Hintergrund mit dem Steigungsbalken in geringer Auflösung, die Flächen brauchen keine Schärfe
+		val steigung = w.steigung?.takeIf { it.isFinite() && it >= 2 }
 		setImageViewBitmap(R.id.f_gelaende_grund, Maler(maler.context, nacht, faktor * 0.25f).run {
+			// Ohne Balken genügt ein winziges Bild in der Grundfarbe
+			if (SeitenFarben.steigung(steigung) == null) return@run bild(48f, 10f, Farbstil.grund(nacht)) {}
 			bild(480f, 100f, Farbstil.grund(nacht)) {
 				// Die Steigung füllt ihre Kachel von unten als schräge Fläche, voll bei 15 Prozent
-				val steigung = w.steigung?.takeIf { it.isFinite() && it >= 2 }
 				SeitenFarben.steigung(steigung)?.let { farbe ->
 					val hoch = 98f * (steigung!! / 15.0).coerceIn(0.15, 1.0).toFloat()
 					paint.style = Paint.Style.FILL
