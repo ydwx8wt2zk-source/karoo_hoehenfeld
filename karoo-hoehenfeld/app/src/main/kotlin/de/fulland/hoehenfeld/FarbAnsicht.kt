@@ -1,7 +1,7 @@
 /*
  * Datei: FarbAnsicht.kt
  * Version: 1.13.0
- * Geändert: 29.12.2026 19:36
+ * Geändert: 29.12.2026 19:39
  */
 package de.fulland.hoehenfeld
 
@@ -406,7 +406,7 @@ object FarbAnsicht {
 		// Der kleine Wert unten, über dem Ziel läuft der orange Rahmen hier weiter
 		setImageViewBitmap(text, maler.bild(196f, 44f, grund) {
 			if (!weg) maler.wort(this, zusatz, 98f, 34f, 40f, Farbstil.schrift(nacht), maxBreite = 180f) else if (getrennt) maler.wort(this, SeitenAnsicht.GETRENNT, 98f, 31f, 30f, SeitenFarben.getrennt(nacht), maxBreite = 180f)
-			if (ueber) rahmen(this, 196f, 44f, true)
+			if (ueber) maler.rahmen(this, 196f, 44f, true)
 		})
 	}
 
