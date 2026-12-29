@@ -1,7 +1,7 @@
 /*
  * Datei: FarbAnsicht.kt
  * Version: 1.13.0
- * Geändert: 29.12.2026 20:11
+ * Geändert: 29.12.2026 20:14
  */
 package de.fulland.hoehenfeld
 
@@ -185,10 +185,12 @@ object FarbAnsicht {
 			}
 		}, Color.WHITE)
 		// Weicher Schatten unter dem Tempo, in halber Auflösung wirkt er von selbst unscharf
-		maske(R.id.f_kopf_schatten, Maler(maler.context, maler.nacht, faktor * 0.5f).maske(480f, 196f) {
-			val groesse = if (regen == null) 146f else 126f
-			val grundlinie = if (regen == null) 126f else 107f
-			zahl(this, Format.dezimal(w.geschwindigkeit?.times(3.6)), 15f, grundlinie + 4f, groesse, Color.argb(0x70, 0, 0, 0), 318f, Paint.Align.LEFT, 0.5f)
+		maske(R.id.f_kopf_schatten, with(Maler(maler.context, maler.nacht, faktor * 0.5f)) {
+			maske(480f, 196f) {
+				val groesse = if (regen == null) 146f else 126f
+				val grundlinie = if (regen == null) 126f else 107f
+				zahl(this, Format.dezimal(w.geschwindigkeit?.times(3.6)), 15f, grundlinie + 4f, groesse, Color.argb(0x70, 0, 0, 0), 318f, Paint.Align.LEFT, 0.5f)
+			}
 		}, Color.BLACK)
 		setViewVisibility(R.id.f_regen, if (regen == null) View.GONE else View.VISIBLE)
 		if (regen != null) {

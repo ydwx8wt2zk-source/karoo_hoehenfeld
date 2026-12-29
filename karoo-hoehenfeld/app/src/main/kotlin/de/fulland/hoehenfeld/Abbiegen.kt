@@ -1,7 +1,7 @@
 /*
  * Datei: Abbiegen.kt
  * Version: 1.11.0
- * Geändert: 29.12.2026 20:11
+ * Geändert: 29.12.2026 20:14
  */
 package de.fulland.hoehenfeld
 
