@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: activity_main.xml
-	Version: 1.33.0
-	Geändert: 29.12.2026 17:31
+	Version: 1.34.0
+	Geändert: 29.12.2026 18:38
 -->
 <LinearLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -1259,6 +1259,233 @@
 						android:textColor="@color/menu_schrift"
 						android:textSize="24sp" />
 				</LinearLayout>
+
+				<TextView
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="2dp"
+					android:layout_marginTop="14dp"
+					android:text="@string/wind_titel"
+					android:textColor="@color/menu_schrift"
+					android:textSize="17sp"
+					android:textStyle="bold" />
+
+				<TextView
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="4dp"
+					android:layout_marginTop="6dp"
+					android:drawableStart="@drawable/wind_gruen"
+					android:drawablePadding="8dp"
+					android:gravity="center_vertical"
+					android:text="@string/wind_ruecken_titel"
+					android:textColor="@color/menu_schrift"
+					android:textSize="15sp"
+					android:textStyle="bold" />
+
+				<LinearLayout
+					android:layout_width="match_parent"
+					android:layout_height="52dp"
+					android:layout_marginBottom="8dp"
+					android:background="@drawable/menu_flaeche"
+					android:gravity="center_vertical"
+					android:orientation="horizontal">
+
+					<Button
+						android:id="@+id/wind_ruecken_minus"
+						android:layout_width="56dp"
+						android:layout_height="match_parent"
+						android:background="@drawable/menu_knopf"
+						android:contentDescription="@string/wind_weniger"
+						android:text="−"
+						android:textColor="@color/menu_schrift"
+						android:textSize="24sp" />
+
+					<TextView
+						android:id="@+id/wind_ruecken_wert"
+						android:layout_width="0dp"
+						android:layout_height="wrap_content"
+						android:layout_weight="1"
+						android:gravity="center"
+						android:textColor="@color/menu_schrift"
+						android:textSize="18sp"
+						android:textStyle="bold" />
+
+					<Button
+						android:id="@+id/wind_ruecken_plus"
+						android:layout_width="56dp"
+						android:layout_height="match_parent"
+						android:background="@drawable/menu_knopf"
+						android:contentDescription="@string/wind_mehr"
+						android:text="+"
+						android:textColor="@color/menu_schrift"
+						android:textSize="24sp" />
+				</LinearLayout>
+
+				<TextView
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="4dp"
+					android:layout_marginTop="6dp"
+					android:drawableStart="@drawable/wind_orange"
+					android:drawablePadding="8dp"
+					android:gravity="center_vertical"
+					android:text="@string/wind_gegen_titel"
+					android:textColor="@color/menu_schrift"
+					android:textSize="15sp"
+					android:textStyle="bold" />
+
+				<LinearLayout
+					android:layout_width="match_parent"
+					android:layout_height="52dp"
+					android:layout_marginBottom="8dp"
+					android:background="@drawable/menu_flaeche"
+					android:gravity="center_vertical"
+					android:orientation="horizontal">
+
+					<Button
+						android:id="@+id/wind_gegen_minus"
+						android:layout_width="56dp"
+						android:layout_height="match_parent"
+						android:background="@drawable/menu_knopf"
+						android:contentDescription="@string/wind_weniger"
+						android:text="−"
+						android:textColor="@color/menu_schrift"
+						android:textSize="24sp" />
+
+					<TextView
+						android:id="@+id/wind_gegen_wert"
+						android:layout_width="0dp"
+						android:layout_height="wrap_content"
+						android:layout_weight="1"
+						android:gravity="center"
+						android:textColor="@color/menu_schrift"
+						android:textSize="18sp"
+						android:textStyle="bold" />
+
+					<Button
+						android:id="@+id/wind_gegen_plus"
+						android:layout_width="56dp"
+						android:layout_height="match_parent"
+						android:background="@drawable/menu_knopf"
+						android:contentDescription="@string/wind_mehr"
+						android:text="+"
+						android:textColor="@color/menu_schrift"
+						android:textSize="24sp" />
+				</LinearLayout>
+
+				<TextView
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="4dp"
+					android:layout_marginTop="6dp"
+					android:drawableStart="@drawable/wind_rot"
+					android:drawablePadding="8dp"
+					android:gravity="center_vertical"
+					android:text="@string/wind_stark_titel"
+					android:textColor="@color/menu_schrift"
+					android:textSize="15sp"
+					android:textStyle="bold" />
+
+				<LinearLayout
+					android:layout_width="match_parent"
+					android:layout_height="52dp"
+					android:layout_marginBottom="8dp"
+					android:background="@drawable/menu_flaeche"
+					android:gravity="center_vertical"
+					android:orientation="horizontal">
+
+					<Button
+						android:id="@+id/wind_stark_minus"
+						android:layout_width="56dp"
+						android:layout_height="match_parent"
+						android:background="@drawable/menu_knopf"
+						android:contentDescription="@string/wind_weniger"
+						android:text="−"
+						android:textColor="@color/menu_schrift"
+						android:textSize="24sp" />
+
+					<TextView
+						android:id="@+id/wind_stark_wert"
+						android:layout_width="0dp"
+						android:layout_height="wrap_content"
+						android:layout_weight="1"
+						android:gravity="center"
+						android:textColor="@color/menu_schrift"
+						android:textSize="18sp"
+						android:textStyle="bold" />
+
+					<Button
+						android:id="@+id/wind_stark_plus"
+						android:layout_width="56dp"
+						android:layout_height="match_parent"
+						android:background="@drawable/menu_knopf"
+						android:contentDescription="@string/wind_mehr"
+						android:text="+"
+						android:textColor="@color/menu_schrift"
+						android:textSize="24sp" />
+				</LinearLayout>
+
+				<TextView
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="4dp"
+					android:layout_marginTop="6dp"
+					android:gravity="center_vertical"
+					android:text="@string/wind_ab_titel"
+					android:textColor="@color/menu_schrift"
+					android:textSize="15sp"
+					android:textStyle="bold" />
+
+				<LinearLayout
+					android:layout_width="match_parent"
+					android:layout_height="52dp"
+					android:layout_marginBottom="8dp"
+					android:background="@drawable/menu_flaeche"
+					android:gravity="center_vertical"
+					android:orientation="horizontal">
+
+					<Button
+						android:id="@+id/wind_ab_minus"
+						android:layout_width="56dp"
+						android:layout_height="match_parent"
+						android:background="@drawable/menu_knopf"
+						android:contentDescription="@string/wind_weniger"
+						android:text="−"
+						android:textColor="@color/menu_schrift"
+						android:textSize="24sp" />
+
+					<TextView
+						android:id="@+id/wind_ab_wert"
+						android:layout_width="0dp"
+						android:layout_height="wrap_content"
+						android:layout_weight="1"
+						android:gravity="center"
+						android:textColor="@color/menu_schrift"
+						android:textSize="18sp"
+						android:textStyle="bold" />
+
+					<Button
+						android:id="@+id/wind_ab_plus"
+						android:layout_width="56dp"
+						android:layout_height="match_parent"
+						android:background="@drawable/menu_knopf"
+						android:contentDescription="@string/wind_mehr"
+						android:text="+"
+						android:textColor="@color/menu_schrift"
+						android:textSize="24sp" />
+				</LinearLayout>
+
+				<Button
+					android:id="@+id/wind_standard"
+					android:layout_width="match_parent"
+					android:layout_height="48dp"
+					android:layout_marginBottom="8dp"
+					android:background="@drawable/menu_knopf"
+					android:text="@string/wind_standard"
+					android:textAllCaps="false"
+					android:textColor="@color/menu_schrift"
+					android:textSize="15sp" />
 
 				<TextView
 					android:layout_width="match_parent"

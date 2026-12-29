@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Datei: wind_orange.xml
+	Version: 1.0.0
+	Geändert: 29.12.2026 18:38
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="oval">
+	<size android:width="14dp" android:height="14dp" />
+	<solid android:color="#E8780C" />
+</shape>

@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenFarben.kt
- * Version: 1.12.0
- * Geändert: 19.12.2026 16:07
+ * Version: 1.13.0
+ * Geändert: 29.12.2026 18:38
  */
 package de.fulland.hoehenfeld
 
@@ -39,9 +39,9 @@ object SeitenFarben {
 	// Positiv ist Gegenwind, negativ ist Rückenwind
 	fun wind(gegenwind: Int?): Farbe? = when {
 		gegenwind == null -> null
-		gegenwind <= -10 -> GRUEN
-		gegenwind >= 15 -> ROT
-		gegenwind >= 10 -> ORANGE
+		gegenwind <= -Windgrenzen.ruecken -> GRUEN
+		gegenwind >= Windgrenzen.stark -> ROT
+		gegenwind >= Windgrenzen.gegen -> ORANGE
 		else -> null
 	}
 

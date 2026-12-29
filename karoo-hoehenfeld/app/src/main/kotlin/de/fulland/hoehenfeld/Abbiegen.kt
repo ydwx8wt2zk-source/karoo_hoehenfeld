@@ -1,7 +1,7 @@
 /*
  * Datei: Abbiegen.kt
- * Version: 1.9.0
- * Geändert: 21.12.2026 09:14
+ * Version: 1.10.0
+ * Geändert: 29.12.2026 18:38
  */
 package de.fulland.hoehenfeld
 
@@ -361,7 +361,7 @@ class Abbiegerechner {
 	@Synchronized
 	fun windstreifen(start: Double, laenge: Double): List<Windstueck> {
 		val strecke = strecke ?: return emptyList()
-		val staerke = wind?.takeIf { it >= WIND_AB } ?: return emptyList()
+		val staerke = wind?.takeIf { it > 0 && it >= Windgrenzen.ab } ?: return emptyList()
 		val position = rest?.let { strecke.laenge - it } ?: start
 		val herkunft = herkunft(strecke, position) ?: return emptyList()
 		return (0 until WIND_STUECKE).map { i ->
@@ -370,7 +370,7 @@ class Abbiegerechner {
 			val art = when {
 				abs(anteil) < 0.5 -> Windart.SEITE
 				gegen < 0 -> Windart.RUECKEN
-				gegen >= 15 -> Windart.STARK
+				gegen >= Windgrenzen.stark -> Windart.STARK
 				else -> Windart.GEGEN
 			}
 			Windstueck((grad / 10).roundToInt() * 10 % 360, art)
@@ -387,7 +387,6 @@ class Abbiegerechner {
 		const val ANSTIEG_VORAUS = 500.0
 		const val ANSTIEG_KURZ = 500.0
 		private const val ANSTIEG_REST = 20.0
-		private const val WIND_AB = 3.0
 		private const val WIND_STUECKE = 10
 
 		fun symbol(winkel: Double): Int = when {

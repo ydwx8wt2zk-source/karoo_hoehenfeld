@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.43.0
- * Geändert: 29.12.2026 18:10
+ * Version: 1.44.0
+ * Geändert: 29.12.2026 18:38
  */
 package de.fulland.hoehenfeld
 
@@ -56,6 +56,7 @@ class MainActivity : Activity() {
 	override fun onCreate(savedInstanceState: Bundle?) {
 		super.onCreate(savedInstanceState)
 		setContentView(R.layout.activity_main)
+		Windgrenzen.laden(this)
 		for (eintrag in Menuseite.entries) findViewById<View>(eintrag.kachel).setOnClickListener { oeffnen(eintrag) }
 		findViewById<View>(R.id.menu_kopf).setOnClickListener { if (seite != null) oeffnen(null) }
 		findViewById<TextView>(R.id.info_version).text = getString(R.string.info_version, packageManager.getPackageInfo(packageName, 0).versionName)
@@ -95,6 +96,11 @@ class MainActivity : Activity() {
 		schalter(R.id.bergwarnung, Einstellungen.bergwarnung(this)) { Einstellungen.bergwarnungSetzen(this, it) }
 		knopf(R.id.wetterdauer_minus) { Einstellungen.wetterdauerAendern(this, -1) }
 		knopf(R.id.wetterdauer_plus) { Einstellungen.wetterdauerAendern(this, 1) }
+		for ((art, minus, plus) in WINDKNOEPFE) {
+			knopf(minus) { Windgrenzen.aendern(this, art, -1) }
+			knopf(plus) { Windgrenzen.aendern(this, art, 1) }
+		}
+		knopf(R.id.wind_standard) { Windgrenzen.standard(this) }
 		wattSchieber()
 		radar()
 		knopf(R.id.darstellung_minus) { Einstellungen.darstellungAendern(this, -1) }
@@ -465,6 +471,7 @@ class MainActivity : Activity() {
 		for (id in listOf(R.id.licht_lux_minus, R.id.licht_lux_plus, R.id.licht_an_minus, R.id.licht_an_plus, R.id.licht_aus_minus, R.id.licht_aus_plus)) findViewById<View>(id).isEnabled = Einstellungen.lichtsensor(this)
 		findViewById<TextView>(R.id.halte_umkreis_wert).text = getString(R.string.halte_kilometer, Einstellungen.halteUmkreis(this))
 		val dauer = Einstellungen.wetterdauer(this)
+		for ((art, wert) in WINDWERTE) findViewById<TextView>(wert).text = getString(R.string.wind_kmh, Windgrenzen.wert(art))
 		findViewById<TextView>(R.id.wetterdauer_wert).text = if (dauer == 0) getString(R.string.wetterdauer_fest) else getString(R.string.sekunden, dauer)
 		val angemeldet = SpotifyZugang.angemeldet(this)
 		spotifyStand(getString(if (angemeldet) R.string.spotify_an else R.string.spotify_aus))
@@ -617,3 +624,17 @@ class MainActivity : Activity() {
 		findViewById<TextView>(id).text = if (wert == 0) getString(R.string.intervall_aus) else getString(R.string.intervall_minuten, wert)
 	}
 }
+
+private val WINDKNOEPFE = listOf(
+	Triple(Windgrenzen.RUECKEN, R.id.wind_ruecken_minus, R.id.wind_ruecken_plus),
+	Triple(Windgrenzen.GEGEN, R.id.wind_gegen_minus, R.id.wind_gegen_plus),
+	Triple(Windgrenzen.STARK, R.id.wind_stark_minus, R.id.wind_stark_plus),
+	Triple(Windgrenzen.AB, R.id.wind_ab_minus, R.id.wind_ab_plus),
+)
+
+private val WINDWERTE = listOf(
+	Windgrenzen.RUECKEN to R.id.wind_ruecken_wert,
+	Windgrenzen.GEGEN to R.id.wind_gegen_wert,
+	Windgrenzen.STARK to R.id.wind_stark_wert,
+	Windgrenzen.AB to R.id.wind_ab_wert,
+)

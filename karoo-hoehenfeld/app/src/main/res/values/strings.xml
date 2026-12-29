@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: strings.xml
-	Version: 1.53.0
-	Geändert: 29.12.2026 17:31
+	Version: 1.54.0
+	Geändert: 29.12.2026 18:38
 -->
 <resources>
 	<string name="app_name">KarooApp</string>
@@ -259,4 +259,13 @@
 	<string name="radar_eigen_an">Radaranzeige und Töne der App: An</string>
 	<string name="radar_eigen_aus">Radaranzeige und Töne der App: Aus</string>
 	<string name="radar_eigen_hinweis">Radarleiste mit Straße, Radarfeld und Radartöne der App.</string>
+	<string name="wind_titel">Windfarben</string>
+	<string name="wind_ruecken_titel">Rückenwind grün ab</string>
+	<string name="wind_gegen_titel">Gegenwind orange ab</string>
+	<string name="wind_stark_titel">Gegenwind rot ab</string>
+	<string name="wind_ab_titel">Windstreifen erst ab</string>
+	<string name="wind_kmh">%1$d km/h</string>
+	<string name="wind_weniger">Weniger km/h</string>
+	<string name="wind_mehr">Mehr km/h</string>
+	<string name="wind_standard">Standard (10 · 10 · 15 · 3 km/h)</string>
 </resources>
