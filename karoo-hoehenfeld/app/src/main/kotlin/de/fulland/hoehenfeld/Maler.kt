@@ -1,7 +1,7 @@
 /*
  * Datei: Maler.kt
- * Version: 1.4.0
- * Geändert: 20.12.2026 16:54
+ * Version: 1.5.0
+ * Geändert: 29.12.2026 18:48
  */
 package de.fulland.hoehenfeld
 
@@ -23,9 +23,10 @@ object Farbstil {
 	val ROT = Color.rgb(0xD6, 0x28, 0x39)
 	val BLAU = Color.rgb(0x2F, 0x6F, 0xD6)
 	// Signalfarben für Verkehr von hinten, nachts genauso hell
-	val RADAR_GELB = Color.rgb(0xFF, 0xE6, 0x00)
-	val RADAR_ROT = Color.rgb(0xFF, 0x0A, 0x1E)
-	val RADAR_GRUEN = Color.rgb(0x00, 0xD9, 0x5A)
+	// Radarfarben wie in der Seitenleiste des Karoo
+	val RADAR_GELB = Color.rgb(0xF9, 0xED, 0x4E)
+	val RADAR_ROT = Color.rgb(0xE8, 0x31, 0x21)
+	val RADAR_GRUEN = Color.rgb(0x75, 0xF8, 0x4D)
 	val MUSIK_HELL = Color.rgb(0x4A, 0xDE, 0x80)
 	val ZONEN = listOf(Color.rgb(0x9A, 0x9A, 0x9A), BLAU, GRUEN, ORANGE, Color.rgb(0xF0, 0x64, 0x2A), ROT, Color.rgb(0x8A, 0x3F, 0xC4))
 
