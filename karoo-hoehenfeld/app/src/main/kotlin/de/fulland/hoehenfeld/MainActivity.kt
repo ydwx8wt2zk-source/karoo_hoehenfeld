@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.41.0
- * Geändert: 29.12.2026 17:15
+ * Version: 1.42.0
+ * Geändert: 29.12.2026 17:31
  */
 package de.fulland.hoehenfeld
 
@@ -44,6 +44,7 @@ class MainActivity : Activity() {
 		override fun run() {
 			findViewById<TextView>(R.id.sensoren_stand).text = Verbindungen.bericht(System.currentTimeMillis())
 			Helligkeit.takt(System.currentTimeMillis())
+			variaAnzeigen()
 			findViewById<TextView>(R.id.licht_jetzt).text = Helligkeit.lux?.let { getString(R.string.licht_jetzt, it.roundToInt().toString()) + getString(if (Helligkeit.dunkel == true) R.string.licht_gilt_dunkel else R.string.licht_gilt_hell) } ?: if (Helligkeit.vorhanden(this@MainActivity)) getString(R.string.licht_jetzt, "–") else getString(R.string.licht_ohne)
 			uhr.postDelayed(this, 1_000)
 		}
@@ -189,6 +190,8 @@ class MainActivity : Activity() {
 		super.onResume()
 		Radarleiste.menueOffen = true
 		Helligkeit.anfordern(this, "menu")
+		Radarverkehr.anzeigen = Einstellungen.eigenesRadar(this)
+		VariaDirekt.starten(this, VariaDirekt.MENU)
 		sensoren.run()
 		zuhauseAnzeigen()
 		val erlaubt = Regensperre.erlaubt(this)
@@ -201,6 +204,7 @@ class MainActivity : Activity() {
 		uhr.removeCallbacks(sensoren)
 		Helligkeit.freigeben("menu")
 		Radarleiste.menueOffen = false
+		VariaDirekt.anhalten(VariaDirekt.MENU)
 		super.onPause()
 	}
 
@@ -469,6 +473,88 @@ class MainActivity : Activity() {
 	}
 
 	// Je Route eine Zeile mit Papierkorb, gelöscht wird erst beim zweiten Tipp
+	// Testbereich „Varia direkt“: neu gebaut nur, wenn sich etwas geändert hat, damit Tipps nicht verloren gehen
+	private var variaZuletzt = ""
+
+	private fun variaAnzeigen() {
+		val bereich = findViewById<LinearLayout>(R.id.varia_bereich) ?: return
+		val stand = VariaDirekt.stand()
+		val jetzt = System.currentTimeMillis()
+		val teile = mutableListOf<Triple<String, Int, (() -> Unit)?>>()
+		// Radaranzeige der App an/aus
+		val an = Einstellungen.eigenesRadar(this)
+		teile += Triple(getString(if (an) R.string.radar_eigen_an else R.string.radar_eigen_aus), if (an) R.color.menu_an else -1) {
+			Einstellungen.eigenesRadarSetzen(this, !an)
+			variaAnzeigen()
+		}
+		teile += Triple(getString(R.string.radar_eigen_hinweis), 0, null)
+		teile += Triple(getString(R.string.varia_test), 0, null)
+		when (stand.zustand) {
+			Variazustand.KEIN_ANT -> teile += Triple(getString(R.string.varia_kein_ant), R.color.hinweis_rot, null)
+			Variazustand.SUCHT -> {
+				val rest = (((stand.suchtBis ?: jetzt) - jetzt) / 1000).toInt().coerceAtLeast(0)
+				teile += Triple(getString(R.string.varia_sucht, rest), -1, null)
+				teile += Triple(getString(R.string.varia_suche_hinweis), 0, null)
+				if (stand.seiten > 0) {
+					val autos = stand.ziele.firstOrNull()?.let { getString(R.string.varia_autos, stand.ziele.size, it.meter.roundToInt(), it.kmh.roundToInt()) } ?: getString(R.string.varia_keine_autos)
+					teile += Triple(getString(R.string.varia_werte, autos, stand.seiten), R.color.menu_an, null)
+				}
+				if (stand.funde.isEmpty()) teile += Triple(getString(R.string.varia_keine), 0, null)
+				for (fund in stand.funde) {
+					val art = getString(if (fund.radar && fund.licht) R.string.varia_radar_licht else if (fund.radar) R.string.varia_nur_radar else R.string.varia_nur_licht)
+					val signal = getString(when {
+						fund.rssi == null -> R.string.varia_mittel
+						fund.rssi > -60 -> R.string.varia_stark
+						fund.rssi > -80 -> R.string.varia_mittel
+						else -> R.string.varia_schwach
+					})
+					teile += Triple(getString(R.string.varia_fund, fund.nummer, art, signal), -1) { VariaDirekt.verbinden(fund.nummer) }
+				}
+			}
+			Variazustand.VERBINDET -> stand.nummer?.let { teile += Triple(getString(R.string.varia_verbindet, it), -1, null) }
+			Variazustand.VERBUNDEN -> {
+				val dauer = ((jetzt - (stand.seit ?: jetzt)) / 1000).toInt()
+				teile += Triple(getString(R.string.varia_verbunden, stand.nummer ?: 0, Tourbild.dauer(dauer)), R.color.menu_an, null)
+				val autos = stand.ziele.firstOrNull()?.let { getString(R.string.varia_autos, stand.ziele.size, it.meter.roundToInt(), it.kmh.roundToInt()) } ?: getString(R.string.varia_keine_autos)
+				teile += Triple(getString(R.string.varia_werte, autos, stand.seiten), -1, null)
+				stand.akku?.let { teile += Triple(getString(R.string.varia_akku, listOf("neu", "gut", "ok", "schwach", "leer")[it - 1]), -1, null) }
+			}
+			Variazustand.AUS -> Unit
+		}
+		if (stand.zustand != Variazustand.SUCHT) teile += Triple(getString(R.string.varia_suchen), R.color.hinweis_trinken, VariaDirekt::suchen)
+		if (stand.nummer != null && stand.zustand != Variazustand.SUCHT) teile += Triple(getString(R.string.varia_vergessen), -1, VariaDirekt::vergessen)
+		if (stand.zustand != Variazustand.AUS) teile += Triple(stand.diagnose, 0, null)
+		if (jetzt - Radarverkehr.vomKaroo < 10_000) teile += Triple(getString(R.string.varia_karoo), R.color.hinweis_rot, null)
+		val zeichen = teile.joinToString("|") { "${it.first}${it.second}${it.third != null}" }
+		if (zeichen == variaZuletzt) return
+		variaZuletzt = zeichen
+		bereich.removeAllViews()
+		val dichte = resources.displayMetrics.density
+		for ((text, farbe, aktion) in teile) {
+			bereich.addView(TextView(this).apply {
+				this.text = text
+				textSize = if (farbe == 0) 13f else 16f
+				setTextColor(getColor(if (farbe == 0) R.color.menu_nebentext else R.color.menu_schrift))
+				if (farbe != 0) {
+					if (farbe == -1) setBackgroundResource(R.drawable.menu_zeile) else setBackgroundColor(getColor(farbe))
+					val rand = (12 * dichte).toInt()
+					setPadding(rand, rand, rand, rand)
+					minHeight = (52 * dichte).toInt()
+					gravity = Gravity.CENTER_VERTICAL
+				}
+				if (aktion != null) {
+					setTypeface(typeface, Typeface.BOLD)
+					setOnClickListener {
+						aktion()
+						variaZuletzt = ""
+						variaAnzeigen()
+					}
+				}
+				layoutParams = LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT).apply { bottomMargin = (6 * dichte).toInt() }
+			})
+		}
+	}
+
 	private fun dauerText(sekunden: Int): String = if (sekunden < 60) getString(R.string.dauer_sekunden, sekunden) else getString(R.string.dauer_minuten, sekunden / 60)
 
 	private fun geistListe() {
