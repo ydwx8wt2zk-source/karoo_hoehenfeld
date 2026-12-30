@@ -1,48 +1,26 @@
-<?php /* index.php · Version 2 · 21.12.2026 13:18 */
+<?php /* index.php · Version 3 · 30.12.2026 09:19 */
 declare(strict_types=1);
 
-// Im Browser zeigt die Adresse die Webseite der KarooApp
-if (in_array($_SERVER['REQUEST_METHOD'] ?? '', ['GET', 'HEAD'], true)) {
-	header('Content-Type: text/html; charset=utf-8');
-	header('Cache-Control: no-cache');
-	header('X-Content-Type-Options: nosniff');
-	header('Referrer-Policy: strict-origin-when-cross-origin');
-	if (($_SERVER['REQUEST_METHOD'] ?? '') === 'GET') {
-		readfile(__DIR__ . '/seite.html');
-	}
-	exit;
+// Nachrichten zwischen Mitfahrern: Die App schickt JSON per POST und braucht keine PIN.
+$methode = $_SERVER['REQUEST_METHOD'] ?? 'GET';
+$art = strtolower((string)($_SERVER['CONTENT_TYPE'] ?? ''));
+if ($methode === 'POST' && str_starts_with($art, 'application/json')) {
+	require __DIR__ . '/gruppe.php';
+	gruppeAntworten();
 }
 
-// Nachrichten zwischen Mitfahrern mit der KarooApp. Wer den Gruppencode kennt, gehört dazu.
-require __DIR__ . '/gruppe.php';
+// Alles andere liegt hinter der PIN-Sperre, nur Impressum und Datenschutz sind immer frei.
+require __DIR__ . '/sperre.php';
+$sperre = new Sperre(dirname(__DIR__) . '/privat', time());
+$pfad = trim((string)parse_url((string)($_SERVER['REQUEST_URI'] ?? '/'), PHP_URL_PATH), '/');
 
-header('Content-Type: application/json; charset=utf-8');
-header('Cache-Control: no-store');
-header('X-Content-Type-Options: nosniff');
-
-function antworten(int $status, array $daten): void
-{
-	http_response_code($status);
-	echo json_encode($daten, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
-	exit;
+if (in_array($pfad, ['impressum', 'datenschutz'], true)) {
+	Sperre::datei(__DIR__ . '/' . $pfad . '.html');
 }
-
-if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') {
-	antworten(405, ['fehler' => 'Nur für die KarooApp.']);
+if ($methode === 'POST' && isset($_POST['pin'])) {
+	$sperre->anmelden((string)$_POST['pin']);
 }
-
-$eingabe = json_decode((string)file_get_contents('php://input', false, null, 0, 4096), true);
-if (!is_array($eingabe)) {
-	antworten(400, ['fehler' => 'Anfrage nicht lesbar.']);
+if (!$sperre->offen()) {
+	$sperre->zeigen();
 }
-
-try {
-	// Die Daten liegen neben dem öffentlichen Ordner und sind über das Web nicht erreichbar
-	$gruppe = new Gruppe(getenv('KAROO_DATEN') ?: dirname(__DIR__) . '/karoo-daten', time());
-	antworten(200, $gruppe->bearbeiten($eingabe));
-} catch (InvalidArgumentException $fehler) {
-	antworten(400, ['fehler' => $fehler->getMessage()]);
-} catch (Throwable $fehler) {
-	error_log('KarooApp: ' . $fehler->getMessage());
-	antworten(500, ['fehler' => 'Serverfehler.']);
-}
+Sperre::datei($pfad === '' ? __DIR__ . '/seite.html' : __DIR__ . '/' . $pfad, __DIR__);

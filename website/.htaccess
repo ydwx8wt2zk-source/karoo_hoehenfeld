@@ -1,6 +1,12 @@
-# .htaccess · Version 1 · 19.12.2026 13:42
+# .htaccess · Version 2 · 30.12.2026 09:20
+# Alles läuft über index.php (PIN-Sperre). Ohne PIN frei: die Sperrseite selbst mit Schrift und Symbol.
 Options -Indexes
 DirectoryIndex index.php
-<Files "gruppe.php">
+RewriteEngine On
+RewriteRule ^assets/(sperre|fonts)/ - [L]
+RewriteRule ^assets/img/favicon\.svg$ - [L]
+RewriteRule ^index\.php$ - [L]
+RewriteRule ^ index.php [L]
+<FilesMatch "^(gruppe|sperre)\.php$">
 	Require all denied
-</Files>
+</FilesMatch>

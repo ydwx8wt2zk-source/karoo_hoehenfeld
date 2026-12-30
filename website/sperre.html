@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<!-- sperre.html · Version 1 · 30.12.2026 09:20 -->
+<html lang="de">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="robots" content="noindex">
+	<title>KarooApp</title>
+	<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+	<link rel="stylesheet" href="/assets/sperre/sperre.css">
+</head>
+<body class="sperre">
+	<main class="sperre__karte">
+		<div class="sperre__logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 18a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" /><path d="M16 18a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" /><path d="M12 19v-4l-3 -3l5 -4l2 3h3" /><path d="M13.007 5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" /></svg></div>
+		<h1>KarooApp</h1>
+		<p>Die Seite ist noch nicht öffentlich. Bitte PIN eingeben.</p>
+		<form method="post" action="/">
+			<input class="sperre__pin" type="password" name="pin" inputmode="numeric" autocomplete="current-password" maxlength="12" aria-label="PIN" required autofocus>
+			<p class="sperre__fehler" role="alert">{{hinweis}}</p>
+			<button class="sperre__knopf" type="submit">Entsperren</button>
+		</form>
+		<nav class="sperre__fuss"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></nav>
+	</main>
+</body>
+</html>

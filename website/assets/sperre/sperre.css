@@ -1,0 +1,137 @@
+/* sperre.css · Version 1 · 30.12.2026 09:20 */
+/* PIN-Sperre, Impressum und Datenschutz: wie die Website, aber ohne gesperrte Dateien */
+@font-face {
+	font-family: "KarooZahlen";
+	src: url("../fonts/zahlen_schmal.woff2") format("woff2");
+	font-weight: 700;
+	font-display: swap;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	min-height: 100vh;
+	background: radial-gradient(1200px 600px at 70% 20%, #16324f 0%, #0b0f14 60%);
+	color: #eef2f6;
+	font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+	line-height: 1.5;
+}
+
+.sperre {
+	display: grid;
+	place-items: center;
+	padding: 72px 16px 24px;
+}
+
+.sperre__karte {
+	position: relative;
+	width: min(420px, 100%);
+	padding: 76px 32px 28px;
+	border: 1px solid rgba(255, 255, 255, .08);
+	border-radius: 24px;
+	background: #121821;
+	box-shadow: 0 30px 80px rgba(0, 0, 0, .6);
+	text-align: center;
+}
+
+.sperre__logo {
+	position: absolute;
+	top: 0;
+	left: 50%;
+	display: grid;
+	place-items: center;
+	width: 104px;
+	height: 104px;
+	border: 6px solid #121821;
+	border-radius: 50%;
+	background: #2f7df6;
+	color: #fff;
+	transform: translate(-50%, -50%);
+}
+
+.sperre__logo svg {
+	width: 52px;
+	height: 52px;
+}
+
+.sperre h1 {
+	margin: 0 0 6px;
+	font-size: 30px;
+}
+
+.sperre p {
+	margin: 0 0 22px;
+	color: #93a1b1;
+}
+
+.sperre__pin {
+	width: calc(6 * .85em + 28px);
+	padding: 8px 14px;
+	border: 1px solid rgba(255, 255, 255, .16);
+	border-radius: 12px;
+	background: #0b0f14;
+	color: #eef2f6;
+	font: 700 30px/1 KarooZahlen, ui-sans-serif, sans-serif;
+	letter-spacing: .3em;
+	text-align: center;
+	text-indent: .3em;
+}
+
+.sperre__pin:focus {
+	border-color: #2f7df6;
+	outline: none;
+}
+
+.sperre .sperre__fehler {
+	min-height: 1.5em;
+	margin: 10px 0 0;
+	color: #ef4444;
+	font-weight: 600;
+}
+
+.sperre__knopf {
+	width: 100%;
+	margin-top: 12px;
+	padding: 14px;
+	border: 0;
+	border-radius: 14px;
+	background: #22c55e;
+	color: #06210f;
+	font: 700 17px ui-sans-serif, system-ui, sans-serif;
+	cursor: pointer;
+}
+
+.sperre__fuss {
+	margin-top: 16px;
+	font-size: 13px;
+	color: #93a1b1;
+}
+
+.sperre__fuss a,
+.recht a {
+	color: #93a1b1;
+}
+
+/* Impressum und Datenschutz */
+.recht {
+	width: min(760px, 100%);
+	margin: 0 auto;
+	padding: 48px 20px 64px;
+}
+
+.recht h1 {
+	font-size: 34px;
+}
+
+.recht h2 {
+	margin-top: 32px;
+	font-size: 20px;
+}
+
+.recht p,
+.recht li {
+	color: #c9d3dd;
+}

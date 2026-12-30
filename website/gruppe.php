@@ -1,4 +1,4 @@
-<?php /* gruppe.php · Version 1 · 19.12.2026 13:42 */
+<?php /* gruppe.php · Version 2 · 30.12.2026 09:19 */
 declare(strict_types=1);
 
 // Verwaltet je Gruppe eine kleine Datei mit Mitgliedern und Nachrichten
@@ -142,5 +142,32 @@ final class Gruppe
 		if ($aktiv >= self::MAX_GRUPPEN) {
 			throw new InvalidArgumentException('Zurzeit sind zu viele Gruppen aktiv.');
 		}
+	}
+}
+
+// Beantwortet eine Anfrage der App als JSON und beendet das Skript
+function gruppeAntworten(): never
+{
+	header('Content-Type: application/json; charset=utf-8');
+	header('Cache-Control: no-store');
+	header('X-Content-Type-Options: nosniff');
+	$antworten = static function (int $status, array $daten): never {
+		http_response_code($status);
+		echo json_encode($daten, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+		exit;
+	};
+	$eingabe = json_decode((string)file_get_contents('php://input', false, null, 0, 4096), true);
+	if (!is_array($eingabe)) {
+		$antworten(400, ['fehler' => 'Anfrage nicht lesbar.']);
+	}
+	try {
+		// Die Daten liegen neben dem öffentlichen Ordner und sind über das Web nicht erreichbar
+		$gruppe = new Gruppe(getenv('KAROO_DATEN') ?: dirname(__DIR__) . '/karoo-daten', time());
+		$antworten(200, $gruppe->bearbeiten($eingabe));
+	} catch (InvalidArgumentException $fehler) {
+		$antworten(400, ['fehler' => $fehler->getMessage()]);
+	} catch (Throwable $fehler) {
+		error_log('KarooApp: ' . $fehler->getMessage());
+		$antworten(500, ['fehler' => 'Serverfehler.']);
 	}
 }
