@@ -1,0 +1,21 @@
+{
+	"_kopf": "neuigkeiten.json · Version 3 · 30.12.2026 08:23",
+	"versionen": [
+		{ "version": "1.81", "datum": "30.12.2026", "punkte": ["Neue Adresse: karooapp.feldermaus.de. Gruppen-Nachrichten laufen über den neuen Server, bitte alle in der Gruppe aktualisieren."] },
+		{ "version": "1.80", "datum": "29.12.2026", "punkte": ["Schmale, gut lesbare Zahlenschrift in der ganzen App"] },
+		{ "version": "1.79", "datum": "29.12.2026", "punkte": ["Rücklicht bleibt schaltbar, egal ob Karoo oder Varia zuerst eingeschaltet wird"] },
+		{ "version": "1.78", "datum": "29.12.2026", "punkte": ["Komplettseite neu gestaltet: größere Zahlen, Trendpfeil beim Tempo, Linie für den Schnitt", "Watt und Puls mit Marke für den Schnitt und Spur der letzten 30 Sekunden, Watt über der FTP mit orangem Rahmen", "Steigung füllt ihre Kachel, Höhenprofil nach Steigung eingefärbt", "Nachts dunkelgrau mit gedämpften Farben"] },
+		{ "version": "1.77", "datum": "29.12.2026", "punkte": ["16 einzelne Datenfelder (KA_…) zum eigenen Zusammenstellen der Seiten"] },
+		{ "version": "1.76", "datum": "29.12.2026", "punkte": ["Radarleiste in den Farben des Karoo"] },
+		{ "version": "1.75", "datum": "29.12.2026", "punkte": ["Windfarben einstellbar: ab wie viel km/h grün, orange und rot"] },
+		{ "version": "1.74", "datum": "29.12.2026", "punkte": ["Größere kleine Werte unter Watt und Puls"] },
+		{ "version": "1.73", "punkte": ["Varia: Radar direkt in der App, Rücklicht über den Karoo, Radar läuft auch bei ausgeschaltetem Licht"] },
+		{ "version": "1.47", "datum": "21.12.2026", "punkte": ["Entfernung für Abbiegehinweise einstellbar, 100 bis 1000 m", "Abbiegehinweis groß auf allen Seiten, auch auf der Karte"] },
+		{ "version": "1.46", "datum": "21.12.2026", "punkte": ["Leistung, Kadenz und Puls direkt unter dem Tempo", "Großer Abbiegehinweis über Tempo und Wind", "Zeiten fürs Autolicht einstellbar"] },
+		{ "version": "1.45", "datum": "21.12.2026", "punkte": ["Geist: gegen Bestzeit, letzte Fahrt oder Tempo, mit eigenem Feld und Höhenprofil", "Kraftreserve (W′) am Berg mit Warnung", "Bergwerte blau hinterlegt", "Autolicht schaltet zuverlässig bei gleichbleibender Dunkelheit"] },
+		{ "version": "1.44", "punkte": ["Rücklicht schaltet bei Dunkelheit über den Helligkeitssensor", "Tasten am Karoo: Licht, Essen und Trinken, Regensperre, Radarton"] },
+		{ "version": "1.43", "punkte": ["Alle weiteren Felder neu gestaltet: Karte, Profil, Reifen, Halte, Geräte, Musik"] },
+		{ "version": "1.42", "punkte": ["Radarton je nach Tempo der Autos", "Hinweis vor dem nächsten Anstieg", "Warnung bei Ankunft im Dunkeln", "Zusammenfassung der letzten Tour"] },
+		{ "version": "1.41", "punkte": ["Watt, Kadenz und Puls: Antippen wechselt Durchschnitt, Maximum, aus", "Bergansicht im Anstieg"] }
+	]
+}

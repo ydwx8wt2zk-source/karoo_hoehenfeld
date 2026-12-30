@@ -1,0 +1,1077 @@
+/* karoo.css · Version 7 · 29.12.2026 21:13 */
+
+/* Schmale Zahlenschrift wie in der App (Roboto Condensed, OFL) */
+@font-face {
+	font-family: "KarooZahlen";
+	src: url("../fonts/zahlen_schmal.woff2") format("woff2");
+	font-weight: 700;
+	font-display: swap;
+}
+:root {
+	--grund: #0b0f14;
+	--flaeche: #121821;
+	--flaeche-2: #18202b;
+	--linie: rgba(255, 255, 255, .08);
+	--text: #eef2f6;
+	--neben: #93a1b1;
+	--gruen: #22c55e;
+	--blau: #2f7df6;
+	--gelb: #ffd21f;
+	--rot: #ef4444;
+	--rund: 20px;
+	--schrift: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+	color-scheme: dark;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+html {
+	scroll-behavior: smooth;
+	scroll-padding-top: 80px;
+}
+
+body {
+	margin: 0;
+	font-family: var(--schrift);
+	background:
+		radial-gradient(1200px 600px at 85% -10%, rgba(47, 125, 246, .18), transparent 60%),
+		radial-gradient(900px 500px at -10% 30%, rgba(34, 197, 94, .12), transparent 60%),
+		var(--grund);
+	color: var(--text);
+	line-height: 1.55;
+	-webkit-font-smoothing: antialiased;
+	overflow-x: clip;
+}
+
+a {
+	color: inherit;
+}
+
+img {
+	display: block;
+	max-width: 100%;
+	height: auto;
+}
+
+.i {
+	width: 1.2em;
+	height: 1.2em;
+	flex: none;
+	vertical-align: -.2em;
+}
+
+.spiegeln {
+	transform: scaleX(-1);
+}
+
+/* Kopfleiste aus Glas */
+.kopf {
+	position: sticky;
+	top: 0;
+	z-index: 20;
+	display: flex;
+	align-items: center;
+	gap: 24px;
+	padding: 14px clamp(16px, 4vw, 48px);
+	background: rgba(11, 15, 20, .65);
+	backdrop-filter: blur(14px) saturate(160%);
+	-webkit-backdrop-filter: blur(14px) saturate(160%);
+	border-bottom: 1px solid var(--linie);
+}
+
+.marke {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	font-weight: 800;
+	font-size: 1.1rem;
+	text-decoration: none;
+}
+
+.marke .i {
+	color: var(--gruen);
+	width: 26px;
+	height: 26px;
+}
+
+.menue {
+	display: flex;
+	gap: 22px;
+	margin-left: auto;
+}
+
+.menue a {
+	color: var(--neben);
+	text-decoration: none;
+	font-weight: 600;
+	font-size: .95rem;
+	transition: color .2s;
+}
+
+.menue a:hover {
+	color: var(--text);
+}
+
+/* Knöpfe */
+.knopf {
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	padding: 14px 22px;
+	border-radius: 999px;
+	background: linear-gradient(135deg, var(--gruen), #16a34a);
+	color: #04140a;
+	font-weight: 800;
+	text-decoration: none;
+	box-shadow: 0 10px 30px -10px rgba(34, 197, 94, .6);
+	transition: transform .2s, box-shadow .2s;
+}
+
+.knopf:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 16px 36px -12px rgba(34, 197, 94, .75);
+}
+
+.knopf small {
+	display: block;
+	font-weight: 600;
+	font-size: .75rem;
+	opacity: .75;
+}
+
+.knopf--leise {
+	background: var(--flaeche-2);
+	color: var(--text);
+	box-shadow: inset 0 0 0 1px var(--linie);
+}
+
+.knopf--leise:hover {
+	box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .25);
+}
+
+.knopf--klein {
+	padding: 9px 16px;
+	font-size: .9rem;
+}
+
+/* Einstieg */
+.held {
+	display: grid;
+	grid-template-columns: 1.1fr 1fr;
+	align-items: center;
+	gap: 48px;
+	max-width: 1180px;
+	margin: 0 auto;
+	padding: clamp(40px, 8vw, 110px) clamp(16px, 4vw, 48px) 60px;
+}
+
+.marke-klein {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	padding: 6px 14px;
+	border-radius: 999px;
+	background: rgba(34, 197, 94, .1);
+	color: var(--gruen);
+	font-weight: 700;
+	font-size: .85rem;
+}
+
+h1 {
+	font-size: clamp(2.6rem, 6vw, 4.6rem);
+	line-height: 1.02;
+	letter-spacing: -.03em;
+	margin: 18px 0;
+}
+
+.verlauf {
+	background: linear-gradient(90deg, var(--gruen), var(--blau) 55%, var(--gelb));
+	-webkit-background-clip: text;
+	background-clip: text;
+	color: transparent;
+}
+
+.einleitung {
+	font-size: 1.15rem;
+	color: var(--neben);
+	max-width: 36em;
+}
+
+.aktionen {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	margin: 28px 0 14px;
+}
+
+.fein {
+	color: var(--neben);
+	font-size: .9rem;
+}
+
+.held__bild {
+	position: relative;
+	height: 600px;
+}
+
+/* Karoo als Gerät */
+/* Gerätebild mit leerem Display, die Bildschirme liegen genau darin */
+.geraet {
+	position: relative;
+	width: 330px;
+	aspect-ratio: 510 / 830;
+	background: url("../img/geraet.webp") center / contain no-repeat;
+	filter: drop-shadow(0 40px 40px rgba(0, 0, 0, .55));
+}
+
+.schirm {
+	position: absolute;
+	left: 16.47%;
+	top: 17.83%;
+	width: 67.06%;
+	height: 62.34%;
+	overflow: hidden;
+	background: #000;
+}
+
+.schirm img {
+	width: 100%;
+	height: 100%;
+}
+
+.geraet--schwebend {
+	position: absolute;
+	left: 8%;
+	top: 0;
+	z-index: 2;
+	animation: schweben 7s ease-in-out infinite;
+}
+
+.geraet--hinten {
+	position: absolute;
+	right: 0;
+	top: 70px;
+	transform: rotate(6deg) scale(.88);
+	opacity: .75;
+	filter: saturate(.9);
+}
+
+@keyframes schweben {
+	50% {
+		transform: translateY(-14px) rotate(-1.5deg);
+	}
+}
+
+/* Bereiche */
+.bereich {
+	max-width: 1180px;
+	margin: 0 auto;
+	padding: 80px clamp(16px, 4vw, 48px);
+}
+
+h2 {
+	font-size: clamp(2rem, 4vw, 2.8rem);
+	letter-spacing: -.02em;
+	margin: 0 0 12px;
+}
+
+.unter {
+	color: var(--neben);
+	margin: 0 0 28px;
+}
+
+.mitte {
+	text-align: center;
+	margin-top: 36px;
+}
+
+.kacheln {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+	gap: 16px;
+	margin-top: 32px;
+}
+
+.kachel {
+	position: relative;
+	padding: 24px;
+	border-radius: var(--rund);
+	background: var(--flaeche);
+	box-shadow: inset 0 0 0 1px var(--linie);
+	overflow: hidden;
+	transition: transform .25s, box-shadow .25s;
+}
+
+.kachel::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background: radial-gradient(400px 160px at var(--mx, 50%) var(--my, 0%), rgba(47, 125, 246, .18), transparent 70%);
+	opacity: 0;
+	transition: opacity .3s;
+}
+
+.kachel:hover {
+	transform: translateY(-3px);
+	box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .16);
+}
+
+.kachel:hover::before {
+	opacity: 1;
+}
+
+.kachel > .i {
+	width: 34px;
+	height: 34px;
+	padding: 7px;
+	border-radius: 10px;
+	background: rgba(34, 197, 94, .12);
+	color: var(--gruen);
+}
+
+.kachel h3 {
+	margin: 14px 0 6px;
+}
+
+.kachel p {
+	margin: 0;
+	color: var(--neben);
+}
+
+/* Interaktive Anleitung */
+.tabs {
+	display: inline-flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	padding: 6px;
+	border-radius: 999px;
+	background: var(--flaeche);
+	box-shadow: inset 0 0 0 1px var(--linie);
+	margin-bottom: 28px;
+}
+
+.tab {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	padding: 9px 16px;
+	border: 0;
+	border-radius: 999px;
+	background: transparent;
+	color: var(--neben);
+	font: inherit;
+	font-weight: 700;
+	cursor: pointer;
+	transition: background .2s, color .2s;
+}
+
+.tab[aria-selected="true"] {
+	background: var(--text);
+	color: var(--grund);
+}
+
+.lehre {
+	display: grid;
+	grid-template-columns: auto 1fr;
+	gap: 40px;
+	align-items: start;
+}
+
+.lehre__geraet {
+	position: sticky;
+	top: 84px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.geraet--lehre {
+	width: 420px;
+}
+
+/* Der Simulator nutzt das ganze Display mit Statusleiste */
+.schirm--voll {
+	top: 11.45%;
+	height: 68.67%;
+	cursor: pointer;
+	touch-action: manipulation;
+}
+
+.schirm[hidden] {
+	display: none;
+}
+
+.masshinweis {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin: 10px 0 0;
+	color: var(--neben);
+	font-size: .85rem;
+}
+
+.textknopf {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 6px 10px;
+	border: 0;
+	border-radius: 999px;
+	background: var(--flaeche);
+	color: var(--text);
+	font: inherit;
+	font-weight: 700;
+	cursor: pointer;
+}
+
+.textknopf:hover {
+	background: var(--flaeche-2);
+}
+
+/* Schieber und Szenen */
+.sim {
+	padding: 22px;
+	border-radius: var(--rund);
+	background: var(--flaeche);
+	box-shadow: inset 0 0 0 1px var(--linie);
+}
+
+.sim[hidden],
+.karte[hidden],
+.liste[hidden] {
+	display: none;
+}
+
+.sim__kopf {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+}
+
+.tabs--klein {
+	margin: 0;
+	background: var(--flaeche-2);
+}
+
+.tabs--klein .tab {
+	padding: 7px 13px;
+	font-size: .9rem;
+}
+
+.schalter {
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	font-weight: 700;
+	cursor: pointer;
+}
+
+.schalter input {
+	appearance: none;
+	width: 46px;
+	height: 26px;
+	margin: 0;
+	border-radius: 999px;
+	background: var(--flaeche-2);
+	box-shadow: inset 0 0 0 1px var(--linie);
+	position: relative;
+	cursor: pointer;
+	transition: background .2s;
+}
+
+.schalter input::after {
+	content: "";
+	position: absolute;
+	top: 3px;
+	left: 3px;
+	width: 20px;
+	height: 20px;
+	border-radius: 50%;
+	background: #fff;
+	transition: transform .2s;
+}
+
+.schalter input:checked {
+	background: var(--blau);
+}
+
+.schalter input:checked::after {
+	transform: translateX(20px);
+}
+
+.szenen {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 18px 0;
+}
+
+.szene {
+	display: inline-flex;
+	align-items: center;
+	gap: 7px;
+	padding: 8px 14px;
+	border: 0;
+	border-radius: 999px;
+	background: var(--flaeche-2);
+	color: var(--text);
+	font: inherit;
+	font-weight: 700;
+	cursor: pointer;
+	transition: background .2s;
+}
+
+.szene:hover {
+	background: var(--blau);
+}
+
+.regler {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr));
+	gap: 14px 26px;
+}
+
+.regler__zeile {
+	display: block;
+}
+
+.regler__name {
+	display: flex;
+	justify-content: space-between;
+	gap: 10px;
+	font-weight: 700;
+	margin-bottom: 4px;
+}
+
+.regler__name b {
+	color: #6aa5ff;
+	font-variant-numeric: tabular-nums;
+	text-align: right;
+}
+
+.regler input[type="range"] {
+	--stand: 50%;
+	width: 100%;
+	height: 28px;
+	margin: 0;
+	appearance: none;
+	background: transparent;
+	cursor: pointer;
+}
+
+.regler input[type="range"]::-webkit-slider-runnable-track {
+	height: 6px;
+	border-radius: 9px;
+	background: linear-gradient(90deg, var(--gruen), var(--blau) var(--stand), var(--flaeche-2) var(--stand));
+}
+
+.regler input[type="range"]::-moz-range-track {
+	height: 6px;
+	border-radius: 9px;
+	background: linear-gradient(90deg, var(--gruen), var(--blau) var(--stand), var(--flaeche-2) var(--stand));
+}
+
+.regler input[type="range"]::-webkit-slider-thumb {
+	appearance: none;
+	width: 22px;
+	height: 22px;
+	margin-top: -8px;
+	border-radius: 50%;
+	background: #fff;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, .5);
+}
+
+.regler input[type="range"]::-moz-range-thumb {
+	width: 22px;
+	height: 22px;
+	border: 0;
+	border-radius: 50%;
+	background: #fff;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, .5);
+}
+
+.sim__tipp {
+	display: flex;
+	gap: 10px;
+	margin: 20px 0 0;
+	padding: 12px 14px;
+	border-radius: 12px;
+	background: rgba(47, 125, 246, .1);
+	color: #c9d3de;
+}
+
+.sim__tipp .i {
+	color: #6aa5ff;
+	margin-top: 2px;
+}
+
+/* Echte Größe einstellen */
+.mass {
+	width: min(560px, calc(100vw - 32px));
+	padding: 26px;
+	border: 0;
+	border-radius: var(--rund);
+	background: var(--flaeche);
+	color: var(--text);
+	box-shadow: 0 30px 80px rgba(0, 0, 0, .6);
+}
+
+.mass::backdrop {
+	background: rgba(0, 0, 0, .35);
+}
+
+.mass h3 {
+	margin: 0 0 6px;
+	font-size: 1.4rem;
+}
+
+.mass p {
+	margin: 0 0 18px;
+	color: var(--neben);
+}
+
+.mass__karte {
+	display: grid;
+	place-items: center;
+	margin: 0 auto 18px;
+	border: 2px dashed var(--gruen);
+	border-radius: 12px;
+	color: var(--gruen);
+}
+
+.mass__karte .i {
+	width: 40px;
+	height: 40px;
+}
+
+.mass input[type="range"] {
+	width: 100%;
+	accent-color: var(--blau);
+}
+
+.mass__knoepfe {
+	display: flex;
+	justify-content: flex-end;
+	gap: 10px;
+	margin-top: 18px;
+}
+
+.flaeche img {
+	view-transition-name: karoo-bild;
+}
+
+.punkt {
+	position: absolute;
+	border: 0;
+	padding: 0;
+	background: transparent;
+	cursor: pointer;
+	border-radius: 8px;
+	transition: background .2s, box-shadow .2s;
+}
+
+.punkt span {
+	position: absolute;
+	left: 50%;
+	top: 50%;
+	display: grid;
+	place-items: center;
+	width: 26px;
+	height: 26px;
+	margin: -13px 0 0 -13px;
+	border-radius: 50%;
+	background: var(--blau);
+	color: #fff;
+	font-weight: 800;
+	font-size: .8rem;
+	box-shadow: 0 0 0 3px rgba(255, 255, 255, .9), 0 6px 14px rgba(0, 0, 0, .4);
+	transition: transform .2s;
+}
+
+.punkt::after {
+	content: "";
+	position: absolute;
+	left: 50%;
+	top: 50%;
+	width: 26px;
+	height: 26px;
+	margin: -13px 0 0 -13px;
+	border-radius: 50%;
+	animation: puls 2.4s ease-out infinite;
+}
+
+@keyframes puls {
+	0% {
+		box-shadow: 0 0 0 0 rgba(47, 125, 246, .7);
+	}
+
+	100% {
+		box-shadow: 0 0 0 18px rgba(47, 125, 246, 0);
+	}
+}
+
+.punkt:hover span,
+.punkt.aktiv span {
+	transform: scale(1.2);
+}
+
+.punkt.aktiv {
+	background: rgba(47, 125, 246, .22);
+	box-shadow: inset 0 0 0 3px var(--blau);
+}
+
+.punkt.aktiv::after {
+	animation: none;
+}
+
+.erklaerung__einleitung {
+	color: var(--neben);
+	margin-top: 0;
+}
+
+.karte {
+	padding: 24px;
+	border-radius: var(--rund);
+	background: linear-gradient(160deg, var(--flaeche-2), var(--flaeche));
+	box-shadow: inset 0 0 0 1px var(--linie);
+}
+
+.karte__nummer {
+	display: inline-grid;
+	place-items: center;
+	width: 34px;
+	height: 34px;
+	border-radius: 50%;
+	background: var(--blau);
+	font-weight: 800;
+}
+
+.karte h3 {
+	font-size: 1.5rem;
+	margin: 12px 0 6px;
+}
+
+.karte p {
+	margin: 0;
+	color: #c9d3de;
+	font-size: 1.05rem;
+}
+
+.karte__schritte {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	margin-top: 20px;
+	color: var(--neben);
+	font-weight: 700;
+}
+
+.rund {
+	display: grid;
+	place-items: center;
+	width: 42px;
+	height: 42px;
+	border: 0;
+	border-radius: 50%;
+	background: var(--flaeche-2);
+	color: var(--text);
+	box-shadow: inset 0 0 0 1px var(--linie);
+	cursor: pointer;
+}
+
+.rund:hover {
+	background: var(--blau);
+}
+
+.liste {
+	list-style: none;
+	padding: 0;
+	margin: 20px 0 0;
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+	gap: 8px;
+}
+
+.liste button {
+	width: 100%;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 10px 12px;
+	border: 0;
+	border-radius: 12px;
+	background: transparent;
+	color: var(--neben);
+	font: inherit;
+	text-align: left;
+	cursor: pointer;
+}
+
+.liste button b {
+	display: grid;
+	place-items: center;
+	width: 22px;
+	height: 22px;
+	border-radius: 50%;
+	background: var(--flaeche-2);
+	font-size: .75rem;
+	color: var(--text);
+}
+
+.liste button:hover,
+.liste button.aktiv {
+	background: var(--flaeche);
+	color: var(--text);
+}
+
+.liste button.aktiv b {
+	background: var(--blau);
+}
+
+/* Neuigkeiten */
+.zeitleiste {
+	list-style: none;
+	padding: 0;
+	margin: 32px 0 0;
+	position: relative;
+}
+
+.zeitleiste::before {
+	content: "";
+	position: absolute;
+	left: 15px;
+	top: 6px;
+	bottom: 6px;
+	width: 2px;
+	background: linear-gradient(var(--gruen), var(--blau), transparent);
+}
+
+.zeitleiste > li {
+	position: relative;
+	padding: 0 0 28px 52px;
+}
+
+.zeitleiste > li::before {
+	content: "";
+	position: absolute;
+	left: 8px;
+	top: 6px;
+	width: 16px;
+	height: 16px;
+	border-radius: 50%;
+	background: var(--grund);
+	box-shadow: 0 0 0 3px var(--gruen);
+}
+
+.zeitleiste h3 {
+	margin: 0;
+	display: flex;
+	align-items: baseline;
+	gap: 12px;
+}
+
+.zeitleiste h3 small {
+	color: var(--neben);
+	font-weight: 600;
+	font-size: .85rem;
+}
+
+.zeitleiste ul {
+	margin: 8px 0 0;
+	padding-left: 18px;
+	color: #c9d3de;
+}
+
+.neu {
+	padding: 2px 10px;
+	border-radius: 999px;
+	background: rgba(34, 197, 94, .15);
+	color: var(--gruen);
+	font-size: .75rem;
+}
+
+/* Installieren */
+.schritte {
+	list-style: none;
+	padding: 0;
+	margin: 32px 0 0;
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+	gap: 16px;
+}
+
+.schritte li {
+	padding: 26px;
+	border-radius: var(--rund);
+	background: var(--flaeche);
+	box-shadow: inset 0 0 0 1px var(--linie);
+}
+
+.schritte span {
+	display: inline-grid;
+	place-items: center;
+	width: 40px;
+	height: 40px;
+	border-radius: 12px;
+	background: linear-gradient(135deg, var(--gruen), var(--blau));
+	color: #fff;
+	font-weight: 800;
+}
+
+.schritte h3 {
+	margin: 14px 0 4px;
+}
+
+.schritte p {
+	margin: 0;
+	color: var(--neben);
+}
+
+.schritte a {
+	color: var(--gruen);
+}
+
+/* Fuß */
+.fuss {
+	border-top: 1px solid var(--linie);
+	padding: 32px clamp(16px, 4vw, 48px);
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	gap: 12px;
+	color: var(--neben);
+	font-size: .9rem;
+}
+
+.fuss p {
+	margin: 0;
+	display: flex;
+	gap: 18px;
+	align-items: center;
+}
+
+.fuss a {
+	text-decoration: none;
+	display: inline-flex;
+	gap: 6px;
+	align-items: center;
+}
+
+.fuss a:hover {
+	color: var(--text);
+}
+
+/* Einblenden beim Scrollen */
+.einblenden {
+	opacity: 0;
+	transform: translateY(18px);
+	transition: opacity .7s ease, transform .7s ease;
+}
+
+.einblenden.sichtbar {
+	opacity: 1;
+	transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation: none !important;
+		transition: none !important;
+	}
+
+	.einblenden {
+		opacity: 1;
+		transform: none;
+	}
+}
+
+@media (max-width: 900px) {
+	.menue {
+		display: none;
+	}
+
+	.kopf .knopf--klein {
+		margin-left: auto;
+	}
+
+	.held {
+		grid-template-columns: 1fr;
+	}
+
+	.held__bild {
+		height: 470px;
+	}
+
+	.geraet {
+		width: 260px;
+	}
+
+	.geraet--hinten {
+		right: 2%;
+	}
+
+	.lehre {
+		grid-template-columns: 1fr;
+	}
+
+	.lehre__geraet {
+		position: static;
+	}
+
+	.geraet--lehre {
+		width: min(380px, 100%);
+	}
+}
+
+button.knopf {
+	border: 0;
+	font: inherit;
+	font-weight: 800;
+	cursor: pointer;
+}
+
+/* Knöpfe unter dem Gerät im Simulator */
+.fahrknoepfe {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 8px;
+	margin-top: 12px;
+}
+
+.fahrknoepfe[hidden] {
+	display: none;
+}
+
+.szene--radar {
+	background: #ffe600;
+	color: #000;
+}
+
+.szene--radar:hover {
+	background: #ff0a1e;
+	color: #fff;
+}
+
+/* Marken auf den Schiebern: ab hier ändert sich das Display */
+.regler__bahn {
+	position: relative;
+	display: block;
+}
+
+.marke {
+	position: absolute;
+	left: calc(11px + (100% - 22px) * var(--pos));
+	top: 19px;
+	width: 3px;
+	height: 8px;
+	margin-left: -1.5px;
+	border-radius: 2px;
+	background: var(--farbe);
+}

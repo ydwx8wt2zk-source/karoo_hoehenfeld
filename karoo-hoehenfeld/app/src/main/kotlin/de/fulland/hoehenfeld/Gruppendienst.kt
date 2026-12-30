@@ -1,7 +1,7 @@
 /*
  * Datei: Gruppendienst.kt
- * Version: 1.1.0
- * Geändert: 19.12.2026 16:54
+ * Version: 1.2.0
+ * Geändert: 30.12.2026 08:23
  */
 package de.fulland.hoehenfeld
 
@@ -164,7 +164,7 @@ class Gruppendienst(private val context: Context, private val netz: Netz) {
 	private fun JSONArray?.objekte(): List<JSONObject> = this?.let { liste -> (0 until liste.length()).mapNotNull { liste.optJSONObject(it) } }.orEmpty()
 
 	private companion object {
-		const val ADRESSE = "https://karoo.fulland.bike/"
+		const val ADRESSE = "https://karooapp.feldermaus.de/"
 		const val WARTEN_MS = 10 * 60_000L
 	}
 }

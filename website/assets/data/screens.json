@@ -1,0 +1,560 @@
+{
+	"_kopf": "screens.json · Version 5 · 29.12.2026 21:12",
+	"screens": [
+		{
+			"id": "ausprobieren",
+			"titel": "Ausprobieren",
+			"icon": "adjustments",
+			"sim": true,
+			"text": "Schieb an den Werten und tippe aufs Display wie auf dem Karoo. Die Seite wird live nachgezeichnet, sehr nah an der App, aber nicht pixelgleich.",
+			"punkte": []
+		},
+		{
+			"id": "komplett",
+			"titel": "Komplettseite",
+			"icon": "gauge",
+			"bild": "assets/img/komplett.webp",
+			"text": "Alles Wichtige auf einer Seite. Tippe auf einen Punkt oder geh die Felder der Reihe nach durch.",
+			"punkte": [
+				{
+					"x": 0,
+					"y": 0,
+					"b": 340,
+					"h": 150,
+					"titel": "Tempo",
+					"text": "In km/h, die Nachkommastelle klein. Die Fläche dahinter zeigt das Tempo der letzten zehn Minuten, die feine Linie deinen Schnitt. Der Pfeil neben km/h zeigt, ob du gerade schneller oder langsamer wirst. Antippen öffnet den Schnellzugriff."
+				},
+				{
+					"x": 0,
+					"y": 150,
+					"b": 240,
+					"h": 46,
+					"titel": "Gegen- oder Rückenwind",
+					"text": "In km/h, wie stark der Wind gerade bremst oder schiebt. Die Farbe des Kopfs zeigt es auch: grün Rückenwind, orange und rot Gegenwind. Ab wie viel km/h, stellst du in der App unter Wetter ein."
+				},
+				{
+					"x": 340,
+					"y": 0,
+					"b": 140,
+					"h": 150,
+					"titel": "Windpfeil",
+					"text": "Zeigt nach oben bei Rückenwind. Der Bogen am Rand zeigt, von welcher Seite Seitenwind kommt."
+				},
+				{
+					"x": 240,
+					"y": 150,
+					"b": 240,
+					"h": 46,
+					"titel": "Wind, Böen, Temperatur",
+					"text": "14/26 heißt Wind 14, Böen 26 km/h."
+				},
+				{
+					"x": 0,
+					"y": 196,
+					"b": 196,
+					"h": 190,
+					"titel": "Leistung",
+					"text": "Watt mit Zone. Die Marke am feinen Innenkreis zeigt deine NP, die blasse Spur hinter dem Zeiger die letzten 30 Sekunden. Über der FTP bekommt die Kachel einen orangen Rahmen. Antippen schaltet den kleinen Wert: Durchschnitt, Maximum, aus."
+				},
+				{
+					"x": 196,
+					"y": 196,
+					"b": 88,
+					"h": 190,
+					"titel": "Kadenz",
+					"text": "Der grüne Bereich liegt bei 80 bis 95."
+				},
+				{
+					"x": 284,
+					"y": 196,
+					"b": 196,
+					"h": 190,
+					"titel": "Puls",
+					"text": "Mit Zone, darunter der Durchschnitt. Die Marke am Innenkreis zeigt den Durchschnitt, die Spur die letzten 30 Sekunden."
+				},
+				{
+					"x": 0,
+					"y": 386,
+					"b": 240,
+					"h": 110,
+					"titel": "Strecke",
+					"text": "Gefahren, rechts der Rest bis zum Ziel. Der Balken zeigt den Fortschritt."
+				},
+				{
+					"x": 240,
+					"y": 386,
+					"b": 240,
+					"h": 110,
+					"titel": "Schnitt",
+					"text": "Rechts, wie viel schneller oder langsamer du gerade bist. Läuft ein Geist, steht hier dein Abstand zu ihm."
+				},
+				{
+					"x": 0,
+					"y": 496,
+					"b": 120,
+					"h": 136,
+					"titel": "Höhe",
+					"text": "In Metern, darunter das Gelände mit deiner Position. Mit Route ist es nach Steigung eingefärbt, voraus blasser."
+				},
+				{
+					"x": 120,
+					"y": 496,
+					"b": 120,
+					"h": 136,
+					"titel": "Steigung",
+					"text": "In Prozent. Ab 2 % füllt sich die Kachel von unten in der Farbe der Steigung, voll bei 15 %."
+				},
+				{
+					"x": 240,
+					"y": 496,
+					"b": 120,
+					"h": 136,
+					"titel": "Climb-Index",
+					"text": "Gesammelte Höhenmeter je Kilometer."
+				},
+				{
+					"x": 360,
+					"y": 496,
+					"b": 120,
+					"h": 136,
+					"titel": "Höhenmeter",
+					"text": "Bergauf, bisher gesammelt."
+				},
+				{
+					"x": 0,
+					"y": 632,
+					"b": 196,
+					"h": 94,
+					"titel": "Essen und Trinken",
+					"text": "Zeit bis zur nächsten Pause, darunter die verbrauchten kcal. Antippen bestätigt die Pause."
+				},
+				{
+					"x": 196,
+					"y": 632,
+					"b": 176,
+					"h": 94,
+					"titel": "Gang",
+					"text": "Gang und Stelle auf der Kassette."
+				},
+				{
+					"x": 372,
+					"y": 632,
+					"b": 108,
+					"h": 94,
+					"titel": "Rücklicht",
+					"text": "Auto, An oder Aus. Bei Auto leuchtet es am Tag nur, wenn ein Auto kommt oder es dunkel ist."
+				}
+			]
+		},
+		{
+			"id": "einzelfelder",
+			"titel": "Eigene Seiten",
+			"icon": "layout-grid",
+			"bild": "assets/img/einzelfelder.webp",
+			"text": "Jeder Wert der Komplettseite gibt es auch als einzelnes Datenfeld. Im Karoo-Profil heißen sie KA_ und lassen sich frei anordnen, klein, halb oder ganz breit.",
+			"punkte": [
+				{
+					"x": 0,
+					"y": 0,
+					"b": 480,
+					"h": 150,
+					"titel": "KA_Tempo & Wind",
+					"text": "Tempo auf der Windfarbe, darunter Gegen- oder Rückenwind. Bei Abbiegungen erscheint hier der Hinweis."
+				},
+				{
+					"x": 0,
+					"y": 150,
+					"b": 240,
+					"h": 150,
+					"titel": "KA_Watt",
+					"text": "Fläche in Zonenfarbe, unten die Zonen als Leiste. Antippen schaltet NP, Maximum oder aus."
+				},
+				{
+					"x": 240,
+					"y": 150,
+					"b": 240,
+					"h": 150,
+					"titel": "KA_Puls",
+					"text": "Wie Watt, darunter Durchschnitt oder Maximum."
+				},
+				{
+					"x": 0,
+					"y": 300,
+					"b": 240,
+					"h": 150,
+					"titel": "KA_Steigung",
+					"text": "In der Farbe der Steigung."
+				},
+				{
+					"x": 240,
+					"y": 300,
+					"b": 240,
+					"h": 150,
+					"titel": "KA_Climb-Index",
+					"text": "Höhenmeter je Kilometer, farbig ab 5."
+				},
+				{
+					"x": 0,
+					"y": 450,
+					"b": 240,
+					"h": 150,
+					"titel": "KA_Trinken & Essen",
+					"text": "Zeit bis zur nächsten Pause und kcal. Antippen bestätigt."
+				},
+				{
+					"x": 240,
+					"y": 450,
+					"b": 240,
+					"h": 150,
+					"titel": "KA_Radar & Licht",
+					"text": "Radarakku und Licht. Antippen schaltet das Licht weiter."
+				},
+				{
+					"x": 0,
+					"y": 600,
+					"b": 480,
+					"h": 126,
+					"titel": "KA_Höhenprofil",
+					"text": "Profil mit deiner Position, am Berg der Anstieg. Dazu gibt es Kadenz, Strecke, Ø km/h, Anstieg, Höhe, Gang, AXS-Akku und Bis zum Gipfel."
+				}
+			]
+		},
+		{
+			"id": "berg",
+			"titel": "Am Berg",
+			"icon": "mountain",
+			"bild": "assets/img/berg.webp",
+			"text": "Mit Route wechselt die Seite im Anstieg in die Bergansicht.",
+			"punkte": [
+				{
+					"x": 0,
+					"y": 386,
+					"b": 480,
+					"h": 96,
+					"titel": "Bis zum Gipfel",
+					"text": "Blau hinterlegt: Kilometer, Höhenmeter und Zeit bis oben. Antippen holt Strecke und Schnitt zurück."
+				},
+				{
+					"x": 0,
+					"y": 482,
+					"b": 480,
+					"h": 14,
+					"titel": "Kraftreserve",
+					"text": "Mit Powermeter: wie viel Kraft über der FTP dir noch bleibt (W′-Balance). Grün, orange, unter 25 % rot."
+				},
+				{
+					"x": 0,
+					"y": 496,
+					"b": 184,
+					"h": 136,
+					"titel": "Steigung",
+					"text": "Die aktuelle Steigung groß in ihrer Farbe."
+				},
+				{
+					"x": 184,
+					"y": 496,
+					"b": 296,
+					"h": 136,
+					"titel": "Der ganze Anstieg",
+					"text": "Das Profil bis zum Gipfel. Der Punkt bist du, der gefahrene Teil wird blass."
+				}
+			]
+		},
+		{
+			"id": "reserve",
+			"titel": "Reserve leer",
+			"icon": "battery-charging",
+			"bild": "assets/img/reserve.webp",
+			"text": "Fällt die Kraftreserve unter 25 %, wird es rot.",
+			"punkte": [
+				{
+					"x": 0,
+					"y": 496,
+					"b": 184,
+					"h": 136,
+					"titel": "Reserve",
+					"text": "Statt der Steigung steht die Reserve in Prozent. Ein Hinweis mit Ton sagt, wie lange es so noch geht."
+				},
+				{
+					"x": 0,
+					"y": 482,
+					"b": 480,
+					"h": 14,
+					"titel": "Balken",
+					"text": "Leert sich über der FTP und füllt sich darunter langsam wieder."
+				}
+			]
+		},
+		{
+			"id": "abbiegen",
+			"titel": "Abbiegen",
+			"icon": "arrow-bear-right",
+			"bild": "assets/img/abbiegen.webp",
+			"text": "Vor jeder Kurve legt sich ein großer Hinweis über das Tempo, auf Wunsch auf allen Seiten.",
+			"punkte": [
+				{
+					"x": 0,
+					"y": 0,
+					"b": 330,
+					"h": 150,
+					"titel": "Pfeil und Entfernung",
+					"text": "Ab einstellbarer Entfernung, 100 bis 1000 m. Die Fläche läuft dunkler voll, bis du abbiegst."
+				},
+				{
+					"x": 0,
+					"y": 150,
+					"b": 260,
+					"h": 46,
+					"titel": "Richtung und Zeit",
+					"text": "Wohin und in wie vielen Sekunden."
+				},
+				{
+					"x": 260,
+					"y": 150,
+					"b": 220,
+					"h": 46,
+					"titel": "Nach der Kurve",
+					"text": "Wind und Steigung, die dich danach erwarten."
+				}
+			]
+		},
+		{
+			"id": "geist",
+			"titel": "Geist",
+			"icon": "ghost-2",
+			"bild": "assets/img/geist.webp",
+			"text": "Fahr gegen deine Bestzeit, deine letzte Fahrt oder ein festes Tempo.",
+			"punkte": [
+				{
+					"x": 240,
+					"y": 386,
+					"b": 240,
+					"h": 110,
+					"titel": "Abstand",
+					"text": "Grün vorn, rot zurück, grau gleichauf. Antippen wechselt Bestzeit, Letzte und Tempo."
+				},
+				{
+					"x": 0,
+					"y": 386,
+					"b": 240,
+					"h": 110,
+					"titel": "Strecke",
+					"text": "Bleibt sichtbar, auch während ein Geist läuft."
+				}
+			]
+		},
+		{
+			"id": "karte",
+			"titel": "Karte",
+			"icon": "map",
+			"bild": "assets/img/karte.webp",
+			"text": "Das Kartenfeld gehört unten auf die Kartenseite des Karoo und fasst das Wichtigste zusammen.",
+			"punkte": [
+				{
+					"x": 0,
+					"y": 0,
+					"b": 480,
+					"h": 514,
+					"titel": "Karte",
+					"text": "Die Karte des Karoo mit deiner Route. Vor einer Kurve legt sich der große Abbiegehinweis oben darüber."
+				},
+				{
+					"x": 0,
+					"y": 514,
+					"b": 240,
+					"h": 126,
+					"titel": "Tempo und Wind",
+					"text": "Tempo, Wind und Temperatur, gefärbt wie auf der Komplettseite."
+				},
+				{
+					"x": 240,
+					"y": 514,
+					"b": 240,
+					"h": 80,
+					"titel": "Ankunft",
+					"text": "Als Uhrzeit, gerechnet mit deinem bisherigen Tempo einschließlich Pausen. Violett heißt: Ankunft nach Sonnenuntergang."
+				},
+				{
+					"x": 240,
+					"y": 594,
+					"b": 240,
+					"h": 46,
+					"titel": "Rest",
+					"text": "Kilometer bis zum Ziel, ohne Route die gefahrenen Kilometer."
+				},
+				{
+					"x": 0,
+					"y": 640,
+					"b": 480,
+					"h": 86,
+					"titel": "Untere Zeile",
+					"text": "Puls, Watt, Steigung und die Höhenmeter, die noch kommen. Farbig ab Zone 4 und bei Steigung."
+				}
+			]
+		},
+		{
+			"id": "profil",
+			"titel": "Profil",
+			"icon": "trending-up",
+			"bild": "assets/img/profil.webp",
+			"text": "Das Höhenprofil zeigt die Strecke vor dir. Es braucht eine geladene Route.",
+			"punkte": [
+				{
+					"x": 0,
+					"y": 0,
+					"b": 480,
+					"h": 58,
+					"titel": "Entfernung",
+					"text": "Antippen wechselt zwischen 5, 10, 20 km und dem ganzen Rest. Daneben die Höhenmeter bis dahin."
+				},
+				{
+					"x": 0,
+					"y": 58,
+					"b": 480,
+					"h": 177,
+					"titel": "Profil",
+					"text": "Der Punkt links bist du. Die Farben zeigen die Steigung, das Schild die steilste Stelle."
+				},
+				{
+					"x": 0,
+					"y": 235,
+					"b": 480,
+					"h": 42,
+					"titel": "Windpfeile",
+					"text": "Wind je Abschnitt: grün schiebt, grau kommt von der Seite, orange und rot bremsen."
+				},
+				{
+					"x": 0,
+					"y": 277,
+					"b": 480,
+					"h": 88,
+					"titel": "Nächster Anstieg",
+					"text": "Entfernung, Länge und durchschnittliche Steigung."
+				},
+				{
+					"x": 0,
+					"y": 365,
+					"b": 480,
+					"h": 361,
+					"titel": "Im Anstieg",
+					"text": "Unten stehen Kilometer und Höhenmeter bis oben und die Steigung, die im Schnitt noch kommt. Hier nachts."
+				}
+			]
+		},
+		{
+			"id": "reifen",
+			"titel": "Reifendruck",
+			"icon": "circle-dot",
+			"bild": "assets/img/reifen.webp",
+			"text": "Braucht Drucksensoren wie SRAM TyreWiz. Hinten ist links, vorn ist rechts.",
+			"punkte": [
+				{
+					"x": 0,
+					"y": 0,
+					"b": 240,
+					"h": 280,
+					"titel": "Hinten",
+					"text": "Druck und Ziel. Grün passt, orange etwas daneben, rot viel zu niedrig, blau ohne Ziel."
+				},
+				{
+					"x": 240,
+					"y": 0,
+					"b": 240,
+					"h": 280,
+					"titel": "Vorn",
+					"text": "Zieldruck und erlaubte Abweichung kommen aus dem Karoo oder aus Menü → Reifendruck."
+				},
+				{
+					"x": 0,
+					"y": 280,
+					"b": 480,
+					"h": 85,
+					"titel": "Verlauf",
+					"text": "Stabil, oder wie viel Druck in welcher Zeit verloren ging."
+				},
+				{
+					"x": 240,
+					"y": 400,
+					"b": 240,
+					"h": 290,
+					"titel": "Luftverlust",
+					"text": "Verliert ein Reifen Luft, wird er rot und auf jeder Seite erscheint ein Fenster mit Ton. Gleichmäßiger Verlust in der Kälte löst keine Warnung aus."
+				}
+			]
+		},
+		{
+			"id": "musik",
+			"titel": "Musik",
+			"icon": "music",
+			"bild": "assets/img/musik.webp",
+			"text": "Steuert Spotify auf dem Handy. Die Musik läuft über Handy und Kopfhörer, der Karoo ist die Fernbedienung.",
+			"punkte": [
+				{
+					"x": 0,
+					"y": 0,
+					"b": 480,
+					"h": 165,
+					"titel": "Titel",
+					"text": "Titel, Interpret und wie weit der Song ist."
+				},
+				{
+					"x": 0,
+					"y": 170,
+					"b": 480,
+					"h": 240,
+					"titel": "Pause und Abspielen",
+					"text": "Die große Taste in der Mitte."
+				},
+				{
+					"x": 0,
+					"y": 410,
+					"b": 480,
+					"h": 155,
+					"titel": "Zurück und weiter",
+					"text": "Springt zum vorigen oder nächsten Titel."
+				},
+				{
+					"x": 0,
+					"y": 565,
+					"b": 160,
+					"h": 161,
+					"titel": "Zufall",
+					"text": "Schaltet die zufällige Reihenfolge."
+				},
+				{
+					"x": 160,
+					"y": 565,
+					"b": 160,
+					"h": 161,
+					"titel": "Wiederholen",
+					"text": "Wechselt zwischen aus, alles und ein Titel."
+				},
+				{
+					"x": 320,
+					"y": 565,
+					"b": 160,
+					"h": 161,
+					"titel": "Playlists",
+					"text": "Öffnet deine Listen, ein Tipp startet sie."
+				}
+			]
+		},
+		{
+			"id": "nacht",
+			"titel": "Nacht",
+			"icon": "moon",
+			"bild": "assets/img/nacht.webp",
+			"text": "Nach Sonnenuntergang wird die Seite dunkel und blendet nicht.",
+			"punkte": [
+				{
+					"x": 0,
+					"y": 0,
+					"b": 480,
+					"h": 196,
+					"titel": "Dunkle Farben",
+					"text": "Dieselben Felder auf dunkelgrauem Grund, die Farben gedämpft. Der Wechsel kommt mit dem Sonnenstand."
+				}
+			]
+		}
+	]
+}

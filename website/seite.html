@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<!-- seite.html · Version 5 · 29.12.2026 21:13 -->
+<html lang="de">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>KarooApp – Komplettseite, Radar, Geist und mehr für den Hammerhead Karoo</title>
+	<meta name="claude:search" content="Website für die KarooApp, eine Erweiterung für den Hammerhead-Fahrradcomputer. Dunkle, moderne Produktseite mit Download, Funktionskacheln, einer interaktiven Anleitung mit antippbaren Feldern auf Bildschirmfotos, Neuigkeiten je Version und Installationsschritten.">
+	<meta name="description" content="Kostenlose Erweiterung für den Hammerhead Karoo 3: alle Werte auf einer Seite, Radar mit Rücklicht-Automatik, Geist, Kraftreserve, große Abbiegehinweise.">
+	<meta name="theme-color" content="#0d1117">
+	<meta property="og:title" content="KarooApp für den Hammerhead Karoo">
+	<meta property="og:description" content="Alle Werte auf einer Seite, Radar, Geist, Kraftreserve und große Abbiegehinweise.">
+	<meta property="og:image" content="assets/img/komplett.webp">
+	<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+	<link rel="stylesheet" href="assets/css/karoo.css">
+	<script src="assets/js/simulator.js" defer></script>
+	<script src="assets/js/karoo.js" defer></script>
+</head>
+<body>
+
+	<header class="kopf">
+		<a class="marke" href="#start">
+			<svg class="i"><use href="assets/img/icons.svg#bike"></use></svg>
+			<span>KarooApp</span>
+		</a>
+		<nav class="menue" aria-label="Seitenbereiche">
+			<a href="#funktionen">Funktionen</a>
+			<a href="#anleitung">Anleitung</a>
+			<a href="#neuigkeiten">Neuigkeiten</a>
+			<a href="#installieren">Installieren</a>
+		</nav>
+		<a class="knopf knopf--klein" href="https://github.com/ydwx8wt2zk-source/karoo_hoehenfeld/releases/latest/download/KarooApp.apk">
+			<svg class="i"><use href="assets/img/icons.svg#download"></use></svg>
+			<span>APK</span>
+		</a>
+	</header>
+
+	<main>
+		<section class="held" id="start">
+			<div class="held__text">
+				<p class="marke-klein"><svg class="i"><use href="assets/img/icons.svg#sparkles"></use></svg> Für den Hammerhead Karoo 3</p>
+				<h1>Alles, was zählt.<br><span class="verlauf">Auf einen Blick.</span></h1>
+				<p class="einleitung">Tempo, Wind, Leistung, Puls, Berg, Radar und Rücklicht auf einer einzigen Seite. Dazu ein Geist, der gegen dich fährt, eine Kraftreserve für den Anstieg und Abbiegehinweise, die man nicht übersieht.</p>
+				<div class="aktionen">
+					<a class="knopf" href="https://github.com/ydwx8wt2zk-source/karoo_hoehenfeld/releases/latest/download/KarooApp.apk">
+						<svg class="i"><use href="assets/img/icons.svg#download"></use></svg>
+						<span>Herunterladen <small data-version>neueste Version</small></span>
+					</a>
+					<a class="knopf knopf--leise" href="#anleitung">
+						<svg class="i"><use href="assets/img/icons.svg#hand-click"></use></svg>
+						<span>Interaktiv ausprobieren</span>
+					</a>
+				</div>
+				<p class="fein" data-stand>Kostenlos · ohne Konto · Open Source auf GitHub</p>
+			</div>
+			<div class="held__bild">
+				<div class="geraet geraet--schwebend" data-echt>
+					<div class="schirm"><img src="assets/img/komplett.webp" width="480" height="726" alt="Komplettseite der KarooApp mit Tempo, Wind, Leistung, Puls, Strecke und Höhe"></div>
+				</div>
+				<div class="geraet geraet--hinten">
+					<div class="schirm"><img src="assets/img/abbiegen.webp" width="480" height="726" alt="Großer gelber Abbiegehinweis über dem Tempo" loading="lazy"></div>
+				</div>
+			</div>
+		</section>
+
+		<section class="bereich" id="funktionen">
+			<h2 class="einblenden">Was die App kann</h2>
+			<div class="kacheln">
+				<article class="kachel einblenden"><svg class="i"><use href="assets/img/icons.svg#gauge"></use></svg><h3>Komplettseite</h3><p>Sechzehn Werte in klaren Farben, lesbar auch bei Sonne und Tempo 40.</p></article>
+				<article class="kachel einblenden"><svg class="i"><use href="assets/img/icons.svg#layout-grid"></use></svg><h3>Eigene Seiten</h3><p>Jeder Wert auch als einzelnes Datenfeld. Stell dir deine Seiten im Karoo selbst zusammen.</p></article>
+				<article class="kachel einblenden"><svg class="i"><use href="assets/img/icons.svg#radar-2"></use></svg><h3>Radar und Rücklicht</h3><p>Autos von hinten mit Abstand und Tempo in den Farben des Karoo. Das Rücklicht geht an, wenn eins kommt oder es dunkel wird.</p></article>
+				<article class="kachel einblenden"><svg class="i"><use href="assets/img/icons.svg#ghost-2"></use></svg><h3>Geist</h3><p>Fahr gegen deine Bestzeit, deine letzte Fahrt oder ein festes Tempo, mit Höhenprofil.</p></article>
+				<article class="kachel einblenden"><svg class="i"><use href="assets/img/icons.svg#battery-charging"></use></svg><h3>Kraftreserve</h3><p>Zeigt am Berg, wie viel Kraft über der FTP dir noch bleibt, und warnt rechtzeitig.</p></article>
+				<article class="kachel einblenden"><svg class="i"><use href="assets/img/icons.svg#arrow-bear-right"></use></svg><h3>Abbiegehinweise</h3><p>Groß über dem Tempo, auf Wunsch auf allen Seiten, mit Wind und Steigung danach.</p></article>
+				<article class="kachel einblenden"><svg class="i"><use href="assets/img/icons.svg#wind"></use></svg><h3>Wind und Wetter</h3><p>Gegen- oder Rückenwind in km/h, Böen, Temperatur und eine Warnung vor Regen. Ab wann die Farben wechseln, stellst du selbst ein.</p></article>
+				<article class="kachel einblenden"><svg class="i"><use href="assets/img/icons.svg#clock"></use></svg><h3>Essen und Trinken</h3><p>Erinnert dich in festen Abständen. Ein Tipp bestätigt die Pause.</p></article>
+				<article class="kachel einblenden"><svg class="i"><use href="assets/img/icons.svg#music"></use></svg><h3>Musik</h3><p>Spotify steuern und Playlists starten, direkt vom Lenker.</p></article>
+			</div>
+		</section>
+
+		<section class="bereich bereich--anleitung" id="anleitung">
+			<h2 class="einblenden">Interaktive Anleitung</h2>
+			<p class="unter einblenden">Wähle eine Ansicht und tippe auf die Punkte. Mit den Pfeiltasten geht es Feld für Feld weiter.</p>
+			<div class="tabs" role="tablist" aria-label="Ansichten" data-tabs></div>
+			<div class="lehre">
+				<div class="lehre__geraet">
+					<div class="geraet geraet--lehre" data-echt>
+						<div class="schirm flaeche" data-flaeche>
+							<img data-bild src="assets/img/komplett.webp" width="480" height="726" alt="">
+						</div>
+						<canvas class="schirm schirm--voll" data-sim width="480" height="800" hidden aria-label="Nachgebaute Seite der KarooApp, antippbar"></canvas>
+					</div>
+					<div class="fahrknoepfe" data-fahrknoepfe hidden>
+						<button class="szene" type="button" data-fahrt aria-pressed="true"><svg class="i"><use href="assets/img/icons.svg#player-pause"></use></svg><span>Fahrt anhalten</span></button>
+						<button class="szene szene--radar" type="button" data-radar><svg class="i"><use href="assets/img/icons.svg#radar-2"></use></svg><span>Radar testen</span></button>
+					</div>
+					<p class="masshinweis">
+						<span data-massstab>Echte Größe</span>
+						<button class="textknopf" type="button" data-mass-oeffnen><svg class="i"><use href="assets/img/icons.svg#ruler"></use></svg> Größe einstellen</button>
+					</p>
+				</div>
+				<div class="erklaerung" aria-live="polite">
+					<p class="erklaerung__einleitung" data-einleitung></p>
+					<div class="karte" data-karte>
+						<span class="karte__nummer" data-nummer>1</span>
+						<h3 data-titel></h3>
+						<p data-text></p>
+						<div class="karte__schritte">
+							<button class="rund" type="button" data-zurueck aria-label="Vorheriges Feld"><svg class="i spiegeln"><use href="assets/img/icons.svg#chevron-right"></use></svg></button>
+							<span data-zaehler></span>
+							<button class="rund" type="button" data-weiter aria-label="Nächstes Feld"><svg class="i"><use href="assets/img/icons.svg#chevron-right"></use></svg></button>
+						</div>
+					</div>
+					<ol class="liste" data-liste></ol>
+					<div class="sim" data-sim-feld hidden>
+						<div class="sim__kopf">
+							<div class="tabs tabs--klein" role="tablist" aria-label="Seite auf dem Karoo" data-sim-seiten>
+								<button class="tab" type="button" role="tab" aria-selected="true" data-seite="komplett"><svg class="i"><use href="assets/img/icons.svg#gauge"></use></svg><span>Komplettseite</span></button>
+								<button class="tab" type="button" role="tab" aria-selected="false" data-seite="geraete"><svg class="i"><use href="assets/img/icons.svg#battery-charging"></use></svg><span>Geräte</span></button>
+							</div>
+							<label class="schalter"><input type="checkbox" data-sim-nacht><span>Nacht</span></label>
+						</div>
+						<div class="szenen" data-szenen></div>
+						<div class="regler" data-regler></div>
+						<p class="sim__tipp" data-sim-tipp aria-live="polite"><svg class="i"><use href="assets/img/icons.svg#hand-finger"></use></svg> Tippe aufs Display: Tempo öffnet den Schnellzugriff, Watt, Kadenz und Puls wechseln den kleinen Wert, Essen und Trinken bestätigt die Pause, das Licht wählt Auto, An oder Aus.</p>
+					</div>
+				</div>
+			</div>
+			<p class="mitte einblenden">
+				<a class="knopf knopf--leise" href="KarooApp-Anleitung.pdf">
+					<svg class="i"><use href="assets/img/icons.svg#file-type-pdf"></use></svg>
+					<span>Ganze Anleitung als PDF</span>
+				</a>
+			</p>
+		</section>
+
+		<section class="bereich" id="neuigkeiten">
+			<h2 class="einblenden">Neuigkeiten</h2>
+			<ol class="zeitleiste" data-neuigkeiten></ol>
+		</section>
+
+		<section class="bereich" id="installieren">
+			<h2 class="einblenden">In drei Schritten auf den Karoo</h2>
+			<ol class="schritte">
+				<li class="einblenden"><span>1</span><h3>Laden</h3><p>Auf dem Handy diese Seite öffnen und <a href="https://github.com/ydwx8wt2zk-source/karoo_hoehenfeld/releases/latest/download/KarooApp.apk">KarooApp.apk</a> lange drücken.</p></li>
+				<li class="einblenden"><span>2</span><h3>Teilen</h3><p><b>Teilen</b> wählen und an die <b>Hammerhead Companion App</b> geben.</p></li>
+				<li class="einblenden"><span>3</span><h3>Installieren</h3><p>Auf dem Karoo <b>Installieren</b> antippen. Er muss an und im WLAN sein. Updates gehen genauso, die Einstellungen bleiben.</p></li>
+			</ol>
+		</section>
+	</main>
+
+	<footer class="fuss">
+		<p>KarooApp · kein offizielles Produkt von Hammerhead</p>
+		<p>
+			<a href="https://github.com/ydwx8wt2zk-source/karoo_hoehenfeld"><svg class="i"><use href="assets/img/icons.svg#brand-github"></use></svg> Quellcode</a>
+			<a href="https://fulland.bike/impressum">Impressum</a>
+			<a href="https://fulland.bike/datenschutz">Datenschutz</a>
+		</p>
+	</footer>
+
+	<dialog class="mass" data-mass aria-labelledby="mass-titel">
+		<h3 id="mass-titel">Echte Größe einstellen</h3>
+		<p>Halte eine Bankkarte hochkant an den Bildschirm und schieb, bis der Rahmen genauso groß ist. Der Karoo dahinter wächst mit.</p>
+		<div class="mass__karte" data-mass-karte><svg class="i"><use href="assets/img/icons.svg#credit-card"></use></svg></div>
+		<input type="range" min="2" max="10" step="0.01" data-mass-regler aria-label="Größe der Karte">
+		<div class="mass__knoepfe">
+			<button class="knopf knopf--leise knopf--klein" type="button" data-mass-zurueck>Zurücksetzen</button>
+			<button class="knopf knopf--klein" type="button" data-mass-fertig>Übernehmen</button>
+		</div>
+	</dialog>
+</body>
+</html>

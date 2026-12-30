@@ -1,0 +1,6 @@
+# .htaccess · Version 1 · 19.12.2026 13:42
+Options -Indexes
+DirectoryIndex index.php
+<Files "gruppe.php">
+	Require all denied
+</Files>
