@@ -1,7 +1,7 @@
 /*
  * Datei: HalteRoute.kt
  * Version: 1.3.0
- * Geändert: 31.12.2026 16:31
+ * Geändert: 31.12.2026 16:35
  */
 package de.feldermaus.karooapp
 

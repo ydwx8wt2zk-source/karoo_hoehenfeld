@@ -1,7 +1,7 @@
 /*
  * Datei: HalteAnsicht.kt
  * Version: 1.7.0
- * Geändert: 31.12.2026 16:31
+ * Geändert: 31.12.2026 16:35
  */
 package de.feldermaus.karooapp
 
@@ -354,8 +354,12 @@ object HalteAnsicht {
 		val stift = Paint()
 		fun x(i: Int) = breite * i / verlauf.lastIndex
 		fun y(h: Int) = hoehe - 4f - (h - tief) / spanne * (hoehe - 12f)
+		// Höhen sind ganze Meter: die Farbe gilt je etwa 100 m, sonst flackert sie zwischen den Stufen
+		val gruppe = if (stueck > 0) (100 / stueck).roundToInt().coerceIn(1, verlauf.lastIndex) else 1
 		for (i in 0 until verlauf.lastIndex) {
-			val prozent = if (stueck > 0) (verlauf[i + 1] - verlauf[i]) / stueck * 100 else 0.0
+			val von = (i / gruppe) * gruppe
+			val bis = (von + gruppe).coerceAtMost(verlauf.lastIndex)
+			val prozent = if (stueck > 0 && bis > von) (verlauf[bis] - verlauf[von]) / (stueck * (bis - von)) * 100 else 0.0
 			val farbe = SeitenFarben.steigung(prozent)?.takeIf { prozent >= 2 }?.hintergrund ?: SeitenFarben.GRUEN.hintergrund
 			stift.color = mischen(farbe, 0.7f, grund)
 			canvas.drawPath(Path().apply {
