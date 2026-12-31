@@ -1,7 +1,7 @@
 /*
  * Datei: HalteRoute.kt
- * Version: 1.1.0
- * Geändert: 31.12.2026 15:55
+ * Version: 1.2.0
+ * Geändert: 31.12.2026 16:07
  */
 package de.feldermaus.karooapp
 
@@ -34,9 +34,10 @@ object HalteRoute {
 	fun bauen(halte: List<Halt>, anstiege: List<Anstieg>, position: Double, laenge: Double, anzahl: Int, hoehe: (Double) -> Double): Routenbild? {
 		val rest = laenge - position
 		if (rest < 200) return null
-		val berge = anstiege.sortedBy { it.start }.let { alle ->
+		// Anstiege hinter dem Ziel gehören nicht zur Fahrt und zählen auch bei der Nummer nicht mit
+		val berge = anstiege.filter { it.start < laenge }.sortedBy { it.start }.let { alle ->
 			alle.mapIndexedNotNull { index, anstieg ->
-				if (anstieg.start < position || anstieg.laenge <= 0) return@mapIndexedNotNull null
+				if (anstieg.start < position || anstieg.start - position >= rest || anstieg.laenge <= 0) return@mapIndexedNotNull null
 				Routeneintrag.Berg(anstieg.start - position, index + 1, alle.size, anstieg.hoehenmeter.toInt(), anstieg.hoehenmeter / anstieg.laenge * 100, (0..VERLAUF).map { hoehe(anstieg.start + anstieg.laenge * it / VERLAUF).toInt() })
 			}
 		}
