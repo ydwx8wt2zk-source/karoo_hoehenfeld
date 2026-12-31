@@ -1,7 +1,7 @@
 /*
  * Datei: Wetter.kt
- * Version: 1.5.0
- * Geändert: 20.12.2026 16:35
+ * Version: 1.6.0
+ * Geändert: 31.12.2026 15:51
  */
 package de.fulland.hoehenfeld
 
@@ -250,6 +250,9 @@ object Regenstreifen {
 	fun loeschen() {
 		daten = null
 	}
+
+	// Minuten bis zum nächsten Regen, solange die Vorhersage gilt
+	fun beginn(jetzt: Long): Int? = daten?.takeIf { jetzt - it.first < GUELTIG_MS }?.let { Wetter.regen(it.second, jetzt)?.beginn }
 
 	// Ohne Empfang gilt die letzte Vorhersage noch eine halbe Stunde
 	fun stufen(jetzt: Long): List<Int>? = daten?.takeIf { jetzt - it.first < GUELTIG_MS }?.let { Wetter.streifen(it.second, jetzt) }

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: activity_main.xml
-	Version: 1.34.0
-	Geändert: 29.12.2026 18:38
+	Version: 1.35.0
+	Geändert: 31.12.2026 15:51
 -->
 <LinearLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -1818,6 +1818,31 @@
 					android:layout_height="wrap_content"
 					android:layout_marginBottom="10dp"
 					android:orientation="vertical" />
+
+				<TextView
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="4dp"
+					android:layout_marginTop="6dp"
+					android:text="@string/statusleiste_titel"
+					android:textColor="@color/menu_schrift"
+					android:textSize="15sp"
+					android:textStyle="bold" />
+
+				<TextView
+					android:id="@+id/statusleiste_knopf"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginBottom="10dp"
+					android:background="@drawable/menu_schalter"
+					android:gravity="center_vertical"
+					android:minHeight="56dp"
+					android:paddingBottom="6dp"
+					android:paddingEnd="10dp"
+					android:paddingStart="12dp"
+					android:paddingTop="6dp"
+					android:textColor="@color/schalter_schrift"
+					android:textSize="15sp" />
 
 				<TextView
 					android:layout_width="match_parent"

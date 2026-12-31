@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: strings.xml
-	Version: 1.55.0
-	Geändert: 29.12.2026 19:06
+	Version: 1.56.0
+	Geändert: 31.12.2026 15:51
 -->
 <resources>
 	<string name="app_name">KarooApp</string>
@@ -300,4 +300,9 @@
 	<string name="ka_gipfel_description">Am Berg km, Höhenmeter und Zeit bis oben</string>
 	<string name="ka_profil_name">KA_Höhenprofil</string>
 	<string name="ka_profil_description">Höhenprofil der Route mit Position, am Berg der Anstieg</string>
+	<string name="statusleiste_name">KarooApp Statusleiste</string>
+	<string name="statusleiste_beschreibung">Ersetzt auf der Fahrseite die obere Zeile durch eine eigene Leiste mit Fahrzeit, Radar, Regen, Akku und Uhr. Liest dafür nur die Lage der Zeile, speichert nichts und lässt Tippen und Wischen zum Karoo durch.</string>
+	<string name="statusleiste_titel">Statusleiste oben</string>
+	<string name="statusleiste_an">Eingeschaltet. Ausschalten in den Bedienungshilfen.</string>
+	<string name="statusleiste_aus">Aus. Antippen, dann „KarooApp Statusleiste“ einschalten.</string>
 </resources>

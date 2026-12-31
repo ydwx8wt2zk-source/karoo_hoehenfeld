@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.45.0
- * Geändert: 29.12.2026 20:59
+ * Version: 1.46.0
+ * Geändert: 31.12.2026 15:51
  */
 package de.fulland.hoehenfeld
 
@@ -199,6 +199,7 @@ class MainActivity : Activity() {
 		Helligkeit.anfordern(this, "menu")
 		Radarverkehr.anzeigen = Einstellungen.eigenesRadar(this)
 		VariaDirekt.starten(this, VariaDirekt.MENU)
+		statusleisteAnzeigen()
 		sensoren.run()
 		zuhauseAnzeigen()
 		val erlaubt = Regensperre.erlaubt(this)
@@ -478,6 +479,21 @@ class MainActivity : Activity() {
 		spotifyStand(getString(if (angemeldet) R.string.spotify_an else R.string.spotify_aus))
 		findViewById<Button>(R.id.spotify_knopf).setText(if (angemeldet) R.string.spotify_abmelden else R.string.spotify_anmelden)
 		markieren()
+	}
+
+	// Die Statusleiste ist eine Bedienungshilfe: einschalten kann sie nur der Nutzer selbst in den Android-Einstellungen
+	private fun statusleisteAnzeigen() {
+		val knopf = findViewById<TextView>(R.id.statusleiste_knopf) ?: return
+		val an = android.provider.Settings.Secure.getString(contentResolver, android.provider.Settings.Secure.ENABLED_ACCESSIBILITY_SERVICES).orEmpty()
+			.split(':').any { it.equals("$packageName/${Statusleiste::class.java.name}", true) || it.equals("$packageName/.Statusleiste", true) }
+		knopf.setText(if (an) R.string.statusleiste_an else R.string.statusleiste_aus)
+		knopf.setOnClickListener {
+			try {
+				startActivity(Intent(android.provider.Settings.ACTION_ACCESSIBILITY_SETTINGS))
+			} catch (e: Exception) {
+				knopf.text = "Bedienungshilfen lassen sich hier nicht öffnen"
+			}
+		}
 	}
 
 	// Je Route eine Zeile mit Papierkorb, gelöscht wird erst beim zweiten Tipp

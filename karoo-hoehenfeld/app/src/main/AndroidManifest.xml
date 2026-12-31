@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: AndroidManifest.xml
-	Version: 1.22.0
-	Geändert: 29.12.2026 17:15
+	Version: 1.23.0
+	Geändert: 31.12.2026 15:51
 -->
 <manifest
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -86,6 +86,18 @@
 			<meta-data
 				android:name="io.hammerhead.karooext.EXTENSION_INFO"
 				android:resource="@xml/extension_info" />
+		</service>
+		<service
+			android:name=".Statusleiste"
+			android:exported="true"
+			android:label="@string/statusleiste_name"
+			android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+			<intent-filter>
+				<action android:name="android.accessibilityservice.AccessibilityService" />
+			</intent-filter>
+			<meta-data
+				android:name="android.accessibilityservice"
+				android:resource="@xml/statusleiste" />
 		</service>
 	</application>
 </manifest>

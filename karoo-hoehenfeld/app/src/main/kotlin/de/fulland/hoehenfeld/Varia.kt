@@ -1,7 +1,7 @@
 /*
  * Datei: Varia.kt
- * Version: 1.12.0
- * Geändert: 29.12.2026 20:42
+ * Version: 1.13.0
+ * Geändert: 31.12.2026 15:51
  */
 package de.fulland.hoehenfeld
 
@@ -337,6 +337,11 @@ object VariaDirekt {
 			else -> null
 		}
 	}
+
+	// Für die Statusleiste: ist ein Varia eingerichtet und kamen in den letzten zwei Sekunden Radardaten?
+	fun eingerichtet(): Boolean = context?.let { Einstellungen.varia(it) } != null
+
+	fun radarFrisch(jetzt: Long): Boolean = jetzt - letzte in 0..1_999
 
 	// Kommen die Radardaten gerade direkt vom Varia?
 	fun radarAktiv(jetzt: Long): Boolean = jetzt - letzte < 5_000

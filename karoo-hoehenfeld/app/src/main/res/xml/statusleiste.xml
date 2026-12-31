@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Datei: statusleiste.xml
+	Version: 1.0.0
+	Geändert: 31.12.2026 15:51
+-->
+<accessibility-service
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:accessibilityEventTypes="typeWindowStateChanged|typeWindowsChanged"
+	android:accessibilityFeedbackType="feedbackGeneric"
+	android:accessibilityFlags="flagRetrieveInteractiveWindows|flagReportViewIds|flagIncludeNotImportantViews"
+	android:canRetrieveWindowContent="true"
+	android:description="@string/statusleiste_beschreibung"
+	android:notificationTimeout="100" />
