@@ -1,7 +1,7 @@
 /*
  * Datei: Vorausschau.kt
  * Version: 1.1.0
- * Geändert: 31.12.2026 16:23
+ * Geändert: 31.12.2026 16:26
  */
 package de.feldermaus.karooapp
 
