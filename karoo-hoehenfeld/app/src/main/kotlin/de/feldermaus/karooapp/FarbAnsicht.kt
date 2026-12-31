@@ -1,7 +1,7 @@
 /*
  * Datei: FarbAnsicht.kt
- * Version: 1.14.0
- * Geändert: 31.12.2026 16:35
+ * Version: 1.15.0
+ * Geändert: 31.12.2026 17:07
  */
 package de.feldermaus.karooapp
 
@@ -91,7 +91,6 @@ object FarbAnsicht {
 				setOnClickPendingIntent(R.id.f_kadenz, it.getValue(Messfeld.KADENZ))
 				setOnClickPendingIntent(R.id.f_puls, it.getValue(Messfeld.PULS))
 			}
-			if (instrumente.licht != null) lichtKlicks?.get(Lichtaktion.OEFFNEN)?.let { setOnClickPendingIntent(R.id.f_lichtfeld, it) }
 		}
 	}
 
