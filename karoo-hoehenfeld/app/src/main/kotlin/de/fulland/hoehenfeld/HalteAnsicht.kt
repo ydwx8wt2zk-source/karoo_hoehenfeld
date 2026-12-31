@@ -1,7 +1,7 @@
 /*
  * Datei: HalteAnsicht.kt
  * Version: 1.5.0
- * Geändert: 31.12.2026 14:48
+ * Geändert: 31.12.2026 14:52
  */
 package de.fulland.hoehenfeld
 
@@ -149,7 +149,7 @@ object HalteAnsicht {
 		setInt(R.id.halt_kachel, "setColorFilter", kraeftig)
 		setImageViewBitmap(R.id.halt_symbol, bergFrage(context, farbe.schrift))
 		text(R.id.halt_name, "Möglicher Anstieg", 33f * faktor, schrift)
-		text(R.id.halt_zeit, "ca. ${anstieg.hoehenmeter} hm · Ø ${Format.dezimal(anstieg.steigung)} % · geschätzt", 25f * faktor, dunkel)
+		text(R.id.halt_zeit, "ca. ${anstieg.hoehenmeter} hm · Ø ${Format.dezimal(anstieg.steigung)} %", 25f * faktor, dunkel)
 		val km = Format.kilometer(anstieg.meter)
 		text(R.id.halt_km, klein(km), SeitenAnsicht.passendeGroesse(km, 54f * faktor, 120f * faktor, Typeface.BOLD), schrift)
 		text(R.id.halt_lage, "", 25f * faktor, schrift)

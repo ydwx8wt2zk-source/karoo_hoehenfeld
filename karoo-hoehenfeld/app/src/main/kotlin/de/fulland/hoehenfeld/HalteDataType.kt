@@ -1,7 +1,7 @@
 /*
  * Datei: HalteDataType.kt
  * Version: 1.3.0
- * Geändert: 31.12.2026 14:48
+ * Geändert: 31.12.2026 14:52
  */
 package de.fulland.hoehenfeld
 
