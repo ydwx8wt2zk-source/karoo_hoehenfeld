@@ -1,7 +1,7 @@
 /*
  * Datei: Statusleiste.kt
- * Version: 1.2.0
- * Geändert: 31.12.2026 16:47
+ * Version: 1.3.0
+ * Geändert: 31.12.2026 17:01
  */
 package de.feldermaus.karooapp
 
@@ -104,6 +104,7 @@ class Statusleiste : AccessibilityService() {
 	private var abos: List<String> = emptyList()
 	private var flaeche: Leistenflaeche? = null
 	private var liest = false
+	private var fehlschlaege = 0
 	private var generation = 0L
 
 	@Volatile
@@ -152,9 +153,11 @@ class Statusleiste : AccessibilityService() {
 
 	override fun onAccessibilityEvent(event: AccessibilityEvent?) {
 		sicher {
-			if (event?.eventType == AccessibilityEvent.TYPE_WINDOW_STATE_CHANGED) {
+			// Unser eigenes Fenster meldet sich hier auch; darauf nicht reagieren, sonst blendet es sich selbst aus
+			val paket = event?.packageName?.toString()
+			if (event?.eventType == AccessibilityEvent.TYPE_WINDOW_STATE_CHANGED && paket != packageName && paket != "com.android.systemui") {
 				generation++
-				if (event.packageName?.toString() != RIDEAPP) verbergen()
+				if (paket != RIDEAPP) verbergen()
 				haupt.post { sicher { pruefen() } }
 			}
 		}
@@ -236,7 +239,15 @@ class Statusleiste : AccessibilityService() {
 			haupt.post {
 				liest = false
 				if (los != generation || SystemClock.uptimeMillis() - start > 1_500) return@post
-				sicher { if (ergebnis == null) verbergen() else zeigen(ergebnis) }
+				sicher {
+					// Erst nach zwei Fehlschlägen ausblenden, sonst blinkt die Leiste bei jedem kurzen Aussetzer
+					if (ergebnis != null) {
+						fehlschlaege = 0
+						zeigen(ergebnis)
+					} else if (++fehlschlaege >= 2) {
+						verbergen()
+					}
+				}
 			}
 		}
 	}
@@ -278,7 +289,8 @@ class Statusleiste : AccessibilityService() {
 			val leisten = wurzel.findAccessibilityNodeInfosByViewId("$RIDEAPP:id/statusBar")
 			wurzel.recycle()
 			val rahmen = Rect()
-			val leiste = leisten.firstOrNull { it.isVisibleToUser }
+			// Unsere eigene Leiste verdeckt die des Karoo; dann meldet Android sie als unsichtbar, sie ist aber da
+			val leiste = leisten.firstOrNull()
 			leiste?.getBoundsInScreen(rahmen)
 			leisten.forEach(AccessibilityNodeInfo::recycle)
 			if (leiste == null || rahmen.height() !in 1..maxHoehe || rahmen.width() < resources.displayMetrics.widthPixels / 2) return null
