@@ -1,7 +1,7 @@
 /*
  * Datei: build.gradle.kts
- * Version: 1.80.0
- * Geändert: 31.12.2026 14:23
+ * Version: 1.81.0
+ * Geändert: 31.12.2026 15:55
  */
 plugins {
 	id("com.android.application")
@@ -11,16 +11,16 @@ plugins {
 val buildNumber = (System.getenv("BUILD_NUMBER") ?: "1").toInt()
 
 android {
-	namespace = "de.fulland.hoehenfeld"
+	namespace = "de.feldermaus.karooapp"
 	compileSdk = 34
 
 	defaultConfig {
-		applicationId = "de.fulland.hoehenfeld"
+		applicationId = "de.feldermaus.karooapp"
 		minSdk = 23
 		// Nur bis 28 darf die App das WLAN schalten
 		targetSdk = 28
 		versionCode = buildNumber
-		versionName = "1.82.$buildNumber"
+		versionName = "1.83.$buildNumber"
 	}
 
 	// Fester Schlüssel, damit Updates über die installierte App passen
