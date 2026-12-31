@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Datei: row_halt_route.xml
+	Version: 1.0.0
+	Geändert: 31.12.2026 14:14
+-->
+<FrameLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:id="@+id/hr"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent">
+
+	<FrameLayout
+		android:id="@+id/hr_kachel"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content">
+
+		<ImageView
+			android:id="@+id/hr_flaeche"
+			android:layout_width="match_parent"
+			android:layout_height="match_parent"
+			android:importantForAccessibility="no"
+			android:scaleType="fitXY" />
+
+		<LinearLayout
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:baselineAligned="false"
+			android:gravity="center_vertical"
+			android:orientation="horizontal"
+			android:padding="3dp">
+
+			<FrameLayout
+				android:layout_width="24dp"
+				android:layout_height="24dp">
+
+				<ImageView
+					android:id="@+id/hr_symbol_flaeche"
+					android:layout_width="match_parent"
+					android:layout_height="match_parent"
+					android:importantForAccessibility="no"
+					android:scaleType="fitXY"
+					android:src="@drawable/kachel_symbol" />
+
+				<ImageView
+					android:id="@+id/hr_symbol"
+					android:layout_width="16dp"
+					android:layout_height="16dp"
+					android:layout_gravity="center"
+					android:importantForAccessibility="no"
+					android:scaleType="fitCenter" />
+			</FrameLayout>
+
+			<LinearLayout
+				android:layout_width="0dp"
+				android:layout_height="wrap_content"
+				android:layout_marginStart="7dp"
+				android:layout_weight="1"
+				android:orientation="vertical">
+
+				<TextView
+					android:id="@+id/hr_titel"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:ellipsize="end"
+					android:includeFontPadding="false"
+					android:maxLines="1"
+					android:textStyle="bold" />
+
+				<TextView
+					android:id="@+id/hr_zeile"
+					android:fontFamily="@font/zahlen_schmal"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginTop="1dp"
+					android:ellipsize="end"
+					android:includeFontPadding="false"
+					android:maxLines="1"
+					android:textStyle="bold" />
+			</LinearLayout>
+		</LinearLayout>
+	</FrameLayout>
+</FrameLayout>

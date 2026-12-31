@@ -1,7 +1,7 @@
 /*
  * Datei: Halte.kt
- * Version: 1.2.0
- * Geändert: 20.12.2026 17:39
+ * Version: 1.3.0
+ * Geändert: 31.12.2026 14:14
  */
 package de.fulland.hoehenfeld
 
@@ -321,6 +321,17 @@ object Halte {
 			else -> Haltelage.SERVER
 		}
 		return Haltestand(halte, lage, laden.fehler.takeIf { lage == Haltelage.SERVER })
+	}
+
+	// Mit Route: Halte nahe der Route, Anstiege und Ziel neben dem Höhenprofil
+	fun routenbild(context: Context, anzahl: Int): Routenbild? {
+		val (strecke, stelle) = route()
+		strecke ?: return null
+		val hoehen = Abbiegen.hoehen()
+		if (hoehen.size < 2) return null
+		val sorten = Einstellungen.haltesorten(context)
+		val halte = laden?.let { laden -> Haltesuche.voraus(laden.anRoute(strecke, Einstellungen.halteAbstand(context)), stelle, Calendar.getInstance()).filter { it.ort.sorte in sorten } }.orEmpty()
+		return HalteRoute.bauen(halte, Abbiegen.anstiege(), stelle, strecke.laenge, anzahl) { Profil.hoehe(hoehen, it) }
 	}
 
 	// Der Karoo zeigt den Ort auf der Karte und fragt, ob er dorthin führen soll

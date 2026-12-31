@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: field_halte.xml
-	Version: 1.1.0
-	Geändert: 20.12.2026 08:55
+	Version: 1.2.0
+	Geändert: 31.12.2026 14:14
 -->
 <LinearLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -154,4 +154,24 @@
 		android:layout_height="0dp"
 		android:layout_weight="1"
 		android:orientation="vertical" />
+
+	<FrameLayout
+		android:id="@+id/h_route"
+		android:layout_width="match_parent"
+		android:layout_height="0dp"
+		android:layout_weight="1"
+		android:visibility="gone">
+
+		<ImageView
+			android:id="@+id/h_route_bild"
+			android:layout_width="wrap_content"
+			android:layout_height="match_parent"
+			android:importantForAccessibility="no"
+			android:scaleType="fitStart" />
+
+		<FrameLayout
+			android:id="@+id/h_route_eintraege"
+			android:layout_width="match_parent"
+			android:layout_height="match_parent" />
+	</FrameLayout>
 </LinearLayout>

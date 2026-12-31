@@ -1,7 +1,7 @@
 /*
  * Datei: HalteDataType.kt
- * Version: 1.1.0
- * Geändert: 20.12.2026 17:39
+ * Version: 1.2.0
+ * Geändert: 31.12.2026 14:14
  */
 package de.fulland.hoehenfeld
 
@@ -25,7 +25,7 @@ class HalteDataType(
 	extension: String,
 ) : DataTypeImpl(extension, "halte") {
 
-	private data class Stand(val halte: Haltestand, val sorten: Set<Haltesorte>, val nacht: Boolean)
+	private data class Stand(val halte: Haltestand, val sorten: Set<Haltesorte>, val nacht: Boolean, val route: Routenbild?)
 
 	override fun startView(context: Context, config: ViewConfig, emitter: ViewEmitter) {
 		emitter.onNext(UpdateGraphicConfig(showHeader = false))
@@ -38,9 +38,10 @@ class HalteDataType(
 		executor.scheduleWithFixedDelay({
 			try {
 				val halte = if (config.preview) VORSCHAU.copy(halte = VORSCHAU.halte.take(HalteAnsicht.zeilen(breite, hoehe))) else gerundet(Halte.stand(context, HalteAnsicht.zeilen(breite, hoehe)))
-				val stand = Stand(halte, Einstellungen.haltesorten(context), istNacht(context))
+				val route = if (config.preview) null else Halte.routenbild(context, HalteAnsicht.routenZeilen(context, breite, hoehe))?.let(::gerundet)
+				val stand = Stand(halte, Einstellungen.haltesorten(context), istNacht(context), route)
 				if (stand != letzterStand) {
-					emitter.updateView(HalteAnsicht.bauen(context, breite, hoehe, halte, stand.sorten, stand.nacht, filterKlicks) { if (config.preview) null else HalteReceiver.ort(context, it) })
+					emitter.updateView(HalteAnsicht.bauen(context, breite, hoehe, halte, stand.sorten, stand.nacht, filterKlicks, route) { if (config.preview) null else HalteReceiver.ort(context, it) })
 					letzterStand = stand
 				}
 			} catch (e: Exception) {
@@ -57,6 +58,14 @@ class HalteDataType(
 	// Nur sichtbare Änderungen zeichnen
 	private fun gerundet(stand: Haltestand) = stand.copy(halte = stand.halte.map { it.copy(meter = (it.meter / 100).roundToInt() * 100.0) })
 
+	private fun gerundet(route: Routenbild) = route.copy(eintraege = route.eintraege.map { eintrag ->
+		when (eintrag) {
+			is Routeneintrag.Stopp -> eintrag.copy(halt = eintrag.halt.copy(meter = (eintrag.halt.meter / 100).roundToInt() * 100.0))
+			is Routeneintrag.Berg -> eintrag.copy(meter = (eintrag.meter / 100).roundToInt() * 100.0)
+			is Routeneintrag.Ziel -> eintrag.copy(meter = (eintrag.meter / 100).roundToInt() * 100.0)
+		}
+	})
+
 	companion object {
 		private fun halt(sorte: Haltesorte, name: String, meter: Double, lage: String, zeit: Zeitangabe) = Halt(Haltort(name, sorte, name, 51.9, 8.4, ""), meter, lage, null, zeit)
 
@@ -71,6 +80,28 @@ class HalteDataType(
 			),
 			null,
 		)
+
+		// Beispiel mit Route: zwei Anstiege, Ziel nach 12,4 km
+		fun vorschauRoute(anzahl: Int): Routenbild? {
+			val halte = listOf(
+				halt(Haltesorte.CAFE, "Café am Markt", 2_400.0, "am Weg", Zeitangabe("bis 18:00", Zeitton.GRUEN, true)),
+				halt(Haltesorte.WASSER, "Friedhof", 4_100.0, "+50 m", Zeitangabe("Wasser", Zeitton.GRAU, null)),
+				halt(Haltesorte.BAECKER, "Bäckerei Lange", 6_800.0, "+100 m", Zeitangabe("noch 20 min", Zeitton.ORANGE, true)),
+				halt(Haltesorte.WC, "WC Stadtpark", 7_200.0, "am Weg", Zeitangabe("Zeiten unbekannt", Zeitton.GRAU, null)),
+			)
+			val anstiege = listOf(Anstieg(4_200.0, 660.0, 6.5, 43.0), Anstieg(7_000.0, 1_270.0, 3.3, 42.0))
+			return HalteRoute.bauen(halte, anstiege, 0.0, 12_400.0, anzahl) { meter ->
+				val km = meter / 1000
+				40 + 1.5 * kotlin.math.sin(km * 2.1) + when {
+					km < 4.2 -> 0.0
+					km < 4.86 -> (km - 4.2) * 65
+					km < 7.0 -> 43.0
+					km < 8.27 -> 43 + (km - 7.0) * 33
+					km < 9.0 -> 85 - (km - 8.27) * 25
+					else -> 67.0
+				}
+			}
+		}
 	}
 }
 

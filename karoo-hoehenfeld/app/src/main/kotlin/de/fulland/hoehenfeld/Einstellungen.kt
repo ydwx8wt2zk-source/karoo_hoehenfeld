@@ -1,7 +1,7 @@
 /*
  * Datei: Einstellungen.kt
- * Version: 1.27.0
- * Geändert: 29.12.2026 17:31
+ * Version: 1.28.0
+ * Geändert: 31.12.2026 14:14
  */
 package de.fulland.hoehenfeld
 
@@ -85,11 +85,11 @@ object Einstellungen {
 	const val RADAR_SCHRITT = 5
 	private const val REIFEN_MIN = 10
 	private const val REIFEN_MAX = 100
-	private const val HALTE_ABSTAND = "halte_abstand"
+	private const val HALTE_ABSTAND = "halte_abstand_route"
 	private const val HALTE_UMKREIS = "halte_umkreis"
 
 	// Meter abseits der Route und Kilometer um den eigenen Ort
-	val HALTE_ABSTAENDE = listOf(200, 400, 600, 1000, 1500, 2000, 3000)
+	val HALTE_ABSTAENDE = listOf(50, 100, 200, 400, 600, 1000)
 	val HALTE_UMKREISE = listOf(2, 3, 5, 8, 10, 15, 20)
 	private const val HALTE_AUS = "halte_aus"
 	private const val HALTE_BENUTZT = "halte_benutzt"
@@ -206,7 +206,7 @@ object Einstellungen {
 		speicher(context).edit().putInt(REICHWEITE, reichweite.ordinal).apply()
 	}
 
-	fun halteAbstand(context: Context): Int = speicher(context).getInt(HALTE_ABSTAND, 600).takeIf { it in HALTE_ABSTAENDE } ?: 600
+	fun halteAbstand(context: Context): Int = speicher(context).getInt(HALTE_ABSTAND, 100).takeIf { it in HALTE_ABSTAENDE } ?: 100
 
 	fun halteAbstandAendern(context: Context, schritt: Int) = stufe(context, HALTE_ABSTAND, HALTE_ABSTAENDE, halteAbstand(context), schritt)
 

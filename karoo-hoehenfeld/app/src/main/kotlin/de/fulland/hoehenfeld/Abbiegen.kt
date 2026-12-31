@@ -1,7 +1,7 @@
 /*
  * Datei: Abbiegen.kt
- * Version: 1.11.0
- * Geändert: 29.12.2026 20:28
+ * Version: 1.12.0
+ * Geändert: 31.12.2026 14:14
  */
 package de.fulland.hoehenfeld
 
@@ -142,6 +142,8 @@ object Abbiegen {
 	fun anstiegUmschalten(): Boolean = rechner.anstiegUmschalten()
 
 	fun hoehen(): List<HoehenPunkt> = rechner.hoehen()
+
+	fun anstiege(): List<Anstieg> = rechner.anstiege()
 }
 
 class Abbiegerechner {
@@ -315,6 +317,9 @@ class Abbiegerechner {
 
 	@Synchronized
 	fun hoehen(): List<HoehenPunkt> = hoehen
+
+	@Synchronized
+	fun anstiege(): List<Anstieg> = anstiege
 
 	@Synchronized
 	fun restAnstieg(): Double? = laufenderAnstieg()?.let { (anstieg, position) -> anstieg.ende - position }

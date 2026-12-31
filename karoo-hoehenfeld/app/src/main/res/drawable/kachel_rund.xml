@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Datei: kachel_rund.xml
+	Version: 1.0.0
+	Geändert: 31.12.2026 14:14
+-->
+<shape
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:shape="rectangle">
+	<corners android:radius="8dp" />
+	<solid android:color="#FFFFFFFF" />
+</shape>

@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
- * Version: 1.40.0
- * Geändert: 20.12.2026 17:08
+ * Version: 1.41.0
+ * Geändert: 31.12.2026 14:14
  */
 package de.fulland.hoehenfeld
 
@@ -25,6 +25,7 @@ import java.util.Locale
 import java.util.TimeZone
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -599,6 +600,10 @@ class SeitenAnsichtTest {
 		speichern("h3", HalteAnsicht.bauen(context, 480, 726, Haltestand(lang, null), alle, false), 480, 726, schrift)
 		speichern("h4", HalteAnsicht.bauen(context, 480, 726, Haltestand(emptyList(), Haltelage.SERVER, 503), alle, false), 480, 726)
 		speichern("h5", HalteAnsicht.bauen(context, 480, 240, Haltestand(vorschau.halte.take(HalteAnsicht.zeilen(480, 240)), null), alle, false), 480, 240)
+		val route = HalteDataType.vorschauRoute(HalteAnsicht.routenZeilen(context, 480, 726))
+		assertNotNull(route)
+		speichern("h6", HalteAnsicht.bauen(context, 480, 726, vorschau, alle, false, route = route), 480, 726)
+		speichern("h7", HalteAnsicht.bauen(context, 480, 726, vorschau, alle, true, route = route), 480, 726)
 	}
 
 	// Die Schrift des Karoo ist höher als die des Tests, Zahlen dürfen trotzdem nicht abgeschnitten werden
