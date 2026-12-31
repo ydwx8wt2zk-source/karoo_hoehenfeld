@@ -1,7 +1,7 @@
 /*
  * Datei: HalteAnsicht.kt
- * Version: 1.5.0
- * Geändert: 31.12.2026 14:52
+ * Version: 1.6.0
+ * Geändert: 31.12.2026 15:25
  */
 package de.fulland.hoehenfeld
 
@@ -114,21 +114,20 @@ object HalteAnsicht {
 	}
 
 	private fun zeile(context: Context, halt: Halt, nacht: Boolean, faktor: Float, grund: Int, klick: PendingIntent?): RemoteViews {
-		val zu = halt.zeit.offen == false
-		val grau = SeitenFarben.grau(nacht)
-		val schrift = if (zu) grau else SeitenFarben.normal(nacht).schrift
+		val schrift = Color.WHITE
 		return RemoteViews(context.packageName, R.layout.row_halt).apply {
-			val farbe = if (zu) SeitenFarben.flach() else farbe(halt.ort.sorte)
-			setInt(R.id.halt_flaeche, "setColorFilter", zart(farbe, nacht, grund))
+			val farbe = kachelFarbe(halt, nacht)
+			setImageViewResource(R.id.halt_flaeche, R.drawable.kachel_eckig)
+			setInt(R.id.halt_flaeche, "setColorFilter", farbe)
 			setInt(R.id.halt_kachel, "setColorFilter", farbe)
 			setImageViewResource(R.id.halt_symbol, halt.ort.sorte.symbol)
-			setInt(R.id.halt_symbol, "setColorFilter", Color.WHITE)
+			setInt(R.id.halt_symbol, "setColorFilter", schrift)
 			text(R.id.halt_name, halt.ort.name, 33f * faktor, schrift)
-			text(R.id.halt_zeit, halt.zeit.text, 25f * faktor, if (zu) grau else ton(halt.zeit.ton, nacht))
+			text(R.id.halt_zeit, halt.zeit.text, 25f * faktor, schrift)
 			val km = Format.kilometer(halt.meter)
 			text(R.id.halt_km, klein(km), SeitenAnsicht.passendeGroesse(km, 54f * faktor, 120f * faktor, Typeface.BOLD), schrift)
 			// Beim Pfeil ist klar, dass es die Luftlinie ist
-			text(R.id.halt_lage, if (halt.richtung == null) halt.lage else "", 25f * faktor, if (zu) grau else Farbstil.neben(nacht))
+			text(R.id.halt_lage, if (halt.richtung == null) halt.lage else "", 25f * faktor, schrift)
 			setViewVisibility(R.id.halt_pfeil, if (halt.richtung == null) View.GONE else View.VISIBLE)
 			halt.richtung?.let { setImageViewBitmap(R.id.halt_pfeil, pfeil(it, schrift)) }
 			klick?.let { setOnClickPendingIntent(R.id.halt, it) }
@@ -141,21 +140,39 @@ object HalteAnsicht {
 		val kraeftig = Farbstil.gedaempft(farbe.hintergrund, nacht)
 		val dunkel = if (nacht) kraeftig else mischen(farbe.hintergrund, 0.65f, Color.BLACK)
 		val schrift = Farbstil.schrift(nacht)
-		setImageViewResource(R.id.halt_flaeche, R.drawable.kachel_eckig)
-		setInt(R.id.halt_flaeche, "setColorFilter", mischen(farbe.hintergrund, if (nacht) 0.25f else 0.18f, grund))
+		val blass = mischen(farbe.hintergrund, if (nacht) 0.25f else 0.18f, grund)
+		setImageViewBitmap(R.id.halt_flaeche, profilFlaeche(anstieg.verlauf, blass, mischen(kraeftig, if (nacht) 0.4f else 0.32f, grund)))
 		setViewVisibility(R.id.halt_rahmen, View.VISIBLE)
 		setInt(R.id.halt_rahmen, "setColorFilter", dunkel)
-		setImageViewResource(R.id.halt_kachel, R.drawable.kachel_eckig)
-		setInt(R.id.halt_kachel, "setColorFilter", kraeftig)
-		setImageViewBitmap(R.id.halt_symbol, bergFrage(context, farbe.schrift))
+		setInt(R.id.halt_kachel, "setColorFilter", blass)
+		setImageViewBitmap(R.id.halt_symbol, bergFrage(context, dunkel))
 		text(R.id.halt_name, "Möglicher Anstieg", 33f * faktor, schrift)
 		text(R.id.halt_zeit, "ca. ${anstieg.hoehenmeter} hm · Ø ${Format.dezimal(anstieg.steigung)} %", 25f * faktor, dunkel)
 		val km = Format.kilometer(anstieg.meter)
 		text(R.id.halt_km, klein(km), SeitenAnsicht.passendeGroesse(km, 54f * faktor, 120f * faktor, Typeface.BOLD), schrift)
 		text(R.id.halt_lage, "", 25f * faktor, schrift)
-		setViewVisibility(R.id.halt_pfeil, View.VISIBLE)
-		setImageViewBitmap(R.id.halt_pfeil, miniProfil(anstieg.verlauf, dunkel))
+		setViewVisibility(R.id.halt_pfeil, View.GONE)
 	}
+
+	// Fläche einer Anstiegskachel mit dem Profil des Anstiegs als dunklerem Hintergrund
+	private fun profilFlaeche(verlauf: List<Int>, flaeche: Int, profil: Int): Bitmap {
+		val bitmap = Bitmap.createBitmap(200, 40, Bitmap.Config.RGB_565)
+		val canvas = Canvas(bitmap)
+		canvas.drawColor(flaeche)
+		if (verlauf.size < 2) return bitmap
+		val tief = verlauf.min()
+		val spanne = max(verlauf.max() - tief, 1).toFloat()
+		canvas.drawPath(Path().apply {
+			moveTo(0f, 40f)
+			verlauf.forEachIndexed { i, h -> lineTo(200f * i / verlauf.lastIndex, 39f - (h - tief) / spanne * 30f) }
+			lineTo(200f, 40f)
+			close()
+		}, Paint(Paint.ANTI_ALIAS_FLAG).apply { color = profil })
+		return bitmap
+	}
+
+	// Volle Farbe je Sorte, geschlossene Halte grau
+	private fun kachelFarbe(halt: Halt, nacht: Boolean): Int = Farbstil.gedaempft(if (halt.zeit.offen == false) SeitenFarben.flach() else farbe(halt.ort.sorte), nacht)
 
 	// Bergsymbol mit Fragezeichen, weil der Anstieg nur geschätzt ist
 	private fun bergFrage(context: Context, farbe: Int): Bitmap {
@@ -171,27 +188,6 @@ object HalteAnsicht {
 			textSize = 22f
 			typeface = Typeface.DEFAULT_BOLD
 			textAlign = Paint.Align.CENTER
-		})
-		return bitmap
-	}
-
-	private fun miniProfil(verlauf: List<Int>, farbe: Int): Bitmap {
-		val bitmap = Bitmap.createBitmap(42, 42, Bitmap.Config.ARGB_8888)
-		if (verlauf.size < 2) return bitmap
-		val tief = verlauf.min()
-		val spanne = max(verlauf.max() - tief, 1).toFloat()
-		val pfad = Path()
-		verlauf.forEachIndexed { i, h ->
-			val x = 3f + 36f * i / verlauf.lastIndex
-			val y = 36f - (h - tief) / spanne * 24f
-			if (i == 0) pfad.moveTo(x, y) else pfad.lineTo(x, y)
-		}
-		Canvas(bitmap).drawPath(pfad, Paint(Paint.ANTI_ALIAS_FLAG).apply {
-			style = Paint.Style.STROKE
-			strokeWidth = 4f
-			strokeCap = Paint.Cap.ROUND
-			strokeJoin = Paint.Join.ROUND
-			color = farbe
 		})
 		return bitmap
 	}
@@ -219,21 +215,18 @@ object HalteAnsicht {
 		when (eintrag) {
 			is Routeneintrag.Stopp -> {
 				val halt = eintrag.halt
-				val zu = halt.zeit.offen == false
-				val farbe = if (zu) SeitenFarben.flach() else farbe(halt.ort.sorte)
-				setImageViewResource(R.id.hr_flaeche, R.drawable.kachel_rund)
-				setInt(R.id.hr_flaeche, "setColorFilter", zart(farbe, nacht, grund))
-				setInt(R.id.hr_symbol_flaeche, "setColorFilter", farbe)
-				setImageViewResource(R.id.hr_symbol, halt.ort.sorte.symbol)
-				setInt(R.id.hr_symbol, "setColorFilter", Color.WHITE)
-				text(R.id.hr_titel, halt.ort.name, 26f * f, if (zu) SeitenFarben.grau(nacht) else Farbstil.schrift(nacht))
-				text(R.id.hr_zeile, "in ${Format.kilometer(halt.meter)} km · ${halt.lage} · ${halt.zeit.text}", 19f * f, if (zu) SeitenFarben.grau(nacht) else ton(halt.zeit.ton, nacht))
+				kasten(kachelFarbe(halt, nacht), Color.WHITE, halt.ort.sorte.symbol)
+				text(R.id.hr_titel, halt.ort.name, 26f * f, Color.WHITE)
+				text(R.id.hr_zeile, "in ${Format.kilometer(halt.meter)} km · ${halt.lage} · ${halt.zeit.text}", 19f * f, Color.WHITE)
 				haltKlick(halt.ort)?.let { setOnClickPendingIntent(R.id.hr_kachel, it) }
 			}
 			is Routeneintrag.Berg -> {
 				val farbe = SeitenFarben.steigung(eintrag.steigung)?.takeIf { eintrag.steigung >= 2 } ?: SeitenFarben.GRUEN
 				val flaeche = Farbstil.gedaempft(farbe.hintergrund, nacht)
 				kasten(flaeche, farbe.schrift, R.drawable.ic_mountain)
+				setImageViewBitmap(R.id.hr_flaeche, profilFlaeche(eintrag.verlauf, flaeche, mischen(flaeche, 0.86f, Color.BLACK)))
+				// Ein durchsichtiger Filter lässt das Bild unverändert
+				setInt(R.id.hr_flaeche, "setColorFilter", Color.TRANSPARENT)
 				text(R.id.hr_titel, "Anstieg ${eintrag.nummer}/${eintrag.anzahl}", 26f * f, farbe.schrift)
 				text(R.id.hr_zeile, "in ${Format.kilometer(eintrag.meter)} km · ${eintrag.hoehenmeter} hm · Ø ${Format.dezimal(eintrag.steigung)} %", 19f * f, farbe.schrift)
 			}
@@ -342,9 +335,6 @@ object HalteAnsicht {
 		return bitmap
 	}
 
-	// Zarte Fläche der Kachel in der Farbe der Sorte
-	private fun zart(farbe: Int, nacht: Boolean, grund: Int): Int = mischen(farbe, if (nacht) 0.3f else 0.14f, grund)
-
 	private fun mischen(farbe: Int, anteil: Float, grund: Int): Int = Color.rgb(
 		(Color.red(farbe) * anteil + Color.red(grund) * (1 - anteil)).roundToInt(),
 		(Color.green(farbe) * anteil + Color.green(grund) * (1 - anteil)).roundToInt(),
@@ -365,17 +355,10 @@ object HalteAnsicht {
 	}
 
 	private fun farbe(sorte: Haltesorte): Int = when (sorte) {
-		Haltesorte.CAFE -> Color.rgb(0x8A, 0x4B, 0x14)
-		Haltesorte.BAECKER -> Color.rgb(0xB4, 0x53, 0x09)
-		Haltesorte.WASSER -> Farbstil.BLAU
+		Haltesorte.CAFE -> Color.rgb(0x6B, 0x42, 0x26)
+		Haltesorte.BAECKER -> Color.rgb(0xC2, 0x18, 0x5B)
+		Haltesorte.WASSER -> Color.rgb(0x08, 0x91, 0xB2)
 		Haltesorte.WC -> Color.rgb(0x5B, 0x4B, 0xB5)
-		Haltesorte.MARKT -> Farbstil.GRUEN
-	}
-
-	private fun ton(ton: Zeitton, nacht: Boolean): Int = when (ton) {
-		Zeitton.GRAU -> Farbstil.neben(nacht)
-		Zeitton.GRUEN -> SeitenFarben.akkuSymbol(Akkustufe.VOLL, nacht)
-		Zeitton.ORANGE -> if (nacht) SeitenFarben.ORANGE.hintergrund else Color.rgb(0xB4, 0x53, 0x09)
-		Zeitton.ROT -> SeitenFarben.getrennt(nacht)
+		Haltesorte.MARKT -> Color.rgb(0x33, 0x41, 0x55)
 	}
 }

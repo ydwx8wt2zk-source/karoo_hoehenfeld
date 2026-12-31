@@ -1,7 +1,7 @@
 /*
  * Datei: Profil.kt
- * Version: 1.3.0
- * Geändert: 20.12.2026 17:39
+ * Version: 1.4.0
+ * Geändert: 31.12.2026 15:25
  */
 package de.fulland.hoehenfeld
 
@@ -32,7 +32,10 @@ enum class Reichweite(val km: Int?) {
 data class ProfilFeld(val symbol: Int, val titel: String, val text: String, val steigung: Double? = null)
 
 // hoehen enthält gleichmäßig verteilte Werte über die gezeigte Strecke
-data class ProfilWerte(val titel: String, val km: Double, val hoehen: List<Double>, val hoehenmeter: Int, val felder: List<ProfilFeld>, val start: Double = 0.0, val wind: List<Windstueck> = emptyList())
+// von zählt ab dem Anfang des gezeigten Stücks
+data class Profilanstieg(val von: Double, val nummer: Int, val anzahl: Int, val steigung: Double)
+
+data class ProfilWerte(val titel: String, val km: Double, val hoehen: List<Double>, val hoehenmeter: Int, val felder: List<ProfilFeld>, val start: Double = 0.0, val wind: List<Windstueck> = emptyList(), val anstieg: Profilanstieg? = null)
 
 object Profil {
 	const val ABSCHNITTE = 120
@@ -59,7 +62,10 @@ object Profil {
 
 		val km = laenge / 1000
 		val titel = if (reichweite.km == null) "Rest ${Format.dezimal(km)} km" else "${reichweite.km} km"
-		return ProfilWerte(titel, km, hoehen, hoehenmeter, felder(route, start), start)
+		val sortiert = route.anstiege.sortedBy { it.start }
+		val naechster = sortiert.withIndex().firstOrNull { it.value.start > start && it.value.start < start + laenge }
+		val anstieg = naechster?.let { Profilanstieg(it.value.start - start, it.index + 1, sortiert.size, it.value.steigung) }
+		return ProfilWerte(titel, km, hoehen, hoehenmeter, felder(route, start), start, anstieg = anstieg)
 	}
 
 	private fun felder(route: Route, position: Double): List<ProfilFeld> {

@@ -1,7 +1,7 @@
 /*
  * Datei: ProfilAnsicht.kt
- * Version: 1.7.0
- * Geändert: 29.12.2026 20:59
+ * Version: 1.8.0
+ * Geändert: 31.12.2026 15:25
  */
 package de.fulland.hoehenfeld
 
@@ -25,7 +25,6 @@ object ProfilAnsicht {
 	private const val ZUSATZ_AB = 300f
 	private const val WIND_HOEHE = 42f
 	private const val MAX_PIXEL = 180_000f
-	private const val STEIL_AB = 5.0
 	private val TEILUNGEN = listOf(24, 20, 15, 12, 10, 8, 6, 5, 4, 3, 2, 1)
 	private val SCHRITTE = listOf(0.1, 0.2, 0.5, 1.0, 2.0, 5.0, 10.0, 20.0, 50.0, 100.0, 200.0, 500.0)
 
@@ -90,12 +89,23 @@ object ProfilAnsicht {
 		val sockel = (boden - decke) * 0.12f
 		fun x(index: Int): Float = breite * index / Profil.ABSCHNITTE
 		fun y(hoehe: Double): Float = boden - sockel - ((hoehe - tief) / spanne).toFloat() * (boden - decke - sockel)
+		val schritt = SCHRITTE.firstOrNull { werte.km / it <= 5.01 } ?: SCHRITTE.last()
+		val ende = (werte.km / schritt + 0.01).toInt()
 
+		// Feine Kilometerlinien hinter dem Profil
+		val raster = Paint().apply {
+			color = if (maler.nacht) Color.rgb(0x3A, 0x3A, 0x3A) else Color.rgb(0xE6, 0xE6, 0xE6)
+			strokeWidth = max(1f, s)
+		}
+		for (nummer in 1..ende) {
+			val mitte = (breite * nummer * schritt / werte.km).toFloat().coerceAtMost(breite - s)
+			canvas.drawLine(mitte, decke - 24f * s, mitte, boden, raster)
+		}
+
+		// Blasse Flächen in der Farbe der Steigung, flach zart grün; ohne Kantenglättung bleiben keine hellen Streifen
 		val teile = TEILUNGEN.first { it == 1 || werte.km * 1000 / it >= 100 }
 		val proTeil = Profil.ABSCHNITTE / teile
-		// Ohne Kantenglättung bleiben zwischen den Flächen keine hellen Streifen
 		val flaeche = Paint().apply { isAntiAlias = false }
-		var steilste: Triple<Int, Double, Int>? = null
 		for (teil in 0 until teile) {
 			val von = teil * proTeil
 			val bis = von + proTeil
@@ -106,33 +116,10 @@ object ProfilAnsicht {
 				lineTo(x(bis), boden)
 				close()
 			}
-			flaeche.color = SeitenFarben.steigung(steigung)?.hintergrund ?: SeitenFarben.flach()
-			if (steigung >= STEIL_AB && steigung > (steilste?.second ?: 0.0)) steilste = Triple((von + bis) / 2, steigung, flaeche.color)
+			flaeche.color = blass(steigung, farbe.hintergrund)
 			canvas.drawPath(pfad, flaeche)
 		}
-
-		val linie = Paint(Paint.ANTI_ALIAS_FLAG).apply {
-			color = farbe.schrift
-			style = Paint.Style.STROKE
-			strokeWidth = 4f * s
-			strokeJoin = Paint.Join.ROUND
-		}
-		canvas.drawPath(
-			Path().apply {
-				moveTo(x(0), y(werte.hoehen[0]))
-				for (index in 1..Profil.ABSCHNITTE) lineTo(x(index), y(werte.hoehen[index]))
-			},
-			linie,
-		)
-
-		steilste?.let { (index, steigung, ton) -> schild(canvas, farbe, "${steigung.roundToInt()} %", ton, x(index), y(werte.hoehen[index]), boden, breite, s) }
-
-		// Die eigene Stelle ist immer ganz links
-		maler.paint.style = Paint.Style.FILL
-		maler.paint.color = farbe.hintergrund
-		canvas.drawCircle(11f * s, y(werte.hoehen[0]), 11f * s, maler.paint)
-		maler.paint.color = farbe.schrift
-		canvas.drawCircle(11f * s, y(werte.hoehen[0]), 8f * s, maler.paint)
+		canvas.drawLine(0f, boden, breite, boden, raster.apply { color = if (maler.nacht) Color.rgb(0x4A, 0x4A, 0x4A) else Color.rgb(0xCD, 0xCD, 0xCD) })
 
 		// Höchster Punkt
 		val gipfel = werte.hoehen.indices.maxByOrNull { werte.hoehen[it] } ?: 0
@@ -142,18 +129,94 @@ object ProfilAnsicht {
 		Zahlenschrift.fuer(schrift, text)
 		canvas.drawText(text, x(gipfel).coerceIn(halb + 4f * s, breite - halb - 4f * s) - halb, y(werte.hoehen[gipfel]) - 9f * s, schrift)
 
-		// Kilometer unter dem Graphen
-		val achse = Windkopf.schrift(farbe, Typeface.NORMAL).apply { textSize = 21f * s }
-		val schritt = SCHRITTE.firstOrNull { werte.km / it <= 5.01 } ?: SCHRITTE.last()
-		val ende = (werte.km / schritt + 0.01).toInt()
+		werte.anstieg?.let { anstieg(maler, canvas, it, werte, breite, decke, boden, s, ::x, ::y) }
+
+		// Die eigene Stelle ist immer ganz links, mit Schatten und Ring
+		val hier = y(werte.hoehen[0])
+		maler.paint.style = Paint.Style.FILL
+		maler.paint.color = if (maler.nacht) Color.BLACK else Color.rgb(0xAA, 0xAA, 0xAA)
+		canvas.drawCircle(12f * s, hier + 2f * s, 12f * s, maler.paint)
+		maler.paint.color = if (maler.nacht) Color.rgb(0x21, 0x20, 0x21) else Color.WHITE
+		canvas.drawCircle(11f * s, hier, 11f * s, maler.paint)
+		maler.paint.color = farbe.schrift
+		canvas.drawCircle(11f * s, hier, 7f * s, maler.paint)
+
+		// Kilometer unter dem Graphen, klein und grau
+		val achse = Windkopf.schrift(Farbe(0, SeitenFarben.grau(maler.nacht)), Typeface.BOLD).apply {
+			textSize = 18f * s
+			typeface = Zahlenschrift.holen(maler.context)
+		}
 		for (nummer in 1..ende) {
 			val km = nummer * schritt
 			val zahl = if (schritt < 1) Format.dezimal(km) else km.roundToInt().toString()
-			val beschriftung = if (nummer == ende) "$zahl km" else zahl
+			val beschriftung = if (nummer == ende) "+$zahl km" else "+$zahl"
 			val weite = achse.measureText(beschriftung)
 			val mitte = (breite * km / werte.km).toFloat()
 			canvas.drawText(beschriftung, (mitte - weite / 2f).coerceIn(4f * s, breite - weite - 4f * s), unten - 7f * s, achse)
 		}
+	}
+
+	private fun blass(steigung: Double, grund: Int): Int {
+		val farbe = SeitenFarben.steigung(steigung)
+		return when {
+			farbe == null -> mischen(SeitenFarben.GRUEN.hintergrund, 0.35f, grund)
+			steigung < 0 -> mischen(farbe.hintergrund, 0.4f, grund)
+			else -> mischen(farbe.hintergrund, 0.55f, grund)
+		}
+	}
+
+	private fun mischen(farbe: Int, anteil: Float, grund: Int): Int = Color.rgb(
+		(Color.red(farbe) * anteil + Color.red(grund) * (1 - anteil)).roundToInt(),
+		(Color.green(farbe) * anteil + Color.green(grund) * (1 - anteil)).roundToInt(),
+		(Color.blue(farbe) * anteil + Color.blue(grund) * (1 - anteil)).roundToInt(),
+	)
+
+	// Nächster Anstieg als volles Rechteck in der Farbe seiner Steigung, mit Linie zu seinem Beginn
+	private fun anstieg(maler: Maler, canvas: Canvas, anstieg: Profilanstieg, werte: ProfilWerte, breite: Float, decke: Float, boden: Float, s: Float, x: (Int) -> Float, y: (Double) -> Float) {
+		if (boden - decke < 90f * s) return
+		val index = (anstieg.von / (werte.km * 1000) * Profil.ABSCHNITTE).roundToInt().coerceIn(0, Profil.ABSCHNITTE)
+		val mx = x(index)
+		val my = y(werte.hoehen[index])
+		val farbe = SeitenFarben.steigung(anstieg.steigung)?.takeIf { anstieg.steigung >= 2 } ?: SeitenFarben.GRUEN
+		val titel = "Anstieg ${anstieg.nummer}/${anstieg.anzahl}"
+		val zeile = "in ${Format.kilometer(anstieg.von)} km · Ø ${Format.dezimal(anstieg.steigung)} %"
+		val weite = (max(maler.breite(titel, 19f), maler.breite(zeile, 16f)) + 58f) * s
+		val hoch = 46f * s
+		val links = if (mx - 14f * s - weite >= 4f * s) mx - 14f * s - weite else (mx + 14f * s).coerceAtMost(breite - weite - 4f * s)
+		var oben = decke - 6f * s
+		// Unter der Kachel muss das Profil frei bleiben
+		val frei = (0..Profil.ABSCHNITTE).filter { x(it) in links..(links + weite) }.minOfOrNull { y(werte.hoehen[it]) } ?: boden
+		if (oben + hoch > frei - 4f * s) oben = frei - hoch - 6f * s
+		if (oben < decke - 30f * s) return
+		val anker = if (links + weite <= mx) links + weite else links
+		val linie = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+			style = Paint.Style.STROKE
+			strokeWidth = 2f * s
+			color = if (maler.nacht) Color.rgb(0x96, 0x96, 0x96) else Color.rgb(0x78, 0x78, 0x78)
+		}
+		canvas.drawPath(Path().apply {
+			moveTo(anker, oben + hoch / 2)
+			lineTo(mx, oben + hoch / 2)
+			lineTo(mx, my)
+		}, linie)
+		val flaeche = Farbstil.gedaempft(farbe.hintergrund, maler.nacht)
+		canvas.drawRect(links, oben, links + weite, oben + hoch, Paint().apply { color = flaeche })
+		maler.paint.style = Paint.Style.FILL
+		maler.paint.color = Farbstil.grund(maler.nacht)
+		canvas.drawCircle(mx, my, 6f * s, maler.paint)
+		canvas.drawCircle(mx, my, 6f * s, Paint(Paint.ANTI_ALIAS_FLAG).apply {
+			style = Paint.Style.STROKE
+			strokeWidth = 3f * s
+			color = Farbstil.schrift(maler.nacht)
+		})
+		canvas.save()
+		canvas.scale(s, s)
+		val l = links / s
+		val o = oben / s
+		maler.symbol(canvas, R.drawable.ic_mountain, l + 24f, o + 23f, 30f, farbe.schrift)
+		maler.wort(canvas, titel, l + 46f, o + 21f, 19f, farbe.schrift, lage = Paint.Align.LEFT)
+		maler.wort(canvas, zeile, l + 46f, o + 40f, 16f, farbe.schrift, lage = Paint.Align.LEFT)
+		canvas.restore()
 	}
 
 	private fun windstreifen(canvas: Canvas, stuecke: List<Windstueck>, breite: Float, oben: Float, s: Float) {
@@ -165,19 +228,6 @@ object ProfilAnsicht {
 			canvas.drawRect(links, oben, rechts, oben + 38f * s, Paint().apply { color = farbe.hintergrund })
 			Windkopf.pfeil(canvas, farbe, (links + rechts) / 2f, oben + 19f * s, 36f * s, stueck.grad.toFloat())
 		}
-	}
-
-	// Die größte Steigung steht direkt am steilsten Stück
-	private fun schild(canvas: Canvas, farbe: Farbe, text: String, ton: Int, x: Float, kurve: Float, boden: Float, breite: Float, s: Float) {
-		val hoch = 30f * s
-		if (boden - kurve < hoch + 12f * s) return
-		val schrift = Windkopf.schrift(Farbe(0, if (ton == SeitenFarben.ROT.hintergrund && farbe.schrift == Color.BLACK) ton else farbe.schrift), Typeface.BOLD).apply { textSize = 23f * s }
-		val halb = schrift.measureText(text) / 2 + 8f * s
-		val mitte = x.coerceIn(halb + 4f * s, breite - halb - 4f * s)
-		val oben = ((kurve + boden) / 2 - hoch / 2).coerceIn(kurve + 8f * s, boden - hoch - 4f * s)
-		canvas.drawRoundRect(mitte - halb, oben, mitte + halb, oben + hoch, 8f * s, 8f * s, Paint(Paint.ANTI_ALIAS_FLAG).apply { color = farbe.hintergrund })
-		Zahlenschrift.fuer(schrift, text)
-		canvas.drawText(text, mitte - halb + 8f * s, oben + 23f * s, schrift)
 	}
 
 	private fun zeile(maler: Maler, canvas: Canvas, felder: List<ProfilFeld>, breite: Float, oben: Float, unten: Float, s: Float) {

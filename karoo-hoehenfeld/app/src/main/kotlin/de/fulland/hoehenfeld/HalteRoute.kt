@@ -1,7 +1,7 @@
 /*
  * Datei: HalteRoute.kt
- * Version: 1.0.0
- * Geändert: 31.12.2026 14:23
+ * Version: 1.1.0
+ * Geändert: 31.12.2026 15:25
  */
 package de.fulland.hoehenfeld
 
@@ -17,7 +17,7 @@ sealed class Routeneintrag {
 			get() = halt.meter
 	}
 
-	data class Berg(override val meter: Double, val nummer: Int, val anzahl: Int, val hoehenmeter: Int, val steigung: Double) : Routeneintrag()
+	data class Berg(override val meter: Double, val nummer: Int, val anzahl: Int, val hoehenmeter: Int, val steigung: Double, val verlauf: List<Int> = emptyList()) : Routeneintrag()
 
 	data class Ziel(override val meter: Double) : Routeneintrag()
 }
@@ -29,6 +29,7 @@ object HalteRoute {
 	const val PUNKTE = 60
 	private const val MINDESTENS = 3_000.0
 	private const val LUFT = 1.15
+	private const val VERLAUF = 24
 
 	fun bauen(halte: List<Halt>, anstiege: List<Anstieg>, position: Double, laenge: Double, anzahl: Int, hoehe: (Double) -> Double): Routenbild? {
 		val rest = laenge - position
@@ -36,7 +37,7 @@ object HalteRoute {
 		val berge = anstiege.sortedBy { it.start }.let { alle ->
 			alle.mapIndexedNotNull { index, anstieg ->
 				if (anstieg.start < position || anstieg.laenge <= 0) return@mapIndexedNotNull null
-				Routeneintrag.Berg(anstieg.start - position, index + 1, alle.size, anstieg.hoehenmeter.toInt(), anstieg.hoehenmeter / anstieg.laenge * 100)
+				Routeneintrag.Berg(anstieg.start - position, index + 1, alle.size, anstieg.hoehenmeter.toInt(), anstieg.hoehenmeter / anstieg.laenge * 100, (0..VERLAUF).map { hoehe(anstieg.start + anstieg.laenge * it / VERLAUF).toInt() })
 			}
 		}
 		val alle = (halte.filter { it.meter <= rest }.map { Routeneintrag.Stopp(it) } + berge + Routeneintrag.Ziel(rest)).sortedBy { it.meter }
