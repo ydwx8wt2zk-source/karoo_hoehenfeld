@@ -1,7 +1,7 @@
 /*
  * Datei: HalteAnsicht.kt
  * Version: 1.6.0
- * Geändert: 31.12.2026 15:25
+ * Geändert: 31.12.2026 15:30
  */
 package de.fulland.hoehenfeld
 
@@ -141,7 +141,7 @@ object HalteAnsicht {
 		val dunkel = if (nacht) kraeftig else mischen(farbe.hintergrund, 0.65f, Color.BLACK)
 		val schrift = Farbstil.schrift(nacht)
 		val blass = mischen(farbe.hintergrund, if (nacht) 0.25f else 0.18f, grund)
-		setImageViewBitmap(R.id.halt_flaeche, profilFlaeche(anstieg.verlauf, blass, mischen(kraeftig, if (nacht) 0.4f else 0.32f, grund)))
+		setImageViewBitmap(R.id.halt_flaeche, profilFlaeche(anstieg.verlauf, blass, mischen(kraeftig, if (nacht) 0.45f else 0.4f, grund)))
 		setViewVisibility(R.id.halt_rahmen, View.VISIBLE)
 		setInt(R.id.halt_rahmen, "setColorFilter", dunkel)
 		setInt(R.id.halt_kachel, "setColorFilter", blass)

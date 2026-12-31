@@ -1,7 +1,7 @@
 /*
  * Datei: ProfilAnsicht.kt
  * Version: 1.8.0
- * Geändert: 31.12.2026 15:25
+ * Geändert: 31.12.2026 15:30
  */
 package de.fulland.hoehenfeld
 
@@ -116,7 +116,7 @@ object ProfilAnsicht {
 				lineTo(x(bis), boden)
 				close()
 			}
-			flaeche.color = blass(steigung, farbe.hintergrund)
+			flaeche.color = blass(steigung, farbe.hintergrund, maler.nacht)
 			canvas.drawPath(pfad, flaeche)
 		}
 		canvas.drawLine(0f, boden, breite, boden, raster.apply { color = if (maler.nacht) Color.rgb(0x4A, 0x4A, 0x4A) else Color.rgb(0xCD, 0xCD, 0xCD) })
@@ -156,12 +156,12 @@ object ProfilAnsicht {
 		}
 	}
 
-	private fun blass(steigung: Double, grund: Int): Int {
+	private fun blass(steigung: Double, grund: Int, nacht: Boolean): Int {
 		val farbe = SeitenFarben.steigung(steigung)
 		return when {
-			farbe == null -> mischen(SeitenFarben.GRUEN.hintergrund, 0.35f, grund)
-			steigung < 0 -> mischen(farbe.hintergrund, 0.4f, grund)
-			else -> mischen(farbe.hintergrund, 0.55f, grund)
+			farbe == null -> mischen(SeitenFarben.GRUEN.hintergrund, if (nacht) 0.5f else 0.35f, grund)
+			steigung < 0 -> mischen(farbe.hintergrund, if (nacht) 0.6f else 0.4f, grund)
+			else -> mischen(farbe.hintergrund, if (nacht) 0.75f else 0.55f, grund)
 		}
 	}
 
@@ -182,12 +182,14 @@ object ProfilAnsicht {
 		val zeile = "in ${Format.kilometer(anstieg.von)} km · Ø ${Format.dezimal(anstieg.steigung)} %"
 		val weite = (max(maler.breite(titel, 19f), maler.breite(zeile, 16f)) + 58f) * s
 		val hoch = 46f * s
-		val links = if (mx - 14f * s - weite >= 4f * s) mx - 14f * s - weite else (mx + 14f * s).coerceAtMost(breite - weite - 4f * s)
+		// Bevorzugt links vom Beginn über dem flacheren Stück davor
+		val links = (mx - weite * 0.75f).coerceIn(4f * s, max(4f * s, breite - weite - 4f * s))
 		var oben = decke - 6f * s
 		// Unter der Kachel muss das Profil frei bleiben
 		val frei = (0..Profil.ABSCHNITTE).filter { x(it) in links..(links + weite) }.minOfOrNull { y(werte.hoehen[it]) } ?: boden
 		if (oben + hoch > frei - 4f * s) oben = frei - hoch - 6f * s
 		if (oben < decke - 30f * s) return
+		val ueber = mx in links..(links + weite)
 		val anker = if (links + weite <= mx) links + weite else links
 		val linie = Paint(Paint.ANTI_ALIAS_FLAG).apply {
 			style = Paint.Style.STROKE
@@ -195,8 +197,12 @@ object ProfilAnsicht {
 			color = if (maler.nacht) Color.rgb(0x96, 0x96, 0x96) else Color.rgb(0x78, 0x78, 0x78)
 		}
 		canvas.drawPath(Path().apply {
-			moveTo(anker, oben + hoch / 2)
-			lineTo(mx, oben + hoch / 2)
+			if (ueber) {
+				moveTo(mx, oben + hoch)
+			} else {
+				moveTo(anker, oben + hoch / 2)
+				lineTo(mx, oben + hoch / 2)
+			}
 			lineTo(mx, my)
 		}, linie)
 		val flaeche = Farbstil.gedaempft(farbe.hintergrund, maler.nacht)
