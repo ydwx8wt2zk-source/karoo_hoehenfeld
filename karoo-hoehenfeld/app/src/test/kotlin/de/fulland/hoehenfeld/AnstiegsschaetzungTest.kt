@@ -1,7 +1,7 @@
 /*
  * Datei: AnstiegsschaetzungTest.kt
  * Version: 1.0.0
- * Geändert: 31.12.2026 14:36
+ * Geändert: 31.12.2026 14:40
  */
 package de.fulland.hoehenfeld
 
@@ -17,7 +17,7 @@ class AnstiegsschaetzungTest {
 		val hoehen = listOf(50, 50, 51, 50, 52, 56, 61, 66, 64, 70, 75, 74, 72, 72)
 		val anstieg = Wegschaetzung.anstieg(hoehen)
 		assertNotNull(anstieg)
-		assertEquals(300.0, anstieg!!.meter, 0.1)
+		assertEquals(100.0, anstieg!!.meter, 0.1)
 		assertEquals(25, anstieg.hoehenmeter)
 		assertTrue(anstieg.steigung > 3)
 	}

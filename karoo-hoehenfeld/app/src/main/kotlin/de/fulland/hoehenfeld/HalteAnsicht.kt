@@ -1,7 +1,7 @@
 /*
  * Datei: HalteAnsicht.kt
- * Version: 1.4.0
- * Geändert: 31.12.2026 14:23
+ * Version: 1.5.0
+ * Geändert: 31.12.2026 14:40
  */
 package de.fulland.hoehenfeld
 
@@ -91,11 +91,19 @@ object HalteAnsicht {
 				return@apply
 			}
 			setViewVisibility(R.id.h_route, View.GONE)
-			setViewVisibility(R.id.h_meldung, if (stand.lage != null) View.VISIBLE else View.GONE)
-			setViewVisibility(R.id.h_liste, if (stand.lage == null) View.VISIBLE else View.GONE)
+			// Ein geschätzter Anstieg zeigt die Liste auch dann, wenn noch kein Halt gefunden ist
+			val liste = stand.lage == null || stand.anstieg != null
+			setViewVisibility(R.id.h_meldung, if (!liste) View.VISIBLE else View.GONE)
+			setViewVisibility(R.id.h_liste, if (liste) View.VISIBLE else View.GONE)
 			stand.lage?.let { text(R.id.h_meldung, it.text + stand.fehler?.let { fehler -> "\n(Fehler $fehler)" }.orEmpty(), 34f * faktor, SeitenFarben.grau(nacht)) }
-			stand.halte.forEach { halt -> addView(R.id.h_liste, zeile(context, halt, nacht, faktor, normal.hintergrund, haltKlick(halt.ort))) }
-			repeat((anzahl - stand.halte.size).coerceAtLeast(0)) { addView(R.id.h_liste, RemoteViews(context.packageName, R.layout.row_leer)) }
+			val zeilen = (stand.halte.map { it.meter to it } + listOfNotNull(stand.anstieg?.let { it.meter to it })).sortedBy { it.first }.take(anzahl)
+			zeilen.forEach { (_, eintrag) ->
+				when (eintrag) {
+					is Halt -> addView(R.id.h_liste, zeile(context, eintrag, nacht, faktor, normal.hintergrund, haltKlick(eintrag.ort)))
+					is MoeglicherAnstieg -> addView(R.id.h_liste, anstiegZeile(context, eintrag, nacht, faktor, normal.hintergrund))
+				}
+			}
+			repeat((anzahl - zeilen.size).coerceAtLeast(0)) { addView(R.id.h_liste, RemoteViews(context.packageName, R.layout.row_leer)) }
 		}
 	}
 
@@ -125,6 +133,67 @@ object HalteAnsicht {
 			halt.richtung?.let { setImageViewBitmap(R.id.halt_pfeil, pfeil(it, schrift)) }
 			klick?.let { setOnClickPendingIntent(R.id.halt, it) }
 		}
+	}
+
+	// Geschätzter Anstieg ohne Route: gestrichelter Rahmen, blasse Fläche in der Farbe seiner Steigung
+	private fun anstiegZeile(context: Context, anstieg: MoeglicherAnstieg, nacht: Boolean, faktor: Float, grund: Int): RemoteViews = RemoteViews(context.packageName, R.layout.row_halt).apply {
+		val farbe = SeitenFarben.steigung(anstieg.steigung)?.takeIf { anstieg.steigung >= 2 } ?: SeitenFarben.GRUEN
+		val kraeftig = Farbstil.gedaempft(farbe.hintergrund, nacht)
+		val dunkel = if (nacht) kraeftig else mischen(farbe.hintergrund, 0.65f, Color.BLACK)
+		val schrift = Farbstil.schrift(nacht)
+		setImageViewResource(R.id.halt_flaeche, R.drawable.kachel_eckig)
+		setInt(R.id.halt_flaeche, "setColorFilter", mischen(farbe.hintergrund, if (nacht) 0.25f else 0.18f, grund))
+		setViewVisibility(R.id.halt_rahmen, View.VISIBLE)
+		setInt(R.id.halt_rahmen, "setColorFilter", dunkel)
+		setImageViewResource(R.id.halt_kachel, R.drawable.kachel_eckig)
+		setInt(R.id.halt_kachel, "setColorFilter", kraeftig)
+		setImageViewBitmap(R.id.halt_symbol, bergFrage(context, farbe.schrift))
+		text(R.id.halt_name, "Möglicher Anstieg", 33f * faktor, schrift)
+		text(R.id.halt_zeit, "ca. ${anstieg.hoehenmeter} hm · Ø ${Format.dezimal(anstieg.steigung)} % · geschätzt", 25f * faktor, dunkel)
+		val km = Format.kilometer(anstieg.meter)
+		text(R.id.halt_km, klein(km), SeitenAnsicht.passendeGroesse(km, 54f * faktor, 120f * faktor, Typeface.BOLD), schrift)
+		text(R.id.halt_lage, "", 25f * faktor, schrift)
+		setViewVisibility(R.id.halt_pfeil, View.VISIBLE)
+		setImageViewBitmap(R.id.halt_pfeil, miniProfil(anstieg.verlauf, dunkel))
+	}
+
+	// Bergsymbol mit Fragezeichen, weil der Anstieg nur geschätzt ist
+	private fun bergFrage(context: Context, farbe: Int): Bitmap {
+		val bitmap = Bitmap.createBitmap(52, 52, Bitmap.Config.ARGB_8888)
+		val canvas = Canvas(bitmap)
+		context.getDrawable(R.drawable.ic_mountain)?.mutate()?.apply {
+			setBounds(0, 6, 46, 52)
+			setTint(farbe)
+			draw(canvas)
+		}
+		canvas.drawText("?", 44f, 20f, Paint(Paint.ANTI_ALIAS_FLAG).apply {
+			color = farbe
+			textSize = 22f
+			typeface = Typeface.DEFAULT_BOLD
+			textAlign = Paint.Align.CENTER
+		})
+		return bitmap
+	}
+
+	private fun miniProfil(verlauf: List<Int>, farbe: Int): Bitmap {
+		val bitmap = Bitmap.createBitmap(42, 42, Bitmap.Config.ARGB_8888)
+		if (verlauf.size < 2) return bitmap
+		val tief = verlauf.min()
+		val spanne = max(verlauf.max() - tief, 1).toFloat()
+		val pfad = Path()
+		verlauf.forEachIndexed { i, h ->
+			val x = 3f + 36f * i / verlauf.lastIndex
+			val y = 36f - (h - tief) / spanne * 24f
+			if (i == 0) pfad.moveTo(x, y) else pfad.lineTo(x, y)
+		}
+		Canvas(bitmap).drawPath(pfad, Paint(Paint.ANTI_ALIAS_FLAG).apply {
+			style = Paint.Style.STROKE
+			strokeWidth = 4f
+			strokeCap = Paint.Cap.ROUND
+			strokeJoin = Paint.Join.ROUND
+			color = farbe
+		})
+		return bitmap
 	}
 
 	// Höhenprofil senkrecht von der eigenen Stelle unten bis zum Ende des Stücks oben, daneben die Kacheln

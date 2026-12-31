@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
- * Version: 1.41.0
- * Geändert: 31.12.2026 14:23
+ * Version: 1.42.0
+ * Geändert: 31.12.2026 14:40
  */
 package de.fulland.hoehenfeld
 
@@ -604,6 +604,9 @@ class SeitenAnsichtTest {
 		assertNotNull(route)
 		speichern("h6", HalteAnsicht.bauen(context, 480, 726, vorschau, alle, false, route = route), 480, 726)
 		speichern("h7", HalteAnsicht.bauen(context, 480, 726, vorschau, alle, true, route = route), 480, 726)
+		val berg = MoeglicherAnstieg(1_800.0, 35, 5.0, listOf(100, 101, 104, 109, 115, 122, 128, 132, 135))
+		speichern("h8", HalteAnsicht.bauen(context, 480, 726, vorschau.copy(anstieg = berg), alle, false), 480, 726)
+		speichern("h9", HalteAnsicht.bauen(context, 480, 726, Haltestand(emptyList(), Haltelage.LEER, anstieg = berg.copy(steigung = 9.0)), alle, true), 480, 726)
 	}
 
 	// Die Schrift des Karoo ist höher als die des Tests, Zahlen dürfen trotzdem nicht abgeschnitten werden
