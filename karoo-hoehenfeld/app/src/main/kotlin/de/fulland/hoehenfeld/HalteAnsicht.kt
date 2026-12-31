@@ -1,7 +1,7 @@
 /*
  * Datei: HalteAnsicht.kt
  * Version: 1.4.0
- * Geändert: 31.12.2026 14:18
+ * Geändert: 31.12.2026 14:23
  */
 package de.fulland.hoehenfeld
 
@@ -63,7 +63,7 @@ object HalteAnsicht {
 
 	private fun flaeche(breite: Int, hoehe: Int): Float = hoehe - filterHoehe(breite, hoehe) * breite / BASIS_BREITE
 
-	private fun kachelHoehe(context: Context, f: Float): Float = max(30f * context.resources.displayMetrics.density, 54f * f)
+	private fun kachelHoehe(context: Context, f: Float): Float = max(30f * context.resources.displayMetrics.density, 68f * f)
 
 	fun bauen(context: Context, breite: Int, hoehe: Int, stand: Haltestand, sorten: Set<Haltesorte>, nacht: Boolean, filterKlicks: Map<Haltesorte, PendingIntent> = emptyMap(), route: Routenbild? = null, haltKlick: (Haltort) -> PendingIntent? = { null }): RemoteViews {
 		val anzahl = zeilen(breite, hoehe)
@@ -86,6 +86,7 @@ object HalteAnsicht {
 				setViewVisibility(R.id.h_meldung, View.GONE)
 				setViewVisibility(R.id.h_liste, View.GONE)
 				setViewVisibility(R.id.h_route, View.VISIBLE)
+				setInt(R.id.halte, "setBackgroundColor", Farbstil.grund(nacht))
 				route(context, breite, hoehe, route, nacht, haltKlick)
 				return@apply
 			}

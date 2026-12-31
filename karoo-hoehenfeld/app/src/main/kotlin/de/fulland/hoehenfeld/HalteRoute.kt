@@ -1,7 +1,7 @@
 /*
  * Datei: HalteRoute.kt
  * Version: 1.0.0
- * Geändert: 31.12.2026 14:18
+ * Geändert: 31.12.2026 14:23
  */
 package de.fulland.hoehenfeld
 
