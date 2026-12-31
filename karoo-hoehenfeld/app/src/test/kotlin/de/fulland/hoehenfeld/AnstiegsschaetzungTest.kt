@@ -1,7 +1,7 @@
 /*
  * Datei: AnstiegsschaetzungTest.kt
  * Version: 1.0.0
- * Geändert: 31.12.2026 14:40
+ * Geändert: 31.12.2026 14:48
  */
 package de.fulland.hoehenfeld
 
@@ -14,11 +14,11 @@ import org.junit.Test
 class AnstiegsschaetzungTest {
 	@Test
 	fun findetAnstieg() {
-		val hoehen = listOf(50, 50, 51, 50, 52, 56, 61, 66, 64, 70, 75, 74, 72, 72)
+		val hoehen = listOf(50, 50, 51, 50, 54, 60, 66, 72, 70, 76, 80, 79, 77, 77)
 		val anstieg = Wegschaetzung.anstieg(hoehen)
 		assertNotNull(anstieg)
 		assertEquals(100.0, anstieg!!.meter, 0.1)
-		assertEquals(25, anstieg.hoehenmeter)
+		assertEquals(30, anstieg.hoehenmeter)
 		assertTrue(anstieg.steigung > 3)
 	}
 
