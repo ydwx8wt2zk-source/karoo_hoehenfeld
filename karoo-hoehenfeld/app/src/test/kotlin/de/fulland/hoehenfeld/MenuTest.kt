@@ -1,7 +1,7 @@
 /*
  * Datei: MenuTest.kt
- * Version: 1.11.0
- * Geändert: 29.12.2026 16:52
+ * Version: 1.12.0
+ * Geändert: 31.12.2026 14:18
  */
 package de.fulland.hoehenfeld
 
@@ -83,11 +83,11 @@ class MenuTest {
 		val ziel = Intent(RuntimeEnvironment.getApplication(), MainActivity::class.java).putExtra(Menuseite.SCHLUESSEL, Menuseite.HALTE.ordinal)
 		val app = Robolectric.buildActivity(MainActivity::class.java, ziel).setup().get()
 		fun text(id: Int) = app.findViewById<TextView>(id).text.toString()
-		assertEquals("600 m" to "5 km", text(R.id.halte_abstand_wert) to text(R.id.halte_umkreis_wert))
+		assertEquals("100 m" to "5 km", text(R.id.halte_abstand_wert) to text(R.id.halte_umkreis_wert))
 		app.findViewById<View>(R.id.halte_abstand_plus).performClick()
 		repeat(9) { app.findViewById<View>(R.id.halte_umkreis_minus).performClick() }
-		assertEquals("1000 m" to "2 km", text(R.id.halte_abstand_wert) to text(R.id.halte_umkreis_wert))
-		assertEquals(1000 to 2, Einstellungen.halteAbstand(app) to Einstellungen.halteUmkreis(app))
+		assertEquals("200 m" to "2 km", text(R.id.halte_abstand_wert) to text(R.id.halte_umkreis_wert))
+		assertEquals(200 to 2, Einstellungen.halteAbstand(app) to Einstellungen.halteUmkreis(app))
 	}
 
 	@Test
