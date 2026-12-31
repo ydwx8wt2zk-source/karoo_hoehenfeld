@@ -1,7 +1,7 @@
 /*
  * Datei: HalteDataType.kt
- * Version: 1.2.0
- * Geändert: 31.12.2026 14:23
+ * Version: 1.3.0
+ * Geändert: 31.12.2026 14:36
  */
 package de.fulland.hoehenfeld
 
@@ -56,7 +56,7 @@ class HalteDataType(
 	}
 
 	// Nur sichtbare Änderungen zeichnen
-	private fun gerundet(stand: Haltestand) = stand.copy(halte = stand.halte.map { it.copy(meter = (it.meter / 100).roundToInt() * 100.0) })
+	private fun gerundet(stand: Haltestand) = stand.copy(halte = stand.halte.map { it.copy(meter = (it.meter / 100).roundToInt() * 100.0) }, anstieg = stand.anstieg?.let { it.copy(meter = (it.meter / 100).roundToInt() * 100.0) })
 
 	private fun gerundet(route: Routenbild) = route.copy(eintraege = route.eintraege.map { eintrag ->
 		when (eintrag) {

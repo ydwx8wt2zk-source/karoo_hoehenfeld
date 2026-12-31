@@ -1,7 +1,7 @@
 /*
  * Datei: Halte.kt
- * Version: 1.3.0
- * Geändert: 31.12.2026 14:23
+ * Version: 1.4.0
+ * Geändert: 31.12.2026 14:36
  */
 package de.fulland.hoehenfeld
 
@@ -50,7 +50,7 @@ enum class Haltelage(val text: String) {
 }
 
 // fehler ist die Antwort des Servers, damit sich die Ursache auf einem Foto erkennen lässt
-data class Haltestand(val halte: List<Halt>, val lage: Haltelage?, val fehler: Int? = null)
+data class Haltestand(val halte: List<Halt>, val lage: Haltelage?, val fehler: Int? = null, val anstieg: MoeglicherAnstieg? = null)
 
 // Liest die OpenStreetMap-Daten und wählt die nächsten Halte aus
 object Haltesuche {
@@ -227,6 +227,9 @@ object Halte {
 	private var laden: Halteladen? = null
 
 	@Volatile
+	private var netz: Netz? = null
+
+	@Volatile
 	private var ort: OnLocationChanged? = null
 
 	@Synchronized
@@ -234,7 +237,7 @@ object Halte {
 		beenden()
 		this.context = context.applicationContext
 		karoo = karooSystem
-		laden = Halteladen(KarooNetz(karooSystem), File(context.filesDir, "halte"))
+		netz = KarooNetz(karooSystem).also { laden = Halteladen(it, File(context.filesDir, "halte")) }
 	}
 
 	@Synchronized
@@ -244,6 +247,8 @@ object Halte {
 		anpassen()
 		karoo = null
 		laden = null
+		netz = null
+		Anstiegsschaetzung.vergessen()
 	}
 
 	@Synchronized
@@ -284,6 +289,10 @@ object Halte {
 		try {
 			val laden = laden ?: return
 			laden.laden(System.currentTimeMillis(), gebraucht(context ?: return, hier()))
+			// Ohne Route wird der nächste Anstieg auf der Straße voraus geschätzt
+			val hier = hier()
+			val netz = netz
+			if (route().first == null && hier != null && netz != null) Anstiegsschaetzung.takt(netz, hier, ort?.orientation, System.currentTimeMillis())
 		} catch (e: Exception) {
 			Timber.w("Halte: ${e.message}")
 		}
@@ -320,7 +329,7 @@ object Halte {
 			laden.fehler == 0 -> Haltelage.EMPFANG
 			else -> Haltelage.SERVER
 		}
-		return Haltestand(halte, lage, laden.fehler.takeIf { lage == Haltelage.SERVER })
+		return Haltestand(halte, lage, laden.fehler.takeIf { lage == Haltelage.SERVER }, if (strecke == null) Anstiegsschaetzung.aktuell(hier) else null)
 	}
 
 	// Mit Route: Halte nahe der Route, Anstiege und Ziel neben dem Höhenprofil

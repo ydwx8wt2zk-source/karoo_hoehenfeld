@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: row_halt.xml
-	Version: 1.4.0
-	Geändert: 31.12.2026 14:23
+	Version: 1.5.0
+	Geändert: 31.12.2026 14:36
 -->
 <FrameLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -22,6 +22,15 @@
 		android:importantForAccessibility="no"
 		android:scaleType="fitXY"
 		android:src="@drawable/kachel_rund" />
+
+	<ImageView
+		android:id="@+id/halt_rahmen"
+		android:layout_width="match_parent"
+		android:layout_height="match_parent"
+		android:importantForAccessibility="no"
+		android:scaleType="fitXY"
+		android:src="@drawable/kachel_strich"
+		android:visibility="gone" />
 
 	<LinearLayout
 		android:layout_width="match_parent"
