@@ -1,7 +1,7 @@
 /*
  * Datei: Statusleiste.kt
- * Version: 1.1.0
- * Geändert: 31.12.2026 16:35
+ * Version: 1.2.0
+ * Geändert: 31.12.2026 16:47
  */
 package de.feldermaus.karooapp
 
@@ -36,6 +36,25 @@ import java.util.Calendar
 import java.util.concurrent.Executors
 import kotlin.math.max
 
+// Hält den letzten Fehler der Statusleiste fest, damit er im Menü der App lesbar ist
+object Statusfehler {
+	private const val SCHLUESSEL = "fehler"
+
+	private fun speicher(context: Context) = context.getSharedPreferences("statusleiste", Context.MODE_PRIVATE)
+
+	fun merken(context: Context, fehler: Throwable) {
+		val stelle = fehler.stackTrace.firstOrNull { it.className.startsWith("de.feldermaus") } ?: fehler.stackTrace.firstOrNull()
+		val text = "${fehler.javaClass.simpleName}: ${fehler.message.orEmpty().take(160)}${stelle?.let { " (${it.fileName}:${it.lineNumber})" }.orEmpty()}"
+		runCatching { speicher(context).edit().putString(SCHLUESSEL, text).apply() }
+	}
+
+	fun loeschen(context: Context) {
+		runCatching { speicher(context).edit().remove(SCHLUESSEL).apply() }
+	}
+
+	fun lesen(context: Context): String? = speicher(context).getString(SCHLUESSEL, null)
+}
+
 // Fläche der oberen Zeile der Fahrseite in Bildschirmpixeln
 data class Leistenflaeche(val x: Int, val y: Int, val breite: Int, val hoehe: Int)
 
@@ -65,16 +84,18 @@ class Statusleiste : AccessibilityService() {
 	private val haupt = Handler(Looper.getMainLooper())
 	private val leser = Executors.newSingleThreadExecutor()
 	private val fenster by lazy { getSystemService(WINDOW_SERVICE) as WindowManager }
-	private val ansicht by lazy { Leiste(this).apply { beiLicht = { rahmen -> haupt.post { lichtTaste(rahmen) } } } }
+	private val ansicht by lazy { Leiste(this).apply { beiLicht = { rahmen -> haupt.post { sicher { lichtTaste(rahmen) } } } } }
 
 	// Nur das Lichtfeld nimmt Tipps an, dafür liegt dort ein eigenes, durchsichtiges Fenster
 	private val taste by lazy {
 		View(this).apply {
 			contentDescription = "Licht umschalten"
 			setOnClickListener {
-				Licht.weiter(System.currentTimeMillis())
-				ansicht.stand = stand()
-				ansicht.invalidate()
+				sicher {
+					Licht.weiter(System.currentTimeMillis())
+					ansicht.stand = stand()
+					ansicht.invalidate()
+				}
 			}
 		}
 	}
@@ -93,31 +114,49 @@ class Statusleiste : AccessibilityService() {
 
 	private val takt = object : Runnable {
 		override fun run() {
-			pruefen()
-			ansicht.stand = stand()
-			ansicht.invalidate()
+			sicher {
+				pruefen()
+				ansicht.stand = stand()
+				ansicht.invalidate()
+			}
 			haupt.postDelayed(this, 1_000)
 		}
 	}
 
-	override fun onServiceConnected() {
-		val system = KarooSystemService(this)
-		karoo = system
-		system.connect { verbunden ->
-			if (!verbunden) return@connect
-			abos = listOf(
-				system.addConsumer { zustand: RideState -> fahrt = zustand },
-				system.wert(DataType.Type.ELAPSED_TIME, DataType.Field.ELAPSED_TIME) { fahrzeit = it },
-			)
+	// Ein Fehler darf den Dienst nicht beenden; der letzte Fehler steht im Menü der App
+	private fun sicher(schritt: () -> Unit) {
+		try {
+			schritt()
+		} catch (e: Throwable) {
+			Statusfehler.merken(this, e)
 		}
+	}
+
+	override fun onServiceConnected() {
+		Statusfehler.loeschen(this)
 		haupt.post(takt)
+		sicher {
+			val system = KarooSystemService(this)
+			karoo = system
+			system.connect { verbunden ->
+				if (!verbunden) return@connect
+				sicher {
+					abos = listOf(
+						system.addConsumer { zustand: RideState -> fahrt = zustand },
+						system.wert(DataType.Type.ELAPSED_TIME, DataType.Field.ELAPSED_TIME) { fahrzeit = it },
+					)
+				}
+			}
+		}
 	}
 
 	override fun onAccessibilityEvent(event: AccessibilityEvent?) {
-		if (event?.eventType == AccessibilityEvent.TYPE_WINDOW_STATE_CHANGED) {
-			generation++
-			if (event.packageName?.toString() != RIDEAPP) verbergen()
-			haupt.post { pruefen() }
+		sicher {
+			if (event?.eventType == AccessibilityEvent.TYPE_WINDOW_STATE_CHANGED) {
+				generation++
+				if (event.packageName?.toString() != RIDEAPP) verbergen()
+				haupt.post { sicher { pruefen() } }
+			}
 		}
 	}
 
@@ -137,10 +176,12 @@ class Statusleiste : AccessibilityService() {
 	private fun beenden() {
 		haupt.removeCallbacks(takt)
 		generation++
-		verbergen()
-		abos.forEach { karoo?.removeConsumer(it) }
+		sicher { verbergen() }
+		sicher {
+			abos.forEach { karoo?.removeConsumer(it) }
+			karoo?.disconnect()
+		}
 		abos = emptyList()
-		karoo?.disconnect()
 		karoo = null
 	}
 
@@ -186,11 +227,16 @@ class Statusleiste : AccessibilityService() {
 		val los = generation
 		val start = SystemClock.uptimeMillis()
 		leser.execute {
-			val ergebnis = runCatching { suchen() }.getOrNull()
+			val ergebnis = try {
+				suchen()
+			} catch (e: Throwable) {
+				Statusfehler.merken(this, e)
+				null
+			}
 			haupt.post {
 				liest = false
 				if (los != generation || SystemClock.uptimeMillis() - start > 1_500) return@post
-				if (ergebnis == null) verbergen() else zeigen(ergebnis)
+				sicher { if (ergebnis == null) verbergen() else zeigen(ergebnis) }
 			}
 		}
 	}
@@ -304,6 +350,14 @@ class Leiste(context: Context) : View(context) {
 	private val stift = Paint(Paint.ANTI_ALIAS_FLAG)
 
 	override fun onDraw(canvas: Canvas) {
+		try {
+			zeichnen(canvas)
+		} catch (e: Throwable) {
+			Statusfehler.merken(context, e)
+		}
+	}
+
+	private fun zeichnen(canvas: Canvas) {
 		canvas.drawColor(Color.BLACK)
 		val stand = stand ?: return
 		val h = height.toFloat()

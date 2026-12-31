@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.46.0
- * Geändert: 31.12.2026 15:55
+ * Version: 1.47.0
+ * Geändert: 31.12.2026 16:47
  */
 package de.feldermaus.karooapp
 
@@ -486,7 +486,7 @@ class MainActivity : Activity() {
 		val knopf = findViewById<TextView>(R.id.statusleiste_knopf) ?: return
 		val an = android.provider.Settings.Secure.getString(contentResolver, android.provider.Settings.Secure.ENABLED_ACCESSIBILITY_SERVICES).orEmpty()
 			.split(':').any { it.equals("$packageName/${Statusleiste::class.java.name}", true) || it.equals("$packageName/.Statusleiste", true) }
-		knopf.setText(if (an) R.string.statusleiste_an else R.string.statusleiste_aus)
+		knopf.text = getString(if (an) R.string.statusleiste_an else R.string.statusleiste_aus) + Statusfehler.lesen(this)?.let { "\nLetzter Fehler: $it" }.orEmpty()
 		knopf.setOnClickListener {
 			try {
 				startActivity(Intent(android.provider.Settings.ACTION_ACCESSIBILITY_SETTINGS))
