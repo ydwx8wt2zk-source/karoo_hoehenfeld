@@ -1,7 +1,7 @@
 /*
  * Datei: HalteAnsicht.kt
- * Version: 1.6.0
- * Geändert: 31.12.2026 15:55
+ * Version: 1.7.0
+ * Geändert: 31.12.2026 16:23
  */
 package de.feldermaus.karooapp
 
@@ -19,6 +19,7 @@ import android.text.style.RelativeSizeSpan
 import android.util.TypedValue
 import android.view.View
 import android.widget.RemoteViews
+import java.util.Calendar
 import kotlin.math.max
 import kotlin.math.min
 import kotlin.math.roundToInt
@@ -38,6 +39,8 @@ object HalteAnsicht {
 	private const val PROFIL_START = 60f
 	private const val PROFIL_BREITE = 52f
 	private const val HOEHE_MIN = 20
+	private const val METER_PRO_MINUTE = 333.0
+	const val SCHAETZUNG = "schaetzung"
 
 	private class Filter(val sorte: Haltesorte, val flaeche: Int, val kachel: Int, val symbol: Int)
 
@@ -65,7 +68,7 @@ object HalteAnsicht {
 
 	private fun kachelHoehe(context: Context, f: Float): Float = max(30f * context.resources.displayMetrics.density, 68f * f)
 
-	fun bauen(context: Context, breite: Int, hoehe: Int, stand: Haltestand, sorten: Set<Haltesorte>, nacht: Boolean, filterKlicks: Map<Haltesorte, PendingIntent> = emptyMap(), route: Routenbild? = null, haltKlick: (Haltort) -> PendingIntent? = { null }): RemoteViews {
+	fun bauen(context: Context, breite: Int, hoehe: Int, stand: Haltestand, sorten: Set<Haltesorte>, nacht: Boolean, filterKlicks: Map<Haltesorte, PendingIntent> = emptyMap(), route: Routenbild? = null, info: String? = null, infoKlick: ((String?) -> PendingIntent?)? = null, haltKlick: (Haltort) -> PendingIntent? = { null }): RemoteViews {
 		val anzahl = zeilen(breite, hoehe)
 		val faktor = min(breite / BASIS_BREITE, (hoehe - filterHoehe(breite, hoehe) * breite / BASIS_BREITE) / (anzahl * ZEILE_MIN))
 		val normal = SeitenFarben.normal(nacht)
@@ -82,12 +85,23 @@ object HalteAnsicht {
 			}
 			removeAllViews(R.id.h_liste)
 			removeAllViews(R.id.h_route_eintraege)
+			setViewVisibility(R.id.h_route_bild, View.VISIBLE)
+			// Offenes Infofeld ersetzt Liste und Route, bis es geschlossen wird
+			info?.let { schluessel -> infodaten(context, schluessel, stand, route, nacht, haltKlick) }?.let { daten ->
+				setViewVisibility(R.id.h_meldung, View.GONE)
+				setViewVisibility(R.id.h_liste, View.GONE)
+				setViewVisibility(R.id.h_route, View.VISIBLE)
+				setViewVisibility(R.id.h_route_bild, View.GONE)
+				setInt(R.id.halte, "setBackgroundColor", Farbstil.grund(nacht))
+				addView(R.id.h_route_eintraege, infofeld(context, daten, breite / BASIS_BREITE, nacht, infoKlick?.invoke(null)))
+				return@apply
+			}
 			if (route != null) {
 				setViewVisibility(R.id.h_meldung, View.GONE)
 				setViewVisibility(R.id.h_liste, View.GONE)
 				setViewVisibility(R.id.h_route, View.VISIBLE)
 				setInt(R.id.halte, "setBackgroundColor", Farbstil.grund(nacht))
-				route(context, breite, hoehe, route, nacht, haltKlick)
+				route(context, breite, hoehe, route, nacht, infoKlick, haltKlick)
 				return@apply
 			}
 			setViewVisibility(R.id.h_route, View.GONE)
@@ -99,8 +113,8 @@ object HalteAnsicht {
 			val zeilen = (stand.halte.map { it.meter to it } + listOfNotNull(stand.anstieg?.let { it.meter to it })).sortedBy { it.first }.take(anzahl)
 			zeilen.forEach { (_, eintrag) ->
 				when (eintrag) {
-					is Halt -> addView(R.id.h_liste, zeile(context, eintrag, nacht, faktor, normal.hintergrund, haltKlick(eintrag.ort)))
-					is MoeglicherAnstieg -> addView(R.id.h_liste, anstiegZeile(context, eintrag, nacht, faktor, normal.hintergrund))
+					is Halt -> addView(R.id.h_liste, zeile(context, eintrag, nacht, faktor, normal.hintergrund, infoKlick?.invoke("halt:${eintrag.ort.id}") ?: haltKlick(eintrag.ort)))
+					is MoeglicherAnstieg -> addView(R.id.h_liste, anstiegZeile(context, eintrag, nacht, faktor, normal.hintergrund).apply { infoKlick?.invoke(SCHAETZUNG)?.let { setOnClickPendingIntent(R.id.halt, it) } })
 				}
 			}
 			repeat((anzahl - zeilen.size).coerceAtLeast(0)) { addView(R.id.h_liste, RemoteViews(context.packageName, R.layout.row_leer)) }
@@ -193,7 +207,7 @@ object HalteAnsicht {
 	}
 
 	// Höhenprofil senkrecht von der eigenen Stelle unten bis zum Ende des Stücks oben, daneben die Kacheln
-	private fun RemoteViews.route(context: Context, breite: Int, hoehe: Int, route: Routenbild, nacht: Boolean, haltKlick: (Haltort) -> PendingIntent?) {
+	private fun RemoteViews.route(context: Context, breite: Int, hoehe: Int, route: Routenbild, nacht: Boolean, infoKlick: ((String?) -> PendingIntent?)?, haltKlick: (Haltort) -> PendingIntent?) {
 		val f = breite / BASIS_BREITE
 		val flaeche = flaeche(breite, hoehe)
 		val kachel = kachelHoehe(context, f)
@@ -205,6 +219,7 @@ object HalteAnsicht {
 		val rand = (4 * context.resources.displayMetrics.density).roundToInt()
 		route.eintraege.forEachIndexed { index, eintrag ->
 			val zeile = eintragZeile(context, eintrag, f, nacht, haltKlick)
+			HalteInfo.schluessel(eintrag)?.let { infoKlick?.invoke(it) }?.let { zeile.setOnClickPendingIntent(R.id.hr_kachel, it) }
 			zeile.setViewPadding(R.id.hr, (BILD_BREITE * f).roundToInt(), (lagen[index] - kachel / 2).roundToInt(), rand, 0)
 			addView(R.id.h_route_eintraege, zeile)
 		}
@@ -239,6 +254,119 @@ object HalteAnsicht {
 				text(R.id.hr_zeile, "${Format.kilometer(eintrag.meter)} km", 19f * f, schrift)
 			}
 		}
+	}
+
+	// Inhalt des großen Infofelds
+	private class Infodaten(val titel: String, val unter: String, val flaeche: Int, val schrift: Int, val symbol: Int, val zeilen: List<Pair<String, String>>, val woche: String?, val verlauf: List<Int>, val hin: PendingIntent?, val stueck: Double = 0.0)
+
+	private fun infodaten(context: Context, schluessel: String, stand: Haltestand, route: Routenbild?, nacht: Boolean, haltKlick: (Haltort) -> PendingIntent?): Infodaten? {
+		if (schluessel.startsWith("halt:")) {
+			val halt = route?.eintraege?.filterIsInstance<Routeneintrag.Stopp>()?.map { it.halt }?.firstOrNull { "halt:${it.ort.id}" == schluessel }
+				?: stand.halte.firstOrNull { "halt:${it.ort.id}" == schluessel } ?: return null
+			val minuten = (halt.meter / METER_PRO_MINUTE).roundToInt()
+			val ankunft = Calendar.getInstance().apply { add(Calendar.MINUTE, minuten) }
+			val lage = when {
+				halt.richtung != null -> "Luftlinie"
+				halt.lage == "am Weg" -> "am Weg"
+				else -> "${halt.lage.removePrefix("+")} neben der Route"
+			}
+			val zeilen = listOf(
+				"in" to "${Format.kilometer(halt.meter)} km",
+				"Ankunft" to "ca. %d:%02d (in %d min)".format(ankunft.get(Calendar.HOUR_OF_DAY), ankunft.get(Calendar.MINUTE), minuten),
+				"Heute" to (Oeffnungszeiten.heute(halt.ort.zeiten, Calendar.getInstance()) ?: "unbekannt"),
+				"Jetzt" to halt.zeit.text,
+			)
+			return Infodaten(halt.ort.name, "${halt.ort.sorte.titel} · $lage", kachelFarbe(halt, nacht), Color.WHITE, halt.ort.sorte.symbol, zeilen, woche(halt.ort.zeiten), emptyList(), haltKlick(halt.ort))
+		}
+		if (schluessel.startsWith("berg:")) {
+			val berg = route?.eintraege?.filterIsInstance<Routeneintrag.Berg>()?.firstOrNull { "berg:${it.nummer}" == schluessel } ?: return null
+			return bergDaten("Anstieg ${berg.nummer}/${berg.anzahl}", "beginnt in ${Format.kilometer(berg.meter)} km", berg.steigung, berg.hoehenmeter, berg.verlauf, berg.laenge, nacht)
+		}
+		if (schluessel == SCHAETZUNG) {
+			val berg = stand.anstieg ?: return null
+			return bergDaten("Möglicher Anstieg", "geschätzt · beginnt in ${Format.kilometer(berg.meter)} km", berg.steigung, berg.hoehenmeter, berg.verlauf, (berg.verlauf.size - 1) * Wegschaetzung.SCHRITT, nacht)
+		}
+		return null
+	}
+
+	private fun bergDaten(titel: String, unter: String, steigung: Double, hoehenmeter: Int, verlauf: List<Int>, laenge: Double, nacht: Boolean): Infodaten {
+		val farbe = SeitenFarben.steigung(steigung)?.takeIf { steigung >= 2 } ?: SeitenFarben.GRUEN
+		val zeilen = mutableListOf(
+			"Länge" to if (laenge >= 1_000) "${Format.kilometer(laenge)} km" else "${laenge.roundToInt()} m",
+			"Höhe" to "$hoehenmeter hm · Ø ${Format.dezimal(steigung)} %",
+		)
+		if (verlauf.size >= 2 && laenge > 0) {
+			val stueck = laenge / (verlauf.size - 1)
+			val fenster = (100 / stueck).roundToInt().coerceIn(1, verlauf.size - 1)
+			val spitze = (0..verlauf.size - 1 - fenster).maxOf { (verlauf[it + fenster] - verlauf[it]) / (fenster * stueck) * 100 }
+			zeilen += "Steilstes" to "${spitze.roundToInt()} % auf ${(fenster * stueck).roundToInt()} m"
+		}
+		return Infodaten(titel, unter, Farbstil.gedaempft(farbe.hintergrund, nacht), farbe.schrift, R.drawable.ic_mountain, zeilen, null, verlauf, null, if (verlauf.size >= 2) laenge / (verlauf.size - 1) else 0.0)
+	}
+
+	// Öffnungszeiten aus OpenStreetMap mit deutschen Tagen
+	private fun woche(zeiten: String): String? {
+		if (zeiten.isBlank()) return null
+		val tage = mapOf("Mo" to "Mo", "Tu" to "Di", "We" to "Mi", "Th" to "Do", "Fr" to "Fr", "Sa" to "Sa", "Su" to "So", "PH" to "Feiertag", "off" to "zu", "closed" to "zu")
+		return Regex("[A-Za-z]+").replace(zeiten.trim().trimEnd(';')) { tage[it.value] ?: it.value }.replace(";", " · ").replace("-", "–")
+	}
+
+	private fun infofeld(context: Context, daten: Infodaten, f: Float, nacht: Boolean, zu: PendingIntent?): RemoteViews = RemoteViews(context.packageName, R.layout.row_halt_info).apply {
+		val grund = Farbstil.grund(nacht)
+		val schrift = Farbstil.schrift(nacht)
+		setInt(R.id.hi_kopf, "setColorFilter", daten.flaeche)
+		setImageViewResource(R.id.hi_symbol, daten.symbol)
+		setInt(R.id.hi_symbol, "setColorFilter", daten.schrift)
+		text(R.id.hi_titel, daten.titel, 36f * f, daten.schrift)
+		text(R.id.hi_unter, daten.unter, 23f * f, daten.schrift)
+		setInt(R.id.hi_inhalt, "setBackgroundColor", if (nacht) Color.rgb(0x2A, 0x29, 0x2A) else Color.WHITE)
+		if (daten.verlauf.size >= 2) {
+			setViewVisibility(R.id.hi_profil, View.VISIBLE)
+			setViewVisibility(R.id.hi_luft, View.GONE)
+			setImageViewBitmap(R.id.hi_profil, grossesProfil(daten.verlauf, daten.stueck, if (nacht) Color.rgb(0x2A, 0x29, 0x2A) else Color.WHITE))
+		}
+		for ((name, wert) in daten.zeilen) {
+			addView(R.id.hi_zeilen, RemoteViews(context.packageName, R.layout.row_halt_info_zeile).apply {
+				text(R.id.hiz_name, name, 22f * f, SeitenFarben.grau(nacht))
+				text(R.id.hiz_wert, wert, 32f * f, schrift)
+			})
+		}
+		setViewVisibility(R.id.hi_woche, if (daten.woche == null) View.GONE else View.VISIBLE)
+		daten.woche?.let { text(R.id.hi_woche, it, 20f * f, Farbstil.neben(nacht)) }
+		setViewVisibility(R.id.hi_hin, if (daten.hin == null) View.GONE else View.VISIBLE)
+		daten.hin?.let { setOnClickPendingIntent(R.id.hi_hin, it) }
+		setTextViewTextSize(R.id.hi_hin, TypedValue.COMPLEX_UNIT_PX, 28f * f)
+		text(R.id.hi_zu, "Schließen", 28f * f, schrift)
+		setInt(R.id.hi_zu, "setBackgroundColor", if (nacht) Color.rgb(0x3A, 0x3A, 0x3A) else Color.rgb(0xEB, 0xEB, 0xEB))
+		zu?.let { setOnClickPendingIntent(R.id.hi_zu, it) }
+		setInt(R.id.hi, "setBackgroundColor", grund)
+	}
+
+	// Profil des Anstiegs, jedes Stück in der Farbe seiner Steigung
+	private fun grossesProfil(verlauf: List<Int>, stueck: Double, grund: Int): Bitmap {
+		val breite = 400f
+		val hoehe = 140f
+		val bitmap = Bitmap.createBitmap(breite.toInt(), hoehe.toInt(), Bitmap.Config.RGB_565)
+		val canvas = Canvas(bitmap)
+		canvas.drawColor(grund)
+		val tief = verlauf.min()
+		val spanne = max(verlauf.max() - tief, 5).toFloat()
+		val stift = Paint()
+		fun x(i: Int) = breite * i / verlauf.lastIndex
+		fun y(h: Int) = hoehe - 4f - (h - tief) / spanne * (hoehe - 12f)
+		for (i in 0 until verlauf.lastIndex) {
+			val prozent = if (stueck > 0) (verlauf[i + 1] - verlauf[i]) / stueck * 100 else 0.0
+			val farbe = SeitenFarben.steigung(prozent)?.takeIf { prozent >= 2 }?.hintergrund ?: SeitenFarben.GRUEN.hintergrund
+			stift.color = mischen(farbe, 0.7f, grund)
+			canvas.drawPath(Path().apply {
+				moveTo(x(i), hoehe)
+				lineTo(x(i), y(verlauf[i]))
+				lineTo(x(i + 1), y(verlauf[i + 1]))
+				lineTo(x(i + 1), hoehe)
+				close()
+			}, stift)
+		}
+		return bitmap
 	}
 
 	private fun RemoteViews.kasten(flaeche: Int, schrift: Int, symbol: Int) {
@@ -354,7 +482,7 @@ object HalteAnsicht {
 		return bitmap
 	}
 
-	private fun farbe(sorte: Haltesorte): Int = when (sorte) {
+	fun farbe(sorte: Haltesorte): Int = when (sorte) {
 		Haltesorte.CAFE -> Color.rgb(0x6B, 0x42, 0x26)
 		Haltesorte.BAECKER -> Color.rgb(0xC2, 0x18, 0x5B)
 		Haltesorte.WASSER -> Color.rgb(0x08, 0x91, 0xB2)

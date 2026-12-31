@@ -1,7 +1,7 @@
 /*
  * Datei: HalteDataType.kt
- * Version: 1.3.0
- * Geändert: 31.12.2026 15:55
+ * Version: 1.4.0
+ * Geändert: 31.12.2026 16:23
  */
 package de.feldermaus.karooapp
 
@@ -25,7 +25,7 @@ class HalteDataType(
 	extension: String,
 ) : DataTypeImpl(extension, "halte") {
 
-	private data class Stand(val halte: Haltestand, val sorten: Set<Haltesorte>, val nacht: Boolean, val route: Routenbild?)
+	private data class Stand(val halte: Haltestand, val sorten: Set<Haltesorte>, val nacht: Boolean, val route: Routenbild?, val info: String?)
 
 	override fun startView(context: Context, config: ViewConfig, emitter: ViewEmitter) {
 		emitter.onNext(UpdateGraphicConfig(showHeader = false))
@@ -39,9 +39,9 @@ class HalteDataType(
 			try {
 				val halte = if (config.preview) VORSCHAU.copy(halte = VORSCHAU.halte.take(HalteAnsicht.zeilen(breite, hoehe))) else gerundet(Halte.stand(context, HalteAnsicht.zeilen(breite, hoehe)))
 				val route = if (config.preview) null else Halte.routenbild(context, HalteAnsicht.routenZeilen(context, breite, hoehe))?.let(::gerundet)
-				val stand = Stand(halte, Einstellungen.haltesorten(context), istNacht(context), route)
+				val stand = Stand(halte, Einstellungen.haltesorten(context), istNacht(context), route, if (config.preview) null else HalteInfo.aktuell(System.currentTimeMillis()))
 				if (stand != letzterStand) {
-					emitter.updateView(HalteAnsicht.bauen(context, breite, hoehe, halte, stand.sorten, stand.nacht, filterKlicks, route) { if (config.preview) null else HalteReceiver.ort(context, it) })
+					emitter.updateView(HalteAnsicht.bauen(context, breite, hoehe, halte, stand.sorten, stand.nacht, filterKlicks, route, stand.info, if (config.preview) null else { schluessel -> HalteReceiver.info(context, schluessel) }) { if (config.preview) null else HalteReceiver.ort(context, it) })
 					letzterStand = stand
 				}
 			} catch (e: Exception) {
@@ -107,6 +107,10 @@ class HalteDataType(
 
 class HalteReceiver : BroadcastReceiver() {
 	override fun onReceive(context: Context, intent: Intent) {
+		if (intent.hasExtra(INFO)) {
+			HalteInfo.umschalten(intent.getStringExtra(INFO)?.takeIf { it.isNotEmpty() }, System.currentTimeMillis())
+			return
+		}
 		val sorte = Haltesorte.entries.getOrNull(intent.getIntExtra(SORTE, -1))
 		if (sorte != null) {
 			Einstellungen.haltesorteUmschalten(context, sorte)
@@ -123,6 +127,14 @@ class HalteReceiver : BroadcastReceiver() {
 		private const val LNG = "lng"
 		private const val ERSTE_NUMMER = 300
 		private const val ORT_NUMMER = 310
+		private const val INFO_NUMMER = 320
+		private const val INFO = "info"
+
+		// Öffnet das Infofeld zu einer Kachel; ohne Schlüssel schließt es
+		fun info(context: Context, schluessel: String?): PendingIntent {
+			val intent = Intent(context, HalteReceiver::class.java).setData(Uri.parse("info:${schluessel.orEmpty()}")).putExtra(INFO, schluessel.orEmpty())
+			return klick(context, INFO_NUMMER, intent)
+		}
 
 		fun filter(context: Context): Map<Haltesorte, PendingIntent> = Haltesorte.entries.associateWith { sorte ->
 			klick(context, ERSTE_NUMMER + sorte.ordinal, Intent(context, HalteReceiver::class.java).putExtra(SORTE, sorte.ordinal))

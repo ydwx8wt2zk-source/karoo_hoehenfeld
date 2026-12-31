@@ -1,7 +1,7 @@
 /*
  * Datei: KomplettseiteDataType.kt
- * Version: 1.23.0
- * Geändert: 31.12.2026 15:55
+ * Version: 1.24.0
+ * Geändert: 31.12.2026 16:23
  */
 package de.feldermaus.karooapp
 
@@ -48,7 +48,7 @@ class KomplettseiteDataType(
 					darstellung == Darstellung.KLASSISCH -> null
 					config.preview -> Instrumente.VORSCHAU.copy(farbig = darstellung == Darstellung.FARBIG)
 					else -> Instrumente(Fahrtverlauf.zonenzeit(), Abbiegen.hoehenbild() ?: Fahrtverlauf.hoehenbild(), Fahrtverlauf.tempo(), Regenstreifen.stufen(System.currentTimeMillis())).let {
-						if (darstellung == Darstellung.FARBIG) it.copy(farbig = true, licht = licht?.stufe, menue = licht != null && Lichtmenue.offen(System.currentTimeMillis()), verkehr = verkehr, neben = Messfeld.entries.associateWith { feld -> Einstellungen.nebenwert(context, feld) }) else it
+						if (darstellung == Darstellung.FARBIG) it.copy(farbig = true, licht = licht?.stufe, menue = licht != null && Lichtmenue.offen(System.currentTimeMillis()), verkehr = verkehr, neben = Messfeld.entries.associateWith { feld -> Einstellungen.nebenwert(context, feld) }, wechsel = Wechselfeld.stand(context, System.currentTimeMillis())) else it
 					}
 				}
 				if (!config.preview) Abbiegeleiste.eigeneSeite = System.currentTimeMillis()

@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
- * Version: 1.42.0
- * Geändert: 31.12.2026 15:55
+ * Version: 1.43.0
+ * Geändert: 31.12.2026 16:23
  */
 package de.feldermaus.karooapp
 
@@ -605,6 +605,8 @@ class SeitenAnsichtTest {
 		speichern("h6", HalteAnsicht.bauen(context, 480, 726, vorschau, alle, false, route = route), 480, 726)
 		speichern("h7", HalteAnsicht.bauen(context, 480, 726, vorschau, alle, true, route = route), 480, 726)
 		val berg = MoeglicherAnstieg(1_800.0, 35, 5.0, listOf(100, 101, 104, 109, 115, 122, 128, 132, 135))
+		speichern("h10", HalteAnsicht.bauen(context, 480, 726, vorschau, alle, false, route = route, info = route?.eintraege?.filterIsInstance<Routeneintrag.Stopp>()?.let { "halt:" + it[2].halt.ort.id }), 480, 726)
+		speichern("h11", HalteAnsicht.bauen(context, 480, 726, vorschau, alle, true, route = route, info = "berg:1"), 480, 726)
 		speichern("h8", HalteAnsicht.bauen(context, 480, 726, vorschau.copy(anstieg = berg), alle, false), 480, 726)
 		speichern("h9", HalteAnsicht.bauen(context, 480, 726, Haltestand(emptyList(), Haltelage.LEER, anstieg = berg.copy(steigung = 9.0)), alle, true), 480, 726)
 	}

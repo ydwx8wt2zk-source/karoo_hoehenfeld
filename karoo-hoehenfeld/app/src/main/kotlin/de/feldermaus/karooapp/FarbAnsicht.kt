@@ -1,7 +1,7 @@
 /*
  * Datei: FarbAnsicht.kt
- * Version: 1.13.0
- * Geändert: 31.12.2026 15:55
+ * Version: 1.14.0
+ * Geändert: 31.12.2026 16:23
  */
 package de.feldermaus.karooapp
 
@@ -703,15 +703,30 @@ object FarbAnsicht {
 		}
 		// Akkus erscheinen erst, wenn sie schwach sind oder die Verbindung fehlt
 		warnung(R.id.f_axs_akku, w, Bereich.SCHALTUNG, w.axsSchwaechstes?.stufe, nacht)
-		val radar = warnung(R.id.f_radar_akku, w, Bereich.RADAR_LICHT, w.radarAkku, nacht)
-		setViewVisibility(R.id.f_radar, if (radar) View.VISIBLE else View.GONE)
-		setInt(R.id.f_radar_icon, "setColorFilter", neben)
-		val licht = instrumente.licht
-		val an = w.lichtAn == true && licht != null
-		setInt(R.id.f_licht_kachel, "setColorFilter", if (an) Farbstil.ORANGE else if (nacht) Color.rgb(0x33, 0x33, 0x33) else Color.rgb(0xDA, 0xDD, 0xE0))
-		val lichtfarbe = if (an) Color.BLACK else if (licht == null) SeitenFarben.grau(nacht) else schrift
-		symbol(R.id.f_licht_symbol, if (an || licht == Lichtstufe.AUTO) R.drawable.ic_bulb else R.drawable.ic_bulb_off, lichtfarbe)
-		maske(R.id.f_licht_text, maler.maske(76f, 30f) { maler.wort(this, licht?.let(::name) ?: Format.LEER, 38f, 22f, 26f, VOLL, maxBreite = 74f) }, lichtfarbe)
+		wechsel(maler, instrumente.wechsel, nacht, schrift, neben)
+	}
+
+	// Feld unten rechts: das gerade Wichtigste in der Farbe seiner Kachel
+	private fun RemoteViews.wechsel(maler: Maler, wechsel: Wechsel?, nacht: Boolean, schrift: Int, neben: Int) {
+		val (flaeche, vorn) = when (wechsel) {
+			is Wechsel.Akku -> Farbstil.ROT to Color.WHITE
+			is Wechsel.Dunkel -> Color.rgb(0x3B, 0x2A, 0x5C) to Color.WHITE
+			is Wechsel.Berg -> (SeitenFarben.steigung(wechsel.steigung)?.takeIf { wechsel.steigung >= 2 } ?: SeitenFarben.GRUEN).let { Farbstil.gedaempft(it.hintergrund, nacht) to it.schrift }
+			is Wechsel.Stopp -> Farbstil.gedaempft(HalteAnsicht.farbe(wechsel.sorte), nacht) to Color.WHITE
+			null -> Farbstil.genau(Farbstil.band(nacht)) to neben
+		}
+		setImageViewBitmap(R.id.f_wechsel, Maler(maler.context, nacht, 0.8f).bild(108f, 94f, flaeche) {
+			val (symbol, titel, zahl) = when (wechsel) {
+				is Wechsel.Akku -> Triple(wechsel.stufe.symbol, "Varia", wechsel.stufe.text)
+				is Wechsel.Dunkel -> Triple(R.drawable.ic_sunset_2, "dunkel", "%d:%02d".format(wechsel.minuten / 60, wechsel.minuten % 60))
+				is Wechsel.Berg -> Triple(R.drawable.ic_mountain, (if (wechsel.geschaetzt) "~" else "") + "Ø ${Format.dezimal(wechsel.steigung)}%", Format.kilometer(wechsel.meter))
+				is Wechsel.Stopp -> Triple(wechsel.sorte.symbol, wechsel.sorte.titel, Format.kilometer(wechsel.meter))
+				null -> Triple(R.drawable.ic_route, "", Format.LEER)
+			}
+			maler.symbol(this, symbol, 18f, 22f, 26f, if (wechsel is Wechsel.Dunkel) Farbstil.ORANGE else vorn)
+			maler.wort(this, titel, 36f, 30f, 19f, vorn, maxBreite = 68f, lage = Paint.Align.LEFT)
+			maler.zahl(this, zahl, 54f, 84f, 44f, vorn, maxBreite = 100f)
+		})
 	}
 
 	private fun name(stufe: Lichtstufe): String = when (stufe) {

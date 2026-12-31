@@ -1,7 +1,7 @@
 /*
  * Datei: Oeffnungszeiten.kt
- * Version: 1.1.0
- * Geändert: 31.12.2026 15:55
+ * Version: 1.2.0
+ * Geändert: 31.12.2026 16:23
  */
 package de.feldermaus.karooapp
 
@@ -95,6 +95,16 @@ object Oeffnungszeiten {
 			rest <= 60 -> Zeitangabe("noch ${(rest + 4) / 5 * 5} min offen", Zeitton.ORANGE, rest > ankunft)
 			else -> Zeitangabe("schließt um ${uhr(ende)}", Zeitton.ORANGE, rest > ankunft)
 		}
+	}
+
+	// Zeiten von heute, zum Beispiel „6:30–12:00, 14:00–18:00“; null, wenn unbekannt
+	fun heute(text: String, jetzt: Calendar): String? {
+		val woche = lesen(text) ?: return null
+		val zeiten = if (feiertag(jetzt)) woche[FEIERTAG] else woche[(jetzt.get(Calendar.DAY_OF_WEEK) + 5) % 7]
+		zeiten ?: return null
+		if (zeiten.isEmpty()) return "geschlossen"
+		if (zeiten == listOf(0..TAG)) return "ganztägig"
+		return zeiten.joinToString(", ") { "${uhr(it.first)}–${uhr(it.last)}" }
 	}
 
 	private fun uhr(minute: Int): String = String.format(Locale.ROOT, "%d:%02d", minute / 60 % 24, minute % 60)

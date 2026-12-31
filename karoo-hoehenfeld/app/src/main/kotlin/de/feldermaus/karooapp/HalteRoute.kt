@@ -1,7 +1,7 @@
 /*
  * Datei: HalteRoute.kt
- * Version: 1.2.0
- * Geändert: 31.12.2026 16:07
+ * Version: 1.3.0
+ * Geändert: 31.12.2026 16:23
  */
 package de.feldermaus.karooapp
 
@@ -17,9 +17,29 @@ sealed class Routeneintrag {
 			get() = halt.meter
 	}
 
-	data class Berg(override val meter: Double, val nummer: Int, val anzahl: Int, val hoehenmeter: Int, val steigung: Double, val verlauf: List<Int> = emptyList()) : Routeneintrag()
+	data class Berg(override val meter: Double, val nummer: Int, val anzahl: Int, val hoehenmeter: Int, val steigung: Double, val verlauf: List<Int> = emptyList(), val laenge: Double = 0.0) : Routeneintrag()
 
 	data class Ziel(override val meter: Double) : Routeneintrag()
+}
+
+// Welche Kachel gerade als großes Infofeld offen ist; schließt sich nach einer Weile von selbst
+object HalteInfo {
+	private const val OFFEN_MS = 45_000L
+
+	@Volatile
+	private var offen: Pair<String, Long>? = null
+
+	fun umschalten(schluessel: String?, jetzt: Long) {
+		offen = if (schluessel == null || offen?.first == schluessel) null else schluessel to jetzt
+	}
+
+	fun aktuell(jetzt: Long): String? = offen?.takeIf { jetzt - it.second < OFFEN_MS }?.first
+
+	fun schluessel(eintrag: Routeneintrag): String? = when (eintrag) {
+		is Routeneintrag.Stopp -> "halt:${eintrag.halt.ort.id}"
+		is Routeneintrag.Berg -> "berg:${eintrag.nummer}"
+		is Routeneintrag.Ziel -> null
+	}
 }
 
 // bis ist die Länge des gezeigten Stücks, hoehen sind gleichmäßig von der eigenen Stelle bis dorthin verteilt
@@ -38,7 +58,7 @@ object HalteRoute {
 		val berge = anstiege.filter { it.start < laenge }.sortedBy { it.start }.let { alle ->
 			alle.mapIndexedNotNull { index, anstieg ->
 				if (anstieg.start < position || anstieg.start - position >= rest || anstieg.laenge <= 0) return@mapIndexedNotNull null
-				Routeneintrag.Berg(anstieg.start - position, index + 1, alle.size, anstieg.hoehenmeter.toInt(), anstieg.hoehenmeter / anstieg.laenge * 100, (0..VERLAUF).map { hoehe(anstieg.start + anstieg.laenge * it / VERLAUF).toInt() })
+				Routeneintrag.Berg(anstieg.start - position, index + 1, alle.size, anstieg.hoehenmeter.toInt(), anstieg.hoehenmeter / anstieg.laenge * 100, (0..VERLAUF).map { hoehe(anstieg.start + anstieg.laenge * it / VERLAUF).toInt() }, anstieg.laenge)
 			}
 		}
 		val alle = (halte.filter { it.meter <= rest }.map { Routeneintrag.Stopp(it) } + berge + Routeneintrag.Ziel(rest)).sortedBy { it.meter }

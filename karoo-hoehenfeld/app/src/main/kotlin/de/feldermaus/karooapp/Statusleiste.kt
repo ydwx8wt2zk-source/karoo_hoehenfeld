@@ -1,7 +1,7 @@
 /*
  * Datei: Statusleiste.kt
- * Version: 1.0.0
- * Geändert: 31.12.2026 15:55
+ * Version: 1.1.0
+ * Geändert: 31.12.2026 16:23
  */
 package de.feldermaus.karooapp
 
@@ -14,6 +14,7 @@ import android.graphics.Color
 import android.graphics.Paint
 import android.graphics.PixelFormat
 import android.graphics.Rect
+import android.graphics.RectF
 import android.net.ConnectivityManager
 import android.net.NetworkCapabilities
 import android.os.BatteryManager
@@ -48,6 +49,8 @@ data class Leistenstand(
 	val verbindung: Leistenverbindung,
 	val akku: Int?,
 	val uhr: String,
+	val licht: Lichtstufe? = null,
+	val lichtAn: Boolean = false,
 )
 
 enum class Leistenverbindung(val symbol: Int, val an: Boolean) {
@@ -62,7 +65,20 @@ class Statusleiste : AccessibilityService() {
 	private val haupt = Handler(Looper.getMainLooper())
 	private val leser = Executors.newSingleThreadExecutor()
 	private val fenster by lazy { getSystemService(WINDOW_SERVICE) as WindowManager }
-	private val ansicht by lazy { Leiste(this) }
+	private val ansicht by lazy { Leiste(this).apply { beiLicht = { rahmen -> haupt.post { lichtTaste(rahmen) } } } }
+
+	// Nur das Lichtfeld nimmt Tipps an, dafür liegt dort ein eigenes, durchsichtiges Fenster
+	private val taste by lazy {
+		View(this).apply {
+			contentDescription = "Licht umschalten"
+			setOnClickListener {
+				Licht.weiter(System.currentTimeMillis())
+				ansicht.stand = stand()
+				ansicht.invalidate()
+			}
+		}
+	}
+	private var tastenRahmen: Rect? = null
 	private var karoo: KarooSystemService? = null
 	private var abos: List<String> = emptyList()
 	private var flaeche: Leistenflaeche? = null
@@ -131,6 +147,35 @@ class Statusleiste : AccessibilityService() {
 	private fun verbergen() {
 		if (flaeche != null) runCatching { fenster.removeViewImmediate(ansicht) }
 		flaeche = null
+		lichtTaste(null)
+	}
+
+	private fun lichtTaste(rahmen: RectF?) {
+		val leiste = flaeche
+		val neu = if (rahmen == null || leiste == null) null else Rect(leiste.x + rahmen.left.toInt(), leiste.y + rahmen.top.toInt(), leiste.x + rahmen.right.toInt(), leiste.y + rahmen.bottom.toInt())
+		if (neu == tastenRahmen) return
+		if (neu == null) {
+			runCatching { fenster.removeViewImmediate(taste) }
+			tastenRahmen = null
+			return
+		}
+		val lage = WindowManager.LayoutParams(
+			neu.width(), neu.height(),
+			WindowManager.LayoutParams.TYPE_ACCESSIBILITY_OVERLAY,
+			WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE or WindowManager.LayoutParams.FLAG_LAYOUT_IN_SCREEN or WindowManager.LayoutParams.FLAG_LAYOUT_NO_LIMITS,
+			PixelFormat.TRANSPARENT,
+		).apply {
+			gravity = Gravity.TOP or Gravity.START
+			if (Build.VERSION.SDK_INT >= 30) setFitInsetsTypes(0)
+			x = neu.left
+			y = neu.top
+		}
+		try {
+			if (tastenRahmen == null) fenster.addView(taste, lage) else fenster.updateViewLayout(taste, lage)
+			tastenRahmen = neu
+		} catch (e: RuntimeException) {
+			tastenRahmen = null
+		}
 	}
 
 	// Die Lage der Zeile wird auf einem eigenen Faden gelesen, Fenster ändert nur der Hauptfaden
@@ -206,6 +251,7 @@ class Statusleiste : AccessibilityService() {
 	private fun stand(): Leistenstand {
 		val jetzt = System.currentTimeMillis()
 		val uhr = Calendar.getInstance()
+		val licht = Licht.anzeige(jetzt).takeIf { it.lage == Lichtlage.DA }
 		return Leistenstand(
 			fahrt = fahrt,
 			fahrzeitMs = fahrzeit,
@@ -215,6 +261,8 @@ class Statusleiste : AccessibilityService() {
 			verbindung = verbindung(),
 			akku = akku(),
 			uhr = "%d:%02d".format(uhr.get(Calendar.HOUR_OF_DAY), uhr.get(Calendar.MINUTE)),
+			licht = licht?.stufe,
+			lichtAn = licht?.an == true,
 		)
 	}
 
@@ -244,6 +292,11 @@ class Statusleiste : AccessibilityService() {
 // Zeichnet die Leiste: links Aufnahme und Fahrzeit, in der Mitte Radar und Regen, rechts Verbindung, Akku und Uhr
 class Leiste(context: Context) : View(context) {
 	var stand: Leistenstand? = null
+
+	// Meldet, wo das Lichtfeld liegt, damit dort Tipps ankommen
+	var beiLicht: (RectF?) -> Unit = {}
+	private var lichtRahmen: RectF? = null
+	private val flaeche = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.rgb(0x2A, 0x2A, 0x2A) }
 	private val schrift = Paint(Paint.ANTI_ALIAS_FLAG).apply {
 		typeface = Zahlenschrift.holen(context)
 		fontFeatureSettings = "tnum"
@@ -287,7 +340,23 @@ class Leiste(context: Context) : View(context) {
 			r = textRechts(canvas, prozent.toString(), r, grundlinie, h * 0.59f, Color.WHITE) - luft * 1.5f
 		}
 		symbol(canvas, stand.verbindung.symbol, r - h * 0.23f, h * 0.5f, if (stand.verbindung.an) Color.WHITE else GRAU)
-		r -= h * 0.46f
+		r -= h * 0.46f + luft
+
+		// Lichtfeld: Automatik gelb mit A, an gelb, aus grau
+		var rahmen: RectF? = null
+		stand.licht?.let { stufe ->
+			val seite = h * 0.86f
+			rahmen = RectF(r - seite, (h - seite) / 2, r, (h + seite) / 2)
+			canvas.drawRoundRect(rahmen!!, h * 0.18f, h * 0.18f, flaeche)
+			val farbe = if (stufe == Lichtstufe.AUS) GRAU else GELB
+			symbol(canvas, if (stufe == Lichtstufe.AUS) R.drawable.ic_bulb_off else R.drawable.ic_bulb, rahmen!!.centerX(), h * 0.47f, farbe)
+			if (stufe == Lichtstufe.AUTO) text(canvas, "A", rahmen!!.right - h * 0.24f, rahmen!!.bottom - h * 0.05f, h * 0.3f, GELB)
+			r -= seite + luft
+		}
+		if (rahmen != lichtRahmen) {
+			lichtRahmen = rahmen
+			beiLicht(rahmen)
+		}
 
 		// Mitte: Radar, Varia-Akku, Regen; was nicht passt, fällt weg
 		val teile = mutableListOf<Pair<Float, (Float) -> Unit>>()
@@ -361,6 +430,7 @@ class Leiste(context: Context) : View(context) {
 		private val GRUEN = Color.rgb(0x4A, 0xDE, 0x80)
 		private val BLAU = Color.rgb(0x60, 0xA5, 0xFA)
 		private val GRAU = Color.rgb(0x77, 0x77, 0x77)
+		private val GELB = Color.rgb(0xFF, 0xD2, 0x1F)
 
 		fun dauer(millis: Double?): String {
 			val sekunden = ((millis ?: 0.0) / 1000).toLong().coerceAtLeast(0)
