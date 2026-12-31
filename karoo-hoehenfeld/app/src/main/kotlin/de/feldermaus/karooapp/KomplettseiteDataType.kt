@@ -1,7 +1,7 @@
 /*
  * Datei: KomplettseiteDataType.kt
  * Version: 1.24.0
- * Geändert: 31.12.2026 16:26
+ * Geändert: 31.12.2026 16:31
  */
 package de.feldermaus.karooapp
 
