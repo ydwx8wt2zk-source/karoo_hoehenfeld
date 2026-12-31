@@ -1,14 +1,13 @@
 /*
  * Datei: Statusleiste.kt
- * Version: 1.3.0
- * Geändert: 31.12.2026 17:01
+ * Version: 1.4.0
+ * Geändert: 31.12.2026 17:15
  */
 package de.feldermaus.karooapp
 
 import android.accessibilityservice.AccessibilityService
 import android.content.Context
 import android.content.Intent
-import android.content.IntentFilter
 import android.graphics.Canvas
 import android.graphics.Color
 import android.graphics.Paint
@@ -309,15 +308,16 @@ class Statusleiste : AccessibilityService() {
 	private fun stand(): Leistenstand {
 		val jetzt = System.currentTimeMillis()
 		val uhr = Calendar.getInstance()
-		val licht = Licht.anzeige(jetzt).takeIf { it.lage == Lichtlage.DA }
+		val licht = teil { Licht.anzeige(jetzt).takeIf { it.lage == Lichtlage.DA } }
+		// Jeder Teil für sich: fällt einer aus, zeigt die Leiste den Rest trotzdem
 		return Leistenstand(
 			fahrt = fahrt,
 			fahrzeitMs = fahrzeit,
-			radar = if (VariaDirekt.eingerichtet()) VariaDirekt.radarFrisch(jetzt) else null,
-			variaAkku = VariaDirekt.akkustufe(jetzt),
-			regenIn = Regenstreifen.beginn(jetzt)?.takeIf { it <= 60 },
-			verbindung = verbindung(),
-			akku = akku(),
+			radar = teil { if (VariaDirekt.eingerichtet()) VariaDirekt.radarFrisch(jetzt) else null },
+			variaAkku = teil { VariaDirekt.akkustufe(jetzt) },
+			regenIn = teil { Regenstreifen.beginn(jetzt)?.takeIf { it <= 60 } },
+			verbindung = teil { verbindung() } ?: Leistenverbindung.KEINE,
+			akku = teil { akku() },
 			uhr = "%d:%02d".format(uhr.get(Calendar.HOUR_OF_DAY), uhr.get(Calendar.MINUTE)),
 			licht = licht?.stufe,
 			lichtAn = licht?.an == true,
@@ -335,11 +335,13 @@ class Statusleiste : AccessibilityService() {
 		}
 	}
 
-	private fun akku(): Int? {
-		val stand = registerReceiver(null, IntentFilter(Intent.ACTION_BATTERY_CHANGED)) ?: return null
-		val wert = stand.getIntExtra(BatteryManager.EXTRA_LEVEL, -1)
-		val voll = stand.getIntExtra(BatteryManager.EXTRA_SCALE, -1)
-		return if (wert < 0 || voll <= 0) null else wert * 100 / voll
+	private fun akku(): Int? = getSystemService(BatteryManager::class.java)?.getIntProperty(BatteryManager.BATTERY_PROPERTY_CAPACITY)?.takeIf { it in 0..100 }
+
+	private fun <T> teil(wert: () -> T?): T? = try {
+		wert()
+	} catch (e: Throwable) {
+		Statusfehler.merken(this, e)
+		null
 	}
 
 	companion object {
