@@ -1,7 +1,7 @@
 /*
  * Datei: HalteAnsicht.kt
- * Version: 1.8.0
- * Geändert: 01.01.2027 16:33
+ * Version: 1.9.0
+ * Geändert: 01.01.2027 17:01
  */
 package de.feldermaus.karooapp
 
@@ -137,11 +137,11 @@ object HalteAnsicht {
 			setImageViewResource(R.id.halt_symbol, halt.ort.sorte.symbol)
 			setInt(R.id.halt_symbol, "setColorFilter", schrift)
 			text(R.id.halt_name, halt.ort.name, 33f * faktor, schrift)
-			text(R.id.halt_zeit, halt.zeit.text, 25f * faktor, schrift)
+			bildText(context, R.id.halt_zeit, halt.zeit.text, 25f * faktor, schrift, 300f * faktor)
 			val km = Format.kilometer(halt.meter)
-			text(R.id.halt_km, klein(km), SeitenAnsicht.passendeGroesse(km, 54f * faktor, 120f * faktor, Typeface.BOLD), schrift)
+			bildText(context, R.id.halt_km, km, 54f * faktor, schrift, 120f * faktor, klein = true)
 			// Beim Pfeil ist klar, dass es die Luftlinie ist
-			text(R.id.halt_lage, if (halt.richtung == null) halt.lage else "", 25f * faktor, schrift)
+			bildText(context, R.id.halt_lage, if (halt.richtung == null) halt.lage else "", 25f * faktor, schrift, 120f * faktor)
 			setViewVisibility(R.id.halt_pfeil, if (halt.richtung == null) View.GONE else View.VISIBLE)
 			halt.richtung?.let { setImageViewBitmap(R.id.halt_pfeil, pfeil(it, schrift)) }
 			klick?.let { setOnClickPendingIntent(R.id.halt, it) }
@@ -161,10 +161,10 @@ object HalteAnsicht {
 		setInt(R.id.halt_kachel, "setColorFilter", blass)
 		setImageViewBitmap(R.id.halt_symbol, bergFrage(context, dunkel))
 		text(R.id.halt_name, "Möglicher Anstieg", 33f * faktor, schrift)
-		text(R.id.halt_zeit, "ca. ${anstieg.hoehenmeter} hm · Ø ${Format.dezimal(anstieg.steigung)} %", 25f * faktor, dunkel)
+		bildText(context, R.id.halt_zeit, "ca. ${anstieg.hoehenmeter} hm · Ø ${Format.dezimal(anstieg.steigung)} %", 25f * faktor, dunkel, 300f * faktor)
 		val km = Format.kilometer(anstieg.meter)
-		text(R.id.halt_km, klein(km), SeitenAnsicht.passendeGroesse(km, 54f * faktor, 120f * faktor, Typeface.BOLD), schrift)
-		text(R.id.halt_lage, "", 25f * faktor, schrift)
+		bildText(context, R.id.halt_km, km, 54f * faktor, schrift, 120f * faktor, klein = true)
+		bildText(context, R.id.halt_lage, "", 25f * faktor, schrift, 120f * faktor)
 		setViewVisibility(R.id.halt_pfeil, View.GONE)
 	}
 
@@ -232,7 +232,7 @@ object HalteAnsicht {
 				val halt = eintrag.halt
 				kasten(kachelFarbe(halt, nacht), Color.WHITE, halt.ort.sorte.symbol)
 				text(R.id.hr_titel, halt.ort.name, 26f * f, Color.WHITE)
-				text(R.id.hr_zeile, "in ${Format.kilometer(halt.meter)} km · ${halt.lage} · ${halt.zeit.text}", 19f * f, Color.WHITE)
+				bildText(context, R.id.hr_zeile, "in ${Format.kilometer(halt.meter)} km · ${halt.lage} · ${halt.zeit.text}", 19f * f, Color.WHITE, 270f * f)
 				haltKlick(halt.ort)?.let { setOnClickPendingIntent(R.id.hr_kachel, it) }
 			}
 			is Routeneintrag.Berg -> {
@@ -243,7 +243,7 @@ object HalteAnsicht {
 				// Ein durchsichtiger Filter lässt das Bild unverändert
 				setInt(R.id.hr_flaeche, "setColorFilter", Color.TRANSPARENT)
 				text(R.id.hr_titel, "Anstieg ${eintrag.nummer}/${eintrag.anzahl}", 26f * f, farbe.schrift)
-				text(R.id.hr_zeile, "in ${Format.kilometer(eintrag.meter)} km · ${eintrag.hoehenmeter} hm · Ø ${Format.dezimal(eintrag.steigung)} %", 19f * f, farbe.schrift)
+				bildText(context, R.id.hr_zeile, "in ${Format.kilometer(eintrag.meter)} km · ${eintrag.hoehenmeter} hm · Ø ${Format.dezimal(eintrag.steigung)} %", 19f * f, farbe.schrift, 270f * f)
 			}
 			is Routeneintrag.Ziel -> {
 				// Nachts wäre ein schwarzes Ziel auf dunklem Grund kaum zu sehen
@@ -251,7 +251,7 @@ object HalteAnsicht {
 				val schrift = if (nacht) Color.BLACK else Color.WHITE
 				kasten(flaeche, schrift, R.drawable.ic_flag)
 				text(R.id.hr_titel, "Ziel", 26f * f, schrift)
-				text(R.id.hr_zeile, "${Format.kilometer(eintrag.meter)} km", 19f * f, schrift)
+				bildText(context, R.id.hr_zeile, "${Format.kilometer(eintrag.meter)} km", 19f * f, schrift, 270f * f)
 			}
 		}
 	}
@@ -329,7 +329,7 @@ object HalteAnsicht {
 		for ((name, wert) in daten.zeilen) {
 			addView(R.id.hi_zeilen, RemoteViews(context.packageName, R.layout.row_halt_info_zeile).apply {
 				text(R.id.hiz_name, name, 22f * f, SeitenFarben.grau(nacht))
-				text(R.id.hiz_wert, wert, 32f * f, schrift)
+				bildText(context, R.id.hiz_wert, wert, 32f * f, schrift, 330f * f)
 			})
 		}
 		setViewVisibility(R.id.hi_woche, if (daten.woche == null) View.GONE else View.VISIBLE)
@@ -478,11 +478,41 @@ object HalteAnsicht {
 		(Color.blue(farbe) * anteil + Color.blue(grund) * (1 - anteil)).roundToInt(),
 	)
 
-	// Die Nachkommastelle ist kleiner als die Zahl davor
-	private fun klein(zahl: String): CharSequence {
-		val punkt = zahl.indexOf('.')
-		if (punkt < 0) return zahl
-		return SpannableString(zahl).apply { setSpan(RelativeSizeSpan(0.6f), punkt, zahl.length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE) }
+	// Zahlen als Bild in der schmalen Schrift: über RemoteViews kommt eine eigene Schrift nicht beim Karoo an
+	private fun RemoteViews.bildText(context: Context, id: Int, text: String, groesse: Float, farbe: Int, maxBreite: Float, klein: Boolean = false) {
+		setImageViewBitmap(id, textBild(context, text, groesse, maxBreite, klein))
+		setInt(id, "setColorFilter", farbe)
+	}
+
+	private fun textBild(context: Context, text: String, groesse: Float, maxBreite: Float, klein: Boolean): Bitmap {
+		val stift = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+			typeface = Zahlenschrift.holen(context)
+			textSize = groesse
+			color = Color.BLACK
+		}
+		val punkt = if (klein) text.indexOf('.') else -1
+		val vorn = if (punkt < 0) text else text.substring(0, punkt)
+		val hinten = if (punkt < 0) "" else text.substring(punkt)
+		fun breite(g: Float): Float {
+			stift.textSize = g
+			val a = stift.measureText(vorn)
+			stift.textSize = g * 0.6f
+			return a + stift.measureText(hinten)
+		}
+		val passend = if (breite(groesse) > maxBreite) groesse * maxBreite / breite(groesse) else groesse
+		stift.textSize = passend
+		val oben = -stift.fontMetrics.ascent
+		val hoehe = (oben + stift.fontMetrics.descent).toInt().coerceAtLeast(1)
+		val bild = Bitmap.createBitmap((breite(passend) + 2).toInt().coerceAtLeast(1), hoehe, Bitmap.Config.ALPHA_8)
+		val canvas = Canvas(bild)
+		stift.textSize = passend
+		canvas.drawText(vorn, 1f, oben, stift)
+		if (hinten.isNotEmpty()) {
+			val x = 1f + stift.measureText(vorn)
+			stift.textSize = passend * 0.6f
+			canvas.drawText(hinten, x, oben, stift)
+		}
+		return bild
 	}
 
 	private fun pfeil(richtung: Int, farbe: Int): Bitmap {

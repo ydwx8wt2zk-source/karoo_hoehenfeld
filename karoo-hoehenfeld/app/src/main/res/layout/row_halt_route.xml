@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: row_halt_route.xml
-	Version: 1.0.0
-	Geändert: 31.12.2026 14:23
+	Version: 1.1.0
+	Geändert: 01.01.2027 17:01
 -->
 <FrameLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -67,16 +67,13 @@
 					android:maxLines="1"
 					android:textStyle="bold" />
 
-				<TextView
+				<ImageView
 					android:id="@+id/hr_zeile"
-					android:fontFamily="@font/zahlen_schmal"
-					android:layout_width="match_parent"
+					android:layout_width="wrap_content"
 					android:layout_height="wrap_content"
 					android:layout_marginTop="1dp"
-					android:ellipsize="end"
-					android:includeFontPadding="false"
-					android:maxLines="1"
-					android:textStyle="bold" />
+					android:importantForAccessibility="no"
+					android:scaleType="center" />
 			</LinearLayout>
 		</LinearLayout>
 	</FrameLayout>

@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: row_halt_info_zeile.xml
-	Version: 1.0.0
-	Geändert: 31.12.2026 16:35
+	Version: 1.1.0
+	Geändert: 01.01.2027 17:01
 -->
 <LinearLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	android:layout_width="match_parent"
 	android:layout_height="wrap_content"
-	android:baselineAligned="true"
+	android:gravity="center_vertical"
 	android:orientation="horizontal"
 	android:paddingBottom="5dp"
 	android:paddingTop="5dp">
@@ -19,13 +19,10 @@
 		android:layout_height="wrap_content"
 		android:maxLines="1" />
 
-	<TextView
+	<ImageView
 		android:id="@+id/hiz_wert"
-		android:fontFamily="@font/zahlen_schmal"
-		android:layout_width="0dp"
+		android:layout_width="wrap_content"
 		android:layout_height="wrap_content"
-		android:layout_weight="1"
-		android:ellipsize="end"
-		android:maxLines="1"
-		android:textStyle="bold" />
+		android:importantForAccessibility="no"
+		android:scaleType="center" />
 </LinearLayout>
