@@ -1,7 +1,7 @@
 /*
  * Datei: FarbAnsicht.kt
  * Version: 1.18.0
- * Geändert: 01.01.2027 14:55
+ * Geändert: 01.01.2027 14:59
  */
 package de.feldermaus.karooapp
 
@@ -737,8 +737,6 @@ object FarbAnsicht {
 		setTextColor(R.id.f_wechsel_zahl, vorn)
 		val zahlGroesse = SeitenAnsicht.passendeGroesse(breiteTeile, 46f * f, 84f * f, Typeface.BOLD)
 		setTextViewTextSize(R.id.f_wechsel_zahl, TypedValue.COMPLEX_UNIT_PX, zahlGroesse)
-		// Ziffern haben unten keine Unterlängen: so steht die Zahl optisch mittig im freien Raum
-		setViewPadding(R.id.f_wechsel_zahl, 0, 0, 0, (zahlGroesse * 0.22f).toInt())
 	}
 
 	private fun name(stufe: Lichtstufe): String = when (stufe) {

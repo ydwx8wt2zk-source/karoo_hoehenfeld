@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: field_farbe.xml
-	Version: 1.9.0
-	Geändert: 31.12.2026 16:35
+	Version: 1.10.0
+	Geändert: 01.01.2027 14:59
 -->
 <FrameLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -413,7 +413,7 @@
 						<LinearLayout
 							android:layout_width="match_parent"
 							android:layout_height="0dp"
-							android:layout_weight="40"
+							android:layout_weight="34"
 							android:gravity="center_vertical"
 							android:orientation="horizontal">
 
@@ -441,7 +441,7 @@
 							android:id="@+id/f_wechsel_zahl"
 							android:layout_width="match_parent"
 							android:layout_height="0dp"
-							android:layout_weight="54"
+							android:layout_weight="60"
 							android:fontFamily="@font/zahlen_schmal"
 							android:gravity="center"
 							android:includeFontPadding="false"
