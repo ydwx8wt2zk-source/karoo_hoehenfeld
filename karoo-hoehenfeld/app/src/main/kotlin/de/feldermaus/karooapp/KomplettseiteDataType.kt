@@ -1,7 +1,7 @@
 /*
  * Datei: KomplettseiteDataType.kt
- * Version: 1.24.0
- * Geändert: 31.12.2026 16:35
+ * Version: 1.25.0
+ * Geändert: 01.01.2027 16:00
  */
 package de.feldermaus.karooapp
 
@@ -46,9 +46,9 @@ class KomplettseiteDataType(
 				if (verkehr.autos.isNotEmpty()) Lichtmenue.schliessen()
 				val instrumente = when {
 					darstellung == Darstellung.KLASSISCH -> null
-					config.preview -> Instrumente.VORSCHAU.copy(farbig = darstellung == Darstellung.FARBIG)
+					config.preview -> Instrumente.VORSCHAU.copy(farbig = darstellung == Darstellung.FARBIG, neu = darstellung == Darstellung.NEU, landschaft = Landschaft.VORSCHAU_ROUTE)
 					else -> Instrumente(Fahrtverlauf.zonenzeit(), Abbiegen.hoehenbild() ?: Fahrtverlauf.hoehenbild(), Fahrtverlauf.tempo(), Regenstreifen.stufen(System.currentTimeMillis())).let {
-						if (darstellung == Darstellung.FARBIG) it.copy(farbig = true, licht = licht?.stufe, menue = licht != null && Lichtmenue.offen(System.currentTimeMillis()), verkehr = verkehr, neben = Messfeld.entries.associateWith { feld -> Einstellungen.nebenwert(context, feld) }, wechsel = Wechselfeld.stand(context, System.currentTimeMillis())) else it
+						if (darstellung == Darstellung.NEU) it.copy(neu = true, verkehr = verkehr, landschaft = Landschaft.stand(context, System.currentTimeMillis(), werte.schnitt)) else if (darstellung == Darstellung.FARBIG) it.copy(farbig = true, licht = licht?.stufe, menue = licht != null && Lichtmenue.offen(System.currentTimeMillis()), verkehr = verkehr, neben = Messfeld.entries.associateWith { feld -> Einstellungen.nebenwert(context, feld) }, wechsel = Wechselfeld.stand(context, System.currentTimeMillis())) else it
 					}
 				}
 				if (!config.preview) Abbiegeleiste.eigeneSeite = System.currentTimeMillis()

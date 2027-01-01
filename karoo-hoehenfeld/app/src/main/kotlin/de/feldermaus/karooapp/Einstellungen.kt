@@ -1,7 +1,7 @@
 /*
  * Datei: Einstellungen.kt
- * Version: 1.28.0
- * Geändert: 31.12.2026 15:55
+ * Version: 1.29.0
+ * Geändert: 01.01.2027 16:00
  */
 package de.feldermaus.karooapp
 
@@ -13,6 +13,7 @@ enum class Darstellung(val text: String) {
 	FARBIG("Farbig"),
 	RUND("Rund"),
 	KLASSISCH("Klassisch"),
+	NEU("Neu"),
 }
 
 object Einstellungen {

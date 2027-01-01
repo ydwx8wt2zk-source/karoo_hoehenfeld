@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
- * Version: 1.43.0
- * Geändert: 31.12.2026 16:35
+ * Version: 1.44.0
+ * Geändert: 01.01.2027 16:00
  */
 package de.feldermaus.karooapp
 
@@ -547,6 +547,12 @@ class SeitenAnsichtTest {
 			assertTrue("$name $bytes", bytes < 460_000)
 		}
 		seite("y1", tag, false)
+		val neu = grund.copy(farbig = false, neu = true, landschaft = Landschaft.VORSCHAU_ROUTE)
+		val ohneRoute = neu.copy(landschaft = Landschaft.VORSCHAU_OHNE)
+		seite("n1", tag, false, neu)
+		seite("n2", tag.copy(restStrecke = null), false, ohneRoute)
+		seite("n3", gegen.copy(restStrecke = null), true, ohneRoute)
+		seite("n4", gegen, true, neu.copy(verkehr = Verkehr(listOf(Auto(46, 14)))))
 		seite("y2", gegen, true)
 		seite("y3", tag.copy(gegenwind = 1.0, windrichtung = 95.0, wind = 4.0, boeen = 8.0, lichtAn = false), false, grund.copy(regen = Instrumente.VORSCHAU.regen))
 		seite("y4", tag, false, grund.copy(verkehr = Verkehr(listOf(Auto(46, 14), Auto(104, 61, true)))))

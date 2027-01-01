@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsicht.kt
- * Version: 1.19.0
- * Geändert: 31.12.2026 15:55
+ * Version: 1.20.0
+ * Geändert: 01.01.2027 16:00
  */
 package de.feldermaus.karooapp
 
@@ -55,6 +55,7 @@ object SeitenAnsicht {
 		val oeffnen = schnellKlicks?.get(SchnellAktion.OEFFNEN)
 		val ganz = when {
 			schnell != null -> SchnellAnsicht.bauen(context, schnell, nacht, faktor, schnellKlicks)
+			instrumente?.neu == true -> NeuAnsicht.bauen(context, breite, hoehe, werte, instrumente, nacht)
 			instrumente?.farbig == true -> FarbAnsicht.bauen(context, breite, hoehe, werte, instrumente, nacht, abbiegen, anstieg, pauseKlick, anstiegKlick, oeffnen, lichtKlicks, nebenKlicks)
 			instrumente != null -> InstrumentenAnsicht.bauen(context, breite, hoehe, werte, instrumente, nacht, abbiegen, anstieg, pauseKlick, anstiegKlick, oeffnen)
 			else -> null

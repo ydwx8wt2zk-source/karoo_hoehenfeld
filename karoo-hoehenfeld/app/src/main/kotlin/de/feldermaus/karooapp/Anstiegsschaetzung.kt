@@ -1,7 +1,7 @@
 /*
  * Datei: Anstiegsschaetzung.kt
- * Version: 1.0.0
- * Geändert: 31.12.2026 15:55
+ * Version: 1.1.0
+ * Geändert: 01.01.2027 16:00
  */
 package de.feldermaus.karooapp
 
@@ -147,6 +147,11 @@ object Anstiegsschaetzung {
 	private var gebiet: DoubleArray? = null
 	private var vorher: Pair<Double, Double>? = null
 
+	// Höhen der geschätzten Straße voraus in Schritten von 100 m
+	@Volatile
+	var voraus: List<Int>? = null
+		private set
+
 	@Volatile
 	private var ergebnis: Pair<Pair<Double, Double>, MoeglicherAnstieg?>? = null
 
@@ -154,6 +159,7 @@ object Anstiegsschaetzung {
 	fun vergessen() {
 		ursprung = null
 		ergebnis = null
+		voraus = null
 		vorher = null
 	}
 
@@ -182,6 +188,7 @@ object Anstiegsschaetzung {
 			val hoehen = hoehen(netz, stuetzen) ?: return
 			ursprung = hier
 			ergebnis = hier to Wegschaetzung.anstieg(hoehen)
+			voraus = hoehen
 		} catch (e: Exception) {
 			Timber.w("Anstiegsschätzung: ${e.message}")
 		}
