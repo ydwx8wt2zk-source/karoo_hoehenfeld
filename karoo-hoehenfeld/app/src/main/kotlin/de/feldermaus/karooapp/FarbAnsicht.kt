@@ -1,7 +1,7 @@
 /*
  * Datei: FarbAnsicht.kt
- * Version: 1.17.0
- * Geändert: 01.01.2027 14:49
+ * Version: 1.18.0
+ * Geändert: 01.01.2027 14:55
  */
 package de.feldermaus.karooapp
 
@@ -719,7 +719,7 @@ object FarbAnsicht {
 		val (symbol, titel, zahl) = when (wechsel) {
 			is Wechsel.Akku -> Triple(wechsel.stufe.symbol, "Varia", wechsel.stufe.text)
 			is Wechsel.Dunkel -> Triple(R.drawable.ic_sunset_2, "dunkel", "%d:%02d".format(wechsel.minuten / 60, wechsel.minuten % 60))
-			is Wechsel.Berg -> Triple(R.drawable.ic_mountain, (if (wechsel.geschaetzt) "~" else "") + "${Format.dezimal(wechsel.steigung)}%", Format.kilometer(wechsel.meter))
+			is Wechsel.Berg -> Triple(R.drawable.ic_mountain, (if (wechsel.geschaetzt) "~" else "") + Format.dezimal(wechsel.steigung), Format.kilometer(wechsel.meter))
 			is Wechsel.Stopp -> Triple(wechsel.sorte.symbol, wechsel.sorte.titel, Format.kilometer(wechsel.meter))
 			null -> Triple(R.drawable.ic_route, "", Format.LEER)
 		}
@@ -735,7 +735,10 @@ object FarbAnsicht {
 		val breiteTeile = if (punkt < 0) zahl else zahl.substring(0, punkt) + "0"
 		setTextViewText(R.id.f_wechsel_zahl, text)
 		setTextColor(R.id.f_wechsel_zahl, vorn)
-		setTextViewTextSize(R.id.f_wechsel_zahl, TypedValue.COMPLEX_UNIT_PX, SeitenAnsicht.passendeGroesse(breiteTeile, 46f * f, 84f * f, Typeface.BOLD))
+		val zahlGroesse = SeitenAnsicht.passendeGroesse(breiteTeile, 46f * f, 84f * f, Typeface.BOLD)
+		setTextViewTextSize(R.id.f_wechsel_zahl, TypedValue.COMPLEX_UNIT_PX, zahlGroesse)
+		// Ziffern haben unten keine Unterlängen: so steht die Zahl optisch mittig im freien Raum
+		setViewPadding(R.id.f_wechsel_zahl, 0, 0, 0, (zahlGroesse * 0.22f).toInt())
 	}
 
 	private fun name(stufe: Lichtstufe): String = when (stufe) {
