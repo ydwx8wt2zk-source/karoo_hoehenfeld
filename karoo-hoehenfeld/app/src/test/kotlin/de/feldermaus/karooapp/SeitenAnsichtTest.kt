@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
  * Version: 1.44.0
- * Geändert: 01.01.2027 16:09
+ * Geändert: 01.01.2027 16:14
  */
 package de.feldermaus.karooapp
 
@@ -561,6 +561,7 @@ class SeitenAnsichtTest {
 		seite("y7", tag, false, grund.copy(menue = true))
 		seite("y8", gegen, true, grund.copy(menue = true, licht = Lichtstufe.AN))
 		seite("y9", SeitenWerte(), false, Instrumente(farbig = true))
+		seite("y10", tag.copy(getrennt = setOf(Bereich.LEISTUNG, Bereich.PULS)), false)
 		seite("z1", tag.copy(geschwindigkeit = 28.5, restStrecke = null, kadenz = null, getrennt = setOf(Bereich.LEISTUNG, Bereich.SCHALTUNG), aus = setOf(Bereich.PULS, Bereich.RADAR_LICHT), lichtAn = null, pause = Verpflegung.naechste(2_710_000.0, 15, 45)), false, grund.copy(hoehenbild = Hoehenbild(listOf(80, 82, 85, 90, 88), 1f), licht = null))
 		val form = (0..Anstiegslage.PUNKTE).map { Profil.hoehe(ProfilDataType.BEISPIEL.punkte, 3_400.0 + 2_800.0 * it / Anstiegslage.PUNKTE) }
 		val lage = Anstiegslage(1_240, 86, 7.1, 270, 2_800.0, form, 52, 820)

@@ -1,7 +1,7 @@
 /*
  * Datei: NeuAnsicht.kt
  * Version: 1.0.0
- * Geändert: 01.01.2027 16:09
+ * Geändert: 01.01.2027 16:14
  */
 package de.feldermaus.karooapp
 
@@ -377,8 +377,8 @@ object NeuAnsicht {
 			}
 			punkt(canvas, 11f * f, y(alle[0]), f, nacht)
 			marke(30f * f, boden - 14f * f, listOfNotNull(w.hoehe?.let { "${it.roundToInt()} m" }, w.steigung?.let { "${Format.dezimal(it)} %" }).joinToString(" · "), textTief, 18f * f)
-			marke(W / 2 - 10f * f, hoehe - 20f * f, "+${Format.kilometer(land.bisMeter / 2)}", textTief, 14f * f)
-			marke(W - 62f * f, hoehe - 20f * f, "+${Format.kilometer(land.bisMeter)} km", textTief, 14f * f)
+			marke(W / 2 - 10f * f, hoehe - 28f * f, "+${Format.kilometer(land.bisMeter / 2)}", textTief, 14f * f)
+			marke(W - 62f * f, hoehe - 28f * f, "+${Format.kilometer(land.bisMeter)} km", textTief, 14f * f)
 		} else {
 			val mitte = W * 0.69f
 			val alle = land.hoehen + land.voraus
@@ -446,11 +446,11 @@ object NeuAnsicht {
 			val hoechster = land.hoehen.maxOrNull()
 			hoechster?.let { marke(12f * f, y(it) - 24f * f, "höchster Punkt $it m", grau, 15f * f) }
 			marke(mitte - 150f * f, boden - 26f * f, listOfNotNull(w.hoehe?.let { "${it.roundToInt()} m" }, w.steigung?.let { "${Format.dezimal(it)} %" }).joinToString(" · "), schrift, 18f * f)
-			marke(8f * f, hoehe - 20f * f, "−${Format.kilometer(land.zurueckMeter)} km", grau, 14f * f)
-			marke(mitte - 14f * f, hoehe - 20f * f, "jetzt", schrift, 14f * f)
-			if (land.voraus.size >= 2) marke(W - 54f * f, hoehe - 20f * f, "+${Format.kilometer(land.bisMeter)} km", schrift, 14f * f)
+			marke(8f * f, hoehe - 28f * f, "−${Format.kilometer(land.zurueckMeter)} km", grau, 14f * f)
+			marke(mitte - 14f * f, hoehe - 28f * f, "jetzt", schrift, 14f * f)
+			if (land.voraus.size >= 2) marke(W - 54f * f, hoehe - 28f * f, "+${Format.kilometer(land.bisMeter)} km", schrift, 14f * f)
 		}
-		land.regenMin?.let { marke(W / 2 - 40f * f, (if (land.route) 30f else 48f) * f, if (it <= 0) "Regen jetzt" else "Regen in $it min", REGEN, 17f * f) }
+		land.regenMin?.let { marke((if (land.route) W - 150f * f else W / 2 - 40f * f), (if (land.route) 26f else 48f) * f, if (it <= 0) "Regen jetzt" else "Regen in $it min", REGEN, 17f * f) }
 		setImageViewBitmap(R.id.n_land_bild, bild)
 	}
 
