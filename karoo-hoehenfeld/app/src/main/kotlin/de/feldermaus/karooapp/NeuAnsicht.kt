@@ -1,7 +1,7 @@
 /*
  * Datei: NeuAnsicht.kt
  * Version: 1.0.0
- * Geändert: 01.01.2027 16:00
+ * Geändert: 01.01.2027 16:05
  */
 package de.feldermaus.karooapp
 
@@ -97,8 +97,8 @@ object NeuAnsicht {
 			for (i in 0 until 9) canvas.drawLine(-12f + i * 13f, 2f + (i % 3) * 6f, 4f + i * 13f, 12f + (i % 3) * 6f, stift)
 		})
 		val tempo = w.geschwindigkeit?.let { Format.dezimal(it * 3.6) } ?: Format.LEER
-		text(R.id.n_tempo, klein(tempo, 0.54f), 110f * f, schrift)
-		text(R.id.n_einheit, "km/h", 22f * f, schrift)
+		text(R.id.n_tempo, klein(tempo, 0.54f), 100f * f, schrift)
+		text(R.id.n_einheit, "km/h", 20f * f, schrift)
 		val schnitt = w.schnitt?.let { s -> "Ø ${Format.dezimal(s * 3.6)}" + (w.geschwindigkeit?.let { g -> val d = (g - s) * 3.6; " · ${if (d >= 0) "+" else ""}${Format.dezimal(d)}" } ?: "") } ?: ""
 		text(R.id.n_schnitt, schnitt, 17f * f, grau)
 		val wind = when {
@@ -107,12 +107,12 @@ object NeuAnsicht {
 			gegen < 0 -> "+${-gegen} Rückenwind"
 			else -> "Seitenwind"
 		}
-		text(R.id.n_wind, wind, 25f * f, windfarbe?.let { Farbstil.gedaempft(it.hintergrund, nacht) }?.takeIf { gegen != 0 } ?: schrift)
+		text(R.id.n_wind, wind, 21f * f, windfarbe?.let { Farbstil.gedaempft(it.hintergrund, nacht) }?.takeIf { gegen != 0 } ?: schrift)
 		val boeen = listOfNotNull(
 			if (w.wind != null || w.boeen != null) "Böen ${w.wind?.roundToInt() ?: "–"}/${w.boeen?.roundToInt() ?: "–"}" else null,
 			w.temperatur?.let { "${it.roundToInt()}°" },
 		).joinToString(" · ")
-		text(R.id.n_boeen, boeen, 21f * f, schrift)
+		text(R.id.n_boeen, boeen, 18f * f, schrift)
 		// Kompass: Pfeil zeigt, wohin der Wind weht, oben ist die Fahrtrichtung
 		setImageViewBitmap(R.id.n_kompass, Bitmap.createBitmap(100, 100, Bitmap.Config.ARGB_8888).also { bild ->
 			val canvas = Canvas(bild)
@@ -150,7 +150,10 @@ object NeuAnsicht {
 		setImageViewBitmap(R.id.n_puls_zonen, zonenleiste(pulsLage, w.pulsZonen.size.takeIf { it > 0 } ?: 5, nacht, karte, schrift))
 
 		text(R.id.n_strecke_titel, "STRECKE km", 16f * f, grau)
-		text(R.id.n_strecke, klein(w.strecke?.let { Format.kilometer(it) } ?: Format.LEER), 76f * f, schrift)
+		val strecke = w.strecke?.let { Format.kilometer(it) } ?: Format.LEER
+		// Dreistellige Kilometer müssen neben den Rest passen
+		val ganz = strecke.substringBefore('.') + "0"
+		text(R.id.n_strecke, klein(strecke), SeitenAnsicht.passendeGroesse(ganz, 76f * f, 118f * f, android.graphics.Typeface.BOLD), schrift)
 		val rest = w.restStrecke
 		if (rest != null) {
 			text(R.id.n_rest_titel, "BIS ZIEL", 16f * f, grau)
@@ -286,7 +289,7 @@ object NeuAnsicht {
 		canvas.scale(BILD, BILD)
 		val W = breite.toFloat()
 		val oben = hoehe * 0.34f
-		val boden = hoehe - 20f * f
+		val boden = hoehe - 26f * f
 		fun marke(x: Float, y: Float, titel: String, farbe: Int, groesse: Float, flaeche: Int? = null, zeile: String? = null, symbol: Int? = null, pfeil: Int? = null) {
 			addView(R.id.n_marken, RemoteViews(context.packageName, R.layout.row_marke).apply {
 				setViewPadding(R.id.nm, x.roundToInt().coerceAtLeast(0), y.roundToInt().coerceAtLeast(0), 0, 0)
@@ -333,8 +336,8 @@ object NeuAnsicht {
 				canvas.drawPath(Path().apply {
 					moveTo(x(i), hoehe.toFloat())
 					lineTo(x(i), y(alle[i]))
-					lineTo(x(i + 1), y(alle[i + 1]))
-					lineTo(x(i + 1), hoehe.toFloat())
+					lineTo(x(i + 1) + 1f, y(alle[i + 1]))
+					lineTo(x(i + 1) + 1f, hoehe.toFloat())
 					close()
 				}, flaeche)
 			}
@@ -373,9 +376,9 @@ object NeuAnsicht {
 				marke(hx - 14f * f, hy - 56f * f, "", Color.WHITE, 14f * f, HalteAnsicht.farbe(halt.sorte), symbol = halt.sorte.symbol)
 			}
 			punkt(canvas, 11f * f, y(alle[0]), f, nacht)
-			marke(30f * f, boden - 6f * f, listOfNotNull(w.hoehe?.let { "${it.roundToInt()} m" }, w.steigung?.let { "${Format.dezimal(it)} %" }).joinToString(" · "), textTief, 18f * f)
-			marke(W / 2 - 10f * f, boden + 2f * f, "+${Format.kilometer(land.bisMeter / 2)}", textTief, 14f * f)
-			marke(W - 60f * f, boden + 2f * f, "+${Format.kilometer(land.bisMeter)} km", textTief, 14f * f)
+			marke(30f * f, boden - 14f * f, listOfNotNull(w.hoehe?.let { "${it.roundToInt()} m" }, w.steigung?.let { "${Format.dezimal(it)} %" }).joinToString(" · "), textTief, 18f * f)
+			marke(W / 2 - 10f * f, hoehe - 20f * f, "+${Format.kilometer(land.bisMeter / 2)}", textTief, 14f * f)
+			marke(W - 62f * f, hoehe - 20f * f, "+${Format.kilometer(land.bisMeter)} km", textTief, 14f * f)
 		} else {
 			val mitte = W * 0.69f
 			val alle = land.hoehen + land.voraus
@@ -442,12 +445,12 @@ object NeuAnsicht {
 			}
 			val hoechster = land.hoehen.maxOrNull()
 			hoechster?.let { marke(12f * f, y(it) - 24f * f, "höchster Punkt $it m", grau, 15f * f) }
-			marke(mitte - 150f * f, boden - 4f * f, listOfNotNull(w.hoehe?.let { "${it.roundToInt()} m" }, w.steigung?.let { "${Format.dezimal(it)} %" }).joinToString(" · "), schrift, 18f * f)
-			marke(8f * f, boden + 2f * f, "−${Format.kilometer(land.zurueckMeter)} km", grau, 14f * f)
-			marke(mitte - 14f * f, boden + 2f * f, "jetzt", schrift, 14f * f)
-			if (land.voraus.size >= 2) marke(W - 52f * f, boden + 2f * f, "+${Format.kilometer(land.bisMeter)} km", schrift, 14f * f)
+			marke(mitte - 150f * f, boden - 26f * f, listOfNotNull(w.hoehe?.let { "${it.roundToInt()} m" }, w.steigung?.let { "${Format.dezimal(it)} %" }).joinToString(" · "), schrift, 18f * f)
+			marke(8f * f, hoehe - 20f * f, "−${Format.kilometer(land.zurueckMeter)} km", grau, 14f * f)
+			marke(mitte - 14f * f, hoehe - 20f * f, "jetzt", schrift, 14f * f)
+			if (land.voraus.size >= 2) marke(W - 54f * f, hoehe - 20f * f, "+${Format.kilometer(land.bisMeter)} km", schrift, 14f * f)
 		}
-		land.regenMin?.let { marke(W / 2 + 10f * f, (if (land.route) 4f else 48f) * f, if (it <= 0) "Regen jetzt" else "Regen in $it min", REGEN, 17f * f) }
+		land.regenMin?.let { marke(W / 2 - 40f * f, (if (land.route) 30f else 48f) * f, if (it <= 0) "Regen jetzt" else "Regen in $it min", REGEN, 17f * f) }
 		setImageViewBitmap(R.id.n_land_bild, bild)
 	}
 

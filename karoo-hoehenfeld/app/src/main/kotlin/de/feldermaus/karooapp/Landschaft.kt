@@ -1,7 +1,7 @@
 /*
  * Datei: Landschaft.kt
  * Version: 1.0.0
- * Geändert: 01.01.2027 16:00
+ * Geändert: 01.01.2027 16:05
  */
 package de.feldermaus.karooapp
 
@@ -86,7 +86,7 @@ data class Landschaft(
 		}
 
 		val VORSCHAU_ROUTE = Landschaft(
-			true, listOf(120, 121, 123, 122, 126, 134, 145, 156, 166, 174, 178, 176, 168, 158, 150, 146, 144, 145, 150, 156, 160, 162, 160, 156, 152).let { kurz -> (0..PUNKTE).map { kurz[it * (kurz.size - 1) / PUNKTE] } }, emptyList(), 10_000.0, 0.0,
+			true, listOf(120, 121, 123, 122, 128, 146, 170, 192, 212, 228, 236, 232, 216, 196, 180, 172, 168, 170, 180, 192, 200, 204, 200, 192, 184).let { kurz -> (0..PUNKTE).map { kurz[it * (kurz.size - 1) / PUNKTE] } }, emptyList(), 10_000.0, 0.0,
 			Landberg(0.16f, 0.42f, "ANSTIEG 1/2 · Ø 8.4 %", "noch 1.2 km · 86 Hm", 8.4, false),
 			listOf(Landhalt(Haltesorte.CAFE, 5_800.0, 0.58f, null)), 0.92f, "16:40", 20,
 		)
