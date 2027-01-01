@@ -1,7 +1,7 @@
 /*
  * Datei: Statusleiste.kt
- * Version: 1.4.0
- * Geändert: 31.12.2026 17:15
+ * Version: 1.5.0
+ * Geändert: 01.01.2027 13:48
  */
 package de.feldermaus.karooapp
 
@@ -398,17 +398,14 @@ class Leiste(context: Context) : View(context) {
 		val links = if (laeuft) dauer(stand.fahrzeitMs) else "Bereit"
 		x = text(canvas, links, x, grundlinie, gross, if (laeuft) Color.WHITE else GRAU)
 
-		// Rechts von hinten: Uhr, Akku, Verbindung
+		// Rechts von hinten: Uhr etwas kleiner, Karoo-Akku nur als Zahl, unter 15 % rot
 		var r = width - rand
-		r = textRechts(canvas, stand.uhr, r, grundlinie, gross, Color.WHITE) - luft * 1.5f
+		r = textRechts(canvas, stand.uhr, r, grundlinie, h * 0.64f, Color.WHITE) - luft * 1.5f
 		stand.akku?.let { prozent ->
-			symbol(canvas, akkuSymbol(prozent), r - h * 0.25f, h * 0.5f, if (prozent <= 15) ROT else Color.WHITE)
-			r -= h * 0.5f + luft * 0.3f
-			r = textRechts(canvas, "%", r, grundlinie, h * 0.4f, Color.WHITE)
-			r = textRechts(canvas, prozent.toString(), r, grundlinie, h * 0.59f, Color.WHITE) - luft * 1.5f
+			val farbe = if (prozent <= 15) ROT else Color.WHITE
+			r = textRechts(canvas, "%", r, grundlinie, h * 0.4f, farbe)
+			r = textRechts(canvas, prozent.toString(), r, grundlinie, h * 0.59f, farbe) - luft * 1.5f
 		}
-		symbol(canvas, stand.verbindung.symbol, r - h * 0.23f, h * 0.5f, if (stand.verbindung.an) Color.WHITE else GRAU)
-		r -= h * 0.46f + luft
 
 		// Lichtfeld: Automatik gelb mit A, an gelb, aus grau
 		var rahmen: RectF? = null
