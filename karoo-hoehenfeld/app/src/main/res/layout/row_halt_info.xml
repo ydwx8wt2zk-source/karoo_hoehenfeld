@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: row_halt_info.xml
-	Version: 1.0.0
-	Geändert: 31.12.2026 16:35
+	Version: 1.1.0
+	Geändert: 01.01.2027 16:33
 -->
 <LinearLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -114,25 +114,79 @@
 		android:layout_marginTop="6dp"
 		android:orientation="horizontal">
 
-		<TextView
+		<FrameLayout
 			android:id="@+id/hi_hin"
 			android:layout_width="0dp"
 			android:layout_height="match_parent"
 			android:layout_marginEnd="6dp"
-			android:layout_weight="1"
-			android:background="#FF1982C4"
-			android:gravity="center"
-			android:text="Hinführen"
-			android:textColor="#FFFFFFFF"
-			android:textStyle="bold" />
+			android:layout_weight="1">
 
-		<TextView
+			<ImageView
+				android:id="@+id/hi_hin_flaeche"
+				android:layout_width="match_parent"
+				android:layout_height="match_parent"
+				android:importantForAccessibility="no"
+				android:scaleType="fitXY"
+				android:src="@drawable/kachel_rund" />
+
+			<LinearLayout
+				android:layout_width="match_parent"
+				android:layout_height="match_parent"
+				android:gravity="center"
+				android:orientation="horizontal">
+
+				<ImageView
+					android:id="@+id/hi_hin_symbol"
+					android:layout_width="18dp"
+					android:layout_height="18dp"
+					android:layout_marginEnd="6dp"
+					android:importantForAccessibility="no"
+					android:src="@drawable/ic_navigation" />
+
+				<TextView
+					android:id="@+id/hi_hin_text"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:text="Hinführen"
+					android:textStyle="bold" />
+			</LinearLayout>
+		</FrameLayout>
+
+		<FrameLayout
 			android:id="@+id/hi_zu"
 			android:layout_width="0dp"
 			android:layout_height="match_parent"
-			android:layout_weight="1"
-			android:gravity="center"
-			android:text="Schließen"
-			android:textStyle="bold" />
+			android:layout_weight="1">
+
+			<ImageView
+				android:id="@+id/hi_zu_flaeche"
+				android:layout_width="match_parent"
+				android:layout_height="match_parent"
+				android:importantForAccessibility="no"
+				android:scaleType="fitXY"
+				android:src="@drawable/kachel_rund" />
+
+			<LinearLayout
+				android:layout_width="match_parent"
+				android:layout_height="match_parent"
+				android:gravity="center"
+				android:orientation="horizontal">
+
+				<ImageView
+					android:id="@+id/hi_zu_symbol"
+					android:layout_width="18dp"
+					android:layout_height="18dp"
+					android:layout_marginEnd="6dp"
+					android:importantForAccessibility="no"
+					android:src="@drawable/ic_x" />
+
+				<TextView
+					android:id="@+id/hi_zu_text"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:text="Schließen"
+					android:textStyle="bold" />
+			</LinearLayout>
+		</FrameLayout>
 	</LinearLayout>
 </LinearLayout>

@@ -1,7 +1,7 @@
 /*
  * Datei: HalteAnsicht.kt
- * Version: 1.7.0
- * Geändert: 31.12.2026 16:35
+ * Version: 1.8.0
+ * Geändert: 01.01.2027 16:33
  */
 package de.feldermaus.karooapp
 
@@ -272,11 +272,12 @@ object HalteAnsicht {
 			}
 			val zeilen = listOf(
 				"in" to "${Format.kilometer(halt.meter)} km",
-				"Ankunft" to "ca. %d:%02d (in %d min)".format(ankunft.get(Calendar.HOUR_OF_DAY), ankunft.get(Calendar.MINUTE), minuten),
+				"Abstand" to lage,
+				"Ankunft" to "%d:%02d (%d min)".format(ankunft.get(Calendar.HOUR_OF_DAY), ankunft.get(Calendar.MINUTE), minuten),
 				"Heute" to (Oeffnungszeiten.heute(halt.ort.zeiten, Calendar.getInstance()) ?: "unbekannt"),
 				"Jetzt" to halt.zeit.text,
 			)
-			return Infodaten(halt.ort.name, "${halt.ort.sorte.titel} · $lage", kachelFarbe(halt, nacht), Color.WHITE, halt.ort.sorte.symbol, zeilen, woche(halt.ort.zeiten), emptyList(), haltKlick(halt.ort))
+			return Infodaten(halt.ort.name, halt.ort.sorte.titel, kachelFarbe(halt, nacht), Color.WHITE, halt.ort.sorte.symbol, zeilen, woche(halt.ort.zeiten), emptyList(), haltKlick(halt.ort))
 		}
 		if (schluessel.startsWith("berg:")) {
 			val berg = route?.eintraege?.filterIsInstance<Routeneintrag.Berg>()?.firstOrNull { "berg:${it.nummer}" == schluessel } ?: return null
@@ -333,11 +334,15 @@ object HalteAnsicht {
 		}
 		setViewVisibility(R.id.hi_woche, if (daten.woche == null) View.GONE else View.VISIBLE)
 		daten.woche?.let { text(R.id.hi_woche, it, 20f * f, Farbstil.neben(nacht)) }
+		// Tasten mit Symbol und runden Ecken
 		setViewVisibility(R.id.hi_hin, if (daten.hin == null) View.GONE else View.VISIBLE)
 		daten.hin?.let { setOnClickPendingIntent(R.id.hi_hin, it) }
-		setTextViewTextSize(R.id.hi_hin, TypedValue.COMPLEX_UNIT_PX, 28f * f)
-		text(R.id.hi_zu, "Schließen", 28f * f, schrift)
-		setInt(R.id.hi_zu, "setBackgroundColor", if (nacht) Color.rgb(0x3A, 0x3A, 0x3A) else Color.rgb(0xEB, 0xEB, 0xEB))
+		setInt(R.id.hi_hin_flaeche, "setColorFilter", Color.rgb(0x19, 0x82, 0xC4))
+		setInt(R.id.hi_hin_symbol, "setColorFilter", Color.WHITE)
+		text(R.id.hi_hin_text, "Hinführen", 28f * f, Color.WHITE)
+		setInt(R.id.hi_zu_flaeche, "setColorFilter", if (nacht) Color.rgb(0x3A, 0x3A, 0x3A) else Color.rgb(0xEB, 0xEB, 0xEB))
+		setInt(R.id.hi_zu_symbol, "setColorFilter", schrift)
+		text(R.id.hi_zu_text, "Schließen", 28f * f, schrift)
 		zu?.let { setOnClickPendingIntent(R.id.hi_zu, it) }
 		setInt(R.id.hi, "setBackgroundColor", grund)
 	}
