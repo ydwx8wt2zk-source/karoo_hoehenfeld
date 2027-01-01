@@ -1,7 +1,7 @@
 /*
  * Datei: Vorausschau.kt
- * Version: 1.1.0
- * Geändert: 31.12.2026 16:35
+ * Version: 1.2.0
+ * Geändert: 01.01.2027 15:44
  */
 package de.feldermaus.karooapp
 
@@ -38,6 +38,7 @@ class Vorausschau(private val context: Context, private val karooSystem: KarooSy
 			karooSystem.addConsumer { stelle: OnLocationChanged ->
 				ort = stelle.lat to stelle.lng
 				Standort.ort = ort
+				stelle.orientation?.let { Standort.kurs = it }
 			},
 			karooSystem.wert(DataType.Type.DISTANCE, DataType.Field.DISTANCE, ::pruefen),
 		)

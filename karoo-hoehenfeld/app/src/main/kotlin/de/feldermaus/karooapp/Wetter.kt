@@ -1,7 +1,7 @@
 /*
  * Datei: Wetter.kt
- * Version: 1.6.0
- * Geändert: 31.12.2026 15:55
+ * Version: 1.7.0
+ * Geändert: 01.01.2027 15:44
  */
 package de.feldermaus.karooapp
 
@@ -177,11 +177,18 @@ class Wetterdienst(private val netz: Netz) {
 		trocken = 0
 	}
 
+	// Der Wind wird immer gebraucht, daher fragt der Dienst auch ohne Regenhinweise ab
 	fun pruefen(jetzt: Long, lat: Double, lng: Double, warnen: Boolean, berichten: Boolean, streifen: Boolean = false): Wettermeldung? {
-		if (jetzt < naechsteAbfrage || !(warnen || berichten || streifen)) return null
+		if (jetzt < naechsteAbfrage) return null
 		// Auf etwa einen Kilometer gerundet, genauer muss es kein Dienst wissen
 		val ort = String.format(Locale.ROOT, "%.2f", lat) to String.format(Locale.ROOT, "%.2f", lng)
-		val vorhersage = netz.senden("GET", vorhersageAdresse(ort), KOPF, null).takeIf { it.ok }?.let { Wetter.vorhersage(it.text, jetzt) }
+		val antwort = netz.senden("GET", vorhersageAdresse(ort), KOPF, null).takeIf { it.ok }
+		antwort?.let { Windquelle.merken(jetzt, Windquelle.lesen(it.text)) }
+		val vorhersage = antwort?.let { Wetter.vorhersage(it.text, jetzt) }
+		if (!(warnen || berichten || streifen)) {
+			naechsteAbfrage = jetzt + if (antwort == null) FEHLER_MS else ABSTAND_MS
+			return null
+		}
 		val radar = netz.senden("GET", radarAdresse(ort, jetzt), KOPF, null).takeIf { it.ok }?.let { Wetter.radar(it.text) }
 		val punkte = radar ?: vorhersage?.second
 		if (punkte == null) {
@@ -224,7 +231,7 @@ class Wetterdienst(private val netz: Netz) {
 
 		private fun vorhersageAdresse(ort: Pair<String, String>): String {
 			return "https://api.open-meteo.com/v1/forecast?latitude=${ort.first}&longitude=${ort.second}" +
-				"&minutely_15=temperature_2m,precipitation,weather_code,wind_speed_10m,wind_gusts_10m,is_day&forecast_minutely_15=9&timeformat=unixtime&timezone=UTC"
+				"&minutely_15=temperature_2m,precipitation,weather_code,wind_speed_10m,wind_gusts_10m,wind_direction_10m,is_day&forecast_minutely_15=9&timeformat=unixtime&timezone=UTC"
 		}
 
 		private fun radarAdresse(ort: Pair<String, String>, jetzt: Long): String {

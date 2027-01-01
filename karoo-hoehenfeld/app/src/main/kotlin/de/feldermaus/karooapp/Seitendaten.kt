@@ -1,7 +1,7 @@
 /*
  * Datei: Seitendaten.kt
- * Version: 1.0.0
- * Geändert: 31.12.2026 15:55
+ * Version: 1.1.0
+ * Geändert: 01.01.2027 15:44
  */
 package de.feldermaus.karooapp
 
@@ -50,7 +50,7 @@ object Seitendaten {
 	@Synchronized
 	fun abmelden() {
 		if (nutzer == 0 || --nutzer > 0) return
-		abos.forEach { system?.removeConsumer(it) }
+		abos.forEach { system?.abmelden(it) }
 		abos = emptyList()
 	}
 
@@ -108,9 +108,9 @@ object Seitendaten {
 				speicher.schaltwerk = Akkustufe.ausStatus(punkt?.values?.get(DataType.Field.SHIFTING_BATTERY_STATUS_REAR_DERAILLEUR))
 			},
 			// Headwind meldet Fehler als negative Richtung
-			karooSystem.headwind("headwind") { speicher.aendern { copy(windrichtung = it?.takeIf { grad -> grad >= 0 }).mitGegenwind() } },
-			karooSystem.headwind("windSpeed") { speicher.aendern { copy(wind = it).mitGegenwind() } },
-			karooSystem.headwind("windGusts") { speicher.aendern { copy(boeen = it) } },
+			karooSystem.wind(Windquelle.RELATIV) { speicher.aendern { copy(windrichtung = it?.takeIf { grad -> grad >= 0 }).mitGegenwind() } },
+			karooSystem.wind(Windquelle.STAERKE) { speicher.aendern { copy(wind = it).mitGegenwind() } },
+			karooSystem.wind(Windquelle.BOEEN) { speicher.aendern { copy(boeen = it) } },
 			karooSystem.addConsumer { geraete: SavedDevices -> speicher.geraete = AkkuTeile.lesen(geraete) },
 			karooSystem.addConsumer { profil: UserProfile ->
 				speicher.aendern {

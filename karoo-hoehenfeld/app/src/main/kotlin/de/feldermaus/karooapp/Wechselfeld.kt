@@ -1,7 +1,7 @@
 /*
  * Datei: Wechselfeld.kt
- * Version: 1.0.0
- * Geändert: 31.12.2026 16:35
+ * Version: 1.1.0
+ * Geändert: 01.01.2027 15:44
  */
 package de.feldermaus.karooapp
 
@@ -11,6 +11,10 @@ import android.content.Context
 object Standort {
 	@Volatile
 	var ort: Pair<Double, Double>? = null
+
+	// Fahrtrichtung in Grad, zuletzt bekannt
+	@Volatile
+	var kurs: Double? = null
 }
 
 // Was das Feld unten rechts gerade zeigt

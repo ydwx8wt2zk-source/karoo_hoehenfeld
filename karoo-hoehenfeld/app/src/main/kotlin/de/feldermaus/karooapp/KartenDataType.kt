@@ -1,7 +1,7 @@
 /*
  * Datei: KartenDataType.kt
- * Version: 1.7.0
- * Geändert: 31.12.2026 15:55
+ * Version: 1.8.0
+ * Geändert: 01.01.2027 15:44
  */
 package de.feldermaus.karooapp
 
@@ -67,7 +67,7 @@ class KartenDataType(
 
 		emitter.setCancellable {
 			executor.shutdownNow()
-			consumer.forEach { karooSystem.removeConsumer(it) }
+			consumer.forEach { karooSystem.abmelden(it) }
 		}
 	}
 
@@ -91,8 +91,8 @@ class KartenDataType(
 			karooSystem.wert(DataType.Type.DISTANCE_TO_DESTINATION, DataType.Field.DISTANCE_TO_DESTINATION) { speicher.aendern { copy(restStrecke = it) } },
 			karooSystem.wert(DataType.Type.RIDE_TIME, DataType.Field.RIDE_TIME) { speicher.gesamtzeit = it },
 			// Headwind meldet Fehler als negative Richtung
-			karooSystem.headwind("headwind") { speicher.aendern { copy(windrichtung = it?.takeIf { grad -> grad >= 0 }).mitGegenwind() } },
-			karooSystem.headwind("windSpeed") { speicher.aendern { copy(wind = it).mitGegenwind() } },
+			karooSystem.wind(Windquelle.RELATIV) { speicher.aendern { copy(windrichtung = it?.takeIf { grad -> grad >= 0 }).mitGegenwind() } },
+			karooSystem.wind(Windquelle.STAERKE) { speicher.aendern { copy(wind = it).mitGegenwind() } },
 			karooSystem.wert(DataType.Type.TEMPERATURE, DataType.Field.TEMPERATURE) { speicher.aendern { copy(temperatur = it) } },
 			karooSystem.wert(DataType.Type.HEART_RATE, DataType.Field.HEART_RATE) { speicher.aendern { copy(puls = it) } },
 			karooSystem.wert(DataType.Type.ELEVATION_GRADE, DataType.Field.ELEVATION_GRADE) { speicher.aendern { copy(steigung = it) } },

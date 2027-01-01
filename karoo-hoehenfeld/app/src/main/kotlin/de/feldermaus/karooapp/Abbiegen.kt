@@ -1,7 +1,7 @@
 /*
  * Datei: Abbiegen.kt
- * Version: 1.12.0
- * Geändert: 31.12.2026 15:55
+ * Version: 1.13.0
+ * Geändert: 01.01.2027 15:44
  */
 package de.feldermaus.karooapp
 
@@ -105,17 +105,17 @@ object Abbiegen {
 				if (neu.tonFaellig()) beiKurve()
 			},
 			karooSystem.wert(DataType.Type.SMOOTHED_3S_AVERAGE_SPEED, DataType.Field.SMOOTHED_3S_AVERAGE_SPEED) { neu.tempoMelden(it, System.currentTimeMillis()) },
-			karooSystem.headwind("headwind") { neu.windrichtung = it?.takeIf { grad -> grad >= 0 } },
-			karooSystem.headwind("windSpeed") { neu.wind = it },
+			karooSystem.wind(Windquelle.RELATIV) { neu.windrichtung = it?.takeIf { grad -> grad >= 0 } },
+			karooSystem.wind(Windquelle.STAERKE) { neu.wind = it },
 			karooSystem.wert(DataType.Type.AVERAGE_VERTICAL_SPEED_30S, DataType.Field.VERTICAL_SPEED) { neu.vam = it },
-			karooSystem.headwind("windDirection") { neu.windherkunft = it?.takeIf { grad -> grad >= 0 } },
+			karooSystem.wind(Windquelle.HERKUNFT) { neu.windherkunft = it?.takeIf { grad -> grad >= 0 } },
 			karooSystem.addConsumer { event: OnNavigationState -> neu.route(event.state) },
 		)
 	}
 
 	@Synchronized
 	fun beenden() {
-		consumer.forEach { karoo?.removeConsumer(it) }
+		consumer.forEach { karoo?.abmelden(it) }
 		consumer = emptyList()
 		karoo = null
 		rechner = Abbiegerechner()
