@@ -2,7 +2,7 @@
 <!--
 	Datei: row_profilmarke.xml
 	Version: 1.0.0
-	Geändert: 01.01.2027 17:32
+	Geändert: 01.01.2027 17:34
 -->
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
 	android:id="@+id/pm"

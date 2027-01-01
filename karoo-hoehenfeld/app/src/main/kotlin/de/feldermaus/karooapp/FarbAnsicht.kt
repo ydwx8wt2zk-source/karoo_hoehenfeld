@@ -1,7 +1,7 @@
 /*
  * Datei: FarbAnsicht.kt
  * Version: 1.21.0
- * Geändert: 01.01.2027 17:32
+ * Geändert: 01.01.2027 17:34
  */
 package de.feldermaus.karooapp
 
@@ -693,7 +693,7 @@ object FarbAnsicht {
 		val hier = hoehen.last()
 		val moeglich = marken.filterIsInstance<Profilmarke.Moeglich>().firstOrNull()
 		// Der mögliche Anstieg beginnt auf der eigenen Höhe
-		val voraus = moeglich?.anstieg?.verlauf?.takeIf { it.size >= 2 }?.map { hier + it - it.first() }.orEmpty()
+		val voraus = moeglich?.anstieg?.verlauf?.takeIf { it.size >= 2 }?.let { verlauf -> verlauf.map { hier + it - verlauf.first() } }.orEmpty()
 		val alle = hoehen + voraus
 		val tief = alle.min()
 		val spanne = maxOf(alle.max() - tief, 40)
