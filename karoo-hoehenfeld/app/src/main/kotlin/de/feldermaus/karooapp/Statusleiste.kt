@@ -1,7 +1,7 @@
 /*
  * Datei: Statusleiste.kt
- * Version: 1.6.0
- * Geändert: 01.01.2027 15:07
+ * Version: 1.7.0
+ * Geändert: 01.01.2027 16:09
  */
 package de.feldermaus.karooapp
 
@@ -278,6 +278,8 @@ class Statusleiste : AccessibilityService() {
 		try {
 			if (flaeche == null) fenster.addView(ansicht, lage) else fenster.updateViewLayout(ansicht, lage)
 			flaeche = neu
+			// Nach dem Ausblenden fehlt die Taste fürs Licht; die Leiste meldet ihre Lage neu
+			if (tastenRahmen == null) ansicht.neuMelden()
 		} catch (e: RuntimeException) {
 			verbergen()
 		}
@@ -412,6 +414,11 @@ class Leiste(context: Context) : View(context) {
 		} catch (e: Throwable) {
 			Statusfehler.merken(context, e)
 		}
+	}
+
+	fun neuMelden() {
+		lichtRahmen = null
+		invalidate()
 	}
 
 	private fun zeichnen(canvas: Canvas) {

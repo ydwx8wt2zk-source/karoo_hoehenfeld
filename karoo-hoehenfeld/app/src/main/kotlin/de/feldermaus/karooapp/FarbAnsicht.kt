@@ -1,7 +1,7 @@
 /*
  * Datei: FarbAnsicht.kt
- * Version: 1.18.0
- * Geändert: 01.01.2027 14:59
+ * Version: 1.19.0
+ * Geändert: 01.01.2027 16:09
  */
 package de.feldermaus.karooapp
 
@@ -403,11 +403,20 @@ object FarbAnsicht {
 				kasten(this, 0f, 0f, 196f, 2f, Farbstil.linie(nacht))
 				symbol(this, symbol, 25f, 25f, 32f, if (laut) farbe(lage!!.zone) else Farbstil.schrift(nacht))
 				translate(8f, 6f)
+				val mitteY = 92f
+				// Ohne Sensor bleibt der Ring grau stehen, in der Mitte das Symbol statt der Zahl
 				if (weg) {
-					symbol(this, R.drawable.ic_access_point_off, 90f, 82f, 62f, if (getrennt) SeitenFarben.getrennt(nacht) else SeitenFarben.grau(nacht))
+					paint.style = Paint.Style.STROKE
+					paint.strokeWidth = 12f
+					paint.color = Farbstil.leer(nacht)
+					for (zone in 0 until anzahl) drawArc(RectF(90f - 76f, mitteY - 76f, 90f + 76f, mitteY + 76f), START + zone * stueck + 1.5f, stueck - 3f, false, paint)
+					paint.color = Farbstil.linie(nacht)
+					paint.strokeWidth = 2f
+					drawArc(RectF(90f - INNEN, mitteY - INNEN, 90f + INNEN, mitteY + INNEN), START, BOGEN, false, paint)
+					wort(this, einheit, 90f, 50f, 22f, SeitenFarben.grau(nacht))
+					symbol(this, R.drawable.ic_access_point_off, 90f, 98f, 50f, if (getrennt) SeitenFarben.getrennt(nacht) else SeitenFarben.grau(nacht))
 					return@bild
 				}
-				val mitteY = 92f
 				paint.style = Paint.Style.STROKE
 				for (zone in 0 until anzahl) {
 					val aktiv = zone == lage?.zone
