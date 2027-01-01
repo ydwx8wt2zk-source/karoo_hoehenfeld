@@ -1,7 +1,7 @@
 /*
  * Datei: Maler.kt
  * Version: 1.8.0
- * Geändert: 01.01.2027 17:07
+ * Geändert: 01.01.2027 17:10
  */
 package de.feldermaus.karooapp
 
@@ -232,8 +232,11 @@ object Zahlenbild {
 		val passend = if (breite(groesse) > maxBreite) groesse * maxBreite / breite(groesse) else groesse
 		val gesamt = breite(passend)
 		stift.textSize = passend
-		val oben = -stift.fontMetrics.ascent
-		val bild = Bitmap.createBitmap((gesamt + 2).toInt().coerceAtLeast(1), (oben + stift.fontMetrics.descent).toInt().coerceAtLeast(1), Bitmap.Config.ALPHA_8)
+		// Nur so hoch wie die Zeichen selbst, das spart Speicher im Datenfeld
+		val rahmen = android.graphics.Rect()
+		stift.getTextBounds(vorn.ifBlank { "0" }, 0, vorn.ifBlank { "0" }.length, rahmen)
+		val oben = -rahmen.top + 1f
+		val bild = Bitmap.createBitmap((gesamt + 2).toInt().coerceAtLeast(1), (rahmen.height() + 2).coerceAtLeast(1), Bitmap.Config.ALPHA_8)
 		val canvas = Canvas(bild)
 		canvas.drawText(vorn, 1f, oben, stift)
 		if (hinten.isNotEmpty()) {

@@ -1,7 +1,7 @@
 /*
  * Datei: FarbAnsicht.kt
  * Version: 1.20.0
- * Geändert: 01.01.2027 17:07
+ * Geändert: 01.01.2027 17:10
  */
 package de.feldermaus.karooapp
 
