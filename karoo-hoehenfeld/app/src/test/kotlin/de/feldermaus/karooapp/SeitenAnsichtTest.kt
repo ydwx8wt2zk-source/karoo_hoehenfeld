@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
- * Version: 1.45.0
- * Geändert: 01.01.2027 16:49
+ * Version: 1.46.0
+ * Geändert: 01.01.2027 17:38
  */
 package de.feldermaus.karooapp
 
@@ -545,6 +545,12 @@ class SeitenAnsichtTest {
 		seite("y8", gegen, true, grund.copy(menue = true, licht = Lichtstufe.AN))
 		seite("y9", SeitenWerte(), false, Instrumente(farbig = true))
 		seite("y10", tag.copy(getrennt = setOf(Bereich.LEISTUNG, Bereich.PULS)), false)
+		// Ohne Route: gefahrene Höhen, voraus der mögliche Anstieg
+		val moeglich = MoeglicherAnstieg(700.0, 35, 5.0, listOf(0, 2, 5, 9, 13, 18, 23, 28, 32, 35))
+		seite("y11", tag, false, grund.copy(hoehenbild = Hoehenbild(listOf(150, 152, 158, 166, 171, 168, 160, 155, 151, 149, 150, 148), 1f, 100.0), profil = Profilstand(false, listOf(Profilmarke.Moeglich(0.71f, moeglich), Profilmarke.Dunkel(1f, 40)), null)))
+		// Angetippte Kacheln öffnen ihr Infofeld
+		seite("y12", tag, false, grund.copy(profil = grund.profil!!.copy(info = "berg:1")))
+		seite("y13", gegen, true, grund.copy(profil = grund.profil!!.copy(info = "regen")))
 		seite("z1", tag.copy(geschwindigkeit = 28.5, restStrecke = null, kadenz = null, getrennt = setOf(Bereich.LEISTUNG, Bereich.SCHALTUNG), aus = setOf(Bereich.PULS, Bereich.RADAR_LICHT), lichtAn = null, pause = Verpflegung.naechste(2_710_000.0, 15, 45)), false, grund.copy(hoehenbild = Hoehenbild(listOf(80, 82, 85, 90, 88), 1f), licht = null))
 		val form = (0..Anstiegslage.PUNKTE).map { Profil.hoehe(ProfilDataType.BEISPIEL.punkte, 3_400.0 + 2_800.0 * it / Anstiegslage.PUNKTE) }
 		val lage = Anstiegslage(1_240, 86, 7.1, 270, 2_800.0, form, 52, 820)
