@@ -1,7 +1,7 @@
 /*
  * Datei: HalteAnsicht.kt
- * Version: 1.9.0
- * Geändert: 01.01.2027 17:10
+ * Version: 1.10.0
+ * Geändert: 01.01.2027 17:32
  */
 package de.feldermaus.karooapp
 
@@ -257,27 +257,13 @@ object HalteAnsicht {
 	}
 
 	// Inhalt des großen Infofelds
-	private class Infodaten(val titel: String, val unter: String, val flaeche: Int, val schrift: Int, val symbol: Int, val zeilen: List<Pair<String, String>>, val woche: String?, val verlauf: List<Int>, val hin: PendingIntent?, val stueck: Double = 0.0)
+	class Infodaten(val titel: String, val unter: String, val flaeche: Int, val schrift: Int, val symbol: Int, val zeilen: List<Pair<String, String>>, val woche: String?, val verlauf: List<Int>, val hin: PendingIntent?, val stueck: Double = 0.0)
 
 	private fun infodaten(context: Context, schluessel: String, stand: Haltestand, route: Routenbild?, nacht: Boolean, haltKlick: (Haltort) -> PendingIntent?): Infodaten? {
 		if (schluessel.startsWith("halt:")) {
 			val halt = route?.eintraege?.filterIsInstance<Routeneintrag.Stopp>()?.map { it.halt }?.firstOrNull { "halt:${it.ort.id}" == schluessel }
 				?: stand.halte.firstOrNull { "halt:${it.ort.id}" == schluessel } ?: return null
-			val minuten = (halt.meter / METER_PRO_MINUTE).roundToInt()
-			val ankunft = Calendar.getInstance().apply { add(Calendar.MINUTE, minuten) }
-			val lage = when {
-				halt.richtung != null -> "Luftlinie"
-				halt.lage == "am Weg" -> "am Weg"
-				else -> "${halt.lage.removePrefix("+")} neben der Route"
-			}
-			val zeilen = listOf(
-				"in" to "${Format.kilometer(halt.meter)} km",
-				"Abstand" to lage,
-				"Ankunft" to "%d:%02d (%d min)".format(ankunft.get(Calendar.HOUR_OF_DAY), ankunft.get(Calendar.MINUTE), minuten),
-				"Heute" to (Oeffnungszeiten.heute(halt.ort.zeiten, Calendar.getInstance()) ?: "unbekannt"),
-				"Jetzt" to halt.zeit.text,
-			)
-			return Infodaten(halt.ort.name, halt.ort.sorte.titel, kachelFarbe(halt, nacht), Color.WHITE, halt.ort.sorte.symbol, zeilen, woche(halt.ort.zeiten), emptyList(), haltKlick(halt.ort))
+			return haltDaten(halt, nacht, haltKlick(halt.ort))
 		}
 		if (schluessel.startsWith("berg:")) {
 			val berg = route?.eintraege?.filterIsInstance<Routeneintrag.Berg>()?.firstOrNull { "berg:${it.nummer}" == schluessel } ?: return null
@@ -290,7 +276,26 @@ object HalteAnsicht {
 		return null
 	}
 
-	private fun bergDaten(titel: String, unter: String, steigung: Double, hoehenmeter: Int, verlauf: List<Int>, laenge: Double, nacht: Boolean): Infodaten {
+	// Angaben zu einem Halt, auch für die Kacheln der Komplettseite
+	fun haltDaten(halt: Halt, nacht: Boolean, hin: PendingIntent?): Infodaten {
+		val minuten = (halt.meter / METER_PRO_MINUTE).roundToInt()
+		val ankunft = Calendar.getInstance().apply { add(Calendar.MINUTE, minuten) }
+		val lage = when {
+			halt.richtung != null -> "Luftlinie"
+			halt.lage == "am Weg" -> "am Weg"
+			else -> "${halt.lage.removePrefix("+")} neben der Route"
+		}
+		val zeilen = listOf(
+			"in" to "${Format.kilometer(halt.meter)} km",
+			"Abstand" to lage,
+			"Ankunft" to "%d:%02d (%d min)".format(ankunft.get(Calendar.HOUR_OF_DAY), ankunft.get(Calendar.MINUTE), minuten),
+			"Heute" to (Oeffnungszeiten.heute(halt.ort.zeiten, Calendar.getInstance()) ?: "unbekannt"),
+			"Jetzt" to halt.zeit.text,
+		)
+		return Infodaten(halt.ort.name, halt.ort.sorte.titel, kachelFarbe(halt, nacht), Color.WHITE, halt.ort.sorte.symbol, zeilen, woche(halt.ort.zeiten), emptyList(), hin)
+	}
+
+	fun bergDaten(titel: String, unter: String, steigung: Double, hoehenmeter: Int, verlauf: List<Int>, laenge: Double, nacht: Boolean): Infodaten {
 		val farbe = SeitenFarben.steigung(steigung)?.takeIf { steigung >= 2 } ?: SeitenFarben.GRUEN
 		val zeilen = mutableListOf(
 			"Länge" to if (laenge >= 1_000) "${Format.kilometer(laenge)} km" else "${laenge.roundToInt()} m",
@@ -312,7 +317,7 @@ object HalteAnsicht {
 		return Regex("[A-Za-z]+").replace(zeiten.trim().trimEnd(';')) { tage[it.value] ?: it.value }.replace(";", " · ").replace("-", "–")
 	}
 
-	private fun infofeld(context: Context, daten: Infodaten, f: Float, nacht: Boolean, zu: PendingIntent?): RemoteViews = RemoteViews(context.packageName, R.layout.row_halt_info).apply {
+	fun infofeld(context: Context, daten: Infodaten, f: Float, nacht: Boolean, zu: PendingIntent?): RemoteViews = RemoteViews(context.packageName, R.layout.row_halt_info).apply {
 		val grund = Farbstil.grund(nacht)
 		val schrift = Farbstil.schrift(nacht)
 		setInt(R.id.hi_kopf, "setColorFilter", daten.flaeche)

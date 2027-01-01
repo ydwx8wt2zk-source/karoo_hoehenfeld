@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Datei: row_profilmarke.xml
+	Version: 1.0.0
+	Geändert: 01.01.2027 17:32
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	android:id="@+id/pm"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent">
+
+	<ImageView
+		android:id="@+id/pm_bild"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:importantForAccessibility="no"
+		android:scaleType="fitXY" />
+</FrameLayout>

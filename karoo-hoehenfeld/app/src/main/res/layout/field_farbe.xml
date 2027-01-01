@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: field_farbe.xml
-	Version: 1.11.0
-	Geändert: 01.01.2027 17:10
+	Version: 1.12.0
+	Geändert: 01.01.2027 17:32
 -->
 <FrameLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -19,7 +19,7 @@
 			android:id="@+id/f_kopf"
 			android:layout_width="match_parent"
 			android:layout_height="0dp"
-			android:layout_weight="196">
+			android:layout_weight="172">
 
 			<ImageView
 				android:layout_width="match_parent"
@@ -46,12 +46,12 @@
 				android:layout_width="match_parent"
 				android:layout_height="match_parent"
 				android:orientation="vertical"
-				android:weightSum="196">
+				android:weightSum="172">
 
 				<TextView
 					android:layout_width="match_parent"
 					android:layout_height="0dp"
-					android:layout_weight="122" />
+					android:layout_weight="110" />
 
 				<ImageView
 					android:id="@+id/f_regen"
@@ -67,15 +67,16 @@
 			android:id="@+id/f_abbiegen"
 			android:layout_width="match_parent"
 			android:layout_height="0dp"
-			android:layout_weight="196"
+			android:layout_weight="172"
 			android:importantForAccessibility="no"
 			android:scaleType="fitXY"
 			android:visibility="gone" />
 
 		<LinearLayout
+			android:id="@+id/f_instrumente"
 			android:layout_width="match_parent"
 			android:layout_height="0dp"
-			android:layout_weight="190"
+			android:layout_weight="176"
 			android:orientation="horizontal"
 			android:baselineAligned="false">
 
@@ -85,13 +86,13 @@
 				android:layout_height="match_parent"
 				android:layout_weight="196"
 				android:orientation="vertical"
-				android:weightSum="190">
+				android:weightSum="176">
 
 				<ImageView
 					android:id="@+id/f_watt_bild"
 					android:layout_width="match_parent"
 					android:layout_height="0dp"
-					android:layout_weight="146"
+					android:layout_weight="138"
 					android:importantForAccessibility="no"
 					android:scaleType="fitXY" />
 
@@ -99,7 +100,7 @@
 					android:id="@+id/f_watt_text"
 					android:layout_width="match_parent"
 					android:layout_height="0dp"
-					android:layout_weight="44"
+					android:layout_weight="38"
 					android:importantForAccessibility="no"
 					android:scaleType="fitCenter" />
 			</LinearLayout>
@@ -122,12 +123,12 @@
 					android:layout_height="match_parent"
 					android:orientation="vertical"
 					android:gravity="center_horizontal"
-					android:weightSum="190">
+					android:weightSum="176">
 
 					<TextView
 						android:layout_width="match_parent"
 						android:layout_height="0dp"
-						android:layout_weight="117" />
+						android:layout_weight="114" />
 
 					<ImageView
 						android:id="@+id/f_kadenz_ziel"
@@ -146,13 +147,13 @@
 				android:layout_height="match_parent"
 				android:layout_weight="196"
 				android:orientation="vertical"
-				android:weightSum="190">
+				android:weightSum="176">
 
 				<ImageView
 					android:id="@+id/f_puls_bild"
 					android:layout_width="match_parent"
 					android:layout_height="0dp"
-					android:layout_weight="146"
+					android:layout_weight="138"
 					android:importantForAccessibility="no"
 					android:scaleType="fitXY" />
 
@@ -160,7 +161,7 @@
 					android:id="@+id/f_puls_text"
 					android:layout_width="match_parent"
 					android:layout_height="0dp"
-					android:layout_weight="44"
+					android:layout_weight="38"
 					android:importantForAccessibility="no"
 					android:scaleType="fitCenter" />
 			</LinearLayout>
@@ -170,13 +171,13 @@
 			android:id="@+id/f_strecke"
 			android:layout_width="match_parent"
 			android:layout_height="0dp"
-			android:layout_weight="110"
+			android:layout_weight="104"
 			android:orientation="vertical">
 
 			<FrameLayout
 				android:layout_width="match_parent"
 				android:layout_height="0dp"
-				android:layout_weight="96">
+				android:layout_weight="90">
 
 				<ImageView
 					android:id="@+id/f_strecke_text"
@@ -220,7 +221,7 @@
 			android:id="@+id/f_berg"
 			android:layout_width="match_parent"
 			android:layout_height="0dp"
-			android:layout_weight="136"
+			android:layout_weight="180"
 			android:baselineAligned="false"
 			android:orientation="horizontal"
 			android:visibility="gone">
@@ -246,13 +247,13 @@
 			android:id="@+id/f_gelaende"
 			android:layout_width="match_parent"
 			android:layout_height="0dp"
-			android:layout_weight="136"
+			android:layout_weight="180"
 			android:orientation="vertical">
 
 			<FrameLayout
 				android:layout_width="match_parent"
 				android:layout_height="0dp"
-				android:layout_weight="100">
+				android:layout_weight="92">
 
 				<ImageView
 					android:id="@+id/f_gelaende_grund"
@@ -269,14 +270,31 @@
 					android:scaleType="fitXY" />
 			</FrameLayout>
 
-			<ImageView
-				android:id="@+id/f_gelaende_bild"
+			<FrameLayout
 				android:layout_width="match_parent"
 				android:layout_height="0dp"
-				android:layout_weight="36"
-				android:importantForAccessibility="no"
-				android:scaleType="fitXY" />
+				android:layout_weight="88">
+
+				<ImageView
+					android:id="@+id/f_gelaende_bild"
+					android:layout_width="match_parent"
+					android:layout_height="match_parent"
+					android:importantForAccessibility="no"
+					android:scaleType="fitXY" />
+
+				<FrameLayout
+					android:id="@+id/f_marken"
+					android:layout_width="match_parent"
+					android:layout_height="match_parent" />
+			</FrameLayout>
 		</LinearLayout>
+
+		<FrameLayout
+			android:id="@+id/f_info"
+			android:layout_width="match_parent"
+			android:layout_height="0dp"
+			android:layout_weight="460"
+			android:visibility="gone" />
 
 		<FrameLayout
 			android:id="@+id/f_status"

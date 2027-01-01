@@ -1,7 +1,7 @@
 /*
  * Datei: KomplettseiteDataType.kt
- * Version: 1.26.0
- * Geändert: 01.01.2027 16:49
+ * Version: 1.27.0
+ * Geändert: 01.01.2027 17:32
  */
 package de.feldermaus.karooapp
 
@@ -43,10 +43,12 @@ class KomplettseiteDataType(
 				val verkehr = Radarverkehr.stand(System.currentTimeMillis(), Einstellungen.radarGrenze(context))
 				// Kommt ein Auto, hat die Straße Vorrang
 				if (verkehr.autos.isNotEmpty()) Lichtmenue.schliessen()
+				val routenbild = if (config.preview) null else Abbiegen.hoehenbild()
+				val hoehenbild = routenbild ?: if (config.preview) null else Fahrtverlauf.hoehenbild()
 				val instrumente = if (config.preview) {
 					Instrumente.VORSCHAU.copy(farbig = true)
 				} else {
-					Instrumente(Fahrtverlauf.zonenzeit(), Abbiegen.hoehenbild() ?: Fahrtverlauf.hoehenbild(), Fahrtverlauf.tempo(), Regenstreifen.stufen(System.currentTimeMillis()), farbig = true, licht = licht?.stufe, menue = licht != null && Lichtmenue.offen(System.currentTimeMillis()), verkehr = verkehr, neben = Messfeld.entries.associateWith { feld -> Einstellungen.nebenwert(context, feld) }, wechsel = Wechselfeld.stand(context, System.currentTimeMillis()))
+					Instrumente(Fahrtverlauf.zonenzeit(), hoehenbild, Fahrtverlauf.tempo(), Regenstreifen.stufen(System.currentTimeMillis()), farbig = true, licht = licht?.stufe, menue = licht != null && Lichtmenue.offen(System.currentTimeMillis()), verkehr = verkehr, neben = Messfeld.entries.associateWith { feld -> Einstellungen.nebenwert(context, feld) }, wechsel = Wechselfeld.stand(context, System.currentTimeMillis()), profil = Profilmarken.stand(context, System.currentTimeMillis(), hoehenbild, routenbild != null, werte.geschwindigkeit))
 				}
 				if (!config.preview) Abbiegeleiste.eigeneSeite = System.currentTimeMillis()
 				val stand = Stand(werte, istNacht(context), if (config.preview) null else Abbiegen.hinweis(context), if (config.preview) null else Abbiegen.anstieg(), if (config.preview) null else Schnellzugriff.stand(context, System.currentTimeMillis()), instrumente)
