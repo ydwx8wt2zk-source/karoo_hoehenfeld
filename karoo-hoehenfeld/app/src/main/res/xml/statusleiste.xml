@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: statusleiste.xml
-	Version: 1.0.0
-	Geändert: 31.12.2026 15:55
+	Version: 1.1.0
+	Geändert: 01.01.2027 15:07
 -->
 <accessibility-service
 	xmlns:android="http://schemas.android.com/apk/res/android"
-	android:accessibilityEventTypes="typeWindowStateChanged|typeWindowsChanged"
+	android:accessibilityEventTypes="typeWindowStateChanged|typeWindowsChanged|typeWindowContentChanged"
 	android:accessibilityFeedbackType="feedbackGeneric"
 	android:accessibilityFlags="flagRetrieveInteractiveWindows|flagReportViewIds|flagIncludeNotImportantViews"
 	android:canRetrieveWindowContent="true"

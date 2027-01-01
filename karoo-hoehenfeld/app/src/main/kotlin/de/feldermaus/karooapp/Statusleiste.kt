@@ -1,7 +1,7 @@
 /*
  * Datei: Statusleiste.kt
- * Version: 1.5.0
- * Geändert: 01.01.2027 13:48
+ * Version: 1.6.0
+ * Geändert: 01.01.2027 15:07
  */
 package de.feldermaus.karooapp
 
@@ -104,6 +104,10 @@ class Statusleiste : AccessibilityService() {
 	private var flaeche: Leistenflaeche? = null
 	private var liest = false
 	private var fehlschlaege = 0
+	private var zuletztGeprueft = 0L
+
+	@Volatile
+	private var verdeckt = false
 	private var generation = 0L
 
 	@Volatile
@@ -154,6 +158,11 @@ class Statusleiste : AccessibilityService() {
 		sicher {
 			// Unser eigenes Fenster meldet sich hier auch; darauf nicht reagieren, sonst blendet es sich selbst aus
 			val paket = event?.packageName?.toString()
+			// Änderungen auf der Fahrseite (Meldungen) sofort prüfen, höchstens alle 300 ms
+			if (event?.eventType == AccessibilityEvent.TYPE_WINDOW_CONTENT_CHANGED && paket == RIDEAPP && SystemClock.uptimeMillis() - zuletztGeprueft > 300) {
+				zuletztGeprueft = SystemClock.uptimeMillis()
+				haupt.post { sicher { pruefen() } }
+			}
 			if (event?.eventType == AccessibilityEvent.TYPE_WINDOW_STATE_CHANGED && paket != packageName && paket != "com.android.systemui") {
 				generation++
 				if (paket != RIDEAPP) verbergen()
@@ -229,6 +238,7 @@ class Statusleiste : AccessibilityService() {
 		val los = generation
 		val start = SystemClock.uptimeMillis()
 		leser.execute {
+			verdeckt = false
 			val ergebnis = try {
 				suchen()
 			} catch (e: Throwable) {
@@ -243,7 +253,7 @@ class Statusleiste : AccessibilityService() {
 					if (ergebnis != null) {
 						fehlschlaege = 0
 						zeigen(ergebnis)
-					} else if (++fehlschlaege >= 2) {
+					} else if (verdeckt || ++fehlschlaege >= 2) {
 						verbergen()
 					}
 				}
@@ -286,13 +296,22 @@ class Statusleiste : AccessibilityService() {
 				return null
 			}
 			val leisten = wurzel.findAccessibilityNodeInfosByViewId("$RIDEAPP:id/statusBar")
-			wurzel.recycle()
 			val rahmen = Rect()
 			// Unsere eigene Leiste verdeckt die des Karoo; dann meldet Android sie als unsichtbar, sie ist aber da
 			val leiste = leisten.firstOrNull()
 			leiste?.getBoundsInScreen(rahmen)
 			leisten.forEach(AccessibilityNodeInfo::recycle)
-			if (leiste == null || rahmen.height() !in 1..maxHoehe || rahmen.width() < resources.displayMetrics.widthPixels / 2) return null
+			if (leiste == null || rahmen.height() !in 1..maxHoehe || rahmen.width() < resources.displayMetrics.widthPixels / 2) {
+				wurzel.recycle()
+				return null
+			}
+			// Meldungen des Karoo (zum Beispiel „Trinken“) beginnen in der Zeile; dann bleibt unsere Leiste weg
+			val meldung = ueberlappt(wurzel, rahmen)
+			wurzel.recycle()
+			if (meldung) {
+				verdeckt = true
+				return null
+			}
 			for (anderes in sichtbar) {
 				if (anderes.layer <= fahrseite.layer || anderes.type == AccessibilityWindowInfo.TYPE_ACCESSIBILITY_OVERLAY) continue
 				val r = Rect().also(anderes::getBoundsInScreen)
@@ -303,6 +322,29 @@ class Statusleiste : AccessibilityService() {
 		} finally {
 			sichtbar.forEach(AccessibilityWindowInfo::recycle)
 		}
+	}
+
+	// Sucht ein Element, das innerhalb der Zeile beginnt und weit darunter reicht
+	private fun ueberlappt(wurzel: AccessibilityNodeInfo, zeile: Rect): Boolean {
+		val offen = ArrayDeque<AccessibilityNodeInfo>()
+		for (i in 0 until wurzel.childCount) wurzel.getChild(i)?.let(offen::add)
+		var gezaehlt = 0
+		val r = Rect()
+		var treffer = false
+		while (offen.isNotEmpty()) {
+			val knoten = offen.removeFirst()
+			if (!treffer && gezaehlt++ < MAX_KNOTEN) {
+				knoten.getBoundsInScreen(r)
+				val beginntDarin = r.top > zeile.top || (r.top >= zeile.top && r.left > zeile.left && r.bottom < resources.displayMetrics.heightPixels * 3 / 4)
+				if (knoten.isVisibleToUser && beginntDarin && r.top < zeile.bottom && r.bottom > zeile.bottom + zeile.height() && r.width() > zeile.width() / 3) {
+					treffer = true
+				} else if (r.top < zeile.bottom + zeile.height() * 4) {
+					for (i in 0 until knoten.childCount) knoten.getChild(i)?.let(offen::add)
+				}
+			}
+			knoten.recycle()
+		}
+		return treffer
 	}
 
 	private fun stand(): Leistenstand {
@@ -346,6 +388,7 @@ class Statusleiste : AccessibilityService() {
 
 	companion object {
 		const val RIDEAPP = "io.hammerhead.rideapp"
+		private const val MAX_KNOTEN = 400
 	}
 }
 
