@@ -1,7 +1,7 @@
 /*
  * Datei: KartenDataType.kt
  * Version: 1.8.0
- * Geändert: 01.01.2027 15:44
+ * Geändert: 01.01.2027 15:48
  */
 package de.feldermaus.karooapp
 

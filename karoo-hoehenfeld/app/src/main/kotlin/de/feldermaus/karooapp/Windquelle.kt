@@ -1,7 +1,7 @@
 /*
  * Datei: Windquelle.kt
  * Version: 1.0.0
- * Geändert: 01.01.2027 15:44
+ * Geändert: 01.01.2027 15:48
  */
 package de.feldermaus.karooapp
 
@@ -29,7 +29,7 @@ object Windquelle {
 
 	private val rueckfall = ConcurrentHashMap<String, Pair<Long, Double?>>()
 	private val abnehmer = ConcurrentHashMap<String, Pair<String, (Double?) -> Unit>>()
-	private val haupt = Handler(Looper.getMainLooper())
+	private val haupt by lazy { Handler(Looper.getMainLooper()) }
 	private var laeuft = false
 
 	private val takt = object : Runnable {

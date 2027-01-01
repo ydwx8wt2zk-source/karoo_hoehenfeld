@@ -1,7 +1,7 @@
 /*
  * Datei: WetterTest.kt
- * Version: 1.2.0
- * Geändert: 31.12.2026 15:55
+ * Version: 1.3.0
+ * Geändert: 01.01.2027 15:48
  */
 package de.feldermaus.karooapp
 
@@ -115,12 +115,19 @@ class WetterTest {
 		assertEquals("Nächste Stunde", pruefen(63))
 	}
 
+	// Ohne Regenhinweise wird nur noch die Vorhersage für den Wind geholt, gemeldet wird nichts
 	@Test
 	fun ausgeschaltet() {
+		val adressen = mutableListOf<String>()
 		val dienst = Wetterdienst(object : Netz {
-			override fun senden(methode: String, adresse: String, kopf: Map<String, String>, inhalt: String?): Antwort = throw AssertionError("Keine Abfrage erwartet")
+			override fun senden(methode: String, adresse: String, kopf: Map<String, String>, inhalt: String?): Antwort {
+				adressen += adresse
+				return Antwort(200, vorhersage())
+			}
 		})
 		dienst.start(start)
 		assertNull(dienst.pruefen(start, 51.9, 8.4, warnen = false, berichten = false))
+		assertEquals(1, adressen.size)
+		assertTrue(adressen.single().contains("open-meteo"))
 	}
 }
