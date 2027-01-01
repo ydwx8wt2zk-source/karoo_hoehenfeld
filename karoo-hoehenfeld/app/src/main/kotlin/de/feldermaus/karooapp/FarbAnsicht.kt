@@ -1,7 +1,7 @@
 /*
  * Datei: FarbAnsicht.kt
  * Version: 1.16.0
- * Geändert: 01.01.2027 14:36
+ * Geändert: 01.01.2027 14:39
  */
 package de.feldermaus.karooapp
 
@@ -12,6 +12,7 @@ import android.graphics.Canvas
 import android.graphics.Color
 import android.graphics.Paint
 import android.graphics.Path
+import android.graphics.Typeface
 import android.graphics.RectF
 import android.util.TypedValue
 import android.view.View
