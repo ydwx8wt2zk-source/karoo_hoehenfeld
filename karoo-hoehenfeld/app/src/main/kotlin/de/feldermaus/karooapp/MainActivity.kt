@@ -1,7 +1,7 @@
 /*
  * Datei: MainActivity.kt
- * Version: 1.47.0
- * Geändert: 31.12.2026 16:47
+ * Version: 1.48.0
+ * Geändert: 01.01.2027 16:43
  */
 package de.feldermaus.karooapp
 
@@ -104,8 +104,6 @@ class MainActivity : Activity() {
 		knopf(R.id.wind_standard) { Windgrenzen.standard(this) }
 		wattSchieber()
 		radar()
-		knopf(R.id.darstellung_minus) { Einstellungen.darstellungAendern(this, -1) }
-		knopf(R.id.darstellung_plus) { Einstellungen.darstellungAendern(this, 1) }
 		schalter(R.id.regenwarnung, Einstellungen.regenwarnung(this)) { Einstellungen.regenwarnungSetzen(this, it) }
 		knopf(R.id.reifen_vorn_minus) { Einstellungen.reifenZielAendern(this, Reifen.VORN, -it, Reifendruck.startwert(Reifen.VORN)) }
 		knopf(R.id.reifen_vorn_plus) { Einstellungen.reifenZielAendern(this, Reifen.VORN, it, Reifendruck.startwert(Reifen.VORN)) }
@@ -456,7 +454,6 @@ class MainActivity : Activity() {
 		// Der Hinweis auf die Erlaubnis erscheint nur, wenn sie gebraucht wird
 		val fehlt = Einstellungen.radarUeberall(this) && !Regensperre.erlaubt(this)
 		for (id in listOf(R.id.radar_stand, R.id.radar_knopf)) findViewById<View>(id).visibility = if (fehlt) View.VISIBLE else View.GONE
-		findViewById<TextView>(R.id.darstellung_wert).text = Einstellungen.darstellung(this).text
 		findViewById<TextView>(R.id.reifen_vorn_wert).text = reifenziel(Reifen.VORN)
 		findViewById<TextView>(R.id.reifen_hinten_wert).text = reifenziel(Reifen.HINTEN)
 		findViewById<TextView>(R.id.reifen_toleranz_wert).text = getString(R.string.reifen_toleranz, Format.dezimal(Einstellungen.reifenToleranz(this) / 10.0))

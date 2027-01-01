@@ -1,7 +1,7 @@
 /*
  * Datei: Einstellungen.kt
- * Version: 1.29.0
- * Geändert: 01.01.2027 16:18
+ * Version: 1.30.0
+ * Geändert: 01.01.2027 16:43
  */
 package de.feldermaus.karooapp
 
@@ -9,13 +9,6 @@ import android.content.Context
 import android.content.SharedPreferences
 
 // Aussehen der Hauptseite
-enum class Darstellung(val text: String) {
-	FARBIG("Farbig"),
-	RUND("Rund"),
-	KLASSISCH("Klassisch"),
-	NEU("Neu"),
-}
-
 object Einstellungen {
 	const val SCHRITT = 1
 	const val SCHRITT_LANG = 5
@@ -33,8 +26,6 @@ object Einstellungen {
 	val ABBIEGEN_STUFEN = listOf(100, 200, 300, 500, 800, 1000)
 	private const val BERGWARNUNG = "bergwarnung"
 	private const val TRENNHINWEIS = "trennhinweis"
-	private const val RUNDINSTRUMENTE = "rundinstrumente"
-	private const val DARSTELLUNG = "darstellung"
 	private const val REGENWARNUNG = "regenwarnung"
 	private const val WETTERBERICHT = "wetterbericht"
 	private const val WETTERDAUER = "wetterdauer"
@@ -133,17 +124,6 @@ object Einstellungen {
 	}
 
 	// Wer die Rundinstrumente abgeschaltet hatte, behält die klassische Seite
-	fun darstellung(context: Context): Darstellung {
-		val klassisch = !speicher(context).getBoolean(RUNDINSTRUMENTE, true)
-		val stelle = speicher(context).getInt(DARSTELLUNG, if (klassisch) Darstellung.KLASSISCH.ordinal else Darstellung.FARBIG.ordinal)
-		return Darstellung.entries.getOrElse(stelle) { Darstellung.FARBIG }
-	}
-
-	fun darstellungAendern(context: Context, schritt: Int) {
-		val neu = (darstellung(context).ordinal + schritt).coerceIn(0, Darstellung.entries.lastIndex)
-		speicher(context).edit().putInt(DARSTELLUNG, neu).apply()
-	}
-
 	fun regenwarnung(context: Context): Boolean = speicher(context).getBoolean(REGENWARNUNG, true)
 
 	fun regenwarnungSetzen(context: Context, an: Boolean) {

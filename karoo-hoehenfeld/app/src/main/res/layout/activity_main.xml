@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: activity_main.xml
-	Version: 1.35.0
-	Geändert: 31.12.2026 15:55
+	Version: 1.36.0
+	Geändert: 01.01.2027 16:43
 -->
 <LinearLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -615,55 +615,6 @@
 				android:layout_height="wrap_content"
 				android:orientation="vertical"
 				android:visibility="gone">
-
-				<TextView
-					android:layout_width="match_parent"
-					android:layout_height="wrap_content"
-					android:layout_marginBottom="4dp"
-					android:layout_marginTop="6dp"
-					android:text="@string/darstellung_titel"
-					android:textColor="@color/menu_schrift"
-					android:textSize="15sp"
-					android:textStyle="bold" />
-
-				<LinearLayout
-					android:layout_width="match_parent"
-					android:layout_height="52dp"
-					android:layout_marginBottom="8dp"
-					android:background="@drawable/menu_flaeche"
-					android:gravity="center_vertical"
-					android:orientation="horizontal">
-
-					<Button
-						android:id="@+id/darstellung_minus"
-						android:layout_width="56dp"
-						android:layout_height="match_parent"
-						android:background="@drawable/menu_knopf"
-						android:contentDescription="@string/darstellung_minus"
-						android:text="‹"
-						android:textColor="@color/menu_schrift"
-						android:textSize="24sp" />
-
-					<TextView
-						android:id="@+id/darstellung_wert"
-						android:layout_width="0dp"
-						android:layout_height="wrap_content"
-						android:layout_weight="1"
-						android:gravity="center"
-						android:textColor="@color/menu_schrift"
-						android:textSize="18sp"
-						android:textStyle="bold" />
-
-					<Button
-						android:id="@+id/darstellung_plus"
-						android:layout_width="56dp"
-						android:layout_height="match_parent"
-						android:background="@drawable/menu_knopf"
-						android:contentDescription="@string/darstellung_plus"
-						android:text="›"
-						android:textColor="@color/menu_schrift"
-						android:textSize="24sp" />
-				</LinearLayout>
 
 				<TextView
 					android:layout_width="match_parent"

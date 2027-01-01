@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
- * Version: 1.44.0
- * Geändert: 01.01.2027 16:18
+ * Version: 1.45.0
+ * Geändert: 01.01.2027 16:43
  */
 package de.feldermaus.karooapp
 
@@ -84,17 +84,6 @@ class SeitenAnsichtTest {
 		kartenBild("k2", KartenWerte(anstieg, "23:48 +1", "16:22", true), 206, false)
 		kartenBild("k3", KartenWerte(abfahrt, "18:07", "16:22", true), 212, true)
 		kartenBild("k4", KartenWerte(SeitenWerte(), Format.LEER, Format.LEER, false), 212, false)
-	}
-
-	@Test
-	fun gangpunkte() {
-		assertNull(Gangpunkte.zeichnen(null, 13.0, false, 1f))
-		assertNull(Gangpunkte.zeichnen(5.0, null, false, 1f))
-		assertNull(Gangpunkte.zeichnen(14.0, 13.0, false, 1f))
-		val bild = Gangpunkte.zeichnen(1.0, 13.0, false, 1f)!!
-		// Links steht die Pille, rechts daneben reicht kein Punkt bis oben
-		assertEquals(SeitenFarben.akkuSymbol(Akkustufe.VOLL, false), bild.getPixel(4, 4))
-		assertEquals(0, bild.getPixel(108, 4))
 	}
 
 	// Feld ist niedriger als beim Start gemeldet, weil ein Abbiegehinweis eingeblendet ist
@@ -447,7 +436,7 @@ class SeitenAnsichtTest {
 		Verpflegungsstand.neueFahrt(context)
 		Verpflegungsstand.anzeige(context, 1_000_000.0, 0)
 		val views = SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, false, VerpflegungReceiver.klick(context))
-		views.apply(context, FrameLayout(context)).findViewById<View>(R.id.zelle_pause).performClick()
+		views.apply(context, FrameLayout(context)).findViewById<View>(R.id.f_pause).performClick()
 		shadowOf(Looper.getMainLooper()).idle()
 		assertEquals(1_000L, Einstellungen.trinkStart(context))
 	}
@@ -547,12 +536,6 @@ class SeitenAnsichtTest {
 			assertTrue("$name $bytes", bytes < 460_000)
 		}
 		seite("y1", tag, false)
-		val neu = grund.copy(farbig = false, neu = true, landschaft = Landschaft.VORSCHAU_ROUTE)
-		val ohneRoute = neu.copy(landschaft = Landschaft.VORSCHAU_OHNE)
-		seite("n1", tag, false, neu)
-		seite("n2", tag.copy(restStrecke = null), false, ohneRoute)
-		seite("n3", gegen.copy(restStrecke = null), true, ohneRoute)
-		seite("n4", gegen, true, neu.copy(verkehr = Verkehr(listOf(Auto(46, 14)))))
 		seite("y2", gegen, true)
 		seite("y3", tag.copy(gegenwind = 1.0, windrichtung = 95.0, wind = 4.0, boeen = 8.0, lichtAn = false), false, grund.copy(regen = Instrumente.VORSCHAU.regen))
 		seite("y4", tag, false, grund.copy(verkehr = Verkehr(listOf(Auto(46, 14), Auto(104, 61, true)))))

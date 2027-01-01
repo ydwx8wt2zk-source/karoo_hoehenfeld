@@ -1,7 +1,7 @@
 /*
  * Datei: KomplettseiteDataType.kt
- * Version: 1.25.0
- * Geändert: 01.01.2027 16:18
+ * Version: 1.26.0
+ * Geändert: 01.01.2027 16:43
  */
 package de.feldermaus.karooapp
 
@@ -20,7 +20,7 @@ class KomplettseiteDataType(
 	extension: String,
 ) : DataTypeImpl(extension, "komplettseite") {
 
-	private data class Stand(val werte: SeitenWerte, val nacht: Boolean, val abbiegen: Abbiegehinweis?, val anstieg: Anstiegslage?, val schnell: SchnellStand?, val instrumente: Instrumente?)
+	private data class Stand(val werte: SeitenWerte, val nacht: Boolean, val abbiegen: Abbiegehinweis?, val anstieg: Anstiegslage?, val schnell: SchnellStand?, val instrumente: Instrumente)
 
 	override fun startView(context: Context, config: ViewConfig, emitter: ViewEmitter) {
 		emitter.onNext(UpdateGraphicConfig(showHeader = false))
@@ -40,16 +40,14 @@ class KomplettseiteDataType(
 			try {
 				val licht = if (config.preview) null else Licht.anzeige(System.currentTimeMillis()).takeIf { it.lage == Lichtlage.DA }
 				val werte = if (config.preview) SeitenWerte.VORSCHAU else Seitendaten.werte(context, licht)
-				val darstellung = Einstellungen.darstellung(context)
 				val verkehr = Radarverkehr.stand(System.currentTimeMillis(), Einstellungen.radarGrenze(context))
 				// Kommt ein Auto, hat die Straße Vorrang
 				if (verkehr.autos.isNotEmpty()) Lichtmenue.schliessen()
-				val instrumente = when {
-					darstellung == Darstellung.KLASSISCH -> null
-					config.preview -> Instrumente.VORSCHAU.copy(farbig = darstellung == Darstellung.FARBIG, neu = darstellung == Darstellung.NEU, landschaft = Landschaft.VORSCHAU_ROUTE)
-					else -> Instrumente(Fahrtverlauf.zonenzeit(), Abbiegen.hoehenbild() ?: Fahrtverlauf.hoehenbild(), Fahrtverlauf.tempo(), Regenstreifen.stufen(System.currentTimeMillis())).let {
-						if (darstellung == Darstellung.NEU) it.copy(neu = true, verkehr = verkehr, landschaft = Landschaft.stand(context, System.currentTimeMillis(), werte.schnitt)) else if (darstellung == Darstellung.FARBIG) it.copy(farbig = true, licht = licht?.stufe, menue = licht != null && Lichtmenue.offen(System.currentTimeMillis()), verkehr = verkehr, neben = Messfeld.entries.associateWith { feld -> Einstellungen.nebenwert(context, feld) }, wechsel = Wechselfeld.stand(context, System.currentTimeMillis())) else it
-					}
+				val instrumente = if (config.preview) {
+					Instrumente.VORSCHAU.copy(farbig = true)
+				} else {
+					Instrumente(Fahrtverlauf.zonenzeit(), Abbiegen.hoehenbild() ?: Fahrtverlauf.hoehenbild(), Fahrtverlauf.tempo(), Regenstreifen.stufen(System.currentTimeMillis()), farbig = true, licht = licht?.stufe, menue = licht != null && Lichtmenue.offen(System.currentTimeMillis()), verkehr = verkehr, neben = Messfeld.entries.associateWith { feld -> Einstellungen.nebenwert(context, feld) }, wechsel = Wechselfeld.stand(context, System.currentTimeMillis()))
+				}
 				}
 				if (!config.preview) Abbiegeleiste.eigeneSeite = System.currentTimeMillis()
 				val stand = Stand(werte, istNacht(context), if (config.preview) null else Abbiegen.hinweis(context), if (config.preview) null else Abbiegen.anstieg(), if (config.preview) null else Schnellzugriff.stand(context, System.currentTimeMillis()), instrumente)

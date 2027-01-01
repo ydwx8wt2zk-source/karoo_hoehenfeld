@@ -1,7 +1,7 @@
 /*
  * Datei: Wetter.kt
- * Version: 1.7.0
- * Geändert: 01.01.2027 15:48
+ * Version: 1.8.0
+ * Geändert: 01.01.2027 16:43
  */
 package de.feldermaus.karooapp
 
@@ -298,7 +298,7 @@ class Wetterwaechter(private val context: Context, private val karoo: KarooSyste
 	private fun takt() {
 		try {
 			val (lat, lng) = ort ?: return
-			val meldung = dienst.pruefen(System.currentTimeMillis(), lat, lng, Einstellungen.regenwarnung(context), Einstellungen.wetterbericht(context), Einstellungen.darstellung(context) != Darstellung.KLASSISCH) ?: return
+			val meldung = dienst.pruefen(System.currentTimeMillis(), lat, lng, Einstellungen.regenwarnung(context), Einstellungen.wetterbericht(context), true) ?: return
 			val farbe = if (meldung.gefahr) R.color.warnung else if (meldung.regen) R.color.hinweis_trinken else R.color.hinweis_wetter
 			val dauer = Einstellungen.wetterdauer(context).takeIf { it > 0 }?.times(1_000L)
 			Hinweisfenster.melden(InRideAlert("wetter", meldung.symbol, meldung.titel, meldung.text, dauer, farbe, if (meldung.gefahr) R.color.warnung_schrift else R.color.hinweis_schrift))
