@@ -1,7 +1,7 @@
 /*
  * Datei: FarbAnsicht.kt
- * Version: 1.15.0
- * Geändert: 31.12.2026 17:07
+ * Version: 1.16.0
+ * Geändert: 01.01.2027 14:36
  */
 package de.feldermaus.karooapp
 
@@ -728,9 +728,13 @@ object FarbAnsicht {
 		setTextViewText(R.id.f_wechsel_titel, titel)
 		setTextColor(R.id.f_wechsel_titel, vorn)
 		setTextViewTextSize(R.id.f_wechsel_titel, TypedValue.COMPLEX_UNIT_PX, 17f * f)
-		setTextViewText(R.id.f_wechsel_zahl, zahl)
+		// Nachkommastelle klein mit Punkt, die Größe passt sich der Feldbreite an, damit nichts abgeschnitten wird
+		val punkt = zahl.indexOf('.')
+		val text = if (punkt < 0) zahl else android.text.SpannableString(zahl).apply { setSpan(android.text.style.RelativeSizeSpan(0.62f), punkt, zahl.length, android.text.Spanned.SPAN_EXCLUSIVE_EXCLUSIVE) }
+		val breiteTeile = if (punkt < 0) zahl else zahl.substring(0, punkt) + "0"
+		setTextViewText(R.id.f_wechsel_zahl, text)
 		setTextColor(R.id.f_wechsel_zahl, vorn)
-		setTextViewTextSize(R.id.f_wechsel_zahl, TypedValue.COMPLEX_UNIT_PX, (if (zahl.length > 4) 38f else 46f) * f)
+		setTextViewTextSize(R.id.f_wechsel_zahl, TypedValue.COMPLEX_UNIT_PX, SeitenAnsicht.passendeGroesse(breiteTeile, 46f * f, 84f * f, Typeface.BOLD))
 	}
 
 	private fun name(stufe: Lichtstufe): String = when (stufe) {
