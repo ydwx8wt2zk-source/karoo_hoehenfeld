@@ -2,7 +2,7 @@
 <!--
 	Datei: field_neu.xml
 	Version: 1.0.0
-	Geändert: 01.01.2027 16:14
+	Geändert: 01.01.2027 16:18
 -->
 <LinearLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -39,7 +39,7 @@
 				android:textStyle="bold"
 				android:gravity="bottom"
 				android:includeFontPadding="false"
-				android:singleLine="true"
+				android:maxLines="1"
 				android:paddingBottom="4dp" />
 
 			<LinearLayout
@@ -57,7 +57,7 @@
 					android:fontFamily="@font/zahlen_schmal"
 					android:textStyle="bold"
 					android:includeFontPadding="false"
-					android:singleLine="true" />
+					android:maxLines="1" />
 
 				<TextView
 					android:id="@+id/n_schnitt"
@@ -66,7 +66,7 @@
 					android:fontFamily="@font/zahlen_schmal"
 					android:textStyle="bold"
 					android:includeFontPadding="false"
-					android:singleLine="true"
+					android:maxLines="1"
 					android:layout_marginTop="3dp" />
 
 				<TextView
@@ -76,7 +76,7 @@
 					android:fontFamily="@font/zahlen_schmal"
 					android:textStyle="bold"
 					android:includeFontPadding="false"
-					android:singleLine="true"
+					android:maxLines="1"
 					android:layout_marginTop="6dp" />
 
 				<TextView
@@ -86,7 +86,7 @@
 					android:fontFamily="@font/zahlen_schmal"
 					android:textStyle="bold"
 					android:includeFontPadding="false"
-					android:singleLine="true"
+					android:maxLines="1"
 					android:layout_marginTop="3dp" />
 			</LinearLayout>
 
@@ -139,7 +139,7 @@
 						android:fontFamily="@font/zahlen_schmal"
 						android:textStyle="bold"
 						android:includeFontPadding="false"
-						android:singleLine="true" />
+						android:maxLines="1" />
 
 					<TextView
 						android:id="@+id/n_watt"
@@ -148,7 +148,7 @@
 						android:fontFamily="@font/zahlen_schmal"
 						android:textStyle="bold"
 						android:includeFontPadding="false"
-						android:singleLine="true" />
+						android:maxLines="1" />
 
 					<TextView
 						android:id="@+id/n_np"
@@ -157,7 +157,7 @@
 						android:fontFamily="@font/zahlen_schmal"
 						android:textStyle="bold"
 						android:includeFontPadding="false"
-						android:singleLine="true" />
+						android:maxLines="1" />
 				</LinearLayout>
 			</FrameLayout>
 
@@ -184,7 +184,7 @@
 					android:fontFamily="@font/zahlen_schmal"
 					android:textStyle="bold"
 					android:includeFontPadding="false"
-					android:singleLine="true"
+					android:maxLines="1"
 					android:layout_marginStart="4dp" />
 
 				<TextView
@@ -194,7 +194,7 @@
 					android:fontFamily="@font/zahlen_schmal"
 					android:textStyle="bold"
 					android:includeFontPadding="false"
-					android:singleLine="true"
+					android:maxLines="1"
 					android:layout_marginStart="6dp"
 					android:layout_marginBottom="2dp" />
 			</LinearLayout>
@@ -241,7 +241,7 @@
 					android:fontFamily="@font/zahlen_schmal"
 					android:textStyle="bold"
 					android:includeFontPadding="false"
-					android:singleLine="true" />
+					android:maxLines="1" />
 
 				<TextView
 					android:id="@+id/n_rest_titel"
@@ -250,7 +250,7 @@
 					android:fontFamily="@font/zahlen_schmal"
 					android:textStyle="bold"
 					android:includeFontPadding="false"
-					android:singleLine="true" />
+					android:maxLines="1" />
 			</LinearLayout>
 
 			<LinearLayout
@@ -269,7 +269,7 @@
 					android:textStyle="bold"
 					android:gravity="bottom"
 					android:includeFontPadding="false"
-					android:singleLine="true" />
+					android:maxLines="1" />
 
 				<TextView
 					android:id="@+id/n_rest"
@@ -279,7 +279,7 @@
 					android:textStyle="bold"
 					android:gravity="bottom|end"
 					android:includeFontPadding="false"
-					android:singleLine="true" />
+					android:maxLines="1" />
 			</LinearLayout>
 
 			<ImageView
@@ -304,7 +304,7 @@
 					android:fontFamily="@font/zahlen_schmal"
 					android:textStyle="bold"
 					android:includeFontPadding="false"
-					android:singleLine="true" />
+					android:maxLines="1" />
 
 				<TextView
 					android:id="@+id/n_gang_titel"
@@ -314,7 +314,7 @@
 					android:fontFamily="@font/zahlen_schmal"
 					android:textStyle="bold"
 					android:includeFontPadding="false"
-					android:singleLine="true" />
+					android:maxLines="1" />
 			</LinearLayout>
 
 			<LinearLayout
@@ -332,7 +332,7 @@
 					android:fontFamily="@font/zahlen_schmal"
 					android:textStyle="bold"
 					android:includeFontPadding="false"
-					android:singleLine="true" />
+					android:maxLines="1" />
 
 				<ImageView
 					android:id="@+id/n_gang"
@@ -361,7 +361,7 @@
 					android:fontFamily="@font/zahlen_schmal"
 					android:textStyle="bold"
 					android:includeFontPadding="false"
-					android:singleLine="true" />
+					android:maxLines="1" />
 
 				<TextView
 					android:id="@+id/n_kcal"
@@ -370,7 +370,7 @@
 					android:fontFamily="@font/zahlen_schmal"
 					android:textStyle="bold"
 					android:includeFontPadding="false"
-					android:singleLine="true" />
+					android:maxLines="1" />
 			</LinearLayout>
 		</LinearLayout>
 
@@ -420,7 +420,7 @@
 			android:fontFamily="@font/zahlen_schmal"
 			android:textStyle="bold"
 			android:includeFontPadding="false"
-			android:singleLine="true" />
+			android:maxLines="1" />
 
 		<TextView
 			android:id="@+id/n_unten_rechts"
@@ -429,6 +429,6 @@
 			android:fontFamily="@font/zahlen_schmal"
 			android:textStyle="bold"
 			android:includeFontPadding="false"
-			android:singleLine="true" />
+			android:maxLines="1" />
 	</LinearLayout>
 </LinearLayout>

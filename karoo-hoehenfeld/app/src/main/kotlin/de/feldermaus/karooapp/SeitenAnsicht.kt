@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsicht.kt
  * Version: 1.20.0
- * Geändert: 01.01.2027 16:14
+ * Geändert: 01.01.2027 16:18
  */
 package de.feldermaus.karooapp
 

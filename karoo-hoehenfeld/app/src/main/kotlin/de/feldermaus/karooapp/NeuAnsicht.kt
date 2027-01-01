@@ -1,7 +1,7 @@
 /*
  * Datei: NeuAnsicht.kt
  * Version: 1.0.0
- * Geändert: 01.01.2027 16:14
+ * Geändert: 01.01.2027 16:18
  */
 package de.feldermaus.karooapp
 
@@ -107,7 +107,7 @@ object NeuAnsicht {
 			gegen < 0 -> "+${-gegen} Rückenwind"
 			else -> "Seitenwind"
 		}
-		text(R.id.n_wind, wind, 21f * f, windfarbe?.let { Farbstil.gedaempft(it.hintergrund, nacht) }?.takeIf { gegen != 0 } ?: schrift)
+		text(R.id.n_wind, wind, 19f * f, windfarbe?.let { Farbstil.gedaempft(it.hintergrund, nacht) }?.takeIf { gegen != 0 } ?: schrift)
 		val boeen = listOfNotNull(
 			if (w.wind != null || w.boeen != null) "Böen ${w.wind?.roundToInt() ?: "–"}/${w.boeen?.roundToInt() ?: "–"}" else null,
 			w.temperatur?.let { "${it.roundToInt()}°" },
@@ -170,8 +170,8 @@ object NeuAnsicht {
 		text(R.id.n_tritt, w.kadenz?.roundToInt()?.toString() ?: Format.LEER, 32f * f, schrift)
 		text(R.id.n_gang_titel, "GANG" + (w.gang?.let { " ${it.roundToInt()}" } ?: ""), 16f * f, grau)
 		setImageViewBitmap(R.id.n_gang, gangleiste(w.gang?.roundToInt(), w.gangMax?.roundToInt() ?: 12, nacht, karte))
-		text(R.id.n_trinken, w.pause?.let { "${it.titel} ${it.text}" } ?: "", 22f * f, if (w.pause?.faellig == true) Color.rgb(0x25, 0x63, 0xEB) else schrift)
-		text(R.id.n_kcal, w.kalorien?.let { "$it kcal" } ?: "", 20f * f, grau)
+		text(R.id.n_trinken, w.pause?.let { "${it.titel} ${it.text}" } ?: "", 19f * f, if (w.pause?.faellig == true) Color.rgb(0x25, 0x63, 0xEB) else schrift)
+		text(R.id.n_kcal, w.kalorien?.let { "$it kcal" } ?: "", 17f * f, grau)
 		setImageViewBitmap(R.id.n_radar, radar(instrumente.verkehr, nacht))
 	}
 
