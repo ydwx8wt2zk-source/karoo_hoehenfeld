@@ -1,7 +1,7 @@
 /*
  * Datei: Maler.kt
- * Version: 1.7.0
- * Geändert: 31.12.2026 15:55
+ * Version: 1.8.0
+ * Geändert: 01.01.2027 17:07
  */
 package de.feldermaus.karooapp
 
@@ -210,5 +210,37 @@ class Maler(val context: Context, val nacht: Boolean, private val faktor: Float)
 		canvas.drawText(ganz, links, y, gross)
 		canvas.drawText(rest, links + gross.measureText(ganz), y, nach)
 		return breite * passend
+	}
+}
+
+// Text als Maske in der schmalen Zahlenschrift: eine eigene Schrift kommt über RemoteViews nicht beim Karoo an
+object Zahlenbild {
+	fun bild(context: Context, text: String, groesse: Float, maxBreite: Float, klein: Boolean = false): Bitmap {
+		val stift = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+			typeface = Zahlenschrift.holen(context)
+			color = Color.BLACK
+		}
+		val punkt = if (klein) text.indexOf('.') else -1
+		val vorn = if (punkt < 0) text else text.substring(0, punkt)
+		val hinten = if (punkt < 0) "" else text.substring(punkt)
+		fun breite(g: Float): Float {
+			stift.textSize = g
+			val a = stift.measureText(vorn)
+			stift.textSize = g * 0.6f
+			return a + stift.measureText(hinten)
+		}
+		val passend = if (breite(groesse) > maxBreite) groesse * maxBreite / breite(groesse) else groesse
+		val gesamt = breite(passend)
+		stift.textSize = passend
+		val oben = -stift.fontMetrics.ascent
+		val bild = Bitmap.createBitmap((gesamt + 2).toInt().coerceAtLeast(1), (oben + stift.fontMetrics.descent).toInt().coerceAtLeast(1), Bitmap.Config.ALPHA_8)
+		val canvas = Canvas(bild)
+		canvas.drawText(vorn, 1f, oben, stift)
+		if (hinten.isNotEmpty()) {
+			val x = 1f + stift.measureText(vorn)
+			stift.textSize = passend * 0.6f
+			canvas.drawText(hinten, x, oben, stift)
+		}
+		return bild
 	}
 }

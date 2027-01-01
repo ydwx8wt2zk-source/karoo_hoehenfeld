@@ -1,7 +1,7 @@
 /*
  * Datei: HalteAnsicht.kt
  * Version: 1.9.0
- * Geändert: 01.01.2027 17:01
+ * Geändert: 01.01.2027 17:07
  */
 package de.feldermaus.karooapp
 
@@ -480,39 +480,8 @@ object HalteAnsicht {
 
 	// Zahlen als Bild in der schmalen Schrift: über RemoteViews kommt eine eigene Schrift nicht beim Karoo an
 	private fun RemoteViews.bildText(context: Context, id: Int, text: String, groesse: Float, farbe: Int, maxBreite: Float, klein: Boolean = false) {
-		setImageViewBitmap(id, textBild(context, text, groesse, maxBreite, klein))
+		setImageViewBitmap(id, Zahlenbild.bild(context, text, groesse, maxBreite, klein))
 		setInt(id, "setColorFilter", farbe)
-	}
-
-	private fun textBild(context: Context, text: String, groesse: Float, maxBreite: Float, klein: Boolean): Bitmap {
-		val stift = Paint(Paint.ANTI_ALIAS_FLAG).apply {
-			typeface = Zahlenschrift.holen(context)
-			textSize = groesse
-			color = Color.BLACK
-		}
-		val punkt = if (klein) text.indexOf('.') else -1
-		val vorn = if (punkt < 0) text else text.substring(0, punkt)
-		val hinten = if (punkt < 0) "" else text.substring(punkt)
-		fun breite(g: Float): Float {
-			stift.textSize = g
-			val a = stift.measureText(vorn)
-			stift.textSize = g * 0.6f
-			return a + stift.measureText(hinten)
-		}
-		val passend = if (breite(groesse) > maxBreite) groesse * maxBreite / breite(groesse) else groesse
-		stift.textSize = passend
-		val oben = -stift.fontMetrics.ascent
-		val hoehe = (oben + stift.fontMetrics.descent).toInt().coerceAtLeast(1)
-		val bild = Bitmap.createBitmap((breite(passend) + 2).toInt().coerceAtLeast(1), hoehe, Bitmap.Config.ALPHA_8)
-		val canvas = Canvas(bild)
-		stift.textSize = passend
-		canvas.drawText(vorn, 1f, oben, stift)
-		if (hinten.isNotEmpty()) {
-			val x = 1f + stift.measureText(vorn)
-			stift.textSize = passend * 0.6f
-			canvas.drawText(hinten, x, oben, stift)
-		}
-		return bild
 	}
 
 	private fun pfeil(richtung: Int, farbe: Int): Bitmap {

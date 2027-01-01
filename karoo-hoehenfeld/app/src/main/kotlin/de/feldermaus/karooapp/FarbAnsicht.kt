@@ -1,7 +1,7 @@
 /*
  * Datei: FarbAnsicht.kt
- * Version: 1.19.0
- * Geändert: 01.01.2027 16:18
+ * Version: 1.20.0
+ * Geändert: 01.01.2027 17:07
  */
 package de.feldermaus.karooapp
 
@@ -713,11 +713,11 @@ object FarbAnsicht {
 		}
 		// Akkus erscheinen erst, wenn sie schwach sind oder die Verbindung fehlt
 		warnung(R.id.f_axs_akku, w, Bereich.SCHALTUNG, w.axsSchwaechstes?.stufe, nacht)
-		wechsel(instrumente.wechsel, nacht, neben, faktor)
+		wechsel(maler.context, instrumente.wechsel, nacht, neben, faktor)
 	}
 
 	// Feld unten rechts: das gerade Wichtigste in der Farbe seiner Kachel
-	private fun RemoteViews.wechsel(wechsel: Wechsel?, nacht: Boolean, neben: Int, f: Float) {
+	private fun RemoteViews.wechsel(context: Context, wechsel: Wechsel?, nacht: Boolean, neben: Int, f: Float) {
 		val (flaeche, vorn) = when (wechsel) {
 			is Wechsel.Akku -> Farbstil.ROT to Color.WHITE
 			is Wechsel.Dunkel -> Color.rgb(0x3B, 0x2A, 0x5C) to Color.WHITE
@@ -735,17 +735,11 @@ object FarbAnsicht {
 		setInt(R.id.f_wechsel, "setBackgroundColor", flaeche)
 		setImageViewResource(R.id.f_wechsel_symbol, symbol)
 		setInt(R.id.f_wechsel_symbol, "setColorFilter", if (wechsel is Wechsel.Dunkel) Farbstil.ORANGE else vorn)
-		setTextViewText(R.id.f_wechsel_titel, titel)
-		setTextColor(R.id.f_wechsel_titel, vorn)
-		setTextViewTextSize(R.id.f_wechsel_titel, TypedValue.COMPLEX_UNIT_PX, 22f * f)
-		// Nachkommastelle klein mit Punkt, die Größe passt sich der Feldbreite an, damit nichts abgeschnitten wird
-		val punkt = zahl.indexOf('.')
-		val text = if (punkt < 0) zahl else android.text.SpannableString(zahl).apply { setSpan(android.text.style.RelativeSizeSpan(0.62f), punkt, zahl.length, android.text.Spanned.SPAN_EXCLUSIVE_EXCLUSIVE) }
-		val breiteTeile = if (punkt < 0) zahl else zahl.substring(0, punkt) + "0"
-		setTextViewText(R.id.f_wechsel_zahl, text)
-		setTextColor(R.id.f_wechsel_zahl, vorn)
-		val zahlGroesse = SeitenAnsicht.passendeGroesse(breiteTeile, 46f * f, 84f * f, Typeface.BOLD)
-		setTextViewTextSize(R.id.f_wechsel_zahl, TypedValue.COMPLEX_UNIT_PX, zahlGroesse)
+		// Als Masken, damit die schmale Zahlenschrift auch auf dem Karoo ankommt
+		setImageViewBitmap(R.id.f_wechsel_titel, Zahlenbild.bild(context, titel.ifEmpty { " " }, 22f * f, 74f * f))
+		setInt(R.id.f_wechsel_titel, "setColorFilter", vorn)
+		setImageViewBitmap(R.id.f_wechsel_zahl, Zahlenbild.bild(context, zahl, 46f * f, 92f * f, klein = true))
+		setInt(R.id.f_wechsel_zahl, "setColorFilter", vorn)
 	}
 
 	private fun name(stufe: Lichtstufe): String = when (stufe) {

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
 	Datei: row_halt_info.xml
-	Version: 1.1.0
-	Geändert: 01.01.2027 16:33
+	Version: 1.2.0
+	Geändert: 01.01.2027 17:07
 -->
 <LinearLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
@@ -56,7 +56,6 @@
 
 				<TextView
 					android:id="@+id/hi_unter"
-					android:fontFamily="@font/zahlen_schmal"
 					android:layout_width="match_parent"
 					android:layout_height="wrap_content"
 					android:layout_marginTop="2dp"
