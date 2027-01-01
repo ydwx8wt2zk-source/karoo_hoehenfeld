@@ -1,7 +1,7 @@
 /*
  * Datei: Instrumente.kt
  * Version: 1.8.0
- * Geändert: 01.01.2027 16:46
+ * Geändert: 01.01.2027 16:49
  */
 package de.feldermaus.karooapp
 

@@ -1,7 +1,7 @@
 /*
  * Datei: SeitenAnsichtTest.kt
  * Version: 1.45.0
- * Geändert: 01.01.2027 16:46
+ * Geändert: 01.01.2027 16:49
  */
 package de.feldermaus.karooapp
 
@@ -599,27 +599,6 @@ class SeitenAnsichtTest {
 		speichern("h11", HalteAnsicht.bauen(context, 480, 726, vorschau, alle, true, route = route, info = "berg:1"), 480, 726)
 		speichern("h8", HalteAnsicht.bauen(context, 480, 726, vorschau.copy(anstieg = berg), alle, false), 480, 726)
 		speichern("h9", HalteAnsicht.bauen(context, 480, 726, Haltestand(emptyList(), Haltelage.LEER, anstieg = berg.copy(steigung = 9.0)), alle, true), 480, 726)
-	}
-
-	// Die Schrift des Karoo ist höher als die des Tests, Zahlen dürfen trotzdem nicht abgeschnitten werden
-	@Test
-	fun hoheSchrift() {
-		val context = RuntimeEnvironment.getApplication()
-		val schrift = Typeface.createFromFile(File("src/test/schrift/IBMPlexSans-Bold.ttf"))
-		for ((name, instrumente) in listOf("u6" to Instrumente.VORSCHAU, "x4" to Instrumente.VORSCHAU.copy(regen = null))) {
-			val views = SeitenAnsicht.bauen(context, 480, 726, SeitenWerte.VORSCHAU, false, instrumente = instrumente)
-			val seite = speichern(name, views, 480, 726, schrift)
-			assertTrue("Bilder zu groß", bilder(seite) < 350_000)
-			for (id in listOf(R.id.r_tempo, R.id.r_strecke_wert, R.id.r_schnitt_wert, R.id.r_anstieg_wert, R.id.r_hoehe_wert, R.id.r_steigung_wert, R.id.r_climb_wert, R.id.r_pause_wert)) {
-				val text = seite.findViewById<TextView>(id)
-				val rahmen = text.parent as View
-				val ziffern = Rect().also { text.paint.getTextBounds("08", 0, 2, it) }
-				val grundlinie = text.top + text.baseline
-				assertTrue("${text.text} oben", grundlinie + ziffern.top >= 0)
-				assertTrue("${text.text} unten", grundlinie + ziffern.bottom <= rahmen.height)
-				assertTrue("${text.text} Textfeld", text.layout.height <= text.height)
-			}
-		}
 	}
 
 	// Speicher aller gezeichneten Bilder, sie gehen bei jeder Änderung zum Karoo

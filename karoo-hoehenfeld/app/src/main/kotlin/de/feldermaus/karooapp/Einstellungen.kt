@@ -1,7 +1,7 @@
 /*
  * Datei: Einstellungen.kt
  * Version: 1.30.0
- * Geändert: 01.01.2027 16:46
+ * Geändert: 01.01.2027 16:49
  */
 package de.feldermaus.karooapp
 
